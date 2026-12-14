@@ -1,0 +1,581 @@
+{
+  "slug": "five-guys",
+  "legacySlug": null,
+  "name": "Five Guys",
+  "cuisine": "Fast Food",
+  "cuisineSlug": "fast-food",
+  "subCuisines": [
+    "Burgers",
+    "American"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£7–£16",
+  "lastVerified": "2026-11-23",
+  "metaTitle": "Five Guys Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Five Guys UK menu with 37 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Five Guys is an American fast-casual chain across the UK known for customizable burgers, hot dogs, sandwiches, hand-cut peanut-oil fries, and hand-spun milkshakes. Individual burgers typically range from £7.45 to £14.55, with fries from £4.35 to £7.50 and shakes around £4.25 to £6.95 before optional toppings or mix-ins.",
+  "stats": {
+    "totalItems": 37,
+    "totalSections": 6,
+    "minPrice": 2.2,
+    "maxPrice": 13.95,
+    "avgMainPrice": 9.15,
+    "avgCalories": 502,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 20,
+    "veganCount": 3,
+    "gfCount": 4
+  },
+  "sections": [
+    {
+      "id": "burgers-and-lettuce-wraps",
+      "title": "Burgers & Lettuce Wraps",
+      "description": "Single and double fresh beef burgers on toasted buns or crisp lettuce wraps with customizable toppings.",
+      "items": [
+        {
+          "name": "Little Hamburger",
+          "description": "Single fresh beef patty on a toasted bun with optional toppings.",
+          "priceText": "£7.45–£9.45",
+          "priceMin": 7.45,
+          "priceMax": 9.45,
+          "caloriesText": "457–464 kcal",
+          "calories": 457,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Little Cheeseburger",
+          "description": "Single beef patty with melted American cheese on a toasted bun.",
+          "priceText": "£10.15–£12.15",
+          "priceMin": 10.15,
+          "priceMax": 12.15,
+          "caloriesText": "506–512 kcal",
+          "calories": 506,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Little Bacon Burger",
+          "description": "Single beef patty topped with bacon on a toasted bun.",
+          "priceText": "£11.45–£11.55",
+          "priceMin": 11.45,
+          "priceMax": 11.55,
+          "caloriesText": "510–537 kcal",
+          "calories": 510,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Little Bacon Cheeseburger",
+          "description": "Single beef patty with bacon and melted American cheese on a toasted bun.",
+          "priceText": "£12.15–£12.25",
+          "priceMin": 12.15,
+          "priceMax": 12.25,
+          "caloriesText": "566–588 kcal",
+          "calories": 566,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Hamburger",
+          "description": "Two fresh beef patties on a toasted bun with choice of toppings.",
+          "priceText": "£9.95–£12.25",
+          "priceMin": 9.95,
+          "priceMax": 12.25,
+          "caloriesText": "666–678 kcal",
+          "calories": 666,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheeseburger",
+          "description": "Two fresh beef patties with two slices of melted American cheese.",
+          "priceText": "£11.45–£14.15",
+          "priceMin": 11.45,
+          "priceMax": 14.15,
+          "caloriesText": "801–811 kcal",
+          "calories": 801,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bacon Burger",
+          "description": "Two fresh beef patties with bacon on a toasted bun.",
+          "priceText": "£13.35–£13.85",
+          "priceMin": 13.35,
+          "priceMax": 13.85,
+          "caloriesText": "761 kcal",
+          "calories": 761,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bacon Cheeseburger",
+          "description": "Two fresh beef patties with bacon and melted American cheese.",
+          "priceText": "£13.95–£14.55",
+          "priceMin": 13.95,
+          "priceMax": 14.55,
+          "caloriesText": "904 kcal",
+          "calories": 904,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Lettuce Wrap",
+          "description": "Beef patty wrapped in crisp lettuce leaves instead of a bun.",
+          "priceText": "£8.75–£9.15",
+          "priceMin": 8.75,
+          "priceMax": 9.15,
+          "caloriesText": "246 kcal",
+          "calories": 246,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-dogs-and-sandwiches",
+      "title": "Hot Dogs & Sandwiches",
+      "description": "Grilled all-beef hot dogs, vegetarian sandwiches, grilled cheese, and BLTs.",
+      "items": [
+        {
+          "name": "All Beef Hot Dog",
+          "description": "Split and grilled all-beef hot dog in a toasted bun.",
+          "priceText": "£6.95–£8.95",
+          "priceMin": 6.95,
+          "priceMax": 8.95,
+          "caloriesText": "477–483 kcal",
+          "calories": 477,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheese Dog",
+          "description": "All-beef hot dog topped with melted American cheese.",
+          "priceText": "£8.45–£10.25",
+          "priceMin": 8.45,
+          "priceMax": 10.25,
+          "caloriesText": "531–549 kcal",
+          "calories": 531,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bacon Dog",
+          "description": "All-beef hot dog topped with bacon.",
+          "priceText": "£9.75–£10.75",
+          "priceMin": 9.75,
+          "priceMax": 10.75,
+          "caloriesText": "574 kcal",
+          "calories": 574,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bacon Cheese Dog",
+          "description": "All-beef hot dog with bacon and melted American cheese.",
+          "priceText": "£10.35–£11.25",
+          "priceMin": 10.35,
+          "priceMax": 11.25,
+          "caloriesText": "606 kcal",
+          "calories": 606,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veggie Sandwich",
+          "description": "Grilled vegetables and toppings in a toasted bun (contains milk/egg in bun).",
+          "priceText": "£5.65–£6.35",
+          "priceMin": 5.65,
+          "priceMax": 6.35,
+          "caloriesText": "330 kcal",
+          "calories": 330,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheese Veggie Sandwich",
+          "description": "Veggie sandwich with melted American cheese.",
+          "priceText": "£6.65–£7.25",
+          "priceMin": 6.65,
+          "priceMax": 7.25,
+          "caloriesText": "428 kcal",
+          "calories": 428,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Cheese",
+          "description": "Melted American cheese on an inside-out toasted bun.",
+          "priceText": "£5.65–£7.35",
+          "priceMin": 5.65,
+          "priceMax": 7.35,
+          "caloriesText": "434 kcal",
+          "calories": 434,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "BLT",
+          "description": "Bacon, lettuce, and tomato on a toasted bun.",
+          "priceText": "£7.15–£7.45",
+          "priceMin": 7.15,
+          "priceMax": 7.45,
+          "caloriesText": "652 kcal",
+          "calories": 652,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fries",
+      "title": "Fries",
+      "description": "Fresh-cut boardwalk-style fries cooked twice in peanut oil, available plain, Cajun-spiced, or loaded.",
+      "items": [
+        {
+          "name": "Five Guys Style Fries (Mini / Little / Regular / Large)",
+          "description": "Fresh-cut boardwalk-style fries cooked twice in peanut oil.",
+          "priceText": "£4.35–£7.35",
+          "priceMin": 4.35,
+          "priceMax": 7.35,
+          "caloriesText": "350–1509 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cajun Fries (Little / Regular / Large)",
+          "description": "Boardwalk-style fries seasoned with Cajun spice.",
+          "priceText": "£4.35–£7.15",
+          "priceMin": 4.35,
+          "priceMax": 7.15,
+          "caloriesText": "679–1529 kcal",
+          "calories": 679,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Loaded Fries (Regular)",
+          "description": "Fries topped with savoury fillings/toppings.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "749–751 kcal",
+          "calories": 749,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Loaded Cajun Fries (Regular)",
+          "description": "Cajun-spiced fries with loaded toppings.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "771–803 kcal",
+          "calories": 771,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-meals",
+      "title": "Kids Meals",
+      "description": "Child-sized burger, hot dog, or grilled cheese options served with mini fries and a drink or little shake.",
+      "items": [
+        {
+          "name": "Kids Meal (Little Hamburger, Hot Dog, or Grilled Cheese)",
+          "description": "Child-sized main with mini fries and soft drink or juice.",
+          "priceText": "£8.00–£8.60",
+          "priceMin": 8,
+          "priceMax": 8.6,
+          "caloriesText": "464–483 kcal",
+          "calories": 464,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian option available"
+          ]
+        },
+        {
+          "name": "Kids Meal with Shake",
+          "description": "Child-sized main with mini fries and a little milkshake.",
+          "priceText": "£10.00–£11.00",
+          "priceMin": 10,
+          "priceMax": 11,
+          "caloriesText": "464–483 kcal",
+          "calories": 464,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian option available"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milkshakes-and-drinks",
+      "title": "Milkshakes & Drinks",
+      "description": "Hand-spun milkshakes with mix-ins, Coca-Cola Freestyle drinks, bottled sodas, coffees, teas, and beers.",
+      "items": [
+        {
+          "name": "Five Guys Shake (Little / Regular)",
+          "description": "Hand-spun vanilla base milkshake with customizable mix-ins.",
+          "priceText": "£4.25–£6.95",
+          "priceMin": 4.25,
+          "priceMax": 6.95,
+          "caloriesText": "313–625 kcal",
+          "calories": 313,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "M&M’S Shake",
+          "description": "Milkshake blended with M&M’S chocolate.",
+          "priceText": "£4.25–£6.65",
+          "priceMin": 4.25,
+          "priceMax": 6.65,
+          "caloriesText": "439–876 kcal",
+          "calories": 439,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jimmy’s Iced Coffee Shake",
+          "description": "Iced coffee style shake.",
+          "priceText": "£6.65–£6.95",
+          "priceMin": 6.65,
+          "priceMax": 6.95,
+          "caloriesText": "633 kcal",
+          "calories": 633,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio Shake",
+          "description": "Pistachio-flavoured milkshake.",
+          "priceText": "£6.65–£6.95",
+          "priceMin": 6.65,
+          "priceMax": 6.95,
+          "caloriesText": "819 kcal",
+          "calories": 819,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Contains nuts"
+          ]
+        },
+        {
+          "name": "Cinnamon Bun Shake",
+          "description": "Cinnamon bun flavoured milkshake.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Unlimited Soda (Coca-Cola Freestyle)",
+          "description": "Self-serve fountain drink machine.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "0–230 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bottled Soft Drinks (e.g., Sprite, Fanta 500ml)",
+          "description": "Chilled bottled soft drinks.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "170 kcal",
+          "calories": 170,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coffee & Tea (Espresso, Americano, Latte, Cappuccino, Flat White, Tea)",
+          "description": "Hot espresso and tea drinks.",
+          "priceText": "£2.20–£2.75",
+          "priceMin": 2.2,
+          "priceMax": 2.75,
+          "caloriesText": "11–129 kcal",
+          "calories": 11,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hawkstone Lager / IPA",
+          "description": "Alcoholic beer options at participating branches.",
+          "priceText": "£6.15",
+          "priceMin": 6.15,
+          "priceMax": 6.15,
+          "caloriesText": "328–360 kcal",
+          "calories": 328,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "five-guys-vegetarian-and-vegan-options",
+      "title": "Five Guys Vegetarian & Vegan Options",
+      "description": "Vegetarian sandwiches, grilled cheese, peanut-oil fries, shakes, and vegan-friendly drinks across the menu.",
+      "items": [
+        {
+          "name": "Veggie Sandwich & Cheese Veggie Sandwich",
+          "description": "Grilled vegetables and toppings on a toasted bun, with or without melted American cheese (bun contains milk and egg).",
+          "priceText": "£5.65–£7.25",
+          "priceMin": 5.65,
+          "priceMax": 7.25,
+          "caloriesText": "330–428 kcal",
+          "calories": 330,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Cheese",
+          "description": "Melted American cheese inside an inverted toasted bun.",
+          "priceText": "£5.65–£7.35",
+          "priceMin": 5.65,
+          "priceMax": 7.35,
+          "caloriesText": "434 kcal",
+          "calories": 434,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Five Guys Style Fries & Cajun Fries",
+          "description": "Hand-cut plain or Cajun-seasoned fries cooked in peanut oil.",
+          "priceText": "£4.35–£7.35",
+          "priceMin": 4.35,
+          "priceMax": 7.35,
+          "caloriesText": "350–1529 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Milkshakes (Five Guys Shake, M&M’S, Iced Coffee, Pistachio, Cinnamon Bun)",
+          "description": "Vegetarian dairy shakes with customizable mix-ins depending on flavour.",
+          "priceText": "£4.25–£6.95",
+          "priceMin": 4.25,
+          "priceMax": 6.95,
+          "caloriesText": "313–876 kcal",
+          "calories": 313,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Unlimited Soda & Bottled Soft Drinks",
+          "description": "Fountain sodas and bottled soft drinks tagged vegan and vegetarian.",
+          "priceText": "£2.95–£4.45",
+          "priceMin": 2.95,
+          "priceMax": 4.45,
+          "caloriesText": "0–230 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How much do Five Guys burgers, fries, and shakes cost?",
+      "answer": "Individual burgers generally range from £7.45 to £14.55 depending on size, bacon/cheese additions, location, and ordering channel, while fries range from £4.35 to £7.50 and milkshakes cost around £4.25 to £6.95."
+    },
+    {
+      "question": "Does Five Guys serve a breakfast menu?",
+      "answer": "Five Guys does not operate a dedicated morning breakfast meal menu on its core UK offerings, with typical opening times starting around 11:00 AM and coffee and tea available alongside standard items."
+    },
+    {
+      "question": "What vegetarian and vegan options are available?",
+      "answer": "Vegetarian choices include the Veggie Sandwich, Cheese Veggie Sandwich, Grilled Cheese, Five Guys Style Fries, Cajun Fries, and milkshakes. Vegan items in the menu listings include Unlimited Soda and Bottled Soft Drinks, while buns and standard milkshakes contain dairy or egg."
+    },
+    {
+      "question": "Are gluten-free options available?",
+      "answer": "The Lettuce Wrap is listed as gluten-free, along with Unlimited Soda and Bottled Soft Drinks, though buns contain gluten and kitchens handle shared prep surfaces; confirm details directly with staff before ordering."
+    },
+    {
+      "question": "How accurate are the listed calorie counts?",
+      "answer": "Calorie figures reflect standard or plain builds from UK nutritional disclosures before optional free toppings or milkshake mix-ins are added, ranging from 0–230 kcal for sodas up to over 1,500 kcal on larger fry portions."
+    },
+    {
+      "question": "Why do prices vary by branch and delivery app?",
+      "answer": "Prices differ across regional branches, London and shopping-centre locations, and delivery platforms such as Deliveroo and Uber Eats, where menu prices, service fees, and delivery charges can increase the total cost."
+    },
+    {
+      "question": "How should diners with allergies handle ordering?",
+      "answer": "Five Guys uses peanuts (including cooking fries in peanut oil) and prepares burgers, buns, cheese, and dairy shakes in shared spaces, creating a risk of cross-contamination. Always check allergen information and speak with restaurant staff before ordering."
+    }
+  ],
+  "locations": {
+    "summary": "Five Guys operates approximately 175 to 181 active UK restaurants across England, Scotland, and Wales, including locations in London, Manchester, Birmingham, Leeds, Liverpool, Glasgow, and Bristol. Typical opening hours run daily from around 11:00 AM to 10:00 PM or 11:00 PM depending on the high-street, shopping centre, retail park, or drive-thru site. Unit U19 Upper Mall, Arndale Centre, Manchester, M4 3AJ — Shopping centre location in central Manchester. Unit LR09, 314 The Loft, Westfield Stratford City, London, E20 1ET — East London shopping centre restaurant. 183 Kensington High Street, Kensington, London, W8 6SH — High-street location in West London. Units 9B-1 and 9B-2, The Fort Shopping Park, Birmingham, B24 9FP — Retail and shopping park branch in Birmingham.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "honest-burger",
+    "slim-chickens",
+    "archies"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/five-guys/"
+  ]
+}

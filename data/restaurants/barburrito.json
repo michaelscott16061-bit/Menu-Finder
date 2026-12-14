@@ -1,0 +1,695 @@
+{
+  "slug": "barburrito",
+  "legacySlug": null,
+  "name": "Barburrito",
+  "cuisine": "Mexican",
+  "cuisineSlug": "mexican",
+  "subCuisines": [
+    "Burritos",
+    "Fast-Casual"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£9–£18",
+  "lastVerified": "2026-09-28",
+  "metaTitle": "Barburrito Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Barburrito UK menu with 44 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Explore the complete Barburrito UK menu featuring customizable burritos, loaded naked bowls, crispy tacos, nachos, and vibrant Mexican street food side dishes. Whether you are grabbing a quick lunch, picking up plant-based meals, or looking for meal deals, browse all items with current prices, calorie counts, and dietary indicators below.",
+  "stats": {
+    "totalItems": 44,
+    "totalSections": 5,
+    "minPrice": 1.5,
+    "maxPrice": 18.9,
+    "avgMainPrice": 11.28,
+    "avgCalories": 410,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 33,
+    "veganCount": 28,
+    "gfCount": 23
+  },
+  "sections": [
+    {
+      "id": "burritos-bowls-salads-and-nachos",
+      "title": "Burritos, Bowls, Salads & Nachos",
+      "description": "Choose from signature burritos, tortilla-free naked bowls, fresh salads, or loaded fries and nachos customized with your favorite fillings, salsas, and toppings.",
+      "items": [
+        {
+          "name": "Classic Burrito",
+          "description": "Signature grilled chicken wrapped in a tortilla with Mexican brown rice, black beans, chipotle salsa, shredded slaw, lettuce, cheese, and garlic lime mayo.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "766 kcal",
+          "calories": 766,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Loaded Burrito",
+          "description": "Classic burrito fully loaded with extra toppings, extra proteins, and signature sauces.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "850 kcal",
+          "calories": 850,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Naked Bowl",
+          "description": "All the classic burrito fillings served in a bowl without the tortilla flour wrap.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "650 kcal",
+          "calories": 650,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Loaded Naked Burrito",
+          "description": "Naked burrito bowl with extra toppings, extra proteins, and sauces.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "750 kcal",
+          "calories": 750,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lil’ Classic Burrito",
+          "description": "Smaller-portioned burrito base with choice of garlic/Mexican rice, beans, and fillings.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "550 kcal",
+          "calories": 550,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Superfood Burrito",
+          "description": "Packed with up to 4 of your 5 a day, including Mex veg, beans, guacamole, and choice of protein.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Beast Burrito",
+          "description": "Giant size with two flour tortillas, choice of four proteins/fillings, rice, beans, salsa, and toppings.",
+          "priceText": "£18.90",
+          "priceMin": 18.9,
+          "priceMax": 18.9,
+          "caloriesText": "931 kcal",
+          "calories": 931,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "One Tap Chipotle BBQ Vegan Steak Burrito",
+          "description": "Chipotle BBQ vegan steak in a tortilla with Mexican brown rice, black beans, chipotle salsa, slaw, lettuce, and garlic lime mayo.",
+          "priceText": "£11.85",
+          "priceMin": 11.85,
+          "priceMax": 11.85,
+          "caloriesText": "776 kcal",
+          "calories": 776,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Protein Salad",
+          "description": "Red chard, Mexican slaw, and guacamole base finished with omega seeds and choice of protein topping.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "186 kcal",
+          "calories": 186,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Nachos",
+          "description": "Crispy tortilla chips topped with melted cheese, cheese sauce, salsa, and dressing.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "500 kcal",
+          "calories": 500,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Loaded Nachos",
+          "description": "Tortilla chips topped with cheese sauce, choice of protein, salsa, and jalapenos.",
+          "priceText": "£8.85",
+          "priceMin": 8.85,
+          "priceMax": 8.85,
+          "caloriesText": "750 kcal",
+          "calories": 750,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mexi Fries",
+          "description": "Seasoned potato fries served with chipotle mayo.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "453 kcal",
+          "calories": 453,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Mexi Fries",
+          "description": "Mexi seasoned fries topped with warm cheese sauce.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "559 kcal",
+          "calories": 559,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Loaded Fries",
+          "description": "Seasoned fries with melted cheese, cheese sauce, and choice of meat toppings.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "641 kcal",
+          "calories": 641,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegan Loaded Fries",
+          "description": "Seasoned fries topped with choice of vegan proteins and plant-based sauces.",
+          "priceText": "£9.75",
+          "priceMin": 9.75,
+          "priceMax": 9.75,
+          "caloriesText": "600 kcal",
+          "calories": 600,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "barburrito-breakfast-menu",
+      "title": "Barburrito Breakfast Menu",
+      "description": "Barburrito offers morning fare at select transit hubs and airport destinations such as Edinburgh Airport. Breakfast items are typically served until 11:00 AM, focusing on hot breakfast burritos, egg bowls, and morning hot drinks.",
+      "items": [
+        {
+          "name": "Breakfast Burrito",
+          "description": "Flour tortilla packed with scrambled eggs, hash browns, melted cheese, and choice of bacon or vegetarian sausage.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "620 kcal",
+          "calories": 620,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veggie Breakfast Bowl",
+          "description": "Scrambled eggs, seasoned black beans, avocado, hash browns, and salsa served in a bowl.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Hash Browns (Side)",
+          "description": "Crispy golden potato hash brown bites.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "barburrito-vegetarian-and-vegan-options",
+      "title": "Barburrito Vegetarian & Vegan Options",
+      "description": "Plant-based diners can enjoy full flexibility at Barburrito. Vegan choices include Chipotle BBQ Vegan Steak, fresh guacamole, black beans, brown rice, and vegan-marked sides. Kitchen protocols aim to keep utensils separate, though items are prepared in shared kitchen environments.",
+      "items": [
+        {
+          "name": "One Tap Chipotle BBQ Vegan Steak Burrito",
+          "description": "Chipotle BBQ vegan steak in a tortilla with Mexican brown rice, black beans, chipotle salsa, slaw, lettuce, and garlic lime mayo.",
+          "priceText": "£11.85",
+          "priceMin": 11.85,
+          "priceMax": 11.85,
+          "caloriesText": "776 kcal",
+          "calories": 776,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Superfood Burrito",
+          "description": "Packed with up to 4 of your 5 a day, including Mex veg, beans, guacamole, and plant-based fillings.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Loaded Fries",
+          "description": "Seasoned fries topped with choice of vegan proteins and plant-based sauces.",
+          "priceText": "£9.75",
+          "priceMin": 9.75,
+          "priceMax": 9.75,
+          "caloriesText": "600 kcal",
+          "calories": 600,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mexi Fries",
+          "description": "Seasoned potato fries served with chipotle mayo.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "453 kcal",
+          "calories": 453,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Plain Tortilla Chips",
+          "description": "Plain salted tortilla chips.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "378 kcal",
+          "calories": 378,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Side of Corn",
+          "description": "Lightly seasoned corn side.",
+          "priceText": "£1.75",
+          "priceMin": 1.75,
+          "priceMax": 1.75,
+          "caloriesText": "177 kcal",
+          "calories": 177,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Guacamole (Big Pot)",
+          "description": "Freshly crushed avocado dip.",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "200 kcal",
+          "calories": 200,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-bites-dips-and-desserts",
+      "title": "Sides, Bites, Dips & Desserts",
+      "description": "Complete your meal with freshly prepared dips, chicken bites, seasoned chips, or sweet churros.",
+      "items": [
+        {
+          "name": "Chicken Bites",
+          "description": "Boneless chicken thigh pieces marinated in garlic and ginger with dipping sauce.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "601 kcal",
+          "calories": 601,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Plain Tortilla Chips",
+          "description": "Plain salted tortilla chips.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "378 kcal",
+          "calories": 378,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tortilla Chips with Dip",
+          "description": "Tortilla chips with choice of freshly made salsa or guacamole dip.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Side of Corn",
+          "description": "Lightly seasoned corn side.",
+          "priceText": "£1.75",
+          "priceMin": 1.75,
+          "priceMax": 1.75,
+          "caloriesText": "177 kcal",
+          "calories": 177,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pico De Gallo Salsa",
+          "description": "Fresh Mexican salsa with chopped tomatoes, onion, coriander, and seasoning.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "33 kcal",
+          "calories": 33,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smoky Chipotle Salsa",
+          "description": "Medium smoky chipotle pepper salsa.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "53 kcal",
+          "calories": 53,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carolina Reaper Salsa",
+          "description": "Extra hot salsa made with Carolina Reaper peppers.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "57 kcal",
+          "calories": 57,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango & Habanero Salsa",
+          "description": "Sweet mango combined with fiery habanero peppers.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "136 kcal",
+          "calories": 136,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Guacamole (Big Pot)",
+          "description": "Freshly crushed avocado dip.",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "200 kcal",
+          "calories": 200,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Churros",
+          "description": "Warm Mexican fried-dough pastry sprinkled with sugar and served with a sweet dip.",
+          "priceText": "£5.40",
+          "priceMin": 5.4,
+          "priceMax": 5.4,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks-and-alcohol",
+      "title": "Drinks & Alcohol",
+      "description": "Select from imported Mexican sodas, fruit juices, sparkling beverages, and chilled beers or ciders.",
+      "items": [
+        {
+          "name": "Coca-Cola Original (330ml Can)",
+          "description": "Sparkling soft drink.",
+          "priceText": "£2.30",
+          "priceMin": 2.3,
+          "priceMax": 2.3,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola Zero Sugar / Diet Coke (330ml Can)",
+          "description": "Low-calorie soft drink.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jarritos Mexican Soda (370ml – Cola, Mango, Pineapple)",
+          "description": "Authentic Mexican fruit soda.",
+          "priceText": "£3.65",
+          "priceMin": 3.65,
+          "priceMax": 3.65,
+          "caloriesText": "141 kcal",
+          "calories": 141,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Appletiser (250ml Can)",
+          "description": "100% gently sparkling apple juice.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lipton Iced Tea (500ml – Peach)",
+          "description": "Refreshing peach-flavoured iced tea.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "95 kcal",
+          "calories": 95,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "TRIP CBD Infused Drink (250ml)",
+          "description": "Lightly sparkling CBD infused functional drink.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "21 kcal",
+          "calories": 21,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still / Sparkling Water (600ml)",
+          "description": "Bottled water.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Corona Extra Beer",
+          "description": "Classic Mexican lager.",
+          "priceText": "£5.10",
+          "priceMin": 5.1,
+          "priceMax": 5.1,
+          "caloriesText": "150 kcal",
+          "calories": 150,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rekorderlig Cider (500ml)",
+          "description": "Flavoured fruit cider.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "220 kcal",
+          "calories": 220,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "promotional-bundles-and-discounts",
+      "title": "Promotional Bundles & Discounts",
+      "paragraphs": [
+        "Save on group orders or verify eligibility for student and emergency service savings across UK stores."
+      ],
+      "bullets": [
+        "Student Offer: 20% off food every day and 30% off food on Wednesdays via the Barburrito Rewards App upon showing valid student ID in-store.",
+        "NHS / Blue Light: Periodic discounts offered via the Blue Light Card scheme (typically 10–15% off in-store).",
+        "Classic Bundle for 1 (~£16.95): Classic Burrito/Bowl + Side + Drink.",
+        "Loaded Bundle for 2 (~£33.95): Two Loaded Burritos/Bowls + 2 Sides + 2 Drinks.",
+        "Family Bundle for 4 (~£39.50): 4 Main Dishes + Shared Sides + Drinks."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Barburrito have a breakfast menu?",
+      "answer": "Yes, select airport and transport hub locations (such as Edinburgh Airport) serve a dedicated breakfast menu, typically available until 11:00 AM. Options include breakfast burritos, egg bowls, and hot drinks."
+    },
+    {
+      "question": "What vegetarian and vegan options are available at Barburrito?",
+      "answer": "Barburrito offers plant-based options including the One Tap Chipotle BBQ Vegan Steak Burrito, Superfood Burrito, Vegan Loaded Fries, Mexi Fries, tortilla chips, salsa, and freshly made guacamole."
+    },
+    {
+      "question": "Are Barburrito delivery prices higher than in-store?",
+      "answer": "Yes, delivery orders via Deliveroo, Uber Eats, and Just Eat typically carry a 10% to 20% markup compared to in-store counter prices."
+    }
+  ],
+  "locations": {
+    "summary": "Barburrito operates around 13 active locations across key UK hubs. Standard venue opening hours run Monday through Sunday from 11:00 AM until 10:00 PM, though shopping center and airport locations align with site trading schedules.",
+    "branches": [
+      "Manchester: Piccadilly Gardens, Manchester, M1 1RG / Trafford Centre, Manchester, M17 8EH",
+      "Liverpool: The Galleria, 14 Paradise Street, Liverpool ONE, Liverpool, L1 8JF",
+      "Edinburgh: 55 Forrest Road, Edinburgh, EH1 2QP / Edinburgh Airport Departures",
+      "Glasgow: 138 Queen Street, Glasgow, G1 3BX",
+      "Cardiff: St David’s Dewi Sant, Grand Arcade, Cardiff, CF10 2EF",
+      "Other Key Cities: Sheffield and London hub locations."
+    ]
+  },
+  "relatedSlugs": [
+    "tortilla",
+    "benitos",
+    "wahaca"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/barburrito/"
+  ]
+}

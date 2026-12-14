@@ -1,0 +1,792 @@
+{
+  "slug": "wahaca",
+  "legacySlug": "wahaca-menu-with-prices-calories",
+  "name": "Wahaca",
+  "cuisine": "Mexican",
+  "cuisineSlug": "mexican",
+  "subCuisines": [
+    "Mexican Street Food",
+    "Small Plates"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£7–£16",
+  "lastVerified": "2026-09-28",
+  "metaTitle": "Wahaca Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Wahaca UK menu with 50 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Wahaca is one of the UK’s leading fast-casual Mexican street food chains, renowned for its focus on sustainability, vibrant small plates, and authentic regional Mexican flavours. Founded by MasterChef winner Thomasina Miers, the restaurant offers an extensive selection of soft corn tacos, toasted quesadillas, hearty burritos, and nutrient-dense Sunshine Bowls. Whether you are dining in, picking up lunch, or ordering delivery, explore the full updated UK menu with prices, calorie counts, and dietary details below.",
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 10,
+    "minPrice": 1.95,
+    "maxPrice": 15.95,
+    "avgMainPrice": 9.95,
+    "avgCalories": 501,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 37,
+    "veganCount": 16,
+    "gfCount": 23
+  },
+  "sections": [
+    {
+      "id": "nibbles-and-sharers",
+      "title": "Nibbles & Sharers",
+      "description": "Kick off your meal with Wahaca’s freshly made chips, black bean dips, and loaded nacho platters topped with rich salsas and guacamole.",
+      "items": [
+        {
+          "name": "House Nachos",
+          "description": "Black beans, crema, pink pickled onions, queso cheese sauce, guacamole, tomato, and jalapeños.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "620 kcal",
+          "calories": 620,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Nachos",
+          "description": "Black beans, pink pickled onions, Violife vegan cheese alternative, guacamole, tomato, and jalapeños.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "623 kcal",
+          "calories": 623,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Nachos with Sobrasada",
+          "description": "Trealy Farm chorizo, black beans, crema, pink pickled onions, cheese sauce, guacamole, tomato, and jalapeños.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "799 kcal",
+          "calories": 799,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bold Bean Dip with Sobrasada",
+          "description": "Bold Bean butter beans, crispy chickpeas, and confit garlic dip with Trealy Farm sobrasada chorizo, served with tortilla chips.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "631 kcal",
+          "calories": 631,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Black Bean Nachos",
+          "description": "Black beans, crema, guacamole, pink pickled onions, queso cheese sauce, fresh tomato salsa, and jalapeño.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Trio of Fresh Salsas",
+          "description": "Selection of fresh salsas to pair with tacos or chips.",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "street-food-tacos",
+      "title": "Street Food Tacos",
+      "description": "Wahaca’s signature tacos are served as two soft tortillas packed with slow-cooked meats, sustainably sourced fish, or seasoned vegetables.",
+      "items": [
+        {
+          "name": "Baja Fish Tacos",
+          "description": "Crisp, panko-crumbed pollock with chipotle mayo and pickles in soft tortillas.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "463 kcal",
+          "calories": 463,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Free Range Pork Pibil Tacos",
+          "description": "Slow-cooked in citrus and spices, served with pink pickled onions in soft corn tortillas.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "279 kcal",
+          "calories": 279,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Buttermilk Chicken Tacos",
+          "description": "Free-range crispy fried chicken with pink pickled onions and habanero mayo.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "512 kcal",
+          "calories": 512,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Grilled Chicken & Avocado Tacos",
+          "description": "Free-range chicken with a warming Yucatecan salsa.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "326 kcal",
+          "calories": 326,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled ‘Halloumi Al Pastor’ Tacos",
+          "description": "British halloumi-style cheese with tomatillo & pineapple salsas and dressed slaw.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chipotle Hibiscus Glazed Tacos",
+          "description": "Chipotle hibiscus glaze, crema, and crumbled feta in two soft corn tortillas.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "quesadillas",
+      "title": "Quesadillas",
+      "description": "Golden, folded flour tortillas grilled with melted cheese and rich fillings, perfect as individual snacks or shared street food dishes.",
+      "items": [
+        {
+          "name": "Free Range Chicken Club Quesadilla",
+          "description": "Toasted flour tortilla with avocado, lettuce, melted cheese, and chipotle mayo.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Black Bean & Three Cheeses Quesadilla",
+          "description": "Smoky black beans with avocado leaf and melted cheese mixture.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "400 kcal",
+          "calories": 400,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Black Bean & Cheese Quesadilla",
+          "description": "Smoky black beans, avocado leaf, and Violife vegan cheese alternative.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "319 kcal",
+          "calories": 319,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Chorizo Quesadilla",
+          "description": "Brindisa chorizo, caramelised red onion, and melted cheese.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "570 kcal",
+          "calories": 570,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "platitos-and-small-plates",
+      "title": "Platitos & Small Plates",
+      "description": "Small market-inspired dishes ideal for combining and sharing across the table.",
+      "items": [
+        {
+          "name": "Sweet Potato & Feta Taquito",
+          "description": "Caramelised onion, salsas, and chipotle mayo in a crisp blue corn tortilla.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "385 kcal",
+          "calories": 385,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Cauliflower Bites",
+          "description": "Crispy buttermilk-battered florets with roast jalapeño allioli.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "642 kcal",
+          "calories": 642,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Four Cheese Empanadas",
+          "description": "Four cheese empanadas with fresh jalapeño and zesty tomatillo salsa for dipping.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "395 kcal",
+          "calories": 395,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chargrilled Street Corn",
+          "description": "Chargrilled corn on the cob, habanero mayo, chilli salt, cheese, and lime.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "220 kcal",
+          "calories": 220,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hibiscus Glazed Aubergine",
+          "description": "Avocado purée, salsa macha, lime, and coconut quinoa.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burritos-and-sunshine-bowls",
+      "title": "Burritos & Sunshine Bowls",
+      "description": "Substantial main meals packed with green rice, black beans, fresh salsas, guacamole, and high-quality protein options.",
+      "items": [
+        {
+          "name": "Free Range Chicken Burrito",
+          "description": "Toasted flour tortilla, melted cheese, guacamole, fresh tomato salsa, black beans, green rice, salsas, slaw, crema, served with tortilla chips.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "750 kcal",
+          "calories": 750,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Slow-Cooked Beef Burrito",
+          "description": "Slow-cooked beef, melted cheese, guacamole, tomato salsa, black beans, green rice, salsas, slaw, crema, served with tortilla chips.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "820 kcal",
+          "calories": 820,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Free Range Pork Pibil Burrito",
+          "description": "Pork pibil, melted cheese, guacamole, tomato salsa, black beans, green rice, pink pickled onions, slaw, crema, served with tortilla chips.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "780 kcal",
+          "calories": 780,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Ancho Mushroom Burrito",
+          "description": "Ancho mushrooms, black beans, green rice, cheese, salsas, slaw, guacamole, served with tortilla chips.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "979 kcal",
+          "calories": 979,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cactus & Courgette Burrito",
+          "description": "Cactus, courgette, sweetcorn, black beans, rice, cheese, salsas, slaw, guacamole, served with tortilla chips.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "710 kcal",
+          "calories": 710,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Cactus & Courgette Burrito",
+          "description": "Cactus, courgette, sweetcorn, black beans, rice, Violife vegan cheese, salsas, slaw, guacamole, served with tortilla chips.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sunshine Bowl (Garlic Sweet Potato)",
+          "description": "Avocado, corn and bean salsa, cherry tomatoes, quinoa, rocket, and agave chipotle dressing with garlic sweet potato.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "671 kcal",
+          "calories": 671,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sunshine Bowl (Free Range Chicken)",
+          "description": "Vibrant bowl with avocado, corn, spinach, quinoa, black beans, coconut-lime dressing, and free-range chicken.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "689 kcal",
+          "calories": 689,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sunshine Bowl (Halloumi)",
+          "description": "Avocado, corn, bean salsa, cherry tomatoes, quinoa, rocket, agave chipotle dressing, and grilled halloumi.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "707 kcal",
+          "calories": 707,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wahaca-breakfast-menu",
+      "title": "Wahaca Breakfast Menu",
+      "description": "While standard Wahaca locations open at 11:30 AM or 12:00 PM for all-day street food service, select flagship sites and pop-up locations historically run bespoke breakfast services. Main menu items such as soft breakfast burritos, sweet cinnamon churros, and hot coffees remain breakfast staples across the brand network.",
+      "items": [
+        {
+          "name": "Churros with Chocolate",
+          "description": "Crisp Mexican doughnuts dusted in cinnamon sugar, served with a rich chocolate dipping sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "642 kcal",
+          "calories": 642,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Churros with Dulce de Leche",
+          "description": "Crisp Mexican doughnuts with caramelised dulce de leche sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Black Bean & Three Cheeses Quesadilla",
+          "description": "Warm toasted flour tortilla stuffed with black beans and melted cheeses.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "400 kcal",
+          "calories": 400,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wahaca-vegetarian-and-vegan-options",
+      "title": "Wahaca Vegetarian & Vegan Options",
+      "description": "Wahaca is widely recognized for its extensive plant-based menu offerings. Over half of the menu is vegetarian or vegan-friendly, featuring ingredients like grilled halloumi, ancho mushrooms, tender cacti, sweet potato, and Violife vegan cheese alternative. Kitchens utilize dedicated preparation procedures to minimize cross-contact with meat products.",
+      "items": [
+        {
+          "name": "Vegan Nachos",
+          "description": "Tortilla chips with black beans, pink pickled onions, Violife vegan cheese, guacamole, and jalapeños.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "623 kcal",
+          "calories": 623,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Black Bean & Cheese Quesadilla",
+          "description": "Smoky black beans, avocado leaf, and Violife vegan cheese in a toasted tortilla.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "319 kcal",
+          "calories": 319,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hibiscus Glazed Aubergine",
+          "description": "Avocado purée, salsa macha, lime, and coconut quinoa.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Cactus & Courgette Burrito",
+          "description": "Cactus, courgette, sweetcorn, black beans, green rice, Violife cheese, salsas, and guacamole.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sunshine Bowl (Garlic Sweet Potato)",
+          "description": "Quinoa, avocado, corn and bean salsa, cherry tomatoes, and agave chipotle dressing with sweet potato.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "671 kcal",
+          "calories": 671,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled ‘Halloumi Al Pastor’ Tacos",
+          "description": "Grilled halloumi-style cheese with tomatillo & pineapple salsas in soft tortillas.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-extras",
+      "title": "Sides & Extras",
+      "description": "Complement your meal with seasoned frijoles, charred greens, or fresh garden salads.",
+      "items": [
+        {
+          "name": "Frijoles Crema",
+          "description": "Creamy black beans served with crumbled cheese and crema.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Frijoles Chorizo",
+          "description": "Creamy black beans served with Mexican-style chorizo.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Tenderstem Broccoli",
+          "description": "Tossed in garlic herb oil with toasted nuts and seeds.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Avocado, Cos & Rocket Salad",
+          "description": "Avocado, cos, and rocket with fresh herbs, toasted almonds, and house dressing.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "251 kcal",
+          "calories": 251,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Traditional Mexican sweet treats, from freshly fried churros to rich chocolate desserts.",
+      "items": [
+        {
+          "name": "Churros with Chocolate",
+          "description": "Crisp Mexican doughnuts with rich chocolate dipping sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "642 kcal",
+          "calories": 642,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Churros with Dulce de Leche",
+          "description": "Crisp Mexican doughnuts with dulce de leche caramel dipping sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate & Pecan Brownie",
+          "description": "Rich brownie served with dulce de leche sauce.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Mole Cake",
+          "description": "Chocolate mole cake with toasted sesame, pecans, ancho sugar, served with tequila cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "783 kcal",
+          "calories": 783,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Drinks",
+      "description": "Refreshments including soft drinks, sodas, and artisan ginger beer.",
+      "items": [
+        {
+          "name": "Coca-Cola / Coke Zero / Diet Coke Can (330ml)",
+          "description": "Standard canned sodas.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sprite Can (330ml)",
+          "description": "Lemon-lime carbonated soft drink.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "190 kcal",
+          "calories": 190,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gingerella Bottle",
+          "description": "Organic Fairtrade ginger ale with lemon and vanilla.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "60 kcal",
+          "calories": 60,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Does Wahaca have a breakfast menu?",
+      "answer": "Most Wahaca UK restaurants open around 11:30 AM or 12:00 PM for all-day dining and do not operate a separate early morning breakfast service. However, select transport hub pop-ups or flagship London venues occasionally feature specialized breakfast options. Items such as churros, quesadillas, and hot beverages are accessible for mid-morning dining during regular operating hours."
+    },
+    {
+      "question": "What vegetarian and vegan options are available at Wahaca?",
+      "answer": "Wahaca offers a broad range of certified vegetarian and vegan dishes. Vegan options include the Vegan Nachos with Violife cheese, Hibiscus Glazed Aubergine, Vegan Cactus & Courgette Burrito, and Garlic Sweet Potato Sunshine Bowl. Vegetarians can also enjoy Halloumi Al Pastor Tacos, Ancho Mushroom Burritos, and Four Cheese Empanadas."
+    },
+    {
+      "question": "Does Wahaca offer student or Blue Light discounts?",
+      "answer": "Yes, Wahaca offers a 20% food discount for NHS workers and Blue Light Card holders when presenting a valid official ID card in-store. While there is no permanent student discount via UNiDAYS or Student Beans, seasonal promotional discounts and student app offers run periodically across regional restaurants."
+    },
+    {
+      "question": "How do delivery menu prices compare to dining in at Wahaca?",
+      "answer": "Orders placed via third-party delivery services like Deliveroo, Uber Eats, and Just Eat typically carry a price markup of approximately 15% to 20% compared to in-store dine-in menu prices to accommodate fulfillment and partner fees."
+    }
+  ],
+  "locations": {
+    "summary": "Wahaca operates approximately 14 active restaurant locations across major UK city centres and entertainment hubs, offering dine-in, takeaway, and delivery service formats. Operating hours generally span from 11:30 AM to 10:30 PM Monday through Saturday, and 11:30 AM to 10:00 PM on Sundays.",
+    "branches": [
+      "London (Oxford Circus): 26-28 Great Portland St, London W1W 8QT",
+      "London (Waterloo): 182 Waterloo Rd, London SE1 8UX",
+      "London (Canary Wharf): The Park Pavilion, 40 Canada Square, London E14 5FW",
+      "Cardiff: 51-53 The Hayes, Cardiff CF10 1GA",
+      "Edinburgh: 16 South Charlotte Street, Edinburgh EH2 4AX",
+      "Brighton: 160-161 North Street, Brighton BN1 1EZ"
+    ]
+  },
+  "relatedSlugs": [
+    "las-iguanas",
+    "tortilla",
+    "chiquito"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/wahaca-menu-with-prices-calories/"
+  ]
+}

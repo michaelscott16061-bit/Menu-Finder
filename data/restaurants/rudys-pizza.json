@@ -1,0 +1,966 @@
+{
+  "slug": "rudys-pizza",
+  "legacySlug": null,
+  "name": "Rudy's Pizza Napoletana",
+  "cuisine": "Pizza",
+  "cuisineSlug": "pizza",
+  "subCuisines": [
+    "Neapolitan",
+    "Sourdough"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£19",
+  "lastVerified": "2026-11-23",
+  "metaTitle": "Rudy's Pizza Napoletana Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Rudy's Pizza Napoletana UK menu with 61 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Rudy’s Pizza serves authentic Neapolitan pizza made daily with 24-hour double-fermented Caputo ’00’ dough, San Marzano tomatoes, and Fior di Latte mozzarella. Regional pizzas generally cost £9.90 to £16.50 (with London sites slightly higher), and published calories span from 1 kcal in zero-sugar drinks up to 1,293 kcal on rich pizzas.",
+  "stats": {
+    "totalItems": 61,
+    "totalSections": 8,
+    "minPrice": 2,
+    "maxPrice": 105,
+    "avgMainPrice": 12.54,
+    "avgCalories": 733,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 38,
+    "veganCount": 14,
+    "gfCount": 0
+  },
+  "sections": [
+    {
+      "id": "starters-salads-and-garlic-breads",
+      "title": "Starters, Salads & Garlic Breads",
+      "description": "",
+      "items": [
+        {
+          "name": "Garlic Bread with Mozzarella",
+          "description": "Extra-thin pizza base topped with garlic butter, fior di latte mozzarella, oregano, sea salt, and extra virgin olive oil.",
+          "priceText": "£7.90 (London: £8.70–£9.70)",
+          "priceMin": 7.9,
+          "priceMax": 9.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Nocellara Olives",
+          "description": "Whole green Nocellara olives.",
+          "priceText": "£4.50 (London: £4.90)",
+          "priceMin": 4.5,
+          "priceMax": 4.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Caprese Piccola",
+          "description": "Beef vine tomatoes, plum vine tomatoes, cherry tomatoes, bufala mozzarella, fresh basil, and extra virgin olive oil.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Caprese Famiglia (Two to share)",
+          "description": "Sharing platter of beef, plum, and cherry vine tomatoes with bufala mozzarella, extra virgin olive oil, and house-baked bread.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Burrata",
+          "description": "Whole burrata, vine tomatoes, wild rocket, and house-baked bread.",
+          "priceText": "£7.90",
+          "priceMin": 7.9,
+          "priceMax": 7.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Campana (Three or more to share)",
+          "description": "Sharing board with bufala mozzarella, prosciutto crudo, finocchiona salame, spianata piccante, wild rocket, oven-dried tomato, and house bread.",
+          "priceText": "£13.90",
+          "priceMin": 13.9,
+          "priceMax": 13.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Caesar Salad",
+          "description": "Baby gem lettuce, Caesar dressing, rosemary and garlic croutons, parmesan shavings, and chives.",
+          "priceText": "£5.50–£6.50 (London: £6.70)",
+          "priceMin": 5.5,
+          "priceMax": 6.7,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Rosemary + Sea Salt Fries",
+          "description": "Skin-on fries seasoned with rosemary and sea salt.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classic-neapolitan-pizzas",
+      "title": "Classic Neapolitan Pizzas",
+      "description": "",
+      "items": [
+        {
+          "name": "Marinara",
+          "description": "San Marzano tomatoes, garlic, oregano, basil, and extra virgin olive oil (no cheese).",
+          "priceText": "£9.90 (London: £10.50)",
+          "priceMin": 9.9,
+          "priceMax": 10.5,
+          "caloriesText": "748 kcal",
+          "calories": 748,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Margherita",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, basil, Grana Padano/parmesan, and extra virgin olive oil (vegan cheese swap available).",
+          "priceText": "£10.90 (London: £11.90)",
+          "priceMin": 10.9,
+          "priceMax": 11.9,
+          "caloriesText": "1021 kcal",
+          "calories": 1021,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Available vegan"
+          ]
+        },
+        {
+          "name": "Doppia Mozzarella",
+          "description": "Deluxe Margherita with San Marzano tomatoes, double fior di latte mozzarella, finished with Grana Padano after cooking.",
+          "priceText": "£14.90",
+          "priceMin": 14.9,
+          "priceMax": 14.9,
+          "caloriesText": "1247 kcal",
+          "calories": 1247,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Portobello",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, portobello mushrooms, basil, oregano, parmesan, garlic oil, and sea salt.",
+          "priceText": "£13.90 (London: £15.30)",
+          "priceMin": 13.9,
+          "priceMax": 15.3,
+          "caloriesText": "1222 kcal",
+          "calories": 1222,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Portobello – White",
+          "description": "White base (no tomato) with fior di latte mozzarella, portobello mushrooms, basil, oregano, parmesan, garlic oil, and sea salt.",
+          "priceText": "£13.90 (London: £15.30)",
+          "priceMin": 13.9,
+          "priceMax": 15.3,
+          "caloriesText": "1238 kcal",
+          "calories": 1238,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "‘Nduja Ortolana",
+          "description": "San Marzano tomatoes, fior di latte, vegan ‘nduja, roasted tenderstem broccoli, Kalamata olives, garlic and oregano chestnut mushrooms, finished with rocket pesto and basil.",
+          "priceText": "£13.90–£14.90 (London: £15.90)",
+          "priceMin": 13.9,
+          "priceMax": 15.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable",
+            "Available vegan"
+          ]
+        },
+        {
+          "name": "Tarantina",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, anchovies, capers, Kalamata olives, oregano, parmesan, basil, and extra virgin olive oil.",
+          "priceText": "£13.90",
+          "priceMin": 13.9,
+          "priceMax": 13.9,
+          "caloriesText": "1171 kcal",
+          "calories": 1171,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Calabrese",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, spicy Spilinga ‘nduja sausage, basil, Grana Padano, and extra virgin olive oil.",
+          "priceText": "£12.90–£13.90 (London: £15.30)",
+          "priceMin": 12.9,
+          "priceMax": 15.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Salame",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, Napoli salami, basil, parmesan, and extra virgin olive oil.",
+          "priceText": "£13.90 (London: £15.30)",
+          "priceMin": 13.9,
+          "priceMax": 15.3,
+          "caloriesText": "1206 kcal",
+          "calories": 1206,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cinghiale",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, wild boar salame, Spilinga ‘nduja, roquito peppers, fresh green chilli, basil, and parmesan.",
+          "priceText": "£13.90–£14.90 (London: £16.30)",
+          "priceMin": 13.9,
+          "priceMax": 16.3,
+          "caloriesText": "1133 kcal",
+          "calories": 1133,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Salsiccia",
+          "description": "San Marzano tomatoes, fior di latte, Grana Padano, smoked mozzarella, fennel sausage, caramelised red onions, basil, and chilli flakes.",
+          "priceText": "£13.90–£14.90 (London: £16.30)",
+          "priceMin": 13.9,
+          "priceMax": 16.3,
+          "caloriesText": "1103 kcal",
+          "calories": 1103,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Tonno",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, tuna, fresh green chilli, red onions, roquito peppers, parmesan, basil, and oregano.",
+          "priceText": "£14.90 (London: £16.30)",
+          "priceMin": 14.9,
+          "priceMax": 16.3,
+          "caloriesText": "1242 kcal",
+          "calories": 1242,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Capricciosa",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, parmesan, prosciutto cotto (ham), Kalamata olives, portobello mushrooms, artichoke hearts, and basil.",
+          "priceText": "£14.50–£15.50 (London: £16.30)",
+          "priceMin": 14.5,
+          "priceMax": 16.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Carni",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, parmesan, salame finocchiona, spianata piccante, wild boar salame, and basil.",
+          "priceText": "£14.50–£15.50 (London: £16.50)",
+          "priceMin": 14.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Romagnola",
+          "description": "San Marzano tomatoes, fior di latte, Grana Padano, Emilia-Romagna aged prosciutto, wild rocket, and Grana Padano shavings.",
+          "priceText": "£14.90",
+          "priceMin": 14.9,
+          "priceMax": 14.9,
+          "caloriesText": "1293 kcal",
+          "calories": 1293,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Triple Pepperoni",
+          "description": "San Marzano tomatoes, fior di latte, Napoli pepperoni, British pepperoni, Calabrian pepperoni, stracciatella (or Grana Padano), and chilli honey.",
+          "priceText": "£15.50–£16.50 (London: £17.60)",
+          "priceMin": 15.5,
+          "priceMax": 17.6,
+          "caloriesText": "1109 kcal",
+          "calories": 1109,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "rotating-pizza-specials-8-week-cycle",
+      "title": "Rotating Pizza Specials (8-Week Cycle)",
+      "description": "",
+      "items": [
+        {
+          "name": "The Peppe",
+          "description": "Fior di latte, creamy lemon ricotta, bresaola, sweet confit tomatoes, fresh lemon zest, and basil.",
+          "priceText": "£15.50 (London: £17.50)",
+          "priceMin": 15.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Meatballs Alla Vodka",
+          "description": "San Marzano tomatoes, fior di latte, spicy alla vodka sauce, Spilinga ‘nduja, and meatballs.",
+          "priceText": "£15.50 (London: £17.50)",
+          "priceMin": 15.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Triple Cep",
+          "description": "White pizza with fior di latte, garlic oil, chestnut, portobello, and wild mushrooms roasted in garlic and thyme.",
+          "priceText": "£16.50 (London: £17.50)",
+          "priceMin": 16.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crust-dips",
+      "title": "Crust Dips",
+      "description": "",
+      "items": [
+        {
+          "name": "Garlic Aioli Dip",
+          "description": "Creamy roasted garlic dip.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "120–188 kcal",
+          "calories": 120,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chilli Honey Dip",
+          "description": "Sweet and spicy chilli-infused honey.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle + Parmesan Dip",
+          "description": "Rich truffle and aged Grana Padano dip.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "120–404 kcal",
+          "calories": 120,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "N’Duja Dip",
+          "description": "Spicy Calabrian ‘nduja sausage dip.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Spicy Alla Vodka Dip",
+          "description": "Creamy tomato, chilli, and vodka dipping sauce.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dip Bundles",
+          "description": "Mix-and-match crust dip selection.",
+          "priceText": "£5.50 (3 dips) / £7.00 (4 dips) / £8.50 (5 dips)",
+          "priceMin": 5.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories vary",
+            "Dietary options vary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "",
+      "items": [
+        {
+          "name": "Tiramisu",
+          "description": "Classic Italian espresso-soaked savoiardi biscuits with mascarpone cream, made fresh daily.",
+          "priceText": "£6.50–£7.50 (London: £6.90–£7.90)",
+          "priceMin": 6.5,
+          "priceMax": 7.9,
+          "caloriesText": "417 kcal",
+          "calories": 417,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie",
+          "description": "Double chocolate brownie served with vanilla gelato.",
+          "priceText": "£6.50 (London: £6.90)",
+          "priceMin": 6.5,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Tiramisu Affogato",
+          "description": "Espresso poured over gelato and tiramisu elements.",
+          "priceText": "Price unavailable",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "273 kcal",
+          "calories": 273,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks-and-beers",
+      "title": "Soft Drinks & Beers",
+      "description": "",
+      "items": [
+        {
+          "name": "Coca-Cola / Diet Coke / Coke Zero (330ml Bottle)",
+          "description": "Chilled glass bottle.",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "1–190 kcal",
+          "calories": 1,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Limonata / Blood Orange (330ml Can)",
+          "description": "Sparkling Italian fruit beverage.",
+          "priceText": "£3.50 (London: £3.60)",
+          "priceMin": 3.5,
+          "priceMax": 3.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Peroni Nastro Azzurro / Peroni Red (330ml Bottle)",
+          "description": "Crisp Italian lager (4.7%–5.1% ABV).",
+          "priceText": "£5.60",
+          "priceMin": 5.6,
+          "priceMax": 5.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meal-deals-and-combos",
+      "title": "Meal Deals & Combos",
+      "description": "",
+      "items": [
+        {
+          "name": "Rudy’s Lunch + Coke",
+          "description": "Selected pizza plus a Coke, Diet Coke, or Coke Zero (available via Click & Collect and delivery apps during lunch hours).",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories vary"
+          ]
+        },
+        {
+          "name": "Pizza, Drink and Dessert",
+          "description": "Any pizza, one tiramisu, and one soft drink (upgrade drink to Peroni Red for £2.50).",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories vary"
+          ]
+        },
+        {
+          "name": "Rudy’s Pizza for 2 / Bundle for 2",
+          "description": "Any two pizzas, one starter/fries, two dips, and two soft drinks (swap soft drinks for two Peroni Reds for £5.00).",
+          "priceText": "£39.00–£44.00",
+          "priceMin": 39,
+          "priceMax": 44,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories vary"
+          ]
+        },
+        {
+          "name": "Rudy’s Pizza for 4",
+          "description": "Any four pizzas, one starter, three dips, and four soft drinks.",
+          "priceText": "£70.00",
+          "priceMin": 70,
+          "priceMax": 70,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories vary"
+          ]
+        },
+        {
+          "name": "Rudy’s Pizza for 6",
+          "description": "Any six pizzas, one cheesy garlic bread, one salad, six dips, three tiramisu, and six soft drinks (upgrade to six Peroni Reds for £15.00).",
+          "priceText": "£105.00",
+          "priceMin": 105,
+          "priceMax": 105,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories vary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rudy-s-pizza-vegetarian-and-vegan-options",
+      "title": "Rudy’s Pizza Vegetarian & Vegan Options",
+      "description": "",
+      "items": [
+        {
+          "name": "Marinara",
+          "description": "San Marzano tomatoes, garlic, oregano, basil, and extra virgin olive oil (no cheese).",
+          "priceText": "£9.90 (London: £10.50)",
+          "priceMin": 9.9,
+          "priceMax": 10.5,
+          "caloriesText": "748 kcal",
+          "calories": 748,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Margherita",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, basil, Grana Padano/parmesan, and extra virgin olive oil (vegan cheese swap available).",
+          "priceText": "£10.90 (London: £11.90)",
+          "priceMin": 10.9,
+          "priceMax": 11.9,
+          "caloriesText": "1021 kcal",
+          "calories": 1021,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Available vegan"
+          ]
+        },
+        {
+          "name": "‘Nduja Ortolana",
+          "description": "San Marzano tomatoes, fior di latte, vegan ‘nduja, roasted tenderstem broccoli, Kalamata olives, garlic and oregano chestnut mushrooms, finished with rocket pesto and basil.",
+          "priceText": "£13.90–£14.90 (London: £15.90)",
+          "priceMin": 13.9,
+          "priceMax": 15.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable",
+            "Available vegan"
+          ]
+        },
+        {
+          "name": "Portobello",
+          "description": "San Marzano tomatoes, fior di latte mozzarella, portobello mushrooms, basil, oregano, parmesan, garlic oil, and sea salt.",
+          "priceText": "£13.90 (London: £15.30)",
+          "priceMin": 13.9,
+          "priceMax": 15.3,
+          "caloriesText": "1222 kcal",
+          "calories": 1222,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Portobello – White",
+          "description": "White base (no tomato) with fior di latte mozzarella, portobello mushrooms, basil, oregano, parmesan, garlic oil, and sea salt.",
+          "priceText": "£13.90 (London: £15.30)",
+          "priceMin": 13.9,
+          "priceMax": 15.3,
+          "caloriesText": "1238 kcal",
+          "calories": 1238,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Doppia Mozzarella",
+          "description": "Deluxe Margherita with San Marzano tomatoes, double fior di latte mozzarella, finished with Grana Padano after cooking.",
+          "priceText": "£14.90",
+          "priceMin": 14.9,
+          "priceMax": 14.9,
+          "caloriesText": "1247 kcal",
+          "calories": 1247,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Triple Cep",
+          "description": "White pizza with fior di latte, garlic oil, chestnut, portobello, and wild mushrooms roasted in garlic and thyme.",
+          "priceText": "£16.50 (London: £17.50)",
+          "priceMin": 16.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Garlic Bread with Mozzarella",
+          "description": "Extra-thin pizza base topped with garlic butter, fior di latte mozzarella, oregano, sea salt, and extra virgin olive oil.",
+          "priceText": "£7.90 (London: £8.70–£9.70)",
+          "priceMin": 7.9,
+          "priceMax": 9.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Caprese Piccola",
+          "description": "Beef vine tomatoes, plum vine tomatoes, cherry tomatoes, bufala mozzarella, fresh basil, and extra virgin olive oil.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Caprese Famiglia (Two to share)",
+          "description": "Sharing platter of beef, plum, and cherry vine tomatoes with bufala mozzarella, extra virgin olive oil, and house-baked bread.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Burrata",
+          "description": "Whole burrata, vine tomatoes, wild rocket, and house-baked bread.",
+          "priceText": "£7.90",
+          "priceMin": 7.9,
+          "priceMax": 7.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Nocellara Olives",
+          "description": "Whole green Nocellara olives.",
+          "priceText": "£4.50 (London: £4.90)",
+          "priceMin": 4.5,
+          "priceMax": 4.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Rosemary + Sea Salt Fries",
+          "description": "Skin-on fries seasoned with rosemary and sea salt.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Garlic Aioli Dip / Chilli Honey Dip / Spicy Alla Vodka Dip",
+          "description": "Vegetarian crust dips including garlic aioli, sweet-spicy chilli honey, and spicy alla vodka sauce.",
+          "priceText": "£2.00 each",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "120–188 kcal",
+          "calories": 120,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tiramisu / Chocolate Brownie / Tiramisu Affogato",
+          "description": "Vegetarian desserts made fresh or served with vanilla gelato.",
+          "priceText": "£6.50–£7.90 (Affogato price unavailable)",
+          "priceMin": 6.5,
+          "priceMax": 7.9,
+          "caloriesText": "273–417 kcal",
+          "calories": 273,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola / Diet Coke / Coke Zero, San Pellegrino & Peroni",
+          "description": "Soft drinks and beers listed as vegetarian and vegan in the menu directory.",
+          "priceText": "£3.50–£5.60",
+          "priceMin": 3.5,
+          "priceMax": 5.6,
+          "caloriesText": "1–190 kcal",
+          "calories": 1,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Cheese Swap",
+          "description": "Available on select pizzas such as Margherita and ‘Nduja Ortolana upon request.",
+          "priceText": "",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How much do pizzas and meal deals cost at Rudy’s Pizza?",
+      "answer": "Regional pizzas typically cost between £9.90 and £16.50, while London sites usually range from £10.50 to £17.60. Combos include Rudy’s Lunch + Coke at £10.00, Pizza, Drink and Dessert at £20.00, Pizza for 2 at £39.00–£44.00, Pizza for 4 at £70.00, and Pizza for 6 at £105.00."
+    },
+    {
+      "question": "Does Rudy’s Pizza serve a dedicated breakfast menu?",
+      "answer": "No dedicated breakfast menu is listed in the dossier. Typical opening hours begin at 11:45 AM Monday through Sunday, covering lunch, afternoon, and evening service."
+    },
+    {
+      "question": "What vegetarian and vegan options are available?",
+      "answer": "Vegetarian choices include the Margherita, Marinara, Portobello, Portobello – White, Doppia Mozzarella, Triple Cep, ‘Nduja Ortolana, Caprese starters, Burrata, cheesy garlic bread, fries, select dips, and desserts. Vegan options include the Marinara, Nocellara Olives, Rosemary + Sea Salt Fries, drinks, and vegan cheese swaps on select pizzas like Margherita and ‘Nduja Ortolana."
+    },
+    {
+      "question": "Does Rudy’s offer gluten-free pizza bases or coeliac-safe options?",
+      "answer": "Rudy’s does not offer gluten-free pizza bases because all dough is made fresh in-house using wheat flour. Guests with gluten sensitivities or coeliac disease should check directly with restaurant staff regarding ingredients and cross-contact risks."
+    },
+    {
+      "question": "Are there student, NHS/Blue Light, or seasonal promotional discounts?",
+      "answer": "There is no permanent UNiDAYS or Student Beans discount, though students may find seasonal newsletter codes or local dine-in postcard drops. Blue Light Card members may see periodic voucher codes (up to 15% off select orders) rather than a guaranteed permanent walk-in discount at all locations, and seasonal campaigns like the annual November/December Toy Swap have offered a free pizza for a new, unopened toy worth £10 or more."
+    },
+    {
+      "question": "How many calories are in Rudy’s Pizza items?",
+      "answer": "Published calories vary widely by item: drinks range from 1–190 kcal (Coke range), crust dips from 120–404 kcal, desserts from 273–417 kcal, Caesar Salad is 360 kcal, and classic pizzas range from 748 kcal (Marinara) to 1,293 kcal (Romagnola). Calories are not published for several other dishes."
+    },
+    {
+      "question": "Why do prices vary between locations and delivery apps?",
+      "answer": "London pizzerias (such as Soho, Shoreditch, and Richmond) generally carry a £0.60–£1.10 premium on most pizzas and sides—and slightly wider variances on select items—compared with regional UK sites. Ordering via Deliveroo or Uber Eats also typically adds £1.00 to £1.50 per pizza (about 8%–12%) over dine-in or direct Click & Collect prices, before platform service and delivery fees."
+    },
+    {
+      "question": "How should guests with allergies or dietary restrictions order?",
+      "answer": "Because commercial kitchens handle wheat flour, dairy, cured meats, fish, and other allergens with shared preparation and cooking environments, cross-contamination is always possible. Always confirm current ingredient lists and allergen controls directly with the team before ordering."
+    }
+  ],
+  "locations": {
+    "summary": "Operated by Mission Mars across roughly 35–40 UK pizzerias; typical hours are 11:45 AM – 9:30 PM or 10:00 PM Monday to Saturday and 11:45 AM – 9:00 PM Sunday (subject to venue variation). Original flagship pizzeria in Ancoats; walk-ins welcome alongside online bookings, Click & Collect, and delivery. Central Manchester location alongside other city and Greater Manchester sites (Portland Street, Didsbury, Chorlton, Sale). Liverpool pizzerias on Castle Street and Bold Street, plus Albert Dock. One of around eight London sites (including Shoreditch, Tottenham Court Road, Richmond, Queensway, and Spitalfields). Additional UK locations include Birmingham, Leeds, Sheffield, York, Chester, Durham, Cambridge, Brighton, Harrogate, Wilmslow, Stockton Heath, and Shrewsbury.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "pizza-pilgrims",
+    "franco-manca",
+    "pizza-express"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/rudys-pizza/"
+  ]
+}

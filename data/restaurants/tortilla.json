@@ -1,0 +1,823 @@
+{
+  "slug": "tortilla",
+  "legacySlug": null,
+  "name": "Tortilla",
+  "cuisine": "Mexican",
+  "cuisineSlug": "mexican",
+  "subCuisines": [
+    "Californian Mexican",
+    "Burritos & Bowls"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£8–£17",
+  "lastVerified": "2026-09-28",
+  "metaTitle": "Tortilla Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Tortilla UK menu with 50 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Tortilla is one of the UK’s leading fast-casual Mexican restaurant chains, renowned for serving customizable California-style burritos, naked burrito bowls, fresh tacos, and salads. Built on speed, freshness, and high-quality ingredients, Tortilla allows guests to build their meals step-by-step with authentic toppings including hand-smashed Hass avocado guacamole, slow-cooked meats, organic plant proteins, and house-made salsas.",
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 5,
+    "minPrice": 1.4,
+    "maxPrice": 18,
+    "avgMainPrice": 10.34,
+    "avgCalories": 301,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 35,
+    "veganCount": 27,
+    "gfCount": 36
+  },
+  "sections": [
+    {
+      "id": "custom-mains-bowls-and-signature-specials",
+      "title": "Custom Mains, Bowls & Signature Specials",
+      "description": "Build your main dish with a choice of flour tortilla wrap, naked bowl base, or salad greens. Customize with rice, beans, fresh salsas, and toppings.",
+      "items": [
+        {
+          "name": "Chicken Asado Burrito",
+          "description": "Soft warm flour tortilla wrap filled with citrus-marinated chicken, rice, beans, salsa, and toppings.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Barbacoa (Beef) Burrito",
+          "description": "Warm tortilla wrap filled with slow-cooked shredded barbacoa beef, rice, beans, salsa, and toppings. Gluten-free when ordered as a bowl or salad.",
+          "priceText": "£11.80",
+          "priceMin": 11.8,
+          "priceMax": 11.8,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carnitas (Pork) Burrito",
+          "description": "Flour tortilla wrap filled with tender pulled pork, rice, beans, salsa, and toppings. Gluten-free when ordered as a bowl or salad.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Chilli No Carne Burrito",
+          "description": "Tortilla wrap loaded with organic soy protein chilli, rice, beans, fresh salsa, and vegan toppings.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "638 kcal",
+          "calories": 638,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Veg Burrito",
+          "description": "Soft flour tortilla packed with grilled sweet peppers and onions, beans, rice, salsa, and hand-smashed guac.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Asado Bowl",
+          "description": "Served in a bowl without the flour tortilla wrap; includes chicken, rice, beans, salsa, and toppings.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Barbacoa (Beef) Bowl",
+          "description": "Bowl served with slow-cooked beef, rice, beans, choice of salsa, and fresh toppings.",
+          "priceText": "£11.80",
+          "priceMin": 11.8,
+          "priceMax": 11.8,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carnitas (Pork) Bowl",
+          "description": "Bowl loaded with pork carnitas, choice of rice, beans, and fresh toppings.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Veg Bowl",
+          "description": "Naked bowl served with sauteed peppers and onions, rice, beans, guacamole, and salsa.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "400 kcal",
+          "calories": 400,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Asado Salad",
+          "description": "Fresh salad lettuce mix topped with chicken asado, choice of salsa, dressing, and toppings.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Barbacoa (Beef) Salad",
+          "description": "Salad lettuce mix topped with shredded beef, salsas, and custom toppings.",
+          "priceText": "£11.80",
+          "priceMin": 11.8,
+          "priceMax": 11.8,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carnitas (Pork) Salad",
+          "description": "Crisp salad base topped with slow-cooked carnitas pork and fresh toppings.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Holy Asado Bowl",
+          "description": "Large set signature bowl loaded with chicken asado, rice, beans, guacamole, and house salsa.",
+          "priceText": "£12.90",
+          "priceMin": 12.9,
+          "priceMax": 12.9,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Asado Super Salad",
+          "description": "Large signature salad packed with chicken asado, seasonal greens, pico de gallo, and light dressing.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Protein Pot",
+          "description": "High-protein pot featuring 2 scoops of chicken asado, sour cream, pickled onions, and a fresh lime wedge.",
+          "priceText": "£6.20",
+          "priceMin": 6.2,
+          "priceMax": 6.2,
+          "caloriesText": "332 kcal",
+          "calories": 332,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beef Protein Pot",
+          "description": "Protein pot packed with 2 scoops of slow-cooked beef barbacoa and selected toppings.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "tortilla-breakfast-menu",
+      "title": "Tortilla Breakfast Menu",
+      "description": "Offered exclusively at selected major transport hubs, railway station branches, and airport locations, Tortilla’s breakfast menu features fresh Mexican-inspired breakfast rolls served during early morning trading hours (typically until 11:00 AM).",
+      "items": [
+        {
+          "name": "Breakfast Roll",
+          "description": "Warm bread roll filled with smashed avocado, egg, bacon, and signature Tortilla ketchup.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "553 kcal",
+          "calories": 553,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veggie Breakfast Roll",
+          "description": "Warm bread roll with smashed avocado, egg, mushrooms, and Tortilla ketchup.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "404 kcal",
+          "calories": 404,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "tortilla-vegetarian-and-vegan-options",
+      "title": "Tortilla Vegetarian & Vegan Options",
+      "description": "Tortilla provides extensive choices for plant-based diners. Vegan items are prepared with dedicated utensils and soy/vegetable proteins, including organic soy Chilli No Carne and freshly grilled fajita veggies. Hand-smashed guacamole is included free of charge with all vegetarian and vegan main meals.",
+      "items": [
+        {
+          "name": "Vegan Chilli No Carne Burrito",
+          "description": "Tortilla wrap loaded with organic soy protein chilli, rice, beans, fresh salsa, and vegan toppings.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "638 kcal",
+          "calories": 638,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Veg Burrito",
+          "description": "Soft flour tortilla packed with grilled sweet peppers and onions, beans, rice, salsa, and hand-smashed guac.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Veg Bowl",
+          "description": "Naked bowl served with sauteed peppers and onions, rice, beans, guacamole, and salsa.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "400 kcal",
+          "calories": 400,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bag of Tortilla Chips & Guacamole",
+          "description": "Crunchy corn tortilla chips paired with hand-smashed Hass avocado guacamole.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "621 kcal",
+          "calories": 621,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-dips-and-desserts",
+      "title": "Sides, Dips & Desserts",
+      "description": "Complement your main dish with house-made tortilla chips, freshly made guacamole, dips, and desserts.",
+      "items": [
+        {
+          "name": "Bag of Tortilla Chips",
+          "description": "Freshly fried bag of seasoned corn tortilla chips.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bag of Tortilla Chips with Guacamole",
+          "description": "Crunchy tortilla chips paired with a medium portion of hand-smashed Hass avocado guacamole.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "621 kcal",
+          "calories": 621,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Large Guacamole",
+          "description": "Fresh hand-smashed Hass avocado with lime, onion, and fresh coriander.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Queso Fundido",
+          "description": "Warm Mexican melt of hot cheese and chorizo mix, served for dipping.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Big Dip Energy",
+          "description": "Tortilla chips served with a selection of 3 house fresh dips.",
+          "priceText": "£5.80",
+          "priceMin": 5.8,
+          "priceMax": 5.8,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soft Tortilla Wrap (Side)",
+          "description": "Extra soft and warm large flour tortilla wrap on the side.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "281 kcal",
+          "calories": 281,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dessert Quesadilla",
+          "description": "Toasted quesadilla filled with dulce de leche, cream cheese, and fresh sliced banana.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "283 kcal",
+          "calories": 283,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Doughlicious Salted Caramel Cookie",
+          "description": "Soft-baked gourmet cookie made with gluten-free British oats.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "220 kcal",
+          "calories": 220,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-drinks-soft-drinks-and-alcohol",
+      "title": "Hot Drinks, Soft Drinks & Alcohol",
+      "description": "A full selection of coffees, teas, soft drinks, organic waters, and Mexican beers.",
+      "items": [
+        {
+          "name": "Single Espresso",
+          "description": "Freshly brewed single espresso shot.",
+          "priceText": "£1.40",
+          "priceMin": 1.4,
+          "priceMax": 1.4,
+          "caloriesText": "16 kcal",
+          "calories": 16,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Double Espresso",
+          "description": "Double espresso shot.",
+          "priceText": "£1.70",
+          "priceMin": 1.7,
+          "priceMax": 1.7,
+          "caloriesText": "23 kcal",
+          "calories": 23,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Black Americano",
+          "description": "Classic black coffee.",
+          "priceText": "£1.70",
+          "priceMin": 1.7,
+          "priceMax": 1.7,
+          "caloriesText": "22 kcal",
+          "calories": 22,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "White Americano",
+          "description": "Hot espresso with added milk.",
+          "priceText": "£2.10",
+          "priceMin": 2.1,
+          "priceMax": 2.1,
+          "caloriesText": "62 kcal",
+          "calories": 62,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Frothy espresso with steamed milk.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "106 kcal",
+          "calories": 106,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth espresso with steamed milk.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "103 kcal",
+          "calories": 103,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha",
+          "description": "Espresso with chocolate and steamed milk.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "202 kcal",
+          "calories": 202,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "English Breakfast Tea",
+          "description": "Traditional hot black tea.",
+          "priceText": "£1.70",
+          "priceMin": 1.7,
+          "priceMax": 1.7,
+          "caloriesText": "15 kcal",
+          "calories": 15,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Peppermint Tea",
+          "description": "Refreshing herbal peppermint infusion.",
+          "priceText": "£1.70",
+          "priceMin": 1.7,
+          "priceMax": 1.7,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola (330ml Can)",
+          "description": "Classic Coca-Cola can.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diet Coke (330ml Can)",
+          "description": "Sugar-free soft drink.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sprite Zero (330ml Can)",
+          "description": "Zero sugar lemon-lime drink.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fanta Zero (330ml Can)",
+          "description": "Zero sugar orange soda.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "10 kcal",
+          "calories": 10,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Agua de Madre Lemon & Ginger (250ml Can)",
+          "description": "Lightly sparkling organic water kefir probiotic drink.",
+          "priceText": "£2.80",
+          "priceMin": 2.8,
+          "priceMax": 2.8,
+          "caloriesText": "45 kcal",
+          "calories": 45,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cano Sparkling Water (330ml Can)",
+          "description": "Pure sparkling water in an infinitely recyclable aluminum can.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cholula Hot Sauce Bottle (150ml)",
+          "description": "Retail takeaway bottle (Original, Chipotle, or Chili Garlic).",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Corona (330ml Bottle)",
+          "description": "Mexican lager.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "148 kcal",
+          "calories": 148,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pacifico (330ml Bottle)",
+          "description": "Crisp Mexican pilsner beer.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "145 kcal",
+          "calories": 145,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Corona Cero 0% (330ml Bottle)",
+          "description": "Non-alcoholic lager.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "56 kcal",
+          "calories": 56,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bucket of Pacifico (5 Bottles)",
+          "description": "Sharing bundle of 5 ice-cold Pacifico bottles.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "student-discounts-and-promotional-deals",
+      "title": "Student Discounts & Promotional Deals",
+      "paragraphs": [
+        "Tortilla offers daily savings and combo options for students and loyalty app members:"
+      ],
+      "bullets": [
+        "Student Beans Discount: 10% off total food orders in-store upon presenting a valid Student Beans ID or university student card (excludes alcohol).",
+        "NHS & Blue Light Card: Special promotional offers accessible periodically via the Blue Light Card app.",
+        "Burrito / Bowl Meal Deal for 1: £16.90 for a custom main, soft drink, plus Tortilla Chips & Salsa or Dessert Quesadilla.",
+        "Burrito / Bowl Meal Deal for 2: £33.80 including 2 main burritos/bowls, 2 sides or desserts, and 2 soft drinks.",
+        "Club Tortilla Loyalty App: Digital stamp collection program earning points toward free burritos and birthday rewards."
+      ]
+    },
+    {
+      "id": "delivery-and-ordering-information",
+      "title": "Delivery & Ordering Information",
+      "paragraphs": [
+        "Orders can be placed for dine-in, takeaway, or direct delivery via official delivery partners including Deliveroo, Uber Eats, and Just Eat. Note that delivery pricing incurs a standard markup of 12% to 20% compared to in-store price tags (e.g., £10.30 in-store vs. ~£11.70 on Uber Eats)."
+      ],
+      "bullets": []
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Tortilla have a breakfast menu?",
+      "answer": "Yes, Tortilla offers a breakfast menu at select railway stations, travel hubs, and airport locations. Breakfast is served during early morning opening hours, typically until 11:00 AM, featuring warm Mexican breakfast rolls packed with smashed avocado, eggs, bacon or mushrooms, and signature sauce."
+    },
+    {
+      "question": "What vegetarian and vegan options are available at Tortilla?",
+      "answer": "Tortilla features 100% plant-based main options including the Vegan Chilli No Carne (organic soy protein chilli) and Grilled Veg (sautéed peppers and onions). Hand-smashed Hass avocado guacamole is offered free with vegetarian mains. All salsa options, corn tortilla chips, and black beans are certified vegan."
+    },
+    {
+      "question": "Are Tortilla burritos gluten-free?",
+      "answer": "Flour tortilla wraps contain gluten. However, any custom meal can be converted into a gluten-free option by selecting a Naked Burrito Bowl or Salad base, paired with chicken, carnitas, barbacoa beef, or grilled veggies and corn tortilla chips."
+    },
+    {
+      "question": "Does Tortilla offer student discounts in the UK?",
+      "answer": "Yes, students receive 10% off their food order in-store by presenting a valid Student Beans account or student ID card at the counter."
+    }
+  ],
+  "locations": {
+    "summary": "Tortilla operates more than 62+ active locations across major UK city centers, shopping centers, and transport hubs including London, Manchester, Birmingham, Leeds, Glasgow, Liverpool, Edinburgh, Bristol, Cardiff, Oxford, Nottingham, and Brighton.",
+    "branches": [
+      "London Islington (Original Flagship): 13 Islington High St, London N1 9LQ",
+      "London Soho: 84 Wardour Street, London W1F 0TQ",
+      "Manchester Piccadilly: Manchester Piccadilly Railway Station, Concourse Unit 10, Manchester M1 2BN",
+      "Birmingham Grand Central: Unit MK10, Grand Central Shopping Centre, Birmingham B2 4XJ"
+    ]
+  },
+  "relatedSlugs": [
+    "barburrito",
+    "benitos",
+    "wahaca"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/tortilla/"
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "slug": "benitos",
+  "legacySlug": "benitos-menu-with-prices",
+  "name": "Benito's",
+  "cuisine": "Mexican",
+  "cuisineSlug": "mexican",
+  "subCuisines": [
+    "Burritos & Tacos",
+    "Fast-Casual"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£9–£18",
+  "lastVerified": "2026-09-28",
+  "metaTitle": "Benito's Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Benito's UK menu with 36 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Welcome to the ultimate Benito’s (formerly Benito’s Hat) menu guide for 2026. Famous for its authentic Mexican street food, customisable burritos, power bowls, and frozen margaritas, Benito’s serves up fresh, vibrant flavors across fast-casual venues in the UK. Explore full prices, dietary tags, calorie details, and location guides below.",
+  "stats": {
+    "totalItems": 36,
+    "totalSections": 4,
+    "minPrice": 0.5,
+    "maxPrice": 13.8,
+    "avgMainPrice": 11.17,
+    "avgCalories": 557,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 19,
+    "veganCount": 9,
+    "gfCount": 17
+  },
+  "sections": [
+    {
+      "id": "benito-s-main-menu",
+      "title": "Benito’s Main Menu",
+      "description": "",
+      "items": [
+        {
+          "name": "El Presidente",
+          "description": "Slow-cooked pork, chicken, and beef combined in a ½ kilo burrito with guacamole, black beans, pico de gallo, cheese, and all the trimmings.",
+          "priceText": "£13.80",
+          "priceMin": 13.8,
+          "priceMax": 13.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Juan",
+          "description": "Grilled chipotle chicken breast, cilantro rice, refried beans, pico de gallo, cheese, lettuce, sour cream, and salsa verde.",
+          "priceText": "£11.55",
+          "priceMin": 11.55,
+          "priceMax": 11.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cha Cha Chia",
+          "description": "Black beans, rice, half prime beef brisket, half sauteed veggies, sour cream, salsa brava, cheese, pico de gallo, spiced pumpkin, chia seeds, and guacamole.",
+          "priceText": "£12.15",
+          "priceMin": 12.15,
+          "priceMax": 12.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pachamama",
+          "description": "Cauliflower al pastor, sauteed vegetables, refried beans, rice, lettuce, pico de gallo, lime red onions, pumpkin and chia seeds, and guacamole.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5-A-Day",
+          "description": "Pan-fried chayote, bell peppers & courgette, cilantro rice, refried beans, pico de gallo, lettuce, guacamole, salsa verde, and lime red onions.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Chicken Burrito",
+          "description": "Flour tortilla stuffed with grilled chicken, rice, beans, customized with salads and salsas.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Slow Cooked Chicken Burrito",
+          "description": "Flour tortilla filled with slow-cooked shredded chicken, rice, beans, customized to order.",
+          "priceText": "£11.35",
+          "priceMin": 11.35,
+          "priceMax": 11.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Braised Pork Burrito",
+          "description": "Flour tortilla filled with Mexican carnitas-style braised pork, rice, beans, and custom toppings.",
+          "priceText": "£11.65",
+          "priceMin": 11.65,
+          "priceMax": 11.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Beef Barbacoa Burrito",
+          "description": "Flour tortilla filled with slow-cooked beef barbacoa, rice, beans, and custom toppings.",
+          "priceText": "£11.75",
+          "priceMin": 11.75,
+          "priceMax": 11.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cauliflower Al Pastor Burrito",
+          "description": "Flour tortilla with roasted spiced cauliflower, rice, beans, and fresh salsas.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sauteed Veg Burrito",
+          "description": "Flour tortilla with pan-fried seasonal vegetables, rice, beans, and toppings.",
+          "priceText": "£10.25",
+          "priceMin": 10.25,
+          "priceMax": 10.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pollo Power Bowl",
+          "description": "Braised chicken, sauteed vegetables, black beans, lettuce, pico de gallo, guacamole, and salsa verde.",
+          "priceText": "£12.35",
+          "priceMin": 12.35,
+          "priceMax": 12.35,
+          "caloriesText": "435 kcal",
+          "calories": 435,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Proteina Grande Bowl",
+          "description": "Braised chicken and pork, rice, lettuce, pico de gallo, cheese, guacamole, sour cream, and salsa verde.",
+          "priceText": "£12.85",
+          "priceMin": 12.85,
+          "priceMax": 12.85,
+          "caloriesText": "656 kcal",
+          "calories": 656,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vida Verde Bowl",
+          "description": "Sauteed vegetables, feta, rice, lettuce, pico de gallo, guacamole, sour cream, and salsa verde.",
+          "priceText": "£11.35",
+          "priceMin": 11.35,
+          "priceMax": 11.35,
+          "caloriesText": "569 kcal",
+          "calories": 569,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Barbacoa Taco (2 Tacos)",
+          "description": "Two corn tacos with slow-cooked beef, lettuce, pico de gallo, cheese, and lime red onions.",
+          "priceText": "£11.55",
+          "priceMin": 11.55,
+          "priceMax": 11.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pollo Taco (2 Tacos)",
+          "description": "Two corn tacos with grilled chicken, lettuce, pico de gallo, cheese, and lime red onions.",
+          "priceText": "£11.55",
+          "priceMin": 11.55,
+          "priceMax": 11.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carnitas Taco (2 Tacos)",
+          "description": "Two corn tacos with slow-cooked pork, lettuce, pico de gallo, cheese, and lime red onions.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5-A-Day Taco (2 Tacos)",
+          "description": "Two corn tacos with sauteed vegetables, lettuce, pico de gallo, guacamole, and lime red onions.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Quesadilla",
+          "description": "Toasted flour tortilla filled with melted cheese and choice of beans, beef, chicken, or pork.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Nacho Grande",
+          "description": "Corn tortilla chips topped with cheese, guacamole, pico de gallo, sour cream, and jalapeño peppers.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Super Chicken Nacho Grande",
+          "description": "House loaded corn tortilla chips topped with slow-cooked chicken, cheese, guacamole, pico, and sour cream.",
+          "priceText": "£11.45",
+          "priceMin": 11.45,
+          "priceMax": 11.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "benito-s-breakfast-menu",
+      "title": "Benito’s Breakfast Menu",
+      "description": "Offered exclusively at select transit hubs and flagship stores, Benito’s breakfast menu brings a Mexican spin to morning staples alongside classic breakfast baps, serving until around 11:00 AM.",
+      "items": [
+        {
+          "name": "Bacon Bap",
+          "description": "Grilled back bacon in a soft breakfast bap.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sausage Bap",
+          "description": "Cumberland pork sausage in a soft breakfast bap.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Full English Breakfast Bowl",
+          "description": "Pork sausage, back bacon, hash brown, scrambled eggs, and beans in a convenient bowl.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "benito-s-vegetarian-and-vegan-options",
+      "title": "Benito’s Vegetarian & Vegan Options",
+      "description": "Benito’s provides extensive choices for plant-based diners. Vegan items feature roasted cauliflower al pastor, black beans, cilantro rice, and freshly smashed guacamole, while vegetarian options include pan-fried chayote, courgettes, peppers, and feta cheese.",
+      "items": [
+        {
+          "name": "Pachamama Burrito",
+          "description": "Cauliflower al pastor, sauteed vegetables, refried beans, rice, lettuce, pico de gallo, lime red onions, pumpkin and chia seeds, and guacamole.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cauliflower Al Pastor Burrito",
+          "description": "Flour tortilla with roasted spiced cauliflower, rice, beans, and fresh salsas.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5-A-Day Burrito",
+          "description": "Pan-fried chayote, bell peppers & courgette, cilantro rice, refried beans, pico de gallo, lettuce, guacamole, salsa verde, and lime red onions.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sauteed Veg Burrito",
+          "description": "Flour tortilla with pan-fried seasonal vegetables, rice, beans, and toppings.",
+          "priceText": "£10.25",
+          "priceMin": 10.25,
+          "priceMax": 10.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vida Verde Bowl",
+          "description": "Sauteed vegetables, feta, rice, lettuce, pico de gallo, guacamole, sour cream, and salsa verde.",
+          "priceText": "£11.35",
+          "priceMin": 11.35,
+          "priceMax": 11.35,
+          "caloriesText": "569 kcal",
+          "calories": 569,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5-A-Day Taco (2 Tacos)",
+          "description": "Two corn tacos with sauteed vegetables, lettuce, pico de gallo, guacamole, and lime red onions.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-extras",
+      "title": "Sides & Extras",
+      "description": "",
+      "items": [
+        {
+          "name": "Corn Chips",
+          "description": "Crunchy fried corn tortilla chips.",
+          "priceText": "£1.75",
+          "priceMin": 1.75,
+          "priceMax": 1.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Guacamole Dip",
+          "description": "Fresh hand-smashed avocado guacamole.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salsa Verde Dip",
+          "description": "Tangy green tomatillo dip.",
+          "priceText": "£1.25",
+          "priceMin": 1.25,
+          "priceMax": 1.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salsa Brava Dip",
+          "description": "Mild spicy red salsa.",
+          "priceText": "£1.25",
+          "priceMin": 1.25,
+          "priceMax": 1.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salsa Diabla Dip",
+          "description": "Extra hot chili salsa.",
+          "priceText": "£1.25",
+          "priceMin": 1.25,
+          "priceMax": 1.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sour Cream",
+          "description": "Cool sour cream.",
+          "priceText": "£0.50",
+          "priceMin": 0.5,
+          "priceMax": 0.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Does Benito’s have a breakfast menu?",
+      "answer": "Yes, selected Benito’s locations (particularly transport hubs and major city centers) offer a dedicated breakfast menu serving items like Bacon Baps, Sausage Baps, and Full English Breakfast Bowls typically until 11:00 AM."
+    },
+    {
+      "question": "What vegetarian and vegan options are available at Benito’s?",
+      "answer": "Benito’s features dedicated plant-based items including the Pachamama Burrito, Cauliflower Al Pastor Burrito, 5-A-Day Burrito & Tacos, and the Vida Verde Power Bowl. Plant-based proteins include spiced cauliflower and sautéed seasonal vegetables, accompanied by vegan-certified black beans, cilantro rice, and freshly smashed guacamole."
+    },
+    {
+      "question": "Does Benito’s offer student or NHS discounts?",
+      "answer": "Yes, Benito’s offers a 10% discount for NHS staff and Blue Light cardholders on food and non-alcoholic drinks in-store. While there is no site-wide UNiDAYS code, individual sites such as London Goodge Street and Oxford run 10–15% student discounts upon showing valid student ID at the register."
+    },
+    {
+      "question": "Are Benito’s dishes gluten-free?",
+      "answer": "Benito’s offers naturally gluten-free options including Power Bowls (Naked Burritos), corn tacos, and loaded corn nachos. However, because flour tortillas are handled in the same kitchen area, cross-contamination is possible."
+    }
+  ],
+  "locations": {
+    "summary": "Benito’s operates fast-casual restaurants across primary UK locations and transport hubs. Typical opening hours are Monday to Saturday from 11:00 AM to 9:30 PM, and Sunday from 11:30 AM to 8:00 PM.",
+    "branches": [
+      "London (Goodge Street): 56 Goodge Street, Fitzrovia, London, W1T 4NB",
+      "Oxford Central: Westgate Shopping Centre / St Ebbes, Oxford, OX1 1TR"
+    ]
+  },
+  "relatedSlugs": [
+    "tortilla",
+    "barburrito",
+    "wahaca"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/benitos-menu-with-prices/"
+  ]
+}

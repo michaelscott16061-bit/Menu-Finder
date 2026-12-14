@@ -1,0 +1,758 @@
+{
+  "slug": "pizza-express",
+  "legacySlug": null,
+  "name": "PizzaExpress",
+  "cuisine": "Pizza",
+  "cuisineSlug": "pizza",
+  "subCuisines": [
+    "Romana Pizza",
+    "Italian"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£20",
+  "lastVerified": "2026-11-02",
+  "metaTitle": "PizzaExpress Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest PizzaExpress UK menu with 52 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Welcome to the complete PizzaExpress UK menu guide. PizzaExpress is one of the UK’s leading fast-casual Italian dining chains, famous for it’s handcrafted Romana and Classic pizzas, iconic Dough Balls, lower-calorie Leggera choices, and extensive vegan and gluten-free ranges. Below you will find the full current menu with prices, calorie counts, dietary tags, current promotional offers, delivery details, and restaurant directory.",
+  "stats": {
+    "totalItems": 52,
+    "totalSections": 5,
+    "minPrice": 5.45,
+    "maxPrice": 19.8,
+    "avgMainPrice": 13.63,
+    "avgCalories": 612,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 32,
+    "veganCount": 6,
+    "gfCount": 4
+  },
+  "sections": [
+    {
+      "id": "pizzaexpress-breakfast-menu",
+      "title": "PizzaExpress Breakfast Menu",
+      "description": "While PizzaExpress is traditionally a lunch and dinner destination, select hub locations—including major airport venues (such as London Gatwick) and key railway hub pizzerias—offer specialized morning service. Breakfast hours typically run from opening until 11:00 AM, featuring breakfast pizzettas, baked egg skillets, and warm bakery items alongside fresh Italian coffee.",
+      "items": [
+        {
+          "name": "Breakfast Pizzetta",
+          "description": "Mini baked dough base topped with passata, mozzarella, free-range egg, and fresh spinach.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pancetta & Egg Roll",
+          "description": "Warm Italian dough roll filled with crispy pancetta bacon and a fried free-range egg.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "460 kcal",
+          "calories": 460,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Italian Bakery Basket",
+          "description": "Selection of warm mini croissants, pain au chocolat, and baked dough sticks served with butter and jam.",
+          "priceText": "£5.45",
+          "priceMin": 5.45,
+          "priceMax": 5.45,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pizzaexpress-vegetarian-and-vegan-options",
+      "title": "PizzaExpress Vegetarian & Vegan Options",
+      "description": "PizzaExpress provides an extensive selection of plant-based pizzas, starters, and pasta dishes. The chain features a dedicated vegan mozzarella alternative (made from coconut oil) that melts smoothly over signatures like the Vegan Margherita and Vegan Giardiniera. Plant-based proteins, vegan garlic butter, and lower-calorie vegan Buddha bowls are available across all UK locations, with strict separation controls to limit cross-contamination.",
+      "items": [
+        {
+          "name": "Vegan Dough Balls ‘PizzaExpress’",
+          "description": "Freshly baked dough balls served with house vegan garlic spread.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Margherita",
+          "description": "100% Italian tomato passata and vegan mozzarella alternative on a Classic base.",
+          "priceText": "£15.15",
+          "priceMin": 15.15,
+          "priceMax": 15.15,
+          "caloriesText": "612 kcal",
+          "calories": 612,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Giardiniera",
+          "description": "Artichokes, mushrooms, red onions, black olives, vegan mozzarella alternative, and garlic oil.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "716 kcal",
+          "calories": 716,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Peperonata",
+          "description": "Penne pasta with roasted sweet peppers, tomato passata, garlic, and vegan cheese alternative.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Buddha Bowl",
+          "description": "Roasted beetroot, mixed grains, baby tomatoes, spinach, rocket, creamy hummus, and toasted seeds.",
+          "priceText": "£17.45",
+          "priceMin": 17.45,
+          "priceMax": 17.45,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "starters-and-sides",
+      "title": "Starters & Sides",
+      "description": "From iconic garlic butter Dough Balls to sharing platters and fresh salads, PizzaExpress offers a wide variety of starters and side dishes.",
+      "items": [
+        {
+          "name": "Dough Balls ‘PizzaExpress’",
+          "description": "Iconic freshly baked dough balls served with garlic butter.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dynamite Dough Balls",
+          "description": "Dough balls tossed in Calabrian chilli sauce, drizzled with hot honey, served with ranch dip.",
+          "priceText": "£8.45",
+          "priceMin": 8.45,
+          "priceMax": 8.45,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Loaded Pesto Dough Balls",
+          "description": "Dough balls tossed in basil pesto, served with tomato dip and Gran Milano cheese.",
+          "priceText": "£8.45",
+          "priceMin": 8.45,
+          "priceMax": 8.45,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Honey Dough Balls",
+          "description": "Dough balls tossed in chilli & basil sauce, drizzled with hot honey.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "440 kcal",
+          "calories": 440,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dough Balls Doppio",
+          "description": "Double portion served with garlic butter, pesto, and smoky tomato harissa.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "850 kcal",
+          "calories": 850,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dough Balls Al Forno",
+          "description": "Oven-baked dough balls topped with mozzarella, Cheddar, and Gran Milano cheese.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caviar Dough Balls (Seasonal Exclusive)",
+          "description": "Dough balls served with a dollop of premium caviar cream sauce at select locations.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Garlic Bread with Mozzarella",
+          "description": "Baked dough topped with garlic butter and melted mozzarella.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bruschetta Originale ‘PizzaExpress’",
+          "description": "Baked dough with garlic butter, fresh tomatoes, red onion, and basil pesto.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mozzarella Sticks",
+          "description": "Golden breaded mozzarella sticks served with tomato dip and hot honey.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Firecracker Chicken Wings",
+          "description": "Wings coated in sweet & spicy Heinz Firecracker sauce with red chilli and ranch.",
+          "priceText": "£9.25",
+          "priceMin": 9.25,
+          "priceMax": 9.25,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Meatballs Al Forno",
+          "description": "Pork & beef meatballs baked in tomato and garlic sauce, finished with cheese and dough sticks.",
+          "priceText": "£9.45",
+          "priceMin": 9.45,
+          "priceMax": 9.45,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Caprese Salad",
+          "description": "Mozzarella, vine tomatoes, basil, and balsamic drizzle.",
+          "priceText": "£8.65",
+          "priceMin": 8.65,
+          "priceMax": 8.65,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Bites",
+          "description": "Crispy-coated halloumi served with Italian tomato dip.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mixed Salad",
+          "description": "Baby spinach, rocket, seasonal tomatoes, and cucumber with house dressing.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "main-courses-pizzas-leggera-pasta-and-salads",
+      "title": "Main Courses: Pizzas, Leggera, Pasta & Salads",
+      "description": "PizzaExpress is renowned for its Classic (traditional thick-crust) and Romana (bigger, thinner, crispier) bases, alongside low-calorie Leggera pizzas (under 600 kcal with a salad center) and comforting al forno pasta dishes.",
+      "items": [
+        {
+          "name": "Margherita",
+          "description": "100% Italian tomato passata, mozzarella, and fresh basil.",
+          "priceText": "£13.95 (Classic) / £15.95 (Romana)",
+          "priceMin": 13.95,
+          "priceMax": 15.95,
+          "caloriesText": "711 kcal",
+          "calories": 711,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "American",
+          "description": "Pepperoni, mozzarella, and tomato passata.",
+          "priceText": "£16.45 (Classic) / £18.45 (Romana)",
+          "priceMin": 16.45,
+          "priceMax": 18.45,
+          "caloriesText": "849 kcal",
+          "calories": 849,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "American Hot",
+          "description": "Pepperoni, mozzarella, tomato, and choice of hot green peppers or jalapeños.",
+          "priceText": "£17.80 (Classic) / £18.75 (Romana)",
+          "priceMin": 17.8,
+          "priceMax": 18.75,
+          "caloriesText": "932 kcal",
+          "calories": 932,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Padana",
+          "description": "Goat’s cheese, caramelised onions, spinach, mozzarella, and tomato.",
+          "priceText": "£17.25 (Classic) / £18.95 (Romana)",
+          "priceMin": 17.25,
+          "priceMax": 18.95,
+          "caloriesText": "840 kcal",
+          "calories": 840,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fiorentina",
+          "description": "Free-range egg, spinach, mozzarella, tomato, Gran Milano cheese, and black olives.",
+          "priceText": "£16.95 (Classic) / £17.45 (Romana)",
+          "priceMin": 16.95,
+          "priceMax": 17.45,
+          "caloriesText": "859 kcal",
+          "calories": 859,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pollo ad Astra",
+          "description": "Cajun spiced chicken, sweet red peppers, red onions, mozzarella, and garlic oil.",
+          "priceText": "£17.50 (Classic) / £18.45 (Romana)",
+          "priceMin": 17.5,
+          "priceMax": 18.45,
+          "caloriesText": "877 kcal",
+          "calories": 877,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sloppy Giuseppe",
+          "description": "Spicy beef, green peppers, red onion, mozzarella, and tomato.",
+          "priceText": "£17.75 (Classic) / £18.75 (Romana)",
+          "priceMin": 17.75,
+          "priceMax": 18.75,
+          "caloriesText": "818 kcal",
+          "calories": 818,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "La Reine",
+          "description": "Prosciutto cotto ham, olives, mushrooms, mozzarella, and tomato.",
+          "priceText": "£17.45 (Classic) / £18.45 (Romana)",
+          "priceMin": 17.45,
+          "priceMax": 18.45,
+          "caloriesText": "751 kcal",
+          "calories": 751,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Calabrian Feast",
+          "description": "‘Nduja sausage, Calabrese sausage, pepperoni, pancetta, mozzarella, and hot honey.",
+          "priceText": "£19.80 (Classic) / £20.45 (Romana)",
+          "priceMin": 19.8,
+          "priceMax": 20.45,
+          "caloriesText": "1259 kcal",
+          "calories": 1259,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "BBQ Burnt Ends",
+          "description": "Slow-cooked beef brisket, chipotle BBQ sauce, mozzarella, and red onions.",
+          "priceText": "£18.95 (Romana)",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "1009 kcal",
+          "calories": 1009,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Romana Moroccan Chicken",
+          "description": "Moroccan chicken, apricot chutney, peppers, red onion, mozzarella, and mint.",
+          "priceText": "£18.95 (Romana)",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "890 kcal",
+          "calories": 890,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Christmas Crackler (Seasonal)",
+          "description": "Pulled pork, apple sauce, mozzarella, parsley, and crispy pork crackling.",
+          "priceText": "£18.95 (Romana)",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "980 kcal",
+          "calories": 980,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Festive Five Cheese (Seasonal)",
+          "description": "Mozzarella, Gorgonzola, Cheddar, Ricotta, and Gran Milano cheese with pesto.",
+          "priceText": "£18.45 (Romana)",
+          "priceMin": 18.45,
+          "priceMax": 18.45,
+          "caloriesText": "1020 kcal",
+          "calories": 1020,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Leggera Margherita",
+          "description": "Tomato passata, light mozzarella, fresh tomatoes, and basil with a centre salad.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "472 kcal",
+          "calories": 472,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Leggera Pollo ad Astra",
+          "description": "Cajun chicken, light mozzarella, red peppers, garlic oil, red onions, and central salad.",
+          "priceText": "£17.45",
+          "priceMin": 17.45,
+          "priceMax": 17.45,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Leggera Padana",
+          "description": "Goat’s cheese, caramelised onion, spinach, tomato, garlic oil, and fresh dressed salad center.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "545 kcal",
+          "calories": 545,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Leggera American Hot",
+          "description": "Pepperoni, light mozzarella, tomato, hot green peppers, and dressed center salad.",
+          "priceText": "£17.75",
+          "priceMin": 17.75,
+          "priceMax": 17.75,
+          "caloriesText": "563 kcal",
+          "calories": 563,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Lasagna Classica",
+          "description": "Layered pasta with rich beef ragù, béchamel, mozzarella, and Gran Milano cheese.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pollo Pesto",
+          "description": "Chicken, mushrooms, red onions, mozzarella, béchamel, and basil pesto.",
+          "priceText": "£18.45",
+          "priceMin": 18.45,
+          "priceMax": 18.45,
+          "caloriesText": "740 kcal",
+          "calories": 740,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cannelloni",
+          "description": "Spinach and ricotta-filled pasta tubes baked in passata and béchamel sauce.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mushroom & Truffle Pappardelle",
+          "description": "Pappardelle ribbons tossed with creamy mushroom sauce and truffle oil.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "650 kcal",
+          "calories": 650,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grand Chicken Caesar",
+          "description": "Chicken, anchovies, Cos lettuce, croutons, egg, Gran Milano, and Caesar dressing.",
+          "priceText": "£17.75",
+          "priceMin": 17.75,
+          "priceMax": 17.75,
+          "caloriesText": "620 kcal",
+          "calories": 620,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Niçoise Salad",
+          "description": "Tuna, free-range egg, green beans, black olives, capers, mixed leaves, and house dressing.",
+          "priceText": "£17.75",
+          "priceMin": 17.75,
+          "priceMax": 17.75,
+          "caloriesText": "580 kcal",
+          "calories": 580,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Goat’s Cheese & Beetroot Buddha Bowl",
+          "description": "Roasted beetroot, grains, baby tomatoes, spinach, houmous, and goat’s cheese.",
+          "priceText": "£17.75",
+          "priceMin": 17.75,
+          "priceMax": 17.75,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "",
+      "items": [
+        {
+          "name": "Loaded Snowball Dough Balls (Seasonal)",
+          "description": "Warm dough balls dusted with cinnamon and icing sugar, topped with white chocolate.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cracking Christmas Brownie (Seasonal)",
+          "description": "Warm Belgian chocolate brownie topped with vanilla gelato and a hard chocolate shell.",
+          "priceText": "£9.25",
+          "priceMin": 9.25,
+          "priceMax": 9.25,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Honeycomb & Caramel Cream Slice",
+          "description": "Honeycomb mousse on a crunchy biscuit base drizzled with salted caramel.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Double Chocolate Brownie",
+          "description": "Warm gluten-free chocolate brownie served with vanilla gelato.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lemon & Raspberry Cheesecake",
+          "description": "Creamy cheesecake with a biscuit base topped with raspberry coulis.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "discounts-loyalty-and-delivery-information",
+      "title": "Discounts, Loyalty & Delivery Information",
+      "paragraphs": [
+        "PizzaExpress operates nationwide delivery through Deliveroo, Uber Eats, Just Eat, and direct web collection. Delivery menu pricing incorporates an approximate 15% to 22% markup over dine-in menu rates (e.g., a Classic Margherita is £13.95 in restaurant versus ~£16.00 on third-party apps)."
+      ],
+      "bullets": [
+        "Student Offer: 25% to 30% off total food bill Sunday through Thursday when dining in, verified via UNiDAYS or Student Beans QR codes.",
+        "NHS / Blue Light Card: 20% off total food bill Sunday through Thursday (excluding Fridays, Bank Holidays, and key promotional dates) via valid Blue Light Card QR code.",
+        "£10 Power Lunch: Select classic pizzetta or pasta plus a side salad, available Monday to Friday during lunch hours.",
+        "Favourites Bundle for 2 (Takeaway/Delivery): £33.95 (Includes 1 Starter/Dough Balls, 2 Classic Pizzas, and 2 Soft Drinks).",
+        "PizzaExpress Club App: Loyalty scheme with Bronze, Silver, and Gold tiers offering free Dough Balls upon sign-up, free birthday treats, and ongoing monthly rewards."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does PizzaExpress have a breakfast menu?",
+      "answer": "Yes, select PizzaExpress locations (notably at airport hubs like London Gatwick and major railway hubs) serve a dedicated breakfast menu until 11:00 AM daily. Breakfast items include breakfast pizzettas, pancetta dough rolls, and pastry baskets."
+    },
+    {
+      "question": "What vegetarian and vegan options are available at PizzaExpress?",
+      "answer": "PizzaExpress provides extensive plant-based choices certified by the Vegan Society. Key dishes include Vegan Dough Balls, Vegan Margherita, Vegan Giardiniera, Vegan Peperonata pasta, and the Vegan Buddha Bowl, all made with vegan mozzarella alternative and plant-based spreads."
+    },
+    {
+      "question": "Does PizzaExpress offer gluten-free bases and pasta?",
+      "answer": "Yes, PizzaExpress offers Coeliac UK-accredited gluten-free Classic pizza bases across almost all pizza toppings, as well as gluten-free pasta (such as GF Fusilli Pollo Pesto) and gluten-free desserts like the Double Chocolate Brownie."
+    }
+  ],
+  "locations": {
+    "summary": "PizzaExpress operates approximately 344 active pizzerias across the UK. Major hubs include Greater London (90+ venues), Manchester, Birmingham, Leeds, Edinburgh, Glasgow, Bristol, Liverpool, Belfast, and Cardiff. PizzaExpress offers full table service, Click & Collect takeaway, and delivery dispatch. Standard opening hours across most UK pizzerias are:",
+    "branches": [
+      "Soho (Live Music Flagship): 10 Dean Street, Soho, London, W1D 3RW",
+      "King’s Road: 152-154 King’s Road, Chelsea, London, SW3 3NR",
+      "Manchester: Piccadilly Gardens, Parker Street, Manchester, M1 4AJ",
+      "Birmingham: Brindleyplace, Water’s Edge, Birmingham, B1 2HL",
+      "Sunday – Thursday: 11:30 AM – 10:00 PM",
+      "Friday – Saturday: 11:30 AM – 11:00 PM"
+    ]
+  },
+  "relatedSlugs": [
+    "rudys-pizza",
+    "pizza-pilgrims",
+    "franco-manca"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/pizza-express/"
+  ]
+}

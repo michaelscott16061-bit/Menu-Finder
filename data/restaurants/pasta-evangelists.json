@@ -1,0 +1,996 @@
+{
+  "slug": "pasta-evangelists",
+  "legacySlug": null,
+  "name": "Pasta Evangelists",
+  "cuisine": "Italian",
+  "cuisineSlug": "italian",
+  "subCuisines": [
+    "Fresh Pasta",
+    "Artisanal"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£8–£17",
+  "lastVerified": "2026-11-23",
+  "metaTitle": "Pasta Evangelists Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Pasta Evangelists UK menu with 64 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Pasta Evangelists offers fresh artisan Italian pasta, filled pasta, risotto, gnocchi, and meal kits across the UK, famous for Carbonara of Dreams, Beef & Chianti Ragù, Tuscan-style Beef & Chianti Lasagne, and Tiramisù. Pasta mains and meal kits typically range from £9.25 to £19.95, with sides from £3.50 to £12.00 and calories spanning from light drinks and sides up to over 1,100 kcal.",
+  "stats": {
+    "totalItems": 64,
+    "totalSections": 7,
+    "minPrice": 2.5,
+    "maxPrice": 17.75,
+    "avgMainPrice": 10.78,
+    "avgCalories": 416,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 49,
+    "veganCount": 26,
+    "gfCount": 11
+  },
+  "sections": [
+    {
+      "id": "sides-and-sharers",
+      "title": "Sides & Sharers",
+      "description": "Starters, breads, salads, sharing boards, and small plates to accompany pasta dishes.",
+      "items": [
+        {
+          "name": "Mediterranean olives",
+          "description": "Selection of Italian/Mediterranean olives.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "162 kcal",
+          "calories": 162,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wild Rocket Salad",
+          "description": "Refreshing rocket salad served alongside pasta dishes.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "194 kcal",
+          "calories": 194,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Focaccia al Pomodoro",
+          "description": "Focaccia with cherry tomatoes, rosemary, and oregano.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Garlic sharing bread",
+          "description": "Garlic bread prepared with garlic butter and parsley.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "728 kcal",
+          "calories": 728,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Burrata",
+          "description": "Creamy fresh burrata.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Cheesy garlic sharing bread",
+          "description": "Crisp garlic bread topped with melted Parmigiano Reggiano.",
+          "priceText": "£7.75–£9.25",
+          "priceMin": 7.75,
+          "priceMax": 9.25,
+          "caloriesText": "808 kcal",
+          "calories": 808,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Aubergine parmigiana",
+          "description": "Baked aubergine with tomato and mozzarella; serves as a sharing side or main.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "564 kcal",
+          "calories": 564,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Italian-style meatballs",
+          "description": "Beef meatballs in cherry tomato and fresh basil sauce.",
+          "priceText": "£8.65",
+          "priceMin": 8.65,
+          "priceMax": 8.65,
+          "caloriesText": "338 kcal",
+          "calories": 338,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Garlic & chilli king prawns",
+          "description": "Pre-shelled king prawns sautéed in garlic butter and chilli.",
+          "priceText": "£9.25",
+          "priceMin": 9.25,
+          "priceMax": 9.25,
+          "caloriesText": "236 kcal",
+          "calories": 236,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Burrata sharing board",
+          "description": "Fresh burrata, wild rocket, cherry tomatoes, tomato focaccia, and Mediterranean olives (serves 2–3).",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "793 kcal",
+          "calories": 793,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "classic-and-fresh-pasta-mains",
+      "title": "Classic & Fresh Pasta Mains",
+      "description": "Freshly prepared pasta dishes featuring classic Italian sauces, slow-cooked ragùs, pestos, and seafood.",
+      "items": [
+        {
+          "name": "Cherry tomato and fresh basil sauce (Pomodoro)",
+          "description": "Fresh pasta with sweet cherry tomatoes and basil.",
+          "priceText": "£9.25–£10.55",
+          "priceMin": 9.25,
+          "priceMax": 10.55,
+          "caloriesText": "596 kcal",
+          "calories": 596,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spicy arrabbiata",
+          "description": "Fiery cherry tomato sauce with spicy red chilli.",
+          "priceText": "£10.00–£12.65",
+          "priceMin": 10,
+          "priceMax": 12.65,
+          "caloriesText": "236 kcal",
+          "calories": 236,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cacio e pepe",
+          "description": "Pecorino Romano cheese and cracked black pepper.",
+          "priceText": "£10.75–£13.85",
+          "priceMin": 10.75,
+          "priceMax": 13.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Mushroom ragù",
+          "description": "Rich mushroom ragù prepared with a blend of mushrooms.",
+          "priceText": "£10.75–£13.95",
+          "priceMin": 10.75,
+          "priceMax": 13.95,
+          "caloriesText": "748 kcal",
+          "calories": 748,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ragù alla Bolognese",
+          "description": "Classic Bolognese meat sauce with pork and beef mince.",
+          "priceText": "£10.75–£13.25",
+          "priceMin": 10.75,
+          "priceMax": 13.25,
+          "caloriesText": "189 kcal",
+          "calories": 189,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken cacciatora",
+          "description": "Traditional hunter-style chicken sauce.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "310 kcal",
+          "calories": 310,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Basil Pesto alla Genovese con Parmigiano Reggiano",
+          "description": "Basil pesto with extra virgin olive oil, pine nuts, and Italian cheese / Parmigiano Reggiano DOP.",
+          "priceText": "£11.50–£13.95",
+          "priceMin": 11.5,
+          "priceMax": 13.95,
+          "caloriesText": "371 kcal",
+          "calories": 371,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carbonara of dreams",
+          "description": "Prepared with guanciale/pancetta, egg, and Pecorino Romano DOP cheese.",
+          "priceText": "£11.75–£13.95",
+          "priceMin": 11.75,
+          "priceMax": 13.95,
+          "caloriesText": "966 kcal",
+          "calories": 966,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pistachio & chilli pesto",
+          "description": "Sicilian-inspired pesto with pistachios, cashews, lemon, and chilli.",
+          "priceText": "£11.75–£13.65",
+          "priceMin": 11.75,
+          "priceMax": 13.65,
+          "caloriesText": "1003 kcal",
+          "calories": 1003,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crema di formaggi",
+          "description": "Creamy cheese sauce pasta dish.",
+          "priceText": "£11.75",
+          "priceMin": 11.75,
+          "priceMax": 11.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Boscaiola",
+          "description": "Woodland-style pasta dish.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Beef & Chianti ragù",
+          "description": "Slow-cooked signature beef ragù braised with Tuscan Chianti wine.",
+          "priceText": "£12.50–£14.95",
+          "priceMin": 12.5,
+          "priceMax": 14.95,
+          "caloriesText": "747 kcal",
+          "calories": 747,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Devon crab & king prawn",
+          "description": "Devon crab sauce with king prawns and extra virgin olive oil.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filled-pasta-baked-pasta-risotto-and-gnocchi",
+      "title": "Filled Pasta, Baked Pasta, Risotto & Gnocchi",
+      "description": "Stuffed tortelloni and ravioli, baked lasagne and mac & cheese, risottos, and gnocchi specials.",
+      "items": [
+        {
+          "name": "Ricotta & Spinach Tortelloni",
+          "description": "Tortelloni filled with ricotta and spinach in a silky butter sauce.",
+          "priceText": "£11.00–£13.95",
+          "priceMin": 11,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Pumpkin gnocchi",
+          "description": "Pan-fried pumpkin gnocchi in salted butter topped with smoky pancetta.",
+          "priceText": "£11.75",
+          "priceMin": 11.75,
+          "priceMax": 11.75,
+          "caloriesText": "342 kcal",
+          "calories": 342,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken & mushroom risotto",
+          "description": "Northern Italian risotto served with grilled chicken.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "916 kcal",
+          "calories": 916,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Truffle Cacio e Pepe",
+          "description": "Pecorino Romano, black pepper, and truffle.",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Pigs in blankets ravioli with butter sauce",
+          "description": "Seasonal ravioli filled with pigs in blankets flavours in butter sauce.",
+          "priceText": "£13.50–£16.00",
+          "priceMin": 13.5,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Truffle & burrata soli",
+          "description": "Filled pasta with truffle and burrata cheese.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Tuscan style beef & chianti lasagne",
+          "description": "Layered beef and Chianti ragù with béchamel, tomato, and cheese.",
+          "priceText": "£14.50–£15.85",
+          "priceMin": 14.5,
+          "priceMax": 15.85,
+          "caloriesText": "825 kcal",
+          "calories": 825,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Truffle mac & cheese",
+          "description": "Baked mac & cheese with Umbrian truffle.",
+          "priceText": "£13.50–£14.95",
+          "priceMin": 13.5,
+          "priceMax": 14.95,
+          "caloriesText": "1123 kcal",
+          "calories": 1123,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "King prawn, lobster & crab agnolotti",
+          "description": "Agnolotti filled with lobster meat, crab, and king prawn.",
+          "priceText": "£17.75–£19.95",
+          "priceMin": 17.75,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids",
+      "description": "Child-sized pasta dishes prepared with tomato, pesto, carbonara, or bolognese sauces.",
+      "items": [
+        {
+          "name": "Kids cherry tomato sauce",
+          "description": "Child-sized pasta portion with cherry tomato sauce.",
+          "priceText": "£7.00–£7.25",
+          "priceMin": 7,
+          "priceMax": 7.25,
+          "caloriesText": "364 kcal",
+          "calories": 364,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kids basil pesto",
+          "description": "Child-sized pasta portion with basil pesto.",
+          "priceText": "£7.00–£7.25",
+          "priceMin": 7,
+          "priceMax": 7.25,
+          "caloriesText": "542 kcal",
+          "calories": 542,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kids carbonara with pancetta",
+          "description": "Child-sized carbonara portion with pancetta.",
+          "priceText": "£7.00–£7.25",
+          "priceMin": 7,
+          "priceMax": 7.25,
+          "caloriesText": "396 kcal",
+          "calories": 396,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kids bolognese ragù",
+          "description": "Child-sized bolognese ragù portion.",
+          "priceText": "£7.00–£7.25",
+          "priceMin": 7,
+          "priceMax": 7.25,
+          "caloriesText": "509 kcal",
+          "calories": 509,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Italian desserts including Hackney Gelato scoops, mango sorbetto, tiramisù, pistachio cake, affogato, and profiteroles.",
+      "items": [
+        {
+          "name": "Dark chocolate gelato (100ml)",
+          "description": "Hackney Gelato dark chocolate scoop.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "170 kcal",
+          "calories": 170,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango sorbetto (100ml)",
+          "description": "Hackney Gelato mango sorbetto.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio gelato (100ml)",
+          "description": "Hackney Gelato pistachio scoop.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "183 kcal",
+          "calories": 183,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry gelato (100ml)",
+          "description": "Hackney Gelato strawberry scoop.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "251 kcal",
+          "calories": 251,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate mint gelato (100ml)",
+          "description": "Hackney Gelato chocolate mint scoop.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "182 kcal",
+          "calories": 182,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Madagascan vanilla gelato (100ml)",
+          "description": "Hackney Gelato Madagascan vanilla scoop.",
+          "priceText": "£3.00–£3.50",
+          "priceMin": 3,
+          "priceMax": 3.5,
+          "caloriesText": "184 kcal",
+          "calories": 184,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tiramisù",
+          "description": "Italian espresso, mascarpone, and cocoa tiramisù.",
+          "priceText": "£6.00–£9.00",
+          "priceMin": 6,
+          "priceMax": 9,
+          "caloriesText": "250 kcal",
+          "calories": 250,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sicilian-style pistachio cake",
+          "description": "Ricotta sponge with pistachio crumb.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "256 kcal",
+          "calories": 256,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Affogato",
+          "description": "Espresso shot poured over a scoop of vanilla gelato.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "166 kcal",
+          "calories": 166,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Italian profiteroles",
+          "description": "Profiteroles with semifreddo and dark chocolate.",
+          "priceText": "£6.75–£7.95",
+          "priceMin": 6.75,
+          "priceMax": 7.95,
+          "caloriesText": "268 kcal",
+          "calories": 268,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks",
+      "title": "Soft Drinks",
+      "description": "Italian mineral waters, sparkling citrus drinks, colas, and fruit juices.",
+      "items": [
+        {
+          "name": "Acqua Panna still water (500ml)",
+          "description": "500ml still mineral water.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "San Pellegrino sparkling water (500ml)",
+          "description": "500ml sparkling mineral water.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Coca-Cola Zero (330ml)",
+          "description": "330ml sugar-free cola.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diet Coke (330ml)",
+          "description": "330ml diet cola.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino aranciata orange (330ml)",
+          "description": "330ml sparkling orange drink.",
+          "priceText": "£3.00–£3.25",
+          "priceMin": 3,
+          "priceMax": 3.25,
+          "caloriesText": "66 kcal",
+          "calories": 66,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino limonata (330ml)",
+          "description": "330ml sparkling lemon drink.",
+          "priceText": "£3.00–£3.25",
+          "priceMin": 3,
+          "priceMax": 3.25,
+          "caloriesText": "73 kcal",
+          "calories": 73,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino pomegranate & orange (330ml)",
+          "description": "330ml sparkling pomegranate and orange drink.",
+          "priceText": "£3.00–£3.25",
+          "priceMin": 3,
+          "priceMax": 3.25,
+          "caloriesText": "67 kcal",
+          "calories": 67,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola (330ml)",
+          "description": "330ml classic cola.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple Juice",
+          "description": "Apple juice drink.",
+          "priceText": "£3.50–£4.00",
+          "priceMin": 3.5,
+          "priceMax": 4,
+          "caloriesText": "165 kcal",
+          "calories": 165,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Orange juice",
+          "description": "Orange juice drink.",
+          "priceText": "£3.50–£4.00",
+          "priceMin": 3.5,
+          "priceMax": 4,
+          "caloriesText": "147 kcal",
+          "calories": 147,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pasta-evangelists-vegetarian-and-vegan-options",
+      "title": "Pasta Evangelists Vegetarian & Vegan Options",
+      "description": "Plant-based and vegetarian selections across sides, pasta mains, filled and baked pastas, kids portions, desserts, and drinks.",
+      "items": [
+        {
+          "name": "Cherry tomato and fresh basil sauce (Pomodoro)",
+          "description": "Fresh pasta with sweet cherry tomatoes and basil.",
+          "priceText": "£9.25–£10.55",
+          "priceMin": 9.25,
+          "priceMax": 10.55,
+          "caloriesText": "596 kcal",
+          "calories": 596,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spicy arrabbiata",
+          "description": "Fiery cherry tomato sauce with spicy red chilli.",
+          "priceText": "£10.00–£12.65",
+          "priceMin": 10,
+          "priceMax": 12.65,
+          "caloriesText": "236 kcal",
+          "calories": 236,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mushroom ragù",
+          "description": "Rich mushroom ragù prepared with a blend of mushrooms.",
+          "priceText": "£10.75–£13.95",
+          "priceMin": 10.75,
+          "priceMax": 13.95,
+          "caloriesText": "748 kcal",
+          "calories": 748,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio & chilli pesto",
+          "description": "Sicilian-inspired pesto with pistachios, cashews, lemon, and chilli.",
+          "priceText": "£11.75–£13.65",
+          "priceMin": 11.75,
+          "priceMax": 13.65,
+          "caloriesText": "1003 kcal",
+          "calories": 1003,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Contains nuts"
+          ]
+        },
+        {
+          "name": "Aubergine parmigiana",
+          "description": "Baked aubergine with tomato and mozzarella; serves as a sharing side or main.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "564 kcal",
+          "calories": 564,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle mac & cheese",
+          "description": "Baked mac & cheese with Umbrian truffle.",
+          "priceText": "£13.50–£14.95",
+          "priceMin": 13.5,
+          "priceMax": 14.95,
+          "caloriesText": "1123 kcal",
+          "calories": 1123,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dark chocolate gelato & Mango sorbetto (100ml)",
+          "description": "Hackney Gelato plant-based dark chocolate scoop and mango sorbetto.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "115–170 kcal",
+          "calories": 115,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mediterranean olives, Wild Rocket Salad & Focaccia al Pomodoro",
+          "description": "Plant-based sides and breads to pair with pasta dishes.",
+          "priceText": "£3.50–£4.25",
+          "priceMin": 3.5,
+          "priceMax": 4.25,
+          "caloriesText": "162–194 kcal",
+          "calories": 162,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How much do Pasta Evangelists dishes cost?",
+      "answer": "Hot pasta dishes and meal kits typically range from £9.25 to £19.95 depending on the dish, location, and channel, while sides generally cost between £3.50 and £12.00 and desserts range from £3.00 to £9.00."
+    },
+    {
+      "question": "Does Pasta Evangelists serve a standard breakfast menu?",
+      "answer": "Pasta Evangelists primarily focuses on lunch, afternoon, and evening dining and delivery rather than a widespread breakfast menu, with typical restaurant and kitchen hours starting around 11:00 AM to 11:30 AM."
+    },
+    {
+      "question": "What vegetarian and vegan options are available?",
+      "answer": "Vegetarian dishes include Cherry tomato and fresh basil sauce, Cacio e pepe, Mushroom ragù, Basil Pesto alla Genovese, Pistachio & chilli pesto, Aubergine parmigiana, Truffle mac & cheese, and Tiramisù. Vegan options include Cherry tomato and fresh basil sauce, Spicy arrabbiata, Mushroom ragù, Pistachio & chilli pesto, selected sides, and Dark chocolate gelato or Mango sorbetto."
+    },
+    {
+      "question": "Are gluten-free options available?",
+      "answer": "Because fresh egg pasta is a core part of the menu, dedicated gluten-free pasta availability varies by channel and item, though options such as Mango sorbetto and bottled waters or soft drinks are tagged gluten-free; check directly with the venue or ordering channel before ordering."
+    },
+    {
+      "question": "Are there kids menu options?",
+      "answer": "Yes, child-sized pasta options are available across flavours such as cherry tomato sauce, basil pesto, carbonara with pancetta, and bolognese ragù, typically priced around £7.00 to £7.25."
+    },
+    {
+      "question": "How accurate are the listed calorie counts?",
+      "answer": "Calorie counts reflect published nutritional data for specific menu versions and range from 1 kcal for sugar-free soft drinks up to 1,123 kcal for Truffle mac & cheese. Some items list “from” figures or do not break out calories across every variant, and actual values can vary by recipe and portion."
+    },
+    {
+      "question": "Why do prices vary by location and delivery app?",
+      "answer": "Prices differ across regional sites, London locations, dine-in or counter venues, and delivery marketplaces such as Deliveroo, Uber Eats, and Just Eat, where item prices and service or delivery fees may be higher than standard or regional listings."
+    },
+    {
+      "question": "How should diners with allergies handle ordering?",
+      "answer": "Kitchens prepare fresh pasta, cheese, eggs, seafood, and tree nuts (such as pine nuts, pistachios, and cashews) in shared spaces, creating a risk of cross-contamination. Always verify allergens and ingredients with staff or official menu information before ordering."
+    }
+  ],
+  "locations": {
+    "summary": "Pasta Evangelists operates dozens of active UK kitchens, counter or restaurant sites, and local delivery hubs across London (including Camden, Islington, Shoreditch, Battersea, Clapham, Knightsbridge/Harrods, Greenwich, Tooting, Stoke Newington, and Bethnal Green) and major regional cities including Manchester, Birmingham, Leeds, Liverpool, Bristol, Sheffield, Nottingham, Newcastle upon Tyne, Cardiff, Edinburgh, Glasgow, Brighton, Oxford, Cambridge, Reading, Guildford, Bournemouth, York, and Winchester. Typical opening hours vary by site, with venues such as Harrods running roughly 11:30 AM to 9:00 PM on Monday, 11:30 AM to 10:30 PM Tuesday to Saturday, and 11:30 AM to 6:00 PM on Sunday, and local delivery kitchens often operating into late evening. 87–135 Brompton Road, Knightsbridge, London, SW1X 7XL — Dining hall location in Knightsbridge; typical hours around 11:30 AM – 9:00 PM Mon, 11:30 AM – 10:30 PM Tue–Sat, and 11:30 AM – 6:00 PM Sun. 57–59 Victoria Street, Liverpool, L1 6BD — Liverpool city-centre location serving fresh pasta dishes and takeaway/delivery orders. Unit 92, The Stables Market, Chalk Farm Road, London, NW1 8AH — Camden market site offering fresh artisan pasta and dining/takeaway service.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "prezzo",
+    "zizzi",
+    "ask-italian"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/pasta-evangelists/"
+  ]
+}

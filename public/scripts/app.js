@@ -1,0 +1,454 @@
+(() => {
+  // Mobile nav drawer
+  const navToggle = document.querySelector('[data-nav-toggle]');
+  const mobileDrawer = document.querySelector('[data-mobile-drawer]');
+  if (navToggle && mobileDrawer) {
+    navToggle.addEventListener('click', () => {
+      const open = mobileDrawer.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', String(open));
+    });
+  }
+
+  // Homepage live autocomplete search (restaurants + cuisines + dishes)
+  const searchInput = document.querySelector('[data-hero-search]');
+  const searchClear = document.querySelector('[data-hero-clear]');
+  const searchDropdown = document.querySelector('[data-hero-dropdown]');
+  if (searchInput && searchDropdown) {
+    let indexPromise = null;
+    let activeIdx = -1;
+
+    const loadIndex = () => {
+      if (window.__MF_SEARCH_INDEX__) return Promise.resolve(window.__MF_SEARCH_INDEX__);
+      if (!indexPromise) {
+        indexPromise = fetch('/search-index.json').then((r) => r.json()).catch(() => null);
+      }
+      return indexPromise;
+    };
+
+    const escapeHtml = (s) =>
+      String(s || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+
+    const renderResults = (idx, q) => {
+      const term = q.trim().toLowerCase();
+      if (!term || !idx) {
+        searchDropdown.classList.remove('is-open');
+        searchDropdown.innerHTML = '';
+        activeIdx = -1;
+        return;
+      }
+
+      const matchedRestaurants = idx.restaurants
+        .filter(
+          (r) =>
+            r.name.toLowerCase().includes(term) ||
+            r.cuisine.toLowerCase().includes(term) ||
+            (r.subCuisines || []).some((s) => s.toLowerCase().includes(term))
+        )
+        .slice(0, 6);
+
+      const matchedCuisines = idx.cuisines
+        .filter((c) => c.name.toLowerCase().includes(term))
+        .slice(0, 3);
+
+      const matchedDishes = idx.dishes
+        .filter((d) => d.name.toLowerCase().includes(term))
+        .slice(0, 5);
+
+      let html = '';
+      if (matchedRestaurants.length) {
+        html += `<div class="search-dropdown__group">Restaurants</div>`;
+        html += matchedRestaurants
+          .map(
+            (r) => `<a class="search-dropdown__item" role="option" href="/restaurants/${r.slug}/">
+              <div>
+                <div class="search-dropdown__title">${escapeHtml(r.name)}</div>
+                <div class="search-dropdown__sub">${escapeHtml(r.cuisine)} · ${r.dishes} dishes · ${escapeHtml(r.typicalSpend)}</div>
+              </div>
+              <span class="search-dropdown__meta">View menu →</span>
+            </a>`
+          )
+          .join('');
+      }
+      if (matchedCuisines.length) {
+        html += `<div class="search-dropdown__group">Cuisines</div>`;
+        html += matchedCuisines
+          .map(
+            (c) => `<a class="search-dropdown__item" role="option" href="/cuisines/${c.slug}/">
+              <div>
+                <div class="search-dropdown__title">${escapeHtml(c.name)} Menus</div>
+                <div class="search-dropdown__sub">${c.count} UK chains tracked</div>
+              </div>
+              <span class="search-dropdown__meta">Explore →</span>
+            </a>`
+          )
+          .join('');
+      }
+      if (matchedDishes.length) {
+        html += `<div class="search-dropdown__group">Matching Dishes</div>`;
+        html += matchedDishes
+          .map(
+            (d) => `<a class="search-dropdown__item" role="option" href="/restaurants/${d.slug}/?q=${encodeURIComponent(d.name)}">
+              <div>
+                <div class="search-dropdown__title">${escapeHtml(d.name)}</div>
+                <div class="search-dropdown__sub">${escapeHtml(d.restaurant)}</div>
+              </div>
+              <span class="search-dropdown__meta">${escapeHtml(d.price || '')}</span>
+            </a>`
+          )
+          .join('');
+      }
+      if (!html) {
+        html = `<div class="search-dropdown__empty">No menus or dishes matched "${escapeHtml(q)}". Try "pizza", "burrito", "Five Guys", or "vegan".</div>`;
+      }
+      searchDropdown.innerHTML = html;
+      searchDropdown.classList.add('is-open');
+      activeIdx = -1;
+    };
+
+    searchInput.addEventListener('focus', () => {
+      loadIndex();
+    });
+
+    searchInput.addEventListener('input', async () => {
+      const val = searchInput.value;
+      if (searchClear) searchClear.classList.toggle('is-visible', val.length > 0);
+      const idx = await loadIndex();
+      renderResults(idx, val);
+    });
+
+    searchInput.addEventListener('keydown', (e) => {
+      const items = [...searchDropdown.querySelectorAll('.search-dropdown__item')];
+      if (!items.length) return;
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        activeIdx = (activeIdx + 1) % items.length;
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        activeIdx = (activeIdx - 1 + items.length) % items.length;
+      } else if (e.key === 'Enter' && activeIdx >= 0) {
+        e.preventDefault();
+        items[activeIdx].click();
+        return;
+      } else if (e.key === 'Escape') {
+        searchDropdown.classList.remove('is-open');
+        return;
+      } else {
+        return;
+      }
+      items.forEach((el, i) => el.classList.toggle('is-selected', i === activeIdx));
+      if (items[activeIdx]) items[activeIdx].scrollIntoView({ block: 'nearest' });
+    });
+
+    if (searchClear) {
+      searchClear.addEventListener('click', () => {
+        searchInput.value = '';
+        searchClear.classList.remove('is-visible');
+        searchDropdown.classList.remove('is-open');
+        searchInput.focus();
+      });
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.search-box')) {
+        searchDropdown.classList.remove('is-open');
+      }
+    });
+  }
+
+  // Homepage quick-filter grid
+  const homeFilterRoot = document.querySelector('[data-home-directory]');
+  if (homeFilterRoot) {
+    const pills = [...homeFilterRoot.querySelectorAll('[data-filter-cuisine]')];
+    const cards = [...homeFilterRoot.querySelectorAll('[data-restaurant-card]')];
+    const countEl = homeFilterRoot.querySelector('[data-filter-count]');
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        pills.forEach((p) => p.classList.remove('is-active'));
+        pill.classList.add('is-active');
+        const filter = pill.dataset.filterCuisine;
+        let visible = 0;
+        cards.forEach((card) => {
+          const match =
+            filter === 'all' ||
+            card.dataset.cuisine === filter ||
+            (filter === 'vegan' && Number(card.dataset.vegan) >= 10) ||
+            (filter === 'gf' && Number(card.dataset.gf) >= 10) ||
+            (filter === 'value' && Number(card.dataset.avg) <= 11.5);
+          card.style.display = match ? '' : 'none';
+          if (match) visible++;
+        });
+        if (countEl) countEl.textContent = `Showing ${visible} of ${cards.length} chains`;
+      });
+    });
+  }
+
+  // Full Directory (/restaurants/) multi-facet filter + sort
+  const dirRoot = document.querySelector('[data-directory-page]');
+  if (dirRoot) {
+    const qInput = dirRoot.querySelector('[data-dir-search]');
+    const cuisineSel = dirRoot.querySelector('[data-dir-cuisine]');
+    const dietSel = dirRoot.querySelector('[data-dir-diet]');
+    const tierSel = dirRoot.querySelector('[data-dir-tier]');
+    const sortSel = dirRoot.querySelector('[data-dir-sort]');
+    const grid = dirRoot.querySelector('[data-dir-grid]');
+    const countEl = dirRoot.querySelector('[data-dir-count]');
+    const cards = [...grid.querySelectorAll('[data-restaurant-card]')];
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('q') && qInput) qInput.value = params.get('q');
+    if (params.get('cuisine') && cuisineSel) cuisineSel.value = params.get('cuisine');
+    if (params.get('diet') && dietSel) dietSel.value = params.get('diet');
+    if (params.get('tier') && tierSel) tierSel.value = params.get('tier');
+    if (params.get('sort') && sortSel) sortSel.value = params.get('sort');
+
+    const applyDirFilters = () => {
+      const q = (qInput?.value || '').trim().toLowerCase();
+      const cuisine = cuisineSel?.value || 'all';
+      const diet = dietSel?.value || 'all';
+      const tier = tierSel?.value || 'all';
+      const sort = sortSel?.value || 'name';
+
+      const matched = [];
+      cards.forEach((c) => {
+        const name = (c.dataset.name || '').toLowerCase();
+        const tags = (c.dataset.search || '').toLowerCase();
+        const okQ = !q || name.includes(q) || tags.includes(q);
+        const okC = cuisine === 'all' || c.dataset.cuisine === cuisine;
+        const okD =
+          diet === 'all' ||
+          (diet === 'vegan' && Number(c.dataset.vegan) > 0) ||
+          (diet === 'gf' && Number(c.dataset.gf) > 0);
+        const okT = tier === 'all' || c.dataset.tier === tier;
+        const show = okQ && okC && okD && okT;
+        c.style.display = show ? '' : 'none';
+        if (show) matched.push(c);
+      });
+
+      matched.sort((a, b) => {
+        if (sort === 'price-asc') return Number(a.dataset.avg || 99) - Number(b.dataset.avg || 99);
+        if (sort === 'price-desc') return Number(b.dataset.avg || 0) - Number(a.dataset.avg || 0);
+        if (sort === 'dishes-desc') return Number(b.dataset.dishes || 0) - Number(a.dataset.dishes || 0);
+        if (sort === 'vegan-desc') return Number(b.dataset.vegan || 0) - Number(a.dataset.vegan || 0);
+        return (a.dataset.name || '').localeCompare(b.dataset.name || '');
+      });
+      matched.forEach((c) => grid.appendChild(c));
+      if (countEl) countEl.textContent = `Showing ${matched.length} of ${cards.length} chains`;
+    };
+
+    [qInput, cuisineSel, dietSel, tierSel, sortSel].forEach((el) => {
+      if (el) el.addEventListener(el.tagName === 'INPUT' ? 'input' : 'change', applyDirFilters);
+    });
+    applyDirFilters();
+  }
+
+  // Restaurant Menu Page: Live dish search, dietary/cal/price filters, and Meal & Calorie Builder
+  const menuRoot = document.querySelector('[data-menu-page]');
+  if (menuRoot) {
+    const dishSearch = menuRoot.querySelector('[data-dish-search]');
+    const filterBtns = [...menuRoot.querySelectorAll('[data-dish-filter]')];
+    const dishRows = [...menuRoot.querySelectorAll('[data-dish-row]')];
+    const sectionBlocks = [...menuRoot.querySelectorAll('[data-menu-section]')];
+    const counterEl = menuRoot.querySelector('[data-dish-count]');
+
+    let activeFilters = new Set();
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('q') && dishSearch) dishSearch.value = params.get('q');
+
+    const applyMenuFilters = () => {
+      const q = (dishSearch?.value || '').trim().toLowerCase();
+      let visible = 0;
+
+      dishRows.forEach((row) => {
+        const text = (row.dataset.text || '').toLowerCase();
+        const diet = (row.dataset.diet || '').split(',').filter(Boolean);
+        const kcal = Number(row.dataset.kcal || 0);
+        const price = Number(row.dataset.price || 0);
+
+        const okQ = !q || text.includes(q);
+        let okF = true;
+        for (const f of activeFilters) {
+          if (f === 'V' && !(diet.includes('V') || diet.includes('VG'))) okF = false;
+          if (f === 'VG' && !diet.includes('VG')) okF = false;
+          if (f === 'GF' && !diet.includes('GF')) okF = false;
+          if (f === 'under600' && !(kcal > 0 && kcal <= 600)) okF = false;
+          if (f === 'under12' && !(price > 0 && price <= 12)) okF = false;
+        }
+        const show = okQ && okF;
+        row.classList.toggle('is-hidden', !show);
+        if (show) visible++;
+      });
+
+      sectionBlocks.forEach((sec) => {
+        const anyVisible = sec.querySelector('[data-dish-row]:not(.is-hidden)');
+        sec.style.display = anyVisible ? '' : 'none';
+      });
+
+      if (counterEl) counterEl.textContent = `Showing ${visible} of ${dishRows.length} dishes`;
+    };
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const f = btn.dataset.dishFilter;
+        if (f === 'all') {
+          activeFilters.clear();
+          filterBtns.forEach((b) => b.classList.toggle('is-active', b.dataset.dishFilter === 'all'));
+        } else {
+          if (activeFilters.has(f)) activeFilters.delete(f);
+          else activeFilters.add(f);
+          filterBtns.forEach((b) => {
+            if (b.dataset.dishFilter === 'all') {
+              b.classList.toggle('is-active', activeFilters.size === 0);
+            } else {
+              b.classList.toggle('is-active', activeFilters.has(b.dataset.dishFilter));
+            }
+          });
+        }
+        applyMenuFilters();
+      });
+    });
+
+    if (dishSearch) dishSearch.addEventListener('input', applyMenuFilters);
+    applyMenuFilters();
+
+    // Meal & Calorie Builder
+    const mealListEl = document.querySelector('[data-meal-items]');
+    const mealEmptyEl = document.querySelector('[data-meal-empty]');
+    const mealTotalsEl = document.querySelector('[data-meal-totals]');
+    const mealCostEl = document.querySelector('[data-meal-cost]');
+    const mealKcalEl = document.querySelector('[data-meal-kcal]');
+    const mealClearBtn = document.querySelector('[data-meal-clear]');
+    const meal = new Map();
+
+    const renderMeal = () => {
+      if (!mealListEl) return;
+      const entries = [...meal.values()];
+      if (entries.length === 0) {
+        mealEmptyEl.style.display = '';
+        mealTotalsEl.style.display = 'none';
+        mealClearBtn.style.display = 'none';
+        mealListEl.innerHTML = '';
+        return;
+      }
+      mealEmptyEl.style.display = 'none';
+      mealTotalsEl.style.display = '';
+      mealClearBtn.style.display = '';
+
+      let totalCost = 0;
+      let totalKcal = 0;
+      mealListEl.innerHTML = entries
+        .map((it) => {
+          totalCost += it.price * it.qty;
+          totalKcal += it.kcal * it.qty;
+          return `<div class="meal-builder__item">
+            <div>
+              <div style="font-weight:600">${it.name}</div>
+              <div class="mono" style="font-size:11.5px;opacity:0.75">£${(it.price * it.qty).toFixed(2)}${it.kcal ? ` · ${it.kcal * it.qty} kcal` : ''}</div>
+            </div>
+            <div class="meal-builder__qty">
+              <button type="button" data-meal-dec="${it.id}" aria-label="Decrease quantity">−</button>
+              <span class="mono">${it.qty}</span>
+              <button type="button" data-meal-inc="${it.id}" aria-label="Increase quantity">+</button>
+            </div>
+          </div>`;
+        })
+        .join('');
+
+      mealCostEl.textContent = `£${totalCost.toFixed(2)}`;
+      mealKcalEl.textContent = totalKcal > 0 ? `${totalKcal.toLocaleString()} kcal` : '—';
+
+      mealListEl.querySelectorAll('[data-meal-dec]').forEach((b) => {
+        b.addEventListener('click', () => {
+          const item = meal.get(b.dataset.mealDec);
+          if (!item) return;
+          item.qty--;
+          if (item.qty <= 0) meal.delete(item.id);
+          renderMeal();
+        });
+      });
+      mealListEl.querySelectorAll('[data-meal-inc]').forEach((b) => {
+        b.addEventListener('click', () => {
+          const item = meal.get(b.dataset.mealInc);
+          if (!item) return;
+          item.qty++;
+          renderMeal();
+        });
+      });
+    };
+
+    menuRoot.querySelectorAll('[data-add-dish]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.addDish;
+        const name = btn.dataset.dishName;
+        const price = Number(btn.dataset.dishPrice || 0);
+        const kcal = Number(btn.dataset.dishKcal || 0);
+        if (meal.has(id)) {
+          meal.get(id).qty++;
+        } else {
+          meal.set(id, { id, name, price, kcal, qty: 1 });
+        }
+        btn.classList.add('is-added');
+        btn.textContent = '✓ Added';
+        setTimeout(() => {
+          btn.classList.remove('is-added');
+          btn.textContent = '+ Meal';
+        }, 1200);
+        renderMeal();
+      });
+    });
+
+    if (mealClearBtn) {
+      mealClearBtn.addEventListener('click', () => {
+        meal.clear();
+        renderMeal();
+      });
+    }
+  }
+
+  // Price Index interactive table filter + Budget Calculator
+  const indexRoot = document.querySelector('[data-price-index]');
+  if (indexRoot) {
+    const pills = [...indexRoot.querySelectorAll('[data-idx-cuisine]')];
+    const rows = [...indexRoot.querySelectorAll('[data-idx-row]')];
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        pills.forEach((p) => p.classList.remove('is-active'));
+        pill.classList.add('is-active');
+        const c = pill.dataset.idxCuisine;
+        rows.forEach((r) => {
+          r.style.display = c === 'all' || r.dataset.cuisine === c ? '' : 'none';
+        });
+      });
+    });
+
+    const dinersEl = indexRoot.querySelector('[data-calc-diners]');
+    const chainEl = indexRoot.querySelector('[data-calc-chain]');
+    const coursesEl = indexRoot.querySelector('[data-calc-courses]');
+    const outTotal = indexRoot.querySelector('[data-calc-total]');
+    const outPer = indexRoot.querySelector('[data-calc-per]');
+    const outKcal = indexRoot.querySelector('[data-calc-kcal]');
+
+    const updateCalc = () => {
+      if (!dinersEl || !chainEl || !coursesEl) return;
+      const diners = Number(dinersEl.value || 2);
+      const avgMain = Number(chainEl.value || 12);
+      const mult = Number(coursesEl.value || 1.35);
+      const kcalBase = Number(chainEl.selectedOptions[0]?.dataset.kcal || 650);
+      const perPerson = avgMain * mult;
+      const total = perPerson * diners;
+      const estKcal = Math.round(kcalBase * mult);
+      if (outPer) outPer.textContent = `£${perPerson.toFixed(2)}`;
+      if (outTotal) outTotal.textContent = `£${total.toFixed(2)}`;
+      if (outKcal) outKcal.textContent = `~${estKcal.toLocaleString()} kcal`;
+    };
+    [dinersEl, chainEl, coursesEl].forEach((el) => {
+      if (el) el.addEventListener('input', updateCalc);
+      if (el) el.addEventListener('change', updateCalc);
+    });
+    updateCalc();
+  }
+})();

@@ -1,0 +1,734 @@
+{
+  "slug": "pizza-pilgrims",
+  "legacySlug": null,
+  "name": "Pizza Pilgrims",
+  "cuisine": "Pizza",
+  "cuisineSlug": "pizza",
+  "subCuisines": [
+    "Neapolitan",
+    "Street Food"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£9–£18",
+  "lastVerified": "2026-11-10",
+  "metaTitle": "Pizza Pilgrims Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Pizza Pilgrims UK menu with 47 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Pizza Pilgrims is an authentic Neapolitan fast-casual dining concept in the UK, renowned for its 60-second slow-proved sourdough pizzas cooked at 500°C. Highlights include the iconic Double Pepperoni & Hot Honey pizza, indulgently cheesy starters, and extensive vegan and gluten-free choices across mid-range pricing.",
+  "stats": {
+    "totalItems": 47,
+    "totalSections": 6,
+    "minPrice": 2,
+    "maxPrice": 15.95,
+    "avgMainPrice": 11.7,
+    "avgCalories": 493,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 39,
+    "veganCount": 16,
+    "gfCount": 13
+  },
+  "sections": [
+    {
+      "id": "starters-and-sides",
+      "title": "Starters & Sides",
+      "description": "Authentic Italian street food, crispy fritti, and fresh side salads prepared to pair perfectly with Neapolitan pizza.",
+      "items": [
+        {
+          "name": "Cacio e Pepe Balls",
+          "description": "Crispy fried spaghetti balls made with sharp Pecorino Romano cheese and black pepper.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smoked Mozzarella Bites",
+          "description": "Rolled in light panko breadcrumbs and fried to cheese pull perfection, served with smoked chilli jam.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Artichokes Fritti",
+          "description": "Tender artichoke hearts in a panko crust served with garlic herb dip.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Flatbread Sharer",
+          "description": "Fresh flatbread with house-made garlic herb oil and melted Fior di Latte mozzarella.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rocket, Parmesan & Balsamic Salad",
+          "description": "Peppery Italian rocket leaves tossed with aged Parmesan shavings, extra virgin olive oil, and balsamic dressing.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Italian Bean Salad",
+          "description": "Cannellini beans, red onions, Piennolo del Vesuvio tomatoes, garlic oil, red wine vinegar, and basil.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "300 kcal",
+          "calories": 300,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Napoli Side Salad",
+          "description": "Classic Greek-style salad featuring Ricotta Salata and Piennolo del Vesuvio tomatoes.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cavolo Nero Caesar Side Salad",
+          "description": "Crisp cavolo nero leaves, Caesar dressing, crispy fried breadcrumbs, and Parmesan shavings.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "neapolitan-pizzas",
+      "title": "Neapolitan Pizzas",
+      "description": "Slow-proved sourdough pizzas made with fresh ingredients imported from Italy and baked at high temperatures.",
+      "items": [
+        {
+          "name": "Marinara Extra",
+          "description": "San Marzano tomato DOP, Piennolo del Vesuvio tomatoes, fresh garlic herb oil, oregano, and extra virgin olive oil.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Margherita",
+          "description": "San Marzano tomato DOP, Fior di Latte mozzarella, fresh basil, and extra virgin olive oil.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "650 kcal",
+          "calories": 650,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Margherita",
+          "description": "Neapolitan classic topped with plant-based mozzarella/burrata, tomato DOP, basil, and olive oil.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "620 kcal",
+          "calories": 620,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bufala Margherita",
+          "description": "Classic Margherita elevated with fresh Mozzarella di Bufala DOP.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "700 kcal",
+          "calories": 700,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pizz’ & Love",
+          "description": "Artichoke hearts, sautéed mushrooms, black olives, sweet red onion, San Marzano tomato DOP, plant-based mozzarella, and basil.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mushroom & Truffle",
+          "description": "Rich truffle ricotta base topped with Fior di Latte mozzarella, sautéed mushrooms, and truffle oil.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "720 kcal",
+          "calories": 720,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smoky Aubergine Parmigiana",
+          "description": "Baked aubergine parmigiana layered over Fior di Latte mozzarella, tomato, crunchy Pecorino, and basil.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "710 kcal",
+          "calories": 710,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Nduja",
+          "description": "Spicy Nduja di Spilinga DOP, San Marzano tomato DOP, Fior di Latte mozzarella, and basil.",
+          "priceText": "£14.25",
+          "priceMin": 14.25,
+          "priceMax": 14.25,
+          "caloriesText": "780 kcal",
+          "calories": 780,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Carbonara Pizza",
+          "description": "Pizza adaptation of the pasta classic with crispy guanciale bacon, Pecorino Romano DOP, Fior di Latte, black pepper, al dente spaghetti, and egg yolk.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "910 kcal",
+          "calories": 910,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Salsiccia e Friarielli",
+          "description": "Italian roasted fennel sausage, wild broccoletti sautéed with garlic and chilli, smoked mozzarella, and basil.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "820 kcal",
+          "calories": 820,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Amalfi Coast",
+          "description": "Cetaran anchovies DOP, Piennolo del Vesuvio DOP tomatoes, Fior di Latte mozzarella, olives, capers, garlic herb oil, and basil.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "700 kcal",
+          "calories": 700,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The 8-Cheese",
+          "description": "Loaded with Ricotta, Buffalo Mozzarella, Fior di Latte, Gorgonzola DOP, Ricotta Salata, Provola, Pecorino Romano DOP, and Burrata, finished with smoked chilli jam.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "950 kcal",
+          "calories": 950,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "You’ve Got Maiale",
+          "description": "Nduja, Italian sausage, pepperoni, San Marzano tomato DOP, Fior di Latte mozzarella, red onion, and balsamic glaze.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "890 kcal",
+          "calories": 890,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Double Pepperoni & Hot Honey",
+          "description": "Two varieties of Italian pepperoni, San Marzano tomato DOP, Fior di Latte mozzarella, fresh basil, and drizzled with house-made hot honey.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "850 kcal",
+          "calories": 850,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halal Pepperoni & Hot Honey",
+          "description": "Certified beef and turkey pepperoni blend, San Marzano tomato DOP, Fior di Latte mozzarella, and hot honey.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "830 kcal",
+          "calories": 830,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Principessa DOP",
+          "description": "18-month Prosciutto di Parma DOP, Piennolo del Vesuvio DOP tomatoes, 24-month Parmigiano Reggiano DOP, Mozzarella di Bufala DOP, rocket, and olive oil.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "750 kcal",
+          "calories": 750,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pizza-pilgrims-vegetarian-and-vegan-options",
+      "title": "Pizza Pilgrims Vegetarian & Vegan Options",
+      "description": "Pizza Pilgrims offers dedicated plant-based items across its main pizza, starter, side, and dessert categories. Guests can request plant-based cheese substitutions across standard options without incurring an extra charge.",
+      "items": [
+        {
+          "name": "Marinara Extra",
+          "description": "San Marzano tomato DOP, Piennolo del Vesuvio tomatoes, fresh garlic herb oil, oregano, and olive oil.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Margherita",
+          "description": "Neapolitan classic with plant-based mozzarella/burrata, San Marzano tomato DOP, basil, and olive oil.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "620 kcal",
+          "calories": 620,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pizz’ & Love",
+          "description": "Artichoke hearts, sautéed mushrooms, black olives, sweet red onion, tomato DOP, plant-based mozzarella, and basil.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Margherita",
+          "description": "San Marzano tomato DOP, Fior di Latte mozzarella, fresh basil, and extra virgin olive oil.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "650 kcal",
+          "calories": 650,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bufala Margherita",
+          "description": "Classic Margherita topped with Mozzarella di Bufala DOP.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "700 kcal",
+          "calories": 700,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mushroom & Truffle",
+          "description": "Truffle ricotta base, Fior di Latte mozzarella, sautéed mushrooms, and truffle oil.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "720 kcal",
+          "calories": 720,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smoky Aubergine Parmigiana",
+          "description": "Baked aubergine parmigiana, Fior di Latte, tomato DOP, Pecorino, and basil.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "710 kcal",
+          "calories": 710,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The 8-Cheese",
+          "description": "Ricotta, Buffalo Mozzarella, Fior di Latte, Gorgonzola DOP, Ricotta Salata, Provola, Pecorino Romano, Burrata, and smoked chilli jam.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "950 kcal",
+          "calories": 950,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Artichokes Fritti",
+          "description": "Tender artichoke hearts in a panko crust served with garlic herb dip.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sicilian Lemon Sorbet",
+          "description": "Fresh, zesty Sicilian lemon sorbet served inside its natural lemon skin.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "crust-dippers",
+      "title": "Crust Dippers",
+      "description": "House-made dipping sauces suited for dipping Neapolitan sourdough pizza crusts. 5p from every crust dipper sold supports the Make-A-Wish Foundation UK.",
+      "items": [
+        {
+          "name": "Calabrian Chilli Dipper",
+          "description": "Spicy Calabrian chilli dip.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle Dipper",
+          "description": "Creamy truffle mayo dip.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic & Herb Dipper",
+          "description": "House garlic and herb dip.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Honey Dipper",
+          "description": "House-spiced sweet honey.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pesto Aioli Dipper",
+          "description": "Basil pesto garlic aioli.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "3 Dippers Bundle",
+          "description": "Choice of any 3 crust dippers.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Authentic Italian post-meal treats and classic sweet options.",
+      "items": [
+        {
+          "name": "Tiramisu alla Nutella",
+          "description": "House tiramisu layered with Nutella and a shot of Neapolitan espresso, served in a glass jar.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sicilian Lemon Sorbet",
+          "description": "Fresh, zesty Sicilian lemon sorbet served inside its own lemon skin.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks-and-aperitivo",
+      "title": "Drinks & Aperitivo",
+      "description": "Italian soft drinks, craft draft lager, and traditional aperitivo cocktails.",
+      "items": [
+        {
+          "name": "Aperol / Campari Spritz",
+          "description": "Classic Italian aperitivo cocktail.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "150 kcal",
+          "calories": 150,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Birra Moretti (Pint)",
+          "description": "Crisp Italian draft lager.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cedrata Soft Drink",
+          "description": "Traditional Italian fizzy citron soft drink.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diet Coke (330ml Can)",
+          "description": "Sugar-free cola.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino / Acqua Panna (500ml)",
+          "description": "Italian sparkling or still mineral water.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "pizza-pilgrims-breakfast-menu",
+      "title": "Pizza Pilgrims Breakfast Menu",
+      "paragraphs": [
+        "Pizza Pilgrims focuses strictly on all-day lunch, dinner, and late-night pizzeria dining. Standard UK high street, shopping centre, and neighborhood venues do not operate a dedicated morning breakfast menu, opening from 12:00 PM onwards daily."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "discounts-and-deals",
+      "title": "Discounts & Deals",
+      "paragraphs": [],
+      "bullets": [
+        "Student Offer: £7.50 Margherita or Nduja Pizza (vegan swaps included). Valid with a verified Student ID card Monday to Thursday from 12:00 PM to 5:00 PM for dine-in orders at participating locations (Brighton, Cambridge, Cardiff, Edinburgh, Manchester, Nottingham, Leeds, Euston, Shoreditch).",
+        "Group Feasting Menu: Designed for larger parties of 8+ guests starting at £25.00 per head, including shared starters, pizzas, and desserts.",
+        "NHS & Blue Light: Select branches periodically provide local 10%–15% discounts upon presenting valid NHS or Blue Light identification.",
+        "3 Dippers Bundle: Save when combining any 3 crust dippers for £5.00."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Pizza Pilgrims have a breakfast menu?",
+      "answer": "No, Pizza Pilgrims operates as an all-day pizzeria starting service from 12:00 PM daily. They do not maintain a dedicated early morning breakfast menu across standard pizzerias."
+    },
+    {
+      "question": "What vegetarian and vegan options are available at Pizza Pilgrims?",
+      "answer": "Pizza Pilgrims offers fully vegan pizzas like the Marinara Extra, Vegan Margherita, and Pizz’ & Love. Dairy cheese can also be swapped for plant-based burrata/mozzarella on pizzas at no additional charge. Vegetarian choices include the Mushroom & Truffle, Smoky Aubergine Parmigiana, and The 8-Cheese pizza."
+    },
+    {
+      "question": "Does Pizza Pilgrims offer gluten-free pizza bases?",
+      "answer": "Yes, gluten-free pizza bases are available for a £2.00 surcharge across almost all pizza options (excluding the Carbonara Pizza). However, because authentic pizzerias store and handle flour in open kitchen environments, strict coeliac cross-contamination risks exist."
+    },
+    {
+      "question": "Are delivery prices different from in-store menu prices?",
+      "answer": "Yes, menu prices on third-party delivery platforms such as Deliveroo, Uber Eats, and Just Eat carry an approximate 15% to 20% price markup compared to in-store and Click & Collect pricing."
+    }
+  ],
+  "locations": {
+    "summary": "",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "rudys-pizza",
+    "franco-manca",
+    "pizza-express"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/pizza-pilgrims/"
+  ]
+}

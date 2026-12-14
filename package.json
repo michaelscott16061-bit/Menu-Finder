@@ -1,0 +1,15 @@
+{
+  "name": "menufinder",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate-restaurant.mjs",
+    "build": "node scripts/build.mjs",
+    "extract": "node scripts/extract-from-wp.mjs",
+    "deploy": "npm run build && npx wrangler pages deploy dist --project-name menufinder"
+  },
+  "devDependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

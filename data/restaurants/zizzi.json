@@ -1,0 +1,389 @@
+{
+  "slug": "zizzi",
+  "legacySlug": null,
+  "name": "Zizzi",
+  "cuisine": "Italian",
+  "cuisineSlug": "italian",
+  "subCuisines": [
+    "Rustica Pizza",
+    "Pasta"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£20",
+  "lastVerified": "2026-11-23",
+  "metaTitle": "Zizzi Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Zizzi UK menu with 24 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Welcome to the updated menu and pricing guide for Zizzi Italian Restaurant. Explore our authentic Italian dishes, rustica pizzas, pasta, delicious desserts, breakfast offerings, and extensive vegetarian, vegan, and gluten-free choices across UK locations.",
+  "stats": {
+    "totalItems": 24,
+    "totalSections": 5,
+    "minPrice": 3.6,
+    "maxPrice": 17.25,
+    "avgMainPrice": 13.01,
+    "avgCalories": 664,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 15,
+    "veganCount": 9,
+    "gfCount": 3
+  },
+  "sections": [
+    {
+      "id": "mains",
+      "title": "Mains",
+      "description": "",
+      "items": [
+        {
+          "name": "Rustica Margherita Pizza",
+          "description": "Crisp long Rustica base with rich tomato sauce, melted mozzarella, and fresh basil.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "910 kcal",
+          "calories": 910,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rustica Piccante Pizza",
+          "description": "Spicy pepperoni, fresh chillies, mozzarella, tomato sauce, and a drizzle of chilli honey.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "1120 kcal",
+          "calories": 1120,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Rustica Chicken Calabrese Pizza",
+          "description": "Spiced chicken, ‘Nduja sausage, hot green chillies, mozzarella, and roasted peppers.",
+          "priceText": "£16.25",
+          "priceMin": 16.25,
+          "priceMax": 16.25,
+          "caloriesText": "1050 kcal",
+          "calories": 1050,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Rustica Meat Softie Pizza",
+          "description": "Slow-cooked pulled pork, spicy salami, mozzarella, and smoky barbecue-infused tomato sauce.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "1180 kcal",
+          "calories": 1180,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Classic Pepperoni Pizza",
+          "description": "Traditional hand-stretched pizza base topped with tomato sauce, mozzarella, and cured pepperoni.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "860 kcal",
+          "calories": 860,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Spaghetti Bolognese",
+          "description": "Our classic slow-cooked beef ragu served over authentic bronze-die spaghetti.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Lasagne Rustica",
+          "description": "Layered pasta with slow-cooked beef ragu, creamy béchamel, and melted mozzarella.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "790 kcal",
+          "calories": 790,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "King Prawn & Salmon Linguine",
+          "description": "Pan-seared king prawns and diced salmon in a creamy seafood and cherry tomato sauce.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "730 kcal",
+          "calories": 730,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Spezzatino",
+          "description": "Oven-roasted chicken breast in a creamy mushroom, rosemary, and white wine sauce, served with roasted potatoes.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "810 kcal",
+          "calories": 810,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "zizzi-breakfast-menu",
+      "title": "Zizzi Breakfast Menu",
+      "description": "Select Zizzi locations feature breakfast and brunch offerings, featuring Italian-inspired morning pastries, artisan coffee, sourdough dishes, and cooked breakfast items available from opening hours.",
+      "items": [
+        {
+          "name": "Italian Breakfast Rustica",
+          "description": "Traditional Italian inspired breakfast pastry with sun-dried tomatoes, spinach, and scrambled eggs.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Avocado & Poached Egg Sourdough",
+          "description": "Smashed avocado, chilli flakes, and free-range poached eggs on toasted artisan sourdough.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Prosciutto & Egg Brioche",
+          "description": "Crispy prosciutto ham, fried free-range egg, and melted Italian cheese served in a toasted brioche bun.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "zizzi-vegetarian-and-vegan-options",
+      "title": "Zizzi Vegetarian & Vegan Options",
+      "description": "Zizzi offers an extensive plant-based menu featuring melting vegan MozzaRisella cheese, jackfruit toppings, lentils ragu, and certified vegan desserts prepared carefully to minimize cross-contamination.",
+      "items": [
+        {
+          "name": "Vegan Rustica Margherita Pizza",
+          "description": "Extended crisp Rustica base with pomodoro sauce, melting vegan MozzaRisella cheese, and fresh basil.",
+          "priceText": "£14.25",
+          "priceMin": 14.25,
+          "priceMax": 14.25,
+          "caloriesText": "890 kcal",
+          "calories": 890,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Lentil Ragu",
+          "description": "Rich lentil and vegetable ragu tossed with linguine pasta and topped with herbed breadcrumbs.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "620 kcal",
+          "calories": 620,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Meatless Meatball Penne",
+          "description": "Plant-based meatballs in a slow-cooked garlic and tomato sauce with penne pasta and fresh basil.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "710 kcal",
+          "calories": 710,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Chili Jackfruit Rustica Pizza",
+          "description": "Pulled jackfruit, slow-roasted tomatoes, vegan MozzaRisella, and fresh red chilli.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "930 kcal",
+          "calories": 930,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-extras",
+      "title": "Sides & Extras",
+      "description": "",
+      "items": [
+        {
+          "name": "Garlic Bread with Mozzarella",
+          "description": "Freshly baked oven-roasted garlic bread loaded with melted Italian mozzarella.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mixed Italian Salad",
+          "description": "Mixed leaves, cherry tomatoes, cucumber, and house vinaigrette dressing.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "140 kcal",
+          "calories": 140,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Rosemary Potatoes",
+          "description": "Oven-roasted potato cubes seasoned with sea salt and fresh rosemary.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Zucchini Fries",
+          "description": "Crispy battered courgette sticks served with garlic aioli dipping sauce.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks-and-desserts",
+      "title": "Drinks & Desserts",
+      "description": "",
+      "items": [
+        {
+          "name": "Tiramisu",
+          "description": "Traditional Italian dessert with savoiardi biscuits dipped in coffee, layered with mascarpone cream and cocoa.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Melt Pudding",
+          "description": "Warm chocolate cake with a molten chocolate centre, served with vanilla gelato.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "580 kcal",
+          "calories": 580,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Sparkling Water",
+          "description": "Classic Italian sparkling mineral water (750ml).",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Italian Limonata Soda",
+          "description": "Refreshing sparkling lemon beverage (330ml).",
+          "priceText": "£3.60",
+          "priceMin": 3.6,
+          "priceMax": 3.6,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Does Zizzi have a breakfast menu?",
+      "answer": "Selected Zizzi restaurants offer breakfast and brunch menus featuring sourdough toasts, pastries, coffee, and breakfast rustica items, typically served from opening until 11:30 AM."
+    },
+    {
+      "question": "What vegetarian and vegan options are available at Zizzi?",
+      "answer": "Zizzi features an extensive plant-based menu nationwide including vegan Rustica pizzas topped with MozzaRisella cheese, vegan lentil ragu, meatless penne, crisp side salads, and dairy-free desserts."
+    }
+  ],
+  "locations": {
+    "summary": "Zizzi Italian Restaurants UK Operating nationwide across major UK towns, city centres, and shopping destinations. Average Rating: 4.4 Stars (🍽️ Italian restaurant) Hours: Standard opening hours 11:30 AM · Closes 10:00 PM – 11:00 PM (Varies by location)",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "prezzo",
+    "ask-italian",
+    "bella-italia"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/zizzi/"
+  ]
+}

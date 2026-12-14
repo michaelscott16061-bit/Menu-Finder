@@ -1,0 +1,915 @@
+{
+  "slug": "bella-italia",
+  "legacySlug": null,
+  "name": "Bella Italia",
+  "cuisine": "Italian",
+  "cuisineSlug": "italian",
+  "subCuisines": [
+    "Family Italian",
+    "Pasta & Pinsa"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£19",
+  "lastVerified": "2026-11-23",
+  "metaTitle": "Bella Italia Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Bella Italia UK menu with 58 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Bella Italia serves casual Italian-inspired dining across the UK, best known for classic pasta dishes, hand-stretched pizzas and calzones, Garlic Dough Balls, and family meal bundles. Standard mains generally range from £10.29 to £20.49 with calorie counts spanning from light sides up to over 1,200 kcal depending on the dish and ordering channel.",
+  "stats": {
+    "totalItems": 58,
+    "totalSections": 8,
+    "minPrice": 0.75,
+    "maxPrice": 17.99,
+    "avgMainPrice": 12.77,
+    "avgCalories": 623,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 34,
+    "veganCount": 17,
+    "gfCount": 12
+  },
+  "sections": [
+    {
+      "id": "starters-and-sides",
+      "title": "Starters & Sides",
+      "description": "Shareable starters, breads, salads, fries, and dipping sauces to kick off a meal or accompany mains.",
+      "items": [
+        {
+          "name": "Garlic Dough Balls",
+          "description": "Oven-baked dough balls served with garlic butter or dip (gluten-free and vegan options available on request at select sites).",
+          "priceText": "£4.99–£7.49",
+          "priceMin": 4.99,
+          "priceMax": 7.49,
+          "caloriesText": "486 kcal",
+          "calories": 486,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option available",
+            "Gluten-free option available"
+          ]
+        },
+        {
+          "name": "Garlic Ciabatta",
+          "description": "Baked Italian bread with garlic butter.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mozzarella & Garlic Flatbread",
+          "description": "Flatbread topped with garlic and melted mozzarella.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "279 kcal",
+          "calories": 279,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramelised Onion Flatbread",
+          "description": "Flatbread topped with sweet caramelised onions and melted mozzarella (gluten-free option reported on select menus at 609 kcal).",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "624 kcal",
+          "calories": 624,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option available"
+          ]
+        },
+        {
+          "name": "Caprese Salad",
+          "description": "Sliced mozzarella and plum tomato with rocket and basil dressing.",
+          "priceText": "£8.29",
+          "priceMin": 8.29,
+          "priceMax": 8.29,
+          "caloriesText": "384 kcal",
+          "calories": 384,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Calamari",
+          "description": "Crispy breaded squid rings.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "432 kcal",
+          "calories": 432,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "King Prawns (Starter)",
+          "description": "Garlic and herb or bisque-style starter prawns.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Mozzarella Sticks",
+          "description": "Breaded melted mozzarella sticks.",
+          "priceText": "£8.29",
+          "priceMin": 8.29,
+          "priceMax": 8.29,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fries",
+          "description": "Classic skin-on or seasoned fries (calorie counts vary by portion and seasoning).",
+          "priceText": "£3.99–£5.49",
+          "priceMin": 3.99,
+          "priceMax": 5.49,
+          "caloriesText": "266–540 kcal",
+          "calories": 266,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweet Potato Fries",
+          "description": "Crispy sweet potato fries.",
+          "priceText": "£4.99–£6.49",
+          "priceMin": 4.99,
+          "priceMax": 6.49,
+          "caloriesText": "330–509 kcal",
+          "calories": 330,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bacon, Cheese & Onion Loaded Fries",
+          "description": "Fries topped with bacon, cheese sauce, and crispy onions.",
+          "priceText": "£7.59",
+          "priceMin": 7.59,
+          "priceMax": 7.59,
+          "caloriesText": "650–752 kcal",
+          "calories": 650,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mac & Cheese (Side)",
+          "description": "Creamy cheese macaroni side.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Mixed Salad / Tenderstem Broccoli / Coleslaw",
+          "description": "Side vegetables and salads (vegan options vary by item/dressing).",
+          "priceText": "£2.99–£3.99",
+          "priceMin": 2.99,
+          "priceMax": 3.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable",
+            "Vegan option available"
+          ]
+        },
+        {
+          "name": "Dips (Garlic & Herb, Buffalo Hot Sauce, BBQ, Blue Cheese)",
+          "description": "Individual dipping sauces (Blue Cheese ~230 kcal, Buffalo Hot Sauce ~18 kcal, Garlic & Herb ~116–187 kcal).",
+          "priceText": "£0.75",
+          "priceMin": 0.75,
+          "priceMax": 0.75,
+          "caloriesText": "18–230 kcal",
+          "calories": 18,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pasta-and-baked-mains",
+      "title": "Pasta & Baked Mains",
+      "description": "Traditional and modern Italian pasta dishes, baked lasagne, and filled tortellini options.",
+      "items": [
+        {
+          "name": "Lentil Ragu Pasta",
+          "description": "Plant-based lentil ragu served with pasta (protein-enriched version listed around £16.99).",
+          "priceText": "£15.29–£15.99",
+          "priceMin": 15.29,
+          "priceMax": 15.99,
+          "caloriesText": "819 kcal",
+          "calories": 819,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pomodoro con Bufala / Pomodoro Mozzarella Pasta",
+          "description": "Tomato and mozzarella pasta dish.",
+          "priceText": "£10.29–£15.29",
+          "priceMin": 10.29,
+          "priceMax": 15.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable",
+            "Vegan option available"
+          ]
+        },
+        {
+          "name": "Bolognese Pasta",
+          "description": "Traditional meat ragu served over pasta (gluten-free and protein-enriched options available at select locations).",
+          "priceText": "£11.79–£16.49",
+          "priceMin": 11.79,
+          "priceMax": 16.49,
+          "caloriesText": "769 kcal",
+          "calories": 769,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option available"
+          ]
+        },
+        {
+          "name": "Carbonara Pasta",
+          "description": "Creamy sauce with Italian cheese, black pepper, and pancetta/bacon lardons (gluten-free option available on request at select sites; protein-enriched version ~£18.49).",
+          "priceText": "£13.99–£16.99",
+          "priceMin": 13.99,
+          "priceMax": 16.99,
+          "caloriesText": "797–913 kcal",
+          "calories": 797,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option available"
+          ]
+        },
+        {
+          "name": "Goats Cheese Pasta",
+          "description": "Pasta with goats cheese in a savoury sauce.",
+          "priceText": "£16.99–£18.39",
+          "priceMin": 16.99,
+          "priceMax": 18.39,
+          "caloriesText": "792 kcal",
+          "calories": 792,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spicy Sausage Pasta",
+          "description": "Pasta with spiced sausage in a rich sauce.",
+          "priceText": "£17.29–£18.19",
+          "priceMin": 17.29,
+          "priceMax": 18.19,
+          "caloriesText": "937 kcal",
+          "calories": 937,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pollo Cacciatore Pasta",
+          "description": "Chicken, pancetta, and Mediterranean herbs/tomatoes with pasta.",
+          "priceText": "£13.59–£18.39",
+          "priceMin": 13.59,
+          "priceMax": 18.39,
+          "caloriesText": "874 kcal",
+          "calories": 874,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pollo Funghi Pasta",
+          "description": "Chicken and mushrooms in a creamy sauce.",
+          "priceText": "£11.79–£18.69",
+          "priceMin": 11.79,
+          "priceMax": 18.69,
+          "caloriesText": "727 kcal",
+          "calories": 727,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Gamberoni (King Prawn) Pasta",
+          "description": "King prawn pasta in a rich tomato/bisque sauce.",
+          "priceText": "£14.59–£20.49",
+          "priceMin": 14.59,
+          "priceMax": 20.49,
+          "caloriesText": "797 kcal",
+          "calories": 797,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Beef & Red Wine Tortellini",
+          "description": "Filled tortellini in a beef and red wine sauce.",
+          "priceText": "£15.99–£20.39",
+          "priceMin": 15.99,
+          "priceMax": 20.39,
+          "caloriesText": "601–746 kcal",
+          "calories": 601,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Lasagne",
+          "description": "Baked layered pasta with beef ragu, béchamel, and melted mozzarella.",
+          "priceText": "£13.09–£17.99",
+          "priceMin": 13.09,
+          "priceMax": 17.99,
+          "caloriesText": "647 kcal",
+          "calories": 647,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Marco Polo Pasta",
+          "description": "Signature creamy pasta dish.",
+          "priceText": "£17.49–£20.39",
+          "priceMin": 17.49,
+          "priceMax": 20.39,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pizza-pinsa-and-calzone",
+      "title": "Pizza, Pinsa & Calzone",
+      "description": "Classic pizzas, elongated pinsa crusts, and folded calzones with vegetarian and meat toppings.",
+      "items": [
+        {
+          "name": "Margherita Pizza",
+          "description": "Classic tomato and mozzarella pizza (gluten-free base options available at select sites).",
+          "priceText": "£10.29–£14.49",
+          "priceMin": 10.29,
+          "priceMax": 14.49,
+          "caloriesText": "841 kcal",
+          "calories": 841,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option available"
+          ]
+        },
+        {
+          "name": "Vegetariana Pizza",
+          "description": "Vegetable-topped pizza with mozzarella and tomato base.",
+          "priceText": "£11.79–£16.29",
+          "priceMin": 11.79,
+          "priceMax": 16.29,
+          "caloriesText": "868 kcal",
+          "calories": 868,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "description": "Tomato and mozzarella pizza topped with pepperoni.",
+          "priceText": "£12.29–£16.49",
+          "priceMin": 12.29,
+          "priceMax": 16.49,
+          "caloriesText": "1013 kcal",
+          "calories": 1013,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken, Ham & Mushroom Pizza",
+          "description": "Classic combination pizza with chicken, ham, and mushrooms.",
+          "priceText": "£16.29–£17.69",
+          "priceMin": 16.29,
+          "priceMax": 17.69,
+          "caloriesText": "954–981 kcal",
+          "calories": 954,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "BBQ Double Chicken Pizza",
+          "description": "Pizza topped with BBQ sauce and chicken.",
+          "priceText": "£17.99–£19.29",
+          "priceMin": 17.99,
+          "priceMax": 19.29,
+          "caloriesText": "1170 kcal",
+          "calories": 1170,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Spicy Sausage & Chicken Pizza",
+          "description": "Spiced sausage and chicken pizza.",
+          "priceText": "£17.99",
+          "priceMin": 17.99,
+          "priceMax": 17.99,
+          "caloriesText": "1204 kcal",
+          "calories": 1204,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Meat Feast Pizza",
+          "description": "Assorted cured and cooked meats on pizza.",
+          "priceText": "£15.79–£18.99",
+          "priceMin": 15.79,
+          "priceMax": 18.99,
+          "caloriesText": "1261 kcal",
+          "calories": 1261,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veggie Calzone",
+          "description": "Folded pizza dough stuffed with vegetables, cheese, and sauce.",
+          "priceText": "£16.99–£18.39",
+          "priceMin": 16.99,
+          "priceMax": 18.39,
+          "caloriesText": "1204 kcal",
+          "calories": 1204,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ultimate Calzone",
+          "description": "Folded calzone loaded with mixed meats and cheese.",
+          "priceText": "£11.79–£19.89",
+          "priceMin": 11.79,
+          "priceMax": 19.89,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Pinsa Varieties (e.g., Queen Margherita, Pollo Pancetta, Piccante, Tropicale)",
+          "description": "Elongated pinsa crust pizzas with varied toppings (vegetarian options vary by topping).",
+          "priceText": "£13.29–£15.79",
+          "priceMin": 13.29,
+          "priceMax": 15.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable",
+            "Vegetarian option available"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grills-burgers-and-salads",
+      "title": "Grills, Burgers & Salads",
+      "description": "Alternative main courses including breaded chicken, burgers, and main Caesar salad.",
+      "items": [
+        {
+          "name": "Chicken Milanese",
+          "description": "Breaded chicken main course.",
+          "priceText": "£15.79–£19.29",
+          "priceMin": 15.79,
+          "priceMax": 19.29,
+          "caloriesText": "733 kcal",
+          "calories": 733,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Buttermilk / Grilled Chicken Burger",
+          "description": "Chicken burger served in a bun.",
+          "priceText": "£14.29–£17.79",
+          "priceMin": 14.29,
+          "priceMax": 17.79,
+          "caloriesText": "941 kcal",
+          "calories": 941,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheeseburger",
+          "description": "Beef burger with cheese.",
+          "priceText": "£14.29–£18.39",
+          "priceMin": 14.29,
+          "priceMax": 18.39,
+          "caloriesText": "962 kcal",
+          "calories": 962,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Caesar Salad",
+          "description": "Caesar salad topped with chicken (gluten-free variation reported around 564 kcal).",
+          "priceText": "£12.79",
+          "priceMin": 12.79,
+          "priceMax": 12.79,
+          "caloriesText": "564–679 kcal",
+          "calories": 564,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option available"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-menu",
+      "title": "Kids Menu",
+      "description": "Smaller or larger (“50% bigger”) portions tailored for children, with dine-in meal deals often bundling starter, main, dessert, and drink.",
+      "items": [
+        {
+          "name": "Kids Margherita Pizza / Pasta Picks (Bolognese, Tomato, Three Cheese, Mushroom) / Little Favourites (Fish Fingers, Chicken Crunchies, Vegan Nuggets)",
+          "description": "Available in smaller or larger (“50% bigger”) portions; dine-in kids meals typically include starter, main, dessert, and drink under promotions.",
+          "priceText": "£9.79–£9.99",
+          "priceMin": 9.79,
+          "priceMax": 9.99,
+          "caloriesText": "276–430 kcal",
+          "calories": 276,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Sweet Italian finishers including tiramisu, brownies, cookie dough, cheesecakes, and gelato.",
+      "items": [
+        {
+          "name": "Tiramisu",
+          "description": "Coffee and Marsala-soaked sponge with mascarpone and cocoa (contains alcohol).",
+          "priceText": "£5.79",
+          "priceMin": 5.79,
+          "priceMax": 5.79,
+          "caloriesText": "403–450 kcal",
+          "calories": 403,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie",
+          "description": "Chocolate brownie served warm or with gelato/sauces depending on menu format.",
+          "priceText": "£4.50–£8.49",
+          "priceMin": 4.5,
+          "priceMax": 8.49,
+          "caloriesText": "385–710 kcal",
+          "calories": 385,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cookie Dough",
+          "description": "Warm baked cookie dough dessert (select vegan cookie dough options available).",
+          "priceText": "£6.49–£8.79",
+          "priceMin": 6.49,
+          "priceMax": 8.79,
+          "caloriesText": "220–680 kcal",
+          "calories": 220,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Vegan option available"
+          ]
+        },
+        {
+          "name": "Lemon / Caramel Cheesecake",
+          "description": "Cheesecake dessert option.",
+          "priceText": "£6.29–£8.49",
+          "priceMin": 6.29,
+          "priceMax": 8.49,
+          "caloriesText": "390–650 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baked Brookie",
+          "description": "Brownie-cookie hybrid dessert.",
+          "priceText": "£9.79",
+          "priceMin": 9.79,
+          "priceMax": 9.79,
+          "caloriesText": "475 kcal",
+          "calories": 475,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gelato (Scoops / Sundaes / Sandwich / Choux Bun)",
+          "description": "Italian gelato options (scoops and selected desserts are gluten-free; check toppings/cones).",
+          "priceText": "£5.49–£6.79",
+          "priceMin": 5.49,
+          "priceMax": 6.79,
+          "caloriesText": "330–740 kcal",
+          "calories": 330,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Drinks",
+      "description": "Soft drinks, bottled waters, beers, ciders, and wines available across dine-in and delivery menus.",
+      "items": [
+        {
+          "name": "Soft Drinks (Diet Coke, Coca-Cola 330ml, San Pellegrino, Still/Sparkling Water)",
+          "description": "Standard soft drinks and bottled waters.",
+          "priceText": "£2.99–£3.59",
+          "priceMin": 2.99,
+          "priceMax": 3.59,
+          "caloriesText": "0–1 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beer, Cider & Wine (Birra Moretti, Birra Moretti 0%, Cruzcampo, Old Mout Cider, Bottles of Wine/Prosecco)",
+          "description": "Alcoholic and alcohol-free drinks available by bottle/glass.",
+          "priceText": "£4.99–£31.30",
+          "priceMin": 4.99,
+          "priceMax": 31.3,
+          "caloriesText": "66–244 kcal",
+          "calories": 66,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bella-italia-vegetarian-and-vegan-options",
+      "title": "Bella Italia Vegetarian & Vegan Options",
+      "description": "Highlights of plant-based and vegetarian choices across starters, sides, mains, kids meals, and desserts.",
+      "items": [
+        {
+          "name": "Lentil Ragu Pasta",
+          "description": "Plant-based lentil ragu served with pasta (protein-enriched version listed around £16.99).",
+          "priceText": "£15.29–£15.99",
+          "priceMin": 15.29,
+          "priceMax": 15.99,
+          "caloriesText": "819 kcal",
+          "calories": 819,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pomodoro con Bufala / Pomodoro Mozzarella Pasta",
+          "description": "Tomato and mozzarella pasta dish with vegan options on request at participating sites.",
+          "priceText": "£10.29–£15.29",
+          "priceMin": 10.29,
+          "priceMax": 15.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable",
+            "Vegan option available"
+          ]
+        },
+        {
+          "name": "Garlic Dough Balls",
+          "description": "Oven-baked dough balls served with garlic butter or dip (vegan options available on request at select sites).",
+          "priceText": "£4.99–£7.49",
+          "priceMin": 4.99,
+          "priceMax": 7.49,
+          "caloriesText": "486 kcal",
+          "calories": 486,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Vegan option available"
+          ]
+        },
+        {
+          "name": "Margherita & Vegetariana Pizzas",
+          "description": "Classic tomato and mozzarella or vegetable-topped pizzas with plant-based swaps available at select locations.",
+          "priceText": "£10.29–£16.29",
+          "priceMin": 10.29,
+          "priceMax": 16.29,
+          "caloriesText": "841–868 kcal",
+          "calories": 841,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Vegan option available"
+          ]
+        },
+        {
+          "name": "Fries & Sweet Potato Fries",
+          "description": "Crispy fries and sweet potato fries suitable for plant-based diners.",
+          "priceText": "£3.99–£6.49",
+          "priceMin": 3.99,
+          "priceMax": 6.49,
+          "caloriesText": "266–540 kcal",
+          "calories": 266,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kids Vegan Nuggets & Pasta Picks",
+          "description": "Plant-based breaded nuggets and vegetarian kids pasta or pizza selections.",
+          "priceText": "£9.79–£9.99",
+          "priceMin": 9.79,
+          "priceMax": 9.99,
+          "caloriesText": "276–430 kcal",
+          "calories": 276,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cookie Dough (Vegan Options)",
+          "description": "Warm baked cookie dough dessert with select vegan cookie dough options available.",
+          "priceText": "£6.49–£8.79",
+          "priceMin": 6.49,
+          "priceMax": 8.79,
+          "caloriesText": "220–680 kcal",
+          "calories": 220,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Vegan option available"
+          ]
+        },
+        {
+          "name": "Vegan Cheese & Plant-Based Swaps",
+          "description": "Dairy-free cheese and plant-based adaptations are offered on selected pizzas, pastas, and dough balls at participating UK venues.",
+          "priceText": "",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Gluten-Free Bases & Pasta Options",
+          "description": "Gluten-free pizza bases, pasta options, and selected salads or gelato scoops are available at select sites upon request.",
+          "priceText": "",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How much do Bella Italia mains and deals cost?",
+      "answer": "Most standard main courses range from £10.29 to £20.49 depending on the dish and venue. Weekday lunch specials (Monday to Friday, 12:00 PM to 4:00 PM) typically feature select mains with a soft drink starting around £9.00, with select lunch pasta bowls around £8.00."
+    },
+    {
+      "question": "Does Bella Italia serve a breakfast menu?",
+      "answer": "Bella Italia focuses on lunchtime, afternoon, and evening casual dining rather than a dedicated morning breakfast menu, with typical opening hours starting around 11:00 AM."
+    },
+    {
+      "question": "What vegetarian and vegan options are available?",
+      "answer": "Vegetarians can choose from dishes such as Margherita Pizza, Vegetariana Pizza, Goats Cheese Pasta, Caprese Salad, and desserts like Tiramisu or Cookie Dough. Vegan diners have options including Lentil Ragu Pasta, fries, Kids Vegan Nuggets, and select plant-based swaps or desserts depending on the location."
+    },
+    {
+      "question": "Are gluten-free options available?",
+      "answer": "Yes, gluten-free pizza bases, selected pasta dishes, fries, Caprese Salad, and certain gelato choices are available at participating locations, though availability varies by site and kitchen setup."
+    },
+    {
+      "question": "Are there kids menu options and family promotions?",
+      "answer": "Yes, the kids menu includes Margherita Pizza, pasta choices, and Little Favourites such as Fish Fingers, Chicken Crunchies, and Vegan Nuggets, typically priced around £9.79 to £9.99 standalone or on delivery. Dine-in promotions such as Kids Eat Free on qualifying days (such as Sunday to Thursday) often bundle a starter, main, dessert, and drink with a paying adult main."
+    },
+    {
+      "question": "How accurate are the listed calorie counts?",
+      "answer": "Calorie figures are based on publicly reported nutritional data and range from under 100 kcal for light sides or diet drinks to over 1,200 kcal for loaded pizzas and calzones. Actual calories can vary with recipe updates, portion sizes, sauces, or dietary substitutions."
+    },
+    {
+      "question": "Why do prices vary between locations and delivery apps?",
+      "answer": "Prices differ across UK high-street, retail park, and city-centre branches, as well as between dine-in and delivery platforms such as Deliveroo, Uber Eats, and Just Eat, where menu prices are commonly around 10% to 25% higher alongside delivery and service fees."
+    },
+    {
+      "question": "How should diners with allergies handle ordering?",
+      "answer": "Because kitchens handle common allergens and share preparation spaces, cross-contamination is possible. Always check the latest allergen guide and confirm ingredients directly with the team before ordering."
+    }
+  ],
+  "locations": {
+    "summary": "Bella Italia operates approximately 68 to 70+ UK restaurants across England, Scotland, and the Channel Islands, including major hubs in London, Liverpool, Manchester, Birmingham, Bristol, Edinburgh, York, Milton Keynes, Brighton, Blackpool, Bolton, Lancaster, and Chester. Typical opening hours are 11:00 AM to 10:00 PM Sunday to Thursday and 11:00 AM to 11:00 PM Friday to Saturday, though individual branch times vary. 39 Ranelagh St, Liverpool L1 1JP — City-centre restaurant serving pasta, pizza, and Italian-inspired mains; typically open until 10:00 PM (4.4 stars). 29 Eastgate St, Chester CH1 1LG — Central Chester venue offering full casual dining across pasta, pizza, and family-friendly courses; typically open until 9:00 PM (4.2 stars). 75 Victoria St, Blackpool FY1 4RJ — Central Blackpool branch catering to locals and visitors with casual Italian mains and desserts; typically open until 10:00 PM (4.4 stars). Middle Brook Retail Park, Unit 23 The Linkway, Horwich, Bolton BL6 6JA — Retail park location suited to shoppers and families; typically open until 9:30 PM (4.3 stars). 26-28 Church St, Lancaster LA1 1LH — Church Street location offering dine-in Italian dishes and family options.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "prezzo",
+    "zizzi",
+    "ask-italian"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/bella-italia/"
+  ]
+}

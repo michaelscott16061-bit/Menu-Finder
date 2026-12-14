@@ -1,0 +1,721 @@
+{
+  "slug": "slim-chickens",
+  "legacySlug": null,
+  "name": "Slim Chickens",
+  "cuisine": "Fast Food",
+  "cuisineSlug": "fast-food",
+  "subCuisines": [
+    "Fried Chicken",
+    "American"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£9–£18",
+  "lastVerified": "2026-11-23",
+  "metaTitle": "Slim Chickens Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Slim Chickens UK menu with 50 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Slim Chickens is an American fast-casual chain in the UK best known for buttermilk-marinated hand-breaded chicken tenders, crispy wings, Texas toast, and hand-spun milkshakes. Solo tenders and wings start around £4.45 to £11.45, while standard meal combos typically range from £11.25 to £19.25 with calories varying by portion size, sauces, and sides.",
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 7,
+    "minPrice": 1.5,
+    "maxPrice": 17.25,
+    "avgMainPrice": 11.89,
+    "avgCalories": 624,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 15,
+    "veganCount": 9,
+    "gfCount": 3
+  },
+  "sections": [
+    {
+      "id": "tenders-and-tender-meals",
+      "title": "Tenders & Tender Meals",
+      "description": "Buttermilk-marinated hand-breaded tenders, plant-based tenders, and meal combos served with fries, Texas toast, sauce, and a drink.",
+      "items": [
+        {
+          "name": "3 Tenders (Solo)",
+          "description": "Three buttermilk-marinated hand-breaded chicken tenders.",
+          "priceText": "£4.95–£6.95",
+          "priceMin": 4.95,
+          "priceMax": 6.95,
+          "caloriesText": "228–241 kcal",
+          "calories": 228,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "5 Tenders (Solo)",
+          "description": "Five buttermilk-marinated hand-breaded chicken tenders.",
+          "priceText": "£9.45",
+          "priceMin": 9.45,
+          "priceMax": 9.45,
+          "caloriesText": "379–393 kcal",
+          "calories": 379,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "7 Tenders (Solo)",
+          "description": "Seven buttermilk-marinated hand-breaded chicken tenders.",
+          "priceText": "£11.45",
+          "priceMin": 11.45,
+          "priceMax": 11.45,
+          "caloriesText": "531–559 kcal",
+          "calories": 531,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "3 Tender Meal",
+          "description": "Three chicken tenders with fries, Texas toast, sauce, and drink.",
+          "priceText": "£11.25–£12.00",
+          "priceMin": 11.25,
+          "priceMax": 12,
+          "caloriesText": "646–890 kcal",
+          "calories": 646,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "4 Tender Meal",
+          "description": "Four chicken tenders with fries, Texas toast, sauce, and drink.",
+          "priceText": "£12.75–£13.75",
+          "priceMin": 12.75,
+          "priceMax": 13.75,
+          "caloriesText": "721–1012 kcal",
+          "calories": 721,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "5 Tender Meal",
+          "description": "Five chicken tenders with fries, Texas toast, sauce, and drink.",
+          "priceText": "£13.75–£14.75",
+          "priceMin": 13.75,
+          "priceMax": 14.75,
+          "caloriesText": "757–1134 kcal",
+          "calories": 757,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "7 Tender Meal",
+          "description": "Seven chicken tenders with fries, Texas toast, sauce, and drink.",
+          "priceText": "£15.25–£16.00",
+          "priceMin": 15.25,
+          "priceMax": 16,
+          "caloriesText": "1099–1524 kcal",
+          "calories": 1099,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based 3 Tender Meal",
+          "description": "TiNDLE oatmilk-marinated plant-based tenders with fries, sauce, and drink (not served with Texas toast).",
+          "priceText": "£12.75–£13.25",
+          "priceMin": 12.75,
+          "priceMax": 13.25,
+          "caloriesText": "832–851 kcal",
+          "calories": 832,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wings-boneless-bites-and-combos",
+      "title": "Wings, Boneless Bites & Combos",
+      "description": "Crispy wings tossed in sauces or rubs, boneless bites, and combination meals with fries, Texas toast, sauce, and a drink.",
+      "items": [
+        {
+          "name": "3 Wings (Solo)",
+          "description": "Three chicken wings tossed in choice of sauce or rub.",
+          "priceText": "£4.45–£6.45",
+          "priceMin": 4.45,
+          "priceMax": 6.45,
+          "caloriesText": "288–290 kcal",
+          "calories": 288,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "6 Wings (Solo)",
+          "description": "Six chicken wings tossed in choice of sauce or rub.",
+          "priceText": "£8.45",
+          "priceMin": 8.45,
+          "priceMax": 8.45,
+          "caloriesText": "576–608 kcal",
+          "calories": 576,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "6 Boneless Bites (Solo)",
+          "description": "Six cooked-to-order boneless chicken bites with dipping sauce.",
+          "priceText": "£8.45–£8.95",
+          "priceMin": 8.45,
+          "priceMax": 8.95,
+          "caloriesText": "294–297 kcal",
+          "calories": 294,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "10 Boneless Bites (Solo)",
+          "description": "Ten cooked-to-order boneless chicken bites with dipping sauce.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "6 Wings Meal",
+          "description": "Six wings with fries, Texas toast, sauce, and drink.",
+          "priceText": "£12.85–£13.75",
+          "priceMin": 12.85,
+          "priceMax": 13.75,
+          "caloriesText": "998–1139 kcal",
+          "calories": 998,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "8 Wings Meal",
+          "description": "Eight wings with fries, Texas toast, sauce, and drink.",
+          "priceText": "£14.75–£15.75",
+          "priceMin": 14.75,
+          "priceMax": 15.75,
+          "caloriesText": "938–1379 kcal",
+          "calories": 938,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "10 Wings Meal",
+          "description": "Ten wings with fries, Texas toast, sauce, and drink.",
+          "priceText": "£16.25–£17.75",
+          "priceMin": 16.25,
+          "priceMax": 17.75,
+          "caloriesText": "1089–1769 kcal",
+          "calories": 1089,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "6 Boneless Bites Meal",
+          "description": "Six boneless bites with fries, Texas toast, sauce, and drink.",
+          "priceText": "£12.85",
+          "priceMin": 12.85,
+          "priceMax": 12.85,
+          "caloriesText": "712–717 kcal",
+          "calories": 712,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "8 Boneless Bites Meal",
+          "description": "Eight boneless bites with fries, Texas toast, sauce, and drink.",
+          "priceText": "£14.85",
+          "priceMin": 14.85,
+          "priceMax": 14.85,
+          "caloriesText": "770–775 kcal",
+          "calories": 770,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "10 Boneless Bites Meal",
+          "description": "Ten boneless bites with fries, Texas toast, sauce, and drink.",
+          "priceText": "£16.35–£17.75",
+          "priceMin": 16.35,
+          "priceMax": 17.75,
+          "caloriesText": "1072 kcal",
+          "calories": 1072,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "3 & 3 Meal (3 Tenders & 3 Wings)",
+          "description": "Three tenders and three wings with fries, Texas toast, sauce, and drink.",
+          "priceText": "£14.85–£15.25",
+          "priceMin": 14.85,
+          "priceMax": 15.25,
+          "caloriesText": "936–1165 kcal",
+          "calories": 936,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "5 & 5 Meal (5 Tenders & 5 Wings)",
+          "description": "Five tenders and five wings with fries, Texas toast, sauce, and drink.",
+          "priceText": "£17.25–£19.25",
+          "priceMin": 17.25,
+          "priceMax": 19.25,
+          "caloriesText": "1431–1478 kcal",
+          "calories": 1431,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "chicken-sandwiches-wraps-and-salads",
+      "title": "Chicken Sandwiches, Wraps & Salads",
+      "description": "Buttermilk chicken sandwich meals, plant-based buffalo sandwiches, wraps, and salads.",
+      "items": [
+        {
+          "name": "Classic Chicken Sandwich Meal",
+          "description": "Buttermilk chicken breast with lettuce, pickles, and mayo, served with fries and drink.",
+          "priceText": "£12.75–£14.00",
+          "priceMin": 12.75,
+          "priceMax": 14,
+          "caloriesText": "768–928 kcal",
+          "calories": 768,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Honey BBQ Sandwich Meal",
+          "description": "Chicken in Honey BBQ sauce with pickles, onions, and cheese, served with fries and drink.",
+          "priceText": "£13.75–£15.00",
+          "priceMin": 13.75,
+          "priceMax": 15,
+          "caloriesText": "914–1096 kcal",
+          "calories": 914,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Hot Buffalo Sandwich Meal",
+          "description": "Chicken in Buffalo sauce with lettuce, pickles, fried onions, and blue cheese sauce, served with fries and drink.",
+          "priceText": "£14.25–£15.00",
+          "priceMin": 14.25,
+          "priceMax": 15,
+          "caloriesText": "1010–1066 kcal",
+          "calories": 1010,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Big Sleigh Sandwich Meal (Limited Time)",
+          "description": "Buttermilk chicken breast, brie, crispy onions, caramelised onion jam, and mayo, served with fries and drink.",
+          "priceText": "£14.25",
+          "priceMin": 14.25,
+          "priceMax": 14.25,
+          "caloriesText": "809 kcal",
+          "calories": 809,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Buffalo Sandwich Meal",
+          "description": "TiNDLE oatmilk-marinated plant-based chicken in Buffalo sauce with lettuce and pickles, served with fries and drink.",
+          "priceText": "£14.25–£15.00",
+          "priceMin": 14.25,
+          "priceMax": 15,
+          "caloriesText": "863–1145 kcal",
+          "calories": 863,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Slim’s Wrap",
+          "description": "Fresh chicken, lettuce, and house ranch sauce in a wrap (available solo or as a meal).",
+          "priceText": "£9.95–£12.50",
+          "priceMin": 9.95,
+          "priceMax": 12.5,
+          "caloriesText": "543–829 kcal",
+          "calories": 543,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Buffalo Wrap",
+          "description": "Fresh chicken in Buffalo sauce with lettuce and house ranch sauce in a wrap (available solo or as a meal).",
+          "priceText": "£9.95–£12.50",
+          "priceMin": 9.95,
+          "priceMax": 12.5,
+          "caloriesText": "570–831 kcal",
+          "calories": 570,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Smoked Caesar Wrap",
+          "description": "Chicken wrap with Caesar-style dressing and toppings (916 kcal meal reported).",
+          "priceText": "Price unavailable",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "660–916 kcal",
+          "calories": 660,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Slim’s Salad",
+          "description": "Fresh chicken, Monterey Jack cheese, crispy fried onions, croutons, carrot, cucumber, coleslaw, and dressing.",
+          "priceText": "£13.35–£15.00",
+          "priceMin": 13.35,
+          "priceMax": 15,
+          "caloriesText": "542–683 kcal",
+          "calories": 542,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Smoked Caesar Salad",
+          "description": "Salad with chicken and smoked Caesar dressing.",
+          "priceText": "Price unavailable",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "666 kcal",
+          "calories": 666,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-loaded-fries-and-dips",
+      "title": "Sides, Loaded Fries & Dips",
+      "description": "Seasoned fries, mac & cheese, crispy fried onions, tender-topped loaded fries, and gravy.",
+      "items": [
+        {
+          "name": "Regular Seasoned Fries",
+          "description": "Crispy seasoned fries.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "268–330 kcal",
+          "calories": 268,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mac & Cheese",
+          "description": "Creamy macaroni and cheese side.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "455–512 kcal",
+          "calories": 455,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Fried Onions",
+          "description": "Crispy golden fried onion rings/strips.",
+          "priceText": "£5.45",
+          "priceMin": 5.45,
+          "priceMax": 5.45,
+          "caloriesText": "552–737 kcal",
+          "calories": 552,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Buffalo & Blue Tender Loaded Fries",
+          "description": "Loaded fries topped with chicken tenders, Buffalo sauce, and blue cheese.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "597 kcal",
+          "calories": 597,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "BBQ Ranch Bacon & Tender Loaded Fries",
+          "description": "Loaded fries topped with tender, BBQ sauce, house ranch, bacon, and spring onions.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "644 kcal",
+          "calories": 644,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Hot Honey Ranch Tender Loaded Fries",
+          "description": "Loaded fries topped with tender, hot honey, and ranch.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "683 kcal",
+          "calories": 683,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Gravy",
+          "description": "Pot of savoury gravy.",
+          "priceText": "£1.50–£2.95",
+          "priceMin": 1.5,
+          "priceMax": 2.95,
+          "caloriesText": "70 kcal",
+          "calories": 70,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-meals",
+      "title": "Kids Meals",
+      "description": "Child-sized tenders, boneless bites, and tender mac & cheese meals served with sides and a kids drink.",
+      "items": [
+        {
+          "name": "Kids Tenders Meal",
+          "description": "Two chicken tenders, Texas toast, fries, carrots, cucumber, sauce, and kids drink.",
+          "priceText": "£6.95–£7.95",
+          "priceMin": 6.95,
+          "priceMax": 7.95,
+          "caloriesText": "512–645 kcal",
+          "calories": 512,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kids Boneless Bites Meal",
+          "description": "Four boneless bites, Texas toast, fries, carrots, cucumber, sauce, and kids drink.",
+          "priceText": "£6.95–£7.95",
+          "priceMin": 6.95,
+          "priceMax": 7.95,
+          "caloriesText": "571–579 kcal",
+          "calories": 571,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kids Tender Mac & Cheese",
+          "description": "Mac & cheese topped with a buttermilk tender, Texas toast, carrots, and cucumber.",
+          "priceText": "£6.95–£7.95",
+          "priceMin": 6.95,
+          "priceMax": 7.95,
+          "caloriesText": "549–749 kcal",
+          "calories": 549,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-shakes-and-drinks",
+      "title": "Desserts, Shakes & Drinks",
+      "description": "Limited-edition desserts, hand-spun milkshakes, canned soft drinks, and energy drinks.",
+      "items": [
+        {
+          "name": "Banana & Biscoff (Limited Edition)",
+          "description": "Limited-edition dessert with banana and Biscoff.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "704 kcal",
+          "calories": 704,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hand-Spun Milkshakes (e.g., Vanilla, Chocolate, Oreo, Popcorn, Flake, Caramel, Mocha)",
+          "description": "Thick hand-spun milkshakes blended to order (meal upgrade pricing around £3.00 where available).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "507–685 kcal",
+          "calories": 507,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Canned Soft Drinks (e.g., Coke Zero, Diet Coke, Coca-Cola, Cherry Coke, Sprite Zero)",
+          "description": "Chilled canned soft drinks.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "1–149 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Monster Energy Cans (Ultra Zero / Mango Loco)",
+          "description": "500ml energy drinks.",
+          "priceText": "£3.30–£3.80",
+          "priceMin": 3.3,
+          "priceMax": 3.8,
+          "caloriesText": "15–245 kcal",
+          "calories": 15,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "slim-chickens-vegetarian-and-vegan-options",
+      "title": "Slim Chickens Vegetarian & Vegan Options",
+      "description": "Plant-based tenders and buffalo sandwiches, vegetarian sides, shakes, desserts, and drinks across the menu.",
+      "items": [
+        {
+          "name": "Plant-Based 3 Tender Meal",
+          "description": "TiNDLE oatmilk-marinated plant-based tenders with fries, sauce, and drink (not served with Texas toast).",
+          "priceText": "£12.75–£13.25",
+          "priceMin": 12.75,
+          "priceMax": 13.25,
+          "caloriesText": "832–851 kcal",
+          "calories": 832,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Buffalo Sandwich Meal",
+          "description": "TiNDLE oatmilk-marinated plant-based chicken in Buffalo sauce with lettuce and pickles, served with fries and drink.",
+          "priceText": "£14.25–£15.00",
+          "priceMin": 14.25,
+          "priceMax": 15,
+          "caloriesText": "863–1145 kcal",
+          "calories": 863,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Regular Seasoned Fries",
+          "description": "Crispy seasoned fries suitable for vegan and vegetarian diners.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "268–330 kcal",
+          "calories": 268,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mac & Cheese & Crispy Fried Onions",
+          "description": "Vegetarian side options including creamy mac & cheese and crispy fried onions.",
+          "priceText": "£5.45–£5.95",
+          "priceMin": 5.45,
+          "priceMax": 5.95,
+          "caloriesText": "455–737 kcal",
+          "calories": 455,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hand-Spun Milkshakes & Banana & Biscoff",
+          "description": "Vegetarian shakes and sweet desserts available across the menu.",
+          "priceText": "£6.00–£6.50",
+          "priceMin": 6,
+          "priceMax": 6.5,
+          "caloriesText": "507–704 kcal",
+          "calories": 507,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Canned Soft Drinks & Monster Energy Cans",
+          "description": "Vegan and vegetarian canned soft drinks and 500ml energy drinks.",
+          "priceText": "£2.00–£3.80",
+          "priceMin": 2,
+          "priceMax": 3.8,
+          "caloriesText": "1–245 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How much do Slim Chickens tenders, meals, and sides cost?",
+      "answer": "Solo tenders and wings typically range from £4.45 to £11.45, standard meal combos generally cost between £11.25 and £19.25, and sides generally range from £1.50 to £7.95 depending on location and channel."
+    },
+    {
+      "question": "Does Slim Chickens serve a breakfast menu?",
+      "answer": "Slim Chickens does not list a separate morning breakfast meal menu in the standard UK offerings above, with typical opening hours starting around 10:30 AM to 11:00 AM."
+    },
+    {
+      "question": "What vegetarian and vegan options are available?",
+      "answer": "Vegan and vegetarian options include the Plant-Based 3 Tender Meal, Plant-Based Buffalo Sandwich Meal, Regular Seasoned Fries, and canned soft drinks or energy drinks, alongside vegetarian items such as Mac & Cheese, Crispy Fried Onions, Hand-Spun Milkshakes, and Banana & Biscoff."
+    },
+    {
+      "question": "Are gluten-free options available?",
+      "answer": "Canned soft drinks and Monster Energy cans carry a gluten-free tag in the menu listings, while hand-breaded tenders, buns, Texas toast, and wraps contain gluten and are prepared in shared kitchens; check directly with staff before ordering."
+    },
+    {
+      "question": "Are there kids menu options?",
+      "answer": "Yes, kids meals include the Kids Tenders Meal, Kids Boneless Bites Meal, and Kids Tender Mac & Cheese, typically priced around £6.95 to £7.95 and served with sides and a kids drink."
+    },
+    {
+      "question": "How accurate are the listed calorie counts?",
+      "answer": "Calorie counts reflect published figures for UK menu items and meals and span from 1 kcal for zero-calorie canned drinks up to over 1,700 kcal on larger wing meals. Actual calories vary by sauce, dip, side, drink choice, and portion size."
+    },
+    {
+      "question": "Why do prices vary across locations and delivery apps?",
+      "answer": "Prices differ between high-street, shopping-centre, retail-park, and travel-hub branches, as well as between dine-in and delivery marketplaces such as Just Eat, Deliveroo, and Uber Eats, where item prices, service fees, and delivery charges may increase the total cost."
+    },
+    {
+      "question": "How should diners with allergies handle ordering?",
+      "answer": "Because kitchens handle wheat/gluten, dairy, egg, soy, and sauces in shared spaces, cross-contamination is possible. Always verify allergens and ingredients directly with restaurant staff or official venue information before ordering."
+    }
+  ],
+  "locations": {
+    "summary": "Slim Chickens operates over 50 active UK restaurants and outlets across England, Wales, and Northern Ireland, including London, Manchester, Birmingham, Liverpool, Bristol, Cardiff, Belfast, Leeds/Sheffield, Brighton, Cambridge, Bath, and Exeter. Opening hours vary by site and day, with many branches operating from around 10:30 AM or 11:00 AM until 10:00 PM or 11:00 PM (or midnight on select weekend nights). 35 James Street, London, W1U 1EA — West End location near Bond Street in central London. 14 Leicester Square, London, WC2H 7NA — Central London entertainment district location. Unit R8, Arndale Shopping Centre, Manchester, M4 3AQ — Shopping centre restaurant in central Manchester. Unit P5/P6, 14 Paradise Street, Liverpool One, Liverpool, L1 8JF — City-centre dining and takeaway location in Liverpool.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "five-guys",
+    "archies",
+    "honest-burger"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/slim-chickens/"
+  ]
+}

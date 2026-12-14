@@ -1,0 +1,654 @@
+{
+  "slug": "archies",
+  "legacySlug": null,
+  "name": "Archie's",
+  "cuisine": "Fast Food",
+  "cuisineSlug": "fast-food",
+  "subCuisines": [
+    "Smashed Burgers",
+    "Shakes & Waffles"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£15",
+  "lastVerified": "2026-11-23",
+  "metaTitle": "Archie's Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Archie's UK menu with 41 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Archie’s is an American-style fast-casual dining brand in the UK best known for smashed beef burgers, crispy chicken burgers, thick milkshakes, and loaded waffles. Burgers and mains generally range from £6.60 to £13.20 depending on location and channel, with sides, waffles, and shakes spanning from £1.75 up to £7.20 and calories ranging from low-calorie drinks to over 1,000 kcal on triple-patty burgers.",
+  "stats": {
+    "totalItems": 41,
+    "totalSections": 5,
+    "minPrice": 2,
+    "maxPrice": 13.2,
+    "avgMainPrice": 8.66,
+    "avgCalories": 697,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 20,
+    "veganCount": 7,
+    "gfCount": 0
+  },
+  "sections": [
+    {
+      "id": "smashed-burgers",
+      "title": "Smashed Burgers",
+      "description": "Double and triple smashed beef patty burgers served in sesame brioche or potato buns with signature sauces and toppings.",
+      "items": [
+        {
+          "name": "Superstar",
+          "description": "Two smashed beef patties, Star sauce, cheese, tomato, and lettuce in a sesame brioche bun.",
+          "priceText": "£9.40",
+          "priceMin": 9.4,
+          "priceMax": 9.4,
+          "caloriesText": "833 kcal",
+          "calories": 833,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Royale with Cheese",
+          "description": "Two smashed beef patties, Good sauce, cheese, pickles, red onions, tomato, and lettuce in a sesame brioche bun.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "772 kcal",
+          "calories": 772,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Truffle Burger",
+          "description": "Two smashed beef patties, Black Truffle Mayo, cheese, and crispy shallots.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "904 kcal",
+          "calories": 904,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Route 66",
+          "description": "Two smashed beef patties, turkey bacon, BBQ sauce, cheese, red onions, tomato, and lettuce in a sesame brioche bun.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "824 kcal",
+          "calories": 824,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bacon Jam Burger",
+          "description": "Two smashed beef patties, beef bacon jam, Ranch, cheese, and crispy shallots.",
+          "priceText": "£12.70",
+          "priceMin": 12.7,
+          "priceMax": 12.7,
+          "caloriesText": "958 kcal",
+          "calories": 958,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Good Burger",
+          "description": "Three smashed beef patties, Good sauce, cheese, pickles, red onions, tomato, and lettuce in a sesame brioche bun.",
+          "priceText": "£13.20",
+          "priceMin": 13.2,
+          "priceMax": 13.2,
+          "caloriesText": "1024 kcal",
+          "calories": 1024,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Jalapeno Burger",
+          "description": "Two smashed beef patties, fresh jalapenos, ketchup, mustard, cheese, and white onions in a potato bun.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Lil Star (Little Archie’s)",
+          "description": "Smashed beef patty, Star sauce, cheese, and lettuce in a glazed bun.",
+          "priceText": "£6.60",
+          "priceMin": 6.6,
+          "priceMax": 6.6,
+          "caloriesText": "589 kcal",
+          "calories": 589,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "chicken-burgers-and-wraps",
+      "title": "Chicken Burgers & Wraps",
+      "description": "Crispy chicken burgers, seasoned tenders wraps, and vegetarian or vegan wrap alternatives.",
+      "items": [
+        {
+          "name": "Deluxe Chicken Burger",
+          "description": "Crispy chicken, mayo, and lettuce.",
+          "priceText": "£8.80",
+          "priceMin": 8.8,
+          "priceMax": 8.8,
+          "caloriesText": "852 kcal",
+          "calories": 852,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheetos Chicken Burger",
+          "description": "Crispy chicken, Cheeto crumb, Dynamite sauce, Hot Cheese, and lettuce.",
+          "priceText": "£9.40",
+          "priceMin": 9.4,
+          "priceMax": 9.4,
+          "caloriesText": "860 kcal",
+          "calories": 860,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Nashville Chicken Burger",
+          "description": "Nashville-style chicken, Dynamite sauce, pickles, and lettuce.",
+          "priceText": "£9.40",
+          "priceMin": 9.4,
+          "priceMax": 9.4,
+          "caloriesText": "861 kcal",
+          "calories": 861,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Hot Honey Chicken Burger",
+          "description": "Hot Honey chicken, Dynamite sauce, and lettuce.",
+          "priceText": "£9.40",
+          "priceMin": 9.4,
+          "priceMax": 9.4,
+          "caloriesText": "806 kcal",
+          "calories": 806,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Texas BBQ Chicken Burger",
+          "description": "Crispy chicken, turkey bacon, BBQ sauce, cheese, crispy shallots, and lettuce.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Supreme Wrap",
+          "description": "Chicken tenders, mayo, and lettuce in a wrap.",
+          "priceText": "£7.70",
+          "priceMin": 7.7,
+          "priceMax": 7.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Hot Honey Wrap",
+          "description": "Hot Honey chicken tenders, Dynamite sauce, and lettuce in a wrap.",
+          "priceText": "£7.70",
+          "priceMin": 7.7,
+          "priceMax": 7.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "BBQ Wrap",
+          "description": "BBQ chicken tenders, Ranch, and lettuce in a wrap.",
+          "priceText": "£7.70",
+          "priceMin": 7.7,
+          "priceMax": 7.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Fr’ckin Chick’n Wrap",
+          "description": "Southern fried Quorn chicken, BBQ sauce, and lettuce in a wrap.",
+          "priceText": "£7.70",
+          "priceMin": 7.7,
+          "priceMax": 7.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Falafel Wrap",
+          "description": "Spinach and chickpea falafel patty, lettuce, and red onions.",
+          "priceText": "£6.59",
+          "priceMin": 6.59,
+          "priceMax": 6.59,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wings-tenders-and-sides",
+      "title": "Wings, Tenders & Sides",
+      "description": "Buttermilk wings and tenders alongside loaded fries, crinkle or curly fries, tots, and bites.",
+      "items": [
+        {
+          "name": "3 Chicken Wings",
+          "description": "Buttermilk fried chicken wings tossed in a choice of sauce.",
+          "priceText": "£4.40",
+          "priceMin": 4.4,
+          "priceMax": 4.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "5 Chicken Wings",
+          "description": "Buttermilk fried chicken wings tossed in a choice of sauce.",
+          "priceText": "£6.60",
+          "priceMin": 6.6,
+          "priceMax": 6.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Chicken Tenders",
+          "description": "Boneless buttermilk fried chicken tenders tossed in a choice of sauce.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Atomic Fries",
+          "description": "Skin-on fries with Ranch sauce, Buffalo Hot sauce, and turkey bacon bits.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "941 kcal",
+          "calories": 941,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crinkle Fries / Curly Fries",
+          "description": "Crispy crinkle-cut or curly fries.",
+          "priceText": "£2.00–£2.48",
+          "priceMin": 2,
+          "priceMax": 2.48,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Hot Cheesy Fries",
+          "description": "Crinkle fries loaded with hot cheese sauce.",
+          "priceText": "£4.39",
+          "priceMin": 4.39,
+          "priceMax": 4.39,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Chilli Cheese Fries",
+          "description": "Fries topped with chilli con carne and cheese.",
+          "priceText": "£6.59",
+          "priceMin": 6.59,
+          "priceMax": 6.59,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Archie’s Tots / Mac & Cheese Bites",
+          "description": "Tater tots or crispy mac & cheese bites with a dip.",
+          "priceText": "£3.84",
+          "priceMin": 3.84,
+          "priceMax": 3.84,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waffles-shakes-and-drinks",
+      "title": "Waffles, Shakes & Drinks",
+      "description": "Sweet Belgian waffles, thick milkshakes, iced coffees, matcha, and hot drinks.",
+      "items": [
+        {
+          "name": "Strawberries & Chocolate Waffle",
+          "description": "Warm Belgian waffle with strawberries, milk chocolate hazelnut sauce, ice cream, and wafer.",
+          "priceText": "£6.40",
+          "priceMin": 6.4,
+          "priceMax": 6.4,
+          "caloriesText": "646 kcal",
+          "calories": 646,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kinder & White Chocolate Waffle",
+          "description": "Warm Belgian waffle with Kinder Bueno and white chocolate sauce.",
+          "priceText": "£6.40",
+          "priceMin": 6.4,
+          "priceMax": 6.4,
+          "caloriesText": "752 kcal",
+          "calories": 752,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lotus Waffle",
+          "description": "Warm Belgian waffle with Lotus Biscoff crumb, Biscoff sauce, and white chocolate sauce.",
+          "priceText": "£6.40",
+          "priceMin": 6.4,
+          "priceMax": 6.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Ora-Licious Shake",
+          "description": "Thick shake with Oreos, chocolate hazelnut sauce, and Oreo crumb.",
+          "priceText": "£7.20",
+          "priceMin": 7.2,
+          "priceMax": 7.2,
+          "caloriesText": "759–895 kcal",
+          "calories": 759,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bryson Tiller Shake",
+          "description": "Thick shake with Oreos, crunchy peanut butter, Oreo crumb, ice cream, and whipped cream.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable",
+            "Contains nuts"
+          ]
+        },
+        {
+          "name": "Iced Latte / Iced Mocha",
+          "description": "Chilled espresso coffee drink with milk.",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Iced Matcha",
+          "description": "Iced green tea matcha drink.",
+          "priceText": "£3.30",
+          "priceMin": 3.3,
+          "priceMax": 3.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Cappuccino / Latte",
+          "description": "Hot espresso drink with steamed milk.",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "193–197 kcal",
+          "calories": 193,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano / Breakfast Tea / Espresso",
+          "description": "Hot tea or black coffee.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "12–13 kcal",
+          "calories": 12,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "archie-s-vegetarian-and-vegan-options",
+      "title": "Archie’s Vegetarian & Vegan Options",
+      "description": "Plant-based and vegetarian choices across wraps, sides, waffles, shakes, and drinks.",
+      "items": [
+        {
+          "name": "Falafel Wrap",
+          "description": "Spinach and chickpea falafel patty, lettuce, and red onions.",
+          "priceText": "£6.59",
+          "priceMin": 6.59,
+          "priceMax": 6.59,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Fr’ckin Chick’n Wrap",
+          "description": "Southern fried Quorn chicken, BBQ sauce, and lettuce in a wrap.",
+          "priceText": "£7.70",
+          "priceMin": 7.7,
+          "priceMax": 7.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Crinkle Fries / Curly Fries",
+          "description": "Crispy crinkle-cut or curly fries.",
+          "priceText": "£2.00–£2.48",
+          "priceMin": 2,
+          "priceMax": 2.48,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Hot Cheesy Fries & Archie’s Tots / Mac & Cheese Bites",
+          "description": "Vegetarian sides including cheesy crinkle fries, tater tots, and crispy mac & cheese bites.",
+          "priceText": "£3.84–£4.39",
+          "priceMin": 3.84,
+          "priceMax": 4.39,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Calories unavailable"
+          ]
+        },
+        {
+          "name": "Waffles & Signature Shakes",
+          "description": "Vegetarian sweet treats including Strawberries & Chocolate Waffle, Kinder & White Chocolate Waffle, Lotus Waffle, Ora-Licious Shake, and Bryson Tiller Shake.",
+          "priceText": "£6.40–£7.20",
+          "priceMin": 6.4,
+          "priceMax": 7.2,
+          "caloriesText": "646–895 kcal",
+          "calories": 646,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Matcha, Americano, Breakfast Tea & Espresso",
+          "description": "Plant-based iced matcha and black coffee or tea options.",
+          "priceText": "£2.20–£3.30",
+          "priceMin": 2.2,
+          "priceMax": 3.3,
+          "caloriesText": "12–13 kcal",
+          "calories": 12,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How much do Archie’s burgers, sides, and shakes cost?",
+      "answer": "Most burgers and wraps range from £6.60 to £13.20 depending on the item, location, and ordering channel, while sides and waffles generally cost between £2.00 and £6.59 and thick shakes are around £6.50 to £7.20."
+    },
+    {
+      "question": "Does Archie’s serve a breakfast menu?",
+      "answer": "Archie’s does not feature a separate morning breakfast meal menu on its core fast-casual listings, though hot drinks such as Breakfast Tea, Americano, and espresso-based coffees are available alongside main menu items when open."
+    },
+    {
+      "question": "What vegetarian and vegan options are available?",
+      "answer": "Vegetarian options include the Fr’ckin Chick’n Wrap, Falafel Wrap, Crinkle or Curly Fries, Hot Cheesy Fries, Archie’s Tots or Mac & Cheese Bites, waffles, and milkshakes. Vegan selections include the Falafel Wrap, Crinkle or Curly Fries, Iced Matcha, and black coffee or tea."
+    },
+    {
+      "question": "Are gluten-free options available?",
+      "answer": "Dedicated gluten-free menu items are not listed in the standard menu breakdown above, as buns, wraps, and breaded chicken items contain gluten and share preparation spaces; check directly with the venue before ordering."
+    },
+    {
+      "question": "How accurate are the listed calorie counts?",
+      "answer": "Calorie counts reflect published nutritional figures where available and span from 12–13 kcal for tea or black coffee up to 1,024 kcal for The Good Burger. Actual calories vary by recipe version, sauces, shakes, and ordering channel."
+    },
+    {
+      "question": "Why do prices vary by branch and delivery app?",
+      "answer": "Prices differ between in-store listings, promotional menus, and third-party delivery apps such as Deliveroo and Uber Eats, where item prices, delivery charges, and service fees may increase the total cost."
+    },
+    {
+      "question": "How should diners with allergies handle ordering?",
+      "answer": "Because Archie’s kitchens handle dairy, gluten, eggs, soy, and nuts (such as peanut butter in select shakes) in shared spaces, cross-contamination is possible. Always verify allergens and ingredients directly with staff before ordering."
+    }
+  ],
+  "locations": {
+    "summary": "Archie’s operates approximately 10 or more active UK sites across major cities, shopping centres, and transport hubs, including Manchester (Oxford Road, Arndale, Piccadilly, Trafford Centre, Trafford Palazzo, and Manchester Airport Terminal 2), Liverpool, Birmingham, Leeds, and London. Opening hours vary by site and day, with many city restaurants operating from late morning into late evening and select high-street or station branches running extended or late-night hours. 115 Oxford Road, Manchester, M1 7DU — Manchester city-centre restaurant and takeaway location. Unit 6, Central Station, 38 Ranelagh Street, Liverpool, L1 1QE — Station-area location serving burgers, shakes, and waffles with extended hours on select days. 8–9 Lower Temple Street, Birmingham, B2 4JD — Central Birmingham fast-casual dining location. Trinity Kitchen, Trinity Leeds, Albion Street, Leeds, LS1 5AY — Shopping centre dining hub location in Leeds.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "five-guys",
+    "slim-chickens",
+    "honest-burger"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/archies/"
+  ]
+}

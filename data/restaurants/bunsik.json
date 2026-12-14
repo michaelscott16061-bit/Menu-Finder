@@ -1,0 +1,713 @@
+{
+  "slug": "bunsik",
+  "legacySlug": null,
+  "name": "Bunsik",
+  "cuisine": "Korean",
+  "cuisineSlug": "korean",
+  "subCuisines": [
+    "Korean Street Food",
+    "Corn Dogs & Fried Chicken"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£15",
+  "lastVerified": "2026-09-28",
+  "metaTitle": "Bunsik Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Bunsik UK menu with 50 dishes, verified GBP prices, calorie counts, and vegetarian, vegan & gluten-free options.",
+  "summary": "Bunsik is one of the UK’s premier Korean street food destinations, famous for its viral Korean corn dogs, rich tteokbokki, loaded cup bap rice bowls, and double-fried chicken. Offering budget-friendly fast-casual dining, items range from £2.50 for sides up to £9.90 for loaded specialty dishes in-store.",
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 4,
+    "minPrice": 2,
+    "maxPrice": 10.8,
+    "avgMainPrice": 8.01,
+    "avgCalories": 341,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 25,
+    "veganCount": 10,
+    "gfCount": 6
+  },
+  "sections": [
+    {
+      "id": "bunsik-main-menu",
+      "title": "Bunsik Main Menu",
+      "description": "",
+      "items": [
+        {
+          "name": "Chicken Corn Dog",
+          "description": "Premium chicken sausage dipped in crispy signature batter.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "263 kcal",
+          "calories": 263,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Half & Half Chicken Corn Dog",
+          "description": "Chicken sausage and mozzarella cheese combined in crispy batter.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "280 kcal",
+          "calories": 280,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Whole Mozzarella Corn Dog",
+          "description": "Whole mozzarella cheese dipped in crispy batter.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "263 kcal",
+          "calories": 263,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Potato Chicken Corn Dog",
+          "description": "Chicken sausage wrapped in crispy potato cubes.",
+          "priceText": "£5.70",
+          "priceMin": 5.7,
+          "priceMax": 5.7,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Potato Mozzarella Corn Dog",
+          "description": "Mozzarella cheese wrapped in crispy potato cubes.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "330 kcal",
+          "calories": 330,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Potato Half & Half Corn Dog",
+          "description": "Chicken sausage and mozzarella cheese wrapped in crispy potato cubes.",
+          "priceText": "£6.20",
+          "priceMin": 6.2,
+          "priceMax": 6.2,
+          "caloriesText": "325 kcal",
+          "calories": 325,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crunchy Chicken Corn Dog",
+          "description": "Chicken sausage corndog covered with crunchy dry noodles.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "300 kcal",
+          "calories": 300,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crunchy Mozzarella Corn Dog",
+          "description": "Mozzarella cheese corndog coated in crunchy noodles.",
+          "priceText": "£5.70",
+          "priceMin": 5.7,
+          "priceMax": 5.7,
+          "caloriesText": "300 kcal",
+          "calories": 300,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crunchy Half & Half Corn Dog",
+          "description": "Mozzarella cheese and chicken sausage coated in crunchy noodles.",
+          "priceText": "£5.80",
+          "priceMin": 5.8,
+          "priceMax": 5.8,
+          "caloriesText": "305 kcal",
+          "calories": 305,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheese & Cheese Corn Dog",
+          "description": "Mozzarella and cheddar cheese with deep cheese sauce and potato cubes.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Original Tteokbokki",
+          "description": "Chewy Korean rice cakes and fish cakes simmered in a sweet and spicy gochujang sauce.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "365 kcal",
+          "calories": 365,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Rose Tteokbokki",
+          "description": "Rice cakes and fish cakes served in a creamy, spicy rose sauce.",
+          "priceText": "£7.40",
+          "priceMin": 7.4,
+          "priceMax": 7.4,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Corndog Tteokbokki",
+          "description": "Classic spicy rice cakes topped with a sliced chicken corn dog.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "650 kcal",
+          "calories": 650,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Original / Plain Fried Chicken (6pcs)",
+          "description": "Crispy, golden double-fried chicken pieces.",
+          "priceText": "£6.40",
+          "priceMin": 6.4,
+          "priceMax": 6.4,
+          "caloriesText": "246 kcal",
+          "calories": 246,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sweet & Spicy Chicken (6pcs)",
+          "description": "Double-fried chicken tossed in homemade Korean sweet and spicy chili sauce.",
+          "priceText": "£7.20",
+          "priceMin": 7.2,
+          "priceMax": 7.2,
+          "caloriesText": "280 kcal",
+          "calories": 280,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Honey Garlic Chicken (6pcs)",
+          "description": "Fried chicken tossed in a sweet, sticky honey garlic glaze.",
+          "priceText": "£7.20",
+          "priceMin": 7.2,
+          "priceMax": 7.2,
+          "caloriesText": "290 kcal",
+          "calories": 290,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Buldak Mayo Chicken (6pcs)",
+          "description": "Fried chicken drizzled with fiery Buldak sauce and creamy mayo.",
+          "priceText": "£7.40",
+          "priceMin": 7.4,
+          "priceMax": 7.4,
+          "caloriesText": "310 kcal",
+          "calories": 310,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Garlic Mayo Chicken (6pcs)",
+          "description": "Fried chicken drizzled with sweet Korean-style garlic mayo.",
+          "priceText": "£7.20",
+          "priceMin": 7.2,
+          "priceMax": 7.2,
+          "caloriesText": "300 kcal",
+          "calories": 300,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Original Cup Bap",
+          "description": "Fried chicken bites with steamed rice, egg, carrots, edamame, mayo, and Bunsik sauce.",
+          "priceText": "£7.90",
+          "priceMin": 7.9,
+          "priceMax": 7.9,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sweet & Spicy Cup Bap",
+          "description": "Sweet & spicy fried chicken served over rice with edamame, egg, and sauces.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Honey Garlic Cup Bap",
+          "description": "Honey garlic chicken bites served over a rice bowl with vegetables.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Buldak Mayo Cup Bap",
+          "description": "Spicy Buldak mayo chicken over rice with edamame, carrots, and egg.",
+          "priceText": "£8.70",
+          "priceMin": 8.7,
+          "priceMax": 8.7,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Katsu & Curry Cup Bap",
+          "description": "Crispy chicken katsu served over rice with mild curry sauce and edamame.",
+          "priceText": "£8.90",
+          "priceMin": 8.9,
+          "priceMax": 8.9,
+          "caloriesText": "580 kcal",
+          "calories": 580,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Tuna Kimbap",
+          "description": "Rice roll wrapped in seaweed filled with tuna mayo and fresh vegetables.",
+          "priceText": "£6.80",
+          "priceMin": 6.8,
+          "priceMax": 6.8,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Spicy Chicken Kimbap",
+          "description": "Rice roll filled with spicy marinated chicken, egg omelet, and vegetables.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Solo Corndog Set",
+          "description": "1x Corn dog + Chips + Soft Drink.",
+          "priceText": "~£8.80",
+          "priceMin": 8.8,
+          "priceMax": 8.8,
+          "caloriesText": "650–750 kcal",
+          "calories": 650,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bunsik Chicken Bundle",
+          "description": "Korean Fried Chicken + Chips + Soft Drink.",
+          "priceText": "~£9.30",
+          "priceMin": 9.3,
+          "priceMax": 9.3,
+          "caloriesText": "650–700 kcal",
+          "calories": 650,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Deep Fried Duo",
+          "description": "Korean Fried Chicken + Signature Corn Dog + Soft Drink.",
+          "priceText": "~£10.80",
+          "priceMin": 10.8,
+          "priceMax": 10.8,
+          "caloriesText": "650–800 kcal",
+          "calories": 650,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bunsik-vegetarian-and-vegan-options",
+      "title": "Bunsik Vegetarian & Vegan Options",
+      "description": "Bunsik offers a variety of plant-based street food options, including meat-free rice bowls, seaweed rolls, and all-cheese corn dogs. Please note that shared fryers are utilized across locations, presenting cross-contamination considerations for strict vegans.",
+      "items": [
+        {
+          "name": "Whole Mozzarella Corn Dog",
+          "description": "Whole mozzarella cheese dipped in crispy batter.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "263 kcal",
+          "calories": 263,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Potato Mozzarella Corn Dog",
+          "description": "Mozzarella cheese wrapped in crispy potato cubes.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "330 kcal",
+          "calories": 330,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crunchy Mozzarella Corn Dog",
+          "description": "Mozzarella cheese corndog coated in crunchy noodles.",
+          "priceText": "£5.70",
+          "priceMin": 5.7,
+          "priceMax": 5.7,
+          "caloriesText": "300 kcal",
+          "calories": 300,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheese & Cheese Corn Dog",
+          "description": "Mozzarella and cheddar cheese with deep cheese sauce and potato cubes.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Veg Cup Bap",
+          "description": "Steamed rice topped with egg, edamame, mixed vegetables, mayo, and Bunsik sauce.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Cup Bap",
+          "description": "Steamed rice topped with courgette, carrots, yellow radish, fried tofu, and edamame.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Veg Kimbap",
+          "description": "Rice roll wrapped in seaweed filled with fried tofu, carrots, cucumber, and pickled radish.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "310 kcal",
+          "calories": 310,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheese Kimbap",
+          "description": "Rice roll wrapped in seaweed filled with cheese slice, egg omelet, and fresh vegetables.",
+          "priceText": "£6.40",
+          "priceMin": 6.4,
+          "priceMax": 6.4,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat Mandu (4pcs)",
+          "description": "Pan-fried Korean vegetable dumplings.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "K-Pop Star Potatoes",
+          "description": "Crispy star-shaped fried potato bites.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "260 kcal",
+          "calories": 260,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kimmari (5pcs)",
+          "description": "Deep-fried glass noodle seaweed rolls.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "220 kcal",
+          "calories": 220,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-extras",
+      "title": "Sides & Extras",
+      "description": "",
+      "items": [
+        {
+          "name": "Chips / Fries",
+          "description": "Crispy golden potato chips.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "280 kcal",
+          "calories": 280,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "K-Pop Star Potatoes",
+          "description": "Crispy star-shaped fried potato bites.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "260 kcal",
+          "calories": 260,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kimmari (5pcs)",
+          "description": "Deep-fried glass noodle seaweed rolls.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "220 kcal",
+          "calories": 220,
+          "dietary": [
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat Mandu (4pcs)",
+          "description": "Pan-fried Korean vegetable dumplings.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Nuggets (9pcs)",
+          "description": "Golden-brown crispy chicken nuggets.",
+          "priceText": "£5.20",
+          "priceMin": 5.2,
+          "priceMax": 5.2,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Plain Rice",
+          "description": "Steamed sticky white rice.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Drinks",
+      "description": "",
+      "items": [
+        {
+          "name": "Milkis (Original / Strawberry)",
+          "description": "Popular carbonated Korean yogurt cream soda.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "130 kcal",
+          "calories": 130,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bongbong Grape Drink",
+          "description": "Korean grape-flavoured non-fizzy juice with real grape bits.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coco Palm Peach",
+          "description": "Peach-flavoured juice drink with chewy coconut jelly bits.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sac Sac Pear Juice",
+          "description": "Korean sweet pear juice with pear puree.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola / Coke Zero / Sprite / Fanta",
+          "description": "330ml canned soft drinks.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "0–140 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "bunsik-breakfast-menu",
+      "title": "Bunsik Breakfast Menu",
+      "paragraphs": [
+        "Bunsik operates as a fast-casual Korean street food spot and does not serve a traditional morning breakfast menu. Locations generally open from 11:30 AM daily across all UK stores, including major transport hubs and shopping venues, making their full menu available for early lunch and all-day dining."
+      ],
+      "bullets": []
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Bunsik have a breakfast menu?",
+      "answer": "No, Bunsik does not serve a traditional morning breakfast menu. Most locations open at 11:30 AM daily, serving their standard full menu of Korean corn dogs, rice bowls, and street food snacks throughout the day."
+    },
+    {
+      "question": "What vegetarian and vegan options are available at Bunsik?",
+      "answer": "Bunsik offers dedicated vegetarian and vegan items including the Vegan Cup Bap, Veg Kimbap, Kimmari (fried glass noodle seaweed rolls), and various cheese-based corn dogs such as the Whole Mozzarella and Cheese & Cheese Corn Dogs. Note that fryers are shared across all street food preparations."
+    },
+    {
+      "question": "Does Bunsik offer student or Blue Light discounts?",
+      "answer": "Bunsik regularly runs seasonal student offers, such as Buy One Get One Free Corn Dog promotions in September across select university stores (including Bristol, Plymouth, and Southampton) upon presenting a valid student ID. While there is no fixed nationwide Blue Light card discount, individual stores occasionally host local key-worker promotions."
+    },
+    {
+      "question": "Can I get Bunsik delivered in the UK?",
+      "answer": "Yes, Bunsik is available for delivery via Deliveroo, Uber Eats, and Just Eat. Delivery app prices feature a 20% to 25% markup compared to standard counter prices."
+    }
+  ],
+  "locations": {
+    "summary": "Bunsik operates approximately 13 active fast-casual locations across the UK in major cities including London, Manchester, Bristol, Plymouth, Southampton, and Coventry. Standard operating hours are 11:30 AM – 10:00 PM (Monday–Thursday), 11:30 AM – 10:30 PM (Friday–Saturday), and 11:30 AM – 9:30 PM (Sunday).",
+    "branches": [
+      "Chinatown: 31 Wardour Street, London, W1D 6PT",
+      "Leicester Square: 62 Charing Cross Road, London, WC2H 0BU",
+      "Camden: 230 Camden High Street, London, NW1 8QS",
+      "Manchester: 1A Parker Street, Piccadilly Gardens, Manchester, M1 1RG",
+      "Trafford Centre: Kiosk Unit 4, The Orient, Trafford Centre, Manchester, M17 8EH"
+    ]
+  },
+  "relatedSlugs": [
+    "slim-chickens",
+    "archies",
+    "tortilla"
+  ],
+  "sources": [
+    "https://menufinder.co.uk/restaurants/bunsik/"
+  ]
+}

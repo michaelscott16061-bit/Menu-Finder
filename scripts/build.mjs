@@ -1,0 +1,1401 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { validateAll } from './validate-restaurant.mjs';
+
+const SITE_URL = 'https://menufinder.co.uk';
+const DATA_DIR = path.resolve('data/restaurants');
+const GUIDES_PATH = path.resolve('data/guides.json');
+const PUBLIC_DIR = path.resolve('public');
+const DIST_DIR = path.resolve('dist');
+
+function esc(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function formatDate(iso) {
+  if (!iso) return 'December 2026';
+  const d = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return iso;
+  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+}
+
+function copyDir(src, dest) {
+  fs.mkdirSync(dest, { recursive: true });
+  for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
+    const s = path.join(src, entry.name);
+    const d = path.join(dest, entry.name);
+    if (entry.isDirectory()) copyDir(s, d);
+    else fs.copyFileSync(s, d);
+  }
+}
+
+function writePage(relPath, html) {
+  const full = path.join(DIST_DIR, relPath);
+  fs.mkdirSync(path.dirname(full), { recursive: true });
+  fs.writeFileSync(full, html, 'utf8');
+}
+
+function assetHash(filePath) {
+  return crypto.createHash('md5').update(fs.readFileSync(filePath)).digest('hex').slice(0, 8);
+}
+
+// 1. Validate all restaurant JSON files before building
+const validation = validateAll(DATA_DIR);
+if (validation.errors.length > 0) {
+  for (const e of validation.errors) console.error(`✗ ${e}`);
+  process.exit(1);
+}
+
+// 2. Load data
+const restaurants = fs
+  .readdirSync(DATA_DIR)
+  .filter((f) => f.endsWith('.json'))
+  .sort()
+  .map((f) => JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8')))
+  .sort((a, b) => a.name.localeCompare(b.name));
+
+const restaurantBySlug = new Map(restaurants.map((r) => [r.slug, r]));
+const guides = JSON.parse(fs.readFileSync(GUIDES_PATH, 'utf8'));
+
+// Group cuisines
+const cuisineMap = new Map();
+for (const r of restaurants) {
+  if (!cuisineMap.has(r.cuisineSlug)) {
+    cuisineMap.set(r.cuisineSlug, {
+      slug: r.cuisineSlug,
+      name: r.cuisine,
+      restaurants: [],
+    });
+  }
+  cuisineMap.get(r.cuisineSlug).restaurants.push(r);
+}
+const cuisines = [...cuisineMap.values()].map((c) => {
+  const avgs = c.restaurants.map((r) => r.stats?.avgMainPrice).filter(Boolean);
+  const dishes = c.restaurants.reduce((acc, r) => acc + (r.stats?.totalItems || 0), 0);
+  return {
+    ...c,
+    count: c.restaurants.length,
+    totalDishes: dishes,
+    avgMainPrice: avgs.length ? +(avgs.reduce((a, b) => a + b, 0) / avgs.length).toFixed(2) : null,
+  };
+}).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+
+// Global computed stats
+const totalDishes = restaurants.reduce((acc, r) => acc + (r.stats?.totalItems || 0), 0);
+const avgMains = restaurants.map((r) => r.stats?.avgMainPrice).filter(Boolean);
+const ukAvgMain = avgMains.length ? +(avgMains.reduce((a, b) => a + b, 0) / avgMains.length).toFixed(2) : 11.95;
+const cheapestChain = [...restaurants].sort((a, b) => (a.stats?.avgMainPrice || 99) - (b.stats?.avgMainPrice || 99))[0];
+const mostVeganChain = [...restaurants].sort((a, b) => (b.stats?.veganCount || 0) - (a.stats?.veganCount || 0))[0];
+
+// Clean dist & copy static assets
+fs.rmSync(DIST_DIR, { recursive: true, force: true });
+copyDir(PUBLIC_DIR, DIST_DIR);
+
+const cssV = assetHash(path.join(PUBLIC_DIR, 'styles/main.css'));
+const jsV = assetHash(path.join(PUBLIC_DIR, 'scripts/app.js'));
+
+const LOGO_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8"/><path d="M8 11h6"/></svg>`;
+
+function renderLayout({ title, description, canonicalPath, activeNav = '', jsonLd = [], bodyHtml }) {
+  const canonical = `${SITE_URL}${canonicalPath}`;
+  const navItems = [
+    { href: '/restaurants/', label: 'All Menus', key: 'restaurants' },
+    { href: '/cuisines/', label: 'Cuisines', key: 'cuisines' },
+    { href: '/uk-menu-price-index/', label: 'Price Index', key: 'index' },
+    { href: '/guides/', label: 'Guides', key: 'guides' },
+    { href: '/about/', label: 'About', key: 'about' },
+  ];
+
+  const ldScripts = jsonLd
+    .map((obj) => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`)
+    .join('\n');
+
+  return `<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(description)}">
+  <link rel="canonical" href="${esc(canonical)}">
+  <meta property="og:site_name" content="MenuFinder UK">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${esc(description)}">
+  <meta property="og:url" content="${esc(canonical)}">
+  <meta property="og:image" content="${SITE_URL}/images/hero-table.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312231b'/%3E%3Cpath d='M9 23V9a2 2 0 0 1 2-2h12v16H11a2 2 0 0 0 0 4h12' fill='none' stroke='%23b9dc8b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/main.css?v=${cssV}">
+  ${ldScripts}
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/">
+        <span class="brand__mark">${LOGO_SVG}</span>
+        <span class="brand__text">
+          <span class="brand__name">MenuFinder</span>
+          <span class="brand__tag">UK Menus &amp; Prices</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        ${navItems
+          .map(
+            (n) =>
+              `<a class="site-nav__link${activeNav === n.key ? ' is-active' : ''}" href="${n.href}">${n.label}</a>`
+          )
+          .join('')}
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--dark btn--sm" href="/submit/">Request a Menu</a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" data-mobile-drawer>
+      <div class="mobile-drawer__links">
+        ${navItems
+          .map(
+            (n) =>
+              `<a class="${activeNav === n.key ? 'is-active' : ''}" href="${n.href}">${n.label}</a>`
+          )
+          .join('')}
+        <a href="/submit/">Request a Menu Update</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    ${bodyHtml}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/">
+            <span class="brand__mark" style="background:var(--brand-sage);color:var(--bg-forest)">${LOGO_SVG}</span>
+            <span class="brand__text">
+              <span class="brand__name" style="color:#fff">MenuFinder</span>
+              <span class="brand__tag" style="color:var(--brand-sage)">UK Menus &amp; Prices</span>
+            </span>
+          </a>
+          <p class="footer-brand__desc">
+            Independent UK restaurant menu directory with verified GBP prices, calorie counts, and vegetarian, vegan &amp; gluten-free filters across ${restaurants.length} national chains.
+          </p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col__title">Browse Cuisines</div>
+          <ul>
+            ${cuisines.map((c) => `<li><a href="/cuisines/${c.slug}/">${esc(c.name)} (${c.count})</a></li>`).join('')}
+            <li><a href="/restaurants/">All ${restaurants.length} UK Chains</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col__title">Tools &amp; Guides</div>
+          <ul>
+            <li><a href="/uk-menu-price-index/">UK Menu Price Index</a></li>
+            ${guides.map((g) => `<li><a href="/guides/${g.slug}/">${esc(g.title.split(':')[0])}</a></li>`).join('')}
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col__title">MenuFinder</div>
+          <ul>
+            <li><a href="/about/">About MenuFinder</a></li>
+            <li><a href="/submit/">Request / Update a Menu</a></li>
+            <li><a href="/disclaimer/">Allergen &amp; Price Disclaimer</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© ${new Date().getFullYear()} MenuFinder UK. Independent menu &amp; pricing directory.</div>
+        <div class="mono">Prices &amp; kcal for reference · Always check allergens in-store</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/scripts/search-index.js?v=${jsV}" defer></script>
+  <script src="/scripts/app.js?v=${jsV}" defer></script>
+</body>
+</html>`;
+}
+
+function renderRestaurantCard(r) {
+  const s = r.stats || {};
+  const dietBadges = [];
+  if (s.veganCount > 0) dietBadges.push(`<span class="badge badge--vg">VG (${s.veganCount})</span>`);
+  if (s.gfCount > 0) dietBadges.push(`<span class="badge badge--gf">GF (${s.gfCount})</span>`);
+  const searchBlob = `${r.name} ${r.cuisine} ${(r.subCuisines || []).join(' ')}`;
+
+  return `<a class="restaurant-card"
+    href="/restaurants/${r.slug}/"
+    data-restaurant-card
+    data-name="${esc(r.name)}"
+    data-cuisine="${esc(r.cuisineSlug)}"
+    data-tier="${esc(r.priceTier)}"
+    data-avg="${s.avgMainPrice ?? 15}"
+    data-dishes="${s.totalItems ?? 0}"
+    data-vegan="${s.veganCount ?? 0}"
+    data-gf="${s.gfCount ?? 0}"
+    data-search="${esc(searchBlob)}">
+    <div>
+      <div class="restaurant-card__top">
+        <span class="badge badge--cuisine">${esc(r.cuisine)}</span>
+        <span class="badge badge--tier">${esc(r.priceTier)}</span>
+      </div>
+      <h3 class="restaurant-card__name">${esc(r.name)}</h3>
+      <p class="restaurant-card__desc">${esc(r.summary)}</p>
+    </div>
+    <div>
+      <div class="restaurant-card__specs">
+        <div>
+          <div class="spec-cell__label">Dishes</div>
+          <div class="spec-cell__val">${s.totalItems || 0}</div>
+        </div>
+        <div>
+          <div class="spec-cell__label">Avg Main</div>
+          <div class="spec-cell__val">${s.avgMainPrice ? `£${s.avgMainPrice.toFixed(2)}` : r.typicalSpend}</div>
+        </div>
+        <div>
+          <div class="spec-cell__label">Avg kcal</div>
+          <div class="spec-cell__val">${s.avgCalories ? `${s.avgCalories}` : '—'}</div>
+        </div>
+      </div>
+      <div class="restaurant-card__foot">
+        <div class="badges">${dietBadges.join('') || `<span class="badge badge--v">V Options</span>`}</div>
+        <span class="restaurant-card__cta">View Menu →</span>
+      </div>
+    </div>
+  </a>`;
+}
+
+// =========================================================================
+// 3. HOMEPAGE (/)
+// =========================================================================
+{
+  const featuredShortcuts = [
+    { label: 'Honest Burgers', href: '/restaurants/honest-burger/' },
+    { label: 'Five Guys', href: '/restaurants/five-guys/' },
+    { label: "Rudy's Pizza", href: '/restaurants/rudys-pizza/' },
+    { label: 'Wahaca', href: '/restaurants/wahaca/' },
+    { label: 'ASK Italian', href: '/restaurants/ask-italian/' },
+    { label: 'Tortilla', href: '/restaurants/tortilla/' },
+  ];
+
+  const bodyHtml = `
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <span class="eyebrow">UK Restaurant Menu Directory · Updated Dec 2026</span>
+        <h1 class="hero__title">Compare UK menus, <span>prices &amp; calories</span> before you order.</h1>
+        <p class="hero__lead">
+          Browse verified GBP menu prices, dish calorie counts, and vegan or gluten-free options across ${restaurants.length} popular UK restaurant chains — with a built-in Meal &amp; Calorie Builder on every menu.
+        </p>
+
+        <div class="search-box">
+          <div class="search-box__bar">
+            <svg class="search-box__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input class="search-box__input" type="search" data-hero-search placeholder="Search chains, cuisines, or dishes..." autocomplete="off" aria-label="Search UK menus and dishes">
+            <button class="search-box__clear" type="button" data-hero-clear aria-label="Clear search">×</button>
+            <a class="btn btn--primary btn--sm" href="/restaurants/">Browse All</a>
+          </div>
+          <div class="search-dropdown" role="listbox" data-hero-dropdown></div>
+        </div>
+
+        <div class="shortcut-pills">
+          ${featuredShortcuts.map((s) => `<a class="shortcut-pill" href="${s.href}">${esc(s.label)}</a>`).join('')}
+        </div>
+
+        <div class="hero__stats">
+          <div>
+            <div class="hero__stat-val">${restaurants.length}</div>
+            <div class="hero__stat-label">UK Chains</div>
+          </div>
+          <div>
+            <div class="hero__stat-val">${totalDishes.toLocaleString()}</div>
+            <div class="hero__stat-label">Dishes Indexed</div>
+          </div>
+          <div>
+            <div class="hero__stat-val">£${ukAvgMain.toFixed(2)}</div>
+            <div class="hero__stat-label">Avg UK Main</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__photo-wrap">
+          <img src="/images/hero-table.jpg" alt="Modern UK restaurant dining spread with sourdough pizza, craft burger, tacos, and handmade pasta" width="800" height="600">
+        </div>
+        <div class="hero__snapshot">
+          <div>
+            <div class="hero__snapshot-title">2026 UK Chain Menu Price Index</div>
+            <div class="hero__snapshot-sub">Best value avg main: <strong>${esc(cheapestChain.name)} (£${cheapestChain.stats.avgMainPrice.toFixed(2)})</strong></div>
+          </div>
+          <a class="btn btn--dark btn--sm" href="/uk-menu-price-index/">View Index →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--subtle">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow">Explore by Cuisine</span>
+          <h2 class="section__title">Browse UK chains by cuisine</h2>
+        </div>
+        <a class="btn btn--outline btn--sm" href="/cuisines/">All Cuisines →</a>
+      </div>
+      <div class="cuisine-grid">
+        ${cuisines
+          .map(
+            (c) => `<a class="cuisine-card" href="/cuisines/${c.slug}/">
+            <div class="cuisine-card__top">
+              <span class="cuisine-card__count">${c.count} ${c.count === 1 ? 'chain' : 'chains'}</span>
+            </div>
+            <div>
+              <h3 class="cuisine-card__title">${esc(c.name)}</h3>
+              <div class="cuisine-card__meta">${c.totalDishes} dishes · avg £${c.avgMainPrice?.toFixed(2) ?? '—'}</div>
+            </div>
+            <span class="cuisine-card__arrow">Explore ${esc(c.name)} →</span>
+          </a>`
+          )
+          .join('')}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" data-home-directory>
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow">Verified UK Menus</span>
+          <h2 class="section__title">Popular restaurant menus</h2>
+          <p class="section__desc">Every menu includes GBP prices, calorie counts, dietary tags, and an interactive bill &amp; calorie estimator.</p>
+        </div>
+        <a class="btn btn--outline btn--sm" href="/restaurants/">Open Full Directory →</a>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills">
+          <button class="filter-pill is-active" type="button" data-filter-cuisine="all">All (${restaurants.length})</button>
+          ${cuisines
+            .map((c) => `<button class="filter-pill" type="button" data-filter-cuisine="${c.slug}">${esc(c.name)} (${c.count})</button>`)
+            .join('')}
+          <button class="filter-pill" type="button" data-filter-cuisine="vegan">10+ Vegan Options</button>
+          <button class="filter-pill" type="button" data-filter-cuisine="gf">10+ Gluten-Free</button>
+          <button class="filter-pill" type="button" data-filter-cuisine="value">Under £11.50 Avg</button>
+        </div>
+        <div class="filter-count" data-filter-count>Showing ${restaurants.length} of ${restaurants.length} chains</div>
+      </div>
+
+      <div class="cards-grid">
+        ${restaurants.map(renderRestaurantCard).join('')}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="spotlight">
+        <div>
+          <span class="eyebrow eyebrow--light">Live Data Benchmark</span>
+          <h2 class="spotlight__title">UK Chain Menu Price &amp; Calorie Index</h2>
+          <p class="spotlight__lead">
+            Compare average main course prices, vegan and gluten-free menu depth, and typical meal calories across all ${restaurants.length} UK chains — plus estimate your group bill before booking.
+          </p>
+          <a class="btn btn--sage" href="/uk-menu-price-index/">Explore the Price Index →</a>
+        </div>
+        <div class="spotlight__stats">
+          <div class="spotlight__stat">
+            <div class="spotlight__stat-val">£${ukAvgMain.toFixed(2)}</div>
+            <div class="spotlight__stat-label">Average UK chain main course</div>
+          </div>
+          <div class="spotlight__stat">
+            <div class="spotlight__stat-val">${totalDishes.toLocaleString()}</div>
+            <div class="spotlight__stat-label">Verified dishes with GBP &amp; kcal</div>
+          </div>
+          <div class="spotlight__stat">
+            <div class="spotlight__stat-val">${esc(cheapestChain.name)}</div>
+            <div class="spotlight__stat-label">Lowest avg main (£${cheapestChain.stats.avgMainPrice.toFixed(2)})</div>
+          </div>
+          <div class="spotlight__stat">
+            <div class="spotlight__stat-val">${esc(mostVeganChain.name)}</div>
+            <div class="spotlight__stat-label">Most vegan dishes (${mostVeganChain.stats.veganCount} items)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--subtle">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow">Dining Guides</span>
+          <h2 class="section__title">Smart eating-out guides</h2>
+        </div>
+        <a class="btn btn--outline btn--sm" href="/guides/">All Guides →</a>
+      </div>
+      <div class="cards-grid">
+        ${guides
+          .map(
+            (g) => `<a class="guide-card" href="/guides/${g.slug}/">
+            <div>
+              <div class="guide-card__meta">${esc(g.category)} · ${esc(g.readTime)}</div>
+              <h3 class="guide-card__title" style="margin-top:10px">${esc(g.title)}</h3>
+              <p class="guide-card__excerpt" style="margin-top:8px">${esc(g.excerpt)}</p>
+            </div>
+            <span class="restaurant-card__cta">Read Guide →</span>
+          </a>`
+          )
+          .join('')}
+      </div>
+    </div>
+  </section>`;
+
+  const homeLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'MenuFinder UK',
+      url: SITE_URL,
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: `${SITE_URL}/restaurants/?q={search_term_string}`,
+        'query-input': 'required name=search_term_string',
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: 'MenuFinder UK',
+      url: SITE_URL,
+    },
+  ];
+
+  writePage(
+    'index.html',
+    renderLayout({
+      title: 'MenuFinder UK — Restaurant Menus, Verified GBP Prices & Calories (2026)',
+      description: `Compare UK restaurant menus, GBP prices, calorie counts, and vegan or gluten-free options across ${restaurants.length} popular chains and ${totalDishes.toLocaleString()} dishes.`,
+      canonicalPath: '/',
+      activeNav: '',
+      jsonLd: homeLd,
+      bodyHtml,
+    })
+  );
+}
+
+// =========================================================================
+// 4. ALL RESTAURANTS DIRECTORY (/restaurants/)
+// =========================================================================
+{
+  const bodyHtml = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">MenuFinder</a><span>/</span><span>All Menus</span>
+      </nav>
+      <h1 class="page-band__title">All UK Restaurant Menus</h1>
+      <p class="page-band__lead">Filter ${restaurants.length} UK chains by cuisine, dietary depth, and price tier, or sort by lowest average main price.</p>
+    </div>
+  </section>
+
+  <section class="section" data-directory-page>
+    <div class="container">
+      <div class="dir-controls">
+        <input type="search" data-dir-search placeholder="Filter by restaurant or cuisine..." aria-label="Filter restaurants">
+        <select data-dir-cuisine aria-label="Filter by cuisine">
+          <option value="all">All Cuisines</option>
+          ${cuisines.map((c) => `<option value="${c.slug}">${esc(c.name)} (${c.count})</option>`).join('')}
+        </select>
+        <select data-dir-diet aria-label="Filter by dietary options">
+          <option value="all">All Dietary</option>
+          <option value="vegan">Has Vegan Options</option>
+          <option value="gf">Has Gluten-Free Options</option>
+        </select>
+        <select data-dir-tier aria-label="Filter by price tier">
+          <option value="all">Any Price Tier</option>
+          <option value="£">£ (Budget / Fast-Casual)</option>
+          <option value="££">££ (Mid-Range)</option>
+          <option value="£££">£££ (Premium)</option>
+        </select>
+        <select data-dir-sort aria-label="Sort restaurants">
+          <option value="name">Sort: A–Z</option>
+          <option value="price-asc">Sort: Lowest Avg Main</option>
+          <option value="price-desc">Sort: Highest Avg Main</option>
+          <option value="dishes-desc">Sort: Most Dishes</option>
+          <option value="vegan-desc">Sort: Most Vegan Options</option>
+        </select>
+      </div>
+
+      <div class="filter-count" data-dir-count style="margin-bottom:18px">Showing ${restaurants.length} of ${restaurants.length} chains</div>
+
+      <div class="cards-grid" data-dir-grid>
+        ${restaurants.map(renderRestaurantCard).join('')}
+      </div>
+    </div>
+  </section>`;
+
+  writePage(
+    'restaurants/index.html',
+    renderLayout({
+      title: 'All UK Restaurant Menus & Prices Directory | MenuFinder',
+      description: `Browse and filter ${restaurants.length} UK restaurant chain menus with verified GBP prices, calories, and dietary filters.`,
+      canonicalPath: '/restaurants/',
+      activeNav: 'restaurants',
+      bodyHtml,
+    })
+  );
+}
+
+// =========================================================================
+// 5. INDIVIDUAL RESTAURANT MENU PAGES (/restaurants/<slug>/)
+// =========================================================================
+for (const r of restaurants) {
+  const s = r.stats || {};
+  const related = (r.relatedSlugs || [])
+    .map((slug) => restaurantBySlug.get(slug))
+    .filter(Boolean)
+    .slice(0, 3);
+
+  const dietarySummaryParts = [];
+  if (s.vegetarianCount > 0) dietarySummaryParts.push(`${s.vegetarianCount} V`);
+  if (s.veganCount > 0) dietarySummaryParts.push(`${s.veganCount} VG`);
+  if (s.gfCount > 0) dietarySummaryParts.push(`${s.gfCount} GF`);
+
+  let dishCounter = 0;
+  const sectionsHtml = r.sections
+    .map((sec) => {
+      const itemsHtml = sec.items
+        .map((it) => {
+          dishCounter++;
+          const id = `${r.slug}-${dishCounter}`;
+          const dietBadges = (it.dietary || [])
+            .map((d) => {
+              const cls = d === 'VG' ? 'badge--vg' : d === 'V' ? 'badge--v' : d === 'GF' ? 'badge--gf' : 'badge--cuisine';
+              return `<span class="badge ${cls}">${esc(d)}</span>`;
+            })
+            .join('');
+          const calBadge = it.caloriesText ? `<span class="badge badge--kcal">${esc(it.caloriesText)}</span>` : '';
+          const extraBadges = (it.tags || [])
+            .slice(0, 2)
+            .map((t) => `<span class="badge badge--tag">${esc(t)}</span>`)
+            .join('');
+          const searchText = `${it.name} ${it.description || ''} ${(it.tags || []).join(' ')}`;
+
+          return `<div class="dish-row"
+            data-dish-row
+            data-text="${esc(searchText)}"
+            data-diet="${esc((it.dietary || []).join(','))}"
+            data-kcal="${it.calories ?? 0}"
+            data-price="${it.priceMin ?? 0}">
+            <div>
+              <h3 class="dish-row__name">${esc(it.name)}</h3>
+              ${it.description ? `<p class="dish-row__desc">${esc(it.description)}</p>` : ''}
+              <div class="badges">${calBadge}${dietBadges}${extraBadges}</div>
+            </div>
+            <div class="dish-row__right">
+              <div class="dish-row__price">${esc(it.priceText || 'See in-store')}</div>
+              ${
+                typeof it.priceMin === 'number' && it.priceMin > 0
+                  ? `<button class="dish-add-btn" type="button" data-add-dish="${id}" data-dish-name="${esc(it.name)}" data-dish-price="${it.priceMin}" data-dish-kcal="${it.calories ?? 0}">+ Meal</button>`
+                  : ''
+              }
+            </div>
+          </div>`;
+        })
+        .join('');
+
+      return `<section class="menu-section" id="${esc(sec.id)}" data-menu-section>
+        <div class="menu-section__head">
+          <h2 class="menu-section__title">${esc(sec.title)}</h2>
+          <span class="menu-section__count">${sec.items.length} ${sec.items.length === 1 ? 'item' : 'items'}</span>
+        </div>
+        ${sec.description ? `<p class="menu-section__desc">${esc(sec.description)}</p>` : ''}
+        <div class="dish-list">${itemsHtml}</div>
+      </section>`;
+    })
+    .join('');
+
+  const editorialHtml = (r.editorialSections || [])
+    .map(
+      (ed) => `<section class="editorial-box" id="${esc(ed.id)}">
+        <h2>${esc(ed.title)}</h2>
+        ${(ed.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join('')}
+        ${ed.bullets?.length ? `<ul>${ed.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}
+      </section>`
+    )
+    .join('');
+
+  const faqsHtml = r.faqs?.length
+    ? `<section class="menu-section" id="faqs">
+        <div class="menu-section__head">
+          <h2 class="menu-section__title">${esc(r.name)} FAQs</h2>
+          <span class="menu-section__count">${r.faqs.length} questions</span>
+        </div>
+        <div class="faq-list">
+          ${r.faqs
+            .map(
+              (f, idx) => `<details class="faq-item"${idx === 0 ? ' open' : ''}>
+                <summary>${esc(f.question)}</summary>
+                <p>${esc(f.answer)}</p>
+              </details>`
+            )
+            .join('')}
+        </div>
+      </section>`
+    : '';
+
+  const locationsHtml =
+    r.locations?.summary || r.locations?.branches?.length
+      ? `<section class="editorial-box" id="locations">
+          <h2>${esc(r.name)} UK Locations</h2>
+          ${r.locations.summary ? `<p>${esc(r.locations.summary)}</p>` : ''}
+          ${
+            r.locations.branches?.length
+              ? `<ul>${r.locations.branches.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>`
+              : ''
+          }
+        </section>`
+      : '';
+
+  const bodyHtml = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">MenuFinder</a><span>/</span>
+        <a href="/restaurants/">Restaurants</a><span>/</span>
+        <a href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a><span>/</span>
+        <span>${esc(r.name)}</span>
+      </nav>
+      <div class="badges" style="margin-bottom:12px">
+        <span class="badge badge--tier">${esc(r.cuisine)} · ${esc(r.priceTier)}</span>
+        <span class="badge badge--kcal">Verified ${formatDate(r.lastVerified)}</span>
+      </div>
+      <h1 class="page-band__title">${esc(r.name)} Menu, Prices &amp; Calories</h1>
+      <p class="page-band__lead">${esc(r.summary)}</p>
+
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-card__label">Dishes Listed</div>
+          <div class="kpi-card__val">${s.totalItems || 0}</div>
+          <div class="kpi-card__sub">Across ${s.totalSections || 0} menu sections</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Avg Main Price</div>
+          <div class="kpi-card__val">${s.avgMainPrice ? `£${s.avgMainPrice.toFixed(2)}` : esc(r.typicalSpend)}</div>
+          <div class="kpi-card__sub">Typical spend ${esc(r.typicalSpend)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Dietary Choice</div>
+          <div class="kpi-card__val">${s.veganCount || 0} VG · ${s.gfCount || 0} GF</div>
+          <div class="kpi-card__sub">${dietarySummaryParts.join(' / ') || 'Check allergen guide'}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Avg Dish Calories</div>
+          <div class="kpi-card__val">${s.avgCalories ? `${s.avgCalories} kcal` : 'Varies'}</div>
+          <div class="kpi-card__sub">Filter under 600 kcal below</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div data-menu-page>
+    <div class="menu-toolbar">
+      <div class="container menu-toolbar__inner">
+        <div class="menu-search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" data-dish-search placeholder="Search ${esc(r.name)} dishes..." aria-label="Search dishes on this menu">
+        </div>
+        <div class="filter-pills">
+          <button class="filter-pill is-active" type="button" data-dish-filter="all">All</button>
+          <button class="filter-pill" type="button" data-dish-filter="V">Vegetarian</button>
+          <button class="filter-pill" type="button" data-dish-filter="VG">Vegan</button>
+          <button class="filter-pill" type="button" data-dish-filter="GF">Gluten-Free</button>
+          <button class="filter-pill" type="button" data-dish-filter="under600">≤ 600 kcal</button>
+          <button class="filter-pill" type="button" data-dish-filter="under12">≤ £12</button>
+        </div>
+        <div class="filter-count" data-dish-count>Showing ${s.totalItems || 0} of ${s.totalItems || 0} dishes</div>
+      </div>
+    </div>
+
+    <div class="container menu-layout">
+      <div>
+        ${sectionsHtml}
+        ${editorialHtml}
+        ${faqsHtml}
+        ${locationsHtml}
+      </div>
+
+      <aside class="sidebar" aria-label="Menu tools and navigation">
+        <div class="sidebar-card sidebar-card--dark">
+          <div class="sidebar-card__title">Meal &amp; Calorie Builder</div>
+          <p class="meal-builder__empty" data-meal-empty>Tap <strong>+ Meal</strong> on any dish to calculate your estimated UK bill and total calories.</p>
+          <div class="meal-builder__items" data-meal-items></div>
+          <div class="meal-builder__totals" data-meal-totals style="display:none">
+            <div>
+              <div class="meal-builder__total-label">Est. Total</div>
+              <div class="meal-builder__total-val" data-meal-cost>£0.00</div>
+            </div>
+            <div>
+              <div class="meal-builder__total-label">Calories</div>
+              <div class="meal-builder__total-val" data-meal-kcal>0 kcal</div>
+            </div>
+          </div>
+          <button class="btn btn--sage btn--sm" type="button" data-meal-clear style="display:none;width:100%">Clear Meal</button>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card__title">Jump to Section</div>
+          <ul class="toc-list">
+            ${r.sections.map((sec) => `<li><a href="#${esc(sec.id)}">${esc(sec.title)}<span>${sec.items.length}</span></a></li>`).join('')}
+            ${r.faqs?.length ? `<li><a href="#faqs">FAQs<span>${r.faqs.length}</span></a></li>` : ''}
+            ${r.locations?.summary ? `<li><a href="#locations">UK Locations<span>→</span></a></li>` : ''}
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card__title">Price &amp; Allergen Note</div>
+          <div class="disclaimer-note" style="margin-top:0">
+            Prices are UK reference guides and may vary slightly in central London, airports, or delivery apps. Always confirm allergens directly with ${esc(r.name)} staff before ordering.
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  ${
+    related.length
+      ? `<section class="section section--subtle">
+          <div class="container">
+            <div class="section__head">
+              <div>
+                <span class="eyebrow">Keep Exploring</span>
+                <h2 class="section__title">Similar UK menus</h2>
+              </div>
+              <a class="btn btn--outline btn--sm" href="/cuisines/${r.cuisineSlug}/">More ${esc(r.cuisine)} →</a>
+            </div>
+            <div class="cards-grid">${related.map(renderRestaurantCard).join('')}</div>
+          </div>
+        </section>`
+      : ''
+  }`;
+
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: 'Restaurants', item: `${SITE_URL}/restaurants/` },
+        { '@type': 'ListItem', position: 3, name: r.cuisine, item: `${SITE_URL}/cuisines/${r.cuisineSlug}/` },
+        { '@type': 'ListItem', position: 4, name: r.name, item: `${SITE_URL}/restaurants/${r.slug}/` },
+      ],
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Restaurant',
+      name: r.name,
+      servesCuisine: r.cuisine,
+      priceRange: r.priceTier,
+      url: `${SITE_URL}/restaurants/${r.slug}/`,
+      hasMenu: {
+        '@type': 'Menu',
+        name: `${r.name} UK Menu`,
+        hasMenuSection: r.sections.slice(0, 8).map((sec) => ({
+          '@type': 'MenuSection',
+          name: sec.title,
+          hasMenuItem: sec.items.slice(0, 12).map((it) => ({
+            '@type': 'MenuItem',
+            name: it.name,
+            description: it.description || undefined,
+            offers:
+              typeof it.priceMin === 'number'
+                ? { '@type': 'Offer', price: it.priceMin, priceCurrency: 'GBP' }
+                : undefined,
+            nutrition:
+              typeof it.calories === 'number'
+                ? { '@type': 'NutritionInformation', calories: `${it.calories} calories` }
+                : undefined,
+          })),
+        })),
+      },
+    },
+  ];
+
+  if (r.faqs?.length) {
+    jsonLd.push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: r.faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.question,
+        acceptedAnswer: { '@type': 'Answer', text: f.answer },
+      })),
+    });
+  }
+
+  writePage(
+    `restaurants/${r.slug}/index.html`,
+    renderLayout({
+      title: r.metaTitle,
+      description: r.metaDescription,
+      canonicalPath: `/restaurants/${r.slug}/`,
+      activeNav: 'restaurants',
+      jsonLd,
+      bodyHtml,
+    })
+  );
+}
+
+// =========================================================================
+// 6. CUISINE HUBS (/cuisines/ and /cuisines/<slug>/)
+// =========================================================================
+{
+  const bodyHtml = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>Cuisines</span></nav>
+      <h1 class="page-band__title">Browse UK Menus by Cuisine</h1>
+      <p class="page-band__lead">Compare menus, average main prices, and dietary variety across ${cuisines.length} cuisine categories.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
+        ${cuisines
+          .map(
+            (c) => `<a class="cuisine-card" href="/cuisines/${c.slug}/">
+            <div class="cuisine-card__top"><span class="cuisine-card__count">${c.count} ${c.count === 1 ? 'chain' : 'chains'}</span></div>
+            <div>
+              <h2 class="cuisine-card__title">${esc(c.name)}</h2>
+              <div class="cuisine-card__meta">${c.totalDishes} dishes · avg main £${c.avgMainPrice?.toFixed(2) ?? '—'}</div>
+            </div>
+            <span class="cuisine-card__arrow">View ${esc(c.name)} menus →</span>
+          </a>`
+          )
+          .join('')}
+      </div>
+    </div>
+  </section>`;
+
+  writePage(
+    'cuisines/index.html',
+    renderLayout({
+      title: 'Browse UK Restaurant Menus by Cuisine | MenuFinder',
+      description: `Compare UK chain restaurant menus by cuisine: ${cuisines.map((c) => c.name).join(', ')}.`,
+      canonicalPath: '/cuisines/',
+      activeNav: 'cuisines',
+      bodyHtml,
+    })
+  );
+
+  for (const c of cuisines) {
+    const cBody = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb">
+          <a href="/">MenuFinder</a><span>/</span><a href="/cuisines/">Cuisines</a><span>/</span><span>${esc(c.name)}</span>
+        </nav>
+        <h1 class="page-band__title">${esc(c.name)} Menus &amp; Prices in the UK</h1>
+        <p class="page-band__lead">Compare ${c.count} UK ${esc(c.name.toLowerCase())} restaurant ${c.count === 1 ? 'chain' : 'chains'} covering ${c.totalDishes} verified dishes, with an average main price of £${c.avgMainPrice?.toFixed(2) ?? '—'}.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cards-grid" style="margin-bottom:44px">
+          ${c.restaurants.map(renderRestaurantCard).join('')}
+        </div>
+
+        <h2 class="section__title" style="margin-bottom:18px">Side-by-side ${esc(c.name)} comparison</h2>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Chain</th>
+                <th>Tier</th>
+                <th>Dishes</th>
+                <th>Avg Main</th>
+                <th>Vegan</th>
+                <th>Gluten-Free</th>
+                <th>Verified</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${c.restaurants
+                .map(
+                  (r) => `<tr>
+                    <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
+                    <td class="mono">${esc(r.priceTier)}</td>
+                    <td class="mono">${r.stats?.totalItems || 0}</td>
+                    <td class="mono">${r.stats?.avgMainPrice ? `£${r.stats.avgMainPrice.toFixed(2)}` : '—'}</td>
+                    <td class="mono">${r.stats?.veganCount || 0}</td>
+                    <td class="mono">${r.stats?.gfCount || 0}</td>
+                    <td class="mono">${formatDate(r.lastVerified)}</td>
+                  </tr>`
+                )
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>`;
+
+    writePage(
+      `cuisines/${c.slug}/index.html`,
+      renderLayout({
+        title: `${c.name} Restaurant Menus & Prices UK (2026) | MenuFinder`,
+        description: `Compare ${c.count} UK ${c.name.toLowerCase()} chain menus, GBP prices, calories, and dietary options on MenuFinder.`,
+        canonicalPath: `/cuisines/${c.slug}/`,
+        activeNav: 'cuisines',
+        bodyHtml: cBody,
+      })
+    );
+  }
+}
+
+// =========================================================================
+// 7. UK MENU PRICE & CALORIE INDEX (/uk-menu-price-index/)
+// =========================================================================
+{
+  const sortedByPrice = [...restaurants].sort((a, b) => (a.stats?.avgMainPrice || 99) - (b.stats?.avgMainPrice || 99));
+  const maxAvg = Math.max(...sortedByPrice.map((r) => r.stats?.avgMainPrice || 15));
+
+  const bodyHtml = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>UK Menu Price Index</span></nav>
+      <span class="eyebrow">2026 Live Dataset</span>
+      <h1 class="page-band__title">UK Chain Menu Price &amp; Calorie Index</h1>
+      <p class="page-band__lead">Every average below is computed directly from ${totalDishes.toLocaleString()} verified dishes across ${restaurants.length} UK restaurant chains.</p>
+
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-card__label">UK Avg Main</div>
+          <div class="kpi-card__val">£${ukAvgMain.toFixed(2)}</div>
+          <div class="kpi-card__sub">Across ${restaurants.length} chains</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Best Value Chain</div>
+          <div class="kpi-card__val">${esc(cheapestChain.name)}</div>
+          <div class="kpi-card__sub">£${cheapestChain.stats.avgMainPrice.toFixed(2)} avg main</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Deepest Vegan Menu</div>
+          <div class="kpi-card__val">${esc(mostVeganChain.name)}</div>
+          <div class="kpi-card__sub">${mostVeganChain.stats.veganCount} vegan-tagged dishes</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Total Dishes Tracked</div>
+          <div class="kpi-card__val">${totalDishes.toLocaleString()}</div>
+          <div class="kpi-card__sub">Updated Dec 2026</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" data-price-index>
+    <div class="container">
+      <div class="spotlight" style="margin-bottom:44px">
+        <div>
+          <span class="eyebrow eyebrow--light">Interactive Estimator</span>
+          <h2 class="spotlight__title">Dining Out Bill &amp; Calorie Estimator</h2>
+          <p class="spotlight__lead">Pick a UK chain, party size, and meal style to estimate your spend before heading out.</p>
+          <div style="display:grid;gap:12px;max-width:440px">
+            <label style="font-size:13px;color:var(--ink-on-dark-muted)">
+              Restaurant Chain
+              <select data-calc-chain style="width:100%;margin-top:6px;padding:10px 14px;border-radius:10px;border:0;font-weight:600">
+                ${sortedByPrice
+                  .map(
+                    (r) =>
+                      `<option value="${r.stats?.avgMainPrice ?? 12}" data-kcal="${r.stats?.avgCalories ?? 600}">${esc(r.name)} (avg £${(r.stats?.avgMainPrice ?? 12).toFixed(2)})</option>`
+                  )
+                  .join('')}
+              </select>
+            </label>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+              <label style="font-size:13px;color:var(--ink-on-dark-muted)">
+                Diners
+                <input type="number" min="1" max="20" value="2" data-calc-diners style="width:100%;margin-top:6px;padding:10px 14px;border-radius:10px;border:0;font-weight:600">
+              </label>
+              <label style="font-size:13px;color:var(--ink-on-dark-muted)">
+                Meal Style
+                <select data-calc-courses style="width:100%;margin-top:6px;padding:10px 14px;border-radius:10px;border:0;font-weight:600">
+                  <option value="1">Main only</option>
+                  <option value="1.35" selected>Main + Drink / Side</option>
+                  <option value="1.85">2 Courses + Drink</option>
+                </select>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div class="spotlight__stats">
+          <div class="spotlight__stat">
+            <div class="spotlight__stat-val" data-calc-total>£21.63</div>
+            <div class="spotlight__stat-label">Estimated Group Bill</div>
+          </div>
+          <div class="spotlight__stat">
+            <div class="spotlight__stat-val" data-calc-per>£10.81</div>
+            <div class="spotlight__stat-label">Estimated Spend / Person</div>
+          </div>
+          <div class="spotlight__stat" style="grid-column:span 2">
+            <div class="spotlight__stat-val" data-calc-kcal>~650 kcal</div>
+            <div class="spotlight__stat-label">Typical Calorie Estimate / Person (varies by dish)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills">
+          <button class="filter-pill is-active" type="button" data-idx-cuisine="all">All (${restaurants.length})</button>
+          ${cuisines
+            .map((c) => `<button class="filter-pill" type="button" data-idx-cuisine="${c.slug}">${esc(c.name)}</button>`)
+            .join('')}
+        </div>
+      </div>
+
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Chain</th>
+              <th>Cuisine</th>
+              <th>Avg Main Price</th>
+              <th>Dishes</th>
+              <th>Avg kcal</th>
+              <th>Vegan</th>
+              <th>Gluten-Free</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${sortedByPrice
+              .map((r) => {
+                const avg = r.stats?.avgMainPrice || 0;
+                const pct = Math.round((avg / maxAvg) * 100);
+                return `<tr data-idx-row data-cuisine="${r.cuisineSlug}">
+                  <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
+                  <td><span class="badge badge--cuisine">${esc(r.cuisine)}</span></td>
+                  <td class="mono"><span class="bar-track"><span class="bar-fill" style="width:${pct}%"></span></span>£${avg.toFixed(2)}</td>
+                  <td class="mono">${r.stats?.totalItems || 0}</td>
+                  <td class="mono">${r.stats?.avgCalories ? `${r.stats.avgCalories} kcal` : '—'}</td>
+                  <td class="mono">${r.stats?.veganCount || 0}</td>
+                  <td class="mono">${r.stats?.gfCount || 0}</td>
+                </tr>`;
+              })
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>`;
+
+  writePage(
+    'uk-menu-price-index/index.html',
+    renderLayout({
+      title: 'UK Chain Menu Price & Calorie Index (2026) | MenuFinder',
+      description: `Compare average main prices, calorie counts, and vegan/gluten-free menu depth across ${restaurants.length} UK restaurant chains.`,
+      canonicalPath: '/uk-menu-price-index/',
+      activeNav: 'index',
+      bodyHtml,
+    })
+  );
+}
+
+// =========================================================================
+// 8. EDITORIAL GUIDES (/guides/ and /guides/<slug>/)
+// =========================================================================
+{
+  const guidesIndexHtml = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>Guides</span></nav>
+      <h1 class="page-band__title">UK Dining &amp; Menu Guides</h1>
+      <p class="page-band__lead">Data-backed guides to UK restaurant pricing, calorie labelling, and dietary-friendly high-street chains.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="cards-grid">
+        ${guides
+          .map(
+            (g) => `<a class="guide-card" href="/guides/${g.slug}/">
+            <div>
+              <div class="guide-card__meta">${esc(g.category)} · ${formatDate(g.published)} · ${esc(g.readTime)}</div>
+              <h2 class="guide-card__title" style="margin-top:10px">${esc(g.title)}</h2>
+              <p class="guide-card__excerpt" style="margin-top:8px">${esc(g.excerpt)}</p>
+            </div>
+            <span class="restaurant-card__cta">Read Guide →</span>
+          </a>`
+          )
+          .join('')}
+      </div>
+    </div>
+  </section>`;
+
+  writePage(
+    'guides/index.html',
+    renderLayout({
+      title: 'UK Restaurant & Menu Guides | MenuFinder',
+      description: 'Independent guides on UK chain menu prices, calorie labelling rules, and vegan & gluten-free dining.',
+      canonicalPath: '/guides/',
+      activeNav: 'guides',
+      bodyHtml: guidesIndexHtml,
+    })
+  );
+
+  for (const g of guides) {
+    const gBody = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><a href="/guides/">Guides</a><span>/</span><span>${esc(g.category)}</span></nav>
+        <div class="guide-card__meta" style="margin-bottom:10px">${esc(g.category)} · ${formatDate(g.published)} · ${esc(g.readTime)}</div>
+        <h1 class="page-band__title">${esc(g.title)}</h1>
+        <p class="page-band__lead">${esc(g.excerpt)}</p>
+      </div>
+    </section>
+    <div class="container prose-layout">
+      <article class="prose">
+        <div class="callout">
+          <div class="callout__title">Quickfire Summary</div>
+          <ul style="margin:0">${g.quickSummary.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+        </div>
+        ${g.sections
+          .map(
+            (sec, i) => `<h2 id="sec-${i}">${esc(sec.heading)}</h2>
+            ${(sec.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join('')}
+            ${sec.bullets?.length ? `<ul>${sec.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}`
+          )
+          .join('')}
+      </article>
+      <aside class="sidebar">
+        <div class="sidebar-card">
+          <div class="sidebar-card__title">In This Guide</div>
+          <ul class="toc-list">
+            ${g.sections.map((sec, i) => `<li><a href="#sec-${i}">${esc(sec.heading)}</a></li>`).join('')}
+          </ul>
+        </div>
+        <div class="sidebar-card sidebar-card--dark">
+          <div class="sidebar-card__title">Compare Live Prices</div>
+          <p style="font-size:14px;color:var(--ink-on-dark-muted);margin:0 0 14px">Explore all ${restaurants.length} UK chains side by side in our Price Index.</p>
+          <a class="btn btn--sage btn--sm" href="/uk-menu-price-index/" style="width:100%">Open Price Index →</a>
+        </div>
+      </aside>
+    </div>`;
+
+    writePage(
+      `guides/${g.slug}/index.html`,
+      renderLayout({
+        title: `${g.title} | MenuFinder UK`,
+        description: g.excerpt,
+        canonicalPath: `/guides/${g.slug}/`,
+        activeNav: 'guides',
+        bodyHtml: gBody,
+      })
+    );
+  }
+}
+
+// =========================================================================
+// 9. UTILITY PAGES (/about/, /submit/, /disclaimer/, /privacy-policy/, 404)
+// =========================================================================
+writePage(
+  'about/index.html',
+  renderLayout({
+    title: 'About MenuFinder UK',
+    description: 'How MenuFinder researches, verifies, and publishes UK restaurant menus, GBP prices, and calorie information.',
+    canonicalPath: '/about/',
+    activeNav: 'about',
+    bodyHtml: `
+    <section class="page-band"><div class="container">
+      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>About</span></nav>
+      <h1 class="page-band__title">About MenuFinder UK</h1>
+      <p class="page-band__lead">An independent, fast, clutter-free directory of UK restaurant menus, GBP prices, calorie counts, and dietary options.</p>
+    </div></section>
+    <div class="container prose-layout">
+      <div class="prose">
+        <h2>Why we built MenuFinder</h2>
+        <p>Checking a restaurant's actual UK prices and calories shouldn't mean downloading a 15MB PDF or starting a fake delivery basket just to see what a burger costs. MenuFinder brings ${restaurants.length} popular UK chains and ${totalDishes.toLocaleString()} dishes into one fast, searchable, consistently formatted directory.</p>
+        <h2>How we verify menus</h2>
+        <ul>
+          <li><strong>Official UK sources first:</strong> We check official UK brand menu pages and published nutritional/allergen PDFs (mandated for UK chains with 250+ employees).</li>
+          <li><strong>Transparent pricing notes:</strong> Where chains operate London vs regional pricing or delivery markups, we show price ranges and clearly note dine-in reference pricing.</li>
+          <li><strong>Consistent structure:</strong> Every menu is validated against a strict JSON schema so dietary filters (V, VG, GF), calorie filters, and the Meal Builder work identically on every page.</li>
+        </ul>
+      </div>
+      <aside class="sidebar">
+        <div class="sidebar-card sidebar-card--dark">
+          <div class="sidebar-card__title">Spot a Price Change?</div>
+          <p style="font-size:14px;color:var(--ink-on-dark-muted);margin:0 0 14px">Help keep UK menus accurate by requesting a new chain or menu refresh.</p>
+          <a class="btn btn--sage btn--sm" href="/submit/" style="width:100%">Request a Menu →</a>
+        </div>
+      </aside>
+    </div>`,
+  })
+);
+
+writePage(
+  'submit/index.html',
+  renderLayout({
+    title: 'Request a UK Restaurant Menu or Price Update | MenuFinder',
+    description: 'Suggest a UK restaurant chain to add to MenuFinder or report a menu price update.',
+    canonicalPath: '/submit/',
+    activeNav: '',
+    bodyHtml: `
+    <section class="page-band"><div class="container">
+      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>Request a Menu</span></nav>
+      <h1 class="page-band__title">Request a Menu or Update</h1>
+      <p class="page-band__lead">Want us to add a UK restaurant chain or refresh prices on an existing menu? Send us the details below.</p>
+    </div></section>
+    <section class="section"><div class="container" style="max-width:720px">
+      <div class="editorial-box">
+        <h2>Suggest a UK Chain</h2>
+        <p>We prioritise national and regional UK restaurant chains with published menus and calorie/allergen guides (such as Nando's, Wagamama, Dishoom, Wingstop, Gail's, Bill's, and Cote Brasserie).</p>
+        <p>Email menu requests or corrections to <strong>hello@menufinder.co.uk</strong> with the restaurant name and official UK menu link.</p>
+        <a class="btn btn--primary" href="mailto:hello@menufinder.co.uk?subject=MenuFinder%20Menu%20Request">Email Menu Request →</a>
+      </div>
+    </div></section>`,
+  })
+);
+
+writePage(
+  'disclaimer/index.html',
+  renderLayout({
+    title: 'Allergen, Calorie & Price Disclaimer | MenuFinder UK',
+    description: 'Important allergen, cross-contamination, and UK reference pricing disclaimer for MenuFinder.',
+    canonicalPath: '/disclaimer/',
+    bodyHtml: `
+    <section class="page-band"><div class="container">
+      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>Disclaimer</span></nav>
+      <h1 class="page-band__title">Allergen &amp; Pricing Disclaimer</h1>
+    </div></section>
+    <section class="section"><div class="container prose" style="max-width:760px">
+      <p>MenuFinder UK is an independent information directory and is not affiliated with, endorsed by, or sponsored by any of the restaurant brands listed.</p>
+      <p>Menu items, GBP prices, calorie figures, and dietary tags (Vegetarian, Vegan, Gluten-Free) are compiled for general reference only and may change without notice. Regional pricing (especially in central London, airports, and travel hubs) and delivery platform markups can differ from dine-in reference prices.</p>
+      <p><strong>Allergy &amp; Coeliac Notice:</strong> Commercial restaurant kitchens handle major allergens and carry cross-contamination risks. If you have food allergies, intolerances, or coeliac disease, always check the restaurant's official allergen matrix and inform staff before ordering.</p>
+    </div></section>`,
+  })
+);
+
+writePage(
+  'privacy-policy/index.html',
+  renderLayout({
+    title: 'Privacy Policy | MenuFinder UK',
+    description: 'Privacy policy for MenuFinder UK.',
+    canonicalPath: '/privacy-policy/',
+    bodyHtml: `
+    <section class="page-band"><div class="container">
+      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>Privacy Policy</span></nav>
+      <h1 class="page-band__title">Privacy Policy</h1>
+    </div></section>
+    <section class="section"><div class="container prose" style="max-width:760px">
+      <p>MenuFinder UK is a static informational website. We do not require user accounts, logins, or payment details, and our Meal &amp; Calorie Builder runs entirely inside your browser without sending your selections to any server.</p>
+      <p>Standard server security and performance logs may be processed by our hosting provider (Cloudflare) to protect the site from abuse and deliver pages quickly across the UK.</p>
+      <p>For any privacy questions, contact <strong>hello@menufinder.co.uk</strong>.</p>
+    </div></section>`,
+  })
+);
+
+writePage(
+  '404.html',
+  renderLayout({
+    title: 'Page Not Found | MenuFinder UK',
+    description: 'The page you requested could not be found on MenuFinder UK.',
+    canonicalPath: '/404.html',
+    bodyHtml: `
+    <section class="section"><div class="container" style="text-align:center;max-width:600px;padding:48px 24px">
+      <span class="eyebrow">404 · Not Found</span>
+      <h1 class="page-band__title">We couldn't find that menu</h1>
+      <p class="page-band__lead" style="margin:0 auto 24px">The link may have moved during our site redesign. Browse all ${restaurants.length} UK restaurant menus below.</p>
+      <a class="btn btn--primary" href="/restaurants/">Browse All Menus →</a>
+    </div></section>`,
+  })
+);
+
+// =========================================================================
+// 10. SEARCH INDEX, SITEMAP, ROBOTS, CLOUDFLARE _REDIRECTS
+// =========================================================================
+const searchIndex = {
+  restaurants: restaurants.map((r) => ({
+    slug: r.slug,
+    name: r.name,
+    cuisine: r.cuisine,
+    subCuisines: r.subCuisines || [],
+    dishes: r.stats?.totalItems || 0,
+    typicalSpend: r.typicalSpend,
+  })),
+  cuisines: cuisines.map((c) => ({ slug: c.slug, name: c.name, count: c.count })),
+  dishes: restaurants.flatMap((r) =>
+    r.sections.flatMap((sec) =>
+      sec.items.map((it) => ({
+        name: it.name,
+        restaurant: r.name,
+        slug: r.slug,
+        price: it.priceText || '',
+      }))
+    )
+  ),
+};
+writePage('search-index.json', JSON.stringify(searchIndex));
+writePage('scripts/search-index.js', `window.__MF_SEARCH_INDEX__=${JSON.stringify(searchIndex)};\n`);
+
+const urls = [
+  '/',
+  '/restaurants/',
+  '/cuisines/',
+  '/uk-menu-price-index/',
+  '/guides/',
+  '/about/',
+  '/submit/',
+  '/disclaimer/',
+  '/privacy-policy/',
+  ...cuisines.map((c) => `/cuisines/${c.slug}/`),
+  ...restaurants.map((r) => `/restaurants/${r.slug}/`),
+  ...guides.map((g) => `/guides/${g.slug}/`),
+];
+
+const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map((u) => `  <url><loc>${SITE_URL}${u}</loc></url>`).join('\n')}
+</urlset>
+`;
+writePage('sitemap.xml', sitemapXml);
+
+writePage(
+  'robots.txt',
+  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`
+);
+
+// Cloudflare Pages _redirects (preserve SEO for legacy long slugs + clean WP boilerplate)
+const redirectLines = [
+  '# Preserve SEO from legacy WordPress long slugs',
+  ...restaurants
+    .filter((r) => r.legacySlug)
+    .flatMap((r) => [
+      `/restaurants/${r.legacySlug}/ /restaurants/${r.slug}/ 301`,
+      `/restaurants/${r.legacySlug} /restaurants/${r.slug}/ 301`,
+    ]),
+  '# Clean up legacy WordPress boilerplate URLs',
+  '/hello-world/ /guides/ 301',
+  '/sample-page/ /about/ 301',
+  '/category/uncategorized/ /guides/ 301',
+];
+writePage('_redirects', redirectLines.join('\n') + '\n');
+
+console.log(
+  `✓ Built MenuFinder static site into dist/ — ${urls.length} pages, ${restaurants.length} chains, ${totalDishes} dishes, ${cuisines.length} cuisine hubs, ${guides.length} guides.`
+);
