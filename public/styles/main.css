@@ -61,6 +61,7 @@ html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
 }
 
 body {
@@ -70,6 +71,7 @@ body {
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.65;
+  overflow-x: clip;
 }
 
 img {
@@ -1083,7 +1085,15 @@ h1, h2, h3, h4 {
   grid-template-columns: minmax(0, 1fr) 330px;
   gap: 32px;
   align-items: start;
-  padding: 36px 0 64px;
+  padding-top: 36px;
+  padding-bottom: 64px;
+}
+
+.menu-layout > *,
+.prose-layout > *,
+.hero__grid > *,
+.spotlight > * {
+  min-width: 0;
 }
 
 .menu-section {
@@ -1568,7 +1578,8 @@ input[type="search"]::-webkit-search-cancel-button {
   grid-template-columns: minmax(0, 1fr) 310px;
   gap: 36px;
   align-items: start;
-  padding: 40px 0 64px;
+  padding-top: 40px;
+  padding-bottom: 64px;
 }
 
 .prose h2 {
@@ -1622,7 +1633,7 @@ input[type="search"]::-webkit-search-cancel-button {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
   gap: 36px;
   padding-bottom: 40px;
   border-bottom: 1px solid var(--border-dark);
@@ -1675,10 +1686,22 @@ input[type="search"]::-webkit-search-cancel-button {
   color: var(--ink-on-dark-muted);
 }
 
+/* Safe wrapping for long dish names, URLs, and addresses */
+.dish-row__name,
+.dish-row__desc,
+.editorial-box,
+.faq-item,
+.disclaimer-callout__text,
+.toc-list a,
+.page-band__title,
+.page-band__lead {
+  overflow-wrap: break-word;
+}
+
 /* Responsive */
 @media (max-width: 1024px) {
   .hero__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 32px;
   }
   .cuisine-grid {
@@ -1688,19 +1711,20 @@ input[type="search"]::-webkit-search-cancel-button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .spotlight {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     padding: 32px;
   }
   .menu-layout,
   .prose-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
   }
   .sidebar {
     position: static;
     order: -1;
   }
   .footer-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -1715,26 +1739,87 @@ input[type="search"]::-webkit-search-cancel-button {
   .kpi-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .menu-toolbar {
+    position: static;
+  }
+  .menu-search {
+    min-width: 0;
+    max-width: 100%;
+    width: 100%;
+    flex: 1 1 100%;
+  }
 }
 
 @media (max-width: 600px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .hero {
+    padding: 36px 0 44px;
+  }
+  .section {
+    padding: 40px 0;
+  }
+  .page-band {
+    padding: 28px 0 32px;
+  }
+  .search-box__bar {
+    padding: 5px 5px 5px 14px;
+  }
+  .search-box__bar .btn {
+    padding: 7px 11px;
+    font-size: 12.5px;
+  }
   .cuisine-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .cuisine-card {
+    padding: 16px;
   }
   .cards-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .spotlight {
+    padding: 24px 18px;
+  }
+  .spotlight__stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .kpi-card {
+    padding: 14px;
+  }
+  .kpi-card__val {
+    font-size: 20px;
+  }
+  .disclaimer-callout {
+    padding: 14px 16px;
+    gap: 10px;
+  }
+  .sidebar-card {
+    padding: 16px;
+  }
+  .editorial-box {
+    padding: 18px 16px;
+  }
+  .dir-controls input,
+  .dir-controls select {
+    width: 100%;
+    min-width: 0;
   }
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .hero__snapshot {
     flex-direction: column;
     align-items: flex-start;
-    margin-left: 10px;
-    margin-right: 10px;
+    margin-left: 8px;
+    margin-right: 8px;
   }
   .dish-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 14px 16px;
   }
   .dish-row__right {
     flex-direction: row;
