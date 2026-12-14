@@ -711,6 +711,16 @@ for (const r of restaurants) {
           <div class="kpi-card__sub">Filter under 600 kcal below</div>
         </div>
       </div>
+
+      <div class="disclaimer-callout" role="note" aria-label="Dietary and allergy disclaimer">
+        <svg class="disclaimer-callout__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+        <div>
+          <span class="disclaimer-callout__label">Dietary, Allergy &amp; Price Disclaimer</span>
+          <p class="disclaimer-callout__text">
+            Menu items, GBP prices, calorie figures, and dietary tags (V, VG, GF) are compiled for reference only and may vary by UK branch or delivery app. Commercial kitchens carry a risk of cross-contamination — if you have severe allergies, intolerances, or coeliac disease, please verify all ingredients and allergens directly with ${esc(r.name)} staff or their official allergen guide before ordering.
+          </p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -766,13 +776,6 @@ for (const r of restaurants) {
             ${r.faqs?.length ? `<li><a href="#faqs">FAQs<span>${r.faqs.length}</span></a></li>` : ''}
             ${r.locations?.summary ? `<li><a href="#locations">UK Locations<span>→</span></a></li>` : ''}
           </ul>
-        </div>
-
-        <div class="sidebar-card">
-          <div class="sidebar-card__title">Price &amp; Allergen Note</div>
-          <div class="disclaimer-note" style="margin-top:0">
-            Prices are UK reference guides and may vary slightly in central London, airports, or delivery apps. Always confirm allergens directly with ${esc(r.name)} staff before ordering.
-          </div>
         </div>
       </aside>
     </div>
