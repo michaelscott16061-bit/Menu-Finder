@@ -1,0 +1,824 @@
+{
+  "slug": "costa-coffee",
+  "legacySlug": null,
+  "name": "Costa Coffee",
+  "cuisine": "Coffee Shops & Bakery Cafes",
+  "cuisineSlug": "coffee-shops-and-bakery-cafes",
+  "subCuisines": [
+    "Coffee Shop",
+    "Cafe",
+    "Bakery"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£4–£10",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Costa Coffee Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Costa Coffee UK menu with 48 drinks & food items, verified 2026 GBP prices, calorie counts, Costa Club beans, and vegan/gluten-free options.",
+  "summary": "Costa Coffee is the UK's largest coffee shop chain, founded in London in 1971 and built around its slow-roasted Mocha Italia espresso blend. Standard medium coffees sit around £3.70–£4.60, iced Frappés and seasonal specials run £5.15–£5.60, and breakfast baps, toasties, paninis, and cakes span £2.80–£5.85, with tiered breakfast deals before 11:00 AM.",
+  "sections": [
+    {
+      "id": "hot-coffee-and-espresso",
+      "title": "Hot Coffee & Espresso",
+      "description": "Handcrafted Mocha Italia espresso drinks, hot chocolates, matcha, and teas. Guide prices are for a standard medium (12 fl oz) with semi-skimmed milk.",
+      "items": [
+        {
+          "name": "Latte",
+          "description": "Signature Mocha Italia espresso topped with smooth steamed milk.",
+          "priceText": "£4.20–£4.55",
+          "priceMin": 4.2,
+          "priceMax": 4.55,
+          "caloriesText": "96 kcal",
+          "calories": 96,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Rich espresso topped with velvety steamed milk foam and a dusting of cocoa.",
+          "priceText": "£4.20–£4.55",
+          "priceMin": 4.2,
+          "priceMax": 4.55,
+          "caloriesText": "123 kcal",
+          "calories": 123,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Velvety micro-foam poured over a rich double shot of Mocha Italia cortissimo espresso.",
+          "priceText": "£4.15–£4.45",
+          "priceMin": 4.15,
+          "priceMax": 4.45,
+          "caloriesText": "135 kcal",
+          "calories": 135,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Flat Black",
+          "description": "Smooth, bold double cortissimo espresso topped with hot water.",
+          "priceText": "£4.15–£4.45",
+          "priceMin": 4.15,
+          "priceMax": 4.45,
+          "caloriesText": "11 kcal",
+          "calories": 11,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Americano",
+          "description": "Mocha Italia espresso diluted with hot water, served black or with a splash of milk.",
+          "priceText": "£3.65–£3.95",
+          "priceMin": 3.65,
+          "priceMax": 3.95,
+          "caloriesText": "12 kcal",
+          "calories": 12,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "Espresso blended with rich hot chocolate and steamed milk.",
+          "priceText": "£4.45–£4.75",
+          "priceMin": 4.45,
+          "priceMax": 4.75,
+          "caloriesText": "182 kcal",
+          "calories": 182,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cortado",
+          "description": "Short, intense coffee balancing espresso with an equal measure of textured milk.",
+          "priceText": "£3.60–£3.85",
+          "priceMin": 3.6,
+          "priceMax": 3.85,
+          "caloriesText": "65 kcal",
+          "calories": 65,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Cortado",
+          "description": "Classic cortado layered with sweet caramel flavouring.",
+          "priceText": "£3.70–£3.95",
+          "priceMin": 3.7,
+          "priceMax": 3.95,
+          "caloriesText": "90 kcal",
+          "calories": 90,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Single Espresso",
+          "description": "A pure single shot of Costa's slow-roasted Mocha Italia blend.",
+          "priceText": "£1.95–£2.25",
+          "priceMin": 1.95,
+          "priceMax": 2.25,
+          "caloriesText": "6 kcal",
+          "calories": 6,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Chai Latte",
+          "description": "Aromatic spiced chai tea infused with steamed milk and a light cinnamon dusting.",
+          "priceText": "£4.45–£4.75",
+          "priceMin": 4.45,
+          "priceMax": 4.75,
+          "caloriesText": "143 kcal",
+          "calories": 143,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Whisked green matcha tea combined with steamed milk or plant-based milk.",
+          "priceText": "£4.75–£5.05",
+          "priceMin": 4.75,
+          "priceMax": 5.05,
+          "caloriesText": "145 kcal",
+          "calories": 145,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Creamy Costa cocoa powder whisked into hot steamed milk.",
+          "priceText": "£4.40–£4.85",
+          "priceMin": 4.4,
+          "priceMax": 4.85,
+          "caloriesText": "182 kcal",
+          "calories": 182,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "White Hot Chocolate",
+          "description": "Indulgent sweet white chocolate drink made with steamed milk.",
+          "priceText": "£4.40–£4.85",
+          "priceMin": 4.4,
+          "priceMax": 4.85,
+          "caloriesText": "197 kcal",
+          "calories": 197,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "English Breakfast Tea",
+          "description": "Fuze Tea classic black tea brewed to order.",
+          "priceText": "£3.10–£3.35",
+          "priceMin": 3.1,
+          "priceMax": 3.35,
+          "caloriesText": "3 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iced-and-blended-drinks",
+      "title": "Iced & Blended Drinks",
+      "description": "Chilled espresso drinks over ice, indulgent blended Frappés, and fruity Refreshers.",
+      "items": [
+        {
+          "name": "Iced Latte",
+          "description": "Mocha Italia espresso poured over cold milk and crystal ice.",
+          "priceText": "£4.20–£4.55",
+          "priceMin": 4.2,
+          "priceMax": 4.55,
+          "caloriesText": "92 kcal",
+          "calories": 92,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Flat White",
+          "description": "Bold cortissimo espresso served chilled over cold milk and ice.",
+          "priceText": "£4.20–£4.45",
+          "priceMin": 4.2,
+          "priceMax": 4.45,
+          "caloriesText": "84 kcal",
+          "calories": 84,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Americano",
+          "description": "Freshly extracted espresso topped with chilled water and ice.",
+          "priceText": "£3.65–£3.95",
+          "priceMin": 3.65,
+          "priceMax": 3.95,
+          "caloriesText": "12 kcal",
+          "calories": 12,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Iced Mocha",
+          "description": "Espresso and rich chocolate mixed with chilled milk over ice.",
+          "priceText": "£4.30–£4.60",
+          "priceMin": 4.3,
+          "priceMax": 4.6,
+          "caloriesText": "134 kcal",
+          "calories": 134,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salted Caramel Frappé",
+          "description": "Ice-blended salted caramel cream drink finished with whipped topping and caramel drizzle.",
+          "priceText": "£5.25–£5.60",
+          "priceMin": 5.25,
+          "priceMax": 5.6,
+          "caloriesText": "291 kcal",
+          "calories": 291,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Fudge Brownie Frappé",
+          "description": "Rich ice-blended chocolate brownie drink topped with cream and chocolate drizzle.",
+          "priceText": "£5.25–£5.60",
+          "priceMin": 5.25,
+          "priceMax": 5.6,
+          "caloriesText": "392 kcal",
+          "calories": 392,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberries & Cream Frappé",
+          "description": "Creamy ice-blended strawberry drink topped with whipped cream and strawberry sauce.",
+          "priceText": "£5.25–£5.60",
+          "priceMin": 5.25,
+          "priceMax": 5.6,
+          "caloriesText": "371 kcal",
+          "calories": 371,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tropical Mango Bubble Frappé",
+          "description": "Fruity mango ice-blended frappé layered with popping fruit bubbles.",
+          "priceText": "£5.40–£5.75",
+          "priceMin": 5.4,
+          "priceMax": 5.75,
+          "caloriesText": "343 kcal",
+          "calories": 343,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango & Passion Fruit Refresher",
+          "description": "Zesty iced mango and passion fruit cooler shaken over ice.",
+          "priceText": "£4.75–£5.10",
+          "priceMin": 4.75,
+          "priceMax": 5.1,
+          "caloriesText": "118 kcal",
+          "calories": 118,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "title": "Breakfast",
+      "description": "Hot breakfast baps, wraps, and freshly baked pastries. Costa's morning breakfast deal runs before 11:00 AM from £4.99.",
+      "items": [
+        {
+          "name": "Smoked Bacon Bap",
+          "description": "Beechwood smoked British bacon served hot in a buttered white roll.",
+          "priceText": "£4.70–£5.00",
+          "priceMin": 4.7,
+          "priceMax": 5,
+          "caloriesText": "343 kcal",
+          "calories": 343,
+          "dietary": [],
+          "tags": [
+            "Breakfast Deal"
+          ]
+        },
+        {
+          "name": "Pork Sausage Bap",
+          "description": "Succulent British pork sausages served warm in a buttered white bap.",
+          "priceText": "£4.70–£5.00",
+          "priceMin": 4.7,
+          "priceMax": 5,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [],
+          "tags": [
+            "Breakfast Deal"
+          ]
+        },
+        {
+          "name": "Egg & Mushroom Bap",
+          "description": "Free-range scrambled egg, roasted mushrooms, spinach, mature Cheddar, and hollandaise-style sauce in a soft roll.",
+          "priceText": "£4.70–£5.00",
+          "priceMin": 4.7,
+          "priceMax": 5,
+          "caloriesText": "339 kcal",
+          "calories": 339,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian",
+            "Breakfast Deal"
+          ]
+        },
+        {
+          "name": "All-Day Breakfast Wrap",
+          "description": "Beechwood smoked bacon, pork sausage, free-range egg, and tomato ketchup in a toasted tortilla wrap.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "604 kcal",
+          "calories": 604,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "All Butter Croissant",
+          "description": "Light, flaky all-butter French croissant baked golden.",
+          "priceText": "£2.95–£3.25",
+          "priceMin": 2.95,
+          "priceMax": 3.25,
+          "caloriesText": "246 kcal",
+          "calories": 246,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast Deal"
+          ]
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "Buttery croissant filled with almond frangipane and topped with toasted flaked almonds.",
+          "priceText": "£3.30–£3.60",
+          "priceMin": 3.3,
+          "priceMax": 3.6,
+          "caloriesText": "318 kcal",
+          "calories": 318,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pain aux Raisins",
+          "description": "Swirled all-butter Danish pastry filled with crème pâtissière and plump raisins.",
+          "priceText": "£3.30–£3.60",
+          "priceMin": 3.3,
+          "priceMax": 3.6,
+          "caloriesText": "324 kcal",
+          "calories": 324,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Twist",
+          "description": "Twisted flaky pastry layered with chocolate chips and custard cream.",
+          "priceText": "£3.30–£3.60",
+          "priceMin": 3.3,
+          "priceMax": 3.6,
+          "caloriesText": "309 kcal",
+          "calories": 309,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cinnamon Bun",
+          "description": "Soft spiced cinnamon swirl topped with sweet cream cheese icing.",
+          "priceText": "£3.45–£3.75",
+          "priceMin": 3.45,
+          "priceMax": 3.75,
+          "caloriesText": "447 kcal",
+          "calories": 447,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "toasties-paninis-and-sandwiches",
+      "title": "Toasties, Paninis & Sandwiches",
+      "description": "Hot toasted sandwiches, grilled paninis, and lunch options served from late morning onwards.",
+      "items": [
+        {
+          "name": "Wiltshire Ham & Mature Cheddar Toastie",
+          "description": "Cured Wiltshire ham and melted mature Cheddar on toasted white bloomer bread.",
+          "priceText": "£4.95–£5.40",
+          "priceMin": 4.95,
+          "priceMax": 5.4,
+          "caloriesText": "512 kcal",
+          "calories": 512,
+          "dietary": [],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Chicken & Bacon Toastie",
+          "description": "Roast chicken breast and smoked bacon in creamy béchamel sauce with melted Cheddar.",
+          "priceText": "£5.15–£5.55",
+          "priceMin": 5.15,
+          "priceMax": 5.55,
+          "caloriesText": "538 kcal",
+          "calories": 538,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Four Cheese Toastie",
+          "description": "Blend of four melted cheeses toasted on crisp bloomer bread.",
+          "priceText": "£4.75–£5.20",
+          "priceMin": 4.75,
+          "priceMax": 5.2,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Mozzarella & Tomato Panini",
+          "description": "Melted mozzarella, sun-ripened tomato, and basil pesto in a warm grilled panini.",
+          "priceText": "£5.10–£5.55",
+          "priceMin": 5.1,
+          "priceMax": 5.55,
+          "caloriesText": "492 kcal",
+          "calories": 492,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Brie, Bacon & Cranberry Panini",
+          "description": "Creamy Brie, smoked streaky bacon, and sweet cranberry sauce in a grilled panini.",
+          "priceText": "£5.35–£5.75",
+          "priceMin": 5.35,
+          "priceMax": 5.75,
+          "caloriesText": "586 kcal",
+          "calories": 586,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Tuna Melt Panini",
+          "description": "Line-caught tuna mayonnaise topped with melted mature Cheddar in a stone-baked panini.",
+          "priceText": "£5.15–£5.55",
+          "priceMin": 5.15,
+          "priceMax": 5.55,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Tomato & Mature Cheddar Croissant",
+          "description": "Savoury butter croissant baked with sliced tomato and mature Cheddar.",
+          "priceText": "£4.70–£5.05",
+          "priceMin": 4.7,
+          "priceMax": 5.05,
+          "caloriesText": "442 kcal",
+          "calories": 442,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-treats-and-cakes",
+      "title": "Sweet Treats & Cakes",
+      "description": "Classic café cakes, muffins, traybakes, and plant-based or gluten-free sweet treats.",
+      "items": [
+        {
+          "name": "Chocolate Brownie",
+          "description": "Rich, fudgy dark chocolate brownie dusted with cocoa.",
+          "priceText": "£2.80–£3.25",
+          "priceMin": 2.8,
+          "priceMax": 3.25,
+          "caloriesText": "371 kcal",
+          "calories": 371,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lemon Drizzle Loaf Cake",
+          "description": "Zesty lemon sponge slice topped with a crisp sugar drizzle.",
+          "priceText": "£3.25–£3.65",
+          "priceMin": 3.25,
+          "priceMax": 3.65,
+          "caloriesText": "415 kcal",
+          "calories": 415,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blueberry Muffin",
+          "description": "Soft vanilla muffin loaded with juicy blueberries and a sweet crumble topping.",
+          "priceText": "£3.10–£3.45",
+          "priceMin": 3.1,
+          "priceMax": 3.45,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carrot & Walnut Cake",
+          "description": "Spiced carrot cake layered with cream cheese frosting and chopped walnuts.",
+          "priceText": "£3.85–£4.25",
+          "priceMin": 3.85,
+          "priceMax": 4.25,
+          "caloriesText": "548 kcal",
+          "calories": 548,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Millionaire's Shortbread",
+          "description": "All-butter shortbread layered with rich caramel and milk chocolate.",
+          "priceText": "£2.95–£3.35",
+          "priceMin": 2.95,
+          "priceMax": 3.35,
+          "caloriesText": "412 kcal",
+          "calories": 412,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fruity Flapjack (Vegan & Gluten-Free)",
+          "description": "Pre-packaged oaty flapjack packed with dried fruit and seeds.",
+          "priceText": "£2.60–£2.95",
+          "priceMin": 2.6,
+          "priceMax": 2.95,
+          "caloriesText": "312 kcal",
+          "calories": 312,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Gluten-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks",
+      "title": "Cold Drinks",
+      "description": "Chilled grab-and-go bottled waters, smoothies, and soft drinks.",
+      "items": [
+        {
+          "name": "Costa Lemonade",
+          "description": "Refreshing sparkling lemon drink served over ice.",
+          "priceText": "£3.75–£4.05",
+          "priceMin": 3.75,
+          "priceMax": 4.05,
+          "caloriesText": "89 kcal",
+          "calories": 89,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Innocent Smoothie (250ml)",
+          "description": "Chilled crushed fruit smoothie (flavours include Strawberries & Bananas and Mangoes & Passion Fruit).",
+          "priceText": "£2.70–£3.00",
+          "priceMin": 2.7,
+          "priceMax": 3,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bottled Water (Still or Sparkling)",
+          "description": "Chilled 500ml British spring water.",
+          "priceText": "£1.95–£2.25",
+          "priceMin": 1.95,
+          "priceMax": 2.25,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Zero Calorie"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Costa Club Loyalty Programme & Reusable Cup Perks",
+      "body": "Costa Club is free via the Costa Coffee app: you earn 1 bean for every handcrafted drink purchased (or 2 beans when you bring a reusable cup), and collecting 10 beans unlocks a free barista-made drink of any size. That means reusable-cup regulars get a free drink after just 5 purchases, plus Costa Club members receive a free slice of cake on their birthday and periodic app-only 'Swaps' and bonus-bean promotions."
+    },
+    {
+      "title": "Breakfast Bundles & Dairy-Free Options",
+      "body": "Costa runs tiered breakfast bundles before 11:00 AM starting from £4.99 for a hot drink and pastry or toast, and from £6.49 for a hot drink with a Bacon, Sausage, or Egg & Mushroom Bap. Plant-based milks (oat, soya, coconut, and almond) are widely available — soya is typically free, while oat and coconut may carry a small surcharge depending on the store."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a Costa Coffee latte or flat white in the UK in 2026?",
+      "answer": "A standard medium Costa Latte or Cappuccino costs around £4.20 to £4.55 in UK high-street stores, a Flat White is around £4.15 to £4.45, and an Americano is £3.65 to £3.95. Airport, railway station, and motorway service branches charge slightly more."
+    },
+    {
+      "question": "How does the Costa Club loyalty scheme work?",
+      "answer": "Scan the Costa Club app every time you buy a barista-made drink to earn 1 bean — or 2 beans if you bring a reusable cup. Once you collect 10 beans, you can redeem them for any free barista-made drink in-store. Members also get a free birthday cake slice."
+    },
+    {
+      "question": "What time does Costa Coffee serve breakfast?",
+      "answer": "Costa Coffee serves its breakfast menu from store opening, with tiered Breakfast Deal bundles (pastry or hot breakfast bap plus a drink from £4.99–£6.49) available until 11:00 AM daily."
+    },
+    {
+      "question": "Does Costa Coffee have vegan and dairy-free options?",
+      "answer": "Yes. Costa stocks plant-based milk alternatives including oat, soya, coconut, and almond, plus vegan-friendly drinks like the Mango & Passion Fruit Refresher and pre-packaged vegan snacks such as the Fruity Flapjack. Costa also rotates plant-based BOSH! collaborations on its food counter."
+    },
+    {
+      "question": "Are there gluten-free food options at Costa Coffee?",
+      "answer": "Costa offers sealed gluten-free snacks such as the Gluten-Free & Vegan Fruity Flapjack and occasional packaged gluten-free brownies or sandwiches, alongside naturally gluten-free hot coffees and teas. Always check sealed packaging labels if you have coeliac disease."
+    },
+    {
+      "question": "Are Costa Coffee Express machines included in Costa Club?",
+      "answer": "Yes, you can scan the Costa Club app at participating Costa Express self-serve machines in supermarkets and petrol forecourts to collect beans towards your free handcrafted drink in-store."
+    }
+  ],
+  "locations": {
+    "summary": "Costa Coffee operates over 2,700 UK stores — including high-street cafés, shopping centres, retail parks, and over 400 drive-thru locations — alongside more than 13,000 Costa Express self-serve machines across England, Scotland, Wales, and Northern Ireland. Most high-street stores open from 7:00 AM to 6:30 PM or 7:00 PM daily, with drive-thrus and major travel hubs opening earlier and trading later.",
+    "branches": [
+      "11 Argyll Street, Oxford Circus, London, W1F 7TH — High-volume West End flagship café near Oxford Street.",
+      "King's Cross Station, Euston Road, London, N1C 4AP — Major commuter hub branch.",
+      "Bullring & Grand Central, Birmingham, B5 4BU — Central shopping and rail concourse café.",
+      "Princes Street, Edinburgh, EH2 2BY — City-centre café overlooking Edinburgh Castle.",
+      "The Colonnades Leisure Park, Purley Way, Croydon, CR0 4RQ — 24-hour Costa Drive-Thru."
+    ]
+  },
+  "relatedSlugs": [
+    "starbucks",
+    "caffe-nero",
+    "pret-a-manger",
+    "greggs"
+  ],
+  "sources": [
+    "https://www.costa.co.uk/menu",
+    "https://www.workingfromcoffeeshops.co.uk/blog/costa-coffee-prices-uk",
+    "https://costamenupricesuk.vercel.app/"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 6,
+    "minPrice": 1.95,
+    "maxPrice": 5.5,
+    "avgMainPrice": 4.07,
+    "avgCalories": 276,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 41,
+    "veganCount": 10,
+    "gfCount": 23
+  }
+}

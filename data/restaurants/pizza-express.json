@@ -2,8 +2,8 @@
   "slug": "pizza-express",
   "legacySlug": null,
   "name": "PizzaExpress",
-  "cuisine": "Pizza",
-  "cuisineSlug": "pizza",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
   "subCuisines": [
     "Romana Pizza",
     "Italian"
@@ -754,5 +754,8 @@
   ],
   "sources": [
     "https://menufinder.co.uk/restaurants/pizza-express/"
+  ],
+  "aliasSlugs": [
+    "pizzaexpress"
   ]
 }

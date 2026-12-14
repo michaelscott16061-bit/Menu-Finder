@@ -2,8 +2,8 @@
   "slug": "benitos",
   "legacySlug": "benitos-menu-with-prices",
   "name": "Benito's",
-  "cuisine": "Mexican",
-  "cuisineSlug": "mexican",
+  "cuisine": "Mexican, Burrito & Tex-Mex",
+  "cuisineSlug": "mexican-burrito-and-tex-mex",
   "subCuisines": [
     "Burritos & Tacos",
     "Fast-Casual"
@@ -548,5 +548,8 @@
   ],
   "sources": [
     "https://menufinder.co.uk/restaurants/benitos-menu-with-prices/"
+  ],
+  "aliasSlugs": [
+    "benitos-hat"
   ]
 }

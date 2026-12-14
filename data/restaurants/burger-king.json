@@ -1,0 +1,762 @@
+{
+  "slug": "burger-king",
+  "legacySlug": null,
+  "name": "Burger King",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "Fast Food",
+    "Flame-Grilled Burgers"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£7–£14",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Burger King Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Burger King UK menu with 46 dishes, verified GBP prices, calorie counts, Whopper & Gourmet Kings deals, and vegan options.",
+  "summary": "Burger King UK is famous for 100% flame-grilled beef burgers including the iconic Whopper, Bacon Double Cheese XL, and Aberdeen Angus Gourmet Kings range, alongside the Crispy Chicken Royale and Vegan Society-certified Vegan Royale. Individual main burgers typically range from £6.19 to £11.19 (with meals from £9.49 to £14.49), while the Burger King UK app regularly offers Whopper Wednesday deals, £12 bundles, and YourBurgerKing loyalty rewards.",
+  "sections": [
+    {
+      "id": "flame-grilled-beef-burgers",
+      "title": "Flame-Grilled Beef Burgers",
+      "description": "100% flame-grilled beef patties cooked over open flames. Prices show typical UK in-store to London/delivery ranges; upgrading to a Regular Meal adds approximately £2.50–£3.00.",
+      "items": [
+        {
+          "name": "Whopper",
+          "description": "Flame-grilled beef patty topped with tomatoes, crisp lettuce, creamy mayo, pickles, ketchup, and sliced white onions in a toasted sesame seed bun.",
+          "priceText": "£6.19–£8.29",
+          "priceMin": 6.19,
+          "priceMax": 8.29,
+          "caloriesText": "595 kcal",
+          "calories": 595,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Meal £9.49–£11.99"
+          ]
+        },
+        {
+          "name": "Whopper Meal",
+          "description": "Classic flame-grilled Whopper served with Regular Fries and a Regular soft drink.",
+          "priceText": "£9.49–£12.19",
+          "priceMin": 9.49,
+          "priceMax": 12.19,
+          "caloriesText": "870 kcal",
+          "calories": 870,
+          "dietary": [],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Double Whopper",
+          "description": "Two flame-grilled beef patties with tomatoes, lettuce, mayo, pickles, onions, and ketchup in a toasted sesame bun.",
+          "priceText": "£7.69–£9.59",
+          "priceMin": 7.69,
+          "priceMax": 9.59,
+          "caloriesText": "840 kcal",
+          "calories": 840,
+          "dietary": [],
+          "tags": [
+            "Meal £10.99–£13.19"
+          ]
+        },
+        {
+          "name": "Whopper with Bacon & Cheese",
+          "description": "Flame-grilled beef patty layered with smoked streaky bacon, melted American cheese, tomatoes, lettuce, mayo, pickles, and onions.",
+          "priceText": "£7.29–£9.39",
+          "priceMin": 7.29,
+          "priceMax": 9.39,
+          "caloriesText": "715 kcal",
+          "calories": 715,
+          "dietary": [],
+          "tags": [
+            "Meal £10.49–£12.19"
+          ]
+        },
+        {
+          "name": "Double Whopper with Bacon & Cheese",
+          "description": "Two flame-grilled beef patties stacked with smoked bacon, melted cheese, salad, mayo, pickles, and ketchup.",
+          "priceText": "£8.79–£11.39",
+          "priceMin": 8.79,
+          "priceMax": 11.39,
+          "caloriesText": "960 kcal",
+          "calories": 960,
+          "dietary": [],
+          "tags": [
+            "Meal £12.49–£14.69"
+          ]
+        },
+        {
+          "name": "Bacon Double Cheese XL",
+          "description": "Two large flame-grilled beef patties topped with smoked bacon and melted American cheese in a toasted sesame bun.",
+          "priceText": "£7.99–£9.99",
+          "priceMin": 7.99,
+          "priceMax": 9.99,
+          "caloriesText": "910 kcal",
+          "calories": 910,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Meal £11.29–£13.39"
+          ]
+        },
+        {
+          "name": "Bacon Double Cheeseburger",
+          "description": "Two regular flame-grilled beef patties with crispy bacon, melted cheese, ketchup, and mustard.",
+          "priceText": "£5.49–£7.39",
+          "priceMin": 5.49,
+          "priceMax": 7.39,
+          "caloriesText": "440 kcal",
+          "calories": 440,
+          "dietary": [],
+          "tags": [
+            "Meal £8.49–£10.99"
+          ]
+        },
+        {
+          "name": "Cheeseburger",
+          "description": "Flame-grilled beef patty with American cheese, pickles, mustard, and ketchup in a soft bun.",
+          "priceText": "£2.29–£3.49",
+          "priceMin": 2.29,
+          "priceMax": 3.49,
+          "caloriesText": "289 kcal",
+          "calories": 289,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Double Beef Melt",
+          "description": "Two flame-grilled beef patties with melted cheese and signature sauce in a toasted bun.",
+          "priceText": "£2.49–£2.99",
+          "priceMin": 2.49,
+          "priceMax": 2.99,
+          "caloriesText": "352 kcal",
+          "calories": 352,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gourmet-kings",
+      "title": "Gourmet Kings",
+      "description": "Premium 100% Aberdeen Angus beef, Wagyu beef, and crispy chicken breast burgers served in soft brioche buns with oak-smoked cheddar.",
+      "items": [
+        {
+          "name": "BBQ Steakhouse Angus",
+          "description": "Flame-grilled 100% Aberdeen Angus beef patty with smoky BBQ sauce, smoked cheddar, streaky bacon, crispy onions, rocket, tomato, and mayo in a brioche bun.",
+          "priceText": "£8.09–£9.59",
+          "priceMin": 8.09,
+          "priceMax": 9.59,
+          "caloriesText": "792 kcal",
+          "calories": 792,
+          "dietary": [],
+          "tags": [
+            "Gourmet Kings",
+            "Meal £10.99–£12.39"
+          ]
+        },
+        {
+          "name": "Bacon Caesar Angus",
+          "description": "100% Aberdeen Angus beef patty with smoked bacon, oak-smoked cheddar, crispy onions, rocket, and creamy garlic Caesar sauce in a brioche bun.",
+          "priceText": "£8.09–£9.59",
+          "priceMin": 8.09,
+          "priceMax": 9.59,
+          "caloriesText": "869 kcal",
+          "calories": 869,
+          "dietary": [],
+          "tags": [
+            "Gourmet Kings"
+          ]
+        },
+        {
+          "name": "The Wagyu",
+          "description": "Premium flame-grilled Wagyu beef patty topped with gourmet cheese, caramelised onions, rocket, and rich peppercorn mayo in a brioche bun.",
+          "priceText": "£10.99–£11.99",
+          "priceMin": 10.99,
+          "priceMax": 11.99,
+          "caloriesText": "780 kcal",
+          "calories": 780,
+          "dietary": [],
+          "tags": [
+            "Gourmet Kings",
+            "Meal £13.49–£14.49"
+          ]
+        },
+        {
+          "name": "BBQ Steakhouse Crispy Chicken",
+          "description": "100% crispy chicken breast fillet with smoky BBQ sauce, oak-smoked cheddar, streaky bacon, crispy onions, and rocket in a brioche bun.",
+          "priceText": "£8.09–£9.59",
+          "priceMin": 8.09,
+          "priceMax": 9.59,
+          "caloriesText": "637 kcal",
+          "calories": 637,
+          "dietary": [],
+          "tags": [
+            "Gourmet Kings"
+          ]
+        },
+        {
+          "name": "Bacon Caesar Crispy Chicken",
+          "description": "Crispy chicken breast fillet topped with smoked bacon, oak-smoked cheddar, crispy onions, fresh rocket, and creamy garlic Caesar sauce.",
+          "priceText": "£8.09–£9.59",
+          "priceMin": 8.09,
+          "priceMax": 9.59,
+          "caloriesText": "762 kcal",
+          "calories": 762,
+          "dietary": [],
+          "tags": [
+            "Gourmet Kings"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chicken-burgers-and-tenders",
+      "title": "Chicken Burgers & Tenders",
+      "description": "Crispy Chicken Royales, seasoned 100% chicken breast tenders, and Chicken Nuggets.",
+      "items": [
+        {
+          "name": "Chicken Royale",
+          "description": "Long crispy coated chicken fillet topped with iceberg lettuce and creamy mayonnaise in a toasted sesame seed bun.",
+          "priceText": "£6.19–£8.19",
+          "priceMin": 6.19,
+          "priceMax": 8.19,
+          "caloriesText": "568 kcal",
+          "calories": 568,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Meal £9.49–£12.19"
+          ]
+        },
+        {
+          "name": "Chicken Royale Bacon & Cheese",
+          "description": "Crispy Chicken Royale upgraded with smoked streaky bacon and melted American cheese.",
+          "priceText": "£7.39–£9.19",
+          "priceMin": 7.39,
+          "priceMax": 9.19,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Double Chicken Royale",
+          "description": "Two crispy Chicken Royale patties stacked with iceberg lettuce and creamy mayo in a sesame bun.",
+          "priceText": "£8.49–£9.99",
+          "priceMin": 8.49,
+          "priceMax": 9.99,
+          "caloriesText": "792 kcal",
+          "calories": 792,
+          "dietary": [],
+          "tags": [
+            "Meal £11.49–£14.19"
+          ]
+        },
+        {
+          "name": "Classic Chicken Melt",
+          "description": "Crispy chicken burger with melted cheese and creamy mayo on a toasted bun.",
+          "priceText": "£1.99–£2.99",
+          "priceMin": 1.99,
+          "priceMax": 2.99,
+          "caloriesText": "411 kcal",
+          "calories": 411,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "3pc Crispy Chicken Tenders Meal",
+          "description": "Three 100% chicken breast tenders in a golden seasoned crumb, served with fries, a dip, and a drink.",
+          "priceText": "£8.99–£10.29",
+          "priceMin": 8.99,
+          "priceMax": 10.29,
+          "caloriesText": "720 kcal",
+          "calories": 720,
+          "dietary": [],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "5pc Crispy Chicken Tenders Meal",
+          "description": "Five 100% chicken breast tenders served with fries, a choice of dip, and a soft drink.",
+          "priceText": "£10.49–£12.29",
+          "priceMin": 10.49,
+          "priceMax": 12.29,
+          "caloriesText": "910 kcal",
+          "calories": 910,
+          "dietary": [],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Chicken Nuggets (6 / 9 / 20 Pieces)",
+          "description": "Bite-sized crispy golden chicken nuggets served with a choice of dipping sauces.",
+          "priceText": "£4.69–£9.79",
+          "priceMin": 4.69,
+          "priceMax": 9.79,
+          "caloriesText": "255–850 kcal",
+          "calories": 382,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "plant-based-and-vegetarian",
+      "title": "Plant-Based & Vegetarian",
+      "description": "Vegan Society-certified Vegan Royale alongside the flame-grilled Plant-Based Whopper (cooked on the same broiler as beef, so suitable for flexitarians and vegetarians).",
+      "items": [
+        {
+          "name": "Vegan Royale",
+          "description": "Vegan Society-certified crispy plant-based chicken-style fillet with iceberg lettuce and vegan mayo in a toasted sesame seed bun.",
+          "priceText": "£6.19–£7.79",
+          "priceMin": 6.19,
+          "priceMax": 7.79,
+          "caloriesText": "557 kcal",
+          "calories": 557,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan Certified",
+            "Meal £9.49–£10.59"
+          ]
+        },
+        {
+          "name": "Plant-Based Whopper",
+          "description": "Flame-grilled soy-based patty with tomatoes, lettuce, vegan mayo, pickles, ketchup, and onions. Cooked on the same broiler as beef burgers.",
+          "priceText": "£6.19–£7.79",
+          "priceMin": 6.19,
+          "priceMax": 7.79,
+          "caloriesText": "528 kcal",
+          "calories": 528,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Plant-Based",
+            "Shared broiler"
+          ]
+        },
+        {
+          "name": "Ultimate Bean Burger",
+          "description": "Spiced vegetable and bean patty with crispy lettuce, fresh tomato, and mayo in a sesame seed bun.",
+          "priceText": "£5.99–£7.49",
+          "priceMin": 5.99,
+          "priceMax": 7.49,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Fries (5 Pieces)",
+          "description": "Golden fried 100% authentic Cypriot halloumi cheese fries served with a dipping sauce.",
+          "priceText": "£4.49–£6.19",
+          "priceMin": 4.49,
+          "priceMax": 6.19,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast-menu",
+      "title": "Breakfast Menu (Selected Sites Until 11:00 AM)",
+      "description": "Available at approximately 226 UK Burger King restaurants (motorway services, rail stations, airports, and larger drive-thrus) until 11:00 AM.",
+      "items": [
+        {
+          "name": "Breakfast King",
+          "description": "Flame-grilled Whopper beef patty, crispy bacon, fluffy egg, and American cheese in a toasted brioche bun.",
+          "priceText": "£6.49–£7.49",
+          "priceMin": 6.49,
+          "priceMax": 7.49,
+          "caloriesText": "506 kcal",
+          "calories": 506,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Ultimate Breakfast Sandwich",
+          "description": "Sausage patty, crispy bacon, and fluffy egg in a toasted brioche bun with ketchup or brown sauce.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "491 kcal",
+          "calories": 491,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bacon & Egg Sandwich",
+          "description": "Crispy bacon and fluffy egg in a toasted brioche bun with ketchup or brown sauce.",
+          "priceText": "£3.79–£4.49",
+          "priceMin": 3.79,
+          "priceMax": 4.49,
+          "caloriesText": "362 kcal",
+          "calories": 362,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Sausage & Egg Sandwich",
+          "description": "Savoury sausage patty and fluffy egg in a toasted brioche bun with ketchup or brown sauce.",
+          "priceText": "£3.79–£4.49",
+          "priceMin": 3.79,
+          "priceMax": 4.49,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Sausage Butty",
+          "description": "Savoury sausage patty in a toasted brioche bun with ketchup or brown sauce.",
+          "priceText": "£3.29–£3.99",
+          "priceMin": 3.29,
+          "priceMax": 3.99,
+          "caloriesText": "329 kcal",
+          "calories": 329,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Hash Browns",
+          "description": "Crispy golden breakfast hash browns.",
+          "priceText": "£1.79–£2.29",
+          "priceMin": 1.79,
+          "priceMax": 2.29,
+          "caloriesText": "165 kcal",
+          "calories": 165,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-kids-meals",
+      "title": "Sides & King Jr. Meals",
+      "description": "Crispy King Fries, iconic Chilli Cheese Bites, Onion Rings, Loaded Fries, and King Jr. kids' meals.",
+      "items": [
+        {
+          "name": "King Fries (Regular / Large)",
+          "description": "Golden crispy skin-on potato fries, lightly salted.",
+          "priceText": "£2.79–£3.99",
+          "priceMin": 2.79,
+          "priceMax": 3.99,
+          "caloriesText": "275–385 kcal",
+          "calories": 275,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle Loaded King Fries",
+          "description": "Large portion of golden King Fries smothered in truffle mayo sauce and crispy onions.",
+          "priceText": "£4.49–£5.49",
+          "priceMin": 4.49,
+          "priceMax": 5.49,
+          "caloriesText": "666 kcal",
+          "calories": 666,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chilli Cheese Bites (6 / 9 / 20 Pieces)",
+          "description": "Melted cheese and diced jalapeño chilli bites in a crispy golden coating.",
+          "priceText": "£4.99–£8.79",
+          "priceMin": 4.99,
+          "priceMax": 8.79,
+          "caloriesText": "280–930 kcal",
+          "calories": 280,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Onion Rings (6 / 9 Pieces)",
+          "description": "Crispy golden battered onion rings served hot.",
+          "priceText": "£3.49–£4.99",
+          "priceMin": 3.49,
+          "priceMax": 4.99,
+          "caloriesText": "230–345 kcal",
+          "calories": 230,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "King Jr. Cheeseburger Meal",
+          "description": "Child-sized flame-grilled cheeseburger served with Small Fries or Apple Fries and a drink.",
+          "priceText": "£4.49–£5.99",
+          "priceMin": 4.49,
+          "priceMax": 5.99,
+          "caloriesText": "475 kcal",
+          "calories": 475,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "King Jr. 4pc Chicken Nuggets Meal",
+          "description": "Four crispy Chicken Nuggets served with Small Fries or Apple Fries and a kids' drink.",
+          "priceText": "£4.49–£5.99",
+          "priceMin": 4.49,
+          "priceMax": 5.99,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-shakes-and-drinks",
+      "title": "Desserts, Shakes & Drinks",
+      "description": "Ben & Jerry's ice cream tubs, King Fusion desserts, Frozen Fanta, Arabica coffee, and chilled soft drinks.",
+      "items": [
+        {
+          "name": "King Fusion Smarties",
+          "description": "Creamy soft-serve dairy ice cream swirled with Smarties and chocolate sauce.",
+          "priceText": "£2.49–£3.29",
+          "priceMin": 2.49,
+          "priceMax": 3.29,
+          "caloriesText": "199 kcal",
+          "calories": 199,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Sundae",
+          "description": "Soft-serve vanilla ice cream topped with rich chocolate fudge sauce.",
+          "priceText": "£1.99–£2.69",
+          "priceMin": 1.99,
+          "priceMax": 2.69,
+          "caloriesText": "184 kcal",
+          "calories": 184,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie Cheesecake Bar",
+          "description": "Indulgent cheesecake bar layered over a rich chocolate brownie base.",
+          "priceText": "£2.79–£3.49",
+          "priceMin": 2.79,
+          "priceMax": 3.49,
+          "caloriesText": "294 kcal",
+          "calories": 294,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ben & Jerry's Cookie Dough / Chocolate Fudge Brownie (465ml)",
+          "description": "Large sharing tub of Ben & Jerry's ice cream.",
+          "priceText": "£5.99–£6.99",
+          "priceMin": 5.99,
+          "priceMax": 6.99,
+          "caloriesText": "1017–1096 kcal",
+          "calories": 1056,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharer"
+          ]
+        },
+        {
+          "name": "Frozen Fanta (Blue Raspberry or Strawberry)",
+          "description": "Icy slush drink made with sugar-free Fanta flavours.",
+          "priceText": "£2.49–£2.99",
+          "priceMin": 2.49,
+          "priceMax": 2.99,
+          "caloriesText": "72 kcal",
+          "calories": 72,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano / Espresso / Tea",
+          "description": "Freshly brewed Arabica coffee or hot tea.",
+          "priceText": "£1.99–£2.49",
+          "priceMin": 1.99,
+          "priceMax": 2.49,
+          "caloriesText": "0–11 kcal",
+          "calories": 11,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino / Flat White",
+          "description": "Arabica espresso topped with steamed and frothed milk.",
+          "priceText": "£2.69–£2.89",
+          "priceMin": 2.69,
+          "priceMax": 2.89,
+          "caloriesText": "93–117 kcal",
+          "calories": 117,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola Zero Sugar / Diet Coke (Regular)",
+          "description": "Chilled sugar-free soft drink served over ice.",
+          "priceText": "£2.29–£2.89",
+          "priceMin": 2.29,
+          "priceMax": 2.89,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bottled Spring Water",
+          "description": "Chilled still bottled spring water.",
+          "priceText": "£1.79–£2.19",
+          "priceMin": 1.79,
+          "priceMax": 2.19,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How much is a Whopper Meal at Burger King UK?",
+      "answer": "In 2026, a standalone Whopper typically costs £6.19 to £7.99 in-store (up to £8.29–£9.69 at London transport hubs and on delivery apps). A Regular Whopper Meal with fries and a drink ranges from £9.49 to £12.19."
+    },
+    {
+      "question": "Is the Plant-Based Whopper vegan?",
+      "answer": "The Plant-Based Whopper is made with plant-based ingredients and vegan mayo, but it is flame-grilled on the same broiler as beef patties, so it is not certified vegan. Strict vegans should choose the Vegan Royale, which is certified by the Vegan Society and cooked separately."
+    },
+    {
+      "question": "Is Burger King UK Halal certified?",
+      "answer": "No. Burger King UK does not operate Halal-certified restaurants in the United Kingdom, and its UK beef and chicken are not Halal certified."
+    },
+    {
+      "question": "Which Burger King UK branches serve breakfast?",
+      "answer": "Approximately 226 of Burger King's 560+ UK restaurants serve breakfast until 11:00 AM, mainly at motorway service areas, train stations, airports, and selected drive-thru locations. Check the Burger King UK app or store locator before visiting."
+    },
+    {
+      "question": "How do Burger King UK app deals and YourBurgerKing rewards work?",
+      "answer": "Downloading the Burger King UK app unlocks recurring vouchers such as Whopper Wednesday, £12 two-burger delivery bundles, and seasonal Kids Eat Free promotions, plus YourBurgerKing loyalty points earned on every eligible order to redeem for free food."
+    },
+    {
+      "question": "Does Burger King UK offer gluten-free options?",
+      "answer": "Burger King UK does not currently serve gluten-free burger buns, and fries are cooked in shared fryers with wheat-containing items. Diners with coeliac disease should consult the official Burger King UK allergen guide before ordering."
+    }
+  ],
+  "locations": {
+    "summary": "Burger King operates approximately 560 to 580 restaurants across the United Kingdom (over 450 in England, 50 in Scotland, 34 in Wales, and sites in Northern Ireland), including more than 215 drive-thrus and major travel-hub sites at rail stations and motorway services. Most high-street sites open from 10:00 AM or 11:00 AM until 10:00 PM or 11:00 PM, with travel and city-centre branches opening earlier for breakfast and trading past midnight. 17-21 Leicester Square, London, WC2H 7LE — Flagship West End restaurant in central London. King's Cross Station Concourse, London, N1 9AL — Major commuter and travel hub serving breakfast. 107-111 Sauchiehall Street, Glasgow, G2 3DE — Busy city-centre branch in Glasgow. The Venue, Cribbs Causeway, Bristol, BS10 7SR — Popular South West retail park drive-thru.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "mcdonalds",
+    "kfc",
+    "five-guys",
+    "honest-burger"
+  ],
+  "sources": [
+    "https://www.burgerking.co.uk/menu",
+    "https://www.burgerking.co.uk/vegan-and-vegetarian",
+    "https://www.burgerking.co.uk/rewards/offers",
+    "https://www.burgerking.co.uk/nutritional-info"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 1.79,
+    "maxPrice": 10.99,
+    "avgMainPrice": 8.57,
+    "avgCalories": 503,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 18,
+    "veganCount": 8,
+    "gfCount": 6
+  }
+}

@@ -1,0 +1,818 @@
+{
+  "slug": "nandos",
+  "legacySlug": null,
+  "name": "Nando's",
+  "cuisine": "Casual Dining & Pub Chains",
+  "cuisineSlug": "casual-dining-and-pub-chains",
+  "subCuisines": [
+    "PERi-PERi Chicken",
+    "Portuguese-South African",
+    "Grill"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£13–£20",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Nando's UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Nando's UK menu with 46 dishes, verified GBP prices, calorie counts, PERi-PERi chicken, burgers, sides, platters, vegan & halal options.",
+  "summary": "Nando's is the UK's best-known flame-grilled PERi-PERi chicken chain, serving 24-hour marinated chicken basted to order on the iconic PERi-ometer spice scale from Plain...ish and Lemon & Herb up to Extra Hot. Main chicken plates, burgers, pittas, and wraps typically cost £9.25 to £16.50 with sides, while sharing platters for two start around £26.95–£30.50.",
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 3.25,
+    "maxPrice": 49.95,
+    "avgMainPrice": 12.06,
+    "avgCalories": 718,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 25,
+    "veganCount": 9,
+    "gfCount": 30
+  },
+  "sections": [
+    {
+      "id": "starters",
+      "title": "Starters",
+      "description": "Small plates and sharing nibbles to kick off your meal, including the Dare to Share any-3-starters bundle (£11.75–£13.25).",
+      "items": [
+        {
+          "name": "Halloumi Sticks & Chilli Jam",
+          "description": "Five chunky sticks of grilled halloumi served with sweet chilli jam for dipping.",
+          "priceText": "£4.95–£5.25",
+          "priceMin": 4.95,
+          "priceMax": 5.25,
+          "caloriesText": "452 kcal",
+          "calories": 452,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halloumi Sticks & PERi-Honey",
+          "description": "Five chunky sticks of grilled halloumi served with sweet and spicy PERi-Honey dip.",
+          "priceText": "£4.95–£5.25",
+          "priceMin": 4.95,
+          "priceMax": 5.25,
+          "caloriesText": "526 kcal",
+          "calories": 526,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Houmous with PERi-PERi Drizzle",
+          "description": "Creamy houmous topped with smoky PERi-PERi drizzle and served with warm pitta strips.",
+          "priceText": "£4.95–£5.25",
+          "priceMin": 4.95,
+          "priceMax": 5.25,
+          "caloriesText": "790 kcal",
+          "calories": 790,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Garlic Pitta",
+          "description": "Warm toasted pitta topped with garlic butter and melted cheddar cheese.",
+          "priceText": "£4.95–£5.25",
+          "priceMin": 4.95,
+          "priceMax": 5.25,
+          "caloriesText": "595 kcal",
+          "calories": 595,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweet Potato Wedges",
+          "description": "Spiced sweet potato wedges served with creamy Garlic PERinaise.",
+          "priceText": "£4.95–£5.25",
+          "priceMin": 4.95,
+          "priceMax": 5.25,
+          "caloriesText": "367 kcal",
+          "calories": 367,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Spicy Mixed Olives",
+          "description": "Green and black olives marinated with garlic, chilli, and herbs.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "138 kcal",
+          "calories": 138,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "PERi-PERi Nuts",
+          "description": "Crunchy almonds, cashews, and macadamia nuts roasted in fiery PERi-PERi seasoning.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "793 kcal",
+          "calories": 793,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dare to Share (Any 3 Starters)",
+          "description": "Sharing bundle letting you choose any three Nando's starters.",
+          "priceText": "£11.75–£13.25",
+          "priceMin": 11.75,
+          "priceMax": 13.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peri-peri-chicken",
+      "title": "PERi-PERi Chicken",
+      "description": "Fresh British chicken marinated for 24 hours and flame-grilled to order in your chosen PERi-ometer spice. Prices shown are on their own (add 2 regular sides for ~£6.25 extra).",
+      "items": [
+        {
+          "name": "1/4 Chicken",
+          "description": "Flame-grilled breast or leg quarter basted in your choice of PERi-PERi spice.",
+          "priceText": "£5.25–£6.75",
+          "priceMin": 5.25,
+          "priceMax": 6.75,
+          "caloriesText": "289 kcal",
+          "calories": 289,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Halal at selected sites"
+          ]
+        },
+        {
+          "name": "1/2 Chicken",
+          "description": "Half a flame-grilled chicken on the bone basted in your chosen PERi-PERi spice.",
+          "priceText": "£8.70–£9.75",
+          "priceMin": 8.7,
+          "priceMax": 9.75,
+          "caloriesText": "579 kcal",
+          "calories": 579,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Halal at selected sites"
+          ]
+        },
+        {
+          "name": "Chicken Butterfly",
+          "description": "Two succulent flame-grilled chicken breasts joined with crispy skin.",
+          "priceText": "£9.95–£11.25",
+          "priceMin": 9.95,
+          "priceMax": 11.25,
+          "caloriesText": "332 kcal",
+          "calories": 332,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "High protein",
+            "Popular"
+          ]
+        },
+        {
+          "name": "4 Boneless Chicken Thighs",
+          "description": "Four skin-on boneless chicken thighs flame-grilled in your chosen spice.",
+          "priceText": "£9.95–£11.25",
+          "priceMin": 9.95,
+          "priceMax": 11.25,
+          "caloriesText": "706 kcal",
+          "calories": 706,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "2 Butterfly Chicken Legs",
+          "description": "Two flame-grilled boneless chicken legs basted in PERi-PERi spice.",
+          "priceText": "£10.50–£11.25",
+          "priceMin": 10.5,
+          "priceMax": 11.25,
+          "caloriesText": "762 kcal",
+          "calories": 762,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "3 Chicken Wings",
+          "description": "Three flame-grilled wings basted in your favourite PERi-PERi sauce.",
+          "priceText": "£5.25–£5.75",
+          "priceMin": 5.25,
+          "priceMax": 5.75,
+          "caloriesText": "275 kcal",
+          "calories": 275,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5 Chicken Wings",
+          "description": "Five flame-grilled chicken wings basted in your chosen PERi-PERi spice.",
+          "priceText": "£7.50–£8.25",
+          "priceMin": 7.5,
+          "priceMax": 8.25,
+          "caloriesText": "458 kcal",
+          "calories": 458,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "10 Chicken Wings",
+          "description": "Ten flame-grilled chicken wings in your chosen spice — ideal to share.",
+          "priceText": "£12.25–£13.25",
+          "priceMin": 12.25,
+          "priceMax": 13.25,
+          "caloriesText": "916 kcal",
+          "calories": 916,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "10 Wing Roulette",
+          "description": "Ten flame-grilled wings randomly spiced from Lemon & Herb to Extra Hot.",
+          "priceText": "£11.95–£13.25",
+          "priceMin": 11.95,
+          "priceMax": 13.25,
+          "caloriesText": "920 kcal",
+          "calories": 920,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Whole Chicken",
+          "description": "A whole flame-grilled chicken cut into quarters, ideal for sharing between two.",
+          "priceText": "£15.25–£17.95",
+          "priceMin": 15.25,
+          "priceMax": 17.95,
+          "caloriesText": "1159 kcal",
+          "calories": 1159,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Chicken Livers & Rustic Portuguese Roll",
+          "description": "Flame-grilled chicken livers cooked in rich PERi-PERi sauce with a warm roll.",
+          "priceText": "£8.75–£10.75",
+          "priceMin": 8.75,
+          "priceMax": 10.75,
+          "caloriesText": "653 kcal",
+          "calories": 653,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers-pittas-and-wraps",
+      "title": "Burgers, Pittas & Wraps",
+      "description": "Flame-grilled chicken, halloumi, beanie, and plant-based fillings served in a rustic Portuguese roll, toasted pitta, or soft wrap. Prices shown on their own.",
+      "items": [
+        {
+          "name": "Grilled Chicken Burger",
+          "description": "Flame-grilled chicken breast with lemon & herb mayo, lettuce, tomato, and PERi-ketchup in a Portuguese roll.",
+          "priceText": "£9.25–£9.95",
+          "priceMin": 9.25,
+          "priceMax": 9.95,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sunset Burger",
+          "description": "Two flame-grilled chicken thighs with melted cheddar, smoky red pepper chutney, baby spinach, and mayo in a bolo do caco roll.",
+          "priceText": "£10.50–£11.25",
+          "priceMin": 10.5,
+          "priceMax": 11.25,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fino Pitta",
+          "description": "Toasted pitta filled with two flame-grilled chicken thighs, grilled halloumi, caramelised red onion relish, wild garlic aioli, and lettuce.",
+          "priceText": "£10.25–£11.50",
+          "priceMin": 10.25,
+          "priceMax": 11.5,
+          "caloriesText": "817 kcal",
+          "calories": 817,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grilled Chicken Wrap",
+          "description": "Flame-grilled chicken breast with chilli jam, lettuce, and lightly spiced yoghurt mayo in a toasted wrap.",
+          "priceText": "£9.25–£9.95",
+          "priceMin": 9.25,
+          "priceMax": 9.95,
+          "caloriesText": "542 kcal",
+          "calories": 542,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Big Cheese (Halloumi Burger)",
+          "description": "Grilled halloumi with smashed avocado, pineapple & red pepper salsa, and Churrasco PERinaise in a Portuguese roll.",
+          "priceText": "£9.50–£10.25",
+          "priceMin": 9.5,
+          "priceMax": 10.25,
+          "caloriesText": "748 kcal",
+          "calories": 748,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Great Imitator Wrap",
+          "description": "Plant-based PERi-Plant strips with crisp lettuce, vegan Garlic PERinaise, and chilli jam in a toasted wrap.",
+          "priceText": "£8.75–£9.50",
+          "priceMin": 8.75,
+          "priceMax": 9.5,
+          "caloriesText": "486 kcal",
+          "calories": 486,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Beanie Burger",
+          "description": "Cheddar, chickpea, sweetcorn, and lentil patty with lettuce, tomato, and chilli jam in a Portuguese roll.",
+          "priceText": "£8.75–£9.50",
+          "priceMin": 8.75,
+          "priceMax": 9.5,
+          "caloriesText": "562 kcal",
+          "calories": 562,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beanie Wrap",
+          "description": "Nando's signature veggie beanie patty wrapped with crisp lettuce, spiced yoghurt mayo, and chilli jam.",
+          "priceText": "£8.75–£9.50",
+          "priceMin": 8.75,
+          "priceMax": 9.5,
+          "caloriesText": "644 kcal",
+          "calories": 644,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "salads-and-bowls",
+      "title": "Salads & Bowls",
+      "description": "Fresh grain and rice bowls that can be enjoyed plant-based or topped with flame-grilled chicken or halloumi.",
+      "items": [
+        {
+          "name": "Spicy Rice Bowl",
+          "description": "Nando's legendary Spicy Rice with rainbow slaw, charred corn, herby pickles, and leafy greens.",
+          "priceText": "£9.95–£10.75",
+          "priceMin": 9.95,
+          "priceMax": 10.75,
+          "caloriesText": "432 kcal",
+          "calories": 432,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Customisable"
+          ]
+        },
+        {
+          "name": "Mediterranean Salad",
+          "description": "Crisp lettuce, semi-dried tomatoes, olives, feta, cucumber, and pickled red onion with tangy dressing.",
+          "priceText": "£9.25–£9.95",
+          "priceMin": 9.25,
+          "priceMax": 9.95,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Quinoa & PERi-Tomato Salad",
+          "description": "Spiced quinoa, sweet potato, avocado, feta, and mixed leaves with a zesty dressing.",
+          "priceText": "£9.75–£10.50",
+          "priceMin": 9.75,
+          "priceMax": 10.5,
+          "caloriesText": "485 kcal",
+          "calories": 485,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sharing-platters",
+      "title": "Sharing Platters",
+      "description": "Best-value bundles for two to six diners, pairing whole or boneless chicken with large sharing sides.",
+      "items": [
+        {
+          "name": "Full Platter (Serves 2)",
+          "description": "A Whole Chicken with 2 large or 4 regular sides.",
+          "priceText": "£28.50–£30.50",
+          "priceMin": 28.5,
+          "priceMax": 30.5,
+          "caloriesText": "1850 kcal",
+          "calories": 1850,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Boneless Platter (Serves 2)",
+          "description": "Chicken Butterfly and 4 Boneless Chicken Thighs with 2 large or 4 regular sides.",
+          "priceText": "£26.95–£29.50",
+          "priceMin": 26.95,
+          "priceMax": 29.5,
+          "caloriesText": "1720 kcal",
+          "calories": 1720,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "XL Wing Platter (Serves 2–3)",
+          "description": "15 flame-grilled chicken wings with 2 large or 4 regular sides.",
+          "priceText": "£28.95–£30.50",
+          "priceMin": 28.95,
+          "priceMax": 30.5,
+          "caloriesText": "2100 kcal",
+          "calories": 2100,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "All-in Platter (Serves 2)",
+          "description": "Whole Chicken, 2 large or 4 regular sides, and 2 bottomless soft drinks.",
+          "priceText": "£35.50–£37.50",
+          "priceMin": 35.5,
+          "priceMax": 37.5,
+          "caloriesText": "1950 kcal",
+          "calories": 1950,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Family Platter (Serves 4–6)",
+          "description": "Two Whole Chickens and 5 large sides for groups and families.",
+          "priceText": "£49.95–£59.95",
+          "priceMin": 49.95,
+          "priceMax": 59.95,
+          "caloriesText": "3800 kcal",
+          "calories": 3800,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing",
+            "Best value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Available in Regular (~£4.25–£4.75) and Large sharing portions (~£7.25–£7.95).",
+      "items": [
+        {
+          "name": "PERi-Salted Chips (Regular / Large)",
+          "description": "Crispy skin-on chips tossed in Nando's signature PERi-PERi salt.",
+          "priceText": "£4.25–£7.50",
+          "priceMin": 4.25,
+          "priceMax": 7.5,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spicy Rice (Regular / Large)",
+          "description": "Lightly spiced fragrant rice with peppers and herbs.",
+          "priceText": "£4.25–£7.50",
+          "priceMin": 4.25,
+          "priceMax": 7.5,
+          "caloriesText": "246 kcal",
+          "calories": 246,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic Bread (Regular / Large)",
+          "description": "Warm crusty Portuguese roll toasted with garlic and herb butter.",
+          "priceText": "£4.25–£7.50",
+          "priceMin": 4.25,
+          "priceMax": 7.5,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Macho Peas (Regular / Large)",
+          "description": "Whole peas crushed with parsley, mint, and chilli.",
+          "priceText": "£4.25–£7.50",
+          "priceMin": 4.25,
+          "priceMax": 7.5,
+          "caloriesText": "204 kcal",
+          "calories": 204,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Creamy Mash (Regular / Large)",
+          "description": "Smooth buttery mashed potato.",
+          "priceText": "£4.25–£7.50",
+          "priceMin": 4.25,
+          "priceMax": 7.5,
+          "caloriesText": "268 kcal",
+          "calories": 268,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coleslaw (Regular / Large)",
+          "description": "Crunchy red and white cabbage slaw with carrot in creamy dressing.",
+          "priceText": "£4.25–£7.50",
+          "priceMin": 4.25,
+          "priceMax": 7.5,
+          "caloriesText": "242 kcal",
+          "calories": 242,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Charred Corn (Regular / Large)",
+          "description": "Flame-grilled sweetcorn served with butter.",
+          "priceText": "£4.75–£7.95",
+          "priceMin": 4.75,
+          "priceMax": 7.95,
+          "caloriesText": "215 kcal",
+          "calories": 215,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "PERi-Mac & Cheese",
+          "description": "Creamy macaroni cheese topped with crispy garlic and PERi-PERi breadcrumbs.",
+          "priceText": "£5.25–£5.75",
+          "priceMin": 5.25,
+          "priceMax": 5.75,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-desserts-and-drinks",
+      "title": "Nandinos Kids, Desserts & Drinks",
+      "description": "Nandinos kids set meals (main, 2 sides, plus a drink or dessert), Portuguese desserts, and bottomless soft drinks.",
+      "items": [
+        {
+          "name": "Nandinos Kids Meal (Under 10s)",
+          "description": "Choice of Nandino Burger, 3 Wings, Chicken Breast, or Mac & Cheese with two dino sides and a drink or dessert.",
+          "priceText": "£6.50–£6.95",
+          "priceMin": 6.5,
+          "priceMax": 6.95,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Pastel de Nata (Portuguese Custard Tart)",
+          "description": "Warm flaky pastry tart filled with traditional creamy egg custard.",
+          "priceText": "£3.25–£3.50",
+          "priceMin": 3.25,
+          "priceMax": 3.5,
+          "caloriesText": "268 kcal",
+          "calories": 268,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bottomless Soft Drink",
+          "description": "Unlimited refills of Coca-Cola, Diet Coke, Coke Zero, Fanta, or Sprite when dining in.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "0–210 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Dine-in"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Nando's Rewards, NHS Discount & Value Tips",
+      "body": "Join Nando's Rewards to collect one Chilli every day you spend £7 or more on Eat-in, Collect, or direct Nando's Delivery. Earn 3 Chillies (Green Reward) for a free 1/4 Chicken or starter, 6 Chillies (Orange Reward) for a free 1/2 Chicken or burger/pitta/wrap, and 10 Chillies (Red Reward) for a free Whole Chicken or single meal with regular sides. NHS, emergency services, and military personnel receive 20% off orders up to £20 (maximum £4 discount per day) when dining in or ordering Click & Collect."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a Nando's meal in the UK?",
+      "answer": "A solo Nando's meal typically costs £14 to £19: for example, a 1/2 Chicken (£8.70–£9.75) or Grilled Chicken Burger (£9.25–£9.95) with two regular sides (+£6.25) and a bottomless soft drink (£3.95–£4.25). Sharing a Full Platter (£28.50–£30.50) works out around £14.25–£15.25 per person before drinks."
+    },
+    {
+      "question": "Is Nando's UK halal?",
+      "answer": "Nando's serves halal-certified chicken at selected UK restaurants (around 70+ branches, primarily in London, Birmingham, Manchester, Bradford, Leicester, and other major cities). Check the Nando's UK restaurant finder before visiting, as not every branch is halal-certified."
+    },
+    {
+      "question": "How does Nando's Rewards (Chilli points) work?",
+      "answer": "You earn 1 Chilli per day whenever you spend £7 or more on Eat-in, Collect, or Nando's Delivery. 3 Chillies unlock a Green Reward (free 1/4 Chicken or starter), 6 Chillies unlock an Orange Reward (free 1/2 Chicken or burger/wrap/pitta), and 10 Chillies unlock a Red Reward (free Whole Chicken or main with sides)."
+    },
+    {
+      "question": "Does Nando's offer an NHS or student discount?",
+      "answer": "Yes, Nando's offers a 20% discount for NHS, Police, Fire, Ambulance, and Military staff on orders up to £20 (max £4 off once per day) for dine-in and Click & Collect. Nando's does not run a permanent university student discount, though seasonal youth and student promos occasionally appear."
+    },
+    {
+      "question": "What are the best vegan and gluten-free options at Nando's?",
+      "answer": "Vegan highlights include The Great Imitator Wrap, Spicy Rice Bowl, Houmous with PERi-PERi Drizzle, PERi-Salted Chips, Spicy Rice, and Macho Peas. For gluten-free diners, all plain and PERi-PERi flame-grilled chicken, chips, spicy rice, macho peas, and charred corn contain no gluten ingredients, though Nando's kitchens handle bread and cannot guarantee zero cross-contamination."
+    },
+    {
+      "question": "How much is the Nando's kids menu (Nandinos)?",
+      "answer": "Nandinos meals for children under 10 cost £6.50–£6.95 and include a main (such as a Nandino Burger, 3 Wings, Chicken Breast, or Mac & Cheese), two dino sides, and a drink or dessert."
+    }
+  ],
+  "locations": {
+    "summary": "Nando's operates over 450 company-owned restaurants across England, Scotland, Wales, and Northern Ireland — making the UK its largest global market. Most branches open daily from 11:30 AM until 10:00 PM Sunday–Thursday and 10:30 PM or 11:00 PM on Fridays and Saturdays.",
+    "branches": [
+      "10 Frith Street, Soho, London, W1D 3JF — Busy West End flagship in central London.",
+      "44 Oxford Road, Manchester, M1 5EJ — Popular city-centre branch near Oxford Road station.",
+      "Unit 4, Bullring & Grand Central, Birmingham, B5 4BU — High-footfall shopping centre flagship.",
+      "29–31 Chambers Street, Edinburgh, EH1 1HR — Central Edinburgh branch near the National Museum of Scotland.",
+      "The Old Brewery Quarter, Caroline Street, Cardiff, CF10 1FG — City-centre restaurant in Cardiff."
+    ]
+  },
+  "relatedSlugs": [
+    "jd-wetherspoon",
+    "slim-chickens",
+    "las-iguanas"
+  ],
+  "sources": [
+    "https://www.nandos.co.uk/food/menu",
+    "https://www.nandos.co.uk/allergens",
+    "https://www.nandos.co.uk/rewards"
+  ]
+}

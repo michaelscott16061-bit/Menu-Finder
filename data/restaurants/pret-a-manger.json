@@ -1,0 +1,817 @@
+{
+  "slug": "pret-a-manger",
+  "legacySlug": null,
+  "name": "Pret A Manger",
+  "cuisine": "Coffee Shops & Bakery Cafes",
+  "cuisineSlug": "coffee-shops-and-bakery-cafes",
+  "subCuisines": [
+    "Sandwich Shop",
+    "Coffee Shop",
+    "Bakery Cafe"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£5–£12",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Pret A Manger Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Pret A Manger UK menu with 46 fresh sandwiches, baguettes, organic coffees & pastries, verified 2026 GBP prices, calories, and Club Pret guide.",
+  "summary": "Pret A Manger is a British sandwich and organic coffee shop chain founded in London in 1986, known for freshly made baguettes, sandwiches, wraps, salads, soups, and 100% organic Arabica coffee prepared in on-site kitchens every morning. Barista coffees sit around £3.75–£4.35 (or half price with the £5/month Club Pret subscription), while full sandwiches and baguettes typically cost £4.70–£7.00.",
+  "sections": [
+    {
+      "id": "hot-coffee-and-espresso",
+      "title": "Hot Coffee & Espresso",
+      "description": "100% organic Arabica coffee, matcha, chai, and hot chocolate. Club Pret members (£5/month) get 50% off up to 5 barista-made drinks daily in-shop.",
+      "items": [
+        {
+          "name": "Organic Filter Coffee",
+          "description": "Freshly brewed single-origin organic black filter coffee.",
+          "priceText": "£1.95–£2.40",
+          "priceMin": 1.95,
+          "priceMax": 2.4,
+          "caloriesText": "5 kcal",
+          "calories": 5,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Best Value",
+            "Organic"
+          ]
+        },
+        {
+          "name": "Flat White",
+          "description": "Velvety steamed organic milk poured over a double shot of organic espresso.",
+          "priceText": "£3.95–£4.30",
+          "priceMin": 3.95,
+          "priceMax": 4.3,
+          "caloriesText": "116 kcal",
+          "calories": 116,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Bestseller",
+            "Organic"
+          ]
+        },
+        {
+          "name": "Organic Latte",
+          "description": "Smooth organic espresso topped with creamy steamed milk.",
+          "priceText": "£3.95–£4.30",
+          "priceMin": 3.95,
+          "priceMax": 4.3,
+          "caloriesText": "153 kcal",
+          "calories": 153,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Organic"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Organic espresso topped with frothy steamed milk and organic cocoa dusting.",
+          "priceText": "£3.95–£4.30",
+          "priceMin": 3.95,
+          "priceMax": 4.3,
+          "caloriesText": "132 kcal",
+          "calories": 132,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Organic"
+          ]
+        },
+        {
+          "name": "Americano",
+          "description": "Organic double espresso lengthened with hot water.",
+          "priceText": "£3.45–£3.80",
+          "priceMin": 3.45,
+          "priceMax": 3.8,
+          "caloriesText": "10 kcal",
+          "calories": 10,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie",
+            "Organic"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "Organic espresso blended with hot chocolate and steamed milk.",
+          "priceText": "£4.15–£4.50",
+          "priceMin": 4.15,
+          "priceMax": 4.5,
+          "caloriesText": "228 kcal",
+          "calories": 228,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Organic"
+          ]
+        },
+        {
+          "name": "Pistachio Latte",
+          "description": "Organic espresso and steamed milk infused with roasted pistachio syrup.",
+          "priceText": "£4.75–£5.05",
+          "priceMin": 4.75,
+          "priceMax": 5.05,
+          "caloriesText": "215 kcal",
+          "calories": 215,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Organic Hot Chocolate",
+          "description": "Rich organic cocoa whisked with steamed milk.",
+          "priceText": "£4.05–£4.40",
+          "priceMin": 4.05,
+          "priceMax": 4.4,
+          "caloriesText": "238 kcal",
+          "calories": 238,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Organic"
+          ]
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Organic Japanese green matcha whisked into velvety steamed milk.",
+          "priceText": "£4.25–£4.60",
+          "priceMin": 4.25,
+          "priceMax": 4.6,
+          "caloriesText": "160 kcal",
+          "calories": 160,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Organic English Breakfast Tea",
+          "description": "Whole-leaf organic black tea brewed to order.",
+          "priceText": "£3.00–£3.30",
+          "priceMin": 3,
+          "priceMax": 3.3,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie",
+            "Organic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iced-and-blended-drinks",
+      "title": "Iced & Blended Drinks",
+      "description": "Organic iced espresso drinks, iced matcha, and fruit coolers prepared fresh by Pret baristas.",
+      "items": [
+        {
+          "name": "Iced Latte",
+          "description": "Organic double espresso poured over cold milk and ice.",
+          "priceText": "£4.05–£4.35",
+          "priceMin": 4.05,
+          "priceMax": 4.35,
+          "caloriesText": "114 kcal",
+          "calories": 114,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Organic"
+          ]
+        },
+        {
+          "name": "Iced Americano",
+          "description": "Chilled organic double espresso served over cold water and ice.",
+          "priceText": "£3.50–£3.85",
+          "priceMin": 3.5,
+          "priceMax": 3.85,
+          "caloriesText": "10 kcal",
+          "calories": 10,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Iced Flat White",
+          "description": "Bold organic espresso poured over chilled milk and ice.",
+          "priceText": "£4.05–£4.35",
+          "priceMin": 4.05,
+          "priceMax": 4.35,
+          "caloriesText": "102 kcal",
+          "calories": 102,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Matcha Latte",
+          "description": "Organic green matcha shaken with chilled milk and served over ice.",
+          "priceText": "£4.35–£4.70",
+          "priceMin": 4.35,
+          "priceMax": 4.7,
+          "caloriesText": "138 kcal",
+          "calories": 138,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Pistachio Latte",
+          "description": "Organic espresso, cold milk, and pistachio syrup poured over ice.",
+          "priceText": "£4.85–£5.10",
+          "priceMin": 4.85,
+          "priceMax": 5.1,
+          "caloriesText": "188 kcal",
+          "calories": 188,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tropical Mango Cooler",
+          "description": "Blended mango and passionfruit iced fruit cooler.",
+          "priceText": "£4.45–£4.80",
+          "priceMin": 4.45,
+          "priceMax": 4.8,
+          "caloriesText": "148 kcal",
+          "calories": 148,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "title": "Breakfast",
+      "description": "Served from opening until late morning: organic porridge, hot breakfast ciabattas and brioches, fruit bowls, and freshly baked croissants.",
+      "items": [
+        {
+          "name": "Pret's Proper Porridge",
+          "description": "Creamy organic Scottish oat porridge served hot with optional honey, compote, or banana.",
+          "priceText": "£3.60–£4.25",
+          "priceMin": 3.6,
+          "priceMax": 4.25,
+          "caloriesText": "249 kcal",
+          "calories": 249,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Bacon Breakfast Ciabatta",
+          "description": "Streaky British bacon served hot in a stone-baked ciabatta roll.",
+          "priceText": "£4.85–£5.25",
+          "priceMin": 4.85,
+          "priceMax": 5.25,
+          "caloriesText": "424 kcal",
+          "calories": 424,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sausage & Egg Breakfast Brioche",
+          "description": "British pork sausage and free-range egg in a warm brioche roll.",
+          "priceText": "£4.95–£5.40",
+          "priceMin": 4.95,
+          "priceMax": 5.4,
+          "caloriesText": "492 kcal",
+          "calories": 492,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Acai & Almond Butter Bowl",
+          "description": "Chilled organic açaí berry smoothie bowl topped with banana, almond butter, and granola.",
+          "priceText": "£4.65–£4.99",
+          "priceMin": 4.65,
+          "priceMax": 4.99,
+          "caloriesText": "328 kcal",
+          "calories": 328,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Butter Croissant",
+          "description": "Flaky French all-butter croissant baked fresh in-shop every morning.",
+          "priceText": "£2.45–£2.75",
+          "priceMin": 2.45,
+          "priceMax": 2.75,
+          "caloriesText": "291 kcal",
+          "calories": 291,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "All-butter croissant filled with almond frangipane and topped with flaked almonds.",
+          "priceText": "£3.15–£3.45",
+          "priceMin": 3.15,
+          "priceMax": 3.45,
+          "caloriesText": "432 kcal",
+          "calories": 432,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pain aux Raisins",
+          "description": "Swirled all-butter pastry layered with custard cream and raisins.",
+          "priceText": "£3.15–£3.45",
+          "priceMin": 3.15,
+          "priceMax": 3.45,
+          "caloriesText": "376 kcal",
+          "calories": 376,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ham & Cheese Croissant",
+          "description": "Warm butter croissant filled with Wiltshire-cured ham and melted Greve cheese.",
+          "priceText": "£4.25–£4.55",
+          "priceMin": 4.25,
+          "priceMax": 4.55,
+          "caloriesText": "388 kcal",
+          "calories": 388,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "baguettes-sandwiches-and-wraps",
+      "title": "Baguettes, Sandwiches & Salads",
+      "description": "Freshly assembled in Pret's on-site kitchens daily using natural ingredients — including crusty baguettes, malted-grain sandwiches, wraps, hot toasties, salads, and soups.",
+      "items": [
+        {
+          "name": "Classic Super Club Sandwich",
+          "description": "Roast British chicken, streaky bacon, sliced tomato, baby spinach, and mayonnaise on malted bread.",
+          "priceText": "£5.50–£6.00",
+          "priceMin": 5.5,
+          "priceMax": 6,
+          "caloriesText": "528 kcal",
+          "calories": 528,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Classic Super Club Half Sandwich",
+          "description": "Half portion of Pret's bestselling chicken, bacon, tomato, and spinach sandwich.",
+          "priceText": "£3.00–£3.25",
+          "priceMin": 3,
+          "priceMax": 3.25,
+          "caloriesText": "264 kcal",
+          "calories": 264,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Caesar & Bacon Baguette",
+          "description": "Roast chicken breast, streaky bacon, Italian hard cheese, crispy onions, and Caesar dressing in a stone-baked baguette.",
+          "priceText": "£6.45–£7.00",
+          "priceMin": 6.45,
+          "priceMax": 7,
+          "caloriesText": "596 kcal",
+          "calories": 596,
+          "dietary": [],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Tuna Mayo Baguette",
+          "description": "Pole-and-line caught tuna mayonnaise with cucumber and salad leaves in a freshly baked baguette.",
+          "priceText": "£5.15–£5.55",
+          "priceMin": 5.15,
+          "priceMax": 5.55,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Posh Cheddar & Pickle Baguette",
+          "description": "Mature Cheddar cheese, Pret pickle, roasted tomatoes, red onion, and salad leaves in a crusty baguette.",
+          "priceText": "£5.55–£6.00",
+          "priceMin": 5.55,
+          "priceMax": 6,
+          "caloriesText": "643 kcal",
+          "calories": 643,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Italian Prosciutto Baguette",
+          "description": "Italian prosciutto, shaved mature Italian cheese, roasted tomatoes, basil, and olive oil.",
+          "priceText": "£6.45–£7.00",
+          "priceMin": 6.45,
+          "priceMax": 7,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Smoked Salmon, Egg & Avocado Baguette",
+          "description": "Scottish smoked salmon, sliced free-range egg, ripe avocado, and lemon mayo in a seeded baguette.",
+          "priceText": "£5.75–£6.15",
+          "priceMin": 5.75,
+          "priceMax": 6.15,
+          "caloriesText": "542 kcal",
+          "calories": 542,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Ham & Cheese Sandwich",
+          "description": "Wiltshire-cured ham and mature Cheddar cheese on soft malted bread.",
+          "priceText": "£4.45–£4.75",
+          "priceMin": 4.45,
+          "priceMax": 4.75,
+          "caloriesText": "458 kcal",
+          "calories": 458,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Pesto & Rocket Wrap",
+          "description": "Roast chicken, basil pesto, yoghurt mayo, roasted tomatoes, and peppery rocket in a soft wrap.",
+          "priceText": "£5.60–£6.00",
+          "priceMin": 5.6,
+          "priceMax": 6,
+          "caloriesText": "474 kcal",
+          "calories": 474,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Falafel, Avo & Chipotle Flatbread",
+          "description": "Sweet potato falafel, smashed avocado, pickled cabbage, and smoky chipotle sauce in a vegan flatbread.",
+          "priceText": "£5.75–£6.15",
+          "priceMin": 5.75,
+          "priceMax": 6.15,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Tuna Niçoise Salad",
+          "description": "Flaked tuna, free-range egg, Kalamata olives, baby plum tomatoes, and French dressing on crisp leaves.",
+          "priceText": "£6.65–£7.10",
+          "priceMin": 6.65,
+          "priceMax": 7.1,
+          "caloriesText": "357 kcal",
+          "calories": 357,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free",
+            "High Protein"
+          ]
+        },
+        {
+          "name": "Souper Tomato Soup",
+          "description": "Rich vegan vine-ripened tomato soup seasoned with basil and black pepper.",
+          "priceText": "£5.25–£5.75",
+          "priceMin": 5.25,
+          "priceMax": 5.75,
+          "caloriesText": "214 kcal",
+          "calories": 214,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Gluten-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-treats-and-bakery",
+      "title": "Sweet Treats & Bakery",
+      "description": "Freshly baked cookies, cinnamon crowns, brownies, cakes, and fresh fruit.",
+      "items": [
+        {
+          "name": "Dark Chocolate & Almond Butter Cookie",
+          "description": "Soft-baked vegan cookie studded with dark chocolate chunks and almond butter.",
+          "priceText": "£3.30–£3.70",
+          "priceMin": 3.3,
+          "priceMax": 3.7,
+          "caloriesText": "418 kcal",
+          "calories": 418,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Triple Chocolate Cookie",
+          "description": "Rich cocoa cookie packed with milk, dark, and white chocolate chunks.",
+          "priceText": "£3.30–£3.70",
+          "priceMin": 3.3,
+          "priceMax": 3.7,
+          "caloriesText": "442 kcal",
+          "calories": 442,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pret's Cinnamon Crown",
+          "description": "Flaky laminated Danish crown swirled with fragrant cinnamon sugar.",
+          "priceText": "£3.65–£4.00",
+          "priceMin": 3.65,
+          "priceMax": 4,
+          "caloriesText": "465 kcal",
+          "calories": 465,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie Swirl",
+          "description": "Soft pastry baked with rich dark chocolate brownie filling.",
+          "priceText": "£3.60–£3.90",
+          "priceMin": 3.6,
+          "priceMax": 3.9,
+          "caloriesText": "438 kcal",
+          "calories": 438,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie Bar",
+          "description": "Dense, fudgy dark chocolate brownie bar.",
+          "priceText": "£2.95–£3.30",
+          "priceMin": 2.95,
+          "priceMax": 3.3,
+          "caloriesText": "372 kcal",
+          "calories": 372,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Banana",
+          "description": "Whole Fairtrade banana for a quick natural snack.",
+          "priceText": "£0.95–£1.10",
+          "priceMin": 0.95,
+          "priceMax": 1.1,
+          "caloriesText": "105 kcal",
+          "calories": 105,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Gluten-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks",
+      "title": "Cold Drinks",
+      "description": "Pure Pret canned botanical sodas, freshly pressed juices, and bottled water.",
+      "items": [
+        {
+          "name": "Pure Pret Ginger Beer (330ml)",
+          "description": "Sparkling fiery ginger beer brewed with real ginger root and lemon.",
+          "priceText": "£2.45–£2.75",
+          "priceMin": 2.45,
+          "priceMax": 2.75,
+          "caloriesText": "76 kcal",
+          "calories": 76,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pure Pret Still Lemonade (330ml)",
+          "description": "Zesty still lemonade made with real lemon juice and spring water.",
+          "priceText": "£2.45–£2.75",
+          "priceMin": 2.45,
+          "priceMax": 2.75,
+          "caloriesText": "82 kcal",
+          "calories": 82,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Freshly Pressed Orange Juice (250ml)",
+          "description": "100% pure chilled orange juice.",
+          "priceText": "£2.95–£3.25",
+          "priceMin": 2.95,
+          "priceMax": 3.25,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pret Still / Sparkling Water (500ml)",
+          "description": "Chilled British spring water.",
+          "priceText": "£1.85–£2.15",
+          "priceMin": 1.85,
+          "priceMax": 2.15,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Zero Calorie"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Club Pret Subscription & Pret Perks",
+      "body": "Club Pret costs £5 per month and gives subscribers 50% off up to 5 barista-made hot or iced drinks every day in UK shops (Pret scrapped its earlier plan to double the fee to £10 in 2025). Alongside Club Pret, all app users can collect stars via Pret Perks on everyday purchases to unlock free treats, and bringing a reusable cup saves 50p on any barista-made drink — one of the most generous reusable-cup discounts on the UK high street."
+    },
+    {
+      "title": "Freshly Made Daily & Eat-In vs Takeaway Pricing",
+      "body": "Every Pret shop prepares its sandwiches, baguettes, wraps, and salads in-house each morning and donates unsold food to local charities at the end of the day. Note that under UK VAT rules, eat-in prices for cold sandwiches and pastries are typically ~20% higher than takeaway prices, while hot food and hot drinks are priced the same."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does Club Pret cost in 2026 and what does it include?",
+      "answer": "Club Pret costs £5 per month and includes 50% off up to five barista-made hot or iced drinks per day across participating UK Pret shops (excluding third-party delivery apps)."
+    },
+    {
+      "question": "How much is a Pret A Manger sandwich or baguette?",
+      "answer": "Half sandwiches start around £3.00–£3.25, standard malted-bread sandwiches such as Ham & Cheese or the Classic Super Club cost £4.45–£6.00, and crusty baguettes like the Tuna Mayo, Posh Cheddar & Pickle, or Chicken Caesar & Bacon run from £5.15 to £7.00."
+    },
+    {
+      "question": "Does Pret A Manger offer a reusable cup discount?",
+      "answer": "Yes. Pret offers a 50p discount on any barista-made hot or iced drink when you bring your own reusable cup — the highest standard reusable-cup saving among major UK coffee chains."
+    },
+    {
+      "question": "What vegan and gluten-free options does Pret sell?",
+      "answer": "Pret has a wide plant-based menu clearly labelled on packaging, including the Falafel, Avo & Chipotle Flatbread, Acai & Almond Butter Bowl, Souper Tomato Soup, Dark Chocolate & Almond Butter Cookie, and organic plant-based milks. Naturally gluten-free choices include the Tuna Niçoise Salad, Souper Tomato Soup, fruit pots, and fresh bananas."
+    },
+    {
+      "question": "Why does Pret charge more to eat in than takeaway?",
+      "answer": "Under UK VAT regulations, cold takeaway food such as sandwiches, salads, and cold pastries is zero-rated for VAT, whereas food consumed on the premises is subject to 20% VAT — so Pret displays separate Eat-In and Takeaway prices on shelf labels."
+    },
+    {
+      "question": "Is Pret A Manger halal in the UK?",
+      "answer": "No. Pret A Manger is not halal-certified in the UK and its chicken, beef, and pork products are not halal. Muslim diners typically choose from Pret's clearly labelled vegetarian, vegan, or fish options, noting that kitchens are shared."
+    }
+  ],
+  "locations": {
+    "summary": "Pret A Manger operates over 450 shops across the UK — with its densest footprint in Central London alongside expanding regional high-street shops, railway stations, airports, and motorway service areas in Manchester, Birmingham, Edinburgh, Bristol, Leeds, and Oxford. Most city shops open from 6:30 AM or 7:00 AM until 6:00 PM or 7:00 PM, with travel hubs opening earlier and trading later.",
+    "branches": [
+      "Victoria Street, 75B Victoria Street, London, SW1H 0HW — Pret's original London location opened in 1986.",
+      "Covent Garden, 43 King Street, London, WC2E 8JY — Flagship West End shop.",
+      "Canary Wharf, Cabot Place, London, E14 4QT — High-volume financial district shop.",
+      "Deansgate, Manchester, M3 2FF — Central Manchester café and sandwich shop.",
+      "Waverley Station, Edinburgh, EH1 1BB — Major commuter travel-hub shop."
+    ]
+  },
+  "relatedSlugs": [
+    "caffe-nero",
+    "costa-coffee",
+    "starbucks",
+    "greggs"
+  ],
+  "sources": [
+    "https://www.pret.co.uk/en-GB/our-menu",
+    "https://www.pret.co.uk/en-GB/club-pret",
+    "https://www.pret.co.uk/en-GB/pret-perks-rewards",
+    "https://highstreetmenus.co.uk/pret-menu/"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 6,
+    "minPrice": 0.95,
+    "maxPrice": 6.65,
+    "avgMainPrice": 6.65,
+    "avgCalories": 291,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 34,
+    "veganCount": 14,
+    "gfCount": 23
+  }
+}

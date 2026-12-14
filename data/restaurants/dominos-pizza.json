@@ -1,0 +1,804 @@
+{
+  "slug": "dominos-pizza",
+  "legacySlug": null,
+  "name": "Domino's Pizza",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Pizza Delivery",
+    "American Pizza",
+    "Takeaway"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£22",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Domino's Pizza Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Domino's Pizza UK menu with 46 items, verified GBP size & Price Slice deal prices, calories, sides, Chick 'n' Dip, vegan & Coeliac UK gluten-free pizzas.",
+  "summary": "Domino's Pizza is the UK's largest pizza delivery and collection chain with over 1,300 stores nationwide. While full list prices for Medium and Large speciality pizzas sit at £21.99–£25.99, most UK customers order via Domino's Price Slice deals (£10 Small, £12 Medium, £14 Large), Two for Tuesday, collection offers, or bundled meal deals alongside signature Garlic & Herb dips and warm Domino's Cookies.",
+  "sections": [
+    {
+      "id": "speciality-pizzas",
+      "title": "Speciality Pizzas",
+      "description": "Freshly hand-stretched Domino's pizzas in Personal (7\"), Small (9.5\"), Medium (11.5\"), and Large (13.5\"). Prices show Personal to Large list prices; Price Slice deals bring any Small/Medium/Large to £10/£12/£14. Calories are for a whole Medium Classic Crust pizza.",
+      "items": [
+        {
+          "name": "Original Cheese & Tomato",
+          "description": "Domino's signature vine-ripened tomato sauce topped with generous 100% mozzarella cheese.",
+          "priceText": "£12.99–£23.99",
+          "priceMin": 12.99,
+          "priceMax": 23.99,
+          "caloriesText": "1624 kcal",
+          "calories": 1624,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Classic",
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Pepperoni Passion",
+          "description": "Extra pepperoni and extra 100% mozzarella cheese on Domino's signature tomato sauce base.",
+          "priceText": "£13.99–£25.99",
+          "priceMin": 13.99,
+          "priceMax": 25.99,
+          "caloriesText": "1988 kcal",
+          "calories": 1988,
+          "dietary": [],
+          "tags": [
+            "Best seller"
+          ]
+        },
+        {
+          "name": "Texas BBQ",
+          "description": "Tangy smoky BBQ sauce topped with roast chicken breast strips, smoky bacon, green and red peppers, and onions.",
+          "priceText": "£13.99–£25.99",
+          "priceMin": 13.99,
+          "priceMax": 25.99,
+          "caloriesText": "1736 kcal",
+          "calories": 1736,
+          "dietary": [],
+          "tags": [
+            "Best seller"
+          ]
+        },
+        {
+          "name": "Mighty Meaty",
+          "description": "Pepperoni, ham, ground beef, pork sausage, red onions, mushrooms, and mozzarella on a tomato sauce base.",
+          "priceText": "£13.99–£25.99",
+          "priceMin": 13.99,
+          "priceMax": 25.99,
+          "caloriesText": "1856 kcal",
+          "calories": 1856,
+          "dietary": [],
+          "tags": [
+            "Meaty"
+          ]
+        },
+        {
+          "name": "Vegi Supreme",
+          "description": "Onions, green and red peppers, sweetcorn, mushrooms, and fresh tomatoes over mozzarella and tomato sauce.",
+          "priceText": "£13.99–£25.99",
+          "priceMin": 13.99,
+          "priceMax": 25.99,
+          "caloriesText": "1520 kcal",
+          "calories": 1520,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "American Hot",
+          "description": "Pepperoni, onions, and fiery jalapeño peppers over melted mozzarella and tomato sauce.",
+          "priceText": "£13.99–£25.99",
+          "priceMin": 13.99,
+          "priceMax": 25.99,
+          "caloriesText": "1712 kcal",
+          "calories": 1712,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Meateor",
+          "description": "Pork meatballs, ground beef, pork sausage, pepperoni, and smoky bacon on a tangy BBQ sauce base.",
+          "priceText": "£13.99–£25.99",
+          "priceMin": 13.99,
+          "priceMax": 25.99,
+          "caloriesText": "2040 kcal",
+          "calories": 2040,
+          "dietary": [],
+          "tags": [
+            "Meaty"
+          ]
+        },
+        {
+          "name": "Tandoori Hot",
+          "description": "Tandoori-spiced chicken, onions, mushrooms, green and red peppers, and hot jalapeños.",
+          "priceText": "£13.99–£25.99",
+          "priceMin": 13.99,
+          "priceMax": 25.99,
+          "caloriesText": "1664 kcal",
+          "calories": 1664,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "New Yorker",
+          "description": "Pepperoni, ham, smoky bacon, and mushrooms topped with mozzarella cheese.",
+          "priceText": "£13.99–£25.99",
+          "priceMin": 13.99,
+          "priceMax": 25.99,
+          "caloriesText": "1768 kcal",
+          "calories": 1768,
+          "dietary": [],
+          "tags": [
+            "Classic"
+          ]
+        },
+        {
+          "name": "Hawaiian",
+          "description": "Ham, sweet pineapple chunks, and mushrooms over mozzarella and tomato sauce.",
+          "priceText": "£13.99–£25.99",
+          "priceMin": 13.99,
+          "priceMax": 25.99,
+          "caloriesText": "1648 kcal",
+          "calories": 1648,
+          "dietary": [],
+          "tags": [
+            "Classic"
+          ]
+        },
+        {
+          "name": "Create Your Own Pizza",
+          "description": "Domino's tomato or BBQ base with mozzarella plus your choice of toppings (extra toppings priced per item).",
+          "priceText": "£10.99–£21.99",
+          "priceMin": 10.99,
+          "priceMax": 21.99,
+          "caloriesText": "1560 kcal",
+          "calories": 1560,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Customisable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plant-based-and-gluten-free-pizzas",
+      "title": "Plant-Based & Gluten-Free Pizzas",
+      "description": "Vegan-friendly pizzas made with Domino's plant-based cheese alternative (Medium/Large) and Coeliac UK accredited Small (9.5\") pizzas on Dr Schär gluten-free bases.",
+      "items": [
+        {
+          "name": "Plant-Based Margheri-tastic",
+          "description": "Tomatoes, herbs, and Domino's plant-based cheese alternative on a signature tomato sauce and Thin & Crispy or Classic base.",
+          "priceText": "£18.99–£24.99",
+          "priceMin": 18.99,
+          "priceMax": 24.99,
+          "caloriesText": "1080 kcal",
+          "calories": 1080,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Plant-Based Vegi Supreme",
+          "description": "Green and red peppers, mushrooms, tomatoes, red onion, sweetcorn, and plant-based cheese alternative.",
+          "priceText": "£22.99–£24.99",
+          "priceMin": 22.99,
+          "priceMax": 24.99,
+          "caloriesText": "1110 kcal",
+          "calories": 1110,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Gluten-Free Cheese & Tomato (Small 9.5\")",
+          "description": "Original Cheese & Tomato with extra mozzarella on a Coeliac UK accredited Dr Schär gluten-free base.",
+          "priceText": "£15.99–£19.99",
+          "priceMin": 15.99,
+          "priceMax": 19.99,
+          "caloriesText": "677 kcal",
+          "calories": 677,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Coeliac UK accredited"
+          ]
+        },
+        {
+          "name": "Gluten-Free Pepperoni Passion (Small 9.5\")",
+          "description": "Extra pepperoni and extra mozzarella on a Dr Schär gluten-free base.",
+          "priceText": "£16.99–£21.99",
+          "priceMin": 16.99,
+          "priceMax": 21.99,
+          "caloriesText": "953 kcal",
+          "calories": 953,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Coeliac UK accredited"
+          ]
+        },
+        {
+          "name": "Gluten-Free Vegi Supreme (Small 9.5\")",
+          "description": "Onions, peppers, sweetcorn, mushrooms, and tomatoes on a Dr Schär gluten-free base.",
+          "priceText": "£16.99–£21.99",
+          "priceMin": 16.99,
+          "priceMax": 21.99,
+          "caloriesText": "607 kcal",
+          "calories": 607,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Coeliac UK accredited"
+          ]
+        },
+        {
+          "name": "Gluten-Free Texas BBQ (Small 9.5\")",
+          "description": "BBQ sauce, smoked bacon, chicken breast strips, onions, and peppers on a Dr Schär gluten-free base.",
+          "priceText": "£16.99–£21.99",
+          "priceMin": 16.99,
+          "priceMax": 21.99,
+          "caloriesText": "775 kcal",
+          "calories": 775,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Coeliac UK accredited"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price-slice-and-deals",
+      "title": "Price Slice & Bundle Deals",
+      "description": "National UK Domino's Price Slice deals and popular meal bundles (exact local store prices may vary slightly by franchise).",
+      "items": [
+        {
+          "name": "Price Slice — Any Small Pizza",
+          "description": "Any Small (9.5\") speciality or Create Your Own pizza under Domino's national Price Slice offer.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "1150 kcal",
+          "calories": 1150,
+          "dietary": [],
+          "tags": [
+            "Deal"
+          ]
+        },
+        {
+          "name": "Price Slice — Any Medium Pizza",
+          "description": "Any Medium (11.5\") speciality or Create Your Own pizza under Domino's Price Slice offer.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "1720 kcal",
+          "calories": 1720,
+          "dietary": [],
+          "tags": [
+            "Deal",
+            "Best value"
+          ]
+        },
+        {
+          "name": "Price Slice — Any Large Pizza",
+          "description": "Any Large (13.5\") speciality or Create Your Own pizza under Domino's Price Slice offer.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "2350 kcal",
+          "calories": 2350,
+          "dietary": [],
+          "tags": [
+            "Deal",
+            "Best value"
+          ]
+        },
+        {
+          "name": "Home Alone Deal (Small Pizza + Side + Drink)",
+          "description": "One Small (9.5\") pizza, one classic side (garlic pizza bread, wedges, or fries), and a 500ml drink.",
+          "priceText": "£11.99–£16.99",
+          "priceMin": 11.99,
+          "priceMax": 16.99,
+          "caloriesText": "1650 kcal",
+          "calories": 1650,
+          "dietary": [],
+          "tags": [
+            "Meal deal"
+          ]
+        },
+        {
+          "name": "2 Medium Pizzas Deal",
+          "description": "Any two Medium (11.5\") pizzas bundled for sharing.",
+          "priceText": "£22.00",
+          "priceMin": 22,
+          "priceMax": 22,
+          "caloriesText": "3400 kcal",
+          "calories": 3400,
+          "dietary": [],
+          "tags": [
+            "Sharing deal"
+          ]
+        },
+        {
+          "name": "2 Large Pizzas Deal",
+          "description": "Any two Large (13.5\") pizzas bundled for groups and families.",
+          "priceText": "£26.00",
+          "priceMin": 26,
+          "priceMax": 26,
+          "caloriesText": "4600 kcal",
+          "calories": 4600,
+          "dietary": [],
+          "tags": [
+            "Sharing deal"
+          ]
+        },
+        {
+          "name": "Mega Mix Deal (Large Pizza + 2 Sides + 7 Chicken)",
+          "description": "One Large pizza, two classic sides (garlic pizza bread, fries, or wedges), and a 7-piece chicken side.",
+          "priceText": "£24.99–£27.99",
+          "priceMin": 24.99,
+          "priceMax": 27.99,
+          "caloriesText": "3650 kcal",
+          "calories": 3650,
+          "dietary": [],
+          "tags": [
+            "Bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chicken-and-chick-n-dip",
+      "title": "Chicken & Chick 'n' Dip",
+      "description": "100% chicken breast strippers, spicy kickers, wings, and Domino's Chick 'n' Dip chicken-and-side combos.",
+      "items": [
+        {
+          "name": "Chicken Strippers (7 pcs)",
+          "description": "Seven crispy goujons of 100% chicken breast served with Garlic & Herb and BBQ dips.",
+          "priceText": "£7.49–£7.99",
+          "priceMin": 7.49,
+          "priceMax": 7.99,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [],
+          "tags": [
+            "Best seller"
+          ]
+        },
+        {
+          "name": "Chicken Kickers (7 pcs)",
+          "description": "Seven lightly spiced crispy chicken breast bites served with Garlic & Herb dip.",
+          "priceText": "£7.49–£7.99",
+          "priceMin": 7.49,
+          "priceMax": 7.99,
+          "caloriesText": "406 kcal",
+          "calories": 406,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Spicy BBQ Chicken Wings (7 pcs)",
+          "description": "Seven oven-baked chicken wings glazed in smoky, spicy BBQ sauce.",
+          "priceText": "£7.49–£7.99",
+          "priceMin": 7.49,
+          "priceMax": 7.99,
+          "caloriesText": "580 kcal",
+          "calories": 580,
+          "dietary": [],
+          "tags": [
+            "Wings"
+          ]
+        },
+        {
+          "name": "Frank's RedHot Chicken Wings (7 pcs)",
+          "description": "Seven chicken wings coated in tangy Frank's RedHot buffalo sauce with a cooling dip.",
+          "priceText": "£7.49–£7.99",
+          "priceMin": 7.49,
+          "priceMax": 7.99,
+          "caloriesText": "545 kcal",
+          "calories": 545,
+          "dietary": [],
+          "tags": [
+            "Wings",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chick 'n' Dip — 5 Tenders Combo & Dip",
+          "description": "Five crispy chicken tenders with fries, potato wedges, or garlic pizza bread plus a dip.",
+          "priceText": "£10.50–£11.99",
+          "priceMin": 10.5,
+          "priceMax": 11.99,
+          "caloriesText": "860 kcal",
+          "calories": 860,
+          "dietary": [],
+          "tags": [
+            "Combo"
+          ]
+        },
+        {
+          "name": "Strippers & Wedges Combo",
+          "description": "Full portion of Chicken Strippers paired with oven-baked potato wedges and two dips.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "720 kcal",
+          "calories": 720,
+          "dietary": [],
+          "tags": [
+            "Combo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-dough-balls",
+      "title": "Sides & Twisted Dough Balls",
+      "description": "Oven-baked garlic pizza breads, cheesy twisted dough balls, seasoned fries, and potato wedges.",
+      "items": [
+        {
+          "name": "Garlic Pizza Bread",
+          "description": "Fresh 6\" dough base brushed with Domino's garlic spread, tomato sauce, and mozzarella.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "614 kcal",
+          "calories": 614,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Best seller"
+          ]
+        },
+        {
+          "name": "The Ultimate Cheesy Garlic Bread",
+          "description": "Extra-cheesy garlic pizza bread loaded with mozzarella and herbs.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "834 kcal",
+          "calories": 834,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Potato Wedges",
+          "description": "Lightly spiced oven-baked potato wedges served with Garlic & Herb or BBQ dip.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "263 kcal",
+          "calories": 263,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Domino's Fries",
+          "description": "Crispy oven-baked golden fries served with a sachet of salt.",
+          "priceText": "£4.99–£5.49",
+          "priceMin": 4.99,
+          "priceMax": 5.49,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Twisted Dough Balls (Cheese or Garlic)",
+          "description": "Six fresh hand-rolled dough twists brushed with garlic butter and baked with mozzarella.",
+          "priceText": "£5.99–£6.49",
+          "priceMin": 5.99,
+          "priceMax": 6.49,
+          "caloriesText": "612 kcal",
+          "calories": 612,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Hot & Cheesy Dip with Twisted Dough Balls",
+          "description": "Six warm twisted dough balls served with a melted hot mozzarella and cheddar dipping pot.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "745 kcal",
+          "calories": 745,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dips",
+      "title": "Dips & Big Dips",
+      "description": "Domino's cult-favourite Garlic & Herb dips alongside BBQ, Frank's RedHot, and plant-based pots.",
+      "items": [
+        {
+          "name": "Garlic & Herb Dip (25g)",
+          "description": "Domino's iconic creamy garlic and herb dipping pot.",
+          "priceText": "£0.89",
+          "priceMin": 0.89,
+          "priceMax": 0.89,
+          "caloriesText": "169 kcal",
+          "calories": 169,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Plant-Based Garlic & Herb Dip (25g)",
+          "description": "Vegan-friendly version of the signature Garlic & Herb dip.",
+          "priceText": "£0.89",
+          "priceMin": 0.89,
+          "priceMax": 0.89,
+          "caloriesText": "116 kcal",
+          "calories": 116,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Garlic & Herb Big Dip (100g)",
+          "description": "Four-times-bigger 100g sharing pot of Domino's signature Garlic & Herb dip.",
+          "priceText": "£2.29",
+          "priceMin": 2.29,
+          "priceMax": 2.29,
+          "caloriesText": "636 kcal",
+          "calories": 636,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "BBQ or Frank's RedHot Big Dip (100g)",
+          "description": "Large 100g sharing pot of tangy smoky BBQ or Frank's RedHot buffalo dip.",
+          "priceText": "£2.29",
+          "priceMin": 2.29,
+          "priceMax": 2.29,
+          "caloriesText": "188 kcal",
+          "calories": 188,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Desserts & Drinks",
+      "description": "Freshly baked gooey chocolate chip cookies, Lotta-chocca dessert pizza, Ben & Jerry's tubs, and chilled sharing drinks.",
+      "items": [
+        {
+          "name": "Domino's Cookies (4 pcs)",
+          "description": "Four warm, chewy oven-baked cookies loaded with milk chocolate chips.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "696 kcal",
+          "calories": 696,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Best seller",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Double Choc & Caramel Cookies (4 pcs)",
+          "description": "Four warm double chocolate cookies with a gooey melt-in-the-middle caramel centre.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "676 kcal",
+          "calories": 676,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Lotta-chocca Pizza (6\")",
+          "description": "Fresh 6\" dough base baked and topped with warm melted milk chocolate.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "828 kcal",
+          "calories": 828,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Cinni Dippers",
+          "description": "Freshly baked dough sticks dusted in cinnamon sugar, served with a sweet icing dip.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "792 kcal",
+          "calories": 792,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Ben & Jerry's Ice Cream (465ml Tub)",
+          "description": "Choice of Cookie Dough, Chocolate Fudge Brownie, or Caramel Chew Chew sharing tub.",
+          "priceText": "£6.99–£7.49",
+          "priceMin": 6.99,
+          "priceMax": 7.49,
+          "caloriesText": "1120 kcal",
+          "calories": 1120,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Ice cream"
+          ]
+        },
+        {
+          "name": "Coca-Cola / Coke Zero / Fanta (1.25L Bottle)",
+          "description": "Chilled sharing bottle of soft drink.",
+          "priceText": "£3.49–£3.99",
+          "priceMin": 3.49,
+          "priceMax": 3.99,
+          "caloriesText": "0–525 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Drink"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How do Domino's UK Price Slice deals compare to full menu prices?",
+      "answer": "Standard list prices for Medium and Large Domino's speciality pizzas sit around £23.99 and £25.99, but Domino's national Price Slice offer reduces any Small pizza to £10, any Medium to £12, and any Large to £14 at participating stores."
+    },
+    {
+      "question": "How does Domino's Two for Tuesday work in the UK?",
+      "answer": "Every Tuesday on the Domino's UK app and website, buying a Medium or Large pizza gets you a second pizza of equal or lesser value free (Small gluten-free pizzas also have a dedicated Two for Tuesday Gluten Free deal). Personal pizzas and half-and-half vegan/GF pizzas are excluded."
+    },
+    {
+      "question": "What are Domino's UK pizza sizes and slice counts?",
+      "answer": "Domino's UK offers four standard sizes: Personal (7\", 4 slices), Small (9.5\", 6 slices), Medium (11.5\", 8 slices), and Large (13.5\", 10 slices)."
+    },
+    {
+      "question": "Are Domino's UK gluten-free pizzas safe for coeliacs?",
+      "answer": "Yes. Domino's UK uses Dr Schär gluten-free bases (available in Small 9.5\" only) and its in-store gluten-free preparation procedures are accredited by Coeliac UK."
+    },
+    {
+      "question": "Does Domino's UK offer student or NHS discounts?",
+      "answer": "Yes. Students can unlock up to 50% off full-priced pizza via Student Beans, UNiDAYS, or TOTUM (minimum spend applies), and NHS staff receive up to 50% off collection orders in-store when showing valid NHS ID."
+    },
+    {
+      "question": "What vegan options does Domino's UK serve?",
+      "answer": "Domino's UK offers Plant-Based Margheri-tastic and Plant-Based Vegi Supreme pizzas with vegan cheese alternative, plus Potato Wedges, Domino's Fries, and a dedicated Plant-Based Garlic & Herb Dip. Note that Domino's advises its plant-based range is not suitable for severe milk allergies due to shared kitchen equipment."
+    }
+  ],
+  "locations": {
+    "summary": "Domino's Pizza operates over 1,300 delivery and collection stores across the UK and Northern Ireland, covering virtually every town and city. Most stores trade from 11:00 AM or 11:30 AM until 11:00 PM Sunday to Thursday, with late-night delivery until 1:00 AM–3:00 AM on Fridays and Saturdays in major cities.",
+    "branches": [
+      "142 Upper Richmond Road, Putney, London, SW15 2SP",
+      "56 London Road, Brighton, BN1 4JD",
+      "Unit 1, The Pear Tree Shopping Centre, Rugeley, WS15 2NW",
+      "159 Quarry Street, Hamilton, ML3 7HH",
+      "214 Deansgate, Manchester, M3 4BG"
+    ]
+  },
+  "relatedSlugs": [
+    "pizza-hut",
+    "pizza-express",
+    "franco-manca",
+    "rudys-pizza"
+  ],
+  "sources": [
+    "https://www.dominos.co.uk/",
+    "https://corporate.dominos.co.uk/about-us/our-food/allergens-and-nutrition",
+    "https://www.dominos.co.uk/blog/two-tuesday/",
+    "https://menuguideuk.co.uk/dominos-menu-prices-uk/"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 0.89,
+    "maxPrice": 26,
+    "avgMainPrice": 13.38,
+    "avgCalories": 1226,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 23,
+    "veganCount": 7,
+    "gfCount": 9
+  }
+}

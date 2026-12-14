@@ -1383,7 +1383,7 @@ writePage(
   `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`
 );
 
-// Cloudflare Pages _redirects (preserve SEO for legacy long slugs + clean WP boilerplate)
+// Cloudflare Pages _redirects (preserve SEO for legacy long slugs, aliases + old cuisine hubs)
 const redirectLines = [
   '# Preserve SEO from legacy WordPress long slugs',
   ...restaurants
@@ -1392,6 +1392,21 @@ const redirectLines = [
       `/restaurants/${r.legacySlug}/ /restaurants/${r.slug}/ 301`,
       `/restaurants/${r.legacySlug} /restaurants/${r.slug}/ 301`,
     ]),
+  '# Alternate slug aliases',
+  ...restaurants
+    .filter((r) => Array.isArray(r.aliasSlugs) && r.aliasSlugs.length)
+    .flatMap((r) =>
+      r.aliasSlugs.flatMap((alias) => [
+        `/restaurants/${alias}/ /restaurants/${r.slug}/ 301`,
+        `/restaurants/${alias} /restaurants/${r.slug}/ 301`,
+      ])
+    ),
+  '# Legacy cuisine hub redirects',
+  '/cuisines/fast-food/ /cuisines/fast-food-and-burgers/ 301',
+  '/cuisines/italian/ /cuisines/pizza-and-italian/ 301',
+  '/cuisines/pizza/ /cuisines/pizza-and-italian/ 301',
+  '/cuisines/mexican/ /cuisines/mexican-burrito-and-tex-mex/ 301',
+  '/cuisines/korean/ /cuisines/fast-casual-and-asian-street-food/ 301',
   '# Clean up legacy WordPress boilerplate URLs',
   '/hello-world/ /guides/ 301',
   '/sample-page/ /about/ 301',

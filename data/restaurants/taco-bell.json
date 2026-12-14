@@ -1,0 +1,769 @@
+{
+  "slug": "taco-bell",
+  "legacySlug": null,
+  "name": "Taco Bell",
+  "cuisine": "Mexican, Burrito & Tex-Mex",
+  "cuisineSlug": "mexican-burrito-and-tex-mex",
+  "subCuisines": [
+    "Tex-Mex",
+    "Tacos & Burritos",
+    "Fast Food"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£13",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Taco Bell Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Taco Bell UK menu with 46 items, verified GBP prices, calorie counts, Crunchwrap Supreme, Cravings Value Menu, boxes, Taco Tuesday & vegan options.",
+  "summary": "Taco Bell UK is a fast-food Tex-Mex chain best known for crunchy and soft tacos, Crunchwrap Supremes, Volcano Burritos, seasoned nacho fries, and budget-friendly Cravings Value items starting from £1.99 to £3.49. Individual mains typically cost £6.29 to £7.79, meal deals run £8.49 to £10.99, and Deluxe Boxes sit around £12.99 to £14.29.",
+  "sections": [
+    {
+      "id": "tacos",
+      "title": "Tacos",
+      "description": "Classic crunchy corn shells and warm flour tortillas filled with seasoned beef, grilled chicken, crispy chicken, or black beans.",
+      "items": [
+        {
+          "name": "Crunchy Taco (Seasoned Beef or Black Beans)",
+          "description": "Crunchy corn taco shell filled with seasoned beef or black beans, crisp lettuce, and grated cheddar cheese.",
+          "priceText": "£2.49–£2.99",
+          "priceMin": 2.49,
+          "priceMax": 2.99,
+          "caloriesText": "174 kcal",
+          "calories": 174,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian option",
+            "Under 200 kcal"
+          ]
+        },
+        {
+          "name": "Soft Taco (Seasoned Beef, Chicken, or Black Beans)",
+          "description": "Warm soft flour tortilla filled with your choice of protein, crisp lettuce, and grated cheddar cheese.",
+          "priceText": "£2.49–£2.99",
+          "priceMin": 2.49,
+          "priceMax": 2.99,
+          "caloriesText": "188 kcal",
+          "calories": 188,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Crunchy Taco Supreme",
+          "description": "Crunchy corn taco shell filled with seasoned beef, reduced-fat sour cream, crisp lettuce, cheddar cheese, and diced tomatoes.",
+          "priceText": "£2.99–£3.49",
+          "priceMin": 2.99,
+          "priceMax": 3.49,
+          "caloriesText": "204 kcal",
+          "calories": 204,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Soft Taco Supreme",
+          "description": "Warm flour tortilla filled with seasoned beef or chicken, sour cream, crisp lettuce, cheddar cheese, and tomatoes.",
+          "priceText": "£2.99–£3.49",
+          "priceMin": 2.99,
+          "priceMax": 3.49,
+          "caloriesText": "218 kcal",
+          "calories": 218,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Soft Taco",
+          "description": "Warm soft flour tortilla packed with a crispy breaded chicken strip, lettuce, cheddar cheese, and tangy sauce.",
+          "priceText": "£3.19",
+          "priceMin": 3.19,
+          "priceMax": 3.19,
+          "caloriesText": "312 kcal",
+          "calories": 312,
+          "dietary": [],
+          "tags": [
+            "Crispy chicken"
+          ]
+        },
+        {
+          "name": "Chalupa Supreme",
+          "description": "Chewy, crispy flatbread shell loaded with seasoned beef or black beans, sour cream, lettuce, three-cheese blend, and tomatoes.",
+          "priceText": "£4.49–£4.99",
+          "priceMin": 4.49,
+          "priceMax": 4.99,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burritos",
+      "title": "Burritos",
+      "description": "Hearty grilled flour tortillas stuffed with seasoned beef, crispy chicken, spicy lava sauce, rice, nacho cheese, and beans.",
+      "items": [
+        {
+          "name": "Volcano Burrito",
+          "description": "Seasoned beef, fiery lava sauce, seasoned rice, crunchy tortilla strips, reduced-fat sour cream, and cheddar cheese wrapped in a grilled tortilla.",
+          "priceText": "£6.99–£7.29",
+          "priceMin": 6.99,
+          "priceMax": 7.29,
+          "caloriesText": "637 kcal",
+          "calories": 637,
+          "dietary": [],
+          "tags": [
+            "Best seller",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Beefy Melt Burrito",
+          "description": "Double portion of seasoned beef, warm nacho cheese sauce, seasoned rice, three-cheese blend, sour cream, and crispy tortilla strips.",
+          "priceText": "£6.49–£6.99",
+          "priceMin": 6.49,
+          "priceMax": 6.99,
+          "caloriesText": "587 kcal",
+          "calories": 587,
+          "dietary": [],
+          "tags": [
+            "Best seller"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Burrito",
+          "description": "Crispy chicken strips, seasoned rice, lettuce, cheddar cheese, and creamy chipotle or avocado ranch sauce in a grilled tortilla.",
+          "priceText": "£7.29–£7.79",
+          "priceMin": 7.29,
+          "priceMax": 7.79,
+          "caloriesText": "578 kcal",
+          "calories": 578,
+          "dietary": [],
+          "tags": [
+            "Crispy chicken"
+          ]
+        },
+        {
+          "name": "7-Layer Burrito",
+          "description": "Vegetarian favourite layered with seasoned rice, black beans, guacamole, sour cream, cheddar cheese, lettuce, and diced tomatoes.",
+          "priceText": "£6.29–£6.79",
+          "priceMin": 6.29,
+          "priceMax": 6.79,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Grilled Cheese Volcano Burrito",
+          "description": "Volcano Burrito finished with a melted, golden-grilled three-cheese crust on the outside of the tortilla.",
+          "priceText": "£7.79–£8.29",
+          "priceMin": 7.79,
+          "priceMax": 8.29,
+          "caloriesText": "742 kcal",
+          "calories": 742,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Cheesy"
+          ]
+        },
+        {
+          "name": "Bean & Cheese Burrito",
+          "description": "Warm flour tortilla filled with black beans, red sauce, diced onions, and cheddar cheese.",
+          "priceText": "£4.49–£4.99",
+          "priceMin": 4.49,
+          "priceMax": 4.99,
+          "caloriesText": "372 kcal",
+          "calories": 372,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "specialities-and-quesadillas",
+      "title": "Specialities & Quesadillas",
+      "description": "Iconic Taco Bell grilled creations including the hexagonal Crunchwrap Supreme and melted three-cheese quesadillas.",
+      "items": [
+        {
+          "name": "Crunchwrap Supreme",
+          "description": "Seasoned beef, warm nacho cheese sauce, a crunchy tostada shell, sour cream, lettuce, and tomatoes folded in a grilled tortilla.",
+          "priceText": "£6.99–£7.49",
+          "priceMin": 6.99,
+          "priceMax": 7.49,
+          "caloriesText": "516 kcal",
+          "calories": 516,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Best seller"
+          ]
+        },
+        {
+          "name": "Black Bean Crunchwrap Supreme",
+          "description": "Meat-free Crunchwrap Supreme with seasoned black beans, nacho cheese sauce, crunchy tostada shell, sour cream, lettuce, and tomatoes.",
+          "priceText": "£6.79–£7.29",
+          "priceMin": 6.79,
+          "priceMax": 7.29,
+          "caloriesText": "498 kcal",
+          "calories": 498,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Chicken Quesadilla",
+          "description": "Grilled flour tortilla filled with marinated grilled chicken, melted three-cheese blend, and creamy jalapeño sauce.",
+          "priceText": "£6.79–£7.29",
+          "priceMin": 6.79,
+          "priceMax": 7.29,
+          "caloriesText": "514 kcal",
+          "calories": 514,
+          "dietary": [],
+          "tags": [
+            "Best seller"
+          ]
+        },
+        {
+          "name": "Cheese Quesadilla",
+          "description": "Grilled flour tortilla folded with melted three-cheese blend and tangy creamy jalapeño sauce.",
+          "priceText": "£5.79–£6.29",
+          "priceMin": 5.79,
+          "priceMax": 6.29,
+          "caloriesText": "455 kcal",
+          "calories": 455,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Steak Quesadilla",
+          "description": "Grilled tortilla filled with marinated steak strips, melted three-cheese blend, and creamy jalapeño sauce.",
+          "priceText": "£7.29–£7.79",
+          "priceMin": 7.29,
+          "priceMax": 7.79,
+          "caloriesText": "532 kcal",
+          "calories": 532,
+          "dietary": [],
+          "tags": [
+            "Premium"
+          ]
+        },
+        {
+          "name": "Nachos BellGrande",
+          "description": "Crisp tortilla chips loaded with seasoned beef, warm nacho cheese sauce, black beans, sour cream, and diced tomatoes.",
+          "priceText": "£5.99–£6.49",
+          "priceMin": 5.99,
+          "priceMax": 6.49,
+          "caloriesText": "685 kcal",
+          "calories": 685,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cravings-value-menu",
+      "title": "Cravings Value Menu",
+      "description": "Everyday budget-friendly burritos, cheesy roll-ups, and sliders priced from £1.99 to £3.49.",
+      "items": [
+        {
+          "name": "Cheesy Roll-Up",
+          "description": "Melted three-cheese blend rolled tightly inside a warm soft flour tortilla.",
+          "priceText": "£1.99–£2.29",
+          "priceMin": 1.99,
+          "priceMax": 2.29,
+          "caloriesText": "191 kcal",
+          "calories": 191,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Firecracker Chicken Crunchwrap Slider",
+          "description": "Mini grilled crunchwrap slider stuffed with spicy firecracker chicken and crunchy tortilla strips.",
+          "priceText": "£2.99",
+          "priceMin": 2.99,
+          "priceMax": 2.99,
+          "caloriesText": "315 kcal",
+          "calories": 315,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Beefy Nacho Cravings Burrito",
+          "description": "Seasoned beef, warm nacho cheese sauce, and crispy tortilla strips wrapped in a warm flour tortilla.",
+          "priceText": "£2.99–£3.49",
+          "priceMin": 2.99,
+          "priceMax": 3.49,
+          "caloriesText": "392 kcal",
+          "calories": 392,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Spicy Chicken Cravings Burrito",
+          "description": "Grilled chicken, seasoned rice, and fiery lava sauce wrapped in a warm flour tortilla.",
+          "priceText": "£2.99–£3.49",
+          "priceMin": 2.99,
+          "priceMax": 3.49,
+          "caloriesText": "277 kcal",
+          "calories": 277,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Double Cheesy Black Bean Cravings Burrito",
+          "description": "Seasoned black beans, nacho cheese sauce, rice, and cheddar cheese in a grilled tortilla.",
+          "priceText": "£2.99–£3.49",
+          "priceMin": 2.99,
+          "priceMax": 3.49,
+          "caloriesText": "389 kcal",
+          "calories": 389,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value",
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Mini Cheese Quesadilla",
+          "description": "Snack-sized grilled tortilla filled with melted cheddar and tangy sauce.",
+          "priceText": "£2.49–£2.79",
+          "priceMin": 2.49,
+          "priceMax": 2.79,
+          "caloriesText": "248 kcal",
+          "calories": 248,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value",
+            "Vegetarian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boxes-and-meal-deals",
+      "title": "Boxes & Meal Deals",
+      "description": "Complete combo meals with seasoned fries and a regular drink, plus stacked Deluxe Boxes and sharing bundles.",
+      "items": [
+        {
+          "name": "2x Tacos Supreme Meal",
+          "description": "Two Crunchy or Soft Tacos Supreme served with regular seasoned fries and a soft drink.",
+          "priceText": "£8.49–£8.99",
+          "priceMin": 8.49,
+          "priceMax": 8.99,
+          "caloriesText": "765 kcal",
+          "calories": 765,
+          "dietary": [],
+          "tags": [
+            "Meal deal"
+          ]
+        },
+        {
+          "name": "Volcano Burrito Meal",
+          "description": "Volcano Burrito paired with regular seasoned fries (or chips & nacho cheese) and a soft drink.",
+          "priceText": "£8.49–£9.49",
+          "priceMin": 8.49,
+          "priceMax": 9.49,
+          "caloriesText": "902 kcal",
+          "calories": 902,
+          "dietary": [],
+          "tags": [
+            "Meal deal",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chicken Quesadilla Meal",
+          "description": "Chicken Quesadilla served with regular seasoned fries and a soft drink.",
+          "priceText": "£8.49–£9.49",
+          "priceMin": 8.49,
+          "priceMax": 9.49,
+          "caloriesText": "835 kcal",
+          "calories": 835,
+          "dietary": [],
+          "tags": [
+            "Meal deal"
+          ]
+        },
+        {
+          "name": "Crunchwrap Supreme Meal",
+          "description": "Crunchwrap Supreme paired with regular seasoned fries and a soft drink.",
+          "priceText": "£8.79–£9.79",
+          "priceMin": 8.79,
+          "priceMax": 9.79,
+          "caloriesText": "779 kcal",
+          "calories": 779,
+          "dietary": [],
+          "tags": [
+            "Meal deal",
+            "Best seller"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Burrito Meal",
+          "description": "Crispy Chicken Burrito served with regular seasoned fries and a soft drink.",
+          "priceText": "£8.99–£9.99",
+          "priceMin": 8.99,
+          "priceMax": 9.99,
+          "caloriesText": "780 kcal",
+          "calories": 780,
+          "dietary": [],
+          "tags": [
+            "Meal deal"
+          ]
+        },
+        {
+          "name": "Build Your Own Deluxe Box",
+          "description": "Choice of signature main (Volcano Burrito, Beefy Melt, Crispy Chicken Burrito, or Quesadilla), a Crunchy Taco, regular fries, churros or cinnamon twists, and a drink.",
+          "priceText": "£11.99–£12.99",
+          "priceMin": 11.99,
+          "priceMax": 12.99,
+          "caloriesText": "1320 kcal",
+          "calories": 1320,
+          "dietary": [],
+          "tags": [
+            "Best value",
+            "Box"
+          ]
+        },
+        {
+          "name": "Grilled Cheese Crunchwrap Supreme Box",
+          "description": "Grilled Cheese Crunchwrap Supreme, Crunchy Taco, seasoned fries, sweet treat, and a soft drink.",
+          "priceText": "£13.99–£14.29",
+          "priceMin": 13.99,
+          "priceMax": 14.29,
+          "caloriesText": "1390 kcal",
+          "calories": 1390,
+          "dietary": [],
+          "tags": [
+            "Box"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fries-sides-and-crispy-chicken",
+      "title": "Fries, Sides & Crispy Chicken",
+      "description": "Mexican-spiced seasoned fries, cheesy loaded fries, nachos, and crispy chicken tenders.",
+      "items": [
+        {
+          "name": "Seasoned Fries + Nacho Cheese Sauce",
+          "description": "Crispy fries tossed in bold Mexican spices and served with a pot of warm nacho cheese dip.",
+          "priceText": "£2.99–£3.49",
+          "priceMin": 2.99,
+          "priceMax": 3.49,
+          "caloriesText": "330 kcal",
+          "calories": 330,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Best seller"
+          ]
+        },
+        {
+          "name": "Large Seasoned Fries + Nacho Cheese Sauce",
+          "description": "Large portion of Mexican-spiced seasoned fries with warm nacho cheese dipping sauce.",
+          "priceText": "£3.49–£3.99",
+          "priceMin": 3.49,
+          "priceMax": 3.99,
+          "caloriesText": "445 kcal",
+          "calories": 445,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Side"
+          ]
+        },
+        {
+          "name": "Cheesy Topped Large Fries",
+          "description": "Large seasoned fries smothered in warm nacho cheese sauce and grated cheddar.",
+          "priceText": "£4.29",
+          "priceMin": 4.29,
+          "priceMax": 4.29,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Side"
+          ]
+        },
+        {
+          "name": "Fries BellGrande",
+          "description": "Seasoned fries loaded with seasoned beef, warm nacho cheese sauce, sour cream, and diced tomatoes.",
+          "priceText": "£4.99–£5.49",
+          "priceMin": 4.99,
+          "priceMax": 5.49,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [],
+          "tags": [
+            "Loaded fries"
+          ]
+        },
+        {
+          "name": "Chips & Nacho Cheese Sauce",
+          "description": "Crunchy salted tortilla chips served with warm nacho cheese dipping sauce.",
+          "priceText": "£2.49–£2.99",
+          "priceMin": 2.49,
+          "priceMax": 2.99,
+          "caloriesText": "265 kcal",
+          "calories": 265,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Side"
+          ]
+        },
+        {
+          "name": "3x Crispy Chicken Tenders",
+          "description": "Three crunchy breaded chicken tenders served with your choice of dipping sauce.",
+          "priceText": "£5.49–£5.99",
+          "priceMin": 5.49,
+          "priceMax": 5.99,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [],
+          "tags": [
+            "Crispy chicken"
+          ]
+        },
+        {
+          "name": "Regular Crispy Chicken Sharer",
+          "description": "Sharing box of crispy breaded chicken tenders with seasoned dips.",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Desserts & Drinks",
+      "description": "Cinnamon twists, warm churros with caramel dip, and chilled PepsiCo fountain drinks and freezes.",
+      "items": [
+        {
+          "name": "Cinnamon Twists",
+          "description": "Light, puffed crispy corn twists dusted in sweet cinnamon sugar.",
+          "priceText": "£1.99–£2.49",
+          "priceMin": 1.99,
+          "priceMax": 2.49,
+          "caloriesText": "170 kcal",
+          "calories": 170,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based",
+            "Sweet"
+          ]
+        },
+        {
+          "name": "Churros with Caramel Dip (2 pcs)",
+          "description": "Two crisp cinnamon-sugar churros served warm with sweet caramel dipping sauce.",
+          "priceText": "£2.99–£3.49",
+          "priceMin": 2.99,
+          "priceMax": 3.49,
+          "caloriesText": "345 kcal",
+          "calories": 345,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sweet"
+          ]
+        },
+        {
+          "name": "Pepsi Max (Regular / Large)",
+          "description": "Chilled sugar-free cola.",
+          "priceText": "£2.19–£2.69",
+          "priceMin": 2.19,
+          "priceMax": 2.69,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Drink"
+          ]
+        },
+        {
+          "name": "Tango Orange / 7UP Free",
+          "description": "Chilled fizzy fruit soft drink.",
+          "priceText": "£2.19–£2.69",
+          "priceMin": 2.19,
+          "priceMax": 2.69,
+          "caloriesText": "4–80 kcal",
+          "calories": 4,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Drink"
+          ]
+        },
+        {
+          "name": "Baja Blast / Strawberry Freeze",
+          "description": "Icy slush freeze drink in tropical lime or sweet strawberry flavour (availability varies by site).",
+          "priceText": "£2.99–£3.49",
+          "priceMin": 2.99,
+          "priceMax": 3.49,
+          "caloriesText": "155 kcal",
+          "calories": 155,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Drink"
+          ]
+        },
+        {
+          "name": "Sol Mexican Lager (330ml — Selected Dine-In Sites)",
+          "description": "Crisp Mexican lager available at licensed UK Taco Bell restaurants.",
+          "priceText": "£3.99–£4.49",
+          "priceMin": 3.99,
+          "priceMax": 4.49,
+          "caloriesText": "142 kcal",
+          "calories": 142,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Beer"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How much does a Taco Bell meal or box cost in the UK?",
+      "answer": "In 2026, individual Taco Bell UK tacos start around £2.49 to £3.49, signature burritos and Crunchwrap Supremes cost £6.49 to £7.79, standard combo meals run £8.49 to £9.99, and Build Your Own Deluxe Boxes cost £11.99 to £12.99."
+    },
+    {
+      "question": "What is Taco Bell's Taco Tuesday deal in the UK?",
+      "answer": "On Tuesdays, participating UK Taco Bell restaurants offer a Taco Tuesday deal where you can grab a Crunchy Taco and a regular soft drink (or discounted individual tacos) for a promotional price, typically around £2.00 to £2.50 in-store and via the Taco Bell UK app."
+    },
+    {
+      "question": "How does Taco Bell Rewards work in the UK?",
+      "answer": "Downloading the Taco Bell UK app and joining Taco Bell Rewards earns you a complimentary Crunchy Taco on sign-up, plus points on every £1 spent to redeem for free burritos, fries, tacos, and exclusive app-only drops."
+    },
+    {
+      "question": "Is Taco Bell halal in the UK?",
+      "answer": "Selected UK Taco Bell restaurants (such as specific London and regional branches displaying a halal certificate) serve halal-certified meat, while most UK stores are not halal-certified. Always check your local store's status in-branch or via the Taco Bell UK store locator before ordering."
+    },
+    {
+      "question": "Does Taco Bell UK have vegetarian, vegan, and gluten-free options?",
+      "answer": "Taco Bell UK has a large vegetarian menu (black beans can be swapped into almost any taco, burrito, or Crunchwrap) and vegan options when ordering without cheese or sour cream (plus vegan Cinnamon Twists and Seasoned Fries). However, Taco Bell UK explicitly states that it does not claim any product is gluten-free due to shared kitchen surfaces and fryers."
+    },
+    {
+      "question": "Does Taco Bell UK serve breakfast?",
+      "answer": "No. Unlike the US, standard Taco Bell UK restaurants open at 10:00 AM or 11:00 AM and serve the main Tex-Mex menu all day through late-night hours (many city-centre branches stay open until 1:00 AM–3:00 AM on weekends)."
+    }
+  ],
+  "locations": {
+    "summary": "Taco Bell operates over 135 restaurants and drive-thrus across England, Scotland, and Wales, including major high-street sites in London, Manchester, Birmingham, Edinburgh, Glasgow, Leeds, Cambridge, Southampton, and Bournemouth. Most branches open from 10:30 AM or 11:00 AM until 11:00 PM, with city-centre sites frequently trading until 1:00 AM–4:00 AM on weekends.",
+    "branches": [
+      "75 Southampton Row, Holborn, London, WC1B 4ET",
+      "38 George Street, Croydon, CR0 1PB",
+      "10 Market Street, Cambridge, CB2 3PA",
+      "27 Shandwick Place, Edinburgh, EH2 4RG",
+      "1-2 Hanover Buildings, Southampton, SO14 1JX"
+    ]
+  },
+  "relatedSlugs": [
+    "tortilla",
+    "barburrito",
+    "chiquito",
+    "wahaca"
+  ],
+  "sources": [
+    "https://www.tacobell.co.uk/",
+    "https://www.tacobell.co.uk/nutrition-information/",
+    "https://www.tacobell.co.uk/disclaimer/",
+    "https://www.tacobell.co.uk/category/value-menu/"
+  ],
+  "stats": {
+    "totalItems": 44,
+    "totalSections": 7,
+    "minPrice": 1.99,
+    "maxPrice": 13.99,
+    "avgMainPrice": 8.51,
+    "avgCalories": 471,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 20,
+    "veganCount": 5,
+    "gfCount": 3
+  }
+}

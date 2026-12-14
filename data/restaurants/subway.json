@@ -1,0 +1,728 @@
+{
+  "slug": "subway",
+  "legacySlug": null,
+  "name": "Subway",
+  "cuisine": "Grab & Go, Sandwiches & Quick Bites",
+  "cuisineSlug": "grab-and-go-sandwiches-and-quick-bites",
+  "subCuisines": [
+    "Sub Sandwiches",
+    "Wraps & Salads",
+    "Fast Casual"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£12",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Subway UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Subway UK menu with 42 items, 6-inch & Footlong GBP price ranges, calories, Signature Series, SubMelts, Saver Subs, vegan & halal options.",
+  "summary": "Subway is one of the UK's largest grab-and-go sandwich chains with over 2,100–2,300 franchised stores nationwide, offering customisable Create Your Own subs, chef-designed Subway Series builds, toasted SubMelts, wraps, salads, Spudway jacket potatoes, and all-day snacks. Because UK stores are independently franchised, prices vary slightly by branch: 6-inch subs typically cost £4.99–£6.99 and Footlongs £7.99–£10.49, while Saver Subs start from £2.79.",
+  "stats": {
+    "totalItems": 42,
+    "totalSections": 6,
+    "minPrice": 1.19,
+    "maxPrice": 10.49,
+    "avgMainPrice": 7.63,
+    "avgCalories": 462,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 11,
+    "veganCount": 5,
+    "gfCount": 6
+  },
+  "sections": [
+    {
+      "id": "create-your-own-subs",
+      "title": "Create Your Own Subs (6-inch & Footlong)",
+      "description": "Custom-built on your choice of freshly baked bread with unlimited salad and sauces. Price ranges show typical 6-inch to Footlong in-store prices (calories shown are for a standard 6-inch sub on 9-Grain Wheat).",
+      "items": [
+        {
+          "name": "Italian B.M.T. (6-inch / Footlong)",
+          "description": "Genoa salami, spicy pepperoni, and sliced ham with your choice of cheese, salad, and sauces.",
+          "priceText": "£5.29–£8.99",
+          "priceMin": 5.29,
+          "priceMax": 8.99,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "6-inch to Footlong"
+          ]
+        },
+        {
+          "name": "Chicken Teriyaki (6-inch / Footlong)",
+          "description": "Tender chicken strips glazed in sweet onion teriyaki sauce with your choice of salad.",
+          "priceText": "£5.29–£8.99",
+          "priceMin": 5.29,
+          "priceMax": 8.99,
+          "caloriesText": "345 kcal",
+          "calories": 345,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Halal at selected sites"
+          ]
+        },
+        {
+          "name": "Meatball Marinara (6-inch / Footlong)",
+          "description": "Pork and beef meatballs simmered in rich Italian marinara sauce, best served toasted with cheese.",
+          "priceText": "£4.99–£8.49",
+          "priceMin": 4.99,
+          "priceMax": 8.49,
+          "caloriesText": "458 kcal",
+          "calories": 458,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Philly Steak (6-inch / Footlong)",
+          "description": "Warm sliced steak mixed with sautéed onions and green peppers on toasted bread.",
+          "priceText": "£5.79–£9.49",
+          "priceMin": 5.79,
+          "priceMax": 9.49,
+          "caloriesText": "378 kcal",
+          "calories": 378,
+          "dietary": [],
+          "tags": [
+            "Halal at selected sites"
+          ]
+        },
+        {
+          "name": "Rotisserie-Style Chicken (6-inch / Footlong)",
+          "description": "Hand-pulled seasoned rotisserie-style chicken breast with your choice of fresh vegetables.",
+          "priceText": "£5.29–£8.99",
+          "priceMin": 5.29,
+          "priceMax": 8.99,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Chicken Tikka (6-inch / Footlong)",
+          "description": "Spiced tikka-marinated chicken breast slices — a longtime Subway UK favourite.",
+          "priceText": "£5.29–£8.99",
+          "priceMin": 5.29,
+          "priceMax": 8.99,
+          "caloriesText": "335 kcal",
+          "calories": 335,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "UK favourite",
+            "Halal at selected sites"
+          ]
+        },
+        {
+          "name": "Tuna Mayo (6-inch / Footlong)",
+          "description": "Flaked pole-and-line tuna blended with light mayonnaise and fresh salad.",
+          "priceText": "£4.99–£8.49",
+          "priceMin": 4.99,
+          "priceMax": 8.49,
+          "caloriesText": "415 kcal",
+          "calories": 415,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Turkey Breast (6-inch / Footlong)",
+          "description": "Lean sliced turkey breast with crisp salad — one of Subway's lightest high-protein subs.",
+          "priceText": "£4.99–£8.49",
+          "priceMin": 4.99,
+          "priceMax": 8.49,
+          "caloriesText": "280 kcal",
+          "calories": 280,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Under 300 kcal"
+          ]
+        },
+        {
+          "name": "Plant Patty (6-inch / Footlong)",
+          "description": "Seasoned vegan soya-and-veg patty served with crisp salad and plant-based sauces.",
+          "priceText": "£5.29–£8.99",
+          "priceMin": 5.29,
+          "priceMax": 8.99,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Veggie Delite (6-inch / Footlong)",
+          "description": "Crisp lettuce, tomatoes, cucumber, peppers, red onion, sweetcorn, and olives on freshly baked bread.",
+          "priceText": "£4.29–£6.79",
+          "priceMin": 4.29,
+          "priceMax": 6.79,
+          "caloriesText": "230 kcal",
+          "calories": 230,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Under 300 kcal",
+            "Budget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subway-signature-series",
+      "title": "Subway Signature Series",
+      "description": "Chef-designed fixed-recipe subs with double cheese and curated sauces. Ranges reflect 6-inch (£5.99–£6.99) to Footlong (£8.49–£10.49).",
+      "items": [
+        {
+          "name": "Notorious B.M.T. (6-inch / Footlong)",
+          "description": "Salami, pepperoni, and ham topped with double American cheese, lettuce, tomato, red onion, and garlic & herb sauce.",
+          "priceText": "£6.29–£9.99",
+          "priceMin": 6.29,
+          "priceMax": 9.99,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [],
+          "tags": [
+            "Signature Series",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Honey Mustard BBQ Chicken (6-inch / Footlong)",
+          "description": "Rotisserie-style chicken and crispy bacon with double cheese, salad, honey mustard, and smoky BBQ sauce.",
+          "priceText": "£6.49–£10.29",
+          "priceMin": 6.49,
+          "priceMax": 10.29,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [],
+          "tags": [
+            "Signature Series"
+          ]
+        },
+        {
+          "name": "Garlic Cheese Steak (6-inch / Footlong)",
+          "description": "Philly steak, double melted cheese, peppers, crispy onions, and roasted garlic & herb sauce.",
+          "priceText": "£6.79–£10.49",
+          "priceMin": 6.79,
+          "priceMax": 10.49,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [],
+          "tags": [
+            "Signature Series",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tex Mexan (6-inch / Footlong)",
+          "description": "Spiced chicken strips, double cheese, jalapeños, crispy onions, salsa, and chipotle southwest sauce.",
+          "priceText": "£6.49–£9.99",
+          "priceMin": 6.49,
+          "priceMax": 9.99,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [],
+          "tags": [
+            "Signature Series"
+          ]
+        },
+        {
+          "name": "Furious Chicken (6-inch / Footlong)",
+          "description": "Spicy chicken tikka with double cheese, jalapeños, crisp salad, and fiery hot sauce.",
+          "priceText": "£6.29–£9.99",
+          "priceMin": 6.29,
+          "priceMax": 9.99,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [],
+          "tags": [
+            "Signature Series"
+          ]
+        },
+        {
+          "name": "All-Star Baller (6-inch / Footlong)",
+          "description": "Meatball Marinara upgraded with pepperoni, double melted cheese, and creamy garlic & herb sauce.",
+          "priceText": "£6.29–£9.99",
+          "priceMin": 6.29,
+          "priceMax": 9.99,
+          "caloriesText": "595 kcal",
+          "calories": 595,
+          "dietary": [],
+          "tags": [
+            "Signature Series"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "submelts-and-saver-subs",
+      "title": "Toasted SubMelts & Saver Subs",
+      "description": "Pressed, extra-cheesy toasted SubMelts alongside budget-friendly Saver Subs starting from £2.79.",
+      "items": [
+        {
+          "name": "Big Cheese Steak SubMelt (6-inch / Footlong)",
+          "description": "Pressed toasted sub packed with Philly steak, melted mozzarella & cheddar, onions, peppers, and chipotle sauce.",
+          "priceText": "£5.99–£9.49",
+          "priceMin": 5.99,
+          "priceMax": 9.49,
+          "caloriesText": "535 kcal",
+          "calories": 535,
+          "dietary": [],
+          "tags": [
+            "SubMelt",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tuna Melt SubMelt (6-inch / Footlong)",
+          "description": "Pressed toasted sub with tuna mayo, melted mozzarella & cheddar, red onion, and black pepper.",
+          "priceText": "£5.49–£8.99",
+          "priceMin": 5.49,
+          "priceMax": 8.99,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [],
+          "tags": [
+            "SubMelt"
+          ]
+        },
+        {
+          "name": "BBQ Chicken & Bacon SubMelt (6-inch / Footlong)",
+          "description": "Pressed toasted sub with chicken breast, crispy bacon, melted cheese, red onion, and smoky BBQ sauce.",
+          "priceText": "£5.79–£9.29",
+          "priceMin": 5.79,
+          "priceMax": 9.29,
+          "caloriesText": "483 kcal",
+          "calories": 483,
+          "dietary": [],
+          "tags": [
+            "SubMelt"
+          ]
+        },
+        {
+          "name": "Pizziola SubMelt (6-inch / Footlong)",
+          "description": "Pressed toasted sub with pepperoni, marinara sauce, and melted mozzarella & cheddar.",
+          "priceText": "£5.49–£8.99",
+          "priceMin": 5.49,
+          "priceMax": 8.99,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [],
+          "tags": [
+            "SubMelt"
+          ]
+        },
+        {
+          "name": "Saver Sub — Triple Cheese Toastie (6-inch)",
+          "description": "Budget-friendly toasted 6-inch sub filled with triple melted cheese.",
+          "priceText": "£2.79–£3.29",
+          "priceMin": 2.79,
+          "priceMax": 3.29,
+          "caloriesText": "385 kcal",
+          "calories": 385,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Saver Menu",
+            "Budget"
+          ]
+        },
+        {
+          "name": "Saver Sub — Ham & Cheese (6-inch)",
+          "description": "Value 6-inch sub with sliced ham, cheese, and fresh salad.",
+          "priceText": "£2.99–£3.79",
+          "priceMin": 2.99,
+          "priceMax": 3.79,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [],
+          "tags": [
+            "Saver Menu",
+            "Budget"
+          ]
+        },
+        {
+          "name": "Saver Sub — B.L.T. (6-inch)",
+          "description": "Crispy streaky bacon, fresh lettuce, and tomato on a value 6-inch sub.",
+          "priceText": "£2.99–£3.79",
+          "priceMin": 2.99,
+          "priceMax": 3.79,
+          "caloriesText": "345 kcal",
+          "calories": 345,
+          "dietary": [],
+          "tags": [
+            "Saver Menu",
+            "Budget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wraps-salads-and-spudway",
+      "title": "Wraps, Salad Bowls & Spudway Jacket Potatoes",
+      "description": "Toasted flatbread wraps, bread-free salad bowls, and hot Spudway jacket potatoes topped with Subway favourites.",
+      "items": [
+        {
+          "name": "Rotisserie-Style Chicken Wrap",
+          "description": "Seasoned rotisserie-style chicken with fresh salad and sauce in a soft tortilla wrap.",
+          "priceText": "£6.89–£7.49",
+          "priceMin": 6.89,
+          "priceMax": 7.49,
+          "caloriesText": "402 kcal",
+          "calories": 402,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Tikka Wrap",
+          "description": "Spiced chicken tikka, crisp salad, and choice of sauce in a soft wrap.",
+          "priceText": "£6.89–£7.49",
+          "priceMin": 6.89,
+          "priceMax": 7.49,
+          "caloriesText": "395 kcal",
+          "calories": 395,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veggie Delite Salad Bowl",
+          "description": "Bread-free bowl of crisp lettuce, cucumber, peppers, tomato, sweetcorn, olives, and dressing.",
+          "priceText": "£6.49–£7.29",
+          "priceMin": 6.49,
+          "priceMax": 7.29,
+          "caloriesText": "95 kcal",
+          "calories": 95,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Rotisserie-Style Chicken Salad Bowl",
+          "description": "High-protein bread-free salad bowl topped with rotisserie-style chicken breast.",
+          "priceText": "£7.49–£8.49",
+          "priceMin": 7.49,
+          "priceMax": 8.49,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "High protein",
+            "Low carb"
+          ]
+        },
+        {
+          "name": "Spudway Jacket Potato — Cheese & Beans",
+          "description": "Hot fluffy oven-baked jacket potato topped with melted grated cheese and baked beans.",
+          "priceText": "£6.49–£7.49",
+          "priceMin": 6.49,
+          "priceMax": 7.49,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Spudway"
+          ]
+        },
+        {
+          "name": "Spudway Jacket Potato — Tuna Mayo & Cheese",
+          "description": "Hot jacket potato loaded with flaked tuna mayonnaise and melted cheese.",
+          "priceText": "£7.49–£8.49",
+          "priceMin": 7.49,
+          "priceMax": 8.49,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Spudway"
+          ]
+        },
+        {
+          "name": "Spudway Jacket Potato — Chicken Tikka & Cheese",
+          "description": "Hot jacket potato topped with spiced chicken tikka and melted cheddar.",
+          "priceText": "£7.99–£8.82",
+          "priceMin": 7.99,
+          "priceMax": 8.82,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Spudway"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast-and-meal-deals",
+      "title": "Breakfast & Meal Deals",
+      "description": "Breakfast Mega Melts and Subs served until 11:00 AM, plus 6-inch and Footlong Meal Deals available all day.",
+      "items": [
+        {
+          "name": "Bacon, Egg & Cheese Breakfast Sub (6-inch)",
+          "description": "Streaky bacon, poached egg, and melted cheese on freshly baked 6-inch bread.",
+          "priceText": "£3.99–£4.79",
+          "priceMin": 3.99,
+          "priceMax": 4.79,
+          "caloriesText": "415 kcal",
+          "calories": 415,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Mega Melt Breakfast Sub (6-inch)",
+          "description": "Bacon, sausage, poached egg, and melted cheese on a toasted 6-inch sub.",
+          "priceText": "£4.49–£5.29",
+          "priceMin": 4.49,
+          "priceMax": 5.29,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Breakfast Meal Deal (6-inch Sub + Hot Drink)",
+          "description": "Any 6-inch breakfast sub paired with a regular hot coffee, tea, or bottled drink.",
+          "priceText": "£4.99–£5.69",
+          "priceMin": 4.99,
+          "priceMax": 5.69,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Meal deal"
+          ]
+        },
+        {
+          "name": "6-inch Meal Deal (Sub + Side/Cookie + Drink)",
+          "description": "Any Create Your Own 6-inch sub with crisps or cookie and a regular drink.",
+          "priceText": "£6.99–£8.99",
+          "priceMin": 6.99,
+          "priceMax": 8.99,
+          "caloriesText": "720 kcal",
+          "calories": 720,
+          "dietary": [],
+          "tags": [
+            "Meal deal",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Footlong Meal Deal (Footlong + Side/Cookie + Drink)",
+          "description": "Any Create Your Own or Signature Series Footlong sub with a side or cookie and a drink.",
+          "priceText": "£10.49–£13.29",
+          "priceMin": 10.49,
+          "priceMax": 13.29,
+          "caloriesText": "1150 kcal",
+          "calories": 1150,
+          "dietary": [],
+          "tags": [
+            "Meal deal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-cookies-and-drinks",
+      "title": "Sides, Footlong Snacks, Cookies & Drinks",
+      "description": "Crispy hash browns, Nachos, freshly baked Subway cookies, Footlong Dippers, and drinks.",
+      "items": [
+        {
+          "name": "Hash Browns (6 Pieces)",
+          "description": "Golden crispy mini potato hash browns served warm.",
+          "priceText": "£2.29–£2.69",
+          "priceMin": 2.29,
+          "priceMax": 2.69,
+          "caloriesText": "275 kcal",
+          "calories": 275,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pepperoni & Cheese Footlong Dipper",
+          "description": "Warm rolled flatbread filled with pepperoni and melted cheese, served with dipping sauce.",
+          "priceText": "£3.49–£3.99",
+          "priceMin": 3.49,
+          "priceMax": 3.99,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [],
+          "tags": [
+            "Footlong Sidekick"
+          ]
+        },
+        {
+          "name": "Freshly Baked Cookie (Single)",
+          "description": "Choice of Chocolate Chunk, Double Chocolate, White Chip Macadamia Nut, Rainbow Candy, or Plant-Based Double Chocolate.",
+          "priceText": "£1.19–£1.49",
+          "priceMin": 1.19,
+          "priceMax": 1.49,
+          "caloriesText": "215 kcal",
+          "calories": 215,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "3 Freshly Baked Cookies",
+          "description": "Mix-and-match bundle of any three freshly baked Subway cookies.",
+          "priceText": "£2.79–£3.29",
+          "priceMin": 2.79,
+          "priceMax": 3.29,
+          "caloriesText": "645 kcal",
+          "calories": 645,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Footlong Chocolate Chip Cookie",
+          "description": "Warm 12-inch gooey chocolate chip cookie baked to share.",
+          "priceText": "£4.99–£5.49",
+          "priceMin": 4.99,
+          "priceMax": 5.49,
+          "caloriesText": "1140 kcal",
+          "calories": 1140,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Walkers Crisps (Grab Bag)",
+          "description": "Assorted Walkers crisps flavours including Ready Salted, Cheese & Onion, and Doritos.",
+          "priceText": "£1.39–£1.69",
+          "priceMin": 1.39,
+          "priceMax": 1.69,
+          "caloriesText": "170 kcal",
+          "calories": 170,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bottled Soft Drink (500ml) or Regular Coffee",
+          "description": "Pepsi Max, 7UP Free, Tango, Oasis, or freshly brewed Seattle's Best Coffee.",
+          "priceText": "£2.29–£2.79",
+          "priceMin": 2.29,
+          "priceMax": 2.79,
+          "caloriesText": "0–160 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Subway Rewards, Saver Subs & Franchise Pricing",
+      "body": "Every UK Subway store is independently franchised, so shelf prices vary by £0.30–£1.20 between high-street, retail-park, and travel-hub locations. To save money, order via the Subway Rewards app (earn points on every £1 spent to redeem as Subway Cash, plus weekly app-only meal deals and Sub of the Day offers) or choose the Saver Subs menu starting from £2.79."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a 6-inch vs Footlong sub at Subway UK?",
+      "answer": "In-store Create Your Own 6-inch subs typically cost £4.99 to £5.99 (or from £4.29 for Veggie Delite and £2.79 for Saver Subs), while Footlongs generally range from £7.99 to £9.49. Chef-designed Subway Signature Series subs cost around £6.29–£6.99 for a 6-inch and £8.49–£10.49 for a Footlong."
+    },
+    {
+      "question": "How does Subway Rewards work in the UK?",
+      "answer": "Download the Subway UK app and scan your QR code in-store (or order via Click & Collect) to earn points on every purchase. Points convert into Subway Cash vouchers off future orders, alongside tiered perks, birthday treats, and app-exclusive weekly deals."
+    },
+    {
+      "question": "Is Subway UK halal?",
+      "answer": "Over 200 UK Subway stores are designated Halal stores, serving 100% halal-certified meats (replacing pork bacon and ham with turkey rashers and turkey ham). Halal stores display clear HFA/halal certification signage on the door and menu boards."
+    },
+    {
+      "question": "What vegan options are on the Subway UK menu?",
+      "answer": "Vegan choices include the Plant Patty sub/wrap/salad, Veggie Delite, Hash Browns, Plant-Based Double Chocolate Cookie, and vegan sauces such as Sweet Onion, Marinara, Teriyaki, BBQ, and Garlic & Herb (check in-store allergen guides for current vegan bread and cheese options)."
+    },
+    {
+      "question": "Does Subway UK offer gluten-free bread or options?",
+      "answer": "Selected UK Subway branches stock individually wrapped gluten-free bread (usually for a small surcharge), and bread-free Salad Bowls and Spudway Jacket Potatoes are naturally gluten-free options. Because subs are prepared on shared counters, coeliac diners should ask staff to change gloves and use clean utensils."
+    },
+    {
+      "question": "What time does Subway UK stop serving breakfast?",
+      "answer": "Most UK Subway stores serve breakfast from opening (typically 7:00 AM or 8:00 AM) until 11:00 AM daily, though selected stores offer breakfast items all day."
+    }
+  ],
+  "locations": {
+    "summary": "Subway operates over 2,100–2,300 franchised restaurants across the UK and Ireland — spanning high streets, shopping centres, universities, hospitals, petrol forecourts, and transport hubs. Opening hours vary by franchisee, typically 7:00 AM or 8:00 AM until 9:00 PM–11:00 PM (with select city-centre branches open 24 hours).",
+    "branches": [
+      "95 Streatham High Road, London, SW16 1HJ — High-street London branch open daily from 7:00 AM.",
+      "160 High Road, Wood Green, London, N22 6EB — Busy North London store.",
+      "47 Piccadilly Gardens, Manchester, M1 1RG — Central Manchester grab-and-go branch.",
+      "80 New Street, Birmingham, B2 4BA — City-centre branch near New Street station.",
+      "124 Princes Street, Edinburgh, EH2 4AD — Central Edinburgh location."
+    ]
+  },
+  "relatedSlugs": [
+    "tortilla",
+    "barburrito",
+    "honest-burger"
+  ],
+  "sources": [
+    "https://www.subway.com/en-gb/menunutrition/menu",
+    "https://www.subway.com/en-gb/home",
+    "https://restaurants.subway.com/"
+  ]
+}

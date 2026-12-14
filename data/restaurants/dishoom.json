@@ -1,0 +1,754 @@
+{
+  "slug": "dishoom",
+  "legacySlug": null,
+  "name": "Dishoom",
+  "cuisine": "Kebab, Middle Eastern & Chicken",
+  "cuisineSlug": "kebab-middle-eastern-and-chicken",
+  "subCuisines": [
+    "Bombay Cafe",
+    "Indian Grills & Curries",
+    "All-Day Dining"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£25–£40",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Dishoom UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Dishoom UK menu with 44 dishes, verified GBP prices, Bacon Naan Roll, House Black Daal, Chicken Ruby, grills, biryanis, vegan & halal info.",
+  "summary": "Dishoom is the celebrated UK Bombay café group inspired by 1960s Irani cafés, operating 11 flagship restaurants across London, Edinburgh, Manchester, Birmingham, Glasgow, and Leeds (plus four Permit Room bars). Open all day from 8:00 AM for iconic Bacon Naan Rolls (£11.70) and bottomless House Chai (£4.90), the all-day menu centres on sharing small plates (£7.50–£12.90), smoky grills (£14.70–£19.90), 24-hour House Black Daal (£9.90–£11.50), and Chicken Ruby (£18.10–£18.90).",
+  "stats": {
+    "totalItems": 44,
+    "totalSections": 5,
+    "minPrice": 4.7,
+    "maxPrice": 21,
+    "avgMainPrice": 13.56,
+    "avgCalories": 576,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 23,
+    "veganCount": 8,
+    "gfCount": 21
+  },
+  "sections": [
+    {
+      "id": "breakfast",
+      "title": "Breakfast (8:00 AM – 11:45 AM)",
+      "description": "Served daily until 11:45 AM (9:00 AM start on weekends at selected cafés). All naan rolls are baked fresh to order in the tandoor.",
+      "items": [
+        {
+          "name": "Bacon Naan Roll",
+          "description": "Ramsay of Carluke smoked streaky bacon wrapped in freshly baked tandoor naan with cream cheese, chilli tomato jam, and fresh coriander.",
+          "priceText": "£11.70",
+          "priceMin": 11.7,
+          "priceMax": 11.7,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Double Bacon Naan Roll",
+          "description": "Double portion of smoked streaky bacon in warm tandoor naan with cream cheese and chilli tomato jam.",
+          "priceText": "£13.90",
+          "priceMin": 13.9,
+          "priceMax": 13.9,
+          "caloriesText": "820 kcal",
+          "calories": 820,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bacon & Egg Naan Roll",
+          "description": "Smoked streaky bacon and runny-yolked free-range egg inside freshly baked naan with chilli tomato jam.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "760 kcal",
+          "calories": 760,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sausage Naan Roll",
+          "description": "Peppery Shropshire pork sausages in warm tandoor naan with cream cheese and chilli tomato jam.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "740 kcal",
+          "calories": 740,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Egg Naan Roll",
+          "description": "Free-range fried egg, cream cheese, chilli tomato jam, and fresh coriander in warm tandoor naan.",
+          "priceText": "£10.70–£10.90",
+          "priceMin": 10.7,
+          "priceMax": 10.9,
+          "caloriesText": "590 kcal",
+          "calories": 590,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wrestler's Naan Roll",
+          "description": "Hearty breakfast naan roll loaded with smoked streaky bacon, peppery pork sausage, and runny-yolked fried egg.",
+          "priceText": "£15.20",
+          "priceMin": 15.2,
+          "priceMax": 15.2,
+          "caloriesText": "960 kcal",
+          "calories": 960,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veg Sausage & Egg Naan Roll",
+          "description": "Plant-based sausages and free-range egg with cream cheese and chilli tomato jam in warm tandoor naan.",
+          "priceText": "£13.70",
+          "priceMin": 13.7,
+          "priceMax": 13.7,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "The Big Bombay",
+          "description": "Abundant Bombay full breakfast with spiced akuri scrambled eggs, smoked streaky bacon, Shropshire pork sausages, masala beans, grilled mushroom, tomato, and buttered pau buns.",
+          "priceText": "£17.70–£17.90",
+          "priceMin": 17.7,
+          "priceMax": 17.9,
+          "caloriesText": "1180 kcal",
+          "calories": 1180,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Vegan Bombay",
+          "description": "Tofu akuri, smashed vegan sausages, vegan black pudding, grilled field mushrooms, masala beans, tomato, and vegan pau buns.",
+          "priceText": "£17.70",
+          "priceMin": 17.7,
+          "priceMax": 17.7,
+          "caloriesText": "980 kcal",
+          "calories": 980,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Akuri (Spiced Scrambled Eggs)",
+          "description": "Irani café classic of three richly spiced scrambled eggs served with plump home-made pau buns and grilled tomato.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "640 kcal",
+          "calories": 640,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kejriwal",
+          "description": "Two fried free-range eggs served over spicy melted chilli cheese toast.",
+          "priceText": "£12.90",
+          "priceMin": 12.9,
+          "priceMax": 12.9,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Keema Per Eedu",
+          "description": "Parsi power breakfast of spiced halal chicken keema and chicken liver topped with two fried eggs and salli crisp-chips, served with pau buns.",
+          "priceText": "£17.90",
+          "priceMin": 17.9,
+          "priceMax": 17.9,
+          "caloriesText": "870 kcal",
+          "calories": 870,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "small-plates-and-street-food",
+      "title": "Small Plates & Bombay Street Food",
+      "description": "Designed to arrive at the table as they are ready — ideal for sharing across the group.",
+      "items": [
+        {
+          "name": "Okra Fries",
+          "description": "Fine lady's fingers dusted in spiced chickpea batter and fried crisp with black salt and amchur.",
+          "priceText": "£7.90",
+          "priceMin": 7.9,
+          "priceMax": 7.9,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegetable Samosas",
+          "description": "Three crisp shortcrust pastry Punjabi samosas stuffed with spiced potato, peas, and cinnamon.",
+          "priceText": "£7.90",
+          "priceMin": 7.9,
+          "priceMax": 7.9,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lamb Samosas",
+          "description": "Gujarati-style crisp filo samosas filled with minced halal lamb, onions, and warm spices.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "440 kcal",
+          "calories": 440,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pau Bhaji",
+          "description": "Bowl of spiced mashed vegetables simmered with butter, served with hot toasted buttered pau buns.",
+          "priceText": "£8.70",
+          "priceMin": 8.7,
+          "priceMax": 8.7,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vada Pau",
+          "description": "Bombay's beloved street burger: spiced mashed potato patty dipped in gram flour batter inside a soft bun with chutneys.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "460 kcal",
+          "calories": 460,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bhel",
+          "description": "Cold street snack of puffed rice, Bombay mix, crisp nylon sev, pomegranate, tomato, onion, and tangy tamarind.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dishoom House Chaat",
+          "description": "Golden-fried sweet potato chaat layered with chilled yoghurt, pomegranate, beetroot, radish, and tamarind.",
+          "priceText": "£10.90",
+          "priceMin": 10.9,
+          "priceMax": 10.9,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chilli Chicken",
+          "description": "Indo-Chinese crispy halal chicken tossed with ginger, garlic, soy, and green chillies.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Keema Pau",
+          "description": "Spiced minced halal lamb and peas served with hot toasted buttered pau buns.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Kathi Roll",
+          "description": "Charred halal chicken tikka, fresh salad, and tomato chilli jam rolled in a thin roomali roti.",
+          "priceText": "£12.90",
+          "priceMin": 12.9,
+          "priceMax": 12.9,
+          "caloriesText": "590 kcal",
+          "calories": 590,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "grills",
+      "title": "Grills",
+      "description": "Marinated overnight and charred over hot coals. All chicken and lamb served at Dishoom UK cafés is halal-certified.",
+      "items": [
+        {
+          "name": "Dishoom Chicken Tikka",
+          "description": "Family recipe chicken thigh marinated in sweet vinegar, ginger, turmeric, garlic, and green chilli, butter-glossed on the grill.",
+          "priceText": "£13.90–£15.50",
+          "priceMin": 13.9,
+          "priceMax": 15.5,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Murgh Malai",
+          "description": "Succulent halal chicken thigh steeped overnight in garlic, ginger, coriander stems, and a touch of cream.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Charred Lamb Chops",
+          "description": "Two generous halal lamb chops marinated overnight in raw papaya, yoghurt, and spices, finished with Kashmiri chilli glaze.",
+          "priceText": "£19.90",
+          "priceMin": 19.9,
+          "priceMax": 19.9,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Sheekh Kabab",
+          "description": "Smoky minced halal lamb skewers spiced with black pepper, green chilli, and fresh herbs.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Masala Prawns",
+          "description": "Whole juicy prawns skewered, lightly charred over the grill, and served with green chutney.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Makhmali Paneer",
+          "description": "Velvety pillows of paneer gently spiced, charred on the grill, and finished with fried cashews and pomegranate.",
+          "priceText": "£14.70",
+          "priceMin": 14.7,
+          "priceMax": 14.7,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gunpowder Potatoes",
+          "description": "Smoky-grilled new potatoes broken apart and tossed with butter, crushed aromatic seeds, and green herbs.",
+          "priceText": "£10.70",
+          "priceMin": 10.7,
+          "priceMax": 10.7,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Saffron Cauliflower",
+          "description": "Golden grilled cauliflower florets finished with warm masala butter.",
+          "priceText": "£11.20",
+          "priceMin": 11.2,
+          "priceMax": 11.2,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "ruby-murray-daal-and-biryanis",
+      "title": "Curries, Daal & Biryanis",
+      "description": "Signature slow-cooked curries, Dishoom's iconic 24-hour House Black Daal, and fragrant layered biryanis.",
+      "items": [
+        {
+          "name": "House Black Daal",
+          "description": "Dishoom's signature black lentils simmered over 24 hours with butter, cream, and warm spices.",
+          "priceText": "£9.90–£11.50",
+          "priceMin": 9.9,
+          "priceMax": 11.5,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Ruby",
+          "description": "Tender halal chicken simmered in a rich, silky makhani tomato and spice curry sauce.",
+          "priceText": "£18.10–£18.90",
+          "priceMin": 18.1,
+          "priceMax": 18.9,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mattar Paneer",
+          "description": "Comforting vegetarian curry of soft paneer and sweet green peas in a spiced tomato gravy.",
+          "priceText": "£16.30–£17.20",
+          "priceMin": 16.3,
+          "priceMax": 17.2,
+          "caloriesText": "580 kcal",
+          "calories": 580,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Prawn Moilee",
+          "description": "Juicy prawns gently cooked with aromatic curry leaves, mustard seeds, turmeric, and coconut milk.",
+          "priceText": "£18.60",
+          "priceMin": 18.6,
+          "priceMax": 18.6,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Goan Monkfish Curry",
+          "description": "Firm monkfish fillets simmered in a tangy, spiced Goan coconut and tamarind sauce.",
+          "priceText": "£21.00",
+          "priceMin": 21,
+          "priceMax": 21,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chole (Spiced Chickpea Curry)",
+          "description": "Hearty North Indian spiced chickpea curry cooked with roasted cumin and garam masala.",
+          "priceText": "£12.90",
+          "priceMin": 12.9,
+          "priceMax": 12.9,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Berry Britannia",
+          "description": "Dishoom's tribute to Britannia & Co.'s iconic Parsi biryani: spiced halal chicken, fragrant rice, cranberries, caramelised onions, and raita.",
+          "priceText": "£18.50–£19.20",
+          "priceMin": 18.5,
+          "priceMax": 19.2,
+          "caloriesText": "810 kcal",
+          "calories": 810,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb Biryani",
+          "description": "Slow-cooked halal lamb layered with saffron basmati rice, fried onions, and warm spices, served with raita.",
+          "priceText": "£20.90",
+          "priceMin": 20.9,
+          "priceMax": 20.9,
+          "caloriesText": "890 kcal",
+          "calories": 890,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "breads-sides-and-chai",
+      "title": "Breads, Accompaniments, Desserts & Chai",
+      "description": "Hand-stretched tandoor breads, cool salads, kulfi desserts, and bottomless spiced House Chai.",
+      "items": [
+        {
+          "name": "Plain / Garlic Naan",
+          "description": "Hand-stretched tandoor naan brushed with melted butter and minced garlic.",
+          "priceText": "£4.70–£5.50",
+          "priceMin": 4.7,
+          "priceMax": 5.5,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheese Naan",
+          "description": "Warm tandoor naan stuffed with melted mature cheddar.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roomali Roti",
+          "description": "Paper-thin handkerchief-style flatbread folded warm off the dome griddle.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "260 kcal",
+          "calories": 260,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chilli Broccoli Salad (Half / Full Plate)",
+          "description": "Tender broccoli with toasted pistachios, shredded mint, green chilli, and toasted pumpkin seeds.",
+          "priceText": "£7.10–£13.40",
+          "priceMin": 7.1,
+          "priceMax": 13.4,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kulfi on a Stick (Mango, Pistachio, or Malai)",
+          "description": "Traditional slow-simmered Indian ice cream served on a wooden stick.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "280 kcal",
+          "calories": 280,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Chai (Bottomless at Breakfast)",
+          "description": "Comforting spiced masala chai brewed with Assam tea, cardamom, cinnamon, and ginger (free refills during breakfast).",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "140 kcal",
+          "calories": 140,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Dishoom Reservations, Matka Game & Meal for a Meal",
+      "body": "Dishoom accepts reservations for breakfast and lunch (any group size) and for groups of 6 or more at dinner, while smaller evening parties walk in (expect 20–45 minute queues at peak London sites, with complimentary warm chai served in line). For every meal served at Dishoom, the company donates a school meal to a child in need through Magic Breakfast (UK) and Akshaya Patra (India)."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Dishoom cost per person?",
+      "answer": "Expect to spend around £15–£20 per person for breakfast (e.g., Bacon Naan Roll £11.70 + bottomless House Chai £4.90) or £28–£42 per person for lunch or dinner when sharing small plates, House Black Daal (£9.90–£11.50), a curry or grill (£15.50–£19.90), naan (£4.70–£5.50), and a drink plus optional 12.5% service charge."
+    },
+    {
+      "question": "Is Dishoom halal in the UK?",
+      "answer": "Dishoom is partially halal: all chicken and lamb served across its UK cafés is halal-certified. However, pork (bacon and sausages at breakfast) and alcohol are served on the premises, and any beef or venison specials are not halal."
+    },
+    {
+      "question": "What time is Dishoom breakfast served?",
+      "answer": "Dishoom breakfast runs daily until 11:45 AM (from 8:00 AM Monday–Friday and 8:00 AM or 9:00 AM on Saturday and Sunday depending on the café). The All-Day Menu begins at 12:00 PM."
+    },
+    {
+      "question": "Does Dishoom have a dedicated vegan and gluten-free menu?",
+      "answer": "Yes. Dishoom offers dedicated Vegan and Gluten-Free menus at every café. Popular vegan dishes include The Vegan Bombay, Okra Fries, Vada Pau, Bhel, Vegetable Samosas, Chole, Chilli Broccoli Salad, and Roomali Roti, while House Black Daal, Chicken Ruby, Biryanis, and all Grills are gluten-free."
+    },
+    {
+      "question": "Can you book a table at Dishoom?",
+      "answer": "You can book a table for any party size for breakfast and lunch (up to 5:45 PM), and for groups of 6 or more for dinner. Smaller dinner groups are walk-in only, though you can leave your name at the door and wait at the bar."
+    },
+    {
+      "question": "Where are Dishoom's UK restaurants located?",
+      "answer": "Dishoom operates 11 full-service cafés in London (Covent Garden, Shoreditch, King's Cross, Carnaby, Kensington, Canary Wharf, Battersea), Edinburgh, Manchester, Birmingham, Glasgow, and Leeds, plus four Permit Room cocktail bar and café venues in Brighton, Cambridge, Oxford, and Notting Hill."
+    }
+  ],
+  "locations": {
+    "summary": "Dishoom operates 11 flagship cafés across London, Edinburgh, Manchester, Birmingham, Glasgow, and Leeds (opened August 2026), alongside four Permit Room spin-off cafés in Brighton, Cambridge, Oxford, and Notting Hill. Most cafés open 8:00 AM–11:00 PM Sunday–Wednesday and until midnight Thursday–Saturday.",
+    "branches": [
+      "12 Upper St Martin's Lane, Covent Garden, London, WC2H 9FB — The original Dishoom café, opened in 2010.",
+      "5 Stable Street, King's Cross, London, N1C 4AB — Atmospheric transit-shed flagship near Granary Square.",
+      "32 Bridge Street, Manchester, M3 3BT — Grand Manchester Hall dining room.",
+      "3a St Andrew Square, Edinburgh, EH2 2BD — Landmark three-floor Edinburgh café.",
+      "One Chamberlain Square, Birmingham, B3 3AX — City-centre café overlooking Paradise."
+    ]
+  },
+  "relatedSlugs": [
+    "german-doner-kebab",
+    "wahaca",
+    "las-iguanas"
+  ],
+  "sources": [
+    "https://www.dishoom.com/menu/all-day-main/",
+    "https://www.dishoom.com/menu/breakfast/",
+    "https://www.dishoom.com/locations/"
+  ]
+}

@@ -1,0 +1,806 @@
+{
+  "slug": "mcdonalds",
+  "legacySlug": null,
+  "name": "McDonald's",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "Fast Food",
+    "Burgers",
+    "Breakfast"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£11",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "McDonald's Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest McDonald's UK menu with 50 dishes, verified GBP prices, calorie counts, breakfast hours, Saver Menu deals, and vegan options.",
+  "summary": "McDonald's is the UK's largest fast-food chain, serving 100% British and Irish beef burgers, crispy chicken, McNuggets, Saver Menu favourites from £1.19, and its iconic breakfast menu until 11:00 AM daily. Most main burgers cost between £4.19 and £7.69 (or £6.99 to £10.09 as a Medium or Large Extra Value Meal), with value bundles like the Meal Deal Plus from £5.59 and MyMcDonald's Rewards points earned on every app order.",
+  "sections": [
+    {
+      "id": "beef-burgers",
+      "title": "Beef Burgers",
+      "description": "100% British and Irish beef patties served individually or as Medium/Large Extra Value Meals with Fries and a drink. Prices reflect typical UK in-store to London/McDelivery ranges.",
+      "items": [
+        {
+          "name": "Big Mac",
+          "description": "Two 100% beef patties, cheddar cheese slice, shredded lettuce, onions, pickles, and signature Big Mac sauce in a three-tier sesame seed bun.",
+          "priceText": "£4.59–£6.99",
+          "priceMin": 4.59,
+          "priceMax": 6.99,
+          "caloriesText": "508 kcal",
+          "calories": 508,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Meal £7.19–£9.49"
+          ]
+        },
+        {
+          "name": "Big Mac Medium Meal",
+          "description": "Big Mac served with Medium Fries and a choice of Medium soft drink or McCafé drink.",
+          "priceText": "£7.19–£9.49",
+          "priceMin": 7.19,
+          "priceMax": 9.49,
+          "caloriesText": "845 kcal",
+          "calories": 845,
+          "dietary": [],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Quarter Pounder with Cheese",
+          "description": "Quarter-pound 100% beef patty with two cheddar cheese slices, onions, pickles, mustard, and ketchup in a toasted sesame bun.",
+          "priceText": "£4.59–£6.99",
+          "priceMin": 4.59,
+          "priceMax": 6.99,
+          "caloriesText": "518 kcal",
+          "calories": 518,
+          "dietary": [],
+          "tags": [
+            "Meal £7.19–£9.49"
+          ]
+        },
+        {
+          "name": "Double Quarter Pounder with Cheese",
+          "description": "Two quarter-pound 100% beef patties with two slices of cheese, onions, pickles, mustard, and tomato ketchup in a sesame bun.",
+          "priceText": "£5.99–£8.49",
+          "priceMin": 5.99,
+          "priceMax": 8.49,
+          "caloriesText": "750 kcal",
+          "calories": 750,
+          "dietary": [],
+          "tags": [
+            "Meal £8.59–£10.99"
+          ]
+        },
+        {
+          "name": "Triple Cheeseburger",
+          "description": "Three 100% beef patties with two slices of melted cheddar cheese, onions, pickles, mustard, and ketchup.",
+          "priceText": "£3.19–£4.29",
+          "priceMin": 3.19,
+          "priceMax": 4.29,
+          "caloriesText": "587 kcal",
+          "calories": 587,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Big Tasty with Bacon (Promotional)",
+          "description": "Quarter-pound British and Irish beef patty with streaky bacon, Emmental cheese slices, lettuce, onions, tomato, and smoky Big Tasty sauce.",
+          "priceText": "£6.59–£8.49",
+          "priceMin": 6.59,
+          "priceMax": 8.49,
+          "caloriesText": "845 kcal",
+          "calories": 845,
+          "dietary": [],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "McPlant",
+          "description": "Vegan Society certified burger with a plant-based Beyond Meat patty, vegan cheese alternative, vegan sandwich sauce, ketchup, mustard, onion, pickles, lettuce, and tomato in a sesame bun.",
+          "priceText": "£4.99–£7.09",
+          "priceMin": 4.99,
+          "priceMax": 7.09,
+          "caloriesText": "429 kcal",
+          "calories": 429,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan Certified",
+            "Meal £7.49–£9.79"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chicken-fish-and-wraps",
+      "title": "Chicken, Fish & Wraps",
+      "description": "100% chicken breast burgers, sustainable white fish fillets, and toasted tortilla Big Flavour Wraps.",
+      "items": [
+        {
+          "name": "McCrispy",
+          "description": "100% chicken breast fillet in a crispy, crunchy coating with classic black pepper mayo and iceberg lettuce in a sourdough-style sesame bun.",
+          "priceText": "£5.49–£7.69",
+          "priceMin": 5.49,
+          "priceMax": 7.69,
+          "caloriesText": "484 kcal",
+          "calories": 484,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Meal £7.79–£9.99"
+          ]
+        },
+        {
+          "name": "Spicy McCrispy",
+          "description": "Crispy 100% chicken breast fillet with spicy hot sauce mayo and shredded lettuce in a toasted sourdough-style bun.",
+          "priceText": "£5.49–£7.69",
+          "priceMin": 5.49,
+          "priceMax": 7.69,
+          "caloriesText": "492 kcal",
+          "calories": 492,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Cheese & Bacon McCrispy",
+          "description": "Crispy chicken breast fillet layered with smoked streaky bacon, cheddar cheese, lettuce, and creamy sauce.",
+          "priceText": "£6.49–£8.99",
+          "priceMin": 6.49,
+          "priceMax": 8.99,
+          "caloriesText": "578 kcal",
+          "calories": 578,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "McChicken Sandwich",
+          "description": "Crispy coated chicken patty with shredded lettuce and creamy sandwich sauce in a soft sesame-topped bun.",
+          "priceText": "£4.49–£5.69",
+          "priceMin": 4.49,
+          "priceMax": 5.69,
+          "caloriesText": "388 kcal",
+          "calories": 388,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Filet-O-Fish",
+          "description": "MSC-certified white Hoki or Pollock fillet in crispy breadcrumbs with half a slice of cheddar cheese and tartare sauce in a steamed bun.",
+          "priceText": "£4.19–£5.29",
+          "priceMin": 4.19,
+          "priceMax": 5.29,
+          "caloriesText": "329 kcal",
+          "calories": 329,
+          "dietary": [],
+          "tags": [
+            "Pescatarian"
+          ]
+        },
+        {
+          "name": "The Sweet Chilli Chicken One (Crispy or Grilled)",
+          "description": "Crispy or grilled chicken breast with sweet chilli sauce, cool mayo, lettuce, and cucumber in a soft toasted tortilla wrap.",
+          "priceText": "£3.69–£5.19",
+          "priceMin": 3.69,
+          "priceMax": 5.19,
+          "caloriesText": "453 kcal",
+          "calories": 453,
+          "dietary": [],
+          "tags": [
+            "Wrap of the Day £1.99"
+          ]
+        },
+        {
+          "name": "The BBQ & Bacon Chicken One (Crispy or Grilled)",
+          "description": "Chicken breast with smoky BBQ sauce, cool mayo, streaky bacon, tomato, and lettuce in a toasted tortilla wrap.",
+          "priceText": "£3.69–£5.19",
+          "priceMin": 3.69,
+          "priceMax": 5.19,
+          "caloriesText": "492 kcal",
+          "calories": 492,
+          "dietary": [],
+          "tags": [
+            "Wrap of the Day £1.99"
+          ]
+        },
+        {
+          "name": "The Caesar & Bacon Chicken One (Crispy or Grilled)",
+          "description": "Chicken breast with Caesar dressing, streaky bacon, crispy onions, and lettuce in a soft toasted tortilla.",
+          "priceText": "£3.69–£5.19",
+          "priceMin": 3.69,
+          "priceMax": 5.19,
+          "caloriesText": "518 kcal",
+          "calories": 518,
+          "dietary": [],
+          "tags": [
+            "Wrap of the Day £1.99"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcnuggets-selects-and-sharers",
+      "title": "McNuggets, Selects & Shareboxes",
+      "description": "100% chicken breast McNuggets and seasoned Chicken Selects served with complimentary dipping sauces.",
+      "items": [
+        {
+          "name": "6 Chicken McNuggets",
+          "description": "Six pieces of 100% chicken breast in a crispy tempura coating, served with two dipping sauces.",
+          "priceText": "£3.99–£6.09",
+          "priceMin": 3.99,
+          "priceMax": 6.09,
+          "caloriesText": "261 kcal",
+          "calories": 261,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "9 Chicken McNuggets",
+          "description": "Nine pieces of 100% chicken breast McNuggets served with three dipping sauces.",
+          "priceText": "£4.99–£7.89",
+          "priceMin": 4.99,
+          "priceMax": 7.89,
+          "caloriesText": "391 kcal",
+          "calories": 391,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "20 Chicken McNuggets Sharebox",
+          "description": "Sharing box of twenty Chicken McNuggets served with four dipping sauces.",
+          "priceText": "£6.99–£9.39",
+          "priceMin": 6.99,
+          "priceMax": 9.39,
+          "caloriesText": "869 kcal",
+          "calories": 869,
+          "dietary": [],
+          "tags": [
+            "Sharer"
+          ]
+        },
+        {
+          "name": "3 Chicken Selects",
+          "description": "Three tender strips of seasoned 100% chicken breast in a crispy coating with one rich dip.",
+          "priceText": "£4.49–£5.99",
+          "priceMin": 4.49,
+          "priceMax": 5.99,
+          "caloriesText": "359 kcal",
+          "calories": 359,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "5 Chicken Selects",
+          "description": "Five seasoned chicken breast strips served with two rich dipping sauces (Sour Cream & Chive, Smokey BBQ, or Sweet Chilli).",
+          "priceText": "£5.29–£7.89",
+          "priceMin": 5.29,
+          "priceMax": 7.89,
+          "caloriesText": "599 kcal",
+          "calories": 599,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "9 Chicken Selects Sharebox",
+          "description": "Nine seasoned Chicken Selects served with three rich dips for sharing.",
+          "priceText": "£9.19–£10.99",
+          "priceMin": 9.19,
+          "priceMax": 10.99,
+          "caloriesText": "1078 kcal",
+          "calories": 1078,
+          "dietary": [],
+          "tags": [
+            "Sharer"
+          ]
+        },
+        {
+          "name": "The McDonald's Chicken Sharebox",
+          "description": "Six Chicken Selects and twelve Chicken McNuggets served with two Selects dips and two McNuggets dips.",
+          "priceText": "£11.29–£13.59",
+          "priceMin": 11.29,
+          "priceMax": 13.59,
+          "caloriesText": "1193 kcal",
+          "calories": 1193,
+          "dietary": [],
+          "tags": [
+            "Sharer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast-menu",
+      "title": "Breakfast Menu (Until 11:00 AM)",
+      "description": "Served daily from opening (typically 5:00 AM or 6:00 AM) until 11:00 AM across UK restaurants. Meals include a Hash Brown and hot drink or Tropicana juice.",
+      "items": [
+        {
+          "name": "Sausage & Egg McMuffin",
+          "description": "Seasoned pork sausage patty, free-range egg, and melted cheese in a toasted English muffin.",
+          "priceText": "£3.49–£5.09",
+          "priceMin": 3.49,
+          "priceMax": 5.09,
+          "caloriesText": "424 kcal",
+          "calories": 424,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Meal £5.19–£7.19"
+          ]
+        },
+        {
+          "name": "Double Sausage & Egg McMuffin",
+          "description": "Two seasoned pork sausage patties, free-range egg, and cheese in a toasted English muffin.",
+          "priceText": "£4.29–£5.79",
+          "priceMin": 4.29,
+          "priceMax": 5.79,
+          "caloriesText": "551 kcal",
+          "calories": 551,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Meal £5.99–£7.69"
+          ]
+        },
+        {
+          "name": "Bacon & Egg McMuffin",
+          "description": "Crispy back bacon, free-range egg, and cheddar cheese slice in a toasted English muffin.",
+          "priceText": "£3.49–£4.99",
+          "priceMin": 3.49,
+          "priceMax": 4.99,
+          "caloriesText": "336 kcal",
+          "calories": 336,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Egg & Cheese McMuffin",
+          "description": "Freshly cracked free-range egg and melted cheddar cheese in a toasted English muffin.",
+          "priceText": "£2.79–£4.29",
+          "priceMin": 2.79,
+          "priceMax": 4.29,
+          "caloriesText": "296 kcal",
+          "calories": 296,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Breakfast Wrap (Ketchup or Brown Sauce)",
+          "description": "Pork sausage patty, two free-range eggs, streaky bacon, potato rosti, cheese, and ketchup or brown sauce in a toasted tortilla wrap.",
+          "priceText": "£4.39–£5.89",
+          "priceMin": 4.39,
+          "priceMax": 5.89,
+          "caloriesText": "615 kcal",
+          "calories": 615,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Pancakes & Syrup",
+          "description": "Three fluffy warm pancakes served with sweet maple-flavoured syrup.",
+          "priceText": "£3.49–£4.99",
+          "priceMin": 3.49,
+          "priceMax": 4.99,
+          "caloriesText": "464 kcal",
+          "calories": 464,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Cheesy Bacon Flatbread",
+          "description": "Toasted flatbread filled with crispy back bacon and melted cheddar cheese.",
+          "priceText": "£2.19–£3.19",
+          "priceMin": 2.19,
+          "priceMax": 3.19,
+          "caloriesText": "345 kcal",
+          "calories": 345,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Hash Brown",
+          "description": "Crispy golden shredded potato hash brown served until 11:00 AM.",
+          "priceText": "£1.39–£2.19",
+          "priceMin": 1.39,
+          "priceMax": 2.19,
+          "caloriesText": "127 kcal",
+          "calories": 127,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saver-menu-and-value-deals",
+      "title": "Saver Menu & Value Deals",
+      "description": "Everyday budget favourites starting from £1.19, plus the Meal Deal Plus bundle.",
+      "items": [
+        {
+          "name": "Hamburger",
+          "description": "100% beef patty with onions, pickles, mustard, and tomato ketchup in a soft bun.",
+          "priceText": "£1.19–£2.19",
+          "priceMin": 1.19,
+          "priceMax": 2.19,
+          "caloriesText": "250 kcal",
+          "calories": 250,
+          "dietary": [],
+          "tags": [
+            "Saver Menu"
+          ]
+        },
+        {
+          "name": "Cheeseburger",
+          "description": "100% beef patty with cheddar cheese, onions, pickles, mustard, and ketchup in a soft bun.",
+          "priceText": "£1.39–£2.59",
+          "priceMin": 1.39,
+          "priceMax": 2.59,
+          "caloriesText": "298 kcal",
+          "calories": 298,
+          "dietary": [],
+          "tags": [
+            "Saver Menu"
+          ]
+        },
+        {
+          "name": "Double Cheeseburger",
+          "description": "Two 100% beef patties with two slices of cheddar cheese, onions, pickles, mustard, and ketchup.",
+          "priceText": "£2.29–£3.69",
+          "priceMin": 2.29,
+          "priceMax": 3.69,
+          "caloriesText": "440 kcal",
+          "calories": 440,
+          "dietary": [],
+          "tags": [
+            "Saver Menu"
+          ]
+        },
+        {
+          "name": "Mayo Chicken",
+          "description": "Crispy coated chicken patty with shredded lettuce and cool mayo in a soft bun.",
+          "priceText": "£1.39–£2.59",
+          "priceMin": 1.39,
+          "priceMax": 2.59,
+          "caloriesText": "324 kcal",
+          "calories": 324,
+          "dietary": [],
+          "tags": [
+            "Saver Menu"
+          ]
+        },
+        {
+          "name": "Bacon Mayo Chicken",
+          "description": "Crispy coated chicken with streaky bacon, shredded lettuce, and cool mayo in a soft bun.",
+          "priceText": "£1.99–£3.19",
+          "priceMin": 1.99,
+          "priceMax": 3.19,
+          "caloriesText": "353 kcal",
+          "calories": 353,
+          "dietary": [],
+          "tags": [
+            "Saver Menu"
+          ]
+        },
+        {
+          "name": "Meal Deal Plus (Saver Meal Deal)",
+          "description": "Choice of Cheeseburger, Mayo Chicken, or Double Cheeseburger with Medium Fries, 4 Chicken McNuggets, and a Medium soft drink.",
+          "priceText": "£5.59–£7.99",
+          "priceMin": 5.59,
+          "priceMax": 7.99,
+          "caloriesText": "713 kcal",
+          "calories": 713,
+          "dietary": [],
+          "tags": [
+            "Value Bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "happy-meal",
+      "title": "Happy Meal (Kids)",
+      "description": "Every Happy Meal includes a main, a side (Small Fries, Fruit Bag, or Cucumber Sticks), a drink, and a choice of toy or book.",
+      "items": [
+        {
+          "name": "4 Chicken McNuggets Happy Meal",
+          "description": "Four 100% chicken breast McNuggets with a side, drink, and toy or book.",
+          "priceText": "£3.69–£5.69",
+          "priceMin": 3.69,
+          "priceMax": 5.69,
+          "caloriesText": "333 kcal",
+          "calories": 333,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Cheeseburger Happy Meal",
+          "description": "Classic Cheeseburger served with a choice of side, drink, and toy or book.",
+          "priceText": "£3.69–£5.69",
+          "priceMin": 3.69,
+          "priceMax": 5.69,
+          "caloriesText": "462 kcal",
+          "calories": 462,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "McFish Happy Meal",
+          "description": "Crispy white fish fillet patty with ketchup in a toasted bun, served with a side, drink, and toy or book.",
+          "priceText": "£3.69–£5.69",
+          "priceMin": 3.69,
+          "priceMax": 5.69,
+          "caloriesText": "424 kcal",
+          "calories": 424,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fries-and-sides",
+      "title": "Fries & Sides",
+      "description": "Whole-potato Fries cooked in non-hydrogenated vegetable oil (suitable for vegans and gluten-free), plus cheese dippers and fruit bags.",
+      "items": [
+        {
+          "name": "McDonald's Fries (Small / Medium / Large)",
+          "description": "Fluffy on the inside and crispy on the outside, cut from whole British potatoes and lightly salted.",
+          "priceText": "£1.19–£3.59",
+          "priceMin": 1.19,
+          "priceMax": 3.59,
+          "caloriesText": "237–444 kcal",
+          "calories": 337,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Gluten-Free"
+          ]
+        },
+        {
+          "name": "Cheese Melt Dippers (4 Pieces)",
+          "description": "Four breaded Camembert cheese dippers served with a rich tomato dip.",
+          "priceText": "£2.49–£3.49",
+          "priceMin": 2.49,
+          "priceMax": 3.49,
+          "caloriesText": "232 kcal",
+          "calories": 232,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Mozzarella Dippers (3 Pieces)",
+          "description": "Three sticks of mozzarella cheese coated in crispy breadcrumbs with salsa dip.",
+          "priceText": "£2.39–£3.29",
+          "priceMin": 2.39,
+          "priceMax": 3.29,
+          "caloriesText": "248 kcal",
+          "calories": 248,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple & Grape Fruit Bag",
+          "description": "Freshly sliced apples and grapes in a convenient snack bag.",
+          "priceText": "£0.99–£1.29",
+          "priceMin": 0.99,
+          "priceMax": 1.29,
+          "caloriesText": "46 kcal",
+          "calories": 46,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-mccafe-and-drinks",
+      "title": "Desserts, McCafé & Drinks",
+      "description": "Soft dairy McFlurries, thick milkshakes, McCafé Arabica coffees, and chilled soft drinks.",
+      "items": [
+        {
+          "name": "Oreo McFlurry (Regular)",
+          "description": "Soft dairy ice cream swirled with crushed Oreo cookie pieces.",
+          "priceText": "£1.99–£2.69",
+          "priceMin": 1.99,
+          "priceMax": 2.69,
+          "caloriesText": "258 kcal",
+          "calories": 258,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smarties McFlurry (Regular)",
+          "description": "Soft dairy ice cream swirled with crushed colourful Smarties.",
+          "priceText": "£1.99–£2.69",
+          "priceMin": 1.99,
+          "priceMax": 2.69,
+          "caloriesText": "328 kcal",
+          "calories": 328,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple Pie",
+          "description": "Crispy baked pastry pocket filled with warm spiced apple filling.",
+          "priceText": "£1.49–£2.29",
+          "priceMin": 1.49,
+          "priceMax": 2.29,
+          "caloriesText": "243 kcal",
+          "calories": 243,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie",
+          "description": "Soft Belgian chocolate brownie studded with melted chocolate chunks.",
+          "priceText": "£1.99–£2.99",
+          "priceMin": 1.99,
+          "priceMax": 2.99,
+          "caloriesText": "312 kcal",
+          "calories": 312,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "McDonald's Milkshake (Strawberry, Chocolate, Vanilla, or Banana)",
+          "description": "Thick dairy milkshake in Small, Medium, or Large sizes.",
+          "priceText": "£2.19–£3.49",
+          "priceMin": 2.19,
+          "priceMax": 3.49,
+          "caloriesText": "362 kcal",
+          "calories": 362,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "McCafé Latte / Cappuccino / Flat White",
+          "description": "Freshly ground Rainforest Alliance Arabica espresso steamed with organic British semi-skimmed milk.",
+          "priceText": "£1.99–£2.89",
+          "priceMin": 1.99,
+          "priceMax": 2.89,
+          "caloriesText": "117–158 kcal",
+          "calories": 158,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "McCafé"
+          ]
+        },
+        {
+          "name": "Coca-Cola Zero Sugar / Diet Coke / Sprite Zero (Medium)",
+          "description": "Chilled sugar-free fountain soft drink served over ice.",
+          "priceText": "£1.69–£2.49",
+          "priceMin": 1.69,
+          "priceMax": 2.49,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "What time does McDonald's UK breakfast end?",
+      "answer": "McDonald's UK serves breakfast daily from opening (typically 5:00 AM or 6:00 AM, or from 5:00 AM at 24-hour branches) until 11:00 AM. The main burger and chicken menu takes over at 11:00 AM sharp."
+    },
+    {
+      "question": "How much does a Big Mac Meal cost in the UK?",
+      "answer": "In 2026, a standalone Big Mac typically costs £4.59 to £5.19 in-store (up to £6.49–£6.99 on McDelivery/Uber Eats), while a Medium Big Mac Meal ranges from around £7.19 in-store to £9.49 on delivery apps."
+    },
+    {
+      "question": "What vegan and vegetarian options are on the McDonald's UK menu?",
+      "answer": "Following the February 2026 removal of Veggie Dippers and the Vegetable Deluxe, the Vegan Society-certified McPlant burger (429 kcal) is the main plant-based burger from 11:00 AM, alongside vegan Fries, Apple Pie, and Fruit Bags. At breakfast, vegetarians can order the Egg & Cheese McMuffin or Pancakes, while Hash Browns are plant-based."
+    },
+    {
+      "question": "Is McDonald's UK Halal certified?",
+      "answer": "No. McDonald's does not operate any Halal-certified restaurants in the UK, and none of its UK beef or chicken products are Halal certified. Diners seeking non-meat options often choose the Filet-O-Fish or the vegan McPlant."
+    },
+    {
+      "question": "How do MyMcDonald's Rewards and the Saver Menu work?",
+      "answer": "In the McDonald's UK app, members earn 100 MyMcDonald's Rewards points for every £1 spent and can redeem points starting at 1,500 points (e.g., Small Fries or Cheeseburger) up to 5,500 points (e.g., Big Mac or McCrispy). The Saver Menu offers everyday items from £1.19, and the Wrap of the Day is £1.99 in-store."
+    },
+    {
+      "question": "Why do McDonald's UK prices vary by branch?",
+      "answer": "Around 90% of McDonald's UK restaurants are operated by independent franchisees who set local pricing. Central London, motorway service stations, and delivery platforms (McDelivery, Uber Eats, Just Eat, Deliveroo) carry higher prices than regional drive-thrus."
+    }
+  ],
+  "locations": {
+    "summary": "McDonald's operates over 1,510 restaurants across the UK (including 1,288 in England, 115 in Scotland, 78 in Wales, and 29 in Northern Ireland), with hundreds of 24-hour drive-thru sites and high-street branches. Most restaurants open between 5:00 AM and 6:00 AM for breakfast until 11:00 AM, and stay open until midnight or 24 hours. 155 Victoria Street, London, SW1E 5NA — High-volume central London branch near Victoria Station. 67 Chapel Market, Islington, London, N1 9ER — 24-hour Angel/Islington branch. 48-50 Oxford Street, Manchester, M1 5EP — Busy city-centre branch in Manchester. 140 London Road, Brighton, BN1 4JH — Popular South Coast branch.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "burger-king",
+    "kfc",
+    "popeyes",
+    "five-guys"
+  ],
+  "sources": [
+    "https://www.mcdonalds.com/gb/en-gb/menu.html",
+    "https://www.mcdonalds.com/gb/en-gb/menu/breakfast.html",
+    "https://www.mcdonalds.com/gb/en-gb/menu/saver-menu.html",
+    "https://www.mcdonalds.com/gb/en-gb/help/faq/do-you-have-any-halal-restaurants.html"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 8,
+    "minPrice": 0.99,
+    "maxPrice": 11.29,
+    "avgMainPrice": 8.25,
+    "avgCalories": 445,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 15,
+    "veganCount": 6,
+    "gfCount": 5
+  }
+}

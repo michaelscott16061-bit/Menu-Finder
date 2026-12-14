@@ -1,0 +1,795 @@
+{
+  "slug": "pizza-hut",
+  "legacySlug": null,
+  "name": "Pizza Hut",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "American Pizza",
+    "Family Dining",
+    "Pizza Delivery"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£24",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Pizza Hut Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Pizza Hut UK menu (Delivery & Dine-In) with 45 items, verified GBP prices, calories, Pan & Stuffed Crust pizzas, Unlimited Buffet, Melts & Cookie Dough.",
+  "summary": "Pizza Hut operates over 500 UK delivery outlets and dine-in restaurants, famous for its signature Deep Pan pizzas, Cheesy Stuffed Crust, Unlimited Lunch Buffet (from £9.99 weekdays / £14.99 weekends until 3:00 PM), free Salad Bar, and warm Cookie Dough. Delivery list prices for Large pizzas sit at £23.99–£29.98, though dine-in Solo/Duo deals (from £15.99) and delivery bundles bring typical per-person spend down to £12–£24.",
+  "sections": [
+    {
+      "id": "classic-and-signature-pizzas",
+      "title": "Classic & Signature Pizzas",
+      "description": "Available on Pan, All-American Thin, or Stuffed Crust (upgrade fee applies). Prices reflect Medium to Large delivery/sharer list prices; dine-in Individual pizzas and delivery bundle deals are significantly lower. Calories are for a whole Large Thin/Pan base.",
+      "items": [
+        {
+          "name": "Margherita",
+          "description": "Rich tomato sauce topped with generous 100% mozzarella cheese.",
+          "priceText": "£15.99–£26.98",
+          "priceMin": 15.99,
+          "priceMax": 26.98,
+          "caloriesText": "1537 kcal",
+          "calories": 1537,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Classic",
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Pepperoni Feast",
+          "description": "Double pepperoni and extra melted mozzarella cheese on Pizza Hut's signature tomato sauce.",
+          "priceText": "£19.99–£29.98",
+          "priceMin": 19.99,
+          "priceMax": 29.98,
+          "caloriesText": "2107 kcal",
+          "calories": 2107,
+          "dietary": [],
+          "tags": [
+            "Best seller"
+          ]
+        },
+        {
+          "name": "Meat Feast",
+          "description": "Spicy pork, ham, pepperoni, and seasoned beef over mozzarella and tomato sauce.",
+          "priceText": "£19.99–£29.98",
+          "priceMin": 19.99,
+          "priceMax": 29.98,
+          "caloriesText": "2145 kcal",
+          "calories": 2145,
+          "dietary": [],
+          "tags": [
+            "Best seller"
+          ]
+        },
+        {
+          "name": "BBQ Americano",
+          "description": "Smoky BBQ sauce base topped with roast chicken breast, smoky bacon, sweetcorn, and mozzarella.",
+          "priceText": "£19.99–£29.98",
+          "priceMin": 19.99,
+          "priceMax": 29.98,
+          "caloriesText": "1890 kcal",
+          "calories": 1890,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Veggie Supreme",
+          "description": "Mushrooms, mixed peppers, red onions, sweetcorn, and tomatoes on tomato sauce and mozzarella.",
+          "priceText": "£17.99–£28.98",
+          "priceMin": 17.99,
+          "priceMax": 28.98,
+          "caloriesText": "1585 kcal",
+          "calories": 1585,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Hawaiian",
+          "description": "Ham and sweet pineapple chunks over melted mozzarella and tomato sauce.",
+          "priceText": "£17.99–£28.98",
+          "priceMin": 17.99,
+          "priceMax": 28.98,
+          "caloriesText": "1603 kcal",
+          "calories": 1603,
+          "dietary": [],
+          "tags": [
+            "Classic"
+          ]
+        },
+        {
+          "name": "Farmhouse",
+          "description": "Classic combination of sliced ham and fresh mushrooms over mozzarella and tomato sauce.",
+          "priceText": "£17.99–£28.98",
+          "priceMin": 17.99,
+          "priceMax": 28.98,
+          "caloriesText": "1574 kcal",
+          "calories": 1574,
+          "dietary": [],
+          "tags": [
+            "Classic"
+          ]
+        },
+        {
+          "name": "Chicken Supreme",
+          "description": "Roast chicken breast, mushrooms, sweetcorn, and red onions on a tomato sauce base.",
+          "priceText": "£19.99–£29.98",
+          "priceMin": 19.99,
+          "priceMax": 29.98,
+          "caloriesText": "1760 kcal",
+          "calories": 1760,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Honey Pepperoni Feast",
+          "description": "Double pepperoni and mozzarella finished with a sweet and spicy hot honey drizzle.",
+          "priceText": "£20.99–£29.98",
+          "priceMin": 20.99,
+          "priceMax": 29.98,
+          "caloriesText": "2180 kcal",
+          "calories": 2180,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Texan BBQ",
+          "description": "Smoky BBQ sauce, roast chicken, smoky bacon, red onions, and mixed peppers.",
+          "priceText": "£19.99–£26.99",
+          "priceMin": 19.99,
+          "priceMax": 26.99,
+          "caloriesText": "1840 kcal",
+          "calories": 1840,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vegan-and-gluten-free-pizzas",
+      "title": "Vegan & Gluten-Free Pizzas",
+      "description": "Dedicated plant-based pizzas made with Violife vegan cheeze and gluten-free pizzas prepared on certified gluten-free bases.",
+      "items": [
+        {
+          "name": "Vegan Margherita",
+          "description": "Signature tomato sauce topped with Violife vegan cheeze alternative on a vegan Pan or Thin base.",
+          "priceText": "£15.99–£26.98",
+          "priceMin": 15.99,
+          "priceMax": 26.98,
+          "caloriesText": "1537 kcal",
+          "calories": 1537,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Vegan Veggie Supreme",
+          "description": "Mushrooms, mixed peppers, red onions, sweetcorn, tomatoes, and Violife vegan cheeze.",
+          "priceText": "£18.99–£29.98",
+          "priceMin": 18.99,
+          "priceMax": 29.98,
+          "caloriesText": "1595 kcal",
+          "calories": 1595,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Vegan Virtuous Veg Lite Flatbread (Dine-In)",
+          "description": "Lighter flatbread topped with roasted vegetables, rocket, tomato sauce, and Violife vegan cheeze.",
+          "priceText": "£13.99–£15.49",
+          "priceMin": 13.99,
+          "priceMax": 15.49,
+          "caloriesText": "545 kcal",
+          "calories": 545,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Under 600 kcal",
+            "Dine-in"
+          ]
+        },
+        {
+          "name": "Gluten-Free Margherita",
+          "description": "Classic tomato sauce and 100% mozzarella baked on Pizza Hut's gluten-free base.",
+          "priceText": "£13.99–£17.99",
+          "priceMin": 13.99,
+          "priceMax": 17.99,
+          "caloriesText": "760 kcal",
+          "calories": 760,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free"
+          ]
+        },
+        {
+          "name": "Gluten-Free Pepperoni Feast",
+          "description": "Double pepperoni and extra mozzarella on a gluten-free base.",
+          "priceText": "£15.99–£19.99",
+          "priceMin": 15.99,
+          "priceMax": 19.99,
+          "caloriesText": "945 kcal",
+          "calories": 945,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free"
+          ]
+        },
+        {
+          "name": "Gluten-Free Veggie Supreme",
+          "description": "Mushrooms, peppers, red onions, sweetcorn, tomatoes, and mozzarella on a gluten-free base.",
+          "priceText": "£15.49–£19.49",
+          "priceMin": 15.49,
+          "priceMax": 19.49,
+          "caloriesText": "785 kcal",
+          "calories": 785,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melts-and-pastas",
+      "title": "Melts & Oven-Baked Pastas",
+      "description": "Crispy folded Thin 'n' Crispy Pizza Hut Melts for one (served with a dip) plus hearty dine-in oven-baked pasta dishes.",
+      "items": [
+        {
+          "name": "Pepperoni Lovers Melt",
+          "description": "Crispy folded thin-crust melt packed with pepperoni and melted mozzarella, served with marinara dip.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "745 kcal",
+          "calories": 745,
+          "dietary": [],
+          "tags": [
+            "Solo lunch"
+          ]
+        },
+        {
+          "name": "BBQ Chicken Melt",
+          "description": "Crispy folded melt stuffed with roast chicken, smoky BBQ sauce, red onions, and mozzarella, served with BBQ dip.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "710 kcal",
+          "calories": 710,
+          "dietary": [],
+          "tags": [
+            "Solo lunch"
+          ]
+        },
+        {
+          "name": "Loaded Veggie Melt",
+          "description": "Crispy folded melt filled with mushrooms, peppers, red onions, sweetcorn, and melted mozzarella.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "660 kcal",
+          "calories": 660,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Mac 'n' Cheese (Dine-In)",
+          "description": "Creamy triple-cheese macaroni baked in the oven with a golden melted cheese crust.",
+          "priceText": "£11.99–£13.49",
+          "priceMin": 11.99,
+          "priceMax": 13.49,
+          "caloriesText": "820 kcal",
+          "calories": 820,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Dine-in"
+          ]
+        },
+        {
+          "name": "Beef Bolognese Pasta (Dine-In)",
+          "description": "Penne pasta tossed in rich slow-simmered beef bolognese sauce and topped with grated cheese.",
+          "priceText": "£12.49–£13.99",
+          "priceMin": 12.49,
+          "priceMax": 13.99,
+          "caloriesText": "765 kcal",
+          "calories": 765,
+          "dietary": [],
+          "tags": [
+            "Dine-in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-wings",
+      "title": "Sides, Garlic Bread & Wings",
+      "description": "Classic sharing sides, cheesy garlic breads, halloumi fries, and crispy chicken wings. Dine-in huts often offer Any 3 Sides for £15.",
+      "items": [
+        {
+          "name": "Garlic Bread (4 pcs)",
+          "description": "Four warm oven-baked slices of crispy garlic bread.",
+          "priceText": "£5.99–£6.49",
+          "priceMin": 5.99,
+          "priceMax": 6.49,
+          "caloriesText": "355 kcal",
+          "calories": 355,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Classic"
+          ]
+        },
+        {
+          "name": "Garlic Bread with Mozzarella (4 pcs)",
+          "description": "Four slices of warm garlic bread topped with melted 100% mozzarella.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Best seller"
+          ]
+        },
+        {
+          "name": "Potato Wedges",
+          "description": "Crispy seasoned potato wedges served with a smoky BBQ dipping pot.",
+          "priceText": "£5.99–£6.59",
+          "priceMin": 5.99,
+          "priceMax": 6.59,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Seasoned Fries",
+          "description": "Hot and crispy golden fries tossed in Pizza Hut's house seasoning.",
+          "priceText": "£5.49–£6.59",
+          "priceMin": 5.49,
+          "priceMax": 6.59,
+          "caloriesText": "525 kcal",
+          "calories": 525,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Onion Rings (10 pcs)",
+          "description": "Ten crispy golden battered onion rings.",
+          "priceText": "£5.49–£6.59",
+          "priceMin": 5.49,
+          "priceMax": 6.59,
+          "caloriesText": "477 kcal",
+          "calories": 477,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Cheesy Bite Bites",
+          "description": "Warm dough bites stuffed with melted mozzarella cheese and brushed with garlic butter.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halloumi Fries",
+          "description": "Crispy fried halloumi cheese sticks served with a tangy dipping sauce.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Southern Fried Nuggets / BBQ Chicken Wings (6–8 pcs)",
+          "description": "Crispy breaded chicken nuggets or oven-baked smoky BBQ chicken wings with dip.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "530 kcal",
+          "calories": 530,
+          "dietary": [],
+          "tags": [
+            "Chicken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dine-in-buffet-and-deals",
+      "title": "Unlimited Buffet & Meal Deals",
+      "description": "Pizza Hut Restaurants' famous Unlimited Lunch Buffet (until 3:00 PM daily), dine-in Solo/Duo bundles, and delivery meal deals.",
+      "items": [
+        {
+          "name": "Unlimited Weekday Buffet (Mon–Fri until 3pm)",
+          "description": "All-you-can-eat freshly baked pizza slices, pasta, breadsticks, and unlimited Salad Bar.",
+          "priceText": "£9.99–£11.99",
+          "priceMin": 9.99,
+          "priceMax": 11.99,
+          "caloriesText": "1200 kcal",
+          "calories": 1200,
+          "dietary": [],
+          "tags": [
+            "Dine-in",
+            "Best value"
+          ]
+        },
+        {
+          "name": "Unlimited Weekend Buffet (Sat–Sun until 3pm)",
+          "description": "All-you-can-eat weekend lunch buffet featuring pizza, pasta, and the unlimited Salad Bar.",
+          "priceText": "£14.99–£16.99",
+          "priceMin": 14.99,
+          "priceMax": 16.99,
+          "caloriesText": "1200 kcal",
+          "calories": 1200,
+          "dietary": [],
+          "tags": [
+            "Dine-in"
+          ]
+        },
+        {
+          "name": "The Solo Dine-In Deal (Serves 1)",
+          "description": "One Individual Classic or Veggie pizza, unlimited Salad Bar or dessert, and a bottomless soft drink.",
+          "priceText": "£15.99–£17.99",
+          "priceMin": 15.99,
+          "priceMax": 17.99,
+          "caloriesText": "1150 kcal",
+          "calories": 1150,
+          "dietary": [],
+          "tags": [
+            "Dine-in deal"
+          ]
+        },
+        {
+          "name": "The Duo Dine-In Deal (Serves 2)",
+          "description": "One Sharer Classic or Veggie pizza, two unlimited Salad Bars or desserts, and two bottomless soft drinks.",
+          "priceText": "£29.99–£32.99",
+          "priceMin": 29.99,
+          "priceMax": 32.99,
+          "caloriesText": "2250 kcal",
+          "calories": 2250,
+          "dietary": [],
+          "tags": [
+            "Dine-in deal"
+          ]
+        },
+        {
+          "name": "The Family Feast (Serves 4 — Dine-In)",
+          "description": "Any two Sharer pizzas, four unlimited Salad Bars, four bottomless soft drinks, and four desserts.",
+          "priceText": "£58.99–£61.99",
+          "priceMin": 58.99,
+          "priceMax": 61.99,
+          "caloriesText": "4800 kcal",
+          "calories": 4800,
+          "dietary": [],
+          "tags": [
+            "Family deal"
+          ]
+        },
+        {
+          "name": "Night In Delivery Meal Deal",
+          "description": "Delivery bundle with one Large pizza, one classic side, and a sharing bottle of drink or dessert.",
+          "priceText": "£26.99",
+          "priceMin": 26.99,
+          "priceMax": 26.99,
+          "caloriesText": "2650 kcal",
+          "calories": 2650,
+          "dietary": [],
+          "tags": [
+            "Delivery deal"
+          ]
+        },
+        {
+          "name": "Big Bundle Delivery Deal",
+          "description": "Two Large pizzas and two classic sides delivered hot to your door.",
+          "priceText": "£35.99",
+          "priceMin": 35.99,
+          "priceMax": 35.99,
+          "caloriesText": "4500 kcal",
+          "calories": 4500,
+          "dietary": [],
+          "tags": [
+            "Delivery deal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-menu",
+      "title": "Kids Menu",
+      "description": "Dine-in children's meal deals including an individual pizza or pasta, unlimited Salad Bar, drink, and Ice Cream Factory dessert.",
+      "items": [
+        {
+          "name": "Little Boss Meal Deal (Under 7s)",
+          "description": "Kids pizza or pasta, unlimited Salad Bar, soft drink, and a trip to the Ice Cream Factory.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Big Boss Meal Deal (7–12s)",
+          "description": "Larger kids pizza or pasta, side, unlimited Salad Bar, soft drink, and Ice Cream Factory dessert.",
+          "priceText": "£8.99–£9.99",
+          "priceMin": 8.99,
+          "priceMax": 9.99,
+          "caloriesText": "710 kcal",
+          "calories": 710,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Kids Unlimited Buffet",
+          "description": "All-you-can-eat kids weekday or weekend lunch buffet until 3:00 PM.",
+          "priceText": "£6.99–£8.99",
+          "priceMin": 6.99,
+          "priceMax": 8.99,
+          "caloriesText": "650 kcal",
+          "calories": 650,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Buffet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Desserts & Drinks",
+      "description": "Hot skillet Cookie Dough served with vanilla ice cream, the famous Ice Cream Factory, and bottomless soft drinks.",
+      "items": [
+        {
+          "name": "Warm & Gooey Chocolate Chip Cookie Dough",
+          "description": "Freshly baked hot chocolate chip cookie dough served with vanilla ice cream (or plant-based scoop).",
+          "priceText": "£6.99–£7.69",
+          "priceMin": 6.99,
+          "priceMax": 7.69,
+          "caloriesText": "790 kcal",
+          "calories": 790,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature dessert"
+          ]
+        },
+        {
+          "name": "Caramel & White Chocolate Cookie Dough",
+          "description": "Warm white chocolate chip cookie dough drizzled with sweet caramel sauce.",
+          "priceText": "£6.99–£7.69",
+          "priceMin": 6.99,
+          "priceMax": 7.69,
+          "caloriesText": "815 kcal",
+          "calories": 815,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Dessert"
+          ]
+        },
+        {
+          "name": "Unlimited Ice Cream Factory (Dine-In)",
+          "description": "Self-serve soft-whip vanilla ice cream with unlimited sauces and sweet toppings.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Dine-in"
+          ]
+        },
+        {
+          "name": "Ben & Jerry's Ice Cream (465ml Delivery Tub)",
+          "description": "Sharing tub of Ben & Jerry's Cookie Dough or Chocolate Fudge Brownie.",
+          "priceText": "£6.99–£7.49",
+          "priceMin": 6.99,
+          "priceMax": 7.49,
+          "caloriesText": "1120 kcal",
+          "calories": 1120,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Delivery"
+          ]
+        },
+        {
+          "name": "Bottomless Soft Drink (Pepsi Max / 7UP / Tango — Dine-In)",
+          "description": "Unlimited self-serve refills on Pepsi Max, Diet Pepsi, 7UP Free, and Tango.",
+          "priceText": "£3.99–£4.49",
+          "priceMin": 3.99,
+          "priceMax": 4.49,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Dine-in",
+            "Drink"
+          ]
+        },
+        {
+          "name": "Pepsi Max / 7UP / Tango (1.5L Delivery Bottle)",
+          "description": "Chilled sharing bottle for takeaway and delivery orders.",
+          "priceText": "£3.49–£3.99",
+          "priceMin": 3.49,
+          "priceMax": 3.99,
+          "caloriesText": "5 kcal",
+          "calories": 5,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Delivery",
+            "Drink"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How much is the Pizza Hut Unlimited Buffet in the UK?",
+      "answer": "At participating Pizza Hut Dine-In Restaurants in 2026, the Unlimited Lunch Buffet runs daily until 3:00 PM and starts from £9.99–£11.99 on weekdays (Monday to Friday) and £14.99–£16.99 on weekends, including unlimited pizza, pasta, and the Salad Bar."
+    },
+    {
+      "question": "What is the difference between Pizza Hut Restaurants and Pizza Hut Delivery in the UK?",
+      "answer": "Pizza Hut Restaurants (dine-in) and Pizza Hut Delivery operate separate menus, deals, and nutritional guides in the UK. Dine-in huts feature the Unlimited Buffet, Salad Bar, bottomless drinks, and Ice Cream Factory, while Delivery focuses on takeaway bundles like the Night In and Big Bundle deals."
+    },
+    {
+      "question": "Does Pizza Hut UK offer vegan and gluten-free pizzas?",
+      "answer": "Yes. Every UK Pizza Hut restaurant and delivery store offers vegan pizzas made with Violife cheeze (such as Vegan Margherita and Vegan Veggie Supreme) as well as a dedicated gluten-free pizza menu. Note that the Unlimited Buffet counter itself does not include vegan or gluten-free pizzas."
+    },
+    {
+      "question": "Is Pizza Hut halal in the UK?",
+      "answer": "Most Pizza Hut Restaurants in the UK are not halal-certified, though a select list of Pizza Hut Delivery and dine-in branches in specific UK areas serve halal-certified meat. Always verify halal status with your specific branch before ordering."
+    },
+    {
+      "question": "Does Pizza Hut UK accept student discounts or tastecard?",
+      "answer": "Yes. Pizza Hut Restaurants offer student discounts (typically 20% off dine-in food Sunday to Thursday via UNiDAYS/Student Beans) and accept tastecard for 2-for-1 meals at participating dine-in locations."
+    },
+    {
+      "question": "How big is a Large Pizza Hut pizza in the UK?",
+      "answer": "A Large Pizza Hut UK pizza measures approximately 13.5 to 14 inches across and is cut into 8 or 10 slices, typically serving 2 to 3 people."
+    }
+  ],
+  "locations": {
+    "summary": "Pizza Hut operates approximately 508 UK locations (451 in England, 40 in Scotland, and 16 in Wales), combining over 440 Pizza Hut Delivery outlets with around 64 core Pizza Hut Dine-In Restaurants across major cities and leisure parks. Most restaurants open daily from 11:30 AM to 10:00 PM, while delivery hubs often stay open until midnight or 2:00 AM.",
+    "branches": [
+      "354-358 The Strand, London, WC2R 0HS",
+      "New Street, Birmingham, B2 4DU",
+      "The Gate, Newgate Street, Newcastle upon Tyne, NE1 5TG",
+      "Monks Cross Shopping Park, York, YO32 9GX",
+      "Castle Bridge Road, Nottingham, NG7 1GX"
+    ]
+  },
+  "relatedSlugs": [
+    "dominos-pizza",
+    "pizza-express",
+    "franco-manca",
+    "zizzi"
+  ],
+  "sources": [
+    "https://www.pizzahut.co.uk/restaurants/menu",
+    "https://www.pizzahut.co.uk/restaurants/offers",
+    "https://www.pizzahut.co.uk/restaurants/food/nutritional-information",
+    "https://menuguideuk.co.uk/pizza-hut-menu-prices-uk/"
+  ],
+  "stats": {
+    "totalItems": 45,
+    "totalSections": 7,
+    "minPrice": 3.49,
+    "maxPrice": 58.99,
+    "avgMainPrice": 13.93,
+    "avgCalories": 1215,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 24,
+    "veganCount": 7,
+    "gfCount": 6
+  }
+}

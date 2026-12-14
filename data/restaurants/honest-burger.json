@@ -2,8 +2,8 @@
   "slug": "honest-burger",
   "legacySlug": null,
   "name": "Honest Burgers",
-  "cuisine": "Fast Food",
-  "cuisineSlug": "fast-food",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
   "subCuisines": [
     "Craft Burgers",
     "British"
@@ -1099,5 +1099,8 @@
   ],
   "sources": [
     "https://menufinder.co.uk/restaurants/honest-burger/"
+  ],
+  "aliasSlugs": [
+    "honest-burgers"
   ]
 }

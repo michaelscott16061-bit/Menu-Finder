@@ -1,0 +1,747 @@
+{
+  "slug": "kfc",
+  "legacySlug": null,
+  "name": "KFC",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "Fried Chicken",
+    "Fast Food",
+    "Burgers"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£7–£14",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "KFC Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest KFC UK menu with 46 dishes, verified GBP prices, calorie counts, Box Meals, Sharing Buckets, Halal branches, and vegan options.",
+  "summary": "KFC UK is Britain's largest fried chicken chain, famous for its 11 Herbs & Spices Original Recipe chicken, spicy Zinger burgers, loaded Box Meals, and iconic sharing buckets. Single burgers start around £5.99 to £8.99, Box Meals range from £7.99 to £14.89, and family Sharing Buckets run from £18.99 to £39.99, with around 170 UK branches certified 100% Halal by the Halal Food Authority and instant app deals via the KFC Rewards Arcade.",
+  "sections": [
+    {
+      "id": "burgers-and-twisters",
+      "title": "Burgers & Twister Wraps",
+      "description": "100% chicken breast Fillet and spicy Zinger burgers, toasted Twister Wraps, and value Mini Fillets. Prices reflect typical UK click-and-collect to delivery ranges.",
+      "items": [
+        {
+          "name": "Fillet Burger",
+          "description": "100% chicken breast fillet coated in Original Recipe 11 Herbs & Spices with crisp lettuce and pepper mayo in a sesame bun.",
+          "priceText": "£5.99–£7.79",
+          "priceMin": 5.99,
+          "priceMax": 7.79,
+          "caloriesText": "463 kcal",
+          "calories": 463,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Meal £8.99–£9.89"
+          ]
+        },
+        {
+          "name": "Zinger Burger",
+          "description": "Spicy Hot & Spicy Zinger chicken breast fillet with fresh lettuce and spicy Supercharger or mayo dressing in a sesame bun.",
+          "priceText": "£5.99–£7.79",
+          "priceMin": 5.99,
+          "priceMax": 7.79,
+          "caloriesText": "468 kcal",
+          "calories": 468,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Meal £8.99–£9.89"
+          ]
+        },
+        {
+          "name": "Fillet Tower Burger",
+          "description": "Original Recipe chicken fillet topped with a crispy hash brown, cheddar cheese slice, lettuce, and tangy salsa or ketchup.",
+          "priceText": "£6.79–£8.29",
+          "priceMin": 6.79,
+          "priceMax": 8.29,
+          "caloriesText": "635 kcal",
+          "calories": 635,
+          "dietary": [],
+          "tags": [
+            "Meal £9.99–£10.89"
+          ]
+        },
+        {
+          "name": "Zinger Supercharger Tower Burger",
+          "description": "Fiery Zinger chicken fillet stacked with a crispy hash brown, cheese slice, lettuce, and spicy Supercharger sauce.",
+          "priceText": "£6.79–£8.29",
+          "priceMin": 6.79,
+          "priceMax": 8.29,
+          "caloriesText": "652 kcal",
+          "calories": 652,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "BBQ Fillet Tower Burger",
+          "description": "Original Recipe fillet topped with a crispy hash brown, melted cheese, lettuce, and smoky BBQ sauce.",
+          "priceText": "£6.79–£8.29",
+          "priceMin": 6.79,
+          "priceMax": 8.29,
+          "caloriesText": "640 kcal",
+          "calories": 640,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Zinger Stacker Burger",
+          "description": "Two spicy Zinger fillets stacked with two slices of cheese, lettuce, Supercharger mayo, and sweet chilli sauce.",
+          "priceText": "£7.79–£8.99",
+          "priceMin": 7.79,
+          "priceMax": 8.99,
+          "caloriesText": "813 kcal",
+          "calories": 813,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Double Fillet"
+          ]
+        },
+        {
+          "name": "BBQ Fillet Stacker Burger",
+          "description": "Two Original Recipe fillets layered with two cheese slices, smoky BBQ sauce, and black pepper mayo.",
+          "priceText": "£7.79–£8.99",
+          "priceMin": 7.79,
+          "priceMax": 8.99,
+          "caloriesText": "825 kcal",
+          "calories": 825,
+          "dietary": [],
+          "tags": [
+            "Double Fillet"
+          ]
+        },
+        {
+          "name": "Smokey BBQ / Sweet Chilli / Supercharger Twister Wrap",
+          "description": "Crispy chicken tender wrapped in a toasted tortilla with pickled slaw, crispy lettuce, and your choice of sauce.",
+          "priceText": "£5.49–£6.99",
+          "priceMin": 5.49,
+          "priceMax": 6.99,
+          "caloriesText": "482–548 kcal",
+          "calories": 492,
+          "dietary": [],
+          "tags": [
+            "Meal £8.19–£9.49"
+          ]
+        },
+        {
+          "name": "Mini Fillet Burger",
+          "description": "Crispy Original Recipe chicken tender with iceberg lettuce and pepper mayo in a soft mini bun.",
+          "priceText": "£2.49–£3.29",
+          "priceMin": 2.49,
+          "priceMax": 3.29,
+          "caloriesText": "277 kcal",
+          "calories": 277,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "BBQ Mini Wrap Meal",
+          "description": "Crispy chicken tender with lettuce and smoky BBQ sauce in a mini wrap, served with Regular Signature Fries and a drink.",
+          "priceText": "£4.00–£5.49",
+          "priceMin": 4,
+          "priceMax": 5.49,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [],
+          "tags": [
+            "Value Meal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "box-meals",
+      "title": "Box Meals",
+      "description": "Complete individual feasts combining a burger or chicken main with an extra chicken side (Hot Wings or Original Recipe piece), Regular Signature Fries, regular side, and a drink.",
+      "items": [
+        {
+          "name": "Fillet Box Meal",
+          "description": "Original Recipe Fillet Burger, 1 piece Original Recipe chicken (or 2 Hot Wings), Regular Signature Fries, regular side, and a drink.",
+          "priceText": "£9.99–£12.89",
+          "priceMin": 9.99,
+          "priceMax": 12.89,
+          "caloriesText": "950 kcal",
+          "calories": 950,
+          "dietary": [],
+          "tags": [
+            "Box Meal"
+          ]
+        },
+        {
+          "name": "Zinger Box Meal",
+          "description": "Spicy Zinger Burger, 2 Hot Wings (or 1 piece Original Recipe chicken), Regular Signature Fries, regular side, and a drink.",
+          "priceText": "£9.99–£12.89",
+          "priceMin": 9.99,
+          "priceMax": 12.89,
+          "caloriesText": "965 kcal",
+          "calories": 965,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Box Meal"
+          ]
+        },
+        {
+          "name": "Trilogy Box Meal",
+          "description": "Choice of Fillet or Zinger Burger, 1 crispy Tender, small Popcorn Chicken, Regular Signature Fries, regular side, and a drink.",
+          "priceText": "£10.99–£13.89",
+          "priceMin": 10.99,
+          "priceMax": 13.89,
+          "caloriesText": "1065 kcal",
+          "calories": 1065,
+          "dietary": [],
+          "tags": [
+            "Box Meal"
+          ]
+        },
+        {
+          "name": "Boneless Banquet",
+          "description": "Three crispy chicken Tenders, small Popcorn Chicken, Regular Signature Fries, regular side, dip, and a drink.",
+          "priceText": "£10.49–£13.19",
+          "priceMin": 10.49,
+          "priceMax": 13.19,
+          "caloriesText": "920 kcal",
+          "calories": 920,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Boneless"
+          ]
+        },
+        {
+          "name": "Zinger Stacker Box Meal",
+          "description": "Double-fillet Zinger Stacker Burger with 2 Hot Wings, Regular Signature Fries, regular side, and a drink.",
+          "priceText": "£11.99–£14.89",
+          "priceMin": 11.99,
+          "priceMax": 14.89,
+          "caloriesText": "1245 kcal",
+          "calories": 1245,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Box Meal"
+          ]
+        },
+        {
+          "name": "Popcorn Chicken Box Meal",
+          "description": "Large Popcorn Chicken, 1 crispy Tender, Regular Signature Fries, regular side, dip, and a drink.",
+          "priceText": "£7.99–£10.49",
+          "priceMin": 7.99,
+          "priceMax": 10.49,
+          "caloriesText": "890 kcal",
+          "calories": 890,
+          "dietary": [],
+          "tags": [
+            "Box Meal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buckets-for-one-and-chicken",
+      "title": "Buckets for One & Boneless",
+      "description": "Solo chicken meals featuring Original Recipe bone-in pieces, 100% chicken breast Tenders, Hot Wings, and Popcorn Chicken.",
+      "items": [
+        {
+          "name": "Mighty Bucket for One",
+          "description": "2 pieces Original Recipe chicken, 2 crispy Tenders, 2 Hot Wings, Regular Signature Fries, and a drink.",
+          "priceText": "£10.49–£12.19",
+          "priceMin": 10.49,
+          "priceMax": 12.19,
+          "caloriesText": "1045 kcal",
+          "calories": 1045,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Colonel's Meal (2 / 3 / 4 Pieces)",
+          "description": "Original Recipe chicken on the bone served with Regular Signature Fries, a regular side, and a drink.",
+          "priceText": "£8.49–£10.99",
+          "priceMin": 8.49,
+          "priceMax": 10.99,
+          "caloriesText": "795–1280 kcal",
+          "calories": 1035,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Boneless Tenders Meal (3 / 4 Pieces)",
+          "description": "Three or four 100% chicken breast Tenders served with Regular Signature Fries, a dip, and a drink.",
+          "priceText": "£9.49–£10.99",
+          "priceMin": 9.49,
+          "priceMax": 10.99,
+          "caloriesText": "710–835 kcal",
+          "calories": 770,
+          "dietary": [],
+          "tags": [
+            "Boneless"
+          ]
+        },
+        {
+          "name": "Hot Wings Meal (6 / 10 Pieces)",
+          "description": "Six or ten fiery marinated Hot Wings served with Regular Signature Fries and a drink.",
+          "priceText": "£8.99–£11.99",
+          "priceMin": 8.99,
+          "priceMax": 11.99,
+          "caloriesText": "830–1195 kcal",
+          "calories": 920,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Popcorn Chicken (Small / Regular / Large)",
+          "description": "Bite-sized pieces of 100% chicken breast in a crispy seasoned coating.",
+          "priceText": "£2.49–£5.49",
+          "priceMin": 2.49,
+          "priceMax": 5.49,
+          "caloriesText": "142–478 kcal",
+          "calories": 307,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Original Recipe Chicken (Per Piece)",
+          "description": "Fresh chicken on the bone hand-breaded in-store with the Colonel's 11 Herbs & Spices.",
+          "priceText": "£2.49–£2.99",
+          "priceMin": 2.49,
+          "priceMax": 2.99,
+          "caloriesText": "241 kcal",
+          "calories": 241,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Drip'd Bites (Kansas BBQ or Sweet Chilli)",
+          "description": "Crispy chicken bites drizzled in sticky Kansas BBQ or Sweet Chilli glaze.",
+          "priceText": "£3.49–£4.49",
+          "priceMin": 3.49,
+          "priceMax": 4.49,
+          "caloriesText": "301–348 kcal",
+          "calories": 325,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sharing-buckets",
+      "title": "Sharing Buckets & Feasts",
+      "description": "Classic Bargain Buckets, Family Feasts, and Dipping Boneless Feasts for 2 to 6 people.",
+      "items": [
+        {
+          "name": "6pc Bargain Bucket (Original Recipe or Boneless)",
+          "description": "Six pieces of Original Recipe chicken (or 6 Tenders) with four Regular Signature Fries.",
+          "priceText": "£16.99–£19.49",
+          "priceMin": 16.99,
+          "priceMax": 19.49,
+          "caloriesText": "2610 kcal",
+          "calories": 2610,
+          "dietary": [],
+          "tags": [
+            "Sharer"
+          ]
+        },
+        {
+          "name": "10pc Bargain Bucket (Original Recipe or Boneless)",
+          "description": "Ten pieces of Original Recipe chicken (or 10 Tenders) served with four Regular Signature Fries.",
+          "priceText": "£20.99–£23.49",
+          "priceMin": 20.99,
+          "priceMax": 23.49,
+          "caloriesText": "3570 kcal",
+          "calories": 3570,
+          "dietary": [],
+          "tags": [
+            "Sharer"
+          ]
+        },
+        {
+          "name": "6pc Family Feast (Original Recipe or Boneless)",
+          "description": "Six pieces of Original Recipe chicken (or 6 Tenders), 4 Regular Signature Fries, 2 large sides, and a 1.5L bottle of drink.",
+          "priceText": "£20.99–£22.99",
+          "priceMin": 20.99,
+          "priceMax": 22.99,
+          "caloriesText": "3420 kcal",
+          "calories": 3420,
+          "dietary": [],
+          "tags": [
+            "Family Sharer"
+          ]
+        },
+        {
+          "name": "10pc Family Feast (Original Recipe or Boneless)",
+          "description": "Ten pieces of Original Recipe chicken (or 10 Tenders), 4 Regular Signature Fries, 2 large sides, and a 1.5L bottle of drink.",
+          "priceText": "£24.99–£27.49",
+          "priceMin": 24.99,
+          "priceMax": 27.49,
+          "caloriesText": "4380 kcal",
+          "calories": 4380,
+          "dietary": [],
+          "tags": [
+            "Family Sharer"
+          ]
+        },
+        {
+          "name": "Wicked Variety Bucket (6pc or 10pc)",
+          "description": "Original Recipe chicken pieces paired with crispy Tenders, Hot Wings, Popcorn Chicken, 4 Regular Signature Fries, 2 large sides, and a large bottle of drink.",
+          "priceText": "£23.99–£27.99",
+          "priceMin": 23.99,
+          "priceMax": 27.99,
+          "caloriesText": "4650 kcal",
+          "calories": 4650,
+          "dietary": [],
+          "tags": [
+            "Family Sharer"
+          ]
+        },
+        {
+          "name": "Dipping Boneless Feast (8pc / 10pc / 12pc)",
+          "description": "Crispy chicken Tenders served with 4 Regular Signature Fries, 2 large sides, multiple dipping pots, and a 1.5L drink.",
+          "priceText": "£25.99–£32.49",
+          "priceMin": 25.99,
+          "priceMax": 32.49,
+          "caloriesText": "3680 kcal",
+          "calories": 3680,
+          "dietary": [],
+          "tags": [
+            "Boneless Sharer"
+          ]
+        },
+        {
+          "name": "Party Bucket",
+          "description": "14 pieces Original Recipe chicken, 8 Hot Wings, 8 crispy Tenders, Large Popcorn Chicken, 6 Regular Signature Fries, 2 large sides, and a 1.5L drink.",
+          "priceText": "£39.99–£42.99",
+          "priceMin": 39.99,
+          "priceMax": 42.99,
+          "caloriesText": "7150 kcal",
+          "calories": 7150,
+          "dietary": [],
+          "tags": [
+            "Group Sharer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rice-bowls-and-plant-based",
+      "title": "Rice Bowls & Plant-Based Options",
+      "description": "Lighter Cajun dirty rice bowls under 600 kcal alongside KFC's award-winning Original Recipe Vegan Burger.",
+      "items": [
+        {
+          "name": "Original Recipe Vegan Burger",
+          "description": "Bespoke Quorn plant-based fillet coated in the Colonel's 11 Herbs & Spices with crisp lettuce and vegan mayo in a sesame bun.",
+          "priceText": "£5.99–£7.49",
+          "priceMin": 5.99,
+          "priceMax": 7.49,
+          "caloriesText": "396 kcal",
+          "calories": 396,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Under 500 kcal"
+          ]
+        },
+        {
+          "name": "Original Ranch Rice Bowl",
+          "description": "Cajun dirty rice with roasted sweet potato, pickled slaw, charred corn, mixed leaf salad, Original Recipe fillet, and Original Ranch dressing.",
+          "priceText": "£6.99–£8.49",
+          "priceMin": 6.99,
+          "priceMax": 8.49,
+          "caloriesText": "558 kcal",
+          "calories": 558,
+          "dietary": [],
+          "tags": [
+            "Under 600 kcal"
+          ]
+        },
+        {
+          "name": "Zinger Ranch Rice Bowl",
+          "description": "Cajun dirty rice with roasted sweet potato, pickled slaw, charred corn, salad leaves, spicy Zinger fillet, and Zinger Ranch dressing.",
+          "priceText": "£6.99–£8.49",
+          "priceMin": 6.99,
+          "priceMax": 8.49,
+          "caloriesText": "543 kcal",
+          "calories": 543,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Under 600 kcal"
+          ]
+        },
+        {
+          "name": "Original Ranch Veggie Rice Bowl",
+          "description": "Cajun dirty rice with roasted sweet potato, pickled slaw, charred corn, mixed leaf salad, Original Ranch dressing, and a corn cobette.",
+          "priceText": "£6.49–£8.49",
+          "priceMin": 6.49,
+          "priceMax": 8.49,
+          "caloriesText": "371 kcal",
+          "calories": 371,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Under 500 kcal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-dips",
+      "title": "Sides & Iconic Gravy",
+      "description": "Seasoned Signature Fries, loaded fries, famous KFC Gravy, BBQ Beans, Coleslaw, and Corn Cobettes.",
+      "items": [
+        {
+          "name": "Signature Fries (Regular / Large)",
+          "description": "Skin-on seasoned crispy fries tossed in KFC's signature savoury blend.",
+          "priceText": "£2.49–£4.19",
+          "priceMin": 2.49,
+          "priceMax": 4.19,
+          "caloriesText": "290–410 kcal",
+          "calories": 290,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dirty Loaded Fries",
+          "description": "Signature Fries topped with Popcorn Chicken, Zinger Ranch dressing, Smokey BBQ sauce, and Original Ranch dressing.",
+          "priceText": "£4.49–£4.99",
+          "priceMin": 4.49,
+          "priceMax": 4.99,
+          "caloriesText": "585 kcal",
+          "calories": 585,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "KFC Gravy (Regular / Large)",
+          "description": "Iconic savoury KFC gravy, perfect for dipping fries and chicken.",
+          "priceText": "£2.29–£3.99",
+          "priceMin": 2.29,
+          "priceMax": 3.99,
+          "caloriesText": "70–145 kcal",
+          "calories": 70,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "BBQ Baked Beans (Regular / Large)",
+          "description": "Classic baked beans infused with smoky Kentucky BBQ sauce.",
+          "priceText": "£2.29–£3.99",
+          "priceMin": 2.29,
+          "priceMax": 3.99,
+          "caloriesText": "115–230 kcal",
+          "calories": 115,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coleslaw (Regular / Large)",
+          "description": "Freshly prepared crunchy cabbage and carrot coleslaw in creamy dressing.",
+          "priceText": "£2.29–£3.99",
+          "priceMin": 2.29,
+          "priceMax": 3.99,
+          "caloriesText": "155–310 kcal",
+          "calories": 155,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Corn Cobette",
+          "description": "Sweet golden corn on the cob.",
+          "priceText": "£2.29–£3.99",
+          "priceMin": 2.29,
+          "priceMax": 3.99,
+          "caloriesText": "105 kcal",
+          "calories": 105,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Creamy Mash",
+          "description": "Smooth, buttery mashed potato made with real potato.",
+          "priceText": "£2.29–£3.99",
+          "priceMin": 2.29,
+          "priceMax": 3.99,
+          "caloriesText": "135 kcal",
+          "calories": 135,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mega Mozza Sticks (3pc / 6pc)",
+          "description": "Golden-fried mozzarella cheese sticks coated in lightly spiced herbs.",
+          "priceText": "£4.49–£7.99",
+          "priceMin": 4.49,
+          "priceMax": 7.99,
+          "caloriesText": "320–640 kcal",
+          "calories": 320,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "krushems-and-drinks",
+      "title": "Krushems & Drinks",
+      "description": "Thick blended Krushems milkshakes, sparkling lemonades, and chilled Pepsi Max and soft drinks.",
+      "items": [
+        {
+          "name": "Oreo Krushems Shake",
+          "description": "Thick iced milkshake blended with crushed Oreo cookie pieces.",
+          "priceText": "£3.29–£4.29",
+          "priceMin": 3.29,
+          "priceMax": 4.29,
+          "caloriesText": "272 kcal",
+          "calories": 272,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Milkybar Krushems Shake",
+          "description": "Creamy iced milkshake blended with Milkybar white chocolate pieces.",
+          "priceText": "£3.29–£4.29",
+          "priceMin": 3.29,
+          "priceMax": 4.29,
+          "caloriesText": "315 kcal",
+          "calories": 315,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sparkling Raspberry / Cloudy Lemonade",
+          "description": "Chilled sparkling lemonade refresher.",
+          "priceText": "£2.49–£3.29",
+          "priceMin": 2.49,
+          "priceMax": 3.29,
+          "caloriesText": "24–99 kcal",
+          "calories": 60,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pepsi Max / 7UP Free / Tango Sugar Free (Regular)",
+          "description": "Chilled sugar-free soft drink.",
+          "priceText": "£2.19–£2.89",
+          "priceMin": 2.19,
+          "priceMax": 2.89,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Which KFC branches in the UK are Halal?",
+      "answer": "Around 170 of KFC's 1,000+ UK restaurants are 100% Halal certified by the Halal Food Authority (HFA). Halal KFC branches do not handle any pork products (such as bacon) on-site, and you can filter for Halal sites directly in the KFC UK restaurant locator."
+    },
+    {
+      "question": "How much does a KFC Zinger Box Meal or Sharing Bucket cost?",
+      "answer": "In 2026, a Zinger Box Meal or Fillet Box Meal typically costs £9.99 to £10.49 in-store or click-and-collect (up to £12.89 on delivery apps). Sharing Buckets start around £16.99 for a 6pc Bargain Bucket and £20.99 for a 6pc Family Feast."
+    },
+    {
+      "question": "Does KFC UK have vegan and vegetarian options?",
+      "answer": "Yes. KFC UK serves the award-winning Original Recipe Vegan Burger (a Quorn fillet coated in the 11 Herbs & Spices, 396 kcal), alongside the vegetarian Original Ranch Veggie Rice Bowl (371 kcal), Signature Fries, BBQ Baked Beans, Corn Cobettes, and Coleslaw."
+    },
+    {
+      "question": "How does the KFC Rewards Arcade work?",
+      "answer": "When you scan your KFC UKI app QR code in-restaurant or place a qualifying mobile/click-and-collect order, you unlock a play on the Rewards Arcade for instant free food prizes, plus access to app-exclusive discounts and Tuesday/midweek bucket deals."
+    },
+    {
+      "question": "Is KFC Gravy vegetarian or gluten-free?",
+      "answer": "No. Standard KFC UK Gravy contains meat-derived seasoning and wheat flour, so it is neither vegetarian nor gluten-free. Vegetarian diners can swap their Box Meal side to BBQ Baked Beans, Corn Cobette, Coleslaw, or Creamy Mash."
+    },
+    {
+      "question": "Why are KFC prices higher on Deliveroo, Uber Eats, and Just Eat?",
+      "answer": "Third-party delivery apps typically include a 15% to 25% menu markup compared with in-store and click-and-collect pricing, plus delivery and service fees. Ordering directly via the KFC app for click-and-collect usually gives the lowest price."
+    }
+  ],
+  "locations": {
+    "summary": "KFC operates more than 1,015 restaurants across the UK (over 875 in England alongside sites across Scotland, Wales, and Northern Ireland), including drive-thrus, retail parks, and city-centre branches, with approximately 170 HFA-certified Halal locations. Most branches open from 10:00 AM or 11:00 AM until 10:00 PM or 11:00 PM, with city-centre sites trading until 2:00 AM–4:00 AM on weekends. 81-83 Piccadilly, Manchester, M1 2DA — Central Manchester flagship opposite Piccadilly Gardens. 178 Argyle Street, Glasgow, G2 8BT — High-volume Glasgow city-centre branch open late. Unit 23, Martineau Place, Birmingham, B4 7UU — 100% Halal-certified central Birmingham branch. 1-2 Leicester Square, London, WC2H 7NA — Central London West End location.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "popeyes",
+    "wingstop",
+    "slim-chickens",
+    "mcdonalds"
+  ],
+  "sources": [
+    "https://www.kfc.co.uk/our-menu",
+    "https://www.kfc.co.uk/nutrition-allergens",
+    "https://brand-uk.assets.kfc.co.uk/nutrition-allergens.pdf",
+    "https://www.kfc.co.uk/kfc-deals"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 2.19,
+    "maxPrice": 39.99,
+    "avgMainPrice": 12.29,
+    "avgCalories": 1092,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 6,
+    "gfCount": 6
+  }
+}

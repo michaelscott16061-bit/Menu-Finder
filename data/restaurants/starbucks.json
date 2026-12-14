@@ -1,0 +1,860 @@
+{
+  "slug": "starbucks",
+  "legacySlug": null,
+  "name": "Starbucks",
+  "cuisine": "Coffee Shops & Bakery Cafes",
+  "cuisineSlug": "coffee-shops-and-bakery-cafes",
+  "subCuisines": [
+    "Coffee Shop",
+    "Cafe",
+    "Bakery"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£5–£12",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Starbucks Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Starbucks UK menu with 49 drinks & food items, verified 2026 GBP prices, calorie counts, Starbucks Rewards perks, and plant-based options.",
+  "summary": "Starbucks operates over 1,300 UK coffeehouses known for customisable espresso drinks, Cold Brew, Matcha Lattes, Starbucks Refresha iced beverages, and blended Frappuccinos. Tall and Grande coffees typically cost £3.30–£5.45, Frappuccinos run £5.25–£6.20, and all dairy-alternative milks (oat, soya, almond, coconut) are free in UK stores.",
+  "sections": [
+    {
+      "id": "hot-coffee-and-espresso",
+      "title": "Hot Coffee & Espresso",
+      "description": "Signature Starbucks espresso, brewed filter coffee, hot chocolate, and Teavana tea lattes. Guide prices reflect standard Tall/Grande UK in-store pricing.",
+      "items": [
+        {
+          "name": "Caffè Latte",
+          "description": "Rich, full-bodied espresso balanced with steamed milk and a light layer of foam.",
+          "priceText": "£4.15–£4.50",
+          "priceMin": 4.15,
+          "priceMax": 4.5,
+          "caloriesText": "151 kcal",
+          "calories": 151,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Dark, rich espresso under a smooth, thick layer of steamed milk foam.",
+          "priceText": "£4.15–£4.50",
+          "priceMin": 4.15,
+          "priceMax": 4.5,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Bold ristretto espresso shots topped with velvety steamed whole milk.",
+          "priceText": "£3.30–£4.25",
+          "priceMin": 3.3,
+          "priceMax": 4.25,
+          "caloriesText": "119 kcal",
+          "calories": 119,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Caffè Americano",
+          "description": "Espresso shots topped with hot water to produce a light layer of crema.",
+          "priceText": "£3.65–£3.95",
+          "priceMin": 3.65,
+          "priceMax": 3.95,
+          "caloriesText": "16 kcal",
+          "calories": 16,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Espresso",
+          "description": "Pure single shot of Starbucks Espresso Roast with rich caramelly sweetness.",
+          "priceText": "£1.95–£2.25",
+          "priceMin": 1.95,
+          "priceMax": 2.25,
+          "caloriesText": "5 kcal",
+          "calories": 5,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Caramel Macchiato",
+          "description": "Freshly steamed milk with vanilla-flavoured syrup, marked with espresso and caramel drizzle.",
+          "priceText": "£4.95–£5.30",
+          "priceMin": 4.95,
+          "priceMax": 5.3,
+          "caloriesText": "219 kcal",
+          "calories": 219,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Caffè Mocha",
+          "description": "Espresso combined with bittersweet mocha sauce, steamed milk, and whipped cream.",
+          "priceText": "£4.75–£5.10",
+          "priceMin": 4.75,
+          "priceMax": 5.1,
+          "caloriesText": "286 kcal",
+          "calories": 286,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "White Chocolate Mocha",
+          "description": "Espresso paired with creamy white chocolate sauce, steamed milk, and whipped cream.",
+          "priceText": "£5.25–£5.60",
+          "priceMin": 5.25,
+          "priceMax": 5.6,
+          "caloriesText": "348 kcal",
+          "calories": 348,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Filter Coffee",
+          "description": "Freshly brewed medium-roast Pike Place filter coffee.",
+          "priceText": "£2.55–£2.95",
+          "priceMin": 2.55,
+          "priceMax": 2.95,
+          "caloriesText": "44 kcal",
+          "calories": 44,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Best Value"
+          ]
+        },
+        {
+          "name": "Classic Hot Chocolate",
+          "description": "Steamed milk blended with signature mocha sauce and topped with whipped cream.",
+          "priceText": "£4.40–£4.75",
+          "priceMin": 4.4,
+          "priceMax": 4.75,
+          "caloriesText": "313 kcal",
+          "calories": 313,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Chai Tea Latte",
+          "description": "Black tea infused with cinnamon, clove, and warming spices combined with steamed milk.",
+          "priceText": "£4.95–£5.25",
+          "priceMin": 4.95,
+          "priceMax": 5.25,
+          "caloriesText": "195 kcal",
+          "calories": 195,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Green Tea Latte",
+          "description": "Smooth, earthy green matcha tea whisked with steamed milk.",
+          "priceText": "£4.30–£5.10",
+          "priceMin": 4.3,
+          "priceMax": 5.1,
+          "caloriesText": "166 kcal",
+          "calories": 166,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "English Breakfast Tea",
+          "description": "Full-bodied Teavana blend of Indian Assam, Ceylon, and Kenyan black teas.",
+          "priceText": "£3.20–£3.50",
+          "priceMin": 3.2,
+          "priceMax": 3.5,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Zero Calorie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iced-and-blended-drinks",
+      "title": "Iced & Blended Drinks",
+      "description": "Iced espresso classics, slow-steeped Cold Brew, Shaken Espressos, Frappuccinos, and fruity Starbucks Refresha drinks.",
+      "items": [
+        {
+          "name": "Iced Caffè Latte",
+          "description": "Dark espresso combined with cold milk and served over ice.",
+          "priceText": "£4.20–£4.50",
+          "priceMin": 4.2,
+          "priceMax": 4.5,
+          "caloriesText": "128 kcal",
+          "calories": 128,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Caffè Americano",
+          "description": "Espresso shots topped with cold water and ice.",
+          "priceText": "£3.75–£4.05",
+          "priceMin": 3.75,
+          "priceMax": 4.05,
+          "caloriesText": "16 kcal",
+          "calories": 16,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Cold Brew Coffee",
+          "description": "Custom-blend coffee slow-steeped in cool water for 20 hours for a super-smooth taste.",
+          "priceText": "£4.00–£4.35",
+          "priceMin": 4,
+          "priceMax": 4.35,
+          "caloriesText": "22 kcal",
+          "calories": 22,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Iced Brown Sugar Oat Shaken Espresso",
+          "description": "Blonde espresso shaken with brown sugar syrup and cinnamon, topped with chilled oat drink.",
+          "priceText": "£5.40–£5.75",
+          "priceMin": 5.4,
+          "priceMax": 5.75,
+          "caloriesText": "135 kcal",
+          "calories": 135,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Iced Matcha Green Tea Latte",
+          "description": "Finely ground matcha green tea shaken with cold milk and ice.",
+          "priceText": "£5.00–£5.30",
+          "priceMin": 5,
+          "priceMax": 5.3,
+          "caloriesText": "122 kcal",
+          "calories": 122,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coffee Frappuccino Blended Beverage",
+          "description": "Signature Frappuccino roast coffee blended with milk and ice.",
+          "priceText": "£5.25–£5.65",
+          "priceMin": 5.25,
+          "priceMax": 5.65,
+          "caloriesText": "295 kcal",
+          "calories": 295,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Frappuccino Blended Beverage",
+          "description": "Coffee and caramel syrup blended with milk and ice, finished with whipped cream and caramel drizzle.",
+          "priceText": "£5.75–£6.20",
+          "priceMin": 5.75,
+          "priceMax": 6.2,
+          "caloriesText": "367 kcal",
+          "calories": 367,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Mocha Frappuccino Blended Beverage",
+          "description": "Coffee, mocha sauce, and milk blended with ice and topped with whipped cream.",
+          "priceText": "£5.75–£6.05",
+          "priceMin": 5.75,
+          "priceMax": 6.05,
+          "caloriesText": "329 kcal",
+          "calories": 329,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Java Chip Frappuccino Blended Beverage",
+          "description": "Mocha sauce, Frappuccino chocolate chips, coffee, and milk blended with ice and topped with whipped cream.",
+          "priceText": "£5.75–£6.05",
+          "priceMin": 5.75,
+          "priceMax": 6.05,
+          "caloriesText": "395 kcal",
+          "calories": 395,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberries & Cream Frappuccino",
+          "description": "Coffee-free strawberry sauce and milk blended with ice and topped with whipped cream.",
+          "priceText": "£5.75–£6.20",
+          "priceMin": 5.75,
+          "priceMax": 6.2,
+          "caloriesText": "355 kcal",
+          "calories": 355,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Caffeine-Free"
+          ]
+        },
+        {
+          "name": "Strawberry Açaí Starbucks Refresha",
+          "description": "Sweet strawberry and açaí flavours shaken with ice and freeze-dried strawberry slices.",
+          "priceText": "£5.40–£5.75",
+          "priceMin": 5.4,
+          "priceMax": 5.75,
+          "caloriesText": "86 kcal",
+          "calories": 86,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Very Berry Hibiscus Refresha",
+          "description": "Refreshing berry and hibiscus infusion shaken over ice with real blackberries.",
+          "priceText": "£5.55–£5.90",
+          "priceMin": 5.55,
+          "priceMax": 5.9,
+          "caloriesText": "70 kcal",
+          "calories": 70,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "title": "Breakfast",
+      "description": "Hot breakfast rolls, wraps, sous-vide egg bites, porridge, overnight oats, and flaky morning pastries.",
+      "items": [
+        {
+          "name": "Smoked Bacon Roll",
+          "description": "Oak-smoked British bacon rashers served warm in a soft white breakfast roll.",
+          "priceText": "£5.30–£5.65",
+          "priceMin": 5.3,
+          "priceMax": 5.65,
+          "caloriesText": "337 kcal",
+          "calories": 337,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Traditional Sausage Sandwich",
+          "description": "Seasoned British pork sausage served hot in a soft breakfast roll.",
+          "priceText": "£5.30–£5.65",
+          "priceMin": 5.3,
+          "priceMax": 5.65,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Beyond Meat Breakfast Sandwich",
+          "description": "Plant-based Beyond Meat patty, tofu-based scramble, vegan cheese slice, and tomato relish in a pretzel bun.",
+          "priceText": "£6.50–£7.05",
+          "priceMin": 6.5,
+          "priceMax": 7.05,
+          "caloriesText": "432 kcal",
+          "calories": 432,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "All Day Breakfast Wrap",
+          "description": "Bacon, sausage, scrambled egg, and smoky tomato relish wrapped in a toasted tortilla.",
+          "priceText": "£5.85–£6.25",
+          "priceMin": 5.85,
+          "priceMax": 6.25,
+          "caloriesText": "465 kcal",
+          "calories": 465,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Egg White Bites with Three Cheese & Red Pepper",
+          "description": "Protein-rich sous-vide egg white bites baked with Monterey Jack, Cheddar, feta, and roasted red pepper.",
+          "priceText": "£4.75–£5.05",
+          "priceMin": 4.75,
+          "priceMax": 5.05,
+          "caloriesText": "162 kcal",
+          "calories": 162,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "High Protein",
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Five Grain Porridge",
+          "description": "Warm five-grain oat porridge pot served with optional honey or berry compote.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "223 kcal",
+          "calories": 223,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Butter Croissant",
+          "description": "Crisp, flaky all-butter croissant warmed on request.",
+          "priceText": "£2.95–£3.20",
+          "priceMin": 2.95,
+          "priceMax": 3.2,
+          "caloriesText": "259 kcal",
+          "calories": 259,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Golden puff pastry folded around two bars of dark chocolate.",
+          "priceText": "£3.05–£3.30",
+          "priceMin": 3.05,
+          "priceMax": 3.3,
+          "caloriesText": "314 kcal",
+          "calories": 314,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sandwiches-toasties-and-paninis",
+      "title": "Sandwiches, Toasties & Paninis",
+      "description": "Hot sourdough toasties, grilled focaccias and paninis, and chilled wraps and sandwiches.",
+      "items": [
+        {
+          "name": "Oak Smoked Ham & Cheese Toastie",
+          "description": "Oak-smoked ham, mature Cheddar, and creamy béchamel sauce on toasted sourdough.",
+          "priceText": "£6.50–£6.95",
+          "priceMin": 6.5,
+          "priceMax": 6.95,
+          "caloriesText": "394 kcal",
+          "calories": 394,
+          "dietary": [],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Five Cheese Toastie",
+          "description": "Blend of five melted cheeses and tangy cheese sauce toasted on sourdough bread.",
+          "priceText": "£6.25–£6.65",
+          "priceMin": 6.25,
+          "priceMax": 6.65,
+          "caloriesText": "345 kcal",
+          "calories": 345,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Tomato & Mozzarella Panini",
+          "description": "Sliced mozzarella, slow-roasted tomatoes, and basil pesto in a warm ciabatta panini.",
+          "priceText": "£6.50–£6.95",
+          "priceMin": 6.5,
+          "priceMax": 6.95,
+          "caloriesText": "442 kcal",
+          "calories": 442,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Tuna Melt Panini",
+          "description": "Tuna mayonnaise and melted mature Cheddar grilled in a stone-baked panini.",
+          "priceText": "£6.50–£6.95",
+          "priceMin": 6.5,
+          "priceMax": 6.95,
+          "caloriesText": "443 kcal",
+          "calories": 443,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken, Mozzarella & Pesto Focaccia",
+          "description": "Roast chicken breast, melted mozzarella, and green basil pesto in herb focaccia.",
+          "priceText": "£6.50–£6.95",
+          "priceMin": 6.5,
+          "priceMax": 6.95,
+          "caloriesText": "444 kcal",
+          "calories": 444,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Spinach & Pea Falafel Wrap",
+          "description": "Plant-based spinach and pea falafel with hummus, pickled slaw, and herbs in a soft tortilla.",
+          "priceText": "£5.10–£5.45",
+          "priceMin": 5.1,
+          "priceMax": 5.45,
+          "caloriesText": "375 kcal",
+          "calories": 375,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Free-Range Egg, Cress & Mayo Sandwich",
+          "description": "Free-range egg mayonnaise and fresh cress on soft malted bread.",
+          "priceText": "£4.00–£4.30",
+          "priceMin": 4,
+          "priceMax": 4.3,
+          "caloriesText": "436 kcal",
+          "calories": 436,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-treats-and-pastries",
+      "title": "Sweet Treats & Pastries",
+      "description": "Loaf cakes, muffins, cookies, brownies, and signature Starbucks Cake Pops.",
+      "items": [
+        {
+          "name": "Cinnamon Swirl",
+          "description": "Warm-spiced Danish swirl glazed with sweet vanilla icing.",
+          "priceText": "£3.75–£4.05",
+          "priceMin": 3.75,
+          "priceMax": 4.05,
+          "caloriesText": "387 kcal",
+          "calories": 387,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Blueberry Muffin",
+          "description": "Soft golden muffin packed with sweet blueberries and sugar crumble.",
+          "priceText": "£3.35–£3.65",
+          "priceMin": 3.35,
+          "priceMax": 3.65,
+          "caloriesText": "394 kcal",
+          "calories": 394,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lemon Loaf Cake",
+          "description": "Zesty citrus loaf cake slice topped with tangy lemon icing.",
+          "priceText": "£3.50–£3.80",
+          "priceMin": 3.5,
+          "priceMax": 3.8,
+          "caloriesText": "397 kcal",
+          "calories": 397,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie",
+          "description": "Dense, fudgy dark chocolate brownie square.",
+          "priceText": "£3.20–£3.50",
+          "priceMin": 3.2,
+          "priceMax": 3.5,
+          "caloriesText": "309 kcal",
+          "calories": 309,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Chunk Cookie",
+          "description": "Chewy bakery cookie studded with rich chocolate chunks.",
+          "priceText": "£3.20–£3.50",
+          "priceMin": 3.2,
+          "priceMax": 3.5,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Birthday Cake Pop",
+          "description": "Vanilla sponge mixed with buttercream, dipped in pink chocolaty icing and sprinkles.",
+          "priceText": "£3.05–£3.30",
+          "priceMin": 3.05,
+          "priceMax": 3.3,
+          "caloriesText": "172 kcal",
+          "calories": 172,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks",
+      "title": "Cold Drinks",
+      "description": "Bottled juices, waters, sparkling fruit drinks, and kombucha.",
+      "items": [
+        {
+          "name": "Smooth Orange Juice (250ml)",
+          "description": "Chilled 100% pure smooth orange juice.",
+          "priceText": "£3.00–£3.25",
+          "priceMin": 3,
+          "priceMax": 3.25,
+          "caloriesText": "91 kcal",
+          "calories": 91,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Remedy Mango Passion Kombucha (250ml)",
+          "description": "Sparkling sugar-free live-cultured mango and passion fruit kombucha.",
+          "priceText": "£3.25–£3.50",
+          "priceMin": 3.25,
+          "priceMax": 3.5,
+          "caloriesText": "24 kcal",
+          "calories": 24,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "ONE Still / Sparkling Water (500ml)",
+          "description": "Chilled bottled spring water.",
+          "priceText": "£2.65–£2.90",
+          "priceMin": 2.65,
+          "priceMax": 2.9,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Zero Calorie"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Starbucks Rewards UK & Reusable Cup Discount",
+      "body": "Join Starbucks Rewards via the Starbucks UK app to earn Stars on every pound spent, with free drink redemptions starting from 150 Stars. Reaching Gold Level unlocks free extras — including extra espresso shots, syrups, and whipped cream — plus a free birthday drink. Bringing a clean reusable cup saves 25p on every handcrafted drink, and all UK stores offer free dairy-alternative milks."
+    },
+    {
+      "title": "Plant-Based Milks & Customisation",
+      "body": "Starbucks UK was one of the first major coffee chains to remove surcharges on plant-based milk alternatives: oat, soya, almond, coconut, and Starbucks Original Nut Blend are all included at no extra cost. You can also customise espresso roasts (Signature or Blonde Roast), syrup pumps, and ice levels directly in the Mobile Order & Pay app."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a Starbucks coffee in the UK in 2026?",
+      "answer": "In UK stores, a Filter Coffee starts around £2.55, a Flat White or Americano costs £3.30–£3.95, a Caffè Latte or Cappuccino sits around £4.15–£4.50, and Frappuccinos or Starbucks Refresha drinks cost £5.25–£6.20 depending on size and branch location."
+    },
+    {
+      "question": "Does Starbucks UK charge extra for oat or plant-based milk?",
+      "answer": "No. Starbucks UK offers oat, soya, almond, coconut, and Original Nut Blend milk alternatives at no extra charge across all UK stores."
+    },
+    {
+      "question": "How does Starbucks Rewards work in the UK?",
+      "answer": "Members collect Stars on every purchase scanned through the Starbucks UK app and can redeem free drinks from 150 Stars. Reaching Gold Level unlocks complimentary customisations (extra espresso shots, selected syrups, whipped cream) and a free birthday drink."
+    },
+    {
+      "question": "What vegan food options are on the Starbucks UK menu?",
+      "answer": "Vegan food choices include the Beyond Meat Breakfast Sandwich, Spinach & Pea Falafel Wrap, Fiery No'Chicken Wrap, and selected plant-based bakery items and overnight oats, alongside dairy-free drinks like the Iced Brown Sugar Oat Shaken Espresso and Starbucks Refresha range."
+    },
+    {
+      "question": "Can I get a reusable cup discount at Starbucks UK?",
+      "answer": "Yes. Bringing your own reusable cup saves 25p on every handcrafted drink at participating UK Starbucks stores, and avoids the 5p paper cup charge."
+    },
+    {
+      "question": "Are Starbucks UK prices higher on Deliveroo or Uber Eats?",
+      "answer": "Yes. Menu items ordered via Deliveroo, Uber Eats, or Just Eat are typically 15% to 25% more expensive than in-store or Mobile Order & Pay prices, and do not earn Starbucks Rewards Stars."
+    }
+  ],
+  "locations": {
+    "summary": "Starbucks operates over 1,300 stores across the UK (a mix of company-operated and licensed cafés, drive-thrus, retail parks, and travel hubs in London, Manchester, Birmingham, Edinburgh, Glasgow, and beyond). Standard high-street stores open from 6:30 AM or 7:00 AM until 8:00 PM or 9:00 PM, while drive-thrus and major railway stations offer extended hours.",
+    "branches": [
+      "Covent Garden, 6 Upper St Martin's Lane, London, WC2H 9DL — Central London flagship coffeehouse.",
+      "Oxford Street, 178 Oxford Street, London, W1D 1NU — High-footfall West End store.",
+      "St Ann's Square, Manchester, M2 7EF — City-centre café in central Manchester.",
+      "New Street, Birmingham, B2 4DU — Central shopping and commuter store.",
+      "Princes Street, Edinburgh, EH2 4AD — Central Edinburgh coffeehouse."
+    ]
+  },
+  "relatedSlugs": [
+    "costa-coffee",
+    "caffe-nero",
+    "pret-a-manger",
+    "greggs"
+  ],
+  "sources": [
+    "https://www.starbucks.co.uk/menu",
+    "https://www.starbucks.co.uk/rewards",
+    "https://www.workingfromcoffeeshops.co.uk/blog/starbucks-coffee-prices-uk",
+    "https://allmenu.uk/starbucks-menu/"
+  ],
+  "stats": {
+    "totalItems": 49,
+    "totalSections": 6,
+    "minPrice": 1.95,
+    "maxPrice": 6.5,
+    "avgMainPrice": 6.5,
+    "avgCalories": 255,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 43,
+    "veganCount": 14,
+    "gfCount": 23
+  }
+}

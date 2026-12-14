@@ -1,0 +1,741 @@
+{
+  "slug": "wingstop",
+  "legacySlug": null,
+  "name": "Wingstop",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "Chicken Wings",
+    "Fast Food",
+    "Halal"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£18",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Wingstop Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Wingstop UK menu with 41 dishes, verified GBP prices, calorie counts, 10 wing flavours, 100% Halal chicken, Voodoo Fries & bundles.",
+  "summary": "Wingstop UK is one of Britain's fastest-growing chicken chains with over 100 UK restaurants, serving cooked-to-order 100% HMB-certified Halal bone-in wings, boneless bites, crispy tenders, and Big Flavour Burgers hand-tossed in 10 signature sauces and dry rubs—from Lemon Pepper and Louisiana Rub to Mango Habanero and Atomic. Portions start at £6.25 for 3 Tenders and £9.00 for 8 Wings or Boneless, with weekday Lunch Fix bundles from £9.50 and loaded Voodoo Fries at £5.50.",
+  "sections": [
+    {
+      "id": "classic-wings",
+      "title": "Classic Bone-In Wings",
+      "description": "100% Halal naked-fried bone-in chicken wings cooked to order and hand-tossed in your choice of 10 flavours (Lemon Pepper, Garlic Parmesan, Hickory Smoked BBQ, Hawaiian, Mild, Louisiana Rub, Original Hot, Spicy Korean Q, Mango Habanero, or Atomic). Includes a house dip (Ranch, Blue Cheese, or Honey Mustard).",
+      "items": [
+        {
+          "name": "8 Pieces Classic Wings",
+          "description": "Eight naked-fried classic bone-in wings tossed in up to two signature flavours, served with one house dip.",
+          "priceText": "£8.75–£9.25",
+          "priceMin": 8.75,
+          "priceMax": 9.25,
+          "caloriesText": "623 kcal",
+          "calories": 623,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "10 Flavours"
+          ]
+        },
+        {
+          "name": "10 Pieces Classic Wings",
+          "description": "Ten naked-fried classic bone-in wings tossed in up to two flavours, served with a house dip.",
+          "priceText": "£10.95–£11.25",
+          "priceMin": 10.95,
+          "priceMax": 11.25,
+          "caloriesText": "778 kcal",
+          "calories": 778,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "10 Flavours"
+          ]
+        },
+        {
+          "name": "12 Pieces Classic Wings",
+          "description": "Twelve classic bone-in wings tossed in up to two flavours with a house dip included.",
+          "priceText": "£12.25–£12.50",
+          "priceMin": 12.25,
+          "priceMax": 12.5,
+          "caloriesText": "932 kcal",
+          "calories": 932,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "16 Pieces Classic Wings",
+          "description": "Sixteen classic bone-in wings tossed in up to three flavours, served with two house dips.",
+          "priceText": "£16.50–£17.50",
+          "priceMin": 16.5,
+          "priceMax": 17.5,
+          "caloriesText": "1246 kcal",
+          "calories": 1246,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharer"
+          ]
+        },
+        {
+          "name": "24 Pieces Classic Wings",
+          "description": "Twenty-four classic bone-in wings tossed in up to three flavours, served with three house dips.",
+          "priceText": "£23.95–£24.95",
+          "priceMin": 23.95,
+          "priceMax": 24.95,
+          "caloriesText": "1864 kcal",
+          "calories": 1864,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boneless-and-tenders",
+      "title": "Boneless & Crispy Tenders",
+      "description": "100% Halal all-white chicken breast Boneless pieces and Crispy Tenders, sauced and tossed in any of Wingstop's 10 signature flavours. Includes a house dip.",
+      "items": [
+        {
+          "name": "8 Pieces Boneless",
+          "description": "Eight crispy breaded all-white chicken breast pieces tossed in up to two signature flavours, served with one house dip.",
+          "priceText": "£8.75–£9.25",
+          "priceMin": 8.75,
+          "priceMax": 9.25,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Boneless"
+          ]
+        },
+        {
+          "name": "10 Pieces Boneless",
+          "description": "Ten crispy boneless chicken breast pieces tossed in up to two flavours with a house dip.",
+          "priceText": "£10.95–£11.25",
+          "priceMin": 10.95,
+          "priceMax": 11.25,
+          "caloriesText": "526 kcal",
+          "calories": 526,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Boneless"
+          ]
+        },
+        {
+          "name": "12 Pieces Boneless",
+          "description": "Twelve crispy boneless chicken breast pieces tossed in up to two flavours with a house dip.",
+          "priceText": "£12.25–£12.50",
+          "priceMin": 12.25,
+          "priceMax": 12.5,
+          "caloriesText": "630 kcal",
+          "calories": 630,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Boneless"
+          ]
+        },
+        {
+          "name": "3 Pieces Crispy Tenders",
+          "description": "Three crispy 100% chicken breast tenders hand-tossed in your choice of flavour, served with a house dip.",
+          "priceText": "£5.95–£6.25",
+          "priceMin": 5.95,
+          "priceMax": 6.25,
+          "caloriesText": "337 kcal",
+          "calories": 337,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5 Pieces Crispy Tenders",
+          "description": "Five crispy chicken breast tenders tossed in up to two flavours, served with a house dip.",
+          "priceText": "£8.50–£8.95",
+          "priceMin": 8.5,
+          "priceMax": 8.95,
+          "caloriesText": "562 kcal",
+          "calories": 562,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "8 Pieces Crispy Tenders",
+          "description": "Eight crispy chicken breast tenders tossed in up to two flavours, served with two house dips.",
+          "priceText": "£12.95–£13.50",
+          "priceMin": 12.95,
+          "priceMax": 13.5,
+          "caloriesText": "899 kcal",
+          "calories": 899,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Big Flavour Burgers",
+      "description": "Crispy 100% Halal chicken breast burgers coated in your choice of any Wingstop flavour.",
+      "items": [
+        {
+          "name": "Big Flavour Burger",
+          "description": "Crispy fried chicken breast fillet tossed in your choice of 10 Wingstop flavours, topped with crunchy slaw, pickles, and ranch dressing in a toasted brioche bun.",
+          "priceText": "£6.95–£7.95",
+          "priceMin": 6.95,
+          "priceMax": 7.95,
+          "caloriesText": "629 kcal",
+          "calories": 629,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "10 Flavours"
+          ]
+        },
+        {
+          "name": "Big Flavour Burger Meal",
+          "description": "Big Flavour Burger in your chosen flavour served with Regular Seasoned Fries, a house dip, and a soft drink.",
+          "priceText": "£10.95–£12.50",
+          "priceMin": 10.95,
+          "priceMax": 12.5,
+          "caloriesText": "1127 kcal",
+          "calories": 1127,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Meal Deal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meal-deals-and-bundles",
+      "title": "Real Deals & Sharing Bundles",
+      "description": "Value solo combos, weekday Lunch Fix deals, and group sharing feasts for 2 to 10 people.",
+      "items": [
+        {
+          "name": "Lunch Fix Bundle for 1 (Mon–Fri 11am–3pm)",
+          "description": "Three crispy Tenders in your choice of flavour, Regular Seasoned Fries, and a house dip.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "950 kcal",
+          "calories": 950,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Weekday Lunch"
+          ]
+        },
+        {
+          "name": "Hot Honey Bundle for 1",
+          "description": "Five crispy Tenders glazed in Hot Honey or Hot Honey Sriracha with Regular Seasoned Fries and a house dip.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "1180 kcal",
+          "calories": 1180,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Bundle"
+          ]
+        },
+        {
+          "name": "Gamer Bundle for 1",
+          "description": "Five crispy Tenders, Regular Seasoned Fries, a house dip, and a can of Red Bull.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "1210 kcal",
+          "calories": 1210,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Bundle"
+          ]
+        },
+        {
+          "name": "The Flavour Fix — Wings (For 1)",
+          "description": "Eight Classic Wings, three Crispy Tenders, Regular Seasoned Fries, and a house dip.",
+          "priceText": "£16.95–£17.50",
+          "priceMin": 16.95,
+          "priceMax": 17.5,
+          "caloriesText": "1467 kcal",
+          "calories": 1467,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Flavour Fix — Boneless (For 1)",
+          "description": "Eight Boneless pieces, three Crispy Tenders, Regular Seasoned Fries, and a house dip.",
+          "priceText": "£16.95–£17.50",
+          "priceMin": 16.95,
+          "priceMax": 17.5,
+          "caloriesText": "1264 kcal",
+          "calories": 1264,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Flavour Craver (For 2)",
+          "description": "Twelve Classic Wings, twelve Boneless pieces, three Tenders, Large Seasoned Fries, and two house dips.",
+          "priceText": "£29.50",
+          "priceMin": 29.5,
+          "priceMax": 29.5,
+          "caloriesText": "2680 kcal",
+          "calories": 2680,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharer for 2"
+          ]
+        },
+        {
+          "name": "Flatsharer Bundle (For 3)",
+          "description": "Twenty Wings or Boneless, three Tenders, eight pieces Seasoned Corn, two Regular Fries, and three dips.",
+          "priceText": "£36.95",
+          "priceMin": 36.95,
+          "priceMax": 36.95,
+          "caloriesText": "3450 kcal",
+          "calories": 3450,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharer for 3"
+          ]
+        },
+        {
+          "name": "Fullhouse Bundle (For 4)",
+          "description": "Twenty-four Wings or Boneless, five Tenders, four Regular Seasoned Fries, and four house dips.",
+          "priceText": "£39.95",
+          "priceMin": 39.95,
+          "priceMax": 39.95,
+          "caloriesText": "4420 kcal",
+          "calories": 4420,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharer for 4"
+          ]
+        },
+        {
+          "name": "Gameday Bundle (For 6)",
+          "description": "Forty Wings or Boneless, ten Tenders, five Regular Fries, five house dips, and two large bottles of soft drink.",
+          "priceText": "£69.95",
+          "priceMin": 69.95,
+          "priceMax": 69.95,
+          "caloriesText": "6850 kcal",
+          "calories": 6850,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Group Sharer"
+          ]
+        },
+        {
+          "name": "The Crowd Pleaser (For 10)",
+          "description": "Fifty Classic Wings, fifty Boneless pieces, three Large Seasoned Fries, and six house dips.",
+          "priceText": "£100.00",
+          "priceMin": 100,
+          "priceMax": 100,
+          "caloriesText": "910 kcal / person (serves 10)",
+          "calories": 910,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Party Sharer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seasoned-sides-and-loaded-fries",
+      "title": "Seasoned Sides, Loaded Fries & Dips",
+      "description": "Signature sweet-and-savoury Wingstop Style, Lemon Pepper, or Cajun seasoned fries, famous loaded Voodoo Fries, seasoned corn, and freshly made house dips.",
+      "items": [
+        {
+          "name": "Seasoned Fries (Regular)",
+          "description": "Freshly cooked fries tossed in Wingstop Style, Lemon Pepper, or Cajun seasoning.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "498 kcal",
+          "calories": 498,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Seasoned Fries (Large)",
+          "description": "Large sharing portion of seasoned house fries.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "697 kcal",
+          "calories": 697,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Voodoo Fries (Large)",
+          "description": "Large Cajun seasoned fries smothered in warm cheese sauce and signature house ranch dressing.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "847 kcal",
+          "calories": 847,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese Fries (Large)",
+          "description": "Large seasoned house fries topped with rich aged cheddar cheese sauce.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "847 kcal",
+          "calories": 847,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Buffalo Ranch Fries (Large)",
+          "description": "Large seasoned fries drenched in fiery Original Hot buffalo sauce and creamy house ranch.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "1012 kcal",
+          "calories": 1012,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "4 Pieces Seasoned Corn",
+          "description": "Four sweetcorn ribs tossed and shaken in Cajun, Lemon Pepper, or Wingstop Style seasoning.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "260 kcal",
+          "calories": 260,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "8 Pieces Seasoned Corn",
+          "description": "Eight sharing sweetcorn ribs tossed in Cajun, Lemon Pepper, or Wingstop Style seasoning.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Sharer"
+          ]
+        },
+        {
+          "name": "House Ranch / Blue Cheese / Honey Mustard Dip",
+          "description": "Freshly made signature Wingstop dipping pot (regular or Big Dip).",
+          "priceText": "£1.50–£3.95",
+          "priceMin": 1.5,
+          "priceMax": 3.95,
+          "caloriesText": "185 kcal",
+          "calories": 185,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "churros-and-milkshakes",
+      "title": "Churros & Thick Milkshakes",
+      "description": "Warm cinnamon-sugar churros with chocolate or caramel dip, plus hand-spun thick milkshakes.",
+      "items": [
+        {
+          "name": "6 Cinnamon-Sugar Churros",
+          "description": "Six crispy warm churros dusted in cinnamon sugar, served with a choice of chocolate or caramel dipping sauce.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "295 kcal",
+          "calories": 295,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "10 Cinnamon-Sugar Churros",
+          "description": "Ten sharing churros dusted in cinnamon sugar with dipping sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "492 kcal",
+          "calories": 492,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharer"
+          ]
+        },
+        {
+          "name": "Biscoff & Salted Caramel Milkshake",
+          "description": "Thick hand-spun dairy milkshake blended with Lotus Biscoff crumb and salted caramel.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "716 kcal",
+          "calories": 716,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Oreo & Chocolate Milkshake",
+          "description": "Thick ice-cold milkshake blended with crushed Oreo cookies and rich chocolate.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "731 kcal",
+          "calories": 731,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla / Chocolate / Strawberry / Mango Milkshake",
+          "description": "Freshly prepared thick dairy milkshake in classic flavours.",
+          "priceText": "£5.85",
+          "priceMin": 5.85,
+          "priceMax": 5.85,
+          "caloriesText": "571–635 kcal",
+          "calories": 610,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweet Fix for 2",
+          "description": "Two thick milkshakes and six cinnamon-sugar churros with your choice of topping and sauce.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "1520 kcal",
+          "calories": 1520,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Soft Drinks & Beers",
+      "description": "Bottomless Freestyle soft drinks in-store, canned drinks for delivery, Red Bull, and Camden Town craft beer.",
+      "items": [
+        {
+          "name": "Coca-Cola Zero Sugar / Diet Coke / Fanta / Sprite",
+          "description": "Refillable Coca-Cola Freestyle soft drink in-restaurant or chilled 330ml can on delivery.",
+          "priceText": "£2.25–£3.95",
+          "priceMin": 2.25,
+          "priceMax": 3.95,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Refillable in-store"
+          ]
+        },
+        {
+          "name": "Red Bull (Original or Sugar Free)",
+          "description": "Chilled 250ml energy drink.",
+          "priceText": "£2.95–£3.50",
+          "priceMin": 2.95,
+          "priceMax": 3.5,
+          "caloriesText": "8–115 kcal",
+          "calories": 115,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still / Sparkling Bottled Water",
+          "description": "Chilled bottled spring water.",
+          "priceText": "£1.95–£2.25",
+          "priceMin": 1.95,
+          "priceMax": 2.25,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Camden Hells Lager / Pale Ale (330ml Can)",
+          "description": "Crisp London-brewed craft lager or pale ale (available at licensed dine-in branches).",
+          "priceText": "£4.50–£5.25",
+          "priceMin": 4.5,
+          "priceMax": 5.25,
+          "caloriesText": "140 kcal",
+          "calories": 140,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Is Wingstop UK Halal?",
+      "answer": "Yes. Wingstop UK states that all chicken served across its UK restaurants is 100% HMB-certified Halal, sourced through a single UK poultry supplier for consistent certification nationwide."
+    },
+    {
+      "question": "What are the 10 Wingstop UK flavours?",
+      "answer": "Wingstop UK's 10 core flavours—ordered from mildest to hottest—are Hawaiian, Garlic Parmesan, Lemon Pepper, Hickory Smoked BBQ, Mild, Louisiana Rub, Spicy Korean Q, Original Hot, Mango Habanero, and Atomic, plus rotating limited-edition flavours such as Hot Honey."
+    },
+    {
+      "question": "How much does Wingstop UK cost?",
+      "answer": "In 2026, 8 Classic Wings or Boneless cost £8.75 to £9.25 (including a house dip), 3 Crispy Tenders are £5.95 to £6.25, the Big Flavour Burger is £6.95 to £7.95, and Loaded Voodoo Fries are £5.50. The weekday Lunch Fix Bundle (Mon–Fri, 11am–3pm) is £9.50."
+    },
+    {
+      "question": "Does Wingstop UK have vegetarian or vegan options?",
+      "answer": "Wingstop UK is heavily chicken-focused and does not currently offer a dedicated vegetarian or vegan main. Plant-based sides include Seasoned Fries (cooked in shared fryers, so strict vegans should check with staff), while vegetarians can also enjoy Voodoo Fries, Cheese Fries, Seasoned Corn, Churros, and Milkshakes."
+    },
+    {
+      "question": "Are Wingstop UK Classic Wings gluten-free?",
+      "answer": "Classic bone-in wings are naked-fried without breading, and several rubs (such as Lemon Pepper and Cajun) do not contain gluten ingredients. However, because Wingstop UK operates shared fryers with breaded Boneless wings and Tenders, cross-contamination is possible and dishes are not certified gluten-free for coeliacs."
+    },
+    {
+      "question": "Does Wingstop UK offer student discounts or lunch deals?",
+      "answer": "Yes. Wingstop UK runs the weekday Lunch Fix Bundle (3 tenders, regular seasoned fries, and a dip for £9.50, Monday to Friday 11:00 AM–3:00 PM) and periodically offers student deals and bundle drops through its app and Deliveroo."
+    }
+  ],
+  "locations": {
+    "summary": "Wingstop UK (operated by Lemon Pepper Holdings) surpassed 100 UK restaurants in 2026 (approximately 105 sites across England, Scotland, Wales, and Northern Ireland), spanning high streets, shopping centres, retail parks, and delivery kitchens. Most dine-in branches open from 11:00 AM until 11:00 PM or midnight, extending to 1:00 AM–2:00 AM on Fridays and Saturdays. 138 Shaftesbury Avenue, London, WC2H 8HB — Flagship Central London Soho/Leicester Square restaurant. 11-13 Piccadilly, Manchester, M1 1LY — High-volume Manchester city-centre restaurant. Unit 39B, Cabot Circus, Bristol, BS1 3BX — Popular South West shopping-centre restaurant. Bullring & Grand Central, Birmingham, B5 4BU — Major Midlands city-centre location.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "popeyes",
+    "kfc",
+    "slim-chickens",
+    "five-guys"
+  ],
+  "sources": [
+    "https://www.wingstop.co.uk/menu",
+    "https://www.wingstop.co.uk/flavours"
+  ],
+  "stats": {
+    "totalItems": 41,
+    "totalSections": 7,
+    "minPrice": 1.5,
+    "maxPrice": 100,
+    "avgMainPrice": 13.27,
+    "avgCalories": 1111,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 18,
+    "veganCount": 6,
+    "gfCount": 7
+  }
+}

@@ -1,0 +1,823 @@
+{
+  "slug": "caffe-nero",
+  "legacySlug": null,
+  "name": "Caffè Nero",
+  "cuisine": "Coffee Shops & Bakery Cafes",
+  "cuisineSlug": "coffee-shops-and-bakery-cafes",
+  "subCuisines": [
+    "Italian Coffee House",
+    "Coffee Shop",
+    "Cafe"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£4–£11",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "Caffè Nero Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Caffè Nero UK menu with 48 drinks & Italian deli items, verified 2026 GBP prices, calorie counts, loyalty stamps, and vegan/GF options.",
+  "summary": "Caffè Nero is an Italian-inspired European coffee house chain founded in London in 1997, renowned for its award-winning dark-roast Classico espresso blend, toasted paninis, focaccias, and artisan pastries. Regular barista coffees sit around £3.60–£4.65, iced Frappes run £4.99–£5.40, and paninis and tostati melts cost £5.40–£6.70.",
+  "sections": [
+    {
+      "id": "hot-coffee-and-espresso",
+      "title": "Hot Coffee & Espresso",
+      "description": "Handcrafted Italian espresso drinks made with Caffè Nero's Classico dark-roast blend, plus luxury hot chocolates, chai latte, and teas.",
+      "items": [
+        {
+          "name": "Flat White",
+          "description": "Double ristretto shot of Classico espresso topped with silky steamed micro-foam.",
+          "priceText": "£4.10–£4.35",
+          "priceMin": 4.1,
+          "priceMax": 4.35,
+          "caloriesText": "106 kcal",
+          "calories": 106,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Caffè Latte",
+          "description": "Smooth double espresso topped with velvety steamed milk.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "123 kcal",
+          "calories": 123,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Rich espresso layered with steamed milk, thick foam, and a dusting of chocolate powder.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "90 kcal",
+          "calories": 90,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Freshly extracted Italian espresso lengthened with hot water.",
+          "priceText": "£3.50–£3.75",
+          "priceMin": 3.5,
+          "priceMax": 3.75,
+          "caloriesText": "16 kcal",
+          "calories": 16,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "Classico espresso combined with rich hot chocolate and steamed milk.",
+          "priceText": "£4.20–£4.45",
+          "priceMin": 4.2,
+          "priceMax": 4.45,
+          "caloriesText": "167 kcal",
+          "calories": 167,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Luxury Caramelatte",
+          "description": "Espresso and steamed milk layered with caramel syrup, whipped cream, and caramel drizzle.",
+          "priceText": "£5.15–£5.45",
+          "priceMin": 5.15,
+          "priceMax": 5.45,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "White Chocolate Mocha",
+          "description": "Rich espresso blended with white chocolate sauce and steamed milk.",
+          "priceText": "£5.15–£5.45",
+          "priceMin": 5.15,
+          "priceMax": 5.45,
+          "caloriesText": "273 kcal",
+          "calories": 273,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chai Latte",
+          "description": "Sweet spiced chai infusion topped with frothy steamed milk and cinnamon.",
+          "priceText": "£4.50–£4.80",
+          "priceMin": 4.5,
+          "priceMax": 4.8,
+          "caloriesText": "258 kcal",
+          "calories": 258,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Velvety Italian-style hot chocolate made with steamed milk.",
+          "priceText": "£4.15–£4.40",
+          "priceMin": 4.15,
+          "priceMax": 4.4,
+          "caloriesText": "224 kcal",
+          "calories": 224,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Luxury Hot Chocolate",
+          "description": "Rich hot chocolate topped with whipped cream and chocolate powder.",
+          "priceText": "£4.95–£5.25",
+          "priceMin": 4.95,
+          "priceMax": 5.25,
+          "caloriesText": "234 kcal",
+          "calories": 234,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "English Breakfast Tea",
+          "description": "Classic whole-leaf black tea brewed to order.",
+          "priceText": "£3.05–£3.30",
+          "priceMin": 3.05,
+          "priceMax": 3.3,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iced-and-blended-drinks",
+      "title": "Iced & Blended Drinks",
+      "description": "Chilled Italian iced coffees, ice-blended Frappe Lattes and Frappe Crèmes, and fruit Boosters.",
+      "items": [
+        {
+          "name": "Iced Latte",
+          "description": "Double shot of Classico espresso poured over chilled milk and ice.",
+          "priceText": "£4.30–£4.60",
+          "priceMin": 4.3,
+          "priceMax": 4.6,
+          "caloriesText": "91 kcal",
+          "calories": 91,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Flat White",
+          "description": "Intense ristretto espresso poured over cold milk and ice.",
+          "priceText": "£4.15–£4.40",
+          "priceMin": 4.15,
+          "priceMax": 4.4,
+          "caloriesText": "117 kcal",
+          "calories": 117,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Americano",
+          "description": "Double espresso lengthened with cold water and poured over ice.",
+          "priceText": "£3.50–£3.75",
+          "priceMin": 3.5,
+          "priceMax": 3.75,
+          "caloriesText": "16 kcal",
+          "calories": 16,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low Calorie"
+          ]
+        },
+        {
+          "name": "Pistachio Iced Latte",
+          "description": "Chilled espresso and milk swirled with sweet roasted pistachio syrup over ice.",
+          "priceText": "£4.95–£5.25",
+          "priceMin": 4.95,
+          "priceMax": 5.25,
+          "caloriesText": "146 kcal",
+          "calories": 146,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Frappe Latte",
+          "description": "Signature espresso blended with cold milk and ice for a smooth coffee slush.",
+          "priceText": "£4.85–£5.15",
+          "priceMin": 4.85,
+          "priceMax": 5.15,
+          "caloriesText": "227 kcal",
+          "calories": 227,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha Frappe Latte",
+          "description": "Blended iced espresso and Belgian chocolate drink.",
+          "priceText": "£4.95–£5.25",
+          "priceMin": 4.95,
+          "priceMax": 5.25,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salted Caramel & Pistachio Frappe Crème",
+          "description": "Indulgent ice-blended salted caramel and pistachio cream frappe topped with whipped cream.",
+          "priceText": "£5.25–£5.55",
+          "priceMin": 5.25,
+          "priceMax": 5.55,
+          "caloriesText": "375 kcal",
+          "calories": 375,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango & Passionfruit Booster",
+          "description": "Refreshing crushed-ice tropical fruit cooler made with mango and passionfruit.",
+          "priceText": "£4.90–£5.20",
+          "priceMin": 4.9,
+          "priceMax": 5.2,
+          "caloriesText": "162 kcal",
+          "calories": 162,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "title": "Breakfast",
+      "description": "Warm Italian-style breakfast ciabattas, brioches, creamy porridge, yoghurt pots, and freshly baked pastries.",
+      "items": [
+        {
+          "name": "Butcher's Sausage Ciabatta",
+          "description": "Seasoned British pork sausages served hot in a stone-baked Italian ciabatta.",
+          "priceText": "£4.60–£4.90",
+          "priceMin": 4.6,
+          "priceMax": 4.9,
+          "caloriesText": "413 kcal",
+          "calories": 413,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bacon Ciabatta",
+          "description": "Smoked back bacon served warm in a crisp Italian ciabatta roll.",
+          "priceText": "£4.60–£4.90",
+          "priceMin": 4.6,
+          "priceMax": 4.9,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Scrambled Egg & Bacon Brioche",
+          "description": "Fluffy free-range scrambled egg and smoky bacon in a toasted brioche bun.",
+          "priceText": "£5.15–£5.45",
+          "priceMin": 5.15,
+          "priceMax": 5.45,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Porridge",
+          "description": "Creamy Scottish oat porridge served hot with optional honey or jam.",
+          "priceText": "£2.85–£3.15",
+          "priceMin": 2.85,
+          "priceMax": 3.15,
+          "caloriesText": "244 kcal",
+          "calories": 244,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Berry Granola Pot",
+          "description": "Thick Greek-style yoghurt layered with berry compote and crunchy toasted oat granola.",
+          "priceText": "£3.10–£3.35",
+          "priceMin": 3.1,
+          "priceMax": 3.35,
+          "caloriesText": "286 kcal",
+          "calories": 286,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ham & Cheese Croissant",
+          "description": "Warm all-butter croissant filled with cured ham and melted Emmental cheese.",
+          "priceText": "£4.55–£4.85",
+          "priceMin": 4.55,
+          "priceMax": 4.85,
+          "caloriesText": "394 kcal",
+          "calories": 394,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "Flaky croissant filled with sweet almond frangipane and topped with toasted flaked almonds.",
+          "priceText": "£3.10–£3.35",
+          "priceMin": 3.1,
+          "priceMax": 3.35,
+          "caloriesText": "343 kcal",
+          "calories": 343,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Pain aux Raisins",
+          "description": "Crisp swirled butter pastry layered with vanilla custard and sweet raisins.",
+          "priceText": "£2.95–£3.20",
+          "priceMin": 2.95,
+          "priceMax": 3.2,
+          "caloriesText": "296 kcal",
+          "calories": 296,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "paninis-tostatis-and-focaccias",
+      "title": "Paninis, Tostatis & Focaccias",
+      "description": "Italian deli-inspired grilled paninis, toasted sourdough melts, focaccias, and hot soups.",
+      "items": [
+        {
+          "name": "Mozzarella & Tomato Panini",
+          "description": "Creamy Italian mozzarella, vine-ripened tomatoes, and basil pesto grilled in a warm panini.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Pole & Line Tuna Melt Panini",
+          "description": "Sustainably caught tuna mayonnaise with melted mature Cheddar in a toasted panini.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "513 kcal",
+          "calories": 513,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Ham & Mozzarella Panini",
+          "description": "Italian-style cured ham and melted mozzarella toasted in a crisp panini.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "404 kcal",
+          "calories": 404,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Brie & Bacon Panini",
+          "description": "Rich French Brie, smoked bacon, and sweet onion chutney in a grilled panini.",
+          "priceText": "£5.60–£5.90",
+          "priceMin": 5.6,
+          "priceMax": 5.9,
+          "caloriesText": "530 kcal",
+          "calories": 530,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Chicken & Arrabbiata Panini",
+          "description": "Plant-based chicken pieces in a spicy tomato arrabbiata sauce with vegan cheese.",
+          "priceText": "£5.55–£5.85",
+          "priceMin": 5.55,
+          "priceMax": 5.85,
+          "caloriesText": "353 kcal",
+          "calories": 353,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Roasted Mushroom & Mascarpone Tostati Melt",
+          "description": "Garlic-roasted mushrooms, creamy mascarpone, and melted cheese on toasted sourdough.",
+          "priceText": "£5.25–£5.55",
+          "priceMin": 5.25,
+          "priceMax": 5.55,
+          "caloriesText": "388 kcal",
+          "calories": 388,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Chicken & Bacon Tostati Melt",
+          "description": "Roast chicken, smoky bacon, and melted cheese pressed in golden sourdough.",
+          "priceText": "£5.40–£5.70",
+          "priceMin": 5.4,
+          "priceMax": 5.7,
+          "caloriesText": "406 kcal",
+          "calories": 406,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Italian Salami Sourdough Toastie",
+          "description": "Milano salami, melted provolone, and tangy tomato relish toasted on artisan sourdough.",
+          "priceText": "£6.50–£6.85",
+          "priceMin": 6.5,
+          "priceMax": 6.85,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Gluten-Free Cheddar Ploughman's Sandwich",
+          "description": "Mature Cheddar, crisp salad, and tangy pickle on sealed gluten-free seeded bread.",
+          "priceText": "£5.20–£5.50",
+          "priceMin": 5.2,
+          "priceMax": 5.5,
+          "caloriesText": "399 kcal",
+          "calories": 399,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free",
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Tomato & Basil Soup",
+          "description": "Classic Italian-style vine-ripened tomato and fragrant basil soup served hot.",
+          "priceText": "£4.35–£4.65",
+          "priceMin": 4.35,
+          "priceMax": 4.65,
+          "caloriesText": "133 kcal",
+          "calories": 133,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Low Calorie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-treats-and-cakes",
+      "title": "Sweet Treats & Cakes",
+      "description": "Italian desserts, layered café cakes, muffins, cookies, and gluten-free or plant-based traybakes.",
+      "items": [
+        {
+          "name": "Italian Tiramisu",
+          "description": "Classic coffee-soaked sponge layered with rich mascarpone cream and cocoa dusting.",
+          "priceText": "£4.00–£4.30",
+          "priceMin": 4,
+          "priceMax": 4.3,
+          "caloriesText": "294 kcal",
+          "calories": 294,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Carrot Cake",
+          "description": "Moist spiced carrot and walnut sponge layered with tangy cream cheese frosting.",
+          "priceText": "£4.05–£4.35",
+          "priceMin": 4.05,
+          "priceMax": 4.35,
+          "caloriesText": "541 kcal",
+          "calories": 541,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Fudge Cake",
+          "description": "Double-layered dark chocolate sponge coated in rich chocolate fudge icing.",
+          "priceText": "£4.05–£4.35",
+          "priceMin": 4.05,
+          "priceMax": 4.35,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sicilian Lemon Meringue Cheesecake",
+          "description": "Baked cheesecake topped with zesty Sicilian lemon curd and toasted meringue.",
+          "priceText": "£3.95–£4.20",
+          "priceMin": 3.95,
+          "priceMax": 4.2,
+          "caloriesText": "333 kcal",
+          "calories": 333,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Chocolate & Caramelised Biscuit Cheesecake",
+          "description": "Creamy dairy-free chocolate cheesecake set on a spiced caramelised biscuit base.",
+          "priceText": "£3.85–£4.10",
+          "priceMin": 3.85,
+          "priceMax": 4.1,
+          "caloriesText": "397 kcal",
+          "calories": 397,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Belgian Chocolate Brownie",
+          "description": "Rich, gooey dark Belgian chocolate brownie square.",
+          "priceText": "£3.05–£3.30",
+          "priceMin": 3.05,
+          "priceMax": 3.3,
+          "caloriesText": "314 kcal",
+          "calories": 314,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blueberry Muffin",
+          "description": "Golden bakery muffin bursting with blueberries.",
+          "priceText": "£3.20–£3.45",
+          "priceMin": 3.2,
+          "priceMax": 3.45,
+          "caloriesText": "376 kcal",
+          "calories": 376,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wrapped Gluten-Free & Vegan Chocolate Flapjack",
+          "description": "Sealed oaty chocolate-drizzled flapjack suitable for vegan and coeliac diners.",
+          "priceText": "£2.35–£2.60",
+          "priceMin": 2.35,
+          "priceMax": 2.6,
+          "caloriesText": "227 kcal",
+          "calories": 227,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Gluten-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks",
+      "title": "Cold Drinks",
+      "description": "Chilled Italian sodas, juices, bottled spring water, and wellness shots.",
+      "items": [
+        {
+          "name": "San Pellegrino Aranciata Rossa (330ml)",
+          "description": "Sparkling Italian blood orange soft drink.",
+          "priceText": "£2.30–£2.55",
+          "priceMin": 2.3,
+          "priceMax": 2.55,
+          "caloriesText": "67 kcal",
+          "calories": 67,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Orange Juice",
+          "description": "Chilled 100% pure orange juice.",
+          "priceText": "£2.75–£3.00",
+          "priceMin": 2.75,
+          "priceMax": 3,
+          "caloriesText": "105 kcal",
+          "calories": 105,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sparkling Water (500ml)",
+          "description": "Chilled sparkling mineral water.",
+          "priceText": "£2.25–£2.50",
+          "priceMin": 2.25,
+          "priceMax": 2.5,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Zero Calorie"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Caffè Nero App, Loyalty Stamps & Student Discount",
+      "body": "The Caffè Nero app gives you 1 digital stamp for every barista-made drink purchased, and collecting 9 stamps unlocks a free handcrafted drink of any size. Members can also link Waitrose myWaitrose cards or Octopus Energy / Three+ partner offers when available, and students receive 25% off barista-prepared drinks and selected food via Student Beans and UNiDAYS."
+    },
+    {
+      "title": "Italian Coffee Craft & Dietary Highlights",
+      "body": "Unlike chains that focus heavily on sugary syrups, Caffè Nero puts traditional dark-roast Italian espresso at the centre of its menu — with a double shot as standard in regular lattes, cappuccinos, and flat whites. Plant-based milks (oat, soya, coconut) are available, alongside dedicated vegan items such as the Plant-Based Chicken & Arrabbiata Panini, Tomato & Basil Soup, and sealed gluten-free sandwiches and flapjacks."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a coffee at Caffè Nero in the UK in 2026?",
+      "answer": "An Americano costs around £3.50–£3.75, a regular Latte or Cappuccino is around £3.95–£4.25, a Flat White is £4.10–£4.35, and iced Frappe Lattes or Frappe Crèmes range from £4.85 to £5.55."
+    },
+    {
+      "question": "How many stamps do you need for a free drink at Caffè Nero?",
+      "answer": "You need 9 stamps on the Caffè Nero app (or paper loyalty card) to earn your 10th barista-made drink free, in any size and including iced drinks and hot chocolates."
+    },
+    {
+      "question": "Does Caffè Nero offer a student discount in the UK?",
+      "answer": "Yes. Verified UK students can link their Student Beans or UNiDAYS account in the Caffè Nero app to receive 25% off barista-prepared drinks and selected pastries and food items."
+    },
+    {
+      "question": "What vegan options are available at Caffè Nero?",
+      "answer": "Caffè Nero offers dairy-free milks for coffee, Mango & Passionfruit Boosters, Tomato & Basil Soup, the Plant-Based Chicken & Arrabbiata Panini, Plant-Based Chocolate & Caramelised Biscuit Cheesecake, and a Wrapped Gluten-Free & Vegan Chocolate Flapjack."
+    },
+    {
+      "question": "Does Caffè Nero have gluten-free sandwiches and cakes?",
+      "answer": "Yes. Most UK Caffè Nero stores stock pre-packaged gluten-free options including the Gluten-Free Cheddar Ploughman's Sandwich (399 kcal) and the Wrapped Gluten-Free & Vegan Chocolate Flapjack (227 kcal)."
+    },
+    {
+      "question": "Do Caffè Nero coffees come with a double shot as standard?",
+      "answer": "Yes. Caffè Nero serves a double shot of its dark-roast Classico espresso blend as standard in regular lattes, cappuccinos, americanos, and flat whites."
+    }
+  ],
+  "locations": {
+    "summary": "Caffè Nero operates over 600 UK coffee houses across England, Scotland, Wales, and Northern Ireland (part of The Nero Group's 1,190+ international sites), with dense coverage in London, major regional city centres, railway stations, and airports. Most high-street stores trade from 7:00 AM to 6:30 PM or 7:00 PM daily, with cosy leather armchairs and free Wi-Fi.",
+    "branches": [
+      "Old Compton Street, 43 Frith Street, Soho, London, W1D 4SA — Iconic West End espresso bar.",
+      "Covent Garden, 20 Henrietta Street, London, WC2E 8QH — Central London coffee house.",
+      "St Ann's Square, Manchester, M2 7LG — Popular central Manchester store.",
+      "Buchanan Street, Glasgow, G1 2FF — Busy shopping-street coffee house.",
+      "High Street, Edinburgh, EH1 1SG — Historic Old Town café near the Royal Mile."
+    ]
+  },
+  "relatedSlugs": [
+    "costa-coffee",
+    "starbucks",
+    "pret-a-manger",
+    "greggs"
+  ],
+  "sources": [
+    "https://www.caffenero.com/uk/menu",
+    "https://caffenerowebsite.blob.core.windows.net/production/data/menus/caffenero_nutrition_allergens-en_GB.pdf",
+    "https://www.caffenero.com/uk/help/the-app",
+    "https://allmenu.uk/caffe-nero-menu/"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 6,
+    "minPrice": 2.25,
+    "maxPrice": 6.5,
+    "avgMainPrice": 6.5,
+    "avgCalories": 283,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 39,
+    "veganCount": 11,
+    "gfCount": 24
+  }
+}

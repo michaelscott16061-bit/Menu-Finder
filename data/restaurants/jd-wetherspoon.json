@@ -1,0 +1,767 @@
+{
+  "slug": "jd-wetherspoon",
+  "legacySlug": null,
+  "name": "JD Wetherspoon",
+  "cuisine": "Casual Dining & Pub Chains",
+  "cuisineSlug": "casual-dining-and-pub-chains",
+  "subCuisines": [
+    "British Pub Food",
+    "Breakfast",
+    "Burgers & Grill"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£7–£13",
+  "lastVerified": "2026-12-14",
+  "metaTitle": "JD Wetherspoon Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 JD Wetherspoon UK menu with 45 dishes, regional GBP price ranges, calorie counts, breakfasts, burgers, Curry Club, small plates & vegan options.",
+  "summary": "JD Wetherspoon is Britain's largest pub chain with over 800 pubs and 50+ hotels across the UK, famous for budget-friendly all-day food, £1.50–£1.85 free-refill hot drinks, and weekly club deals. Menu prices vary by pub tier (regional market towns sit at the lower end while central London and airport pubs sit higher), and most main meals include a soft drink with an alcoholic drink upgrade for ~£1.50.",
+  "stats": {
+    "totalItems": 45,
+    "totalSections": 6,
+    "minPrice": 1.5,
+    "maxPrice": 9.99,
+    "avgMainPrice": 8.07,
+    "avgCalories": 913,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 18,
+    "veganCount": 6,
+    "gfCount": 4
+  },
+  "sections": [
+    {
+      "id": "breakfast",
+      "title": "Breakfast (Served Until 11:30 AM)",
+      "description": "Served daily from opening (7:00 AM or 8:00 AM) until 11:30 AM. Free-refill Lavazza coffee and tea typically cost £1.50–£1.85.",
+      "items": [
+        {
+          "name": "Traditional Breakfast",
+          "description": "Fried egg, bacon, Lincolnshire sausage, baked beans, two hash browns, and a slice of toast.",
+          "priceText": "£3.95–£5.99",
+          "priceMin": 3.95,
+          "priceMax": 5.99,
+          "caloriesText": "807 kcal",
+          "calories": 807,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Regional pricing"
+          ]
+        },
+        {
+          "name": "Large Breakfast",
+          "description": "Two fried eggs, two rashers of bacon, two sausages, baked beans, three hash browns, mushrooms, and two slices of toast.",
+          "priceText": "£5.35–£7.49",
+          "priceMin": 5.35,
+          "priceMax": 7.49,
+          "caloriesText": "1388 kcal",
+          "calories": 1388,
+          "dietary": [],
+          "tags": [
+            "Regional pricing"
+          ]
+        },
+        {
+          "name": "Small Breakfast",
+          "description": "Fried egg, bacon, sausage, baked beans, and hash brown.",
+          "priceText": "£3.55–£4.99",
+          "priceMin": 3.55,
+          "priceMax": 4.99,
+          "caloriesText": "435 kcal",
+          "calories": 435,
+          "dietary": [],
+          "tags": [
+            "Budget"
+          ]
+        },
+        {
+          "name": "Vegetarian Breakfast",
+          "description": "Two fried eggs, two Quorn sausages, baked beans, three hash browns, mushrooms, tomato, and toast.",
+          "priceText": "£3.95–£5.99",
+          "priceMin": 3.95,
+          "priceMax": 5.99,
+          "caloriesText": "861 kcal",
+          "calories": 861,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Breakfast",
+          "description": "Two Quorn vegan sausages, baked beans, two hash browns, mushrooms, grilled tomato, and toast with vegan spread.",
+          "priceText": "£3.70–£5.99",
+          "priceMin": 3.7,
+          "priceMax": 5.99,
+          "caloriesText": "717 kcal",
+          "calories": 717,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Freedom Breakfast",
+          "description": "Low-carb breakfast with two fried eggs, bacon, baked beans, mushrooms, and grilled tomato (no toast or hash browns).",
+          "priceText": "£3.55–£5.49",
+          "priceMin": 3.55,
+          "priceMax": 5.49,
+          "caloriesText": "586 kcal",
+          "calories": 586,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Eggs Benedict",
+          "description": "Two poached eggs on an English muffin with Wiltshire cured ham, hollandaise sauce, and rocket.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "612 kcal",
+          "calories": 612,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Muffin (Bacon, Sausage, Egg & Cheese)",
+          "description": "Toasted English muffin filled with fried egg, bacon, sausage patty, and American-style cheese.",
+          "priceText": "£3.49–£4.49",
+          "priceMin": 3.49,
+          "priceMax": 4.49,
+          "caloriesText": "518 kcal",
+          "calories": 518,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Breakfast Wrap",
+          "description": "Fried egg, bacon, sausage, hash brown, and cheddar cheese folded into a toasted tortilla wrap.",
+          "priceText": "£4.29–£5.29",
+          "priceMin": 4.29,
+          "priceMax": 5.29,
+          "caloriesText": "559 kcal",
+          "calories": 559,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Porridge (Plain or with Honey / Banana)",
+          "description": "Warm oat porridge served plain or topped with honey or fresh banana.",
+          "priceText": "£1.99–£3.99",
+          "priceMin": 1.99,
+          "priceMax": 3.99,
+          "caloriesText": "285 kcal",
+          "calories": 285,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Budget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-plates-and-sides",
+      "title": "Small Plates & Sides",
+      "description": "Mix and match any 3 Small Plates for £14.99 daily (or 3 for £10 on Mondays at participating pubs).",
+      "items": [
+        {
+          "name": "Bowl of Chips",
+          "description": "Generous pub-sized bowl of skin-on chips (add salt & chilli seasoning for +50p).",
+          "priceText": "£3.49–£4.49",
+          "priceMin": 3.49,
+          "priceMax": 4.49,
+          "caloriesText": "964 kcal",
+          "calories": 964,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Small Plates 3 for £14.99"
+          ]
+        },
+        {
+          "name": "Cheesy Chips",
+          "description": "Bowl of chips topped with melted cheddar cheese.",
+          "priceText": "£4.49–£5.74",
+          "priceMin": 4.49,
+          "priceMax": 5.74,
+          "caloriesText": "1256 kcal",
+          "calories": 1256,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Small Plates 3 for £14.99"
+          ]
+        },
+        {
+          "name": "Loaded Chips",
+          "description": "Chips topped with melted cheese, maple-cured bacon, and sour cream.",
+          "priceText": "£5.49–£6.49",
+          "priceMin": 5.49,
+          "priceMax": 6.49,
+          "caloriesText": "1303 kcal",
+          "calories": 1303,
+          "dietary": [],
+          "tags": [
+            "Small Plates 3 for £14.99"
+          ]
+        },
+        {
+          "name": "Shawarma Chicken Topped Chips",
+          "description": "Spiced chicken thigh over chips drizzled with Naga chilli and garlic herb sauces.",
+          "priceText": "£5.50–£6.49",
+          "priceMin": 5.5,
+          "priceMax": 6.49,
+          "caloriesText": "1300 kcal",
+          "calories": 1300,
+          "dietary": [],
+          "tags": [
+            "Small Plates 3 for £14.99"
+          ]
+        },
+        {
+          "name": "Halloumi-Style Fries",
+          "description": "Crispy fried halloumi-style cheese sticks served with sweet chilli dip.",
+          "priceText": "£4.79–£5.79",
+          "priceMin": 4.79,
+          "priceMax": 5.79,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Small Plates 3 for £14.99"
+          ]
+        },
+        {
+          "name": "Nachos",
+          "description": "Tortilla chips topped with melted cheese, guacamole, salsa, sour cream, and sliced jalapeños.",
+          "priceText": "£5.29–£6.29",
+          "priceMin": 5.29,
+          "priceMax": 6.29,
+          "caloriesText": "650 kcal",
+          "calories": 650,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Small Plates 3 for £14.99"
+          ]
+        },
+        {
+          "name": "Chicken Wings (5 Pieces)",
+          "description": "Spicy breaded chicken wings served with Naga chilli dip and blue cheese dip.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "580 kcal",
+          "calories": 580,
+          "dietary": [],
+          "tags": [
+            "Small Plates 3 for £14.99"
+          ]
+        },
+        {
+          "name": "Garlic Pizza Bread (8-inch)",
+          "description": "Stone-baked 8-inch sourdough base brushed with garlic and herb butter (add cheese for +50p).",
+          "priceText": "£3.99–£4.99",
+          "priceMin": 3.99,
+          "priceMax": 4.99,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Small Plates 3 for £14.99"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Burgers",
+      "description": "100% British beef, buttermilk chicken, and plant-based burgers served with chips and including a soft drink (or alcoholic drink for ~£1.50 extra).",
+      "items": [
+        {
+          "name": "Classic 6oz Beef Burger",
+          "description": "British beef patty with iceberg lettuce, tomato, and red onion in a brioche bun, served with chips and a soft drink.",
+          "priceText": "£5.65–£7.49",
+          "priceMin": 5.65,
+          "priceMax": 7.49,
+          "caloriesText": "1143 kcal",
+          "calories": 1143,
+          "dietary": [],
+          "tags": [
+            "Includes drink",
+            "Popular"
+          ]
+        },
+        {
+          "name": "American Cheese Burger",
+          "description": "6oz British beef patty topped with American-style cheese, pickles, ketchup, and mustard, with chips and a soft drink.",
+          "priceText": "£6.99–£8.49",
+          "priceMin": 6.99,
+          "priceMax": 8.49,
+          "caloriesText": "1350 kcal",
+          "calories": 1350,
+          "dietary": [],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Ultimate Burger",
+          "description": "6oz beef patty with maple-cured bacon, cheddar cheese, signature burger sauce, gherkin, onion rings, chips, and a soft drink.",
+          "priceText": "£8.49–£10.49",
+          "priceMin": 8.49,
+          "priceMax": 10.49,
+          "caloriesText": "1452 kcal",
+          "calories": 1452,
+          "dietary": [],
+          "tags": [
+            "Includes drink",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Empire State Burger",
+          "description": "Two 6oz beef patties, American-style cheese, maple-cured bacon, six onion rings, chips, and a soft drink.",
+          "priceText": "£9.99–£12.49",
+          "priceMin": 9.99,
+          "priceMax": 12.49,
+          "caloriesText": "1883 kcal",
+          "calories": 1883,
+          "dietary": [],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Fried Buttermilk Chicken Burger",
+          "description": "Crispy buttermilk-coated chicken breast with lettuce and mayo in a brioche bun, served with chips and a soft drink.",
+          "priceText": "£5.65–£7.99",
+          "priceMin": 5.65,
+          "priceMax": 7.99,
+          "caloriesText": "1155 kcal",
+          "calories": 1155,
+          "dietary": [],
+          "tags": [
+            "Includes drink",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grilled Chicken Breast Burger",
+          "description": "Grilled chicken breast with lettuce, tomato, and red onion, served with chips and a soft drink.",
+          "priceText": "£6.99–£8.49",
+          "priceMin": 6.99,
+          "priceMax": 8.49,
+          "caloriesText": "980 kcal",
+          "calories": 980,
+          "dietary": [],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Skinny Chicken Burger",
+          "description": "Grilled chicken breast burger served with a dressed side salad instead of chips, plus a soft drink.",
+          "priceText": "£6.95–£8.29",
+          "priceMin": 6.95,
+          "priceMax": 8.29,
+          "caloriesText": "453 kcal",
+          "calories": 453,
+          "dietary": [],
+          "tags": [
+            "Under 500 kcal",
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Beyond Meat Plant-Based Burger",
+          "description": "Plant-based Beyond Burger patty with lettuce, tomato, red onion, and vegan burger sauce, served with chips and a soft drink.",
+          "priceText": "£7.99–£9.49",
+          "priceMin": 7.99,
+          "priceMax": 9.49,
+          "caloriesText": "856 kcal",
+          "calories": 856,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Breaded Vegetable Burger",
+          "description": "Crispy vegetable patty with lettuce, tomato, and red onion, served with chips and a soft drink.",
+          "priceText": "£6.95–£8.29",
+          "priceMin": 6.95,
+          "priceMax": 8.29,
+          "caloriesText": "1082 kcal",
+          "calories": 1082,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Includes drink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pub-classics-and-fish",
+      "title": "Pub Classics & Fish",
+      "description": "Hearty British pub favourites including MSC-certified fish and chips, ham egg and chips, and jacket potatoes.",
+      "items": [
+        {
+          "name": "Freshly Battered Cod & Chips",
+          "description": "MSC-certified Atlantic cod in crisp batter served with chips, peas or mushy peas, and a soft drink.",
+          "priceText": "£8.49–£10.49",
+          "priceMin": 8.49,
+          "priceMax": 10.49,
+          "caloriesText": "1288 kcal",
+          "calories": 1288,
+          "dietary": [],
+          "tags": [
+            "Includes drink",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Whitby Breaded Scampi",
+          "description": "Eight pieces of Whitby scampi served with chips, garden or mushy peas, tartare sauce, and a soft drink.",
+          "priceText": "£7.99–£9.49",
+          "priceMin": 7.99,
+          "priceMax": 9.49,
+          "caloriesText": "1135 kcal",
+          "calories": 1135,
+          "dietary": [],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Wiltshire Cured Ham, Eggs & Chips",
+          "description": "Two slices of Wiltshire cured ham with two fried free-range eggs, chips, and a soft drink.",
+          "priceText": "£7.49–£8.99",
+          "priceMin": 7.49,
+          "priceMax": 8.99,
+          "caloriesText": "940 kcal",
+          "calories": 940,
+          "dietary": [],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Sausages, Mash & Peas",
+          "description": "Three Lincolnshire sausages with creamy mashed potato, garden peas, onion gravy, and a soft drink.",
+          "priceText": "£7.49–£8.99",
+          "priceMin": 7.49,
+          "priceMax": 8.99,
+          "caloriesText": "980 kcal",
+          "calories": 980,
+          "dietary": [],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "All-Day Brunch",
+          "description": "Two sausages, bacon, two fried eggs, baked beans, and chips with a soft drink.",
+          "priceText": "£7.99–£9.49",
+          "priceMin": 7.99,
+          "priceMax": 9.49,
+          "caloriesText": "1240 kcal",
+          "calories": 1240,
+          "dietary": [],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Steak & Kidney Pudding",
+          "description": "Traditional suet pastry pudding served with chips or mash, peas, gravy, and a soft drink.",
+          "priceText": "£7.99–£9.49",
+          "priceMin": 7.99,
+          "priceMax": 9.49,
+          "caloriesText": "1120 kcal",
+          "calories": 1120,
+          "dietary": [],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Jacket Potato (Cheese, Beans, or Tuna Mayo)",
+          "description": "Oven-baked jacket potato served with side salad and a soft drink.",
+          "priceText": "£5.49–£6.99",
+          "priceMin": 5.49,
+          "priceMax": 6.99,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option",
+            "Includes drink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curries-and-pizzas",
+      "title": "Curries (Curry Club) & Stone-Baked Pizzas",
+      "description": "Classic curries served with basmati pilau rice, plain naan, poppadums, mango chutney, and a drink (discounted on Thursday Curry Club). 11-inch sourdough pizzas baked fresh to order.",
+      "items": [
+        {
+          "name": "Chicken Tikka Masala (Classic Curry)",
+          "description": "Medium-spiced chicken tikka masala served with pilau rice, naan, poppadums, mango chutney, and a soft drink.",
+          "priceText": "£8.54–£10.78",
+          "priceMin": 8.54,
+          "priceMax": 10.78,
+          "caloriesText": "1180 kcal",
+          "calories": 1180,
+          "dietary": [],
+          "tags": [
+            "Curry Club",
+            "Includes drink",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Jalfrezi (Classic Curry)",
+          "description": "Spicy chicken jalfrezi with peppers and onions, served with pilau rice, naan, poppadums, and a soft drink.",
+          "priceText": "£8.54–£10.52",
+          "priceMin": 8.54,
+          "priceMax": 10.52,
+          "caloriesText": "1060 kcal",
+          "calories": 1060,
+          "dietary": [],
+          "tags": [
+            "Curry Club",
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Beef Madras (Classic Curry)",
+          "description": "Rich, hot beef madras served with pilau rice, naan, poppadums, mango chutney, and a soft drink.",
+          "priceText": "£8.54–£10.78",
+          "priceMin": 8.54,
+          "priceMax": 10.78,
+          "caloriesText": "1230 kcal",
+          "calories": 1230,
+          "dietary": [],
+          "tags": [
+            "Curry Club",
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Sweet Potato, Chickpea & Spinach Curry",
+          "description": "Mild plant-based curry served with pilau rice, naan, poppadums, mango chutney, and a soft drink.",
+          "priceText": "£8.54–£10.78",
+          "priceMin": 8.54,
+          "priceMax": 10.78,
+          "caloriesText": "1040 kcal",
+          "calories": 1040,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Curry Club",
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Margherita 11-inch Pizza",
+          "description": "Stone-baked sourdough pizza topped with tomato sauce, mozzarella, and basil, with a soft drink.",
+          "priceText": "£7.99–£9.49",
+          "priceMin": 7.99,
+          "priceMax": 9.49,
+          "caloriesText": "950 kcal",
+          "calories": 950,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Pepperoni 11-inch Pizza",
+          "description": "Stone-baked sourdough pizza with mozzarella and cured pepperoni, served with a soft drink.",
+          "priceText": "£8.99–£10.49",
+          "priceMin": 8.99,
+          "priceMax": 10.49,
+          "caloriesText": "1120 kcal",
+          "calories": 1120,
+          "dietary": [],
+          "tags": [
+            "Includes drink"
+          ]
+        },
+        {
+          "name": "Roasted Vegetable Vegan 11-inch Pizza",
+          "description": "Stone-baked sourdough base topped with tomato sauce, roasted peppers, courgette, red onion, and vegan cheese, with a soft drink.",
+          "priceText": "£8.49–£9.99",
+          "priceMin": 8.49,
+          "priceMax": 9.99,
+          "caloriesText": "870 kcal",
+          "calories": 870,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Includes drink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-hot-drinks",
+      "title": "Desserts & Free-Refill Hot Drinks",
+      "description": "Classic pub puddings and unlimited Lavazza coffee and Tetley tea refills.",
+      "items": [
+        {
+          "name": "Warm Chocolate Brownie",
+          "description": "Rich Belgian chocolate brownie served warm with vanilla ice cream and chocolate sauce.",
+          "priceText": "£4.49–£5.49",
+          "priceMin": 4.49,
+          "priceMax": 5.49,
+          "caloriesText": "725 kcal",
+          "calories": 725,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Warm Cookie Dough Sandwich",
+          "description": "Two warm chocolate chip cookies sandwiched with salted caramel filling and served with vanilla ice cream.",
+          "priceText": "£4.79–£5.49",
+          "priceMin": 4.79,
+          "priceMax": 5.49,
+          "caloriesText": "727 kcal",
+          "calories": 727,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "British Bramley Apple Crumble",
+          "description": "Warm spiced apple crumble served with custard or vanilla ice cream.",
+          "priceText": "£4.49–£5.49",
+          "priceMin": 4.49,
+          "priceMax": 5.49,
+          "caloriesText": "580 kcal",
+          "calories": 580,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Free-Refill Hot Drink (Lavazza Coffee / Tea / Hot Chocolate)",
+          "description": "Unlimited self-service refills of Lavazza americano, latte, cappuccino, flat white, mocha, hot chocolate, or tea all day.",
+          "priceText": "£1.50–£1.85",
+          "priceMin": 1.5,
+          "priceMax": 1.85,
+          "caloriesText": "5–180 kcal",
+          "calories": 92,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Free refills",
+            "Value"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Wetherspoon Regional Pricing & Weekly Club Deals",
+      "body": "Unlike chains with flat national pricing, JD Wetherspoon sets prices by pub tier: regional towns and suburban pubs sit at the lower end of each range, while central London, tourist hotspots, and airport pubs sit 15%–35% higher. Key 2026 value offers include Small Plates 3 for £14.99 daily (3 for £10 on Mondays at participating pubs), Breakfast Muffin + free-refill hot drink deals, weekday Afternoon Deals (Mon–Fri, 2pm–5pm), and Thursday Curry Club."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why do JD Wetherspoon menu prices vary between pubs?",
+      "answer": "Wetherspoon uses tiered regional pricing based on local rent and operating costs. A Traditional Breakfast or Classic 6oz Beef Burger can cost £1.50 to £2.50 less in a regional town pub than in central London, train station, or airport Wetherspoon venues. Check the Wetherspoon app for exact live prices at your local pub."
+    },
+    {
+      "question": "What time does Wetherspoon stop serving breakfast?",
+      "answer": "Wetherspoon serves breakfast every day from opening (typically 8:00 AM, or 7:00 AM at Wetherspoon hotels and airports) until 11:30 AM. The main menu starts at 11:30 AM and runs until 11:00 PM."
+    },
+    {
+      "question": "Do Wetherspoon main meals include a drink?",
+      "answer": "Yes. Most burgers, pub classics, curries, pizzas, and jacket potatoes include a choice of soft drink (or tea/coffee), and you can upgrade to an alcoholic drink — including real ales, lagers, ciders, wines, and spirits — for roughly £1.50 extra."
+    },
+    {
+      "question": "What days are Wetherspoon Curry Club and Small Plates deals?",
+      "answer": "Curry Club runs every Thursday from 11:30 AM with discounted curries including rice, naan, poppadums, and a drink. Small Plates are available 3 for £14.99 every day, with participating pubs offering Monday Small Plates at 3 for £10."
+    },
+    {
+      "question": "What vegan and gluten-free options are on the Wetherspoon menu?",
+      "answer": "Vegan highlights include the Vegan Breakfast, Beyond Meat Plant-Based Burger, Sweet Potato Chickpea & Spinach Curry, Roasted Vegetable Vegan Pizza, Bowl of Chips, and Jacket Potato with beans. Gluten-free diners can filter the full allergen matrix on the Wetherspoon app for options like the Freedom Breakfast, Nachos, and Jacket Potatoes."
+    },
+    {
+      "question": "How much are Wetherspoon free-refill coffees?",
+      "answer": "Unlimited refills of Lavazza coffee (latte, cappuccino, flat white, americano, mocha), hot chocolate, and Tetley tea typically cost £1.50 to £1.85 all day during one visit."
+    }
+  ],
+  "locations": {
+    "summary": "JD Wetherspoon operates more than 800 pubs and over 50 Wetherspoon hotels across England, Scotland, Wales, Northern Ireland, the Isle of Man, and the Republic of Ireland. Most pubs open from 8:00 AM until 11:00 PM or midnight (later on Fridays and Saturdays), with food served until 11:00 PM.",
+    "branches": [
+      "The Moon Under Water, 28 Leicester Square, London, WC2H 7LE — Iconic central London pub in the West End.",
+      "The Paramount, 33–35 Oxford Street, Manchester, M1 4BH — Busy multi-floor Manchester city-centre pub.",
+      "The Standing Order, 62–66 George Street, Edinburgh, EH2 2LR — Grand former bank hall in Edinburgh's New Town.",
+      "The Square Peg, 115 Corporation Street, Birmingham, B4 6PH — Flagship central Birmingham pub.",
+      "The Prince of Wales, 81–83 St Mary Street, Cardiff, CF10 1FA — Converted historic theatre pub in central Cardiff."
+    ]
+  },
+  "relatedSlugs": [
+    "nandos",
+    "honest-burger",
+    "bella-italia"
+  ],
+  "sources": [
+    "https://www.jdwetherspoon.com/food-drink/",
+    "https://www.jdwetherspoon.com/food/menu",
+    "https://www.jdwetherspoon.com/pubs/"
+  ]
+}
