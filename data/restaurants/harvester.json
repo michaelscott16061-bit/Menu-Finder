@@ -1,0 +1,873 @@
+{
+  "slug": "harvester",
+  "legacySlug": null,
+  "name": "Harvester",
+  "cuisine": "Casual Dining & Pub Chains",
+  "cuisineSlug": "casual-dining-and-pub-chains",
+  "subCuisines": [
+    "Rotisserie Chicken & Grill",
+    "British Family Dining",
+    "Salad Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£24",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Harvester UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Harvester UK menu with 55 dishes, verified non-London GBP prices, calorie counts, rotisserie chicken, ribs, grills, breakfast, kids & unlimited salad bar.",
+  "summary": "Harvester is one of Britain's best-known family grill chains, owned by Mitchells & Butlers and operating over 130 restaurants across the UK since 1983. Famous for its complimentary unlimited salad bar with every main meal, Harvester serves signature rotisserie chicken, BBQ ribs, chargrilled skewers, steaks, and cooked breakfasts, with most mains priced between £12.49 and £24.49 outside London.",
+  "sections": [
+    {
+      "id": "starters-and-small-plates",
+      "title": "Starters & Small Plates",
+      "description": "Appetisers, tapas-style small plates, and sharing starters to kick off your meal.",
+      "items": [
+        {
+          "name": "Crispy Tempura King Prawns",
+          "description": "Crispy battered king prawns served with sweet and sticky soy sauce.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "308 kcal",
+          "calories": 308,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Chicken Fries",
+          "description": "Seasoned crispy chicken strips served with peri-mayo dip.",
+          "priceText": "£6.89",
+          "priceMin": 6.89,
+          "priceMax": 6.89,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Fries",
+          "description": "Crispy fried halloumi sticks drizzled with hot honey sauce.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "686 kcal",
+          "calories": 686,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Calamari",
+          "description": "Lightly coated crispy calamari served with peri-mayo and a fresh lemon wedge.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "354 kcal",
+          "calories": 354,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mushrooms on Toast",
+          "description": "Button mushrooms in a creamy garlic sauce served on toasted ciabatta.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "280 kcal",
+          "calories": 280,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Wings",
+          "description": "Crispy chicken wings glazed in your choice of BBQ, Hot Honey, or Peri-Peri sauce.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Garlic Bread & Cheese",
+          "description": "Toasted ciabatta brushed with garlic and herb spread and topped with melted Cheddar.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "532 kcal",
+          "calories": 532,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Loaded Hummus & Sweet Potato Bites",
+          "description": "Creamy hummus topped with sweet potato bites, charred garlic corn, pink pickled onions, and crispy onions, served with garlic-glazed flatbread.",
+          "priceText": "£8.79",
+          "priceMin": 8.79,
+          "priceMax": 8.79,
+          "caloriesText": "827 kcal",
+          "calories": 827,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "rotisserie-skewers-and-ribs",
+      "title": "Rotisserie, Skewers & Ribs",
+      "description": "Harvester's signature flame-grilled and rotisserie mains, served with a choice of glaze, dip, side, and complimentary unlimited salad bar.",
+      "items": [
+        {
+          "name": "Half Rotisserie Chicken",
+          "description": "Half a slow-cooked rotisserie chicken seasoned with Harvester's spiced blend, served with hot honey drizzled corn bread and a side.",
+          "priceText": "£16.99",
+          "priceMin": 16.99,
+          "priceMax": 16.99,
+          "caloriesText": "594 kcal",
+          "calories": 594,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Whole Rotisserie Chicken",
+          "description": "Whole seasoned rotisserie chicken served with hot honey drizzled corn bread and a choice of side.",
+          "priceText": "£20.99",
+          "priceMin": 20.99,
+          "priceMax": 20.99,
+          "caloriesText": "988 kcal",
+          "calories": 988,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Chargrilled Chicken Skewer",
+          "description": "Flame-grilled marinated chicken skewer served with rainbow slaw, flatbread, pea shoots, and a side.",
+          "priceText": "£17.79",
+          "priceMin": 17.79,
+          "priceMax": 17.79,
+          "caloriesText": "626 kcal",
+          "calories": 626,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chargrilled Chicken & Chorizo Skewer",
+          "description": "Flame-grilled chicken and smoky chorizo skewer with rainbow slaw, flatbread, pea shoots, and a side.",
+          "priceText": "£19.79",
+          "priceMin": 19.79,
+          "priceMax": 19.79,
+          "caloriesText": "691 kcal",
+          "calories": 691,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chargrilled Halloumi & Padrón Pepper Skewer",
+          "description": "Chargrilled halloumi and Padrón pepper skewer served with rainbow slaw, flatbread, pea shoots, and a side.",
+          "priceText": "£17.79",
+          "priceMin": 17.79,
+          "priceMax": 17.79,
+          "caloriesText": "776 kcal",
+          "calories": 776,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Harvester's Best Ever Full Rack of Ribs",
+          "description": "Full rack of slow-cooked pork ribs glazed in your choice of sauce, served with hot honey drizzled corn bread, rainbow slaw, and a side.",
+          "priceText": "£23.79",
+          "priceMin": 23.79,
+          "priceMax": 23.79,
+          "caloriesText": "1,017 kcal",
+          "calories": 1017,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steaks-grills-and-combos",
+      "title": "Steaks, Grills & Combos",
+      "description": "21-day-aged chargrilled steaks, gammon, and signature rotisserie-and-rib combo plates, all including the unlimited salad bar.",
+      "items": [
+        {
+          "name": "8oz Rump Steak",
+          "description": "21+ day aged 8oz rump steak served with onion rings, grilled tomato, flat mushroom, garden peas, sauce, and a choice of side.",
+          "priceText": "£19.99",
+          "priceMin": 19.99,
+          "priceMax": 19.99,
+          "caloriesText": "810 kcal",
+          "calories": 810,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "10oz Ribeye Steak",
+          "description": "21+ day aged 10oz marbled ribeye steak served with onion rings, tomato, flat mushroom, garden peas, sauce, and a side.",
+          "priceText": "£24.49",
+          "priceMin": 24.49,
+          "priceMax": 24.49,
+          "caloriesText": "1,009 kcal",
+          "calories": 1009,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Original Combo",
+          "description": "Quarter rotisserie chicken and half rack of BBQ glazed ribs with sage and onion chips, hot honey corn bread, and chicken gravy.",
+          "priceText": "£20.49",
+          "priceMin": 20.49,
+          "priceMax": 20.49,
+          "caloriesText": "1,193 kcal",
+          "calories": 1193,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The 1983 Harvester Combo",
+          "description": "Half rotisserie chicken and half rack of BBQ glazed ribs with sage and onion seasoned chips, hot honey corn bread, and chicken gravy.",
+          "priceText": "£21.49",
+          "priceMin": 21.49,
+          "priceMax": 21.49,
+          "caloriesText": "1,390 kcal",
+          "calories": 1390,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "The Harvester Trilogy",
+          "description": "Half rotisserie chicken, half rack of BBQ glazed ribs, and 4oz rump steak with charred garlic corn, onion rings, sage and onion chips, corn bread, and peri-mayo slaw.",
+          "priceText": "£28.49",
+          "priceMin": 28.49,
+          "priceMax": 28.49,
+          "caloriesText": "2,038 kcal",
+          "calories": 2038,
+          "dietary": [],
+          "tags": [
+            "Big plate"
+          ]
+        },
+        {
+          "name": "Mixed Grill",
+          "description": "Quarter rotisserie chicken, 4oz rump steak, half gammon steak, pork sausage, fried free-range egg, black pudding, chips, peas, tomato, flat mushroom, and onion rings.",
+          "priceText": "£22.49",
+          "priceMin": 22.49,
+          "priceMax": 22.49,
+          "caloriesText": "1,523 kcal",
+          "calories": 1523,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Smoke House Pork Belly & Corn",
+          "description": "Four-hour slow-cooked smoked pork belly with barbajus sauce, charred garlic corn, pink pickled onions, and chips.",
+          "priceText": "£21.79",
+          "priceMin": 21.79,
+          "priceMax": 21.79,
+          "caloriesText": "1,466 kcal",
+          "calories": 1466,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "7oz Gammon Steak",
+          "description": "Chargrilled 7oz gammon steak with grilled pineapple, fried free-range egg, chips, garden peas, tomato, and onion rings.",
+          "priceText": "£15.99",
+          "priceMin": 15.99,
+          "priceMax": 15.99,
+          "caloriesText": "1,031 kcal",
+          "calories": 1031,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "14oz Gammon Steak",
+          "description": "Double-size 14oz gammon steak with grilled pineapple, fried free-range egg, chips, garden peas, tomato, and onion rings.",
+          "priceText": "£19.49",
+          "priceMin": 19.49,
+          "priceMax": 19.49,
+          "caloriesText": "1,235 kcal",
+          "calories": 1235,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers-and-classics",
+      "title": "Burgers, Classics & Bowls",
+      "description": "Brioche-bun burgers served with chips and rainbow slaw, alongside British pub classics, flatbreads, and rice bowls.",
+      "items": [
+        {
+          "name": "Beef Classic Burger",
+          "description": "6oz beef burger topped with melted Monterey Jack cheese and back bacon in a brioche bun with chips and rainbow slaw.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "1,120 kcal",
+          "calories": 1120,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Smoky Bacon Stack Burger",
+          "description": "6oz beef burger stacked with chargrilled bacon, bacon flavour bits, caramelised onions, and Baconaise mayo, with chips and rainbow slaw.",
+          "priceText": "£17.99",
+          "priceMin": 17.99,
+          "priceMax": 17.99,
+          "caloriesText": "1,276 kcal",
+          "calories": 1276,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Southern BBQ Crunch Chicken Burger",
+          "description": "Crispy cornflake chicken breast fillets with melted Monterey Jack cheese, onion rings, and BBQ sauce, with chips and rainbow slaw.",
+          "priceText": "£16.99",
+          "priceMin": 16.99,
+          "priceMax": 16.99,
+          "caloriesText": "1,330 kcal",
+          "calories": 1330,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halloumi & Peri-Mayo Burger",
+          "description": "Grilled halloumi layered with peri-mayo, pink pickled onions, and rocket in a brioche bun with chips and rainbow slaw.",
+          "priceText": "£16.99",
+          "priceMin": 16.99,
+          "priceMax": 16.99,
+          "caloriesText": "1,276 kcal",
+          "calories": 1276,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smashed Beyond Burger",
+          "description": "Beyond Burger smash patties with onion rings, a hash brown, and Cathedral City plant-based slice, served with chips.",
+          "priceText": "£16.99",
+          "priceMin": 16.99,
+          "priceMax": 16.99,
+          "caloriesText": "1,379 kcal",
+          "calories": 1379,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "BBQ Chicken Stack",
+          "description": "Marinated chargrilled chicken breast topped with back bacon, Monterey Jack cheese, BBQ sauce, and chicken fries, with rainbow slaw, corn bread, and chips.",
+          "priceText": "£17.79",
+          "priceMin": 17.79,
+          "priceMax": 17.79,
+          "caloriesText": "1,311 kcal",
+          "calories": 1311,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fish & Chips",
+          "description": "Hand-battered fish fillet served with chips, mushy or garden peas, and tartare sauce.",
+          "priceText": "£16.49",
+          "priceMin": 16.49,
+          "priceMax": 16.49,
+          "caloriesText": "1,021 kcal",
+          "calories": 1021,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Wholetail Whitby Scampi",
+          "description": "Crispy wholetail scampi served with chips, mushy or garden peas, and tartare sauce.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "1,052 kcal",
+          "calories": 1052,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Simply Salmon",
+          "description": "Grilled salmon fillet served with seasoned mash or jacket potato, super green medley, and Red Devil hollandaise sauce.",
+          "priceText": "£18.79",
+          "priceMin": 18.79,
+          "priceMax": 18.79,
+          "caloriesText": "624 kcal",
+          "calories": 624,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Sweet Potato Rice Bowl (Vegan)",
+          "description": "Sticky rice layered with crispy sweet potato, slaw, pink pickled onions, charred garlic corn, and sage and onion ranch dressing.",
+          "priceText": "£14.29",
+          "priceMin": 14.29,
+          "priceMax": 14.29,
+          "caloriesText": "716 kcal",
+          "calories": 716,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Extra sides and sharing bowls to accompany grills, burgers, and rotisserie chicken.",
+      "items": [
+        {
+          "name": "Chips",
+          "description": "Golden seasoned chips.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "440 kcal",
+          "calories": 440,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sage & Onion Chips",
+          "description": "Signature chips tossed in Harvester's sage and onion seasoning.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "442 kcal",
+          "calories": 442,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sweet Potato Fries",
+          "description": "Crispy sweet potato fries.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "470 kcal",
+          "calories": 470,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mac 'N' Cheese",
+          "description": "Creamy macaroni cheese topped with melted Cheddar.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "296 kcal",
+          "calories": 296,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Honey Drizzled Corn Bread",
+          "description": "Crispy Cheddar and mozzarella corn bread drizzled with hot honey and topped with spring onions and pea shoots.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "397 kcal",
+          "calories": 397,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings",
+          "description": "Crispy battered onion rings.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Super Green Medley",
+          "description": "Steamed seasonal green vegetables.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "78 kcal",
+          "calories": 78,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-sundaes",
+      "title": "Desserts & Sundaes",
+      "description": "Warm British puddings, real dairy ice cream sundaes, and vegan sweet treats.",
+      "items": [
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Rich sticky toffee sponge topped with caramel sauce and served with your choice of custard, cream, or ice cream.",
+          "priceText": "£7.29",
+          "priceMin": 7.29,
+          "priceMax": 7.29,
+          "caloriesText": "599 kcal",
+          "calories": 599,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate Fudge Cake",
+          "description": "Warm chocolate fudge cake served with Belgian chocolate sauce and real dairy ice cream.",
+          "priceText": "£7.29",
+          "priceMin": 7.29,
+          "priceMax": 7.29,
+          "caloriesText": "698 kcal",
+          "calories": 698,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sliced Bramley Apple Pie",
+          "description": "Warm Bramley apple pie served with your choice of vegan custard, dairy custard, cream, or ice cream.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "445 kcal",
+          "calories": 445,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Belgian Chocolate Brownie",
+          "description": "Warm Belgian chocolate brownie served with Belgian chocolate sauce and real dairy ice cream.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "666 kcal",
+          "calories": 666,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple & Blackberry Crumble",
+          "description": "Sweet apple and blackberry compote under a golden crumble topping, served with your choice of custard, cream, or ice cream.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "482 kcal",
+          "calories": 482,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rocky Horror Sundae",
+          "description": "Real dairy ice cream layered with warm chocolate fudge brownie, fudge pieces, cream, wafer cone, and a cherry.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "658 kcal",
+          "calories": 658,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sundae Best",
+          "description": "Real dairy ice cream drizzled with Belgian chocolate, raspberry, strawberry, Sicilian lemon, or toffee sauce and a sugar wafer cone.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "250 kcal",
+          "calories": 250,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Vegan Sundae Best",
+          "description": "Scoops of vegan vanilla iced dessert drizzled with Belgian chocolate, raspberry, or strawberry sauce.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "422 kcal",
+          "calories": 422,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast-and-kids",
+      "title": "Breakfast & Kids' Meals",
+      "description": "Cooked breakfasts served until late morning (times vary by site), plus the Kids Meal Deal for under-12s including unlimited salad bar.",
+      "items": [
+        {
+          "name": "The Classic Breakfast",
+          "description": "Two pork sausages, two rashers of back bacon, free-range egg, two hash browns, tomato, flat mushroom, Heinz baked beans, and two complimentary slices of toast.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "759 kcal",
+          "calories": 759,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "The Ultimate Breakfast",
+          "description": "Three pork sausages, three rashers of back bacon, two free-range eggs, three hash browns, two tomatoes, two flat mushrooms, black pudding, Heinz baked beans, and toast.",
+          "priceText": "£12.49",
+          "priceMin": 12.49,
+          "priceMax": 12.49,
+          "caloriesText": "1,149 kcal",
+          "calories": 1149,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "The Veggie Breakfast",
+          "description": "Two hash browns, two vegan sausages, two veggie fingers, tomato, flat mushrooms, Heinz baked beans, free-range egg, and toast.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "613 kcal",
+          "calories": 613,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "The Vegan Breakfast",
+          "description": "Two hash browns, two vegan sausages, tomato, flat mushrooms, Heinz baked beans, guacamole, and toast.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "767 kcal",
+          "calories": 767,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Fluffy Pancakes (3 Stack)",
+          "description": "Three fluffy pancakes served with your choice of bacon and maple-flavour syrup, banana and chocolate, or berry and banana.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Kids Meal Deal (Main, 2 Sides & Dessert)",
+          "description": "For ages 12 and under: choice of classic or Harvester favourite main (such as Rotisserie Chicken, Mini Burger, Tomato Pasta, or Veggie Fingers), two sides, dessert, and unlimited salad bar.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids' Cooked Breakfast",
+          "description": "Two pork chipolata sausages, poached or scrambled free-range egg, tomato, Heinz baked beans, and a hash brown (veggie and vegan versions also available).",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "363 kcal",
+          "calories": 363,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Breakfast"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "salad-bar-and-set-menus",
+      "title": "Harvester Unlimited Salad Bar & Set Menu Deals",
+      "paragraphs": [
+        "Every adult and children's main meal at Harvester includes complimentary access to its self-serve unlimited salad bar, stocked with crisp greens, pasta salad, coleslaw, potato salad, bread rolls, and house dressings.",
+        "For better value than ordering à la carte, Harvester runs 2- and 3-course Lunch Set Menus (typically from £15.99), Evening Set Menus, and Sunday Set Menus, alongside app-exclusive vouchers through the Harvester Flavour Fan Club."
+      ],
+      "bullets": [
+        "Unlimited salad bar is included free with all main meals (including kids' mains).",
+        "Prices shown are typical non-London England prices (checked at Harvester Loughborough and Warrington); London and South East sites can sit £0.50–£1.50 higher.",
+        "Harvester runs regular Kids Eat for £1 promotions during UK school holidays via its app."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegetarian, Vegan & Gluten-Free Options at Harvester",
+      "paragraphs": [
+        "Harvester maintains a dedicated gluten-free menu accredited by Coeliac UK, making it one of the most reliable high-street family chains for coeliac diners. Plant-based diners also have dedicated options across breakfast, starters, burgers, rice bowls, and desserts."
+      ],
+      "bullets": [
+        "Vegan highlights: Loaded Hummus & Sweet Potato Bites, Smashed Beyond Burger, Crispy Sweet Potato Rice Bowl, Sliced Bramley Apple Pie, and Vegan Sundae Best.",
+        "Coeliac UK accredited gluten-free menu available on request in-restaurant and via the Mitchells & Butlers allergen portal.",
+        "Harvester does not serve halal-certified meat across its standard UK estate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Harvester cost in the UK?",
+      "answer": "Outside London, most Harvester main meals cost between £12.49 and £21.49 (with Half Rotisserie Chicken around £16.99 and 8oz Rump Steak around £19.99) and include complimentary unlimited salad bar access. Starters are £5.49–£8.99 and desserts are £5.99–£7.99."
+    },
+    {
+      "question": "Is the Harvester salad bar still free and unlimited?",
+      "answer": "Yes. Every adult and children's main meal at Harvester includes free, unlimited trips to the self-serve salad bar."
+    },
+    {
+      "question": "Does Harvester serve breakfast?",
+      "answer": "Yes, most Harvester restaurants serve cooked breakfasts, pancakes, French toast, and breakfast buns from 9:00 AM (hours vary slightly by site). The Classic Breakfast costs around £10.49 and the Ultimate Breakfast around £12.49, with two complimentary slices of toast included."
+    },
+    {
+      "question": "Does Harvester have a gluten-free menu?",
+      "answer": "Yes. Harvester offers a dedicated gluten-free menu that is accredited by Coeliac UK. Guests should always inform their server when ordering so cross-contamination procedures are followed."
+    },
+    {
+      "question": "What vegan options are on the Harvester menu?",
+      "answer": "Vegan dishes include The Vegan Breakfast (£10.49), Loaded Hummus & Sweet Potato Bites (£8.79), Smashed Beyond Burger (£16.99), Crispy Sweet Potato Rice Bowl (£14.29), Sliced Bramley Apple Pie (£6.99), Apple & Blackberry Crumble (£7.49), and Vegan Sundae Best (£5.99)."
+    },
+    {
+      "question": "How much is the Harvester kids menu?",
+      "answer": "The Harvester Kids Meal Deal for children aged 12 and under starts from £7.99 and includes a main, two sides, a dessert, and unlimited salad bar access. Kids' breakfasts cost around £5.49."
+    }
+  ],
+  "locations": {
+    "summary": "Harvester operates over 130 restaurants across England, Scotland, and Wales, predominantly located on retail parks, leisure complexes, and suburban main roads with free customer parking. Most sites open from 9:00 AM until 10:00 PM Sunday–Thursday and 11:00 PM on Fridays and Saturdays.",
+    "branches": [
+      "Harvester Wheatsheaf, New Ashby Road, Loughborough, LE11 4EX — Midlands family restaurant with breakfast and full grill menu.",
+      "Harvester Apollo, Gemini 8 Apollo Park, Warrington, WA5 7YA — Popular North West retail park site.",
+      "Harvester Port Solent, The Boardwalk, Portsmouth, PO6 4TP — Marina-side restaurant in Hampshire.",
+      "Harvester The Fountain, London Road, Loughton, Milton Keynes, MK5 8AF — Large family site in Buckinghamshire.",
+      "Harvester The Royal, 200a High Street, Wanstead, London, E11 2UG — East London location."
+    ]
+  },
+  "relatedSlugs": [
+    "toby-carvery",
+    "beefeater",
+    "hungry-horse",
+    "jd-wetherspoon",
+    "nandos"
+  ],
+  "sources": [
+    "https://www.harvester.co.uk/menus/mainmenu",
+    "https://www.harvester.co.uk/restaurants/eastandwestmidlands/thewheatsheafloughborough/menus/mainmenu",
+    "https://www.harvester.co.uk/restaurants/northwest/harvesterapollowarrington/menus/breakfastmenu",
+    "https://www.harvester.co.uk/restaurants/southeast/thefountainmiltonkeynes/menus/youngguests",
+    "https://allergens.mbplc.io/AllergenGuideHarvesterEstate.html"
+  ],
+  "stats": {
+    "totalItems": 55,
+    "totalSections": 7,
+    "minPrice": 3.99,
+    "maxPrice": 28.49,
+    "avgMainPrice": 14.51,
+    "avgCalories": 776,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 26,
+    "veganCount": 12,
+    "gfCount": 0
+  }
+}

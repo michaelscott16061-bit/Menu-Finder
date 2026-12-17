@@ -1,0 +1,880 @@
+{
+  "slug": "bills",
+  "legacySlug": null,
+  "name": "Bill's",
+  "cuisine": "Casual Dining & Pub Chains",
+  "cuisineSlug": "casual-dining-and-pub-chains",
+  "subCuisines": [
+    "British All-Day Dining",
+    "Brunch & Pancakes",
+    "Burgers & Grill"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£25",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Bill's UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Bill's UK menu with 54 dishes, GBP prices, calorie counts, famous buttermilk pancakes, brunch plates, burgers, shawarmas, and vegan options.",
+  "summary": "Bill's is a British all-day restaurant chain founded in Lewes in 2001, celebrated for its vibrant decor, fluffy buttermilk pancake stacks, hearty brunches, and eclectic lunch and dinner menu spanning burgers, shawarmas, and seasonal British classics. Operating around 49–50 restaurants across England and Wales, typical mains and brunch plates cost £11.25 to £19.75 outside London, with a 20% UNiDAYS student discount and bottomless pancake offers.",
+  "sections": [
+    {
+      "id": "breakfast-and-brunch",
+      "title": "Breakfast & Brunch",
+      "description": "Served from morning opening (typically 8:00 AM weekdays, 9:00 AM Sundays), ranging from traditional fry-ups to plant-based plates and eggs hollandaise.",
+      "items": [
+        {
+          "name": "Traditional Breakfast",
+          "description": "Free-range eggs, smoked streaky bacon, Cumberland sausage, roasted plum tomatoes, mushrooms, hash browns, baked beans, and toast.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "1176 kcal",
+          "calories": 1176,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bill's Big Brunch",
+          "description": "Two fried free-range eggs, smoked streaky bacon, Cumberland sausage, roasted plum tomatoes, mushrooms, hash browns, baked beans, black pudding, and toast.",
+          "priceText": "£14.35–£16.50",
+          "priceMin": 14.35,
+          "priceMax": 16.5,
+          "caloriesText": "1351–1440 kcal",
+          "calories": 1440,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Mighty Brunch",
+          "description": "Two fried free-range eggs, smoked streaky bacon, two Cumberland sausages, roasted plum tomatoes, mushrooms, five hash browns, baked beans, two black pudding, and two slices of toast.",
+          "priceText": "£19.95–£22.40",
+          "priceMin": 19.95,
+          "priceMax": 22.4,
+          "caloriesText": "2282 kcal",
+          "calories": 2282,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Garden Plate",
+          "description": "Two poached free-range eggs, halloumi, roasted plum tomatoes, charred red peppers, smashed avocado, hollandaise, mushrooms, hash browns, baked beans, pea shoots, and toast.",
+          "priceText": "£14.35–£16.50",
+          "priceMin": 14.35,
+          "priceMax": 16.5,
+          "caloriesText": "1378 kcal",
+          "calories": 1378,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Plant Plate",
+          "description": "Plant-based bacon and sausage, scrambled tofu, roasted plum tomatoes, mushrooms, hash browns, baked beans, and toast.",
+          "priceText": "£14.35–£16.50",
+          "priceMin": 14.35,
+          "priceMax": 16.5,
+          "caloriesText": "1005 kcal",
+          "calories": 1005,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Eggs Benedict",
+          "description": "Two poached free-range eggs with Wiltshire ham and hollandaise sauce on a toasted English muffin (available with fries at brunch).",
+          "priceText": "£10.75–£13.75",
+          "priceMin": 10.75,
+          "priceMax": 13.75,
+          "caloriesText": "651–948 kcal",
+          "calories": 651,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Eggs Royale",
+          "description": "Two poached free-range eggs with smoked salmon and hollandaise sauce on a toasted English muffin.",
+          "priceText": "£11.75–£14.75",
+          "priceMin": 11.75,
+          "priceMax": 14.75,
+          "caloriesText": "710–932 kcal",
+          "calories": 710,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Eggs Florentine",
+          "description": "Two poached free-range eggs with wilted spinach and hollandaise sauce on a toasted English muffin.",
+          "priceText": "£10.75–£13.75",
+          "priceMin": 10.75,
+          "priceMax": 13.75,
+          "caloriesText": "866–1098 kcal",
+          "calories": 866,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Avocado on Sourdough with Poached Eggs",
+          "description": "Smashed avocado on toasted sourdough with two poached free-range eggs, harissa and lemon-dressed cherry tomatoes, coriander, and lime.",
+          "priceText": "£11.05–£12.50",
+          "priceMin": 11.05,
+          "priceMax": 12.5,
+          "caloriesText": "784 kcal",
+          "calories": 784,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Shakshuka Style Bowl",
+          "description": "Spiced tomato shakshuka with whipped labneh, feta, poached eggs, toasted flatbread, pickled onions, and chilli oil.",
+          "priceText": "£12.95–£14.45",
+          "priceMin": 12.95,
+          "priceMax": 14.45,
+          "caloriesText": "1101 kcal",
+          "calories": 1101,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "buttermilk-pancakes",
+      "title": "Buttermilk Pancakes",
+      "description": "Bill's signature fluffy stacks of 3 or 5 buttermilk pancakes served with syrup. Bottomless pancakes are also offered for £10.95 between 3–5 PM Saturday–Thursday.",
+      "items": [
+        {
+          "name": "Smoked Streaky Bacon Pancakes (5 Stack)",
+          "description": "Stack of five fluffy buttermilk pancakes topped with smoked streaky bacon and pancake syrup.",
+          "priceText": "£11.50–£13.25",
+          "priceMin": 11.5,
+          "priceMax": 13.25,
+          "caloriesText": "1472 kcal",
+          "calories": 1472,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Berries & Whipped Vanilla Cream Pancakes (5 Stack)",
+          "description": "Stack of five buttermilk pancakes topped with fresh berries, whipped vanilla cream, and pancake syrup.",
+          "priceText": "£11.50–£13.25",
+          "priceMin": 11.5,
+          "priceMax": 13.25,
+          "caloriesText": "1045 kcal",
+          "calories": 1045,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Biscoff Crumb, Maple & Banana Pancakes (5 Stack)",
+          "description": "Stack of five buttermilk pancakes layered with Lotus Biscoff crumb, sliced banana, and maple-style pancake syrup.",
+          "priceText": "£11.50–£13.25",
+          "priceMin": 11.5,
+          "priceMax": 13.25,
+          "caloriesText": "1425 kcal",
+          "calories": 1425,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Triple Choccy Pancakes (5 Stack)",
+          "description": "Stack of five buttermilk pancakes loaded with rich chocolate sauce and chocolate toppings.",
+          "priceText": "£11.50–£13.25",
+          "priceMin": 11.5,
+          "priceMax": 13.25,
+          "caloriesText": "1441 kcal",
+          "calories": 1441,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "starters-and-nibbles",
+      "title": "Starters & Nibbles",
+      "description": "Small plates and table nibbles ideal for sharing before mains.",
+      "items": [
+        {
+          "name": "Green Halkidiki Olives",
+          "description": "Marinated whole Greek Halkidiki green olives.",
+          "priceText": "£4.25–£4.80",
+          "priceMin": 4.25,
+          "priceMax": 4.8,
+          "caloriesText": "132 kcal",
+          "calories": 132,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bill's Spiced Tortillas",
+          "description": "Crisp spiced tortilla chips served with smoky tomato salsa and smashed avocado.",
+          "priceText": "£4.65–£5.25",
+          "priceMin": 4.65,
+          "priceMax": 5.25,
+          "caloriesText": "241 kcal",
+          "calories": 241,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Flatbread",
+          "description": "Warm grilled flatbread brushed with garlic & herb or chilli & maple glaze.",
+          "priceText": "£5.10–£5.85",
+          "priceMin": 5.1,
+          "priceMax": 5.85,
+          "caloriesText": "657–734 kcal",
+          "calories": 657,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Honey Mustard Mini Sausages",
+          "description": "Glazed mini pork sausages coated in sticky honey mustard.",
+          "priceText": "£4.95–£5.35",
+          "priceMin": 4.95,
+          "priceMax": 5.35,
+          "caloriesText": "532 kcal",
+          "calories": 532,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fried Halloumi with Chilli Honey",
+          "description": "Golden fried halloumi cheese drizzled with chilli honey and nigella seeds.",
+          "priceText": "£7.95–£9.00",
+          "priceMin": 7.95,
+          "priceMax": 9,
+          "caloriesText": "614 kcal",
+          "calories": 614,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bill's Chicken & Sesame Dumplings (Small)",
+          "description": "Crispy fried chicken and sesame dumplings served with Bill's spicy chutney.",
+          "priceText": "£7.95–£9.00",
+          "priceMin": 7.95,
+          "priceMax": 9,
+          "caloriesText": "310 kcal",
+          "calories": 310,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Calamari (Small)",
+          "description": "Lightly coated crispy calamari served with roast garlic and basil aioli.",
+          "priceText": "£8.75–£9.45",
+          "priceMin": 8.75,
+          "priceMax": 9.45,
+          "caloriesText": "529 kcal",
+          "calories": 529,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Duck Tostada",
+          "description": "Crispy shredded duck tossed in smoky tomato salsa on a crisp tostada with pickles and crumbled feta.",
+          "priceText": "£8.25–£9.00",
+          "priceMin": 8.25,
+          "priceMax": 9,
+          "caloriesText": "513 kcal",
+          "calories": 513,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Shiitake Mushroom Tostada",
+          "description": "Crispy pulled shiitake mushrooms tossed in smoky tomato salsa on a tostada with pickles and crumbled vegan feta.",
+          "priceText": "£8.25–£9.00",
+          "priceMin": 8.25,
+          "priceMax": 9,
+          "caloriesText": "650 kcal",
+          "calories": 650,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Wings (Small)",
+          "description": "Choice of Buffalo wings with blue cheese dip and celery, or honey & mustard wings with basil aioli.",
+          "priceText": "£8.50–£9.25",
+          "priceMin": 8.5,
+          "priceMax": 9.25,
+          "caloriesText": "813–991 kcal",
+          "calories": 813,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers-and-shawarmas",
+      "title": "Burgers & Shawarmas",
+      "description": "Burgers served with rosemary salted fries, plus Bill's signature unwrapped shawarmas with garlic flatbread, labneh, and houmous.",
+      "items": [
+        {
+          "name": "Bill's Classic Burger",
+          "description": "Beef patty in a linseed bun with tomato, lettuce, pickles, secret burger sauce, red onion, and rosemary salted fries.",
+          "priceText": "£15.40–£18.70",
+          "priceMin": 15.4,
+          "priceMax": 18.7,
+          "caloriesText": "1226 kcal",
+          "calories": 1226,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bill's Buttermilk Chicken Burger",
+          "description": "Crispy crumbed chicken breast in a linseed bun with creamy coleslaw, chipotle mayo, tomato, and rosemary salted fries.",
+          "priceText": "£16.50–£19.20",
+          "priceMin": 16.5,
+          "priceMax": 19.2,
+          "caloriesText": "1362 kcal",
+          "calories": 1362,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "BBQ Bourbon Beef Burger",
+          "description": "Beef burger topped with pulled BBQ beef brisket, cheddar, house pickles, Kentucky Bourbon glaze, and rosemary salted fries.",
+          "priceText": "£16.95–£19.75",
+          "priceMin": 16.95,
+          "priceMax": 19.75,
+          "caloriesText": "1423 kcal",
+          "calories": 1423,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Burger",
+          "description": "Grilled halloumi with chargrilled red peppers, houmous, red onion, sweet chilli sauce, and pea shoots in a linseed bun with garlic aioli and fries.",
+          "priceText": "£14.95–£17.00",
+          "priceMin": 14.95,
+          "priceMax": 17,
+          "caloriesText": "1570 kcal",
+          "calories": 1570,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dirty Vegan Burger",
+          "description": "Plant-based burger patty topped with vegan cheese slice, burger sauce, lettuce, tomato, and red onion in a vegan brioche bun with rosemary salted fries.",
+          "priceText": "£15.95–£18.70",
+          "priceMin": 15.95,
+          "priceMax": 18.7,
+          "caloriesText": "1473 kcal",
+          "calories": 1473,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Shawarma",
+          "description": "Unwrapped herb- and spice-marinated chicken shawarma served with garlic flatbread, chopped salad, house pickles, chillies, labneh, and houmous.",
+          "priceText": "£15.50–£19.20",
+          "priceMin": 15.5,
+          "priceMax": 19.2,
+          "caloriesText": "1088 kcal",
+          "calories": 1088,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halloumi Shawarma",
+          "description": "Unwrapped spiced halloumi shawarma served with garlic flatbread, chopped salad, house pickles, chillies, labneh, and houmous.",
+          "priceText": "£15.50–£18.70",
+          "priceMin": 15.5,
+          "priceMax": 18.7,
+          "caloriesText": "1689 kcal",
+          "calories": 1689,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pulled Shiitake Mushroom Shawarma",
+          "description": "Unwrapped spiced pulled shiitake mushroom shawarma served with flatbread, chopped salad, house pickles, chillies, and houmous.",
+          "priceText": "£15.50–£18.10",
+          "priceMin": 15.5,
+          "priceMax": 18.1,
+          "caloriesText": "1689 kcal",
+          "calories": 1689,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "mains-and-salads",
+      "title": "Mains & Salads",
+      "description": "All-day British and Mediterranean mains, steaks, and grain bowls.",
+      "items": [
+        {
+          "name": "Chicken Schnitzel",
+          "description": "Crispy breaded chicken schnitzel topped with a fried egg, garlic butter, and crispy capers, served with creamy hispi cabbage slaw and skin-on fries.",
+          "priceText": "£17.50–£19.75",
+          "priceMin": 17.5,
+          "priceMax": 19.75,
+          "caloriesText": "1498 kcal",
+          "calories": 1498,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pan-Fried Sea Bass",
+          "description": "Pan-fried sea bass fillets with ancient grains, roasted butternut squash, tomato, caper and avocado salsa, lime, and coriander.",
+          "priceText": "£17.95–£21.90",
+          "priceMin": 17.95,
+          "priceMax": 21.9,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bill's Fish Pie",
+          "description": "Classic creamy fish pie topped with golden mash and served with seasonal greens.",
+          "priceText": "£17.45",
+          "priceMin": 17.45,
+          "priceMax": 17.45,
+          "caloriesText": "857 kcal",
+          "calories": 857,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chargrilled Black Angus Sirloin Steak",
+          "description": "Aged sirloin steak served with rosemary salted fries, garlic butter, roast tomato, onion rings, and dressed pea shoots.",
+          "priceText": "£26.95–£31.95",
+          "priceMin": 26.95,
+          "priceMax": 31.95,
+          "caloriesText": "1064 kcal",
+          "calories": 1064,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Roasted Aubergine Steak",
+          "description": "Roasted aubergine glazed with harissa and date molasses, served with ancient grains, houmous, crumbled feta, pickled onions, and toasted seeds.",
+          "priceText": "£16.50–£18.70",
+          "priceMin": 16.5,
+          "priceMax": 18.7,
+          "caloriesText": "1353 kcal",
+          "calories": 1353,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Bill's Mac & Cheese (Main)",
+          "description": "Rich and creamy baked macaroni cheese, customisable with beef brisket, buffalo chicken, or truffle mushroom toppings.",
+          "priceText": "£13.95–£15.95",
+          "priceMin": 13.95,
+          "priceMax": 15.95,
+          "caloriesText": "809 kcal",
+          "calories": 809,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Hippy Bowl",
+          "description": "Ancient grains, avocado, roasted squash, harissa cherry tomatoes, baby spinach, basil pesto, tenderstem broccoli, pickled onions, and crispy tortillas.",
+          "priceText": "£14.95–£17.00",
+          "priceMin": 14.95,
+          "priceMax": 17,
+          "caloriesText": "809 kcal",
+          "calories": 809,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Caesar Salad",
+          "description": "Chopped romaine lettuce and spinach tossed in creamy Caesar dressing with crispy capers, focaccia croutons, and Italian hard cheese.",
+          "priceText": "£14.25–£15.95",
+          "priceMin": 14.25,
+          "priceMax": 15.95,
+          "caloriesText": "647 kcal",
+          "calories": 647,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-loaded-fries",
+      "title": "Sides & Loaded Fries",
+      "description": "Fries, greens, and indulgent loaded fries or hash browns.",
+      "items": [
+        {
+          "name": "Rosemary Salted Fries",
+          "description": "Crisp skin-on fries seasoned with Bill's rosemary salt.",
+          "priceText": "£4.50–£4.75",
+          "priceMin": 4.5,
+          "priceMax": 4.75,
+          "caloriesText": "294 kcal",
+          "calories": 294,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweet Potato Fries",
+          "description": "Crisp sweet potato fries.",
+          "priceText": "£4.95–£5.25",
+          "priceMin": 4.95,
+          "priceMax": 5.25,
+          "caloriesText": "315 kcal",
+          "calories": 315,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings",
+          "description": "Crispy battered onion rings finished with fennel and nigella seeds.",
+          "priceText": "£4.75–£5.25",
+          "priceMin": 4.75,
+          "priceMax": 5.25,
+          "caloriesText": "289 kcal",
+          "calories": 289,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bill's House Salad",
+          "description": "Fresh green salad tossed with Bill's house dressing.",
+          "priceText": "£4.65–£5.25",
+          "priceMin": 4.65,
+          "priceMax": 5.25,
+          "caloriesText": "217 kcal",
+          "calories": 217,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roasted Tenderstem Broccoli",
+          "description": "Charred Tenderstem broccoli with garlic butter, pumpkin seeds, and lemon.",
+          "priceText": "£5.50–£6.35",
+          "priceMin": 5.5,
+          "priceMax": 6.35,
+          "caloriesText": "191 kcal",
+          "calories": 191,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle Cheese Loaded Fries",
+          "description": "Rosemary salted fries drizzled with truffle oil and topped with truffle cheese sauce, truffle mayo, Italian hard cheese, and chives.",
+          "priceText": "£6.50–£7.40",
+          "priceMin": 6.5,
+          "priceMax": 7.4,
+          "caloriesText": "647 kcal",
+          "calories": 647,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Triple Cheese & Bacon Loaded Fries",
+          "description": "Fries topped with melted cheese, cheese sauce, crispy bacon, crispy onion, chilli flakes, and chives.",
+          "priceText": "£6.50–£7.40",
+          "priceMin": 6.5,
+          "priceMax": 7.4,
+          "caloriesText": "912 kcal",
+          "calories": 912,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Desserts, Coffee & Cold-Pressed Juices",
+      "description": "Bill's signature puddings alongside speciality coffees (dairy-free milks at no extra charge) and cold-pressed juices.",
+      "items": [
+        {
+          "name": "Bill's Flowerpot",
+          "description": "Signature dessert served in a terracotta-style pot with chocolate soil, mousse, and seasonal flavours.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "474 kcal",
+          "calories": 474,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Triple Chocolate Brownie",
+          "description": "Warm triple chocolate brownie served with chocolate sauce and vanilla ice cream.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "775 kcal",
+          "calories": 775,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Warm date and toffee sponge served with rich toffee sauce and vanilla ice cream.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "739 kcal",
+          "calories": 739,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate & Salted Caramel Tart",
+          "description": "Rich dark chocolate and salted caramel ganache tart.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "451 kcal",
+          "calories": 451,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mini Cinnamon Doughnuts",
+          "description": "Warm cinnamon-sugar dusted mini doughnuts served with dipping sauces.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "764 kcal",
+          "calories": 764,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White / Latte / Cappuccino",
+          "description": "Freshly brewed espresso coffee with steamed milk (soya, oat, or coconut milk available at no extra charge).",
+          "priceText": "£4.05–£4.25",
+          "priceMin": 4.05,
+          "priceMax": 4.25,
+          "caloriesText": "82–92 kcal",
+          "calories": 82,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Supergreens Cold-Pressed Juice",
+          "description": "Cold-pressed blend of apple, cucumber, pineapple, spinach, kale, lime, and ginger.",
+          "priceText": "£5.50–£6.10",
+          "priceMin": 5.5,
+          "priceMax": 6.1,
+          "caloriesText": "138 kcal",
+          "calories": 138,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-and-pancakes",
+      "title": "Bill's Deals, Bottomless Pancakes & Student Discount",
+      "paragraphs": [
+        "Bill's is one of the UK's strongest value all-day dining chains for weekday treats and brunch promotions. Highlights include Bottomless Pancakes for £10.95 (Saturday to Thursday, 3–5 PM), £5 Pancake Fridays with any drink purchase on selected Fridays, and a 20% UNiDAYS student discount on total bills.",
+        "Menu pricing varies by price band across the estate: regional England and Wales restaurants sit at the lower end of the ranges shown above, while central London and the Heathrow Terminal 2 airport restaurant carry higher menu pricing."
+      ],
+      "bullets": [
+        "20% off total bill for students with UNiDAYS (check current day/time exclusions)",
+        "Bottomless Pancakes for £10.95 between 3:00 PM and 5:00 PM (Saturday–Thursday)",
+        "Newsletter sign-up offers 10% off for new subscribers plus a free birthday bottle of Prosecco or pancake stack with a main meal"
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegan, Gluten-Free & Allergen Information",
+      "paragraphs": [
+        "Bill's caters well for vegetarian and plant-based diners across every daypart, including The Plant Plate breakfast, vegan buttermilk pancake stacks, the Dirty Vegan Burger, and the Pulled Shiitake Mushroom Shawarma. Soya, oat, and coconut milks are offered at no extra cost for coffees.",
+        "Bill's also publishes a dedicated gluten-free menu with kitchen processes in place for items marked GF, though guests with severe allergies should always alert their server and consult the online allergen portal."
+      ],
+      "bullets": [
+        "Bill's restaurants are cashless across the UK",
+        "Deliveroo delivery is available from 47 Bill's restaurants (delivery prices can be 10–20% higher than dine-in)"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Bill's cost in the UK?",
+      "answer": "A typical meal at Bill's costs £15 to £25 per person. Breakfast and brunch plates range from £10.75 to £16.50, buttermilk pancake stacks cost £11.50 to £13.25, and burgers, shawarmas, and main courses sit between £14.95 and £21.90 (with steaks up to £31.95 at higher price-band sites)."
+    },
+    {
+      "question": "What time does Bill's serve breakfast and brunch?",
+      "answer": "Most Bill's restaurants open at 8:00 AM Monday to Saturday and 9:00 AM on Sundays. Weekday breakfast typically runs until 11:30 AM, while core brunch dishes (such as Bill's Big Brunch, Eggs Hollandaise, and Buttermilk Pancakes) remain available on the all-day menu."
+    },
+    {
+      "question": "Does Bill's offer bottomless pancakes?",
+      "answer": "Yes. Bill's runs Bottomless Pancakes for £10.95 between 3:00 PM and 5:00 PM, Saturday to Thursday, with flavours including Berries & Whipped Cream, Biscoff Crumb Maple & Banana, Triple Choccy, and Smoked Streaky Bacon."
+    },
+    {
+      "question": "Does Bill's offer a student discount?",
+      "answer": "Yes. Students can claim 20% off their total bill at Bill's using UNiDAYS. Terms and excluded dates (such as peak festive periods) apply."
+    },
+    {
+      "question": "Is Bill's halal?",
+      "answer": "Bill's is not a halal-certified chain overall and serves pork and non-halal meats across its standard menu. Diners looking for halal options should confirm with their individual local branch or choose from the extensive vegetarian, vegan, and fish dishes."
+    },
+    {
+      "question": "Does Bill's have good vegan and gluten-free options?",
+      "answer": "Yes. Vegan highlights include The Plant Plate, vegan buttermilk pancake stacks, Crispy Shiitake Mushroom Tostada, Dirty Vegan Burger, and Pulled Shiitake Mushroom Shawarma. Bill's also offers a dedicated gluten-free menu and free dairy-free milk alternatives for hot drinks."
+    }
+  ],
+  "locations": {
+    "summary": "Bill's operates around 50 restaurants across England and Wales, concentrated in London, the South East, East of England, and major regional cities — including its original 2001 site in Lewes and its Heathrow Terminal 2 airport restaurant opened in spring 2026.",
+    "branches": [
+      "56 Cliffe High Street, Lewes, BN7 2AN — The original Bill's site founded in East Sussex in 2001.",
+      "36–44 Brewer Street, Soho, London, W1F 9TB — Bustling central London flagship open until midnight on weekends.",
+      "3 Hardman Square, Spinningfields, Manchester, M3 3EB — City-centre all-day dining branch.",
+      "1 Albion Place, Leeds, LS1 6JL — Central Leeds restaurant near Trinity shopping centre.",
+      "7–8 Cheap Street, Bath, BA1 1NE — Historic city-centre branch near Bath Abbey."
+    ]
+  },
+  "relatedSlugs": [
+    "nandos",
+    "jd-wetherspoon",
+    "honest-burger",
+    "las-iguanas"
+  ],
+  "sources": [
+    "https://bills-website.co.uk/menus/",
+    "https://bills-website.co.uk/",
+    "https://bills-website.co.uk/locations/",
+    "https://www.heathrow.com/content/dam/heathrow/web/common/documents/at-the-airport/restaurants-a-z/bills-main-menu.pdf",
+    "https://menuspot.uk/menu/bills-victoria/"
+  ],
+  "stats": {
+    "totalItems": 54,
+    "totalSections": 7,
+    "minPrice": 4.05,
+    "maxPrice": 26.95,
+    "avgMainPrice": 12.69,
+    "avgCalories": 876,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 33,
+    "veganCount": 10,
+    "gfCount": 2
+  }
+}

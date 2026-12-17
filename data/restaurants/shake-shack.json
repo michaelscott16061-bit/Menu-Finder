@@ -1,0 +1,755 @@
+{
+  "slug": "shake-shack",
+  "legacySlug": null,
+  "name": "Shake Shack",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "American Burgers",
+    "Milkshakes",
+    "Craft Burgers"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£14–£22",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Shake Shack UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Shake Shack UK menu with 44 items, GBP prices, verified calorie counts, ShackBurgers, crinkle-cut fries, hand-spun shakes & dietary info.",
+  "summary": "Shake Shack brings New York's modern roadside burger stand to the UK, serving 100% grass-fed Aberdeen Angus beef burgers on toasted Wildfarmed potato buns, crinkle-cut fries, crispy chicken, and rich Jersey Dairy frozen custard shakes. Burgers typically cost £9.95 to £15.85 depending on dine-in versus delivery and single versus double patties, with most meals averaging £15–£22.",
+  "sections": [
+    {
+      "id": "burgers",
+      "title": "Burgers",
+      "description": "100% Aberdeen Angus beef burgers cooked medium unless requested otherwise on toasted potato buns. Price ranges reflect typical England dine-in to delivery app rates.",
+      "items": [
+        {
+          "name": "ShackBurger",
+          "description": "Cheeseburger topped with lettuce, tomato, and signature ShackSauce on a toasted potato bun.",
+          "priceText": "£9.95–£12.25",
+          "priceMin": 9.95,
+          "priceMax": 12.25,
+          "caloriesText": "528 kcal",
+          "calories": 528,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Double ShackBurger",
+          "description": "Double Aberdeen Angus cheeseburger with lettuce, tomato, and ShackSauce.",
+          "priceText": "£12.95–£15.05",
+          "priceMin": 12.95,
+          "priceMax": 15.05,
+          "caloriesText": "799 kcal",
+          "calories": 799,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Triple ShackBurger",
+          "description": "Triple cheeseburger stacked with three Angus beef patties, lettuce, tomato, and ShackSauce.",
+          "priceText": "£15.45–£17.85",
+          "priceMin": 15.45,
+          "priceMax": 17.85,
+          "caloriesText": "1096 kcal",
+          "calories": 1096,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "SmokeShack",
+          "description": "Cheeseburger topped with applewood-smoked bacon, chopped cherry peppers, and ShackSauce.",
+          "priceText": "£10.95–£13.05",
+          "priceMin": 10.95,
+          "priceMax": 13.05,
+          "caloriesText": "642 kcal",
+          "calories": 642,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Double SmokeShack",
+          "description": "Double cheeseburger with applewood-smoked bacon, chopped cherry peppers, and ShackSauce.",
+          "priceText": "£13.75–£15.85",
+          "priceMin": 13.75,
+          "priceMax": 15.85,
+          "caloriesText": "915 kcal",
+          "calories": 915,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "ShackMeister",
+          "description": "Cheeseburger topped with crispy ShackMeister Ale-marinated shallots and ShackSauce.",
+          "priceText": "£10.45–£12.55",
+          "priceMin": 10.45,
+          "priceMax": 12.55,
+          "caloriesText": "710 kcal",
+          "calories": 710,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Double ShackMeister",
+          "description": "Double cheeseburger with crispy ShackMeister Ale-marinated shallots and ShackSauce.",
+          "priceText": "£13.25–£15.35",
+          "priceMin": 13.25,
+          "priceMax": 15.35,
+          "caloriesText": "983 kcal",
+          "calories": 983,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Shack Stack",
+          "description": "Cheeseburger topped with a crisp-fried cheese-filled 'Shroom Burger, lettuce, tomato, and ShackSauce.",
+          "priceText": "£13.25–£15.25",
+          "priceMin": 13.25,
+          "priceMax": 15.25,
+          "caloriesText": "1020 kcal",
+          "calories": 1020,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Cheeseburger",
+          "description": "Classic Aberdeen Angus cheeseburger customisable with lettuce, tomato, pickle, or onion.",
+          "priceText": "£9.45–£11.75",
+          "priceMin": 9.45,
+          "priceMax": 11.75,
+          "caloriesText": "455 kcal",
+          "calories": 455,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Double Cheeseburger",
+          "description": "Double Angus cheeseburger with optional lettuce, tomato, pickle, or onion.",
+          "priceText": "£12.45–£14.55",
+          "priceMin": 12.45,
+          "priceMax": 14.55,
+          "caloriesText": "727 kcal",
+          "calories": 727,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Big Shack",
+          "description": "Two Aberdeen Angus cheeseburgers stacked on a three-layer toasted potato bun with lettuce, pickles, onions, tomatoes, and secret sauce.",
+          "priceText": "£13.95–£16.15",
+          "priceMin": 13.95,
+          "priceMax": 16.15,
+          "caloriesText": "1008 kcal",
+          "calories": 1008,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Black Truffle Burger",
+          "description": "Seasonal Emmental cheeseburger topped with black truffle sauce, rocket, and crispy shallots.",
+          "priceText": "£11.45–£13.45",
+          "priceMin": 11.45,
+          "priceMax": 13.45,
+          "caloriesText": "663 kcal",
+          "calories": 663,
+          "dietary": [],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "veggie-vegan-hot-dogs",
+      "title": "Veggie, Vegan & Flat-Top Dogs",
+      "description": "Meat-free burgers including the signature 'Shroom Burger and chef Neil Rankin's plant-based Crispy Shallot Burger, plus 100% beef hot dogs.",
+      "items": [
+        {
+          "name": "'Shroom Burger",
+          "description": "Crisp-fried portobello mushroom filled with melted cheddar and Muenster cheese, lettuce, tomato, and ShackSauce.",
+          "priceText": "£9.75–£11.75",
+          "priceMin": 9.75,
+          "priceMax": 11.75,
+          "caloriesText": "468 kcal",
+          "calories": 468,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Shallot Burger (Vegan)",
+          "description": "Bespoke plant-based patty developed with chef Neil Rankin, topped with smoky vegan cheddar, beer-marinated crispy shallots, lettuce, and Dijonnaise.",
+          "priceText": "£10.25–£12.25",
+          "priceMin": 10.25,
+          "priceMax": 12.25,
+          "caloriesText": "584 kcal",
+          "calories": 584,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Cheese",
+          "description": "Melted American cheese inside an inverted grilled potato bun.",
+          "priceText": "£6.25–£7.85",
+          "priceMin": 6.25,
+          "priceMax": 7.85,
+          "caloriesText": "301 kcal",
+          "calories": 301,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat-Top Beef Hot Dog",
+          "description": "Authentic German-style 100% beef hot dog split and griddled crisp in a toasted potato roll.",
+          "priceText": "£6.45–£7.85",
+          "priceMin": 6.45,
+          "priceMax": 7.85,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "title": "Chicken",
+      "description": "100% cage-free, Red Tractor Assured chicken breast, crisp-fried to order.",
+      "items": [
+        {
+          "name": "Chicken Shack",
+          "description": "Crispy chicken breast fillet topped with shredded lettuce, pickles, and buttermilk herb mayo on a toasted potato bun.",
+          "priceText": "£10.25–£12.25",
+          "priceMin": 10.25,
+          "priceMax": 12.25,
+          "caloriesText": "458 kcal",
+          "calories": 458,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Buffalo Chicken Burger",
+          "description": "Crispy chicken breast tossed in spicy Buffalo sauce with buttermilk ranch, pickles, and shredded lettuce.",
+          "priceText": "£11.25–£13.25",
+          "priceMin": 11.25,
+          "priceMax": 13.25,
+          "caloriesText": "514 kcal",
+          "calories": 514,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Black Truffle Chicken",
+          "description": "Seasonal crispy chicken breast with pickled red onions, rocket, and black truffle sauce.",
+          "priceText": "£11.45–£13.45",
+          "priceMin": 11.45,
+          "priceMax": 13.45,
+          "caloriesText": "561 kcal",
+          "calories": 561,
+          "dietary": [],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Chicken Bites (6-Count)",
+          "description": "Six crispy 100% chicken breast pieces served with honey mustard or BBQ dipping sauce.",
+          "priceText": "£6.95–£8.75",
+          "priceMin": 6.95,
+          "priceMax": 8.75,
+          "caloriesText": "328 kcal",
+          "calories": 328,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Bites (10-Count)",
+          "description": "Ten crispy chicken breast bites served with honey mustard or BBQ dipping sauce.",
+          "priceText": "£8.95–£10.75",
+          "priceMin": 8.95,
+          "priceMax": 10.75,
+          "caloriesText": "517 kcal",
+          "calories": 517,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fries-sides-sauces",
+      "title": "Crinkle-Cut Fries, Sides & Sauces",
+      "description": "Iconic crinkle-cut fries, beer-battered onion rings, and house-made dipping pots. Note: fries are cooked in shared fryers and are not gluten-free.",
+      "items": [
+        {
+          "name": "Crinkle-Cut Fries",
+          "description": "Crispy, lightly salted crinkle-cut Yukon potato fries.",
+          "priceText": "£4.45–£5.95",
+          "priceMin": 4.45,
+          "priceMax": 5.95,
+          "caloriesText": "464 kcal",
+          "calories": 464,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese Fries",
+          "description": "Crinkle-cut fries served with Shake Shack's cheddar and American cheese sauce.",
+          "priceText": "£5.45–£6.95",
+          "priceMin": 5.45,
+          "priceMax": 6.95,
+          "caloriesText": "685 kcal",
+          "calories": 685,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bacon Cheese Fries",
+          "description": "Crinkle-cut fries topped with Shack cheese sauce and applewood-smoked bacon.",
+          "priceText": "£6.45–£7.95",
+          "priceMin": 6.45,
+          "priceMax": 7.95,
+          "caloriesText": "741 kcal",
+          "calories": 741,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Black Truffle Fries",
+          "description": "Seasonal crinkle-cut fries topped with black truffle sauce, crispy shallots, and spring onions.",
+          "priceText": "£6.95–£8.45",
+          "priceMin": 6.95,
+          "priceMax": 8.45,
+          "caloriesText": "696 kcal",
+          "calories": 696,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Onion Rings",
+          "description": "Crispy beer-battered sweet Spanish onion rings served with tangy sour cream and onion dip.",
+          "priceText": "£5.45–£6.49",
+          "priceMin": 5.45,
+          "priceMax": 6.49,
+          "caloriesText": "603 kcal",
+          "calories": 603,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Homemade ShackSauce Dip",
+          "description": "Signature creamy, tangy burger dipping sauce.",
+          "priceText": "£0.85–£1.00",
+          "priceMin": 0.85,
+          "priceMax": 1,
+          "caloriesText": "196 kcal",
+          "calories": 196,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Shack Cheese Sauce Dip",
+          "description": "Pot of warm cheddar and American cheese dipping sauce.",
+          "priceText": "£0.85–£1.00",
+          "priceMin": 0.85,
+          "priceMax": 1,
+          "caloriesText": "218 kcal",
+          "calories": 218,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "shakes-frozen-custard",
+      "title": "Hand-Spun Shakes & Frozen Custard",
+      "description": "Made in-house daily using rich Jersey Dairy milk, cream, real cane sugar, and cage-free egg yolk. Dairy-free shakes are not currently available in the UK.",
+      "items": [
+        {
+          "name": "Vanilla Shake",
+          "description": "Hand-spun Jersey Dairy vanilla frozen custard milkshake.",
+          "priceText": "£6.45–£8.10",
+          "priceMin": 6.45,
+          "priceMax": 8.1,
+          "caloriesText": "636 kcal",
+          "calories": 636,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Shake",
+          "description": "Hand-spun chocolate frozen custard milkshake.",
+          "priceText": "£6.45–£8.10",
+          "priceMin": 6.45,
+          "priceMax": 8.1,
+          "caloriesText": "577 kcal",
+          "calories": 577,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Black & White Shake",
+          "description": "Vanilla frozen custard blended with rich chocolate fudge sauce.",
+          "priceText": "£6.45–£8.10",
+          "priceMin": 6.45,
+          "priceMax": 8.1,
+          "caloriesText": "778 kcal",
+          "calories": 778,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Cookies & Cream Shake",
+          "description": "Hand-spun vanilla frozen custard blended with chocolate cookie pieces.",
+          "priceText": "£6.45–£8.10",
+          "priceMin": 6.45,
+          "priceMax": 8.1,
+          "caloriesText": "963 kcal",
+          "calories": 963,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Strawberry Shake",
+          "description": "Hand-spun vanilla frozen custard blended with real strawberry purée.",
+          "priceText": "£6.45–£8.10",
+          "priceMin": 6.45,
+          "priceMax": 8.1,
+          "caloriesText": "701 kcal",
+          "calories": 701,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Shake",
+          "description": "Hand-spun vanilla frozen custard swirled with rich salted caramel.",
+          "priceText": "£6.45–£8.10",
+          "priceMin": 6.45,
+          "priceMax": 8.1,
+          "caloriesText": "785 kcal",
+          "calories": 785,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coffee Shake",
+          "description": "Hand-spun vanilla frozen custard blended with chilled espresso.",
+          "priceText": "£6.45–£8.10",
+          "priceMin": 6.45,
+          "priceMax": 8.1,
+          "caloriesText": "682 kcal",
+          "calories": 682,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hazelnut Chocolate Crunch Shake",
+          "description": "Seasonal vanilla custard blended with chocolate hazelnut spread and chopped hazelnuts in a crackable dark chocolate shell.",
+          "priceText": "£7.45–£9.00",
+          "priceMin": 7.45,
+          "priceMax": 9,
+          "caloriesText": "1207 kcal",
+          "calories": 1207,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks-beer-wine",
+      "title": "Soft Drinks, Lemonade, Coffee & Beer",
+      "description": "House-made lemonades, freshly brewed iced tea, soft drinks, Sombra Brazilian coffee, and craft beers.",
+      "items": [
+        {
+          "name": "Fresh Lemonade (Regular)",
+          "description": "Made in-house daily with real lemon juice and cane sugar.",
+          "priceText": "£4.25–£5.40",
+          "priceMin": 4.25,
+          "priceMax": 5.4,
+          "caloriesText": "220 kcal",
+          "calories": 220,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fifty/Fifty (Regular)",
+          "description": "Half house-made lemonade and half freshly brewed iced tea.",
+          "priceText": "£4.25–£5.40",
+          "priceMin": 4.25,
+          "priceMax": 5.4,
+          "caloriesText": "107 kcal",
+          "calories": 107,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Brewed Iced Tea (Regular)",
+          "description": "Unsweetened black iced tea brewed fresh each day.",
+          "priceText": "£4.25–£5.40",
+          "priceMin": 4.25,
+          "priceMax": 5.4,
+          "caloriesText": "19 kcal",
+          "calories": 19,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sparkling Blood Orange Lemonade (Regular)",
+          "description": "Real blood orange purée mixed with sparkling house-made lemonade.",
+          "priceText": "£4.50–£5.65",
+          "priceMin": 4.5,
+          "priceMax": 5.65,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Coca-Cola / Coke Zero / Diet Coke (330ml Can)",
+          "description": "Chilled 330ml soft drink can (144 kcal for regular Coke; 0 kcal for Zero/Diet).",
+          "priceText": "£2.15–£2.85",
+          "priceMin": 2.15,
+          "priceMax": 2.85,
+          "caloriesText": "0–144 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White / Latte",
+          "description": "Single-origin Sombra Brazilian espresso with steamed milk.",
+          "priceText": "£3.45–£4.05",
+          "priceMin": 3.45,
+          "priceMax": 4.05,
+          "caloriesText": "156–194 kcal",
+          "calories": 156,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Brooklyn Pilsner (440ml)",
+          "description": "Crisp 4.8% ABV pilsner brewed for Shake Shack.",
+          "priceText": "£5.75–£6.45",
+          "priceMin": 5.75,
+          "priceMax": 6.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Estrella Galicia (330ml)",
+          "description": "Spanish lager (4.7% ABV).",
+          "priceText": "£5.25–£6.05",
+          "priceMin": 5.25,
+          "priceMax": 6.05,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "student-discount-breakfast",
+      "title": "Student Discount, Breakfast & Pricing Tips",
+      "paragraphs": [
+        "Shake Shack sits at the premium end of the UK burger market, with burgers sold à la carte rather than in standard combo meals. Students with a valid student ID receive 20% off food and drink in-Shack across UK branches, making dine-in notably better value than third-party delivery apps (where items typically carry a 15%–20% markup).",
+        "A dedicated Shake Shack breakfast menu featuring freshly made egg, sausage, cheese, and bacon breakfast burgers is served exclusively at four transport and commuter locations: Mansion House, Canary Wharf, King's Cross St Pancras, and Gatwick Airport."
+      ],
+      "bullets": [
+        "Students get 20% off food and drink in-store with a valid student ID.",
+        "Shake Shack UK has retired Click & Collect; orders are dine-in/takeaway at the counter or via Deliveroo, Uber Eats, and Just Eat.",
+        "Dogs are welcome at most Shacks (excluding Gatwick and Cardiff), with a Woof menu offering Pooch-ini and Bag O' Bones biscuits."
+      ]
+    },
+    {
+      "id": "dietary-halal-gluten",
+      "title": "Halal Status, Vegan & Gluten-Free Notes",
+      "paragraphs": [
+        "In all UK Shake Shack restaurants, the Aberdeen Angus beef patties and 100% chicken breast are Halal-certified as raw products, and Manchester Trafford Centre also offers Halal-certified turkey bacon. However, because pork bacon is cooked and served in the same kitchens, Shake Shack UK states it is not a fully Halal-certified restaurant.",
+        "For plant-based diners, the Crispy Shallot Burger (created with chef Neil Rankin) and Crinkle-Cut Fries are vegan, though hand-spun milkshakes are dairy-only. Standard potato buns contain gluten, and fries are cooked in shared fryers, so Shake Shack offers bun-less lettuce-wrapped burgers but cannot guarantee a 100% gluten-free environment."
+      ],
+      "bullets": [
+        "Raw beef patties and chicken breast are Halal-certified across UK Shacks, though kitchens are shared with pork bacon.",
+        "Crinkle-cut fries are NOT gluten-free due to shared fryer cross-contamination.",
+        "No dairy-free or vegan milkshakes are currently offered on the UK menu."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Shake Shack UK cost?",
+      "answer": "Because items are ordered individually rather than as combos, a ShackBurger (£9.95–£12.25), Crinkle-Cut Fries (£4.45–£5.95), and a Fresh Lemonade or Shake (£4.25–£8.10) typically comes to £18–£24 per person, with delivery app prices sitting at the upper end of each range."
+    },
+    {
+      "question": "Is Shake Shack UK halal?",
+      "answer": "All Shake Shack UK beef patties and chicken breast fillets are Halal-certified as raw products, and the Manchester Trafford Centre branch also stocks Halal turkey bacon. However, pork bacon is served in the same kitchens, so Shake Shack UK states its restaurants are not exclusively Halal-certified."
+    },
+    {
+      "question": "Does Shake Shack UK offer a student discount?",
+      "answer": "Yes. Students can get 20% off food and drink in-store at UK Shake Shack restaurants by showing a valid student ID."
+    },
+    {
+      "question": "What vegan and vegetarian options are on the Shake Shack UK menu?",
+      "answer": "Vegetarians can order the 'Shroom Burger, Grilled Cheese, Crinkle-Cut Fries, Cheese Fries, Onion Rings, and all hand-spun shakes. Vegans can choose the Crispy Shallot Burger (made with a plant-based patty and vegan cheddar), Crinkle-Cut Fries, and house-made lemonades."
+    },
+    {
+      "question": "Are Shake Shack UK fries gluten-free?",
+      "answer": "No. Shake Shack UK confirms that its crinkle-cut fries are not gluten-free because they are cooked in shared fryers alongside gluten-containing items. Burgers can be requested bun-less in a lettuce wrap, though cross-contamination cannot be ruled out."
+    },
+    {
+      "question": "Does Shake Shack UK serve breakfast?",
+      "answer": "Yes, but only at four UK sites: Mansion House, Canary Wharf, King's Cross St Pancras, and Gatwick Airport North Terminal."
+    }
+  ],
+  "locations": {
+    "summary": "Shake Shack operates around 20 UK restaurants across Greater London (including Covent Garden, Leicester Square, Oxford Street, Canary Wharf, Victoria, Clapham, Camden, and Mansion House) plus regional branches in Birmingham, Manchester, Cardiff, Oxford, Cambridge, Reading, and Gatwick Airport. Most branches open from 11:00 AM until 10:00 PM–11:30 PM, with Leicester Square open late into the early morning.",
+    "branches": [
+      "24 Market Building, The Piazza, Covent Garden, London, WC2E 8RD — Shake Shack's original UK flagship.",
+      "Unit 32 & 33, Grand Central, Birmingham, B2 4PY — City-centre Shack above Birmingham New Street station.",
+      "Unit 3A, The Orient, The Trafford Centre, Manchester, M17 8AY — Regional flagship offering Halal turkey bacon.",
+      "33–34 Cornmarket Street, Oxford, OX1 3EZ — Central Oxford branch.",
+      "1–2 Petty Cury, Lion Yard, Cambridge, CB2 3NE — City-centre Cambridge Shack."
+    ]
+  },
+  "relatedSlugs": [
+    "five-guys",
+    "honest-burger",
+    "burger-king",
+    "popeyes"
+  ],
+  "sources": [
+    "https://www.shakeshack.co.uk/menu/",
+    "https://www.shakeshack.co.uk/faqs/",
+    "https://www.shakeshack.co.uk/locations/",
+    "https://www.shakeshack.co.uk/wp-content/uploads/2026/05/Shake-Shack-Allergens-Info-May-2026.pdf",
+    "https://deliveroo.co.uk/menu/london/the-city/shake-shack-mansion-house"
+  ],
+  "stats": {
+    "totalItems": 44,
+    "totalSections": 6,
+    "minPrice": 0.85,
+    "maxPrice": 15.45,
+    "avgMainPrice": 10.98,
+    "avgCalories": 591,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 25,
+    "veganCount": 9,
+    "gfCount": 5
+  }
+}

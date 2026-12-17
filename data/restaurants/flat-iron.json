@@ -1,0 +1,810 @@
+{
+  "slug": "flat-iron",
+  "legacySlug": null,
+  "name": "Flat Iron",
+  "cuisine": "Steak, Wings & American Style",
+  "cuisineSlug": "steak-wings-and-american-style",
+  "subCuisines": [
+    "Steakhouse",
+    "British Beef",
+    "Casual Grill"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£20–£30",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Flat Iron UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "View the complete Flat Iron UK menu with 43 items, verified 2026 GBP prices, calorie counts, £15 signature Flat Iron steak, Wagyu specials, beef dripping chips & drinks.",
+  "summary": "Flat Iron is a British single-concept steak restaurant founded in Soho in 2012, renowned for serving high-welfare British featherblade steak at an accessible £15.00 price point alongside complimentary beef dripping popcorn and a mini cleaver token redeemable for free soft-serve ice cream. Operating over 20 restaurants across London and major UK cities including Manchester, Leeds, Birmingham, Bristol, Brighton, Cambridge, Liverpool, and Newcastle, Flat Iron pairs its focused steak and blackboard specials menu with classic £3.50–£5.50 sides and £1.50 sauces.",
+  "sections": [
+    {
+      "id": "steak-and-beef-specials",
+      "title": "Signature Steak & Beef Specials",
+      "description": "Flat Iron's signature featherblade steak sourced in part from its own Thirsk, North Yorkshire herd, plus daily blackboard beef specials. Complimentary beef dripping popcorn is served on arrival.",
+      "items": [
+        {
+          "name": "Flat Iron Steak",
+          "description": "Signature 200g-style featherblade cut taken from below the shoulder, cooked to order and served sliced on a wooden board with complimentary beef dripping popcorn and a cleaver token for free soft-serve ice cream.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "325 kcal",
+          "calories": 325,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Dairy-free on request"
+          ]
+        },
+        {
+          "name": "Smashed Onion Double Cheeseburger",
+          "description": "Blackboard beef special made with Flat Iron Herd beef, smashed onions, and melted cheese.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "796 kcal",
+          "calories": 796,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "35 Day Aged Ribeye",
+          "description": "Richly marbled 35-day aged British ribeye blackboard special.",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "416 kcal",
+          "calories": 416,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Dairy-free on request"
+          ]
+        },
+        {
+          "name": "Wagyu Steak of the Day",
+          "description": "Rotating daily Wagyu cut (ask your server for today's cut and weight).",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "446–694 kcal",
+          "calories": 570,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Dairy-free on request"
+          ]
+        },
+        {
+          "name": "Roast Aubergine (Main Portion)",
+          "description": "Main-sized portion of roasted aubergine baked with tomato, basil, and mozzarella (contains Parmesan made with rennet).",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "750 kcal",
+          "calories": 750,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Meat-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Six classic steakhouse sides designed to pair with your steak. Note that chips are cooked in beef dripping.",
+      "items": [
+        {
+          "name": "Green Salad",
+          "description": "Crisp green leaves with house dressing (vegetarian; dressing contains egg and mustard).",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Homemade Beef Dripping Chips",
+          "description": "Hand-cut potatoes fried in rich beef dripping.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Creamed Spinach",
+          "description": "Rich creamed spinach finished with Parmesan (contains animal rennet).",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "425 kcal",
+          "calories": 425,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Meat-free"
+          ]
+        },
+        {
+          "name": "Crispy Bone Marrow Garlic Mash",
+          "description": "Creamy garlic mashed potato topped with crispy bone marrow crumb.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "543 kcal",
+          "calories": 543,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Roast Aubergine (Side)",
+          "description": "Roasted aubergine with tomato, basil, and mozzarella (contains Parmesan made with rennet).",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Meat-free"
+          ]
+        },
+        {
+          "name": "Truffled Macaroni Cheese",
+          "description": "Baked macaroni cheese infused with truffle.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "525 kcal",
+          "calories": 525,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sauces",
+      "title": "Steak Sauces",
+      "description": "Four house-made steak sauces, all priced at £1.50.",
+      "items": [
+        {
+          "name": "Béarnaise Sauce",
+          "description": "Classic buttery tarragon and egg yolk Béarnaise sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "195 kcal",
+          "calories": 195,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Peppercorn Sauce",
+          "description": "Creamy crushed peppercorn steak sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "55 kcal",
+          "calories": 55,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Homemade Smoked Chilli Mayo",
+          "description": "House-made smoky chilli mayonnaise.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wild Mushroom Sauce",
+          "description": "Savoury creamy wild mushroom sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "55 kcal",
+          "calories": 55,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cocktails-and-mocktails",
+      "title": "Cocktails & 0% Cocktails",
+      "description": "House cocktails all priced at £9.00 and alcohol-free 0% cocktails at £5.00.",
+      "items": [
+        {
+          "name": "Aperol Bellini",
+          "description": "Sparkling wine, Aperol, and lemon sherbet.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Old Fashioned",
+          "description": "Bourbon stirred with smoked demerara syrup and bitters.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Passion Fruit Collins",
+          "description": "Vodka, Aperol, passion fruit, vanilla, and soda.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tony's Margarita",
+          "description": "Tequila, Cointreau, fresh lime, and hibiscus.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Drunken Mule",
+          "description": "Overproof pineapple rum, makrut lime, and ginger beer.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Raspberry Gin Spritz",
+          "description": "Raspberry, elderflower, gin, and sparkling bubbles.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Citrus Margarita (0%)",
+          "description": "Alcohol-free blend of lemon, lime, orange, and hibiscus.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "91 kcal",
+          "calories": 91,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "0% Alcohol"
+          ]
+        },
+        {
+          "name": "Virgin Passion Fruit Collins (0%)",
+          "description": "Alcohol-free passion fruit, vanilla, lime, and soda.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "86 kcal",
+          "calories": 86,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "0% Alcohol"
+          ]
+        },
+        {
+          "name": "Sober Mule (0%)",
+          "description": "0% rum with pineapple, makrut lime, and ginger beer.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "54 kcal",
+          "calories": 54,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "0% Alcohol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks-and-beers",
+      "title": "House Fizzes, Craft Beers & Cider",
+      "description": "Refreshing house fizzes at £3.50 and a curated list of vegan craft beers and French cider.",
+      "items": [
+        {
+          "name": "Lime & Mint House Fizz",
+          "description": "Fresh sparkling house lime and mint fizz.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "52 kcal",
+          "calories": 52,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple & Rhubarb House Fizz",
+          "description": "Sparkling apple and rhubarb soft drink.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "70 kcal",
+          "calories": 70,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rose Lemonade House Fizz",
+          "description": "Sparkling floral rose lemonade.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "58 kcal",
+          "calories": 58,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Freedom Four Lager (4.0%)",
+          "description": "Crisp British vegan craft lager.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Brooklyn Special Effects Lager (0.4%)",
+          "description": "Low-alcohol hoppy craft lager.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Low Alcohol"
+          ]
+        },
+        {
+          "name": "Small Beer Lager (2.1%)",
+          "description": "Lower-strength London session lager.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pillars Helles (4.6%)",
+          "description": "Unfiltered London craft Helles lager (gluten-free).",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wignac Cidre Naturale (4.5%)",
+          "description": "Crisp French natural apple cider.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mondo Dennis Hopp'r IPA (5.3%)",
+          "description": "Hop-forward London craft IPA.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Verdant Lightbulb Extra Pale (4.5%, 440ml)",
+          "description": "Cornish hazy extra pale ale in a 440ml can.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wines",
+      "title": "Wines & Bubbles",
+      "description": "Concise steakhouse wine list served by the 175ml glass, 375ml carafe, or 750ml bottle (prices shown for 175ml glass to 750ml bottle).",
+      "items": [
+        {
+          "name": "Silky Italian Rosso (Red)",
+          "description": "House red wine served by the 175ml glass (£6.50), 375ml carafe (£13.00), or bottle (£25.00).",
+          "priceText": "£6.50–£25.00",
+          "priceMin": 6.5,
+          "priceMax": 25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Velvety Chilean Merlot (Red)",
+          "description": "Smooth Chilean Merlot served by the 175ml glass (£8.00), carafe (£16.00), or bottle (£30.00).",
+          "priceText": "£8.00–£30.00",
+          "priceMin": 8,
+          "priceMax": 30,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smooth Flat Iron Malbec (Red)",
+          "description": "Signature house Malbec blended specifically for Flat Iron steaks (glass £9.00, carafe £18.00, bottle £33.00, magnum £58.00).",
+          "priceText": "£9.00–£33.00",
+          "priceMin": 9,
+          "priceMax": 33,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Juicy Puglian Sangiovese (Red)",
+          "description": "Medium-bodied southern Italian red (glass £10.00, carafe £20.00, bottle £36.00).",
+          "priceText": "£10.00–£36.00",
+          "priceMin": 10,
+          "priceMax": 36,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dark Cherry Pinot Noir (Red)",
+          "description": "Light, fruit-driven Pinot Noir (glass £10.50, carafe £21.00, bottle £38.00).",
+          "priceText": "£10.50–£38.00",
+          "priceMin": 10.5,
+          "priceMax": 38,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mellow Rioja Reserva (Red)",
+          "description": "Oak-aged Spanish Rioja Reserva (glass £11.00, carafe £22.00, bottle £42.00).",
+          "priceText": "£11.00–£42.00",
+          "priceMin": 11,
+          "priceMax": 42,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fruity South African Chenin Blanc (White)",
+          "description": "Crisp house white wine (glass £6.50, carafe £13.00, bottle £25.00).",
+          "priceText": "£6.50–£25.00",
+          "priceMin": 6.5,
+          "priceMax": 25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vibrant New Zealand Sauvignon Blanc (White)",
+          "description": "Zesty New Zealand Sauvignon Blanc (glass £9.50, carafe £19.00, bottle £33.00).",
+          "priceText": "£9.50–£33.00",
+          "priceMin": 9.5,
+          "priceMax": 33,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dry Côtes de Provence (Rosé)",
+          "description": "Pale, dry Provence rosé (glass £9.00, carafe £18.00, bottle £33.00).",
+          "priceText": "£9.00–£33.00",
+          "priceMin": 9,
+          "priceMax": 33,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "how-flat-iron-works",
+      "title": "How Flat Iron Works: £15 Steak, Free Popcorn & Ice Cream",
+      "paragraphs": [
+        "Flat Iron keeps its food menu intentionally short so it can focus on sourcing and seam-butchery of British beef — including cattle raised on its own Flat Iron herd in Thirsk, North Yorkshire. Every diner receives complimentary beef dripping popcorn on arrival and a mini cleaver token at the end of the meal, which is exchanged at the counter for a complimentary Tahitian vanilla soft-serve ice cream cone (often topped with salted caramel or chocolate).",
+        "Prices are consistent across UK branches, making a signature Flat Iron Steak (£15.00) with Homemade Beef Dripping Chips (£4.50) and a £1.50 sauce come to £21.00 before drinks and the optional 12.5% service charge."
+      ],
+      "bullets": [
+        "Walk-ins are always welcome alongside advance reservations (90 minutes for tables of 1–4; 2 hours for 5+)",
+        "A dedicated kids' menu (Kids Steak, Kids Cheeseburger, or Kids Macaroni Cheese) is offered at selected sites including Brighton, Bristol, Cambridge, Leeds, Manchester, Newcastle, and several London branches",
+        "Optional 10p donation per steak to The Flat Iron Trust is matched with 10p by the restaurant"
+      ]
+    },
+    {
+      "id": "dietary-notes",
+      "title": "Dietary, Gluten-Free & Halal Information",
+      "paragraphs": [
+        "Flat Iron is a specialist beef restaurant with very limited vegetarian and no full vegan main meal options. Flat Iron explicitly notes in its FAQs that its chips and complimentary popcorn are cooked in beef dripping, and both the Roast Aubergine and Creamed Spinach contain Parmesan made with animal rennet. The Green Salad is strictly vegetarian (not vegan).",
+        "All steaks and Beef Dripping Chips contain no gluten ingredients, and steaks can be cooked dairy-free (without butter) on request. Always notify your server of allergies before ordering."
+      ],
+      "bullets": [
+        "Halal: Flat Iron confirms on its official FAQs that its beef is not halal",
+        "Gluten-free: All steaks, Beef Dripping Chips, Roast Aubergine, and all four house sauces contain no gluten ingredients",
+        "All craft beers and ciders on the drinks list are vegan"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a steak at Flat Iron in 2026?",
+      "answer": "The signature Flat Iron Steak costs £15.00 across UK restaurants. Blackboard beef specials include the Smashed Onion Double Cheeseburger (£14.00), 35 Day Aged Ribeye (£20.00), and Wagyu Steak of the Day (£24.00). Sides cost £3.50 to £5.50 and sauces are £1.50 each."
+    },
+    {
+      "question": "Do you still get free ice cream and popcorn at Flat Iron?",
+      "answer": "Yes. Guests receive complimentary beef dripping popcorn on arrival and a mini cleaver token with the bill that can be exchanged on the way out for a free soft-serve ice cream cone."
+    },
+    {
+      "question": "Is Flat Iron halal?",
+      "answer": "No. Flat Iron states on its official FAQs that its beef is not halal."
+    },
+    {
+      "question": "Are there vegetarian or vegan options at Flat Iron?",
+      "answer": "Options are very limited. Flat Iron's chips and popcorn are cooked in beef dripping, and its Roast Aubergine (£9.00 main / £5.00 side) and Creamed Spinach (£4.50) contain Parmesan made with animal rennet. Strict vegetarians can order Truffled Macaroni Cheese (£5.50) and Green Salad (£3.50), while vegans have no dedicated main course."
+    },
+    {
+      "question": "Is Flat Iron gluten-free friendly?",
+      "answer": "Yes. All steaks, Homemade Beef Dripping Chips, Roast Aubergine, and all four steak sauces (Béarnaise, Peppercorn, Smoked Chilli Mayo, and Wild Mushroom) are made without gluten-containing ingredients. Staff should still be informed of coeliac disease or severe allergies."
+    },
+    {
+      "question": "Does Flat Iron have a kids' menu?",
+      "answer": "Yes, a kids' menu (featuring Kids Steak, Kids Cheeseburger, and Kids Macaroni Cheese) is available at selected Flat Iron restaurants, including Manchester, Leeds, Cambridge, Bristol, Brighton, Newcastle, Hammersmith, Kensington, Piccadilly, Southbank, Victoria, and Westfield London."
+    }
+  ],
+  "locations": {
+    "summary": "Flat Iron operates over 20 restaurants across England, including 16+ sites in London and regional city-centre restaurants in Birmingham, Brighton, Bristol, Cambridge, Leeds, Liverpool, Manchester, and Newcastle (with Glasgow planned for 2027). Most branches open daily from 12:00 PM until 10:00 PM–11:00 PM.",
+    "branches": [
+      "17 Beak Street, Soho, London, W1F 9RW — The original Flat Iron restaurant opened in 2012.",
+      "200 Deansgate, Manchester, M3 3NN — Flagship North West site next to Spinningfields.",
+      "9A Lands Lane, Leeds, LS1 6AW — Housed in a historic 1866 church building in central Leeds.",
+      "41–42 Temple Street, Birmingham, B2 5DP — City-centre Midlands restaurant.",
+      "30 Clare Street, Bristol, BS1 1YH — Central Bristol restaurant."
+    ]
+  },
+  "relatedSlugs": [
+    "honest-burger",
+    "five-guys",
+    "nandos",
+    "wingstop"
+  ],
+  "sources": [
+    "https://flatironsteak.co.uk/menu/",
+    "https://flatironsteak.co.uk/faqs/",
+    "https://flatironsteak.co.uk/allergens/",
+    "https://flatironsteak.co.uk/restaurants/"
+  ],
+  "stats": {
+    "totalItems": 43,
+    "totalSections": 6,
+    "minPrice": 1.5,
+    "maxPrice": 24,
+    "avgMainPrice": 10.62,
+    "avgCalories": 305,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 23,
+    "veganCount": 19,
+    "gfCount": 33
+  }
+}

@@ -1,0 +1,922 @@
+{
+  "slug": "gails-bakery",
+  "legacySlug": null,
+  "name": "Gail's Bakery",
+  "cuisine": "Coffee Shops & Bakery Cafes",
+  "cuisineSlug": "coffee-shops-and-bakery-cafes",
+  "subCuisines": [
+    "Artisan Bakery",
+    "Specialty Coffee",
+    "Sourdough & Pastries"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£7–£14",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Gail's Bakery UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest GAIL's Bakery UK menu with 54 items, official GBP prices, calorie counts, pastries, sourdough loaves, sandwiches, salads & coffee.",
+  "summary": "GAIL's Bakery is a British artisan bakery café chain founded in Hampstead in 2005, famous for slow-fermented sourdough loaves, laminated all-butter pastries, seasonal sandwiches, and house-blend specialty coffee with no extra charge for oat or almond milk. Pastries run from £2.20 to £4.40, sandwiches and salads cost £6.70 to £9.50, and regular barista coffees are £2.40 to £3.60.",
+  "sections": [
+    {
+      "id": "pastries-and-morning-buns",
+      "title": "Pastries & Morning Buns",
+      "description": "Freshly baked laminated viennoiserie and spiced morning buns baked throughout the day in GAIL's bakeries.",
+      "items": [
+        {
+          "name": "Soho Bun",
+          "description": "Soft, lightly sweetened signature bun with a tender brioche-style crumb.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "182 kcal",
+          "calories": 182,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Croissant",
+          "description": "Great Taste award-winning flaky all-butter French-style croissant.",
+          "priceText": "£2.90",
+          "priceMin": 2.9,
+          "priceMax": 2.9,
+          "caloriesText": "374 kcal",
+          "calories": 374,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Flaky all-butter laminated pastry wrapped around rich dark chocolate batons.",
+          "priceText": "£3.30",
+          "priceMin": 3.3,
+          "priceMax": 3.3,
+          "caloriesText": "423 kcal",
+          "calories": 423,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pain aux Raisins",
+          "description": "Swirled butter pastry layered with vanilla custard and plump raisins.",
+          "priceText": "£3.30",
+          "priceMin": 3.3,
+          "priceMax": 3.3,
+          "caloriesText": "406 kcal",
+          "calories": 406,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cinnamon Bun",
+          "description": "Hand-knotted spiced brioche dough swirled with brown sugar and fragrant cinnamon.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "501 kcal",
+          "calories": 501,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sesame & Cardamom Morning Bun",
+          "description": "Flaky sweet bun perfumed with freshly ground cardamom and toasted sesame seeds.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "445 kcal",
+          "calories": 445,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Babka Bun",
+          "description": "Rich twisted brioche bun swirled with dark chocolate ganache.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "496 kcal",
+          "calories": 496,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "Twice-baked butter croissant filled with almond frangipane and topped with toasted flaked almonds.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "751 kcal",
+          "calories": 751,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate & Almond Croissant",
+          "description": "Twice-baked croissant filled with almond cream and dark chocolate, finished with flaked almonds.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "795 kcal",
+          "calories": 795,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio & Chocolate Croissant",
+          "description": "Flaky croissant filled with pistachio praline cream and dark chocolate.",
+          "priceText": "£4.40",
+          "priceMin": 4.4,
+          "priceMax": 4.4,
+          "caloriesText": "752 kcal",
+          "calories": 752,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast-pots-and-sliders",
+      "title": "Breakfast Pots & Sliders",
+      "description": "Chilled overnight oats, Greek yoghurt and chia pots, plus warm brioche breakfast sliders.",
+      "items": [
+        {
+          "name": "Greek Yoghurt with Blueberry & Blackcurrant Compote",
+          "description": "Thick Greek-style yoghurt layered with sharp British berry compote.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "202 kcal",
+          "calories": 202,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango & Passionfruit Chia Pot",
+          "description": "Chilled coconut-chia pudding topped with tropical mango and passionfruit compote.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "275 kcal",
+          "calories": 275,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Raspberry & Almond Overnight Oats",
+          "description": "Creamy soaked oats layered with raspberry compote and toasted almonds.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "323 kcal",
+          "calories": 323,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple & Blackcurrant Overnight Oats",
+          "description": "Slow-soaked oats topped with orchard apple and tart blackcurrant compote.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "331 kcal",
+          "calories": 331,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple, Quince & Almond Butter Quinoa Pot",
+          "description": "Wholesome breakfast quinoa pot layered with spiced apple, quince, and roasted almond butter.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "361 kcal",
+          "calories": 361,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Egg Slider",
+          "description": "Soft brioche slider filled with free-range egg, mature cheddar, and tomato chutney.",
+          "priceText": "£6.40",
+          "priceMin": 6.4,
+          "priceMax": 6.4,
+          "caloriesText": "611 kcal",
+          "calories": 611,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Bacon & Egg Slider",
+          "description": "Warm brioche bun stacked with dry-cured smoked bacon, free-range egg, and house relish.",
+          "priceText": "£7.70",
+          "priceMin": 7.7,
+          "priceMax": 7.7,
+          "caloriesText": "934 kcal",
+          "calories": 934,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sandwiches-and-bagels",
+      "title": "Sandwiches & Bagels",
+      "description": "Freshly assembled sandwiches and bagels made on GAIL's house-baked sourdough, baguettes, and cream buns.",
+      "items": [
+        {
+          "name": "Mozzarella & Pesto Sandwich",
+          "description": "Creamy mozzarella, basil pesto, and roasted tomatoes on freshly baked bakery bread.",
+          "priceText": "£6.70",
+          "priceMin": 6.7,
+          "priceMax": 6.7,
+          "caloriesText": "442 kcal",
+          "calories": 442,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Queen Chickpeas, Sumac Pickled Cabbage & Harissa Sandwich",
+          "description": "Plant-based sandwich loaded with spiced queen chickpeas, pickled red cabbage, and smoky harissa.",
+          "priceText": "£6.70",
+          "priceMin": 6.7,
+          "priceMax": 6.7,
+          "caloriesText": "433 kcal",
+          "calories": 433,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ham, Cheese & Pickle Sandwich",
+          "description": "British cured ham, mature cheddar, and tangy bakery pickle on sourdough.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "649 kcal",
+          "calories": 649,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Parmesan Chicken on a Cream Bun",
+          "description": "Roast chicken dressed with aged parmesan mayo and crisp greens inside a soft cream bun.",
+          "priceText": "£7.10",
+          "priceMin": 7.1,
+          "priceMax": 7.1,
+          "caloriesText": "675 kcal",
+          "calories": 675,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Smoked Salmon Bagel",
+          "description": "Artisan bagel filled with smoked salmon, GAIL's cream cheese schmear, and pickled pink onions.",
+          "priceText": "£7.30",
+          "priceMin": 7.3,
+          "priceMax": 7.3,
+          "caloriesText": "460 kcal",
+          "calories": 460,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Harissa Chicken Sandwich",
+          "description": "Roast chicken spiced with North African harissa, herbs, and salad on house-baked bread.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "501 kcal",
+          "calories": 501,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pastrami Rachel Sandwich",
+          "description": "Deli-style spiced beef pastrami with Swiss cheese, slaw, and dressing on bakery bread.",
+          "priceText": "£7.70",
+          "priceMin": 7.7,
+          "priceMax": 7.7,
+          "caloriesText": "432 kcal",
+          "calories": 432,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Turkey, Chipotle & Swiss Cheese Roll",
+          "description": "Roast turkey with smoky chipotle dressing and Swiss cheese in a crusty bakery roll.",
+          "priceText": "£7.80",
+          "priceMin": 7.8,
+          "priceMax": 7.8,
+          "caloriesText": "771 kcal",
+          "calories": 771,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "savouries-and-salads",
+      "title": "Warm Savouries & Seasonal Salads",
+      "description": "Savoury bakes, sausage rolls, filled croissants, quiches, and grain-rich seasonal salad pots.",
+      "items": [
+        {
+          "name": "Cheese Straw",
+          "description": "Crisp, flaky all-butter puff pastry straw baked with mature cheddar.",
+          "priceText": "£3.10",
+          "priceMin": 3.1,
+          "priceMax": 3.1,
+          "caloriesText": "292 kcal",
+          "calories": 292,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheddar & Chive Drop Scone",
+          "description": "Savoury buttermilk scone studded with mature cheddar and fresh chives.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "407 kcal",
+          "calories": 407,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spinach & Feta Roll",
+          "description": "Flaky puff pastry roll stuffed with wilted spinach, creamy feta, and herbs.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "372 kcal",
+          "calories": 372,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sausage Roll",
+          "description": "Free-range seasoned British pork wrapped in crisp all-butter puff pastry with fennel and herbs.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "563 kcal",
+          "calories": 563,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ham & Cheese Croissant",
+          "description": "All-butter croissant baked with British ham, melted cheese, and Dijon mustard.",
+          "priceText": "£5.40",
+          "priceMin": 5.4,
+          "priceMax": 5.4,
+          "caloriesText": "768 kcal",
+          "calories": 768,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kimchi & Cheddar Croissant",
+          "description": "Flaky butter croissant filled with tangy kimchi and melted mature cheddar.",
+          "priceText": "£5.40",
+          "priceMin": 5.4,
+          "priceMax": 5.4,
+          "caloriesText": "716 kcal",
+          "calories": 716,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gruyère & Pesto Bun",
+          "description": "Savoury laminated bun layered with nutty Gruyère cheese and garlic basil pesto.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "476 kcal",
+          "calories": 476,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crustless Cheddar, Potato & Caramelised Onion Pie",
+          "description": "Hearty crustless baked savoury tart with sliced potato, sweet caramelised onions, and cheddar.",
+          "priceText": "£5.70",
+          "priceMin": 5.7,
+          "priceMax": 5.7,
+          "caloriesText": "631 kcal",
+          "calories": 631,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beetroot, Lentil & Goat's Cheese Salad",
+          "description": "Roasted beetroot, earthy lentils, creamy goat's cheese, and toasted hazelnuts.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "668 kcal",
+          "calories": 668,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Harissa Chicken Salad",
+          "description": "Spiced harissa roast chicken tossed with seasonal greens, grains, and herb dressing.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "525 kcal",
+          "calories": 525,
+          "dietary": [],
+          "tags": [
+            "High protein"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "artisan-bread",
+      "title": "Freshly Baked Artisan Bread",
+      "description": "Slow-fermented whole loaves baked fresh every morning. Calorie figures for whole loaves are listed per 100g as published by GAIL's.",
+      "items": [
+        {
+          "name": "Baguette (245g)",
+          "description": "Crusty French-style artisan baguette with an open crumb (279 kcal per 100g).",
+          "priceText": "£2.90",
+          "priceMin": 2.9,
+          "priceMax": 2.9,
+          "caloriesText": "279 kcal (per 100g)",
+          "calories": 279,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mixed Olive Sourdough (300g)",
+          "description": "Great Taste award-winning sourdough loaf studded with green and black olives (250 kcal per 100g).",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "250 kcal (per 100g)",
+          "calories": 250,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "GAIL's Sourdough (650g)",
+          "description": "House signature white sourdough fermented slowly for a crisp crust and tangy crumb (224 kcal per 100g).",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "224 kcal (per 100g)",
+          "calories": 224,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Seeded Sourdough (650g)",
+          "description": "Wheat and rye sourdough rolled in sunflower, pumpkin, sesame, and linseeds (302 kcal per 100g).",
+          "priceText": "£5.10",
+          "priceMin": 5.1,
+          "priceMax": 5.1,
+          "caloriesText": "302 kcal (per 100g)",
+          "calories": 302,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Potato & Rosemary Sourdough (650g)",
+          "description": "Soft, aromatic sourdough made with mashed potato and fresh rosemary (238 kcal per 100g).",
+          "priceText": "£5.30",
+          "priceMin": 5.3,
+          "priceMax": 5.3,
+          "caloriesText": "238 kcal (per 100g)",
+          "calories": 238,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gluten-Free Sourdough (350g)",
+          "description": "Artisan sourdough loaf crafted without gluten ingredients (214 kcal per 100g; baked in a bakery handling wheat).",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "214 kcal (per 100g)",
+          "calories": 214,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cakes-and-sweet-treats",
+      "title": "Cakes, Muffins & Sweet Treats",
+      "description": "Daily bakery muffins, granola bars, and sweet brioches to pair with coffee.",
+      "items": [
+        {
+          "name": "Granola Bar",
+          "description": "Chewy toasted oat, seed, and dried fruit bakery bar.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "369 kcal",
+          "calories": 369,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blueberry Muffin",
+          "description": "Tall bakery muffin packed with juicy blueberries and a lightly crisp sugar top.",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "550 kcal",
+          "calories": 550,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Muffin",
+          "description": "Rich cocoa sponge muffin studded with dark chocolate chunks.",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "547 kcal",
+          "calories": 547,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blueberry & Vanilla Custard Brioche",
+          "description": "Soft golden brioche crowned with creamy vanilla custard and whole blueberries.",
+          "priceText": "£4.40",
+          "priceMin": 4.4,
+          "priceMax": 4.4,
+          "caloriesText": "352 kcal",
+          "calories": 352,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-and-cold-drinks",
+      "title": "Specialty Coffee & Cold Drinks",
+      "description": "GAIL's house-blend specialty espresso drinks (oat and almond milk included at no extra charge) alongside cold-pressed juices and kombucha.",
+      "items": [
+        {
+          "name": "Espresso (Single)",
+          "description": "Freshly pulled shot of GAIL's house-blend specialty espresso.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "3 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Double espresso lengthened with filtered hot water.",
+          "priceText": "£2.80",
+          "priceMin": 2.8,
+          "priceMax": 2.8,
+          "caloriesText": "5 kcal",
+          "calories": 5,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Double espresso topped with velvety micro-foamed milk (oat or almond milk included free).",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "95 kcal",
+          "calories": 95,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth house-blend espresso with steamed milk.",
+          "priceText": "£3.30",
+          "priceMin": 3.3,
+          "priceMax": 3.3,
+          "caloriesText": "130 kcal",
+          "calories": 130,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Double espresso topped with steamed milk and thick foam.",
+          "priceText": "£3.30",
+          "priceMin": 3.3,
+          "priceMax": 3.3,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "House-blend espresso blended with rich hot chocolate and steamed milk.",
+          "priceText": "£3.60",
+          "priceMin": 3.6,
+          "priceMax": 3.6,
+          "caloriesText": "185 kcal",
+          "calories": 185,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Rich melted chocolate whisked with steamed milk.",
+          "priceText": "£3.60",
+          "priceMin": 3.6,
+          "priceMax": 3.6,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cold Brew",
+          "description": "Slow-steeped chilled specialty black coffee.",
+          "priceText": "£4.10",
+          "priceMin": 4.1,
+          "priceMax": 4.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Daily Dose Orange Juice",
+          "description": "Cold-pressed 100% pure British-bottled orange juice.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dietary-and-allergen-guide",
+      "title": "GAIL's Bakery Dietary, Milk & Allergen Information",
+      "paragraphs": [
+        "GAIL's Bakery includes oat and almond milk at no extra charge on its barista coffee menu, making plant-based coffees straightforward. Vegan food highlights include nearly all classic sourdough loaves (GAIL's Sourdough, Seeded Sourdough, Potato & Rosemary Sourdough), the Mango & Passionfruit Chia Pot, Apple, Quince & Almond Butter Quinoa Pot, and the Queen Chickpeas, Sumac Pickled Cabbage & Harissa Sandwich.",
+        "Because GAIL's bakes handmade bread and pastries on shared equipment in open bakeries, wheat flour, dairy, eggs, nuts, and sesame are present throughout every site. Even items made without gluten ingredients (such as Gluten-Free Sourdough) carry a cross-contamination warning for coeliac diners."
+      ],
+      "bullets": [
+        "No plant-milk surcharge: Oat and almond milk are included in the standard coffee price.",
+        "Vegetarian-friendly counter: The majority of pastries, morning buns, quiches, and several sandwiches and salads are vegetarian.",
+        "Halal note: GAIL's Bakery is not halal-certified and serves pork bacon, ham, and sausage rolls alongside its vegetarian range."
+      ]
+    },
+    {
+      "id": "loyalty-and-ordering",
+      "title": "GAIL's Loyalty App, Click & Collect & Pricing Notes",
+      "paragraphs": [
+        "The GAIL's Loyalty app lets customers collect digital stamps towards free barista drinks and loaves, and supports Same Day Click & Collect for pastries, sandwiches, and whole sourdough loaves. Direct website prices (gails.com) are used above; third-party delivery apps such as Deliveroo typically charge 10–20% more per item, though they also offer meal bundles (e.g. Pastry, Breakfast Pot & Drink from £12.60).",
+        "GAIL's also partners with Too Good To Go at participating UK bakeries, offering discounted end-of-day surplus pastry and bread bags."
+      ],
+      "bullets": [
+        "Same Day Click & Collect: Order fresh loaves and pastry boxes via gails.com or the GAIL's app.",
+        "Reusable cup discount: Selected branches offer a small discount when bringing a reusable coffee cup.",
+        "Seasonal rotation: GAIL's updates its sandwiches, salads, and bakes each season (such as Christmas Buns in winter)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does coffee and a pastry cost at GAIL's Bakery?",
+      "answer": "A regular Flat White (£3.20) or Latte (£3.30) paired with a Croissant (£2.90) or Cinnamon Bun (£4.00) costs around £6.10 to £7.30 in store. A sandwich (£6.70–£7.80) and coffee typically totals £10 to £11.50."
+    },
+    {
+      "question": "Does GAIL's charge extra for oat or almond milk?",
+      "answer": "No. GAIL's Bakery includes plant-based milk alternatives such as oat and almond milk in the standard price of its barista coffees."
+    },
+    {
+      "question": "What vegan options are available at GAIL's Bakery?",
+      "answer": "Vegan options include classic sourdough loaves (GAIL's Sourdough, Seeded Sourdough, Mixed Olive Sourdough, Potato & Rosemary Sourdough), the Mango & Passionfruit Chia Pot, Apple, Quince & Almond Butter Quinoa Pot, Queen Chickpeas & Harissa Sandwich, and plant-milk coffees."
+    },
+    {
+      "question": "Is GAIL's Bakery suitable for coeliac or gluten-free diners?",
+      "answer": "GAIL's sells a Gluten-Free Sourdough loaf (350g, £4.90) and naturally gluten-free drinks, but all food is prepared in active bakeries using wheat flour and shared equipment. GAIL's explicitly advises that it cannot guarantee any item is completely allergen-free."
+    },
+    {
+      "question": "Does GAIL's Bakery have a loyalty card or app?",
+      "answer": "Yes. Customers can join the GAIL's Loyalty programme via the GAIL's app or website to earn digital stamps towards free coffee and bakery rewards, as well as access Same Day Click & Collect."
+    },
+    {
+      "question": "How many GAIL's Bakeries are there in the UK?",
+      "answer": "GAIL's has expanded rapidly from its original 2005 Hampstead bakery to over 150 UK neighbourhoods, spanning London, Brighton, Oxford, Cambridge, Bristol, Bath, Manchester, Birmingham, Chester, and Gatwick Airport."
+    }
+  ],
+  "locations": {
+    "summary": "GAIL's Bakery operates over 150 neighbourhood bakeries across England, anchored in London and the South East with growing regional hubs in Brighton, Oxford, Cambridge, Bristol, Bath, Manchester, Birmingham, and Gatwick South Terminal. Most bakeries open around 7:00 AM until 6:00 PM or 7:00 PM daily.",
+    "branches": [
+      "64 Hampstead High Street, London, NW3 1QH — The original GAIL's Bakery, opened in 2005.",
+      "128 Wardour Street, Soho, London, W1F 8ZL — Busy central West End bakery café.",
+      "North Road, Brighton, BN1 1YA — Popular North Laine neighbourhood bakery in Brighton.",
+      "Clifton Village, Bristol, BS8 4AB — Flagship South West bakery café.",
+      "Market Hill, Cambridge, CB2 3NJ — Central Cambridge bakery near the historic market square."
+    ]
+  },
+  "relatedSlugs": [
+    "pret-a-manger",
+    "caffe-nero",
+    "greggs"
+  ],
+  "sources": [
+    "https://gails.com/collections/pastries",
+    "https://gails.com/collections/breakfast",
+    "https://gails.com/collections/lunch",
+    "https://gails.com/collections/bread",
+    "https://gails.com/collections/drinks",
+    "https://www.workingfromcoffeeshops.co.uk/blog/gails-bakery-coffee-menu"
+  ],
+  "stats": {
+    "totalItems": 54,
+    "totalSections": 7,
+    "minPrice": 2.2,
+    "maxPrice": 9.5,
+    "avgMainPrice": 7.45,
+    "avgCalories": 423,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 44,
+    "veganCount": 13,
+    "gfCount": 10
+  }
+}

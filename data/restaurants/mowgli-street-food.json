@@ -1,0 +1,825 @@
+{
+  "slug": "mowgli-street-food",
+  "legacySlug": null,
+  "name": "Mowgli Street Food",
+  "cuisine": "Kebab, Middle Eastern & Chicken",
+  "cuisineSlug": "kebab-middle-eastern-and-chicken",
+  "subCuisines": [
+    "Indian Street Food",
+    "Home-Style Curries",
+    "Grill & Chaat"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£25",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Mowgli Street Food UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Mowgli Street Food UK menu with 44 dishes, 2026 GBP prices, official calorie counts, Yoghurt Chat Bombs, house curries, vegan & non-gluten options.",
+  "summary": "Mowgli Street Food is an Indian street-food and home-kitchen restaurant group founded in Liverpool in 2014 by Nisha Katona, serving tapas-style tiffin curries, chaat snacks, and tandoor grill dishes under its trademark fairy-lit interiors and swing seats. Operating 26 restaurants across England, Scotland, and Wales, most small plates and house curries cost £7.00 to £11.90, with extensive vegan and non-gluten choices plus a £15 per-person under-600-kcal Lite Tiffin.",
+  "sections": [
+    {
+      "id": "street-snacks",
+      "title": "Street Snacks",
+      "description": "Crisp, zingy Indian street snacks designed to kick off your table order.",
+      "items": [
+        {
+          "name": "Poppadoms & Dips",
+          "description": "Three crispy poppadoms served with green chutney, zingy pickled onions, and spiced yoghurt for dipping.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "460 kcal",
+          "calories": 460,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Yoghurt Chat Bombs",
+          "description": "Mowgli's signature crisp puff breads filled with chickpeas, spiced yoghurt, tamarind, coriander, and pomegranate seeds.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "302 kcal",
+          "calories": 302,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Onion Bhajis",
+          "description": "Crispy onion, vegetable, and chilli tangles fried in spiced gram flour, served with a punchy masala dipping sauce.",
+          "priceText": "£7.30",
+          "priceMin": 7.3,
+          "priceMax": 7.3,
+          "caloriesText": "642 kcal",
+          "calories": 642,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "small-street-plates",
+      "title": "Small Street Plates",
+      "description": "Small sharing plates that work as sides or combined (2–3 per person) to build a full meal.",
+      "items": [
+        {
+          "name": "Mowgli Spice Bag",
+          "description": "Hot crispy tangle of fries, grilled onions, and peppers tossed in chat masala, served with a jug of Mother Butter Sauce.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "828 kcal",
+          "calories": 828,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Himalayan Cheese Toast",
+          "description": "Indian-style cheese on toast with melted mature cheddar, red onion, and green chilli, served with spiced Indian pickle.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "564 kcal",
+          "calories": 564,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mowgli Chip Butty",
+          "description": "Fenugreek turmeric fries, fiery chilli pickle, red onion, coriander, green chilli, and Mowgli tomato relish wrapped in roti.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "1082 kcal",
+          "calories": 1082,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bombay Butter Prawns",
+          "description": "Five tail-on king prawns in a lightly spiced Indian butter sauce topped with green chilli and coriander.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "302 kcal",
+          "calories": 302,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diwali Cauliflower",
+          "description": "Golden turmeric-roasted and fried cauliflower florets topped with yoghurt, pomegranate, coriander, tamarind chutney, and sev.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "336 kcal",
+          "calories": 336,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Gunpowder Chicken",
+          "description": "Chicken poppers marinated in ginger, garlic, and garam masala, golden fried in a light chickpea batter.",
+          "priceText": "£9.70",
+          "priceMin": 9.7,
+          "priceMax": 9.7,
+          "caloriesText": "467 kcal",
+          "calories": 467,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sticky Chicken",
+          "description": "Crispy chickpea-battered chicken bites glazed in sticky, sweet, spiced dark molasses.",
+          "priceText": "£9.70",
+          "priceMin": 9.7,
+          "priceMax": 9.7,
+          "caloriesText": "601 kcal",
+          "calories": 601,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mowgli Crispy Wings",
+          "description": "Crunchy fried chicken wings tossed in aromatic spices and served with a fiery dipping sauce.",
+          "priceText": "£9.70",
+          "priceMin": 9.7,
+          "priceMax": 9.7,
+          "caloriesText": "590 kcal",
+          "calories": 590,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "from-the-grill",
+      "title": "From The Grill",
+      "description": "Flame-grilled kebabs, marinated lamb chops, tandoori chicken, and sharing mixed grills.",
+      "items": [
+        {
+          "name": "Lamb Kofta Kebabs",
+          "description": "Three spiced lamb skewers with chilli, coriander, and cumin, chargrilled until smoky.",
+          "priceText": "£9.00–£9.20",
+          "priceMin": 9,
+          "priceMax": 9.2,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Angry Bird",
+          "description": "Two succulent chicken thighs chargrilled with fragrant tandoori spices, yoghurt, ginger, and garlic, served with popped mustard Mowgli Slaw.",
+          "priceText": "£11.70–£11.90",
+          "priceMin": 11.7,
+          "priceMax": 11.9,
+          "caloriesText": "627 kcal",
+          "calories": 627,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Monkey Tandoor Roti",
+          "description": "Open roti wrap topped with charred tandoori chicken, pomegranate, mint, spinach, and homespun chutneys.",
+          "priceText": "£12.00–£13.00",
+          "priceMin": 12,
+          "priceMax": 13,
+          "caloriesText": "682 kcal",
+          "calories": 682,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Maa's Lamb Chops",
+          "description": "Three lamb chops marinated in spiced yoghurt, ginger, and garlic, served with green chutney and spiced yoghurt dip.",
+          "priceText": "£15.90–£16.10",
+          "priceMin": 15.9,
+          "priceMax": 16.1,
+          "caloriesText": "481 kcal",
+          "calories": 481,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mowgli Mixed Grill (For Two+)",
+          "description": "Sharing meat feast of spiced chicken thighs, chargrilled marinated lamb chops, crispy wings, and lamb koftas with house dips.",
+          "priceText": "£32.50–£33.00",
+          "priceMin": 32.5,
+          "priceMax": 33,
+          "caloriesText": "1330 kcal",
+          "calories": 1330,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "house-kitchen-curries",
+      "title": "The House Kitchen Curries",
+      "description": "Home-style Bengali and Indian family curries served in metal tiffin tins — all prepared without gluten-containing ingredients.",
+      "items": [
+        {
+          "name": "Temple Dahl",
+          "description": "Red lentils simmered until tender with toasted cumin, coriander, and fresh lemon.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "361 kcal",
+          "calories": 361,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Picnic Potato Curry",
+          "description": "Potatoes slow-cooked with pickling spices, fenugreek, tomatoes, and turmeric.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "262 kcal",
+          "calories": 262,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mowgli Black Dahl",
+          "description": "Overnight-simmered black lentils with aromatic spices, garlic, butter, and cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "608 kcal",
+          "calories": 608,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tea Steeped Chickpeas",
+          "description": "Chickpeas long-simmered in a deep Darjeeling spiced tomato and spinach sauce.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "293 kcal",
+          "calories": 293,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mowgli Paneer",
+          "description": "Soft cubes of paneer cheese simmered in velvety sweet spiced tomatoes and garden peas.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "516 kcal",
+          "calories": 516,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mother Butter Chicken",
+          "description": "Tandoori chicken pieces simmered in a rich, sweet, spiced tomato and yoghurt sauce.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "444 kcal",
+          "calories": 444,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "House Chicken Curry",
+          "description": "South Indian chicken curry gently simmered with fragrant curry leaves, coconut milk, and ground almonds.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "481 kcal",
+          "calories": 481,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Aunty Geeta's Prawn Curry",
+          "description": "Tail-on king prawns simmered in a Bengali five-spice infused tomato sauce with green chilli and garden peas.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Goan Fish Curry",
+          "description": "Boneless market fish simmered in a mahogany spiced sauce with tamarind, ginger, coriander, and smoky Kashmiri chillies.",
+          "priceText": "£10.90",
+          "priceMin": 10.9,
+          "priceMax": 10.9,
+          "caloriesText": "288 kcal",
+          "calories": 288,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "House Lamb Curry",
+          "description": "Slow-cooked tender lamb simmered with anise, plums, and chickpeas from an heirloom family recipe.",
+          "priceText": "£11.90",
+          "priceMin": 11.9,
+          "priceMax": 11.9,
+          "caloriesText": "465 kcal",
+          "calories": 465,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "companions",
+      "title": "Companions (Breads, Rice & Sides)",
+      "description": "Flatbreads, cumin rice, slaw, and Mowgli's iconic spiced potato fries.",
+      "items": [
+        {
+          "name": "Mowgli Cumin Rice",
+          "description": "Fluffy homestyle steamed basmati rice with cumin.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "315 kcal",
+          "calories": 315,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Masala Carrots",
+          "description": "Sweet roasted masala-spiced carrots topped with zingy green chutney.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "130 kcal",
+          "calories": 130,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mowgli Slaw",
+          "description": "Crisp red cabbage slaw with popped mustard dressing.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Puffed Puri Bread",
+          "description": "Pillowy, golden fried puffed flatbread.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "168 kcal",
+          "calories": 168,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roti Breads",
+          "description": "Two warm ghee-brushed roti flatbreads (vegan option available without ghee).",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "439 kcal",
+          "calories": 439,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Garlic & Coriander Butter Paratha",
+          "description": "Soft, flaky layered flatbread brushed with warm garlic and coriander butter.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "453 kcal",
+          "calories": 453,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fenugreek Kissed Fries",
+          "description": "Golden fried potato cubes tossed in turmeric, fenugreek, and Mowgli masala.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "940 kcal",
+          "calories": 940,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Treacle Tamarind Fries",
+          "description": "Crisp turmeric potato cubes glazed in a sweet, sticky spiced black treacle and tamarind sauce.",
+          "priceText": "£8.90",
+          "priceMin": 8.9,
+          "priceMax": 8.9,
+          "caloriesText": "1153 kcal",
+          "calories": 1153,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-menu",
+      "title": "Kids Menu",
+      "description": "Milder, child-sized portions of Mowgli favourites with rice or fries.",
+      "items": [
+        {
+          "name": "Kids Temple Dahl & Rice",
+          "description": "Mild red lentil dahl served with cumin basmati rice.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "334 kcal",
+          "calories": 334,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Gunpowder Chicken & Fries",
+          "description": "Chickpea-battered crispy chicken pieces served with fries.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "469 kcal",
+          "calories": 469,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids House Chicken Curry & Rice",
+          "description": "Gentle coconut and curry-leaf chicken curry with rice.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "404 kcal",
+          "calories": 404,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Mowgli Paneer & Rice",
+          "description": "Mild tomato and pea paneer curry served with rice.",
+          "priceText": "£6.40",
+          "priceMin": 6.4,
+          "priceMax": 6.4,
+          "caloriesText": "394 kcal",
+          "calories": 394,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Mother Butter Chicken & Rice",
+          "description": "Mild sweet tomato and yoghurt butter chicken with rice.",
+          "priceText": "£6.60",
+          "priceMin": 6.6,
+          "priceMax": 6.6,
+          "caloriesText": "345 kcal",
+          "calories": 345,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet",
+      "title": "Sweet",
+      "description": "Indian home-kitchen puddings, chocolate chat bombs, and ice cream cones.",
+      "items": [
+        {
+          "name": "Ice Cream Cone (Vanilla, Salted Caramel, Coconut, or Mango Sorbet)",
+          "description": "Choice of dairy ice cream or vegan coconut ice cream / mango sorbet (non-gluten available without cone).",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "176–244 kcal",
+          "calories": 221,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Chocolate & Sour Cherry Chat Bombs",
+          "description": "Five crisp puff breads filled with rich chocolate and sour cherry filling, topped with crushed biscuits.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "436 kcal",
+          "calories": 436,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gulab Jamun",
+          "description": "Warm syrup-soaked milk doughballs served with vanilla ice cream on the side.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "431 kcal",
+          "calories": 431,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Mowgli Chocolate Brownie",
+          "description": "Warm rich chocolate brownie served with a scoop of vanilla ice cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "681 kcal",
+          "calories": 681,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sticky Ginger Toffee Pudding",
+          "description": "Warm spiced ginger sponge drenched in sticky toffee sauce, served with vanilla ice cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "tiffin-style-and-deals",
+      "title": "How Mowgli Ordering Works: Tiffins, Lite Tiffin & Discounts",
+      "paragraphs": [
+        "Mowgli serves dishes tapas-style as soon as they leave the kitchen, recommending two to three plates per person (typically a street snack or small plate, a house curry, and rice or bread to share). Prices at regional England sites (such as Knutsford, Leeds, and Sheffield) are typically £0.20–£1.00 lower than central London Charlotte Street on selected grill dishes.",
+        "In 2026, Mowgli introduced the £15 per-person Lite Tiffin (for two or more), pairing two sharing curries, cumin rice, a chat bomb, and a soft drink each for under 600 kcal per guest. A full Sharing Menu is also available at £25 per person, and Blue Light Card holders can receive 20% off food Sunday to Thursday."
+      ],
+      "bullets": [
+        "Lite Tiffin: £15 per person (for 2+) — under 600 kcal per guest including two curries, rice, chat bomb, and soft drink",
+        "Sharing Menu: £25 per person for a curated tour of Mowgli classics",
+        "Blue Light Card discount: 20% off food Sunday–Thursday (check current terms in-app)"
+      ]
+    },
+    {
+      "id": "vegan-gf-and-allergens",
+      "title": "Vegan, Non-Gluten (Ng) & Allergen Guidance",
+      "paragraphs": [
+        "Mowgli is exceptionally welcoming for vegetarian, vegan, and gluten-avoiding diners: every single House Kitchen Curry and most grill dishes are prepared without gluten-containing ingredients (marked 'Ng' on Mowgli's menu), and vegan favourites include Temple Dahl, Tea Steeped Chickpeas, Picnic Potato Curry, Mowgli Chip Butty, Onion Bhajis, and Treacle Tamarind Fries.",
+        "However, Mowgli clearly states that due to supplier 'may contain' warnings and shared kitchen environments, it cannot guarantee dishes are 100% allergen-free and does not advise guests with severe allergies or coeliac disease to dine from the standard menu without speaking to a manager."
+      ],
+      "bullets": [
+        "Non-Gluten (Ng): All 10 House Kitchen Curries and 4 of 5 Grill dishes contain no gluten ingredients",
+        "Halal: Many Mowgli sites source halal-certified meat, though Mowgli does not publish a blanket chain-wide halal certificate on its menu — confirm directly with your local branch before ordering"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Mowgli Street Food cost?",
+      "answer": "Expect to spend around £15 to £25 per person. Street snacks cost £4.70–£7.30, small plates are £8.00–£9.70, house curries run from £7.00 to £11.90, and rice or flatbreads cost £4.00–£4.70. The Lite Tiffin set menu is £15 per person (for two or more) and the Sharing Menu is £25 per person."
+    },
+    {
+      "question": "What is the Mowgli Lite Tiffin (under 600 calories)?",
+      "answer": "Launched in 2026, the Lite Tiffin costs £15 per head (for two or more guests) and includes two house curries and cumin rice to share, plus a yoghurt chat bomb and soft drink per person — all designed to come in under 600 kcal per guest."
+    },
+    {
+      "question": "Does Mowgli Street Food have good vegan options?",
+      "answer": "Yes. Mowgli has a large dedicated vegan range including Onion Bhajis (£7.30), Mowgli Chip Butty (£9.00), Temple Dahl (£7.00), Tea Steeped Chickpeas (£7.50), Picnic Potato Curry (£7.00), Fenugreek Kissed Fries (£8.00), Treacle Tamarind Fries (£8.90), and vegan versions of Yoghurt Chat Bombs and Diwali Cauliflower."
+    },
+    {
+      "question": "Are Mowgli curries gluten-free?",
+      "answer": "All ten House Kitchen Curries, most grill dishes, and both spiced fry options are marked Non-Gluten (Ng) as they contain no gluten ingredients. However, Mowgli notes that due to shared kitchen spaces and supplier cross-contact warnings, it cannot guarantee zero cross-contamination for severe coeliac disease."
+    },
+    {
+      "question": "Is Mowgli Street Food halal?",
+      "answer": "While several regional tourism and dining listings note halal meat at individual Mowgli restaurants, Mowgli does not publish a blanket chain-wide halal certification on its online menu. Guests requiring halal-certified meat should confirm directly with their chosen branch before booking."
+    },
+    {
+      "question": "Does Mowgli offer a Blue Light Card or NHS discount?",
+      "answer": "Yes. Blue Light Card holders can receive 20% off food from Sunday to Thursday at participating Mowgli restaurants (terms and date exclusions apply)."
+    }
+  ],
+  "locations": {
+    "summary": "Mowgli Street Food operates 26 restaurants across England, Scotland, and Wales — including two sites in its home city of Liverpool, two in London (Charlotte Street and Stratford), and regional hubs across Manchester, Birmingham, Leeds, Sheffield, Edinburgh, Glasgow, Bristol, Brighton, and Cardiff. Most branches open daily from 12:00 PM until 10:00 PM (10:30 PM–11:00 PM Thursday–Saturday).",
+    "branches": [
+      "69 Bold Street, Liverpool, L1 4EZ — The original Mowgli Street Food restaurant opened in 2014.",
+      "5 Charlotte Street, Fitzrovia, London, W1T 1RE — Central London West End flagship.",
+      "16 Corn Exchange House, 37 Exchange Street, Manchester, M4 3TR — Iconic swing-seat dining room in the Corn Exchange.",
+      "Unit 30, Grand Central, Stephenson Place, Birmingham, B2 4BF — Conveniently located above Birmingham New Street station.",
+      "20 Hanover Street, Edinburgh, EH2 2EN — Central Scottish flagship branch."
+    ]
+  },
+  "relatedSlugs": [
+    "dishoom",
+    "nandos",
+    "wagamama",
+    "german-doner-kebab"
+  ],
+  "sources": [
+    "https://mowglistreetfood.com/menus/food/",
+    "https://mowglistreetfood.com/restaurants/",
+    "https://www.ezmenus.co.uk/menu/mowglis/",
+    "https://www.menuu.co.uk/restaurants/mowgli-street-food"
+  ],
+  "stats": {
+    "totalItems": 44,
+    "totalSections": 7,
+    "minPrice": 4,
+    "maxPrice": 32.5,
+    "avgMainPrice": 9.11,
+    "avgCalories": 497,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 26,
+    "veganCount": 12,
+    "gfCount": 33
+  }
+}

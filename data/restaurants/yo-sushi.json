@@ -1,0 +1,861 @@
+{
+  "slug": "yo-sushi",
+  "legacySlug": null,
+  "name": "YO! Sushi",
+  "cuisine": "Fast Casual & Asian Street Food",
+  "cuisineSlug": "fast-casual-and-asian-street-food",
+  "subCuisines": [
+    "Japanese",
+    "Sushi",
+    "Ramen & Katsu"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£25",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "YO! Sushi UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest YO! Sushi UK restaurant menu with 50 dishes, verified GBP prices, calorie counts, belt plate prices, katsu curry, ramen, and vegan options.",
+  "summary": "YO! Sushi (branded simply YO!) is the UK's original kaiten conveyor-belt sushi chain, serving colour-coded sushi plates from £3.50 to £8.50 alongside made-to-order Japanese street food, katsu curries, donburi bowls, and ramen. A typical dine-in meal costs £12 to £25 per person, with Bottomless Belt sessions available at £34.95 for adults (£17.50 for children 12 and under).",
+  "sections": [
+    {
+      "id": "sushi-and-rolls",
+      "title": "Sushi & Rolls (Conveyor Belt Plates)",
+      "description": "Freshly rolled sushi, nigiri, handrolls, and sashimi priced by coloured plate tier from £3.50 (Green) to £8.50 (Yellow), plus sharing sets.",
+      "items": [
+        {
+          "name": "Avocado Maki",
+          "description": "Six classic hosomaki rolls filled with creamy avocado and sushi rice.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "219 kcal",
+          "calories": 219,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sesame Cucumber Maki",
+          "description": "Crisp cucumber and toasted sesame seeds rolled in seasoned sushi rice and nori.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "163 kcal",
+          "calories": 163,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Edamame",
+          "description": "Steamed green edamame soybean pods lightly sprinkled with sea salt.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "129 kcal",
+          "calories": 129,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salmon Maki",
+          "description": "Fresh Scottish salmon rolled in seasoned sushi rice and crisp nori seaweed.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "215 kcal",
+          "calories": 215,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kaiso Seaweed Salad",
+          "description": "Chilled marinated wakame seaweed salad with edamame and sesame dressing.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "171 kcal",
+          "calories": 171,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salmon Nigiri",
+          "description": "Hand-pressed pillows of sushi rice topped with fresh sliced salmon.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "160 kcal",
+          "calories": 160,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tuna Nigiri",
+          "description": "Hand-pressed sushi rice topped with lean sashimi-grade tuna.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "124 kcal",
+          "calories": 124,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crunchy California Roll",
+          "description": "Surimi and avocado rolls topped with mayo, teriyaki glaze, and crispy fried onions.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "308 kcal",
+          "calories": 308,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Katsu Roll",
+          "description": "Crispy chicken katsu sushi roll drizzled with savoury katsu sauce.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "YO! Roll",
+          "description": "Signature salmon and avocado uramaki rolled in orange masago and mayo.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "205 kcal",
+          "calories": 205,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hoisin Duck Roll",
+          "description": "Shredded aromatic duck, cucumber, and spring onion rolled with sweet hoisin sauce.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "172 kcal",
+          "calories": 172,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dragon Roll",
+          "description": "Crunchy prawn katsu roll topped with sliced salmon, avocado, and spicy mayo.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "243 kcal",
+          "calories": 243,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salmon Sashimi",
+          "description": "Thick-cut slices of fresh raw salmon served with daikon and wasabi.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "176 kcal",
+          "calories": 176,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Tuna Sashimi",
+          "description": "Thick-cut slices of fresh raw tuna served with traditional garnishes.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "87 kcal",
+          "calories": 87,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Sushi for Two",
+          "description": "Sharing platter featuring 6 salmon maki, 6 salmon nigiri, 2 YO! rolls, and 4 slices of thick-cut salmon sashimi.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "728 kcal",
+          "calories": 728,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "street-food",
+      "title": "Japanese Street Food",
+      "description": "Hot made-to-order small plates including steamed bao buns, pan-fried gyoza, yakitori, and crispy fried chicken.",
+      "items": [
+        {
+          "name": "Pulled Shiitake Bao",
+          "description": "Fluffy steamed bao bun filled with sweet-savoury pulled shiitake mushrooms and pickled veg.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "378 kcal",
+          "calories": 378,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Korean Chicken Bao",
+          "description": "Steamed bao bun stuffed with crispy Korean-glazed chicken and crunchy slaw.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "328 kcal",
+          "calories": 328,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tempura Cod Bao",
+          "description": "Lightly battered tempura cod fillet in a warm bao bun with tartare-style dressing.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "282 kcal",
+          "calories": 282,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Katsu Pumpkin",
+          "description": "Crisp panko-breaded pumpkin slices served with tangy katsu dip.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "154 kcal",
+          "calories": 154,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Yakitori",
+          "description": "Chargrilled chicken skewers glazed in sweet soy teriyaki sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "226 kcal",
+          "calories": 226,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegetable Gyoza (5 Pieces)",
+          "description": "Five pan-seared Japanese dumplings filled with seasoned vegetables and served with dipping sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Gyoza (5 Pieces)",
+          "description": "Five crispy-bottomed dumplings stuffed with seasoned chicken and aromatic herbs.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "206 kcal",
+          "calories": 206,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Japanese Style Fried Chicken (JFC)",
+          "description": "Bite-sized karaage fried chicken served with spicy mayo.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "344 kcal",
+          "calories": 344,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Korean Style Fried Chicken",
+          "description": "Crispy fried chicken tossed in sticky sweet-and-spicy Korean gochujang glaze.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Teriyaki Beef",
+          "description": "Seared strips of beef glazed in rich teriyaki sauce with spring onions.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "326 kcal",
+          "calories": 326,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "katsu-curry",
+      "title": "Katsu Curry",
+      "description": "YO!'s signature panko-breaded katsu curries served with steamed rice and aromatic mild Japanese curry sauce in regular or large portions.",
+      "items": [
+        {
+          "name": "Pumpkin Katsu Curry (Regular)",
+          "description": "Crispy panko-coated pumpkin with steamed rice and mild Japanese katsu curry sauce.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "407 kcal",
+          "calories": 407,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pumpkin Katsu Curry (Large)",
+          "description": "Generous main-sized portion of crispy pumpkin katsu with steamed rice and katsu curry sauce.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "735 kcal",
+          "calories": 735,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Katsu Curry (Regular)",
+          "description": "Crispy breaded chicken breast served over steamed rice with YO!'s mild katsu curry sauce.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "543 kcal",
+          "calories": 543,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Katsu Curry (Large)",
+          "description": "Full-sized main portion of crispy chicken katsu with steamed rice and Japanese curry sauce.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "922 kcal",
+          "calories": 922,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Prawn Katsu Curry (Regular)",
+          "description": "Golden panko-coated prawns over steamed rice with warm katsu curry sauce.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "447 kcal",
+          "calories": 447,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Prawn Katsu Curry (Large)",
+          "description": "Large main portion of panko prawns served with steamed rice and mild Japanese curry sauce.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "699 kcal",
+          "calories": 699,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "ramen-noodles-and-rice",
+      "title": "Ramen, Noodles & Rice Bowls",
+      "description": "Hearty bowls of broth-based ramen, wok-fried yakisoba noodles, fried rice, and glazed donburi bowls.",
+      "items": [
+        {
+          "name": "Shiitake Teriyaki Noodles",
+          "description": "Stir-fried noodles with shiitake mushrooms, seasonal veg, and sweet soy teriyaki glaze.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Bulgogi Noodles",
+          "description": "Wok-tossed noodles with savoury Korean bulgogi-glazed chicken and vegetables.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "339 kcal",
+          "calories": 339,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salmon Teriyaki Fried Rice",
+          "description": "Fragrant fried rice tossed with teriyaki-glazed salmon, vegetables, and spring onion.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "441 kcal",
+          "calories": 441,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegetable Gyoza + Shiitake Ramen",
+          "description": "Steaming umami broth with ramen noodles, pan-fried vegetable gyoza, shiitake mushrooms, and greens.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "641 kcal",
+          "calories": 641,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Dashi Ramen",
+          "description": "Ramen noodles in savoury chicken dashi broth topped with tender chicken and spring onion.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "644 kcal",
+          "calories": 644,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chashu Chicken Ramen",
+          "description": "Rich ramen broth with sliced braised chashu chicken, noodles, and traditional garnishes.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "876 kcal",
+          "calories": 876,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spicy Seafood Tan Tan Ramen",
+          "description": "Fiery sesame tan tan broth loaded with seafood, ramen noodles, and chilli oil.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "555 kcal",
+          "calories": 555,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chicken Teriyaki Donburi",
+          "description": "Steamed rice bowl topped with grilled teriyaki chicken, pickled veg, and sesame.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "706 kcal",
+          "calories": 706,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beef Teriyaki Donburi",
+          "description": "Steamed rice bowl topped with seared teriyaki beef, crunchy vegetables, and dressing.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "980 kcal",
+          "calories": 980,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides & Soup",
+      "description": "Light pickles, greens, YO! seasoned fries, and unlimited dine-in miso soup.",
+      "items": [
+        {
+          "name": "Pickled Kimchi Cucumber",
+          "description": "Crisp cucumber slices tossed in tangy, mildly spicy kimchi seasoning.",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "24 kcal",
+          "calories": 24,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Unlimited Miso Soup",
+          "description": "Traditional warm miso soup with wakame seaweed, tofu, and spring onion (unlimited refills dine-in).",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "53 kcal",
+          "calories": 53,
+          "dietary": [
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Dine-in"
+          ]
+        },
+        {
+          "name": "Miso Corn Ribs",
+          "description": "Sweetcorn ribs brushed with savoury miso glaze and served with dipping mayo.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "YO! Fries",
+          "description": "Crispy skin-on fries dusted in Japanese togarashi and furikake-style seasoning.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "321 kcal",
+          "calories": 321,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hoisin Duck Fries",
+          "description": "Seasoned fries loaded with shredded hoisin duck, spring onions, and mayo.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "391 kcal",
+          "calories": 391,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Japanese-inspired sweet plates including Little Moons mochi ice cream, dorayaki pancakes, and apple pie gyoza.",
+      "items": [
+        {
+          "name": "Dorayaki Pancake",
+          "description": "Soft Japanese castella pancake sandwich filled with sweet custard cream.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "174 kcal",
+          "calories": 174,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Little Moons (Mochi Ice Cream)",
+          "description": "Bite-sized Japanese rice-dough mochi filled with gelato ice cream (yuzu or strawberry matcha flavours).",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "256 kcal",
+          "calories": 256,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Miso-Caramel Chocolate Brownie",
+          "description": "Rich chocolate brownie finished with sweet-savoury miso caramel sauce.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "505 kcal",
+          "calories": 505,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cotton Candy Cheesecake",
+          "description": "Light Japanese-style cheesecake with pastel cotton candy glaze.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "319 kcal",
+          "calories": 319,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple Pie Gyoza",
+          "description": "Warm sweet pastry dumplings filled with spiced apple compote.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "162 kcal",
+          "calories": 162,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "belt-pricing-and-deals",
+      "title": "How YO! Sushi Belt Pricing & Bottomless Belt Work",
+      "paragraphs": [
+        "At YO! Sushi dine-in restaurants, cold sushi and small plates travel past tables on a rotating kaiten conveyor belt, colour-coded by price: Green (£3.50), Blue (£4.50), Purple (£5.50), Orange (£6.00), Pink (£6.50), Grey (£7.50), and Yellow (£8.50). Hot mains such as katsu curry, ramen, and donburi are ordered fresh from the kitchen.",
+        "If you plan to sample lots of plates, YO! offers its Bottomless Belt promotion — 60 minutes of unlimited dishes from the belt for £34.95 per adult and £17.50 for children aged 12 and under (T&Cs apply). Separate grab-and-go sushi combo boxes (£7.95–£11.95) are also sold at over 350 YO! Tesco kiosks nationwide."
+      ],
+      "bullets": [
+        "Coloured plate tiers: Green £3.50, Blue £4.50, Purple £5.50, Orange £6.00, Pink £6.50, Grey £7.50, Yellow £8.50.",
+        "Student & Blue Light Card holders: Check yosushi.com/restaurants/offers for current dine-in percentage discounts.",
+        "YO! Love Club / Rewards: Sign up for seasonal vouchers and birthday treats."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "YO! Sushi Vegan, Gluten-Free & Allergen Info",
+      "paragraphs": [
+        "YO! Sushi has an extensive plant-based lineup spanning Avocado Maki, Sesame Cucumber Maki, Classic Edamame, Pulled Shiitake Bao, Vegetable Gyoza, Pumpkin Katsu Curry, Shiitake Teriyaki Noodles, Vegetable Gyoza + Shiitake Ramen, Miso Corn Ribs, and YO! Fries.",
+        "While sashimi, edamame, YO! fries, and Little Moons mochi are made without gluten ingredients, YO! prepares sushi and hot dishes in shared kitchens handling gluten, soy, sesame, fish, crustaceans, and eggs, so it cannot guarantee any dish is completely allergen-free."
+      ],
+      "bullets": [
+        "Vegan highlights: Pumpkin Katsu Curry (£8.50/£12.50), Vegetable Gyoza + Shiitake Ramen (£13.95), Pulled Shiitake Bao (£4.50), and Avocado Maki (£3.50).",
+        "Raw fish note: Cooked chicken, duck, beef, prawn katsu, and vegan dishes make up a large share of the menu for diners who avoid raw fish.",
+        "Halal status: YO! Sushi is not universally halal-certified across UK restaurants; check with your local branch before dining."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at YO! Sushi cost in the UK?",
+      "answer": "YO! Sushi recommends budgeting £12 to £25 per person (around £40–£50 for two) depending on how many belt plates and hot dishes you order. Belt plates range from £3.50 to £8.50, regular Chicken Katsu Curry is £8.95 (£13.50 large), and ramen bowls run from £13.95 to £14.95."
+    },
+    {
+      "question": "How does YO! Sushi conveyor belt plate pricing work?",
+      "answer": "Dishes on the rotating belt are served on colour-coded plates: Green £3.50, Blue £4.50, Purple £5.50, Orange £6.00, Pink £6.50, Grey £7.50, and Yellow £8.50. Staff tally your empty plates at the end of your meal."
+    },
+    {
+      "question": "How much is YO! Sushi Bottomless Belt?",
+      "answer": "Bottomless Belt gives you 60 minutes of unlimited dishes from the conveyor belt for £34.95 per adult and £17.50 for children aged 12 and under at participating UK restaurants."
+    },
+    {
+      "question": "What vegan and vegetarian options does YO! Sushi have?",
+      "answer": "Vegan favourites include Avocado Maki, Sesame Cucumber Maki, Classic Edamame, Kaiso Seaweed Salad, Pulled Shiitake Bao, Vegetable Gyoza, Pumpkin Katsu Curry, Shiitake Teriyaki Noodles, Vegetable Gyoza + Shiitake Ramen, Miso Corn Ribs, and YO! Fries."
+    },
+    {
+      "question": "Is YO! Sushi UK halal?",
+      "answer": "YO! Sushi is not universally halal-certified in the UK. Diners seeking halal meals should confirm sourcing with their specific branch or choose from the wide range of seafood, vegetarian, and vegan dishes."
+    },
+    {
+      "question": "Do all YO! Sushi dishes contain raw fish?",
+      "answer": "No. Alongside raw salmon and tuna nigiri and sashimi, YO! serves plenty of cooked hot dishes including Chicken Katsu Curry, Japanese Fried Chicken, Chicken Gyoza, Teriyaki Beef, Ramen, Bao buns, and fully plant-based sushi."
+    }
+  ],
+  "locations": {
+    "summary": "YO! operates over 30 dine-in conveyor-belt restaurants across major UK cities, shopping centres, and airports (including Heathrow T2 and T3), plus more than 350 freshly prepared sushi kiosks inside Tesco supermarkets nationwide.",
+    "branches": [
+      "Unit MK9, Grand Central, Stephenson Place, Birmingham, B2 4BQ — High-footfall city-centre restaurant above Birmingham New Street station.",
+      "400 Oxford Street (Selfridges Foodhall), London, W1A 1AB — Walk-in flagship counter inside Selfridges.",
+      "The Orient, Trafford Centre, Manchester, M17 8AA — Walk-in conveyor-belt restaurant in the Trafford Centre food court.",
+      "St David's Shopping Centre, 5 Bridge Street, Cardiff, CF10 2EF — Central Cardiff shopping centre branch.",
+      "8 Bedford Street, Princesshay, Exeter, EX1 1GJ — Regional South West dine-in restaurant."
+    ]
+  },
+  "relatedSlugs": [
+    "itsu",
+    "wagamama",
+    "bunsik"
+  ],
+  "sources": [
+    "https://yosushi.com/restaurants/our-menu",
+    "https://yosushi.com/allergen-information",
+    "https://www.ezmenus.co.uk/menu/yo-sushi/"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 6,
+    "minPrice": 1.95,
+    "maxPrice": 18.5,
+    "avgMainPrice": 10.07,
+    "avgCalories": 357,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 20,
+    "veganCount": 14,
+    "gfCount": 7
+  }
+}

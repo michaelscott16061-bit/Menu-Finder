@@ -1,0 +1,806 @@
+{
+  "slug": "wendys",
+  "legacySlug": null,
+  "name": "Wendy's",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "American Fast Food",
+    "Burgers",
+    "Chicken Sandwiches"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£8–£14",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Wendy's UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Wendy's UK menu with 48 items, GBP prices, verified calorie counts, Baconator, Biggie Bags, Frosty flavours, wraps, and breakfast.",
+  "summary": "Wendy's returned to the UK in 2021 and now operates around 45 restaurants across England and Scotland, serving signature square fresh-beef hamburgers, crispy chicken sandwiches, jacket potatoes, Frosty desserts, and UK exclusives including Halloumi Wraps and bacon or sausage breakfast butties. Individual burgers start from £2.59–£5.60, with fixed-price Biggie Bags starting at £5.49.",
+  "sections": [
+    {
+      "id": "hamburgers",
+      "title": "Hamburgers",
+      "description": "Fresh, never-frozen square beef patties cooked to order. Prices reflect typical England non-London counter to delivery app ranges.",
+      "items": [
+        {
+          "name": "Wendy's Single",
+          "description": "Quarter-pound square beef patty with American cheese, crisp lettuce, tomato, pickle, ketchup, mayo, and onion on a toasted bun.",
+          "priceText": "£5.49–£6.83",
+          "priceMin": 5.49,
+          "priceMax": 6.83,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Wendy's Double",
+          "description": "Two square beef patties stacked with double American cheese, lettuce, tomato, pickle, onion, ketchup, and mayo.",
+          "priceText": "£7.49–£9.32",
+          "priceMin": 7.49,
+          "priceMax": 9.32,
+          "caloriesText": "888 kcal",
+          "calories": 888,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wendy's Triple",
+          "description": "Three square beef patties layered with triple American cheese and classic salad toppings.",
+          "priceText": "£9.49–£11.81",
+          "priceMin": 9.49,
+          "priceMax": 11.81,
+          "caloriesText": "1204 kcal",
+          "calories": 1204,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Baconator",
+          "description": "Half-pound of fresh beef across two square patties, topped with American cheese, six strips of applewood-smoked bacon, ketchup, and mayo.",
+          "priceText": "£9.49–£11.69",
+          "priceMin": 9.49,
+          "priceMax": 11.69,
+          "caloriesText": "1010 kcal",
+          "calories": 1010,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "BBQ Bacon Melt Cheeseburger",
+          "description": "UK-exclusive square beef patty with melted cheese, crispy bacon, crispy onions, and smoky BBQ sauce.",
+          "priceText": "£6.99–£8.49",
+          "priceMin": 6.99,
+          "priceMax": 8.49,
+          "caloriesText": "827 kcal",
+          "calories": 827,
+          "dietary": [],
+          "tags": [
+            "UK Exclusive"
+          ]
+        },
+        {
+          "name": "BBQ Bacon Melt Double Cheeseburger",
+          "description": "Double square beef patties with melted cheese, streaky bacon, crispy onions, and tangy BBQ sauce.",
+          "priceText": "£8.99–£10.49",
+          "priceMin": 8.99,
+          "priceMax": 10.49,
+          "caloriesText": "1243 kcal",
+          "calories": 1243,
+          "dietary": [],
+          "tags": [
+            "UK Exclusive"
+          ]
+        },
+        {
+          "name": "Jr. Bacon Cheeseburger",
+          "description": "Junior square beef patty with applewood-smoked bacon, American cheese, lettuce, tomato, and mayo.",
+          "priceText": "£3.49–£3.99",
+          "priceMin": 3.49,
+          "priceMax": 3.99,
+          "caloriesText": "406 kcal",
+          "calories": 406,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Jr. Cheeseburger",
+          "description": "Junior beef patty topped with melted American cheese, pickles, onion, ketchup, and mustard.",
+          "priceText": "£2.49–£3.23",
+          "priceMin": 2.49,
+          "priceMax": 3.23,
+          "caloriesText": "375 kcal",
+          "calories": 375,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chicken-boneless-bites",
+      "title": "Chicken Sandwiches, Tenders & Bites",
+      "description": "Juicy breaded chicken breast fillets, crispy tenders, and boneless bites in classic or spicy coatings.",
+      "items": [
+        {
+          "name": "Classic Chicken Sandwich",
+          "description": "Crispy lightly breaded chicken breast fillet with lettuce, tomato, pickles, and mayo on a toasted bun.",
+          "priceText": "£5.99–£6.64",
+          "priceMin": 5.99,
+          "priceMax": 6.64,
+          "caloriesText": "404 kcal",
+          "calories": 404,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spicy Chicken Sandwich",
+          "description": "Marinated fiery pepper-spiced crispy chicken breast with lettuce, tomato, pickles, and mayo.",
+          "priceText": "£5.99–£6.64",
+          "priceMin": 5.99,
+          "priceMax": 6.64,
+          "caloriesText": "400 kcal",
+          "calories": 400,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Avocado Chicken Club",
+          "description": "Crispy chicken breast topped with smashed avocado, smoky bacon, cheese, lettuce, tomato, and ranch.",
+          "priceText": "£7.49–£8.31",
+          "priceMin": 7.49,
+          "priceMax": 8.31,
+          "caloriesText": "651 kcal",
+          "calories": 651,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Jr. Crispy Chicken Sandwich",
+          "description": "Value-sized crispy chicken fillet with lettuce and mayo on a warm bun.",
+          "priceText": "£2.79–£3.23",
+          "priceMin": 2.79,
+          "priceMax": 3.23,
+          "caloriesText": "321 kcal",
+          "calories": 321,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Chicken Tenders (3-Piece)",
+          "description": "Three crispy all-white-meat chicken breast tenders with a dipping pot.",
+          "priceText": "£5.99–£7.13",
+          "priceMin": 5.99,
+          "priceMax": 7.13,
+          "caloriesText": "257 kcal",
+          "calories": 257,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Tenders (5-Piece)",
+          "description": "Five crispy chicken breast tenders served with dipping sauce.",
+          "priceText": "£8.99–£10.38",
+          "priceMin": 8.99,
+          "priceMax": 10.38,
+          "caloriesText": "433 kcal",
+          "calories": 433,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "8-Piece Boneless Bites (Classic or Spicy)",
+          "description": "Eight crispy bite-sized pieces of chicken breast with your choice of dipping sauce.",
+          "priceText": "£5.29–£6.21",
+          "priceMin": 5.29,
+          "priceMax": 6.21,
+          "caloriesText": "282–324 kcal",
+          "calories": 282,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "8-Piece BBQ Saucy Boneless Bites",
+          "description": "Eight crispy chicken bites tossed in sweet and smoky BBQ glaze.",
+          "priceText": "£5.99–£6.99",
+          "priceMin": 5.99,
+          "priceMax": 6.99,
+          "caloriesText": "392–429 kcal",
+          "calories": 392,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wraps-salads-veggie",
+      "title": "Wraps, Halloumi & Salads",
+      "description": "Fresh flour tortilla wraps with chicken or UK-exclusive crispy Halloumi Fries, plus crisp made-fresh salads.",
+      "items": [
+        {
+          "name": "Avocado Halloumi Wrap",
+          "description": "Crispy halloumi sticks with avocado, lettuce, tomato, and creamy dressing in a soft tortilla.",
+          "priceText": "£4.40–£5.49",
+          "priceMin": 4.4,
+          "priceMax": 5.49,
+          "caloriesText": "359 kcal",
+          "calories": 359,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "UK Exclusive"
+          ]
+        },
+        {
+          "name": "BBQ Halloumi Wrap",
+          "description": "Crispy halloumi fries drizzled with smoky BBQ sauce and fresh salad in a tortilla wrap.",
+          "priceText": "£4.40–£5.49",
+          "priceMin": 4.4,
+          "priceMax": 5.49,
+          "caloriesText": "365 kcal",
+          "calories": 365,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Signature Chicken Wrap (Classic or Spicy)",
+          "description": "Crispy chicken tender wrapped with lettuce, tomato, cheese, and signature sauce.",
+          "priceText": "£4.40–£5.49",
+          "priceMin": 4.4,
+          "priceMax": 5.49,
+          "caloriesText": "341 kcal",
+          "calories": 341,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "BBQ Chicken Wrap (Classic or Spicy)",
+          "description": "Crispy chicken with smoky BBQ sauce, crisp lettuce, and cheddar in a soft wrap.",
+          "priceText": "£4.40–£5.49",
+          "priceMin": 4.4,
+          "priceMax": 5.49,
+          "caloriesText": "268–269 kcal",
+          "calories": 268,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Avocado Salad",
+          "description": "Fresh salad greens topped with creamy avocado, tomatoes, cheese, and dressing.",
+          "priceText": "£5.99–£6.99",
+          "priceMin": 5.99,
+          "priceMax": 6.99,
+          "caloriesText": "574 kcal",
+          "calories": 574,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caesar Salad",
+          "description": "Crisp romaine lettuce with Parmesan, crunchy croutons, and creamy Caesar dressing.",
+          "priceText": "£5.99–£6.99",
+          "priceMin": 5.99,
+          "priceMax": 6.99,
+          "caloriesText": "493 kcal",
+          "calories": 493,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "biggie-bags-kids",
+      "title": "Biggie Bags & Kids' Meals",
+      "description": "Fixed-price value bundles and kids' meals including a main, side, and drink.",
+      "items": [
+        {
+          "name": "Jr. Cheeseburger Biggie Bag",
+          "description": "Jr. Cheeseburger bundled with fries, boneless bites, and a small soft drink.",
+          "priceText": "£5.49–£6.83",
+          "priceMin": 5.49,
+          "priceMax": 6.83,
+          "caloriesText": "611–778 kcal",
+          "calories": 611,
+          "dietary": [],
+          "tags": [
+            "Deal",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Jr. Crispy Chicken Biggie Bag",
+          "description": "Jr. Crispy Chicken Sandwich bundled with fries, bites, and a drink.",
+          "priceText": "£5.49–£6.83",
+          "priceMin": 5.49,
+          "priceMax": 6.83,
+          "caloriesText": "557–709 kcal",
+          "calories": 557,
+          "dietary": [],
+          "tags": [
+            "Deal"
+          ]
+        },
+        {
+          "name": "Wendy's Single Biggie Bag",
+          "description": "Full-size Wendy's Single cheeseburger with fries, 4-piece bites, and a soft drink.",
+          "priceText": "£7.99–£9.99",
+          "priceMin": 7.99,
+          "priceMax": 9.99,
+          "caloriesText": "761–939 kcal",
+          "calories": 761,
+          "dietary": [],
+          "tags": [
+            "Deal",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spicy Chicken Biggie Bag",
+          "description": "Spicy Chicken Sandwich bundled with fries, bites, and a soft drink.",
+          "priceText": "£7.99–£9.99",
+          "priceMin": 7.99,
+          "priceMax": 9.99,
+          "caloriesText": "640–815 kcal",
+          "calories": 640,
+          "dietary": [],
+          "tags": [
+            "Deal",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Kids' Cheeseburger Meal",
+          "description": "Mini cheeseburger served with small fries or apple bites and a kids' drink.",
+          "priceText": "£4.49–£5.18",
+          "priceMin": 4.49,
+          "priceMax": 5.18,
+          "caloriesText": "317 kcal",
+          "calories": 317,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids' Jr. Crispy Chicken Meal",
+          "description": "Jr. Crispy Chicken Sandwich with a kids' side and drink.",
+          "priceText": "£4.49–£5.18",
+          "priceMin": 4.49,
+          "priceMax": 5.18,
+          "caloriesText": "321 kcal",
+          "calories": 321,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fries-baked-potatoes-sides",
+      "title": "Fries, Baked Potatoes & Sides",
+      "description": "Skin-on sea-salted fries, loaded fries, hot baked jacket potatoes, halloumi fries, and beef chili.",
+      "items": [
+        {
+          "name": "Natural-Cut Fries (Medium / Large)",
+          "description": "Skin-on crispy fries lightly seasoned with sea salt (176 kcal medium; 239 kcal large).",
+          "priceText": "£2.29–£3.29",
+          "priceMin": 2.29,
+          "priceMax": 3.29,
+          "caloriesText": "176–239 kcal",
+          "calories": 176,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese Fries",
+          "description": "Natural-cut fries topped with warm creamy cheddar cheese sauce.",
+          "priceText": "£4.29–£5.05",
+          "priceMin": 4.29,
+          "priceMax": 5.05,
+          "caloriesText": "351 kcal",
+          "calories": 351,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baconator Fries",
+          "description": "Crispy fries smothered in cheddar cheese sauce and applewood-smoked bacon pieces.",
+          "priceText": "£4.79–£5.59",
+          "priceMin": 4.79,
+          "priceMax": 5.59,
+          "caloriesText": "459 kcal",
+          "calories": 459,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beef Chili Cheese Fries",
+          "description": "Natural-cut fries topped with Wendy's signature beef chili con carne and melted cheese sauce.",
+          "priceText": "£4.99–£5.71",
+          "priceMin": 4.99,
+          "priceMax": 5.71,
+          "caloriesText": "481 kcal",
+          "calories": 481,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Fries (3-Piece)",
+          "description": "UK-exclusive crispy fried halloumi sticks.",
+          "priceText": "£3.49–£4.29",
+          "priceMin": 3.49,
+          "priceMax": 4.29,
+          "caloriesText": "178 kcal",
+          "calories": 178,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "UK Exclusive"
+          ]
+        },
+        {
+          "name": "Plain Baked Potato",
+          "description": "Fluffy oven-baked jacket potato served hot.",
+          "priceText": "£3.29–£3.88",
+          "priceMin": 3.29,
+          "priceMax": 3.88,
+          "caloriesText": "232 kcal",
+          "calories": 232,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sour Cream & Chive Baked Potato",
+          "description": "Hot jacket potato topped with cool sour cream and chopped chives.",
+          "priceText": "£3.99–£4.53",
+          "priceMin": 3.99,
+          "priceMax": 4.53,
+          "caloriesText": "233 kcal",
+          "calories": 233,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chili & Cheese Baked Potato",
+          "description": "Hot jacket potato loaded with Wendy's beef chili con carne and cheddar cheese sauce.",
+          "priceText": "£5.29–£5.96",
+          "priceMin": 5.29,
+          "priceMax": 5.96,
+          "caloriesText": "428 kcal",
+          "calories": 428,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Apple Bites",
+          "description": "Bag of fresh sliced crisp apples.",
+          "priceText": "£1.29–£1.69",
+          "priceMin": 1.29,
+          "priceMax": 1.69,
+          "caloriesText": "42 kcal",
+          "calories": 42,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "title": "Breakfast Menu",
+      "description": "Served mornings until 10:30 AM at participating UK branches, featuring British bacon and sausage butties alongside the Breakfast Baconator.",
+      "items": [
+        {
+          "name": "Breakfast Baconator",
+          "description": "Grilled sausage patty, American cheese, applewood-smoked bacon, and a fresh-cracked free-range egg with Heinz ketchup or HP brown sauce.",
+          "priceText": "£5.49–£6.48",
+          "priceMin": 5.49,
+          "priceMax": 6.48,
+          "caloriesText": "628 kcal",
+          "calories": 628,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Classic Sausage, Egg & Cheese Muffin",
+          "description": "Grilled breakfast sausage, fresh-cracked free-range egg, and melted cheese in a toasted English muffin.",
+          "priceText": "£4.29–£5.18",
+          "priceMin": 4.29,
+          "priceMax": 5.18,
+          "caloriesText": "459 kcal",
+          "calories": 459,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Classic Egg & Cheese Muffin",
+          "description": "Fresh-cracked free-range egg and melted American cheese in a warm toasted muffin.",
+          "priceText": "£3.19–£3.62",
+          "priceMin": 3.19,
+          "priceMax": 3.62,
+          "caloriesText": "319 kcal",
+          "calories": 319,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bacon or Sausage Breakfast Butty",
+          "description": "UK-exclusive applewood-smoked bacon or grilled sausage on a buttered toasted bun with HP brown sauce or Heinz ketchup.",
+          "priceText": "£2.29–£2.58",
+          "priceMin": 2.29,
+          "priceMax": 2.58,
+          "caloriesText": "246–319 kcal",
+          "calories": 246,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "UK Exclusive"
+          ]
+        },
+        {
+          "name": "Bacon, Egg & Cheese Breakfast Wrap",
+          "description": "Soft flour tortilla filled with smoked bacon, crispy hash brown bites, free-range egg, cheese, and sauce.",
+          "priceText": "£4.49–£5.18",
+          "priceMin": 4.49,
+          "priceMax": 5.18,
+          "caloriesText": "355 kcal",
+          "calories": 355,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Hash Brown Bites (Large)",
+          "description": "Crispy seasoned golden potato bites served hot during breakfast hours.",
+          "priceText": "£1.99–£2.32",
+          "priceMin": 1.99,
+          "priceMax": 2.32,
+          "caloriesText": "356 kcal",
+          "calories": 356,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frosty-desserts-drinks",
+      "title": "Frosty, Desserts & Drinks",
+      "description": "Wendy's iconic spoonable Frosty frozen dairy desserts, UK-exclusive KitKat and Biscoff Frostys, Frostyccino iced coffees, and hot/cold beverages.",
+      "items": [
+        {
+          "name": "Chocolate Frosty (Regular 9oz)",
+          "description": "Wendy's signature thick, creamy chocolate frozen dairy dessert.",
+          "priceText": "£2.49–£3.29",
+          "priceMin": 2.49,
+          "priceMax": 3.29,
+          "caloriesText": "199 kcal",
+          "calories": 199,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Vanilla Frosty (Regular 9oz)",
+          "description": "Classic thick and creamy vanilla frozen dairy dessert.",
+          "priceText": "£2.49–£3.29",
+          "priceMin": 2.49,
+          "priceMax": 3.29,
+          "caloriesText": "217 kcal",
+          "calories": 217,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Frosty Made With KitKat (Regular)",
+          "description": "Vanilla or chocolate Frosty topped with crunchy KitKat wafer pieces.",
+          "priceText": "£3.99–£5.05",
+          "priceMin": 3.99,
+          "priceMax": 5.05,
+          "caloriesText": "273–291 kcal",
+          "calories": 273,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "UK Exclusive"
+          ]
+        },
+        {
+          "name": "Vanilla or Chocolate Frostyccino (12oz)",
+          "description": "Chilled espresso swirled with Wendy's signature vanilla or chocolate Frosty mix.",
+          "priceText": "£3.79–£4.92",
+          "priceMin": 3.79,
+          "priceMax": 4.92,
+          "caloriesText": "169–180 kcal",
+          "calories": 169,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coke Zero / Diet Coke (Large)",
+          "description": "Chilled sugar-free fountain or bottled soft drink.",
+          "priceText": "£2.29–£3.10",
+          "priceMin": 2.29,
+          "priceMax": 3.1,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "biggie-deals-app-offers",
+      "title": "Biggie Bags, Student Discount & UK Exclusives",
+      "paragraphs": [
+        "Wendy's UK positions itself between McDonald's and premium burger chains, with standalone burgers around £5.49–£9.49 and great-value Biggie Bags bundling a burger, fries, bites, and a drink from £5.49 (junior size) or £7.99 (full-size Wendy's Single or Spicy Chicken).",
+        "The UK menu also includes several items unavailable in the US, notably Halloumi Fries and Halloumi Wraps, British-style bacon and sausage breakfast butties with HP brown sauce, the BBQ Bacon Melt range, and Frostys made with KitKat or Biscoff."
+      ],
+      "bullets": [
+        "Students with UNiDAYS receive 15% off in-store orders at participating UK restaurants.",
+        "The official Wendy's UK app regularly features £1 Large Fries and 2-for-£4 morning breakfast deals.",
+        "Delivery via Uber Eats, Deliveroo, and Just Eat typically adds 15%–25% compared with in-store counter prices."
+      ]
+    },
+    {
+      "id": "dietary-halal-allergens",
+      "title": "Dietary, Vegetarian & Halal Information",
+      "paragraphs": [
+        "Wendy's UK officially states that its restaurants in the UK are not considered Halal-certified, as pork bacon and breakfast sausage are served across the menu. Vegetarians have several strong choices including Avocado and BBQ Halloumi Wraps, Halloumi Fries, Cheese Fries, Baked Potatoes, and Frostys.",
+        "Vegan options are more limited and mainly centre on Plain Baked Potatoes, Natural-Cut Fries, Hash Brown Bites, Apple Bites, and black coffee/soft drinks; always verify shared fryer and prep procedures with staff for strict allergies."
+      ],
+      "bullets": [
+        "Not Halal-certified chain-wide in the UK.",
+        "Naturally gluten-free-ingredient options include Plain and Sour Cream & Chive Baked Potatoes, Apple Bites, and classic Chocolate/Vanilla Frostys (confirm cross-contamination locally)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Wendy's UK cost?",
+      "answer": "A standard burger combo (such as a Wendy's Single or Spicy Chicken with fries and a drink) typically costs £9 to £13 in-store, while value Biggie Bags start at £5.49 for a Jr. Cheeseburger or Jr. Crispy Chicken bundle and £7.99 for a full-size Wendy's Single bundle."
+    },
+    {
+      "question": "Is Wendy's UK halal?",
+      "answer": "No. Wendy's UK states on its official location pages that Wendy's restaurants in the UK are not considered Halal-certified, and pork bacon and sausage are served throughout the menu."
+    },
+    {
+      "question": "What time does Wendy's UK stop serving breakfast?",
+      "answer": "Participating UK Wendy's restaurants typically serve breakfast from opening (around 8:00 AM) until 10:30 AM, after which the main lunch and dinner menu begins. Not all branches open for breakfast, so check your local restaurant hours first."
+    },
+    {
+      "question": "Does Wendy's UK offer a student discount?",
+      "answer": "Yes. UNiDAYS members can get 15% off at participating UK Wendy's restaurants, alongside app-exclusive offers."
+    },
+    {
+      "question": "What vegetarian and vegan options does Wendy's UK serve?",
+      "answer": "Vegetarian highlights include the Avocado Halloumi Wrap, BBQ Halloumi Wrap, Halloumi Fries, Cheese Fries, Sour Cream & Chive Baked Potato, Classic Egg & Cheese Muffin, and Frostys. Vegan choices are limited to Natural-Cut Fries, Plain Baked Potato, Hash Brown Bites, Apple Bites, and soft drinks/black coffee."
+    },
+    {
+      "question": "How many Wendy's restaurants are in the UK?",
+      "answer": "Wendy's operates approximately 45 restaurants across England and Scotland — including London, Reading, Oxford, Brighton, Cambridge, Leeds, Sheffield, Hull, Nottingham, York, Solihull, Newcastle, Glasgow, and Dundee — plus delivery kitchens in selected cities."
+    }
+  ],
+  "locations": {
+    "summary": "Wendy's operates around 45 dine-in and drive-thru restaurants across England and Scotland, including four sites in London and branches in Reading (its first UK return site), Oxford, Brighton, Cambridge, Leeds, Sheffield, Hull, Nottingham, Newcastle, York, Solihull, and Glasgow. Most restaurants open from 8:00 AM or 10:30 AM until 10:00 PM–11:00 PM.",
+    "branches": [
+      "1 Station Road, Reading, RG1 1LG — Wendy's flagship UK comeback restaurant.",
+      "1 Magdalen Street, Oxford, OX1 3AE — Central Oxford city-centre branch.",
+      "88–91 Briggate, Leeds, LS1 6NP — Busy Leeds city-centre restaurant.",
+      "192 Western Road, Brighton, BN1 2BA — Central Brighton branch.",
+      "189–191 Camden High Street, London, NW1 7BP — High-footfall North London site."
+    ]
+  },
+  "relatedSlugs": [
+    "mcdonalds",
+    "burger-king",
+    "five-guys",
+    "popeyes"
+  ],
+  "sources": [
+    "https://www.wendys.com/en-gb/menu/our-menu",
+    "https://www.wendys.com/en-gb/nutrition",
+    "https://www.wendys.com/sites/default/files/2026-09/United-Kingdom-National-Nutrition-Information---9.10.2026.pdf",
+    "https://uklocations.wendys.com/",
+    "https://wendy-menus.com/wendys-menu-for-uk/",
+    "https://menuspot.uk/menu/wendys/"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 7,
+    "minPrice": 1.29,
+    "maxPrice": 9.49,
+    "avgMainPrice": 8.32,
+    "avgCalories": 447,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 16,
+    "veganCount": 5,
+    "gfCount": 7
+  }
+}

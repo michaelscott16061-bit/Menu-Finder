@@ -1,0 +1,898 @@
+{
+  "slug": "leon",
+  "legacySlug": null,
+  "name": "Leon",
+  "cuisine": "Fast Casual & Asian Street Food",
+  "cuisineSlug": "fast-casual-and-asian-street-food",
+  "subCuisines": [
+    "Mediterranean",
+    "Healthy Fast Food",
+    "Breakfast & Coffee"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£9–£15",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Leon UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Leon UK menu with 50 dishes, GBP prices, official calorie counts, hot boxes, wraps, burgers, salads, breakfast, vegan & gluten-free options.",
+  "summary": "Leon is a British naturally fast food chain inspired by Mediterranean cooking, serving gluten-free rice hot boxes, chargrilled wraps, burgers, superfood salads, baked fries, and organic coffee. Mains typically cost £8.45 to £14.40 (with in-store regional prices often slightly lower than London delivery rates), and breakfast runs until 11am featuring a £5.99 muffin and barista drink deal.",
+  "sections": [
+    {
+      "id": "breakfast",
+      "title": "Breakfast (Until 11am)",
+      "description": "Served daily until 11:00 AM, including toasted breakfast muffins, egg pots, shakshuka, organic porridge, and the £5.99 in-store Muffin Meal Deal.",
+      "items": [
+        {
+          "name": "Muffin Meal Deal",
+          "description": "Any Leon breakfast muffin paired with any regular barista hot drink (in-store offer).",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bacon & Egg Muffin",
+          "description": "British dry-cured bacon and a free-range poached egg in a toasted sourdough muffin.",
+          "priceText": "£5.20–£6.00",
+          "priceMin": 5.2,
+          "priceMax": 6,
+          "caloriesText": "431 kcal",
+          "calories": 431,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "High protein"
+          ]
+        },
+        {
+          "name": "Sausage & Egg Muffin",
+          "description": "Herb-seasoned pork sausage patty and free-range egg served in a toasted muffin.",
+          "priceText": "£4.95–£5.70",
+          "priceMin": 4.95,
+          "priceMax": 5.7,
+          "caloriesText": "454 kcal",
+          "calories": 454,
+          "dietary": [],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Smashed Avocado & Halloumi Muffin",
+          "description": "Grilled Cypriot halloumi with smashed avocado and tomato relish in a toasted muffin.",
+          "priceText": "£4.95–£5.70",
+          "priceMin": 4.95,
+          "priceMax": 5.7,
+          "caloriesText": "412 kcal",
+          "calories": 412,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Sausage Muffin",
+          "description": "Plant-based sausage patty with smoky ketchup in a toasted breakfast muffin.",
+          "priceText": "£4.50–£5.20",
+          "priceMin": 4.5,
+          "priceMax": 5.2,
+          "caloriesText": "352 kcal",
+          "calories": 352,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Big Breakfast Box",
+          "description": "Gluten-free breakfast box with sausage, bacon, poached egg, baked beans, and hash browns.",
+          "priceText": "£9.25–£10.35",
+          "priceMin": 9.25,
+          "priceMax": 10.35,
+          "caloriesText": "558 kcal",
+          "calories": 558,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "The Halloumi Breakfast Box",
+          "description": "Vegetarian gluten-free breakfast box with grilled halloumi, poached egg, beans, and hash browns.",
+          "priceText": "£9.25–£10.35",
+          "priceMin": 9.25,
+          "priceMax": 10.35,
+          "caloriesText": "589 kcal",
+          "calories": 589,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Green Shakshuka & Halloumi Pot",
+          "description": "Spiced green herb shakshuka topped with grilled halloumi and free-range egg.",
+          "priceText": "£5.25–£5.75",
+          "priceMin": 5.25,
+          "priceMax": 5.75,
+          "caloriesText": "351 kcal",
+          "calories": 351,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Blueberry, Honey & Toasted Seeds Porridge",
+          "description": "Creamy organic oat porridge topped with blueberry compote, honey, and toasted seeds.",
+          "priceText": "£4.25–£4.95",
+          "priceMin": 4.25,
+          "priceMax": 4.95,
+          "caloriesText": "328 kcal",
+          "calories": 328,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hash Browns",
+          "description": "Crispy golden potato hash browns baked rather than deep-fried.",
+          "priceText": "£1.60–£1.75",
+          "priceMin": 1.6,
+          "priceMax": 1.75,
+          "caloriesText": "216 kcal",
+          "calories": 216,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-boxes-and-bowls",
+      "title": "Hot Boxes & Bowls",
+      "description": "Leon's signature naturally gluten-free hot rice boxes served with brown rice, seasonal slaw, and bold Mediterranean or global sauces.",
+      "items": [
+        {
+          "name": "Aioli Chicken Hot Box",
+          "description": "Chargrilled chicken thighs over brown rice with Leon's signature garlic aioli, herbs, and slaw.",
+          "priceText": "£9.75–£10.90",
+          "priceMin": 9.75,
+          "priceMax": 10.9,
+          "caloriesText": "678 kcal",
+          "calories": 678,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Aioli Chicken Big Box",
+          "description": "Larger portion of chargrilled chicken thighs with garlic aioli, brown rice, and slaw.",
+          "priceText": "£11.25–£12.55",
+          "priceMin": 11.25,
+          "priceMax": 12.55,
+          "caloriesText": "770 kcal",
+          "calories": 770,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Satay Chicken Hot Box",
+          "description": "Chargrilled chicken thighs glazed in rich peanut satay sauce served over brown rice and slaw.",
+          "priceText": "£10.75–£12.10",
+          "priceMin": 10.75,
+          "priceMax": 12.1,
+          "caloriesText": "654 kcal",
+          "calories": 654,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "High protein",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Satay Chicken Big Box",
+          "description": "Generous big-box serving of chargrilled chicken thighs with peanut satay sauce and brown rice.",
+          "priceText": "£11.95–£13.25",
+          "priceMin": 11.95,
+          "priceMax": 13.25,
+          "caloriesText": "776 kcal",
+          "calories": 776,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Aji Verde Chicken",
+          "description": "Chargrilled chicken thighs with zesty Peruvian-style aji verde herb sauce over brown rice.",
+          "priceText": "£12.95–£14.40",
+          "priceMin": 12.95,
+          "priceMax": 14.4,
+          "caloriesText": "760 kcal",
+          "calories": 760,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chantal's Romesco Chicken",
+          "description": "Chargrilled chicken served with smoky roasted pepper and almond romesco sauce and brown rice.",
+          "priceText": "£12.95–£14.40",
+          "priceMin": 12.95,
+          "priceMax": 14.4,
+          "caloriesText": "739 kcal",
+          "calories": 739,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheeky Gyros Box",
+          "description": "Greek-inspired spiced chicken hot box with tzatziki-style dressing, herbs, and rice.",
+          "priceText": "£11.75–£13.10",
+          "priceMin": 11.75,
+          "priceMax": 13.1,
+          "caloriesText": "613 kcal",
+          "calories": 613,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Brazilian Black Beans (Small)",
+          "description": "Slow-cooked spiced black beans with fresh salsa and brown rice.",
+          "priceText": "£7.75–£8.65",
+          "priceMin": 7.75,
+          "priceMax": 8.65,
+          "caloriesText": "547 kcal",
+          "calories": 547,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Christmas Party Curry (Seasonal)",
+          "description": "Limited-edition festive spiced curry served over steamed brown rice.",
+          "priceText": "£11.75–£13.10",
+          "priceMin": 11.75,
+          "priceMax": 13.1,
+          "caloriesText": "617 kcal",
+          "calories": 617,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wraps-and-burgers",
+      "title": "Wraps & Burgers",
+      "description": "Toasted flatbread wraps and chargrilled or crispy chicken burgers served from 11:00 AM.",
+      "items": [
+        {
+          "name": "Grilled Halloumi Wrap",
+          "description": "Grilled halloumi cheese with salad, herbs, and tangy relish wrapped in a toasted flatbread.",
+          "priceText": "£7.65–£8.45",
+          "priceMin": 7.65,
+          "priceMax": 8.45,
+          "caloriesText": "556 kcal",
+          "calories": 556,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Aioli Wrap",
+          "description": "Chargrilled chicken thigh with Leon garlic aioli, crisp lettuce, and pickles in a warm wrap.",
+          "priceText": "£8.25–£9.10",
+          "priceMin": 8.25,
+          "priceMax": 9.1,
+          "caloriesText": "566 kcal",
+          "calories": 566,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crunchy Korean Chicken Wrap",
+          "description": "Crispy chicken with Korean-style mayo, pickled slaw, and crisp greens in a toasted wrap.",
+          "priceText": "£8.50–£9.40",
+          "priceMin": 8.5,
+          "priceMax": 9.4,
+          "caloriesText": "619 kcal",
+          "calories": 619,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fish Finger Wrap",
+          "description": "Crispy sustainably sourced fish fingers with tartare sauce, pickles, and lettuce in a warm flatbread.",
+          "priceText": "£9.75–£10.85",
+          "priceMin": 9.75,
+          "priceMax": 10.85,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Christmas Wrap (Seasonal)",
+          "description": "Festive turkey and trimmings wrap with cranberry sauce and sage stuffing.",
+          "priceText": "£10.25–£11.45",
+          "priceMin": 10.25,
+          "priceMax": 11.45,
+          "caloriesText": "483 kcal",
+          "calories": 483,
+          "dietary": [],
+          "tags": [
+            "Seasonal",
+            "High protein"
+          ]
+        },
+        {
+          "name": "Chargrilled Chicken Burger",
+          "description": "Chargrilled chicken thigh fillet with tarragon mayo, pickles, and lettuce in a toasted bun.",
+          "priceText": "£8.35–£9.25",
+          "priceMin": 8.35,
+          "priceMax": 9.25,
+          "caloriesText": "439 kcal",
+          "calories": 439,
+          "dietary": [],
+          "tags": [
+            "High protein",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Aji Verde Crispy Chicken Burger",
+          "description": "Crispy gluten-free-coated chicken fillet with zesty Peruvian aji verde sauce, slaw, and pickles in a burger bun.",
+          "priceText": "£9.25–£10.30",
+          "priceMin": 9.25,
+          "priceMax": 10.3,
+          "caloriesText": "590 kcal",
+          "calories": 590,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "superfood-salads",
+      "title": "Superfood Salads",
+      "description": "Fresh nutrient-dense salads built around leafy greens, herbs, seeds, and Mediterranean dressings.",
+      "items": [
+        {
+          "name": "The Original Superfood Salad",
+          "description": "Leon's iconic salad of broccoli, peas, cucumber, feta, toasted seeds, and fresh herbs.",
+          "priceText": "£9.10–£10.10",
+          "priceMin": 9.1,
+          "priceMax": 10.1,
+          "caloriesText": "494 kcal",
+          "calories": 494,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Levantine Squash Salad",
+          "description": "Roasted spiced squash with grains, herbs, and tangy Levantine dressing.",
+          "priceText": "£9.45–£10.50",
+          "priceMin": 9.45,
+          "priceMax": 10.5,
+          "caloriesText": "381 kcal",
+          "calories": 381,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken & Avocado Superfood Salad",
+          "description": "Chargrilled chicken and ripe avocado tossed with greens, broccoli, peas, and toasted seeds.",
+          "priceText": "£12.35–£13.75",
+          "priceMin": 12.35,
+          "priceMax": 13.75,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-fries-and-sauces",
+      "title": "Sides, Baked Fries & Sauces",
+      "description": "Oven-baked waffle fries, gluten-free crispy chicken nuggets, mac bites, veg sides, and dipping pots.",
+      "items": [
+        {
+          "name": "Baked Fries",
+          "description": "Signature oven-baked skin-on waffle fries seasoned with sea salt.",
+          "priceText": "£3.25–£3.60",
+          "priceMin": 3.25,
+          "priceMax": 3.6,
+          "caloriesText": "242 kcal",
+          "calories": 242,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "LEON Baked Fries (Large)",
+          "description": "Larger sharing portion of oven-baked skin-on waffle fries.",
+          "priceText": "£3.95–£4.40",
+          "priceMin": 3.95,
+          "priceMax": 4.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "GFC — Crispy Chicken Nuggets",
+          "description": "Gluten-free crispy southern-fried chicken nuggets made with 100% chicken thigh.",
+          "priceText": "£5.95–£6.60",
+          "priceMin": 5.95,
+          "priceMax": 6.6,
+          "caloriesText": "451 kcal",
+          "calories": 451,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "GFC — Crispy Chicken Nuggets (10 Pieces)",
+          "description": "Ten gluten-free crispy chicken nuggets ideal for sharing.",
+          "priceText": "£11.95–£13.20",
+          "priceMin": 11.95,
+          "priceMax": 13.2,
+          "caloriesText": "903 kcal",
+          "calories": 903,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Cheddar & Black Pepper Mac Bites",
+          "description": "Crispy gluten-free macaroni and mature cheddar bites seasoned with cracked black pepper.",
+          "priceText": "£3.85–£4.25",
+          "priceMin": 3.85,
+          "priceMax": 4.25,
+          "caloriesText": "323 kcal",
+          "calories": 323,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Charred Broccoli with Preserved Lemon",
+          "description": "Tenderstem broccoli lightly charred and dressed with preserved lemon and olive oil.",
+          "priceText": "£5.40–£6.00",
+          "priceMin": 5.4,
+          "priceMax": 6,
+          "caloriesText": "243 kcal",
+          "calories": 243,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "LEON Slaw",
+          "description": "Crunchy cabbage, carrot, and herb slaw in a light plant-based dressing.",
+          "priceText": "£2.85–£3.15",
+          "priceMin": 2.85,
+          "priceMax": 3.15,
+          "caloriesText": "117 kcal",
+          "calories": 117,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Marinated Chicken Mezze",
+          "description": "High-protein side portion of garlic and herb chargrilled chicken.",
+          "priceText": "£4.15–£4.60",
+          "priceMin": 4.15,
+          "priceMax": 4.6,
+          "caloriesText": "190 kcal",
+          "calories": 190,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Korean Mayo Dip",
+          "description": "Creamy, mildly spicy Korean-style dipping mayo.",
+          "priceText": "£0.55",
+          "priceMin": 0.55,
+          "priceMax": 0.55,
+          "caloriesText": "71 kcal",
+          "calories": 71,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cakes-snacks-and-kids",
+      "title": "Cakes, Cookies & Kids",
+      "description": "Naturally gluten-free cookies and brownies alongside the Little LEON kids meal deal.",
+      "items": [
+        {
+          "name": "LEON Chocolate Chip Cookie",
+          "description": "Soft-baked gluten-free chocolate chip cookie.",
+          "priceText": "£2.65–£2.95",
+          "priceMin": 2.65,
+          "priceMax": 2.95,
+          "caloriesText": "285 kcal",
+          "calories": 285,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Triple Choc-a-lot Cookie",
+          "description": "Rich vegan and gluten-free triple dark chocolate cookie.",
+          "priceText": "£3.10–£3.45",
+          "priceMin": 3.1,
+          "priceMax": 3.45,
+          "caloriesText": "298 kcal",
+          "calories": 298,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Oat & Cranberry Cookie",
+          "description": "Chewy gluten-free oat cookie studded with sweet dried cranberries.",
+          "priceText": "£2.85–£3.15",
+          "priceMin": 2.85,
+          "priceMax": 3.15,
+          "caloriesText": "352 kcal",
+          "calories": 352,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Better Brownie",
+          "description": "Fudgy gluten-free dark chocolate brownie.",
+          "priceText": "£3.40–£3.80",
+          "priceMin": 3.4,
+          "priceMax": 3.8,
+          "caloriesText": "334 kcal",
+          "calories": 334,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Choconutty Banana Bread",
+          "description": "Moist banana loaf slice rippled with dark chocolate and roasted nuts.",
+          "priceText": "£3.10–£3.45",
+          "priceMin": 3.1,
+          "priceMax": 3.45,
+          "caloriesText": "278 kcal",
+          "calories": 278,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Little LEON Kids Meal Deal",
+          "description": "Child's pick-and-mix main (such as GFC nuggets or rice box) with a side and drink.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-and-cold-drinks",
+      "title": "Organic Coffee & Cold Drinks",
+      "description": "Fairtrade organic espresso drinks, matcha lattes, fruit smoothies, and Karma soft drinks.",
+      "items": [
+        {
+          "name": "Americano",
+          "description": "Organic Fairtrade espresso topped with hot water.",
+          "priceText": "£3.65–£4.05",
+          "priceMin": 3.65,
+          "priceMax": 4.05,
+          "caloriesText": "10 kcal",
+          "calories": 10,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Velvety micro-foamed milk poured over organic Fairtrade espresso.",
+          "priceText": "£4.10–£4.55",
+          "priceMin": 4.1,
+          "priceMax": 4.55,
+          "caloriesText": "142 kcal",
+          "calories": 142,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth organic espresso with steamed milk (oat milk option available).",
+          "priceText": "£4.10–£4.55",
+          "priceMin": 4.1,
+          "priceMax": 4.55,
+          "caloriesText": "195 kcal",
+          "calories": 195,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Vanilla Matcha Latte",
+          "description": "Japanese ceremonial-style matcha whisked with steamed milk and vanilla.",
+          "priceText": "£4.60–£5.10",
+          "priceMin": 4.6,
+          "priceMax": 5.1,
+          "caloriesText": "252 kcal",
+          "calories": 252,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Clean Green Smoothie",
+          "description": "Blended green fruit and vegetable smoothie.",
+          "priceText": "£5.10–£5.65",
+          "priceMin": 5.1,
+          "priceMax": 5.65,
+          "caloriesText": "153 kcal",
+          "calories": 153,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Yuzu Lemonade",
+          "description": "Refreshing sparkling lemonade infused with Japanese yuzu citrus.",
+          "priceText": "£2.95–£3.25",
+          "priceMin": 2.95,
+          "priceMax": 3.25,
+          "caloriesText": "75 kcal",
+          "calories": 75,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dietary-and-gluten-free",
+      "title": "Leon Gluten-Free, Vegan & Allergen Guide",
+      "paragraphs": [
+        "Leon is one of the most accommodating high-street chains in the UK for gluten-free diners. Nearly all of its signature Hot Boxes & Bowls, Baked Fries, GFC Crispy Chicken Nuggets, Mac Bites, and several cookies and brownies are made without gluten-containing ingredients.",
+        "Plant-based diners also have strong options across every part of the day, from the Vegan Sausage Muffin and oat-milk coffees at breakfast to Brazilian Black Beans, Levantine Squash Salad, Baked Fries, and Triple Choc-a-lot Cookies. Note that Leon kitchens handle all major allergens, so diners with coeliac disease or severe allergies should confirm preparation practices in store."
+      ],
+      "bullets": [
+        "Gluten-free standouts: Aioli Chicken Hot Box, Satay Chicken, GFC Crispy Chicken Nuggets, Baked Fries, and Better Brownie.",
+        "Vegan standouts: Brazilian Black Beans, Levantine Squash Salad, Vegan Sausage Muffin, Hash Browns, and Triple Choc-a-lot Cookie.",
+        "Halal status: Leon is not halal-certified in the UK and serves pork items (such as bacon and sausage) in the same kitchens."
+      ]
+    },
+    {
+      "id": "deals-and-pricing-tips",
+      "title": "Leon Meal Deals, App Rewards & Pricing Notes",
+      "paragraphs": [
+        "Because Leon does not publish a single fixed national till price list, prices can vary between London, regional train stations, motorway services, and delivery apps. The ranges above reflect typical UK in-store estimates alongside December 2026 London delivery prices (which sit at the upper end of each range).",
+        "Ordering in store or via Click & Collect in the LEON Club app is usually cheaper than third-party delivery platforms and lets you collect loyalty points towards free dishes and seasonal perks."
+      ],
+      "bullets": [
+        "Breakfast Muffin Meal Deal: £5.99 in store for any breakfast muffin plus any barista hot drink (until 11:00 AM).",
+        "Little LEON Kids Meal Deal: £4.99 for a child's main, side, and drink.",
+        "Too Good To Go: Participating UK sites regularly list surplus breakfast, pastry, and lunch/dinner bags from £3.00–£4.39."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Leon cost in the UK?",
+      "answer": "A typical Leon lunch or dinner costs £9 to £15 per person. Wraps start around £7.65–£8.45, hot boxes range from £7.75 to £14.40 depending on size and location, and baked fries cost £3.25–£3.60. In-store regional prices are generally slightly lower than London delivery prices."
+    },
+    {
+      "question": "What time does Leon serve breakfast?",
+      "answer": "Leon serves breakfast daily until 11:00 AM, after which the all-day menu (hot boxes, wraps, burgers, salads, and sides) runs until closing. The popular in-store Muffin Meal Deal (any breakfast muffin plus a barista drink) is £5.99."
+    },
+    {
+      "question": "Is Leon UK halal?",
+      "answer": "No. Leon is not halal-certified in the UK and does not advertise halal meat. Its kitchens also prepare pork dishes including bacon, pork sausage, and ham hock."
+    },
+    {
+      "question": "What are the best gluten-free options at Leon?",
+      "answer": "Most of Leon's rice hot boxes (including Aioli Chicken, Satay Chicken, and Brazilian Black Beans), Baked Fries, GFC Crispy Chicken Nuggets, Cheddar & Black Pepper Mac Bites, and Better Brownie are made without gluten ingredients. However, kitchens handle wheat bread and muffins, so coeliac diners should check in store."
+    },
+    {
+      "question": "Does Leon have good vegan options?",
+      "answer": "Yes. Leon labels dozens of items vegan across its UK menu, including the Vegan Sausage Muffin, Hash Browns, Brazilian Black Beans, Levantine Squash Salad, Baked Fries, LEON Slaw, Charred Broccoli, and Triple Choc-a-lot Cookie."
+    },
+    {
+      "question": "Why are Leon delivery prices higher than in-store?",
+      "answer": "Leon delivers via Deliveroo, Uber Eats, and Just Eat rather than its own couriers. Delivery app menus typically carry a 10–15% markup over counter prices, and London or motorway service branches sit towards the top of the price range."
+    }
+  ],
+  "locations": {
+    "summary": "Leon operates around 40 UK restaurants following its 2025–2026 restructuring, concentrated in central London (over 20 sites), major rail hubs such as Birmingham New Street and Leeds Station, shopping destinations like Bluewater, airports, and 12 Roadchef motorway service areas.",
+    "branches": [
+      "7 Canvey Street, Bankside, London, SE1 9AN — Busy South Bank branch near Tate Modern and London Bridge.",
+      "42–44 Broadwick Street, Soho, London, W1F 7AL — Central West End restaurant just off Carnaby Street.",
+      "Unit 25, Birmingham New Street Station, Birmingham, B2 4QA — Mainline station concourse branch serving breakfast and all-day hot boxes.",
+      "Unit 4, North Concourse, Leeds Railway Station, Leeds, LS1 4DY — Regional rail hub site serving commuters.",
+      "Unit L012A, Lower Rose Gallery, Bluewater Shopping Centre, Greenhithe, DA9 9ST — Major South East shopping centre location."
+    ]
+  },
+  "relatedSlugs": [
+    "itsu",
+    "pret-a-manger",
+    "wagamama"
+  ],
+  "sources": [
+    "https://leonmenu.co.uk/",
+    "https://leonmenu.co.uk/nutrition/calories/",
+    "https://leonmenu.co.uk/locations/"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 7,
+    "minPrice": 0.55,
+    "maxPrice": 12.95,
+    "avgMainPrice": 10.19,
+    "avgCalories": 428,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 27,
+    "veganCount": 12,
+    "gfCount": 35
+  }
+}

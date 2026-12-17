@@ -1,0 +1,730 @@
+{
+  "slug": "krispy-kreme",
+  "legacySlug": null,
+  "name": "Krispy Kreme",
+  "cuisine": "Coffee Shops & Bakery Cafes",
+  "cuisineSlug": "coffee-shops-and-bakery-cafes",
+  "subCuisines": [
+    "Doughnuts",
+    "Bakery",
+    "Coffee & Shakes"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£16",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Krispy Kreme UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Krispy Kreme UK menu with 40 items, official 2026 GBP box & single prices, verified calorie counts, vegan doughnuts, coffees, and shakes.",
+  "summary": "Krispy Kreme UK is famous for its light, melt-in-the-mouth Original Glazed doughnuts, filled shells, Biscoff and chocolate creations, and sharing dozens sold across UK shops, supermarket cabinets, and nationwide delivery. Single doughnuts typically cost £2.95 to £4.85, while the best value comes from buying an Original Glazed Dozen (£15.99 online/Click & Collect) or an Assorted Dozen (from £21.99).",
+  "sections": [
+    {
+      "id": "glazed-ring-doughnuts",
+      "title": "Glazed & Ring Doughnuts",
+      "description": "Classic yeast-raised ring doughnuts. Calories are from Krispy Kreme's official UK Allergen & Nutrition Book (October 2026); single shop prices vary slightly by location.",
+      "items": [
+        {
+          "name": "Original Glazed",
+          "description": "Krispy Kreme's signature light, airy yeast ring doughnut coated in warm sugar glaze.",
+          "priceText": "£2.95–£3.25",
+          "priceMin": 2.95,
+          "priceMax": 3.25,
+          "caloriesText": "225 kcal",
+          "calories": 225,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Original Glazed Vegan",
+          "description": "Vegan Society-certified plant-based version of the classic glazed ring doughnut.",
+          "priceText": "£2.95–£3.25",
+          "priceMin": 2.95,
+          "priceMax": 3.25,
+          "caloriesText": "225 kcal",
+          "calories": 225,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate Sprinkles",
+          "description": "Original Glazed ring hand-dipped in rich chocolate icing and topped with rainbow sprinkles.",
+          "priceText": "£3.55–£3.85",
+          "priceMin": 3.55,
+          "priceMax": 3.85,
+          "caloriesText": "273 kcal",
+          "calories": 273,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Sprinkles",
+          "description": "Glazed ring dipped in pink strawberry-flavoured icing and finished with colourful sprinkles.",
+          "priceText": "£3.55–£3.85",
+          "priceMin": 3.55,
+          "priceMax": 3.85,
+          "caloriesText": "285 kcal",
+          "calories": 285,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "White Marble Chocolatta",
+          "description": "Ring doughnut dipped in smooth white chocolate icing with a dark chocolate drizzle.",
+          "priceText": "£3.55–£3.85",
+          "priceMin": 3.55,
+          "priceMax": 3.85,
+          "caloriesText": "282 kcal",
+          "calories": 282,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Biscoff Iced",
+          "description": "Original Glazed ring doughnut dipped in caramelised Lotus Biscoff spread.",
+          "priceText": "£3.75–£4.25",
+          "priceMin": 3.75,
+          "priceMax": 4.25,
+          "caloriesText": "299 kcal",
+          "calories": 299,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mini Original Glazed",
+          "description": "Smaller bite-sized version of the signature Original Glazed ring doughnut.",
+          "priceText": "£1.95–£2.25",
+          "priceMin": 1.95,
+          "priceMax": 2.25,
+          "caloriesText": "117 kcal",
+          "calories": 117,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "filled-speciality-doughnuts",
+      "title": "Filled & Speciality Doughnuts",
+      "description": "Generously filled shell doughnuts with creams, jams, caramelised biscuit, pistachio, and chocolate toppings.",
+      "items": [
+        {
+          "name": "Lotus Biscoff (Filled)",
+          "description": "Shell doughnut filled with Lotus Biscoff kreme, dipped in Biscoff spread, and topped with white chocolate drizzle and biscuit crumb.",
+          "priceText": "£4.55–£4.85",
+          "priceMin": 4.55,
+          "priceMax": 4.85,
+          "caloriesText": "425 kcal",
+          "calories": 425,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Cookies & Kreme",
+          "description": "Filled with cookies-and-kreme frosting, dipped in white chocolate icing, and topped with dark chocolate cookie crumb.",
+          "priceText": "£4.25–£4.55",
+          "priceMin": 4.25,
+          "priceMax": 4.55,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Nutty Chocolatta",
+          "description": "Filled with Nutella hazelnut chocolate spread, dipped in chocolate icing, and topped with chopped hazelnuts.",
+          "priceText": "£4.55–£4.85",
+          "priceMin": 4.55,
+          "priceMax": 4.85,
+          "caloriesText": "412 kcal",
+          "calories": 412,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salted Caramel Sensation",
+          "description": "Filled with caramel kreme, topped with salted caramel icing, fudge pieces, and caramel drizzle.",
+          "priceText": "£4.25–£4.55",
+          "priceMin": 4.25,
+          "priceMax": 4.55,
+          "caloriesText": "378 kcal",
+          "calories": 378,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Triple Choc Indulgence",
+          "description": "Chocolate kreme-filled doughnut dipped in chocolate icing and finished with white and milk chocolate curls.",
+          "priceText": "£4.25–£4.55",
+          "priceMin": 4.25,
+          "priceMax": 4.55,
+          "caloriesText": "365 kcal",
+          "calories": 365,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio Overload",
+          "description": "Filled with smooth pistachio kreme and topped with pistachio icing and crushed pistachio pieces.",
+          "priceText": "£4.55–£4.85",
+          "priceMin": 4.55,
+          "priceMax": 4.85,
+          "caloriesText": "373 kcal",
+          "calories": 373,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Sundae",
+          "description": "Filled with strawberry and vanilla kreme, topped with strawberry icing and sprinkles.",
+          "priceText": "£4.25–£4.55",
+          "priceMin": 4.25,
+          "priceMax": 4.55,
+          "caloriesText": "364 kcal",
+          "calories": 364,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Glazed Raspberry",
+          "description": "Original Glazed shell doughnut generously piped with tangy raspberry jam.",
+          "priceText": "£3.55–£3.85",
+          "priceMin": 3.55,
+          "priceMax": 3.85,
+          "caloriesText": "317 kcal",
+          "calories": 317,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino Swirl",
+          "description": "Coffee kreme-filled doughnut topped with espresso-chocolate icing and white swirl.",
+          "priceText": "£4.25–£4.55",
+          "priceMin": 4.25,
+          "priceMax": 4.55,
+          "caloriesText": "357 kcal",
+          "calories": 357,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cinnamon Bun",
+          "description": "Swirled cinnamon-spiced doughnut topped with sweet cream cheese-style icing drizzle.",
+          "priceText": "£4.25–£4.55",
+          "priceMin": 4.25,
+          "priceMax": 4.55,
+          "caloriesText": "384 kcal",
+          "calories": 384,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "dozens-sharing-boxes",
+      "title": "Dozens, 6-Packs & Sharing Boxes",
+      "description": "Official Krispy Kreme UK online and Click & Collect box prices — buying by the dozen cuts the per-doughnut cost dramatically.",
+      "items": [
+        {
+          "name": "Original Glazed Dozen (12)",
+          "description": "Twelve freshly made Original Glazed doughnuts — works out at £1.33 per doughnut.",
+          "priceText": "£15.99",
+          "priceMin": 15.99,
+          "priceMax": 15.99,
+          "caloriesText": "2700 kcal",
+          "calories": 2700,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Assorted Ring Dozen (12)",
+          "description": "Twelve mixed glazed, iced, and sprinkled ring doughnuts.",
+          "priceText": "£18.99",
+          "priceMin": 18.99,
+          "priceMax": 18.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Assorted Dozen / Choose Your Own Dozen (12)",
+          "description": "Twelve mixed classic and filled speciality doughnuts, either pre-selected or custom picked.",
+          "priceText": "£21.99",
+          "priceMin": 21.99,
+          "priceMax": 21.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Vegan Selection Dozen (12)",
+          "description": "Twelve Vegan Society-certified plant-based doughnuts for Click & Collect or nationwide delivery.",
+          "priceText": "£21.99",
+          "priceMin": 21.99,
+          "priceMax": 21.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Favourites 6-Pack",
+          "description": "Six of Krispy Kreme's most popular glazed and filled doughnuts.",
+          "priceText": "£14.49",
+          "priceMin": 14.49,
+          "priceMax": 14.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Original Glazed Double Dozen (24)",
+          "description": "Twenty-four Original Glazed doughnuts for offices, parties, and family gatherings.",
+          "priceText": "£23.98",
+          "priceMin": 23.98,
+          "priceMax": 23.98,
+          "caloriesText": "5400 kcal",
+          "calories": 5400,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Assorted & Original Glazed 24-Pack",
+          "description": "One Assorted Dozen paired with one Original Glazed Dozen (24 doughnuts total).",
+          "priceText": "£29.98",
+          "priceMin": 29.98,
+          "priceMax": 29.98,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Doughnut Bites (24-Box)",
+          "description": "Twenty-four bite-sized glazed doughnut bites (99 kcal per 2-bite serving).",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "1188 kcal",
+          "calories": 1188,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Birthday Celebration Dozen (12)",
+          "description": "Twelve celebration-themed doughnuts including party sprinkles and birthday favourites.",
+          "priceText": "£26.49",
+          "priceMin": 26.49,
+          "priceMax": 26.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-coffee-tea",
+      "title": "Hot Coffee, Tea & Hot Chocolate",
+      "description": "Barista-made coffees served at Krispy Kreme UK retail shops (calories shown for standard 12oz / 8oz Flat White with semi-skimmed milk; oat milk available).",
+      "items": [
+        {
+          "name": "Black Americano (12oz)",
+          "description": "Rich Krispy Kreme house-blend espresso topped with hot water.",
+          "priceText": "£3.45–£3.75",
+          "priceMin": 3.45,
+          "priceMax": 3.75,
+          "caloriesText": "14 kcal",
+          "calories": 14,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White (8oz)",
+          "description": "Double shot of house-blend espresso with velvety micro-foamed milk.",
+          "priceText": "£3.75–£4.15",
+          "priceMin": 3.75,
+          "priceMax": 4.15,
+          "caloriesText": "67 kcal",
+          "calories": 67,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Latte (12oz)",
+          "description": "Smooth espresso blended with steamed milk and a light layer of foam.",
+          "priceText": "£3.95–£4.35",
+          "priceMin": 3.95,
+          "priceMax": 4.35,
+          "caloriesText": "105 kcal",
+          "calories": 105,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cappuccino (12oz)",
+          "description": "Espresso topped with steamed milk and thick velvety foam.",
+          "priceText": "£3.95–£4.35",
+          "priceMin": 3.95,
+          "priceMax": 4.35,
+          "caloriesText": "113 kcal",
+          "calories": 113,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha (12oz)",
+          "description": "Espresso combined with hot chocolate and steamed milk.",
+          "priceText": "£4.25–£4.65",
+          "priceMin": 4.25,
+          "priceMax": 4.65,
+          "caloriesText": "219 kcal",
+          "calories": 219,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate (12oz)",
+          "description": "Creamy hot chocolate made with steamed milk.",
+          "priceText": "£4.15–£4.55",
+          "priceMin": 4.15,
+          "priceMax": 4.55,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "English Breakfast Tea",
+          "description": "Freshly brewed black tea served plain or with milk.",
+          "priceText": "£2.95–£3.25",
+          "priceMin": 2.95,
+          "priceMax": 3.25,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kreme-shakes-iced-drinks",
+      "title": "Kreme Shakes & Cold Drinks",
+      "description": "Thick indulgent Kreme Shakes inspired by Krispy Kreme's best-selling doughnuts, plus iced coffee and bottled drinks.",
+      "items": [
+        {
+          "name": "Biscoff Kreme Shake",
+          "description": "Thick milkshake blended with Lotus Biscoff spread and topped with whipped cream and biscuit crumb.",
+          "priceText": "£5.95–£6.75",
+          "priceMin": 5.95,
+          "priceMax": 6.75,
+          "caloriesText": "581 kcal",
+          "calories": 581,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cookies Kreme Shake (Made with Oreo)",
+          "description": "Creamy vanilla milkshake blended with Oreo cookie crumb.",
+          "priceText": "£5.95–£6.75",
+          "priceMin": 5.95,
+          "priceMax": 6.75,
+          "caloriesText": "456 kcal",
+          "calories": 456,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Kreme Shake",
+          "description": "Rich chocolate milkshake spun thick and topped with whipped cream.",
+          "priceText": "£5.95–£6.75",
+          "priceMin": 5.95,
+          "priceMax": 6.75,
+          "caloriesText": "477 kcal",
+          "calories": 477,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Kreme Shake",
+          "description": "Thick strawberry-flavoured milkshake finished with whipped cream.",
+          "priceText": "£5.95–£6.75",
+          "priceMin": 5.95,
+          "priceMax": 6.75,
+          "caloriesText": "468 kcal",
+          "calories": 468,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Latte (12oz)",
+          "description": "Chilled espresso poured over ice and cold milk.",
+          "priceText": "£4.15–£4.55",
+          "priceMin": 4.15,
+          "priceMax": 4.55,
+          "caloriesText": "105 kcal",
+          "calories": 105,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Americano (12oz)",
+          "description": "Double espresso served over ice and chilled water.",
+          "priceText": "£3.65–£3.95",
+          "priceMin": 3.65,
+          "priceMax": 3.95,
+          "caloriesText": "14 kcal",
+          "calories": 14,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still or Sparkling Mineral Water (500ml)",
+          "description": "Chilled bottled water.",
+          "priceText": "£2.15–£2.50",
+          "priceMin": 2.15,
+          "priceMax": 2.5,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "rewards-hotlight-value",
+      "title": "Krispy Kreme Rewards, Hotlight Hours & Best Value",
+      "paragraphs": [
+        "Buying individual Krispy Kreme doughnuts at a shop or motorway service cabinet costs £2.95–£4.85 each, whereas an Original Glazed Dozen (£15.99 online) brings the cost down to £1.33 per doughnut, and a 24-pack (£23.98) works out at £1.00 each. Krispy Kreme offers free Click & Collect in shops and free Nationwide Delivery on online orders over £35.",
+        "Joining Krispy Kreme Rewards lets you collect Smiles on every shop and online purchase to redeem for free doughnuts and hot drinks, alongside a free birthday treat and periodic second-dozen discounts. Flagship Hotlight Theatre shops (including Enfield, Bristol, Manchester Trafford, and Edinburgh Hermiston Gait) illuminate their neon Hotlight sign when fresh Original Glazed doughnuts are coming straight off the glaze waterfall."
+      ],
+      "bullets": [
+        "Original Glazed Dozen (£15.99) is under half the per-doughnut cost of buying singles.",
+        "Free Click & Collect at Krispy Kreme UK shops; free Nationwide Delivery on orders over £35.",
+        "Motorway service station and supermarket cabinet prices can differ from online prices."
+      ]
+    },
+    {
+      "id": "dietary-vegan-halal-allergens",
+      "title": "Vegan, Halal & Allergen Guidance",
+      "paragraphs": [
+        "All Krispy Kreme UK doughnuts are suitable for vegetarians, and the Original Glazed Vegan and Vegan Selection Dozen are certified by the Vegan Society. Krispy Kreme states its UK doughnuts are suitable for a halal diet (containing no pork or alcohol ingredients), though they are not formally halal-certified.",
+        "Every doughnut contains wheat gluten, so Krispy Kreme does not offer gluten-free doughnuts. Note also that Krispy Kreme's UK bakeries handle soya, egg, milk, peanuts, and tree nuts (such as hazelnuts and pistachios), so doughnuts are not suitable for diners with severe nut or allergen sensitivities."
+      ],
+      "bullets": [
+        "Vegan Society-certified Original Glazed Vegan and Vegan Selection Dozen (£21.99) available.",
+        "No gluten-free doughnuts; all bakery items contain wheat.",
+        "Suitable for a halal diet according to Krispy Kreme UK, but not formally halal-certified."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a dozen Krispy Kreme doughnuts in the UK?",
+      "answer": "On the official Krispy Kreme UK website for Click & Collect or Nationwide Delivery, an Original Glazed Dozen costs £15.99, an Assorted Ring Dozen is £18.99, and an Assorted or Choose Your Own Dozen starts from £21.99. Delivery apps like Deliveroo typically charge higher prices (around £19.79 for an Original Glazed Dozen)."
+    },
+    {
+      "question": "How many calories are in a Krispy Kreme Original Glazed doughnut?",
+      "answer": "According to Krispy Kreme's official UK Allergen & Nutrition Book (October 2026), one 50g Original Glazed doughnut contains 225 kcal, while a Mini Original Glazed has 117 kcal."
+    },
+    {
+      "question": "Does Krispy Kreme UK sell vegan doughnuts?",
+      "answer": "Yes. Krispy Kreme UK sells the Original Glazed Vegan doughnut and a 12-pack Vegan Selection Dozen (£21.99), both certified by the Vegan Society."
+    },
+    {
+      "question": "Are Krispy Kreme UK doughnuts halal?",
+      "answer": "Krispy Kreme UK states that its doughnuts are suitable for people following a halal diet, though the brand is not formally halal-certified."
+    },
+    {
+      "question": "Are there any gluten-free doughnuts at Krispy Kreme UK?",
+      "answer": "No. All Krispy Kreme UK doughnuts contain wheat gluten and are made in bakery environments handling gluten, milk, egg, soya, and nuts."
+    },
+    {
+      "question": "Where can I buy Krispy Kreme doughnuts in the UK?",
+      "answer": "Krispy Kreme operates over 120 standalone retail shops and Hotlight Theatre stores across England, Scotland, Wales, and Northern Ireland, plus self-serve fresh cabinets in over 1,400 supermarkets (including Tesco, Sainsbury's, and Morrisons) and motorway service stations."
+    }
+  ],
+  "locations": {
+    "summary": "Krispy Kreme operates over 120 retail shops and Hotlight Theatre stores across the UK — spanning London, Manchester, Birmingham, Leeds, Bristol, Cardiff, Edinburgh, Glasgow, and Belfast — alongside more than 1,400 supermarket and service-station cabinets. Most shops open daily from 8:00 AM or 9:00 AM until 8:00 PM–10:00 PM.",
+    "branches": [
+      "Unit 1, The Strand / Waterloo Station Concourse, London, SE1 8SW — High-footfall central London commuter shop.",
+      "Barton Dock Road, Trafford Park, Manchester, M41 7PP — Flagship Hotlight Theatre store and drive-thru.",
+      "16 Lochside Avenue, Hermiston Gait, Edinburgh, EH12 9DJ — Scotland's flagship Hotlight Theatre store.",
+      "Unit 2, Avonmeads Retail Park, Bristol, BS2 0SP — Hotlight Theatre store serving Bristol.",
+      "St David's Dewi Sant Shopping Centre, Cardiff, CF10 2EF — Central Cardiff retail shop."
+    ]
+  },
+  "relatedSlugs": [
+    "greggs",
+    "costa-coffee",
+    "starbucks",
+    "caffe-nero"
+  ],
+  "sources": [
+    "https://www.krispykreme.co.uk/browse-our-menu/",
+    "https://www.krispykreme.co.uk/shop.html",
+    "https://www.krispykreme.co.uk/nutritionals",
+    "https://www.krispykreme.co.uk/media/wysiwyg/PDFs/UK_Halloween_Allergen_Nutrition_Book_131026.pdf",
+    "https://ukmenufinder.com/krispy-kreme-menu/"
+  ],
+  "stats": {
+    "totalItems": 40,
+    "totalSections": 5,
+    "minPrice": 1.95,
+    "maxPrice": 29.98,
+    "avgMainPrice": 20.65,
+    "avgCalories": 550,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 40,
+    "veganCount": 6,
+    "gfCount": 10
+  }
+}

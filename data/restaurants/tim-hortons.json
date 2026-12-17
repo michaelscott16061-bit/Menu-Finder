@@ -1,0 +1,853 @@
+{
+  "slug": "tim-hortons",
+  "legacySlug": null,
+  "name": "Tim Hortons",
+  "cuisine": "Coffee Shops & Bakery Cafes",
+  "cuisineSlug": "coffee-shops-and-bakery-cafes",
+  "subCuisines": [
+    "Canadian Cafe",
+    "Doughnuts & Timbits",
+    "Drive-Thru Breakfast"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£12",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Tim Hortons UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Tim Hortons UK menu with 48 items, GBP prices, calorie counts, Iced Capp, French Vanilla, Timbits, breakfast wraps, melts, and burgers.",
+  "summary": "Canadian coffee and bakehouse giant Tim Hortons operates over 70 UK cafes and drive-thrus across Scotland, Northern Ireland, Wales, and England, serving freshly brewed Original Blend coffee, sweet French Vanilla and Iced Capp drinks, baked-daily Donuts and Timbits, all-day breakfast, and hot burgers, crispy chicken sandwiches, and toasted melts. Coffee starts around £2.99–£3.35, with hot meal bundles from £6.65 to £10.85.",
+  "sections": [
+    {
+      "id": "hot-coffee-tea",
+      "title": "Hot Coffee, French Vanilla & Tea",
+      "description": "Tim Hortons' signature Canadian brewed coffees, barista espresso drinks, and sweet French Vanilla. Prices reflect typical England in-store to delivery ranges; calories are for a standard medium serving.",
+      "items": [
+        {
+          "name": "Original Blend Brewed Coffee",
+          "description": "Tim Hortons' classic medium-roast 100% Arabica filtered coffee, served black or with milk/cream.",
+          "priceText": "£2.99–£3.35",
+          "priceMin": 2.99,
+          "priceMax": 3.35,
+          "caloriesText": "3 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Dark Roast Brewed Coffee",
+          "description": "Richer, bolder dark-roast brewed filter coffee.",
+          "priceText": "£2.99–£3.35",
+          "priceMin": 2.99,
+          "priceMax": 3.35,
+          "caloriesText": "3 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "French Vanilla",
+          "description": "Iconic sweet, creamy vanilla-flavoured hot cappuccino-style drink.",
+          "priceText": "£4.29–£4.69",
+          "priceMin": 4.29,
+          "priceMax": 4.69,
+          "caloriesText": "273 kcal",
+          "calories": 273,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "French Vanilla Latte",
+          "description": "Espresso combined with steamed milk and Tim Hortons French Vanilla flavour.",
+          "priceText": "£4.29–£4.69",
+          "priceMin": 4.29,
+          "priceMax": 4.69,
+          "caloriesText": "274 kcal",
+          "calories": 274,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth espresso topped with steamed milk and light foam.",
+          "priceText": "£3.65–£4.09",
+          "priceMin": 3.65,
+          "priceMax": 4.09,
+          "caloriesText": "99 kcal",
+          "calories": 99,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Freshly pulled espresso with steamed milk and deep velvety foam.",
+          "priceText": "£3.75–£4.09",
+          "priceMin": 3.75,
+          "priceMax": 4.09,
+          "caloriesText": "75 kcal",
+          "calories": 75,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White (12oz)",
+          "description": "Double espresso finished with silky micro-foamed milk.",
+          "priceText": "£3.89",
+          "priceMin": 3.89,
+          "priceMax": 3.89,
+          "caloriesText": "121 kcal",
+          "calories": 121,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Fresh espresso shots lengthened with hot water.",
+          "priceText": "£3.15–£3.60",
+          "priceMin": 3.15,
+          "priceMax": 3.6,
+          "caloriesText": "3 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Rich, sweet hot chocolate topped with steamed milk.",
+          "priceText": "£3.99–£4.49",
+          "priceMin": 3.99,
+          "priceMax": 4.49,
+          "caloriesText": "367 kcal",
+          "calories": 367,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Breakfast / Green / Peppermint Tea",
+          "description": "Freshly steeped classic or herbal tea.",
+          "priceText": "£2.99–£3.35",
+          "priceMin": 2.99,
+          "priceMax": 3.35,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "iced-capp-cold-drinks",
+      "title": "Iced Capp, Frappes & Cold Drinks",
+      "description": "Signature blended coffee Iced Capps, creamy frappes, iced lattes, and fruit coolers.",
+      "items": [
+        {
+          "name": "Original Iced Capp",
+          "description": "Tim Hortons' famous frozen blended coffee drink whipped with cream.",
+          "priceText": "£4.19–£4.99",
+          "priceMin": 4.19,
+          "priceMax": 4.99,
+          "caloriesText": "211 kcal",
+          "calories": 211,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Iced Capp Light",
+          "description": "Lighter, lower-calorie blended Iced Capp made with semi-skimmed milk.",
+          "priceText": "£4.19–£4.99",
+          "priceMin": 4.19,
+          "priceMax": 4.99,
+          "caloriesText": "101 kcal",
+          "calories": 101,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Capp Supreme (Caramel / Oreo / Mocha)",
+          "description": "Classic Iced Capp topped with whipped topping and caramel drizzle, Oreo crumb, or chocolate syrup.",
+          "priceText": "£4.59–£5.09",
+          "priceMin": 4.59,
+          "priceMax": 5.09,
+          "caloriesText": "322–344 kcal",
+          "calories": 322,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Iced French Vanilla Latte",
+          "description": "Chilled espresso over ice with milk and sweet French Vanilla.",
+          "priceText": "£4.29–£4.69",
+          "priceMin": 4.29,
+          "priceMax": 4.69,
+          "caloriesText": "274 kcal",
+          "calories": 274,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Latte",
+          "description": "Chilled espresso poured over ice and cold milk.",
+          "priceText": "£3.65–£4.09",
+          "priceMin": 3.65,
+          "priceMax": 4.09,
+          "caloriesText": "99 kcal",
+          "calories": 99,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oreo Cookies & Cream Frappe",
+          "description": "Creamy blended vanilla frappe with Oreo cookie pieces.",
+          "priceText": "£4.69–£5.09",
+          "priceMin": 4.69,
+          "priceMax": 5.09,
+          "caloriesText": "268 kcal",
+          "calories": 268,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Lemon Refresher",
+          "description": "Chilled fruity strawberry and lemonade refresher over ice.",
+          "priceText": "£3.79–£4.09",
+          "priceMin": 3.79,
+          "priceMax": 4.09,
+          "caloriesText": "66 kcal",
+          "calories": 66,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tropical / Cherry Crush Cooler",
+          "description": "Ice-blended fruity cooler drink.",
+          "priceText": "£3.99–£4.49",
+          "priceMin": 3.99,
+          "priceMax": 4.49,
+          "caloriesText": "136 kcal",
+          "calories": 136,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "donuts-timbits",
+      "title": "Donuts & Timbits",
+      "description": "Baked fresh daily in-store — from individual Timbits and glazed classics to sharing boxes of 10, 20, or 50 Timbits and 6 or 12 Donuts.",
+      "items": [
+        {
+          "name": "10-Box Timbits",
+          "description": "Assorted box of ten bite-sized glazed, powdered, and filled mini doughnut balls.",
+          "priceText": "£4.99–£5.69",
+          "priceMin": 4.99,
+          "priceMax": 5.69,
+          "caloriesText": "687 kcal",
+          "calories": 687,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "20-Box Timbits",
+          "description": "Sharing box of twenty assorted Timbits.",
+          "priceText": "£8.99–£9.99",
+          "priceMin": 8.99,
+          "priceMax": 9.99,
+          "caloriesText": "1373 kcal",
+          "calories": 1373,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Old Fashioned Glazed Donut",
+          "description": "Delicately spiced cake ring doughnut finished in a crisp sugar glaze.",
+          "priceText": "£2.79–£3.09",
+          "priceMin": 2.79,
+          "priceMax": 3.09,
+          "caloriesText": "306 kcal",
+          "calories": 306,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Boston Cream Donut",
+          "description": "Soft yeast shell filled with Venetian vanilla custard cream and dipped in chocolate fondant.",
+          "priceText": "£3.19–£3.49",
+          "priceMin": 3.19,
+          "priceMax": 3.49,
+          "caloriesText": "295 kcal",
+          "calories": 295,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Apple Fritter Donut",
+          "description": "Spiced apple and cinnamon glazed fritter doughnut.",
+          "priceText": "£3.19–£3.49",
+          "priceMin": 3.19,
+          "priceMax": 3.49,
+          "caloriesText": "328 kcal",
+          "calories": 328,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Honey Cruller Donut",
+          "description": "Light, twisted choux-style ring doughnut finished with honey glaze.",
+          "priceText": "£3.19–£3.49",
+          "priceMin": 3.19,
+          "priceMax": 3.49,
+          "caloriesText": "328 kcal",
+          "calories": 328,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Canadian Maple Donut",
+          "description": "Custard-filled doughnut topped with rich Canadian maple fondant.",
+          "priceText": "£3.19–£3.49",
+          "priceMin": 3.19,
+          "priceMax": 3.49,
+          "caloriesText": "290 kcal",
+          "calories": 290,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Chocolate Dip Donut",
+          "description": "Classic ring doughnut dipped in smooth chocolate icing.",
+          "priceText": "£2.79–£3.09",
+          "priceMin": 2.79,
+          "priceMax": 3.09,
+          "caloriesText": "276 kcal",
+          "calories": 276,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "6-Box Donuts",
+          "description": "Sharing box of six freshly baked classic donuts.",
+          "priceText": "£11.49–£12.49",
+          "priceMin": 11.49,
+          "priceMax": 12.49,
+          "caloriesText": "1590 kcal",
+          "calories": 1590,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "12-Box Donuts",
+          "description": "Dozen box of twelve classic Tim Hortons donuts.",
+          "priceText": "£18.99–£20.99",
+          "priceMin": 18.99,
+          "priceMax": 20.99,
+          "caloriesText": "3213 kcal",
+          "calories": 3213,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "title": "Breakfast Muffins, Bagels, Wraps & Pancakes",
+      "description": "Served mornings until 12:00 PM at UK branches, with meal bundles adding a hash brown and small hot drink or juice.",
+      "items": [
+        {
+          "name": "Sausage & Egg Muffin",
+          "description": "Seasoned sausage patty, freshly cracked free-range egg, and melted cheese in a toasted English muffin.",
+          "priceText": "£3.75–£4.25",
+          "priceMin": 3.75,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Veggie Sausage, Egg & Cheese Muffin",
+          "description": "Plant-based sausage patty, melted cheese, and free-range egg in a toasted English muffin.",
+          "priceText": "£3.75–£4.25",
+          "priceMin": 3.75,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Veggie Egg Muffin Stack",
+          "description": "Double-stacked plant-based patty, egg, cheese, and hash brown in a toasted muffin.",
+          "priceText": "£4.49–£4.84",
+          "priceMin": 4.49,
+          "priceMax": 4.84,
+          "caloriesText": "512 kcal",
+          "calories": 512,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bacon & Egg Bagel",
+          "description": "Smoked bacon, free-range egg, and cheese on a freshly toasted Tim Hortons bagel.",
+          "priceText": "£4.19–£4.65",
+          "priceMin": 4.19,
+          "priceMax": 4.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Original Breakfast Wrap",
+          "description": "Grilled tortilla wrap filled with sausage or bacon, free-range egg, crispy hash brown, cheese, and sauce.",
+          "priceText": "£4.19–£4.55",
+          "priceMin": 4.19,
+          "priceMax": 4.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Maple Syrup Pancakes",
+          "description": "Warm fluffy pancakes drizzled with Canadian-style maple syrup.",
+          "priceText": "£3.75–£4.05",
+          "priceMin": 3.75,
+          "priceMax": 4.05,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Plain Bagel",
+          "description": "Freshly toasted plain bagel served as-is or with butter/spread.",
+          "priceText": "£1.99–£2.29",
+          "priceMin": 1.99,
+          "priceMax": 2.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Hash Brown",
+          "description": "Golden, crispy seasoned breakfast hash brown.",
+          "priceText": "£1.29–£1.49",
+          "priceMin": 1.29,
+          "priceMax": 1.49,
+          "caloriesText": "90 kcal",
+          "calories": 90,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgers-chicken-wraps-melts",
+      "title": "Burgers, Crispy Chicken, Wraps & Melts",
+      "description": "UK-focused hot lunch and dinner menu served from late morning until close. Meal upgrades (with Lattice Fries and a drink) typically add £2.90–£3.10.",
+      "items": [
+        {
+          "name": "Tims Crispy Chicken Sandwich",
+          "description": "Crispy chicken breast fillet with green leaf lettuce, mayo, and smoky tomato mayo in a toasted brioche bun.",
+          "priceText": "£6.25–£6.95",
+          "priceMin": 6.25,
+          "priceMax": 6.95,
+          "caloriesText": "553 kcal",
+          "calories": 553,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tims Crispy Chicken Sandwich Stack",
+          "description": "Crispy chicken fillet stacked with melted cheese, a crispy hash brown, lettuce, and smoky tomato mayo.",
+          "priceText": "£7.25–£7.95",
+          "priceMin": 7.25,
+          "priceMax": 7.95,
+          "caloriesText": "686 kcal",
+          "calories": 686,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tims Double Cheeseburger",
+          "description": "Two beef patties layered with melted American cheese, pickles, onions, ketchup, and mustard.",
+          "priceText": "£5.95–£6.45",
+          "priceMin": 5.95,
+          "priceMax": 6.45,
+          "caloriesText": "527 kcal",
+          "calories": 527,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tims Bacon Double Cheeseburger",
+          "description": "Double beef cheeseburger topped with crispy smoked bacon.",
+          "priceText": "£6.45–£6.95",
+          "priceMin": 6.45,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Meatless Sandwich",
+          "description": "Plant-based crispy chicken-style patty with lettuce, vegan mayo, and smoky tomato mayo in a toasted bun.",
+          "priceText": "£6.49–£7.19",
+          "priceMin": 6.49,
+          "priceMax": 7.19,
+          "caloriesText": "475 kcal",
+          "calories": 475,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "VLT Meatless Chicken Wrap",
+          "description": "Plant-based chicken-style strips with lettuce, tomato, and vegan mayo in a grilled tortilla.",
+          "priceText": "£5.99–£6.59",
+          "priceMin": 5.99,
+          "priceMax": 6.59,
+          "caloriesText": "435 kcal",
+          "calories": 435,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheese & Herb Melt",
+          "description": "Soft bloomer bread filled with melted mozzarella, red cheddar, and mature cheddar, toasted with tomato-basil seasoning.",
+          "priceText": "£4.99–£5.65",
+          "priceMin": 4.99,
+          "priceMax": 5.65,
+          "caloriesText": "488 kcal",
+          "calories": 488,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ham Hock & Cheese Melt",
+          "description": "Toasted bloomer melt stuffed with pulled ham hock, mozzarella, and cheddar cheese sauce.",
+          "priceText": "£5.75–£6.35",
+          "priceMin": 5.75,
+          "priceMax": 6.35,
+          "caloriesText": "491 kcal",
+          "calories": 491,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Tims Chicken Tenders (5-Piece)",
+          "description": "Five golden crispy chicken breast tenders with a choice of dipping pot.",
+          "priceText": "£5.99–£6.65",
+          "priceMin": 5.99,
+          "priceMax": 6.65,
+          "caloriesText": "292 kcal",
+          "calories": 292,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "savers-sides-kids",
+      "title": "Tims Savers, Lattice Fries & Kids' Meals",
+      "description": "Budget-friendly snack wraps, burgers, signature crispy Lattice Fries, and £4.99 kids' meals.",
+      "items": [
+        {
+          "name": "Lattice Fries",
+          "description": "Tim Hortons' signature seasoned criss-cut waffle fries.",
+          "priceText": "£2.19–£2.39",
+          "priceMin": 2.19,
+          "priceMax": 2.39,
+          "caloriesText": "323 kcal",
+          "calories": 323,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Tims Cheeseburger (Saver)",
+          "description": "Value-sized beef cheeseburger with pickles, onion, ketchup, and mustard.",
+          "priceText": "£2.49–£2.85",
+          "priceMin": 2.49,
+          "priceMax": 2.85,
+          "caloriesText": "357 kcal",
+          "calories": 357,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Timmies Kids' Meal",
+          "description": "Choice of Mini Burger, Mini Chicken Burger, Mini Cheese Melt, or 2 Chicken Tenders with a side and kids' drink.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-rewards-student-discount",
+      "title": "Tims Rewards, Morning Deals & Student Discount",
+      "paragraphs": [
+        "Tim Hortons UK is built around drive-thru convenience and meal-bundle value. Ordering a breakfast or lunch combo saves substantially over buying individual items, and participating stores regularly run an Afternoon Combo (Medium drink + Cheese & Herb Melt for around £4.99) as well as morning breakfast add-on promotions.",
+        "Students with UNiDAYS, TOTUM, or Student Beans receive 10% off at the till or drive-thru (excluding third-party delivery apps). The Tim Hortons UK loyalty app also lets regulars collect points and stamps toward free hot drinks and birthday perks."
+      ],
+      "bullets": [
+        "10% student discount via UNiDAYS, TOTUM, and Student Beans in-store and at drive-thrus.",
+        "Breakfast is served until 12:00 PM at most UK branches — later than many rival fast-food chains.",
+        "Deliveroo, Uber Eats, and Just Eat carry higher item prices than counter/drive-thru boards."
+      ]
+    },
+    {
+      "id": "dietary-vegan-halal-gluten",
+      "title": "Vegan, Halal & Allergen Guidance",
+      "paragraphs": [
+        "Tim Hortons UK offers several meat-free and plant-based food options — including the VLT Meatless Chicken Wrap, Crispy Meatless Sandwich, Veggie Sausage Muffin, Hash Browns, and Lattice Fries — alongside dairy-free milk alternatives for espresso drinks.",
+        "Tim Hortons UK is not halal-certified across the chain, as pork bacon, ham hock, and sausage are standard menu items; customers should check directly with individual branches regarding local chicken sourcing. Because bakery items and wraps are prepared in open kitchens handling wheat, barley, rye, and oats, food items are not suitable for coeliac diners."
+      ],
+      "bullets": [
+        "Vegan food choices include the VLT Meatless Chicken Wrap, Lattice Fries, Hash Brown, and Plain Bagel.",
+        "Open bakery kitchens present gluten cross-contamination risks; not coeliac-safe.",
+        "Not chain-wide halal-certified in the UK."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a coffee and doughnut at Tim Hortons UK?",
+      "answer": "An Original Blend or Dark Roast brewed coffee costs around £2.99–£3.35, a Latte is £3.65–£4.09, and signature drinks like French Vanilla or an Original Iced Capp are £4.19–£4.99. Classic donuts are £2.79–£3.49, and a 10-box of Timbits is £4.99–£5.69."
+    },
+    {
+      "question": "What time does Tim Hortons UK stop serving breakfast?",
+      "answer": "Most UK Tim Hortons branches serve their breakfast menu (muffins, bagels, breakfast wraps, and pancakes) from opening (often 6:00 AM) until 12:00 PM."
+    },
+    {
+      "question": "Is Tim Hortons UK halal?",
+      "answer": "Tim Hortons UK is not halal-certified chain-wide and serves pork bacon, sausage, and ham hock. Some individual branches may use halal-sourced chicken, so check directly with your local store before ordering."
+    },
+    {
+      "question": "What vegan options are on the Tim Hortons UK menu?",
+      "answer": "Vegan-friendly food items include the VLT Meatless Chicken Wrap, Lattice Fries, Hash Brown, and Plain Bagel (without butter). For drinks, brewed coffee, Americanos, teas, Refreshers, Coolers, and espresso drinks made with plant-based milk are vegan."
+    },
+    {
+      "question": "Does Tim Hortons UK offer a student discount?",
+      "answer": "Yes. Students can claim 10% off in-store and at drive-thrus using UNiDAYS, TOTUM, or Student Beans. The discount does not apply to Deliveroo, Uber Eats, or Just Eat orders."
+    },
+    {
+      "question": "How many Tim Hortons locations are in the UK?",
+      "answer": "Tim Hortons operates over 70 restaurants and drive-thrus across the UK, with strong coverage in Scotland (where it launched in Glasgow in 2017), Northern Ireland, Wales, the Midlands, Northern England, and Greater London."
+    }
+  ],
+  "locations": {
+    "summary": "Tim Hortons operates over 70 cafes and drive-thru restaurants across England, Scotland, Wales, and Northern Ireland — with particularly strong coverage in Glasgow, Belfast, Birmingham, Manchester, Cardiff, Leicester, and retail-park drive-thrus nationwide. Most branches open from 6:00 AM until 11:00 PM or midnight, with selected drive-thrus open 24 hours.",
+    "branches": [
+      "112–113 New Street, Birmingham, B2 4EU — High-footfall city-centre flagship near New Street station.",
+      "65 Fountain Street, Belfast, BT1 5EX — Central Belfast cafe.",
+      "Silverburn Shopping Centre, Glasgow, G53 6AG — Popular Glasgow branch.",
+      "12–14 East Gates, Leicester, LE1 5YA — Central Leicester high-street branch.",
+      "Park Royal Drive-Thru, London, NW10 7XP — West London flagship drive-thru."
+    ]
+  },
+  "relatedSlugs": [
+    "greggs",
+    "costa-coffee",
+    "starbucks",
+    "pret-a-manger"
+  ],
+  "sources": [
+    "https://timhortons.co.uk/menu",
+    "https://timhortons.co.uk/find-a-tims",
+    "https://timhortons.co.uk/assets/img/products/Nutrition-20261110-173215-613c.pdf",
+    "https://themenuhub.co.uk/tim-hortons-menu/",
+    "https://www.workingfromcoffeeshops.co.uk/blog/tim-hortons-coffee-menu"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 6,
+    "minPrice": 1.29,
+    "maxPrice": 18.99,
+    "avgMainPrice": 11.68,
+    "avgCalories": 426,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 37,
+    "veganCount": 10,
+    "gfCount": 16
+  }
+}

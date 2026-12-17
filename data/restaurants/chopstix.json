@@ -1,0 +1,791 @@
+{
+  "slug": "chopstix",
+  "legacySlug": null,
+  "name": "Chopstix",
+  "cuisine": "Fast Casual & Asian Street Food",
+  "cuisineSlug": "fast-casual-and-asian-street-food",
+  "subCuisines": [
+    "Pan-Asian",
+    "Noodle Bar",
+    "Halal-Friendly"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£7–£13",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Chopstix UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Chopstix Noodle Bar UK menu with 43 items, GBP prices, official calorie counts, build-a-box noodles, meal deals, halal & vegan options.",
+  "summary": "Chopstix Noodle Bar is one of the UK's largest Pan-Asian quick-service chains, built around customisable wok-tossed noodle, egg-fried rice, or cauliflower rice boxes topped with bold chicken, prawn, or plant-based fillings. Two-topping boxes typically cost £8.99 to £9.69, meal deals start at £12.99, and Chopstix publishes UK Halal certificates for its chicken across participating stores.",
+  "sections": [
+    {
+      "id": "meal-deals",
+      "title": "Meal Deals & Sharing Bundles",
+      "description": "Value box bundles pairing customisable Chopstix noodle or rice boxes with spring rolls, prawn crackers, dips, and drinks.",
+      "items": [
+        {
+          "name": "Triple Topper Box",
+          "description": "Choice of noodle, egg-fried rice, or cauliflower rice base loaded with any three Chopstix toppings.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Most Valuable Box (MVB)",
+          "description": "Build A Box (base plus toppings), 5 mini vegetable spring rolls, prawn crackers, dip, and drink of choice.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Wok for 1",
+          "description": "Build A Box plus an extra topping, 5 vegetable spring rolls, prawn crackers, dip, and a drink.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "The MVB for 2",
+          "description": "Two complete Most Valuable Box meals (boxes, spring rolls, prawn crackers, dips, and drinks) for sharing.",
+          "priceText": "£23.99",
+          "priceMin": 23.99,
+          "priceMax": 23.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Big Night In",
+          "description": "Family feast with 4 large bases, 8 extra toppings, 2 spring roll sharer boxes, 2 salt & pepper potatoes, and 4 dips.",
+          "priceText": "£47.99",
+          "priceMin": 47.99,
+          "priceMax": 47.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build-a-box",
+      "title": "Build A Box (Base + Toppings)",
+      "description": "Choose Vegetable Chow Mein noodles, Egg-Fried Rice, or Skinny Cauliflower Rice with signature Chopstix toppings. Listed calories reflect the featured topping before adding your chosen base.",
+      "items": [
+        {
+          "name": "Salt & Pepper Chicken Box",
+          "description": "Crispy chicken pieces tumbled in salt, pepper, garlic, chillies, and onions over your choice of base.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "170 kcal (topping)",
+          "calories": 170,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Caramel Drizzle Chicken Box",
+          "description": "Crispy chicken coated in a sweet, sticky caramel glaze served over your chosen base.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "187 kcal (topping)",
+          "calories": 187,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sweet & Sour Chicken Box",
+          "description": "Bite-sized chicken tossed in tangy sweet and sour sauce with bell peppers over noodles or rice.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "203 kcal (topping)",
+          "calories": 203,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pumpkin Katsu Curry Box",
+          "description": "Breadcrumb-coated sweet pumpkin pieces with aromatic katsu curry sauce over your chosen base.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "215 kcal (topping)",
+          "calories": 215,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Katsu Chicken Curry Box",
+          "description": "Golden crispy chicken strips served with warming katsu curry sauce over noodles or rice.",
+          "priceText": "£9.69",
+          "priceMin": 9.69,
+          "priceMax": 9.69,
+          "caloriesText": "349 kcal (topping)",
+          "calories": 349,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Firecracker Chicken Box",
+          "description": "Salt and chilli chicken drenched in Chopstix's sweet and fiery firecracker chilli sauce.",
+          "priceText": "£9.69",
+          "priceMin": 9.69,
+          "priceMax": 9.69,
+          "caloriesText": "247 kcal (topping)",
+          "calories": 247,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "No Beef Teriyaki Box",
+          "description": "Plant-based beef-style strips coated in sweet and tangy teriyaki glaze over your chosen base.",
+          "priceText": "£9.69",
+          "priceMin": 9.69,
+          "priceMax": 9.69,
+          "caloriesText": "71 kcal (topping)",
+          "calories": 71,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soy-Mazing Chicken Box",
+          "description": "Tender chicken pieces glazed in rich savoury soy sauce over noodles or rice.",
+          "priceText": "£9.69",
+          "priceMin": 9.69,
+          "priceMax": 9.69,
+          "caloriesText": "177 kcal (topping)",
+          "calories": 177,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salted Caramel Chilli Prawns Box",
+          "description": "Crispy prawns coated in sweet salted caramel chilli glaze over your chosen base.",
+          "priceText": "£9.69",
+          "priceMin": 9.69,
+          "priceMax": 9.69,
+          "caloriesText": "257 kcal (topping)",
+          "calories": 257,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bases-and-extra-toppings",
+      "title": "Large Bases & Extra Toppings",
+      "description": "Standalone large wok-fried noodle or rice bases and individual topper pots to add extra protein or flavour.",
+      "items": [
+        {
+          "name": "Go Large! Vegetable Chow Mein (Noodles)",
+          "description": "Large box of soft noodles wok-fried with crunchy vegetables in savoury umami sauce.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "396 kcal",
+          "calories": 396,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Go Large! Egg-Fried Rice",
+          "description": "Large portion of wok-tossed egg-fried rice seasoned with garlic and ginger.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "489 kcal",
+          "calories": 489,
+          "dietary": [
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Go Large! Skinny Cauliflower Rice",
+          "description": "Light, low-carb cauliflower rice base for a lower-calorie Chopstix meal.",
+          "priceText": "£7.40",
+          "priceMin": 7.4,
+          "priceMax": 7.4,
+          "caloriesText": "69 kcal",
+          "calories": 69,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Extra Salt & Pepper Chicken",
+          "description": "Standalone topper pot of crispy salt, pepper, garlic, and chilli chicken pieces.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "256 kcal",
+          "calories": 256,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Extra Caramel Drizzle Chicken",
+          "description": "Standalone pot of crispy chicken in sweet sticky caramel glaze.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "281 kcal",
+          "calories": 281,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Extra Sweet & Sour Chicken",
+          "description": "Standalone pot of sweet and sour chicken with bell peppers.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "271 kcal",
+          "calories": 271,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Extra Pumpkin Katsu Curry",
+          "description": "Standalone pot of crispy breaded pumpkin in Japanese-style katsu curry sauce.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "215 kcal",
+          "calories": 215,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Extra Firecracker Chicken",
+          "description": "Standalone pot of crispy chicken coated in fiery firecracker chilli sauce.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "329 kcal",
+          "calories": 329,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Crispy spring rolls, gyoza, mini chicken balls, katsu strips, wings, and salt & pepper potatoes.",
+      "items": [
+        {
+          "name": "Mini Veg Spring Rolls (5 Pieces)",
+          "description": "Five crisp vegetable spring rolls ideal for dunking in sweet chilli dip.",
+          "priceText": "£2.60",
+          "priceMin": 2.6,
+          "priceMax": 2.6,
+          "caloriesText": "230 kcal",
+          "calories": 230,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Veggie Gyoza (3 Pieces)",
+          "description": "Three crispy dumplings filled with seasoned vegetables.",
+          "priceText": "£2.70",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "122 kcal",
+          "calories": 122,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Prawn Crackers (Delivery Bag)",
+          "description": "Light, airy, crunchy prawn crackers for dipping.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "79 kcal",
+          "calories": 79,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "10 Mini Chicken Balls",
+          "description": "Ten bite-sized crispy battered chicken breast balls.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "272 kcal",
+          "calories": 272,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Katsu Chicken Strips (3 Pieces)",
+          "description": "Three tender chicken breast strips coated in golden panko breadcrumbs.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "269 kcal",
+          "calories": 269,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sticky Chilli Wings (3 Pieces)",
+          "description": "Three chicken wings coated in sticky sweet-chilli glaze.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "467 kcal",
+          "calories": 467,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Salt & Pepper Potatoes",
+          "description": "Crispy fried potato bites tossed in Chopstix's signature salt, pepper, garlic, and chilli seasoning.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "142 kcal",
+          "calories": 142,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sharer-boxes",
+      "title": "Sharer Boxes",
+      "description": "Larger sharing portions of spring rolls, veggie gyoza, mini chicken balls, and katsu strips.",
+      "items": [
+        {
+          "name": "Spring Rolls Sharer Box (15 Pieces)",
+          "description": "Fifteen crispy vegetable spring rolls for sharing.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "689 kcal",
+          "calories": 689,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Crispy Veggie Gyoza Sharer Box (10 Pieces)",
+          "description": "Ten crispy vegetable gyoza dumplings ideal for groups.",
+          "priceText": "£5.70",
+          "priceMin": 5.7,
+          "priceMax": 5.7,
+          "caloriesText": "408 kcal",
+          "calories": 408,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Mini Chicken Balls Sharer Box",
+          "description": "Sharing box of crispy battered 100% chicken breast balls.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "687 kcal",
+          "calories": 687,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Katsu Chicken Strips Sharer Box (10 Pieces)",
+          "description": "Ten panko-breaded chicken katsu strips for sharing.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "896 kcal",
+          "calories": 896,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dips-and-sweet-treats",
+      "title": "Dips & Sweet Treats",
+      "description": "Dipping pots to drizzle over your noodle box plus warm flaky apple pie rolls with sweet caramel dip.",
+      "items": [
+        {
+          "name": "Sweet Chilli Dip",
+          "description": "Tangy and sweet red chilli dipping pot.",
+          "priceText": "£0.99",
+          "priceMin": 0.99,
+          "priceMax": 0.99,
+          "caloriesText": "51 kcal",
+          "calories": 51,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Firepit Mayo Dip",
+          "description": "Creamy, spicy chilli mayo dipping pot.",
+          "priceText": "£0.99",
+          "priceMin": 0.99,
+          "priceMax": 0.99,
+          "caloriesText": "84 kcal",
+          "calories": 84,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chinese BBQ Dip",
+          "description": "Rich, smoky Chinese-style barbecue dipping sauce.",
+          "priceText": "£0.99",
+          "priceMin": 0.99,
+          "priceMax": 0.99,
+          "caloriesText": "49 kcal",
+          "calories": 49,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Katsu Curry Sauce",
+          "description": "Aromatic warm Japanese-style katsu curry dipping pot.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "77 kcal",
+          "calories": 77,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "2 Apple Pie Rolls with Sweet Caramel Dip",
+          "description": "Two warm, flaky pastry rolls filled with spiced apple and served with caramel dip.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5 Apple Pie Rolls with Sweet Caramel Dip",
+          "description": "Five flaky sweet apple rolls served with gooey caramel dipping sauce.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "288 kcal",
+          "calories": 288,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Cold Drinks",
+      "description": "Chilled 330ml soft drink cans and 500ml bottled water.",
+      "items": [
+        {
+          "name": "Water (500ml)",
+          "description": "Chilled 500ml bottle of still water.",
+          "priceText": "£1.89",
+          "priceMin": 1.89,
+          "priceMax": 1.89,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pepsi Max (330ml)",
+          "description": "Sugar-free 330ml can of Pepsi Max.",
+          "priceText": "£2.12",
+          "priceMin": 2.12,
+          "priceMax": 2.12,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pepsi (330ml)",
+          "description": "Classic 330ml can of Pepsi.",
+          "priceText": "£2.12",
+          "priceMin": 2.12,
+          "priceMax": 2.12,
+          "caloriesText": "142 kcal",
+          "calories": 142,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "7 UP Free (330ml)",
+          "description": "Sugar-free lemon and lime soft drink can.",
+          "priceText": "£2.12",
+          "priceMin": 2.12,
+          "priceMax": 2.12,
+          "caloriesText": "7 kcal",
+          "calories": 7,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "how-boxes-and-calories-work",
+      "title": "How Chopstix Box Building & Calorie Totals Work",
+      "paragraphs": [
+        "Chopstix works on a build-your-own box format: pick your box size (Small, Medium/Regular, or Large/Triple Topper), choose a base (Vegetable Chow Mein noodles, Egg-Fried Rice, or low-carb Skinny Cauliflower Rice), and add one, two, or three toppings from the hot counter.",
+        "Because every box combines a base and toppings, Chopstix's official UK nutrition guide lists calories for each component separately. For example, a regular Vegetable Chow Mein base (308 kcal) or Egg-Fried Rice base (465 kcal) paired with Salt & Pepper Chicken (170–256 kcal) totals roughly 480–720 kcal, while switching to Skinny Cauliflower Rice (58–69 kcal) keeps a full box under 350 kcal."
+      ],
+      "bullets": [
+        "Low-calorie swap: Choose Skinny Cauliflower Rice (69 kcal for a large base) instead of Egg-Fried Rice (489 kcal).",
+        "In-store vs delivery: In-store counter boxes (Small/Medium/Large) and the Flavour Saver menu can be £1–£2 cheaper than delivery platform prices.",
+        "App & student offers: The Chopstix app offers loyalty perks at participating branches, and TOTUM student discounts apply at selected sites."
+      ]
+    },
+    {
+      "id": "halal-and-vegan",
+      "title": "Chopstix Halal Certification, Vegan & Allergen Guide",
+      "paragraphs": [
+        "Chopstix publishes Halal certificates on its official website (chopstixnoodles.co.uk/halal/) covering its chicken and coated chicken items across UK stores. Because franchise and motorway service sites can occasionally differ, diners should check the certificate displayed at their local branch.",
+        "Plant-based options include Vegetable Chow Mein, Skinny Cauliflower Rice, Pumpkin Katsu Curry, No Beef Teriyaki, Mini Vegetable Spring Rolls, Crispy Veggie Gyoza, and Salt & Pepper Potatoes. Most Chopstix noodles, batters, and sauces contain wheat gluten and soya, so gluten-free choices are very limited."
+      ],
+      "bullets": [
+        "Halal-certified chicken: Salt & Pepper Chicken, Caramel Drizzle Chicken, Sweet & Sour Chicken, Firecracker Chicken, Katsu Chicken, and Mini Chicken Balls.",
+        "Vegan standouts: Vegetable Chow Mein, Skinny Cauliflower Rice, Pumpkin Katsu Curry, No Beef Teriyaki, and Mini Veg Spring Rolls.",
+        "Allergen caution: Shared fryers and woks mean traces of gluten, soya, sesame, egg, and celery may be present."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a box at Chopstix in the UK?",
+      "answer": "Two-topping Build A Boxes typically cost £8.99 to £9.69 on delivery menus (with smaller counter boxes starting around £6.50–£7.50 in store). The Triple Topper Box (3 toppings) is £10.99, and The Most Valuable Box meal deal (box, 5 spring rolls, prawn crackers, dip, and drink) is £12.99."
+    },
+    {
+      "question": "Is Chopstix UK halal?",
+      "answer": "Yes, Chopstix publishes Halal certificates on its official website for its chicken and coated chicken products across UK stores. Always check in-store signage at motorway service or franchise branches to confirm local compliance."
+    },
+    {
+      "question": "What vegan options does Chopstix have?",
+      "answer": "Vegan options include Vegetable Chow Mein noodles, Skinny Cauliflower Rice, Pumpkin Katsu Curry, No Beef Teriyaki, Mini Vegetable Spring Rolls, Crispy Veggie Gyoza, Salt & Pepper Potatoes, and Sweet Chilli, Chinese BBQ, and Katsu Curry dips."
+    },
+    {
+      "question": "What is the lowest-calorie meal at Chopstix?",
+      "answer": "Choosing Skinny Cauliflower Rice (46–69 kcal depending on size) topped with No Beef Teriyaki (71–106 kcal) or Salt & Pepper Chicken (170 kcal) creates a full Chopstix box for under 300 kcal."
+    },
+    {
+      "question": "Does Chopstix have gluten-free options?",
+      "answer": "Gluten-free options are limited at Chopstix because soy sauce, chow mein noodles, and crispy coatings contain wheat gluten. Skinny Cauliflower Rice is naturally gluten-free, but cross-contamination is possible in busy wok kitchens — check the official Chopstix allergen chart before ordering."
+    },
+    {
+      "question": "Does Chopstix offer a student discount?",
+      "answer": "Yes, Chopstix partners with TOTUM for student discounts at participating UK stores, and also runs value promotions through the Chopstix app and its in-store Flavour Saver menu."
+    }
+  ],
+  "locations": {
+    "summary": "Chopstix operates well over 100 stores across the UK and Ireland, spanning high streets, shopping centre food courts, and motorway service areas (including Welcome Break, Moto, and Extra services) in London, Birmingham, Manchester, Leeds, Glasgow, Edinburgh, Bristol, and Cardiff.",
+    "branches": [
+      "124 Baker Street, Marylebone, London, W1U 6TY — Central London high-street noodle bar.",
+      "100B Bull Street, Birmingham, B4 7AA — Busy city-centre branch in Birmingham.",
+      "115 Sauchiehall Street, Glasgow, G2 3DE — Late-night Scottish flagship in central Glasgow.",
+      "Unit 29, Broadway Shopping Centre, Hammersmith, London, W6 9YD — High-footfall West London hub.",
+      "White Rose Shopping Centre, Dewsbury Road, Leeds, LS11 8LU — Regional Yorkshire shopping centre food court site."
+    ]
+  },
+  "relatedSlugs": [
+    "wagamama",
+    "itsu",
+    "bunsik"
+  ],
+  "sources": [
+    "https://chopstixnoodles.co.uk/food-menu/",
+    "https://chopstixnoodles.co.uk/halal/",
+    "https://chopstixnoodles.co.uk/wp-content/uploads/2026/07/NUTRITIONAL-VALUES-V21-JULY-2026.pdf",
+    "https://menuspot.uk/menu/chopstix-noodles/"
+  ],
+  "stats": {
+    "totalItems": 43,
+    "totalSections": 7,
+    "minPrice": 0.99,
+    "maxPrice": 47.99,
+    "avgMainPrice": 10.31,
+    "avgCalories": 250,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 21,
+    "veganCount": 17,
+    "gfCount": 5
+  }
+}

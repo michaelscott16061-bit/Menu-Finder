@@ -1,0 +1,843 @@
+{
+  "slug": "papa-johns",
+  "legacySlug": null,
+  "name": "Papa John's",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Takeaway Pizza",
+    "American Pizza",
+    "Delivery"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£22",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Papa John's UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Papa John's UK menu with 49 items, GBP prices, calorie counts, vegan Sheese pizzas, sides, desserts, and meal deals.",
+  "summary": "Papa John's is one of the UK's largest pizza delivery and collection chains, known for fresh-dough bases, vine-ripened tomato sauce, and its signature Special Garlic dip. Standard menu prices for medium and large pizzas sit between £16.99 and £22.99, though most UK customers order through app vouchers, £12–£15 single-pizza offers, or multi-item meal deals.",
+  "sections": [
+    {
+      "id": "classic-meat-pizzas",
+      "title": "Classic & Meat Pizzas",
+      "description": "Hand-tossed fresh-dough pizzas in Small, Medium (11.5\"), and Large (13.5\"). Prices reflect typical England non-London standard menu rates for Medium to Large before voucher codes; calories are for a whole Medium Original Crust pizza.",
+      "items": [
+        {
+          "name": "Double Pepperoni",
+          "description": "Tomato sauce, mozzarella, and a double portion of spicy pepperoni.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "1537 kcal",
+          "calories": 1537,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "All The Meats",
+          "description": "Pepperoni, pork sausage, crispy bacon, spicy beef, and ham over tomato sauce and mozzarella.",
+          "priceText": "£19.99–£22.99",
+          "priceMin": 19.99,
+          "priceMax": 22.99,
+          "caloriesText": "1457 kcal",
+          "calories": 1457,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Works",
+          "description": "Pepperoni, Italian-style sausage, ham, chestnut mushrooms, green peppers, sliced onions, and black olives.",
+          "priceText": "£19.99–£22.99",
+          "priceMin": 19.99,
+          "priceMax": 22.99,
+          "caloriesText": "1436 kcal",
+          "calories": 1436,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "BBQ Meat Feast",
+          "description": "Smoky BBQ sauce base topped with spicy beef, pepperoni, ham, pork sausage, bacon, and mozzarella.",
+          "priceText": "£19.99–£22.99",
+          "priceMin": 19.99,
+          "priceMax": 22.99,
+          "caloriesText": "1483 kcal",
+          "calories": 1483,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "BBQ Chicken Classic",
+          "description": "Tomato sauce, mozzarella, chargrilled chicken, crispy bacon, sliced onions, and a smoky BBQ drizzle.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "1295 kcal",
+          "calories": 1295,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Club",
+          "description": "Chargrilled chicken, smoky bacon, sliced onions, fresh tomatoes, and mozzarella.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "1274 kcal",
+          "calories": 1274,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Fajita",
+          "description": "Chargrilled chicken, chopped tomatoes, green peppers, red chilli, and spicy fajita seasoning.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "1189 kcal",
+          "calories": 1189,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Hawaiian",
+          "description": "Classic sweet and savoury combination of tender ham, pineapple chunks, and mozzarella.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "1264 kcal",
+          "calories": 1264,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken, Pepperoni & Ham",
+          "description": "Tomato sauce base loaded with chargrilled chicken breast, spicy pepperoni, ham, and mozzarella.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "1371 kcal",
+          "calories": 1371,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Meat Eater",
+          "description": "Pepperoni, ham, pork sausage, and mozzarella over classic tomato sauce.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "1349 kcal",
+          "calories": 1349,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "vegetarian-vegan-pizzas",
+      "title": "Vegetarian & Vegan Pizzas",
+      "description": "Meat-free favourites plus Papa John's UK plant-based range made with dairy-free Vegan Sheese and La Vie vegan ham. Calories are for a whole Medium pizza.",
+      "items": [
+        {
+          "name": "Cheese & Tomato",
+          "description": "Signature vine-ripened tomato sauce topped with melted mozzarella on fresh dough.",
+          "priceText": "£16.99–£19.99",
+          "priceMin": 16.99,
+          "priceMax": 19.99,
+          "caloriesText": "1201 kcal",
+          "calories": 1201,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garden Party",
+          "description": "Mozzarella, chestnut mushrooms, sliced onions, green peppers, chopped tomatoes, and sweetcorn.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "1231 kcal",
+          "calories": 1231,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Pepper Passion",
+          "description": "Red peppers, green peppers, green chilli peppers, jalapeños, and sliced onions over mozzarella.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "1012 kcal",
+          "calories": 1012,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "The Cypriot",
+          "description": "Halloumi cheese, sliced pepperoncini, onions, chopped tomatoes, black olives, and oregano.",
+          "priceText": "£19.99–£22.99",
+          "priceMin": 19.99,
+          "priceMax": 22.99,
+          "caloriesText": "1385 kcal",
+          "calories": 1385,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Cheese & Tomato",
+          "description": "Vine-ripened tomato sauce topped with melted dairy-free Vegan Sheese.",
+          "priceText": "£16.99–£19.99",
+          "priceMin": 16.99,
+          "priceMax": 19.99,
+          "caloriesText": "928 kcal",
+          "calories": 928,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Garden Party",
+          "description": "Tomatoes, onions, green peppers, sweetcorn, chestnut mushrooms, and Vegan Sheese.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "960 kcal",
+          "calories": 960,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "La Vie Vegan Ham & Pineapple",
+          "description": "Plant-based La Vie vegan ham, sweet pineapple chunks, and Vegan Sheese.",
+          "priceText": "£18.99–£21.99",
+          "priceMin": 18.99,
+          "priceMax": 21.99,
+          "caloriesText": "1178 kcal",
+          "calories": 1178,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "La Vie Vegan Works",
+          "description": "Vegan Sheese, plant-based La Vie vegan ham, vegan sausage, mushrooms, green peppers, onions, and olives.",
+          "priceText": "£19.99–£22.99",
+          "priceMin": 19.99,
+          "priceMax": 22.99,
+          "caloriesText": "1176 kcal",
+          "calories": 1176,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "meal-deals-bundles",
+      "title": "Meal Deals & Bundles",
+      "description": "Fixed-price bundles available via papajohns.co.uk, the Papa John's app, and delivery partners. Exact deals vary by franchise.",
+      "items": [
+        {
+          "name": "Go Solo",
+          "description": "Any medium pizza, one classic side, and a 500ml soft drink.",
+          "priceText": "£19.99–£22.99",
+          "priceMin": 19.99,
+          "priceMax": 22.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Deal"
+          ]
+        },
+        {
+          "name": "Pizza Pals (Two Medium Pizzas)",
+          "description": "Any two medium pizzas on original crust.",
+          "priceText": "£24.99–£26.99",
+          "priceMin": 24.99,
+          "priceMax": 26.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Deal",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Meal for Two",
+          "description": "Two medium pizzas, any classic side, and a 1.5L sharing bottle of soft drink.",
+          "priceText": "£29.99–£34.99",
+          "priceMin": 29.99,
+          "priceMax": 34.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Deal",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Big Match Bundle",
+          "description": "Two large pizzas, one classic side, one chicken side, and a 1.5L soft drink.",
+          "priceText": "£35.99–£39.99",
+          "priceMin": 35.99,
+          "priceMax": 39.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Deal",
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-sharing-combos",
+      "title": "Sides & Sharing Combos",
+      "description": "Garlic breads, wings, chicken poppers, potato tots, and sharing boxes — most sides serve 2 (combos serve 4).",
+      "items": [
+        {
+          "name": "Garlic Pizza Sticks",
+          "description": "Freshly baked dough brushed with special garlic sauce and Italian seasoning.",
+          "priceText": "£5.99–£6.79",
+          "priceMin": 5.99,
+          "priceMax": 6.79,
+          "caloriesText": "1111 kcal",
+          "calories": 1111,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic Cheese Sticks",
+          "description": "Garlic dough sticks topped with melted mozzarella and served with tomato and herb dip.",
+          "priceText": "£6.99–£7.89",
+          "priceMin": 6.99,
+          "priceMax": 7.89,
+          "caloriesText": "1254 kcal",
+          "calories": 1254,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bacon Cheese Sticks",
+          "description": "Garlic pizza sticks loaded with mozzarella and crispy bacon, served with tomato and herb dip.",
+          "priceText": "£7.49–£8.39",
+          "priceMin": 7.49,
+          "priceMax": 8.39,
+          "caloriesText": "1347 kcal",
+          "calories": 1347,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Garlic Cheese Papa Bites",
+          "description": "Mozzarella and garlic spread rolled in fresh dough and baked, served with special garlic dip.",
+          "priceText": "£5.99–£6.79",
+          "priceMin": 5.99,
+          "priceMax": 6.79,
+          "caloriesText": "739 kcal",
+          "calories": 739,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "La Vie Vegan Cheese & Ham Sticks",
+          "description": "Garlic pizza sticks topped with La Vie vegan ham and Vegan Sheese, with tomato and herb dip.",
+          "priceText": "£7.29–£8.19",
+          "priceMin": 7.29,
+          "priceMax": 8.19,
+          "caloriesText": "1442 kcal",
+          "calories": 1442,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "BBQ Chicken Wings",
+          "description": "Six oven-baked chicken wings glazed in smoky BBQ sauce.",
+          "priceText": "£6.99–£7.89",
+          "priceMin": 6.99,
+          "priceMax": 7.89,
+          "caloriesText": "729 kcal",
+          "calories": 729,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Buffalo Wings",
+          "description": "Six chicken wings coated in tangy, spicy chipotle-cayenne Buffalo sauce.",
+          "priceText": "£6.99–£7.89",
+          "priceMin": 6.99,
+          "priceMax": 7.89,
+          "caloriesText": "702 kcal",
+          "calories": 702,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chicken Poppers",
+          "description": "Ten crispy coated chicken breast bites served with a choice of dip.",
+          "priceText": "£6.79–£7.59",
+          "priceMin": 6.79,
+          "priceMax": 7.59,
+          "caloriesText": "353 kcal",
+          "calories": 353,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Hot Piri Piri Chicken Poppers",
+          "description": "Ten crispy chicken breast bites tossed in spicy piri piri seasoning with a dip.",
+          "priceText": "£6.99–£7.89",
+          "priceMin": 6.99,
+          "priceMax": 7.89,
+          "caloriesText": "488 kcal",
+          "calories": 488,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Potato Tots",
+          "description": "Oven-baked seasoned potato tots served with a choice of dip.",
+          "priceText": "£5.99–£6.89",
+          "priceMin": 5.99,
+          "priceMax": 6.89,
+          "caloriesText": "466 kcal",
+          "calories": 466,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Potato Tots",
+          "description": "Oven-baked potato tots topped with melted mozzarella and served with a dip.",
+          "priceText": "£6.49–£7.39",
+          "priceMin": 6.49,
+          "priceMax": 7.39,
+          "caloriesText": "718 kcal",
+          "calories": 718,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Fries",
+          "description": "Golden crispy halloumi sticks served with a sweet chilli dipping pot.",
+          "priceText": "£7.29–£8.19",
+          "priceMin": 7.29,
+          "priceMax": 8.19,
+          "caloriesText": "498 kcal",
+          "calories": 498,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Jalapeño Bites",
+          "description": "Ten breadcrumb-coated jalapeño peppers stuffed with melted cheese.",
+          "priceText": "£6.49–£7.39",
+          "priceMin": 6.49,
+          "priceMax": 7.39,
+          "caloriesText": "354 kcal",
+          "calories": 354,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Cauliflower Wings",
+          "description": "Crispy coated cauliflower florets served with a hot Buffalo dipping sauce.",
+          "priceText": "£6.49–£7.39",
+          "priceMin": 6.49,
+          "priceMax": 7.39,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chicken Combo (Serves 4)",
+          "description": "Sharing platter of Chicken Poppers, Piri Piri Poppers, and BBQ Chicken Wings with two dips.",
+          "priceText": "£10.99–£11.99",
+          "priceMin": 10.99,
+          "priceMax": 11.99,
+          "caloriesText": "742 kcal",
+          "calories": 742,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dips",
+      "title": "Dips",
+      "description": "Individual dipping pots for pizza crusts and sides.",
+      "items": [
+        {
+          "name": "Special Garlic Dip",
+          "description": "Papa John's signature buttery garlic dipping sauce.",
+          "priceText": "£0.75",
+          "priceMin": 0.75,
+          "priceMax": 0.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Garlic & Herb Dip",
+          "description": "Creamy garlic and herb mayonnaise-style dipping pot.",
+          "priceText": "£0.75",
+          "priceMin": 0.75,
+          "priceMax": 0.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "BBQ Dip",
+          "description": "Sweet and smoky barbecue sauce pot.",
+          "priceText": "£0.75",
+          "priceMin": 0.75,
+          "priceMax": 0.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Warm oven-baked cookies, cinnamon sticks, doughnuts, and Ben & Jerry's ice cream tubs.",
+      "items": [
+        {
+          "name": "Giant Chocolate Chip Cookie",
+          "description": "Warm baked chocolate chip cookie cut into eight sharing slices.",
+          "priceText": "£6.49–£7.49",
+          "priceMin": 6.49,
+          "priceMax": 7.49,
+          "caloriesText": "1492 kcal",
+          "calories": 1492,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Cinnapie Sticks",
+          "description": "Freshly baked dough topped with cinnamon oat crumble and sweet icing drizzle.",
+          "priceText": "£6.29–£7.19",
+          "priceMin": 6.29,
+          "priceMax": 7.19,
+          "caloriesText": "512 kcal",
+          "calories": 512,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Filled Mini Doughnuts",
+          "description": "Warm mini doughnuts filled with caramelised biscuit cream and dusted with icing sugar.",
+          "priceText": "£5.49–£6.19",
+          "priceMin": 5.49,
+          "priceMax": 6.19,
+          "caloriesText": "445 kcal",
+          "calories": 445,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ben & Jerry's Cookie Dough (465ml)",
+          "description": "Vanilla ice cream packed with chocolate chip cookie dough and chocolate chunks.",
+          "priceText": "£6.49–£7.19",
+          "priceMin": 6.49,
+          "priceMax": 7.19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Ben & Jerry's Non-Dairy Cookie Dough (465ml)",
+          "description": "100% vegan caramel non-dairy ice cream with cookie swirls, cookie dough, and chocolate chunks.",
+          "priceText": "£6.49–£7.19",
+          "priceMin": 6.49,
+          "priceMax": 7.19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Drinks",
+      "description": "Chilled 500ml and 1.5L sharing bottles.",
+      "items": [
+        {
+          "name": "Pepsi Max (500ml / 1.5L)",
+          "description": "Sugar-free cola in individual 500ml or sharing 1.5L bottle.",
+          "priceText": "£2.09–£3.09",
+          "priceMin": 2.09,
+          "priceMax": 3.09,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tango Orange (500ml / 1.5L)",
+          "description": "Sparkling orange soft drink in 500ml or 1.5L bottle.",
+          "priceText": "£2.09–£3.09",
+          "priceMin": 2.09,
+          "priceMax": 3.09,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "7UP Zero (500ml / 1.5L)",
+          "description": "Sugar-free lemon and lime soft drink.",
+          "priceText": "£2.09–£3.09",
+          "priceMin": 2.09,
+          "priceMax": 3.09,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ballygowan Still Water (500ml)",
+          "description": "Chilled still natural mineral water.",
+          "priceText": "£1.99–£2.09",
+          "priceMin": 1.99,
+          "priceMax": 2.09,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-papa-rewards",
+      "title": "Papa Rewards, Collection Offers & Saving Money",
+      "paragraphs": [
+        "Like other UK pizza delivery chains, Papa John's standard menu prices are rarely what regulars pay. Ordering directly through papajohns.co.uk or the Papa John's app unlocks local deals such as £12–£14 collection pizzas, 50% off when spending over a threshold, and multi-pizza bundles.",
+        "Registered customers automatically earn Papa Rewards points (redeemable as Papa Dough discount credit) on direct website and app orders. Note that delivery orders typically carry a minimum spend (around £13.49) and a delivery fee (around £1.99–£2.99 depending on the branch), and prices on Deliveroo, Uber Eats, or Just Eat can be higher than direct collection offers."
+      ],
+      "bullets": [
+        "Direct collection deals often cut £6–£9 off a large pizza compared with full menu pricing.",
+        "Papa Dough loyalty credit applies only to direct website and app orders, not third-party delivery platforms.",
+        "NHS staff and students can frequently access 25%–50% off full-price pizza codes via Blue Light Card, Health Service Discounts, or UNiDAYS."
+      ]
+    },
+    {
+      "id": "dietary-vegan-wheat-free",
+      "title": "Vegan, Wheat-Free & Allergen Guidance",
+      "paragraphs": [
+        "Papa John's UK maintains one of the strongest plant-based takeaway pizza menus on the high street, featuring dairy-free Vegan Sheese pizzas, La Vie vegan ham toppings, Garlic Pizza Sticks, Potato Tots, Cauliflower Wings, and Ben & Jerry's Non-Dairy Cookie Dough.",
+        "While Papa John's UK offers a Wheat-Free pizza base, the chain explicitly advises that because pizzas are prepared in kitchens handling wheat flour, wheat-free bases are not suitable for diners with coeliac disease or severe wheat/gluten allergies."
+      ],
+      "bullets": [
+        "Vegan highlights: Vegan Cheese & Tomato, Vegan Garden Party, La Vie Vegan Works, Garlic Pizza Sticks, and Special Garlic dip.",
+        "Wheat-free bases are available on selected sizes but are not coeliac-safe due to shared kitchen flour."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a large pizza at Papa John's UK?",
+      "answer": "Standard menu prices for a large (13.5-inch) pizza typically sit between £19.99 and £22.99 before discounts, while medium (11.5-inch) pizzas are around £16.99 to £19.99. However, most UK stores run regular online and collection offers bringing a medium or large pizza down to £12–£15."
+    },
+    {
+      "question": "Does Papa John's UK have a vegan menu?",
+      "answer": "Yes. Papa John's UK offers a dedicated vegan menu including Vegan Cheese & Tomato, Vegan Garden Party, La Vie Vegan Ham & Pineapple, and La Vie Vegan Works (all made with Vegan Sheese), alongside vegan sides such as Garlic Pizza Sticks, Potato Tots, Cauliflower Wings, and Ben & Jerry's Non-Dairy Cookie Dough."
+    },
+    {
+      "question": "Are Papa John's UK pizzas gluten-free?",
+      "answer": "Papa John's UK offers a Wheat-Free pizza base on selected sizes, but because all pizzas are prepared and baked in kitchens where wheat flour is used, Papa John's states its wheat-free base is not suitable for people with coeliac disease or gluten allergies."
+    },
+    {
+      "question": "Is Papa John's UK halal?",
+      "answer": "Papa John's UK is not halal-certified chain-wide, as pork pepperoni, ham, bacon, and sausage are standard menu items. Selected franchise stores in the UK may stock halal-certified chicken or toppings, so always check directly with your local branch before ordering."
+    },
+    {
+      "question": "How does Papa Rewards (Papa Dough) work?",
+      "answer": "When you order directly through the Papa John's UK website or app with a registered account, you earn points on qualifying spend that convert into Papa Dough credit, which can be redeemed as a discount on future direct orders."
+    },
+    {
+      "question": "What is the minimum spend and delivery fee at Papa John's UK?",
+      "answer": "Delivery terms are set locally by each franchise store, but typical UK stores require a minimum delivery spend of around £13.49 and charge a delivery fee of roughly £1.99 to £2.99. Collection orders have no delivery fee."
+    }
+  ],
+  "locations": {
+    "summary": "Papa John's operates roughly 450 franchised and company-owned delivery and collection stores across England, Scotland, Wales, and Northern Ireland, including high-street branches, university towns, and holiday parks. Most branches open daily from 11:00 AM until 11:00 PM, with city-centre sites often open until 1:00 AM–4:00 AM.",
+    "branches": [
+      "208 City Road, Cardiff, CF24 3JG — Late-night city branch open until 4:00 AM Sunday–Thursday and 5:00 AM Friday–Saturday.",
+      "577 Bristol Road, Selly Oak, Birmingham, B29 6AF — Busy student-area delivery and collection store.",
+      "16 Tadworth Parade, Elm Park, Hornchurch, RM12 5AS — East London / Essex suburban delivery branch.",
+      "354 Mill Road, Barnwell, Cambridge, CB1 3NN — Delivery and collection branch serving central Cambridge.",
+      "11 Northfield Drive, Milton Keynes, MK15 0DQ — UK support office and Milton Keynes area hub."
+    ]
+  },
+  "relatedSlugs": [
+    "dominos-pizza",
+    "pizza-hut",
+    "pizza-express",
+    "franco-manca"
+  ],
+  "sources": [
+    "https://www.papajohns.co.uk/menu",
+    "https://www.papajohns.co.uk/menu/vegan",
+    "https://www.papajohns.co.uk/allergens-and-nutrition",
+    "https://www.papajohns.co.uk/static/assets/pdfs/nutritional-information.pdf",
+    "https://www.papajohns.co.uk/blog/how-papa-johns-supports-customers-with-allergies",
+    "https://menuspot.uk/menu/papa-johns/"
+  ],
+  "stats": {
+    "totalItems": 49,
+    "totalSections": 7,
+    "minPrice": 0.75,
+    "maxPrice": 35.99,
+    "avgMainPrice": 16.19,
+    "avgCalories": 1012,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 29,
+    "veganCount": 15,
+    "gfCount": 4
+  }
+}
