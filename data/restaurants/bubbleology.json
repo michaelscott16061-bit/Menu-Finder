@@ -1,0 +1,781 @@
+{
+  "slug": "bubbleology",
+  "legacySlug": null,
+  "name": "Bubbleology",
+  "cuisine": "Desserts, Bubble Tea & Sweets",
+  "cuisineSlug": "desserts-bubble-tea-and-sweets",
+  "subCuisines": [
+    "Bubble Tea",
+    "Boba",
+    "Iced Tea & Frappes"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£7",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Bubbleology UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "View the latest Bubbleology UK menu with 40 bubble teas, toppings & kits, verified 2026 GBP prices, official calorie counts, vegan fruit teas & milk options.",
+  "summary": "Bubbleology is one of the UK's original specialist bubble tea chains, brewing organic Assam black tea and organic Jasmine green tea fresh to order across around 30 UK sites in London and major regional cities. Standard milk teas and fruit teas typically cost £5.25 to £5.95 before toppings, with tapioca pearls, popping boba, and fruit jellies adding £0.70–£0.90 per scoop.",
+  "sections": [
+    {
+      "id": "milk-teas",
+      "title": "Classic Milk Teas",
+      "description": "Creamy bubble teas brewed with organic Assam or Jasmine tea and choice of creamer, organic whole milk, oat, or soya milk. Calories shown are for a standard 500ml serving before toppings.",
+      "items": [
+        {
+          "name": "Assam Milk Tea",
+          "description": "Classic Taiwanese-style black Assam milk tea served hot or iced.",
+          "priceText": "£5.45–£5.95",
+          "priceMin": 5.45,
+          "priceMax": 5.95,
+          "caloriesText": "322 kcal",
+          "calories": 322,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Jasmine Milk Tea",
+          "description": "Fragrant organic Jasmine green tea blended with creamy milk.",
+          "priceText": "£5.45–£5.95",
+          "priceMin": 5.45,
+          "priceMax": 5.95,
+          "caloriesText": "290 kcal",
+          "calories": 290,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Taro Milk Tea",
+          "description": "Sweet, nutty purple taro root flavour blended with creamy milk tea.",
+          "priceText": "£5.45–£6.25",
+          "priceMin": 5.45,
+          "priceMax": 6.25,
+          "caloriesText": "386 kcal",
+          "calories": 386,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Matcha Milk Tea",
+          "description": "Japanese green matcha blended into smooth sweetened milk tea.",
+          "priceText": "£5.45–£6.25",
+          "priceMin": 5.45,
+          "priceMax": 6.25,
+          "caloriesText": "348 kcal",
+          "calories": 348,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate Milk Tea",
+          "description": "Rich cocoa flavour paired with freshly brewed black tea and milk.",
+          "priceText": "£5.45–£5.95",
+          "priceMin": 5.45,
+          "priceMax": 5.95,
+          "caloriesText": "269 kcal",
+          "calories": 269,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coconut Milk Tea",
+          "description": "Tropical creamy coconut milk tea served iced or warm.",
+          "priceText": "£5.45–£5.95",
+          "priceMin": 5.45,
+          "priceMax": 5.95,
+          "caloriesText": "382 kcal",
+          "calories": 382,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Honeydew Milk Tea",
+          "description": "Sweet honeydew melon infused into smooth creamy milk tea.",
+          "priceText": "£5.45–£5.95",
+          "priceMin": 5.45,
+          "priceMax": 5.95,
+          "caloriesText": "221 kcal",
+          "calories": 221,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla Milk Tea",
+          "description": "Smooth vanilla-infused milk tea served chilled over ice.",
+          "priceText": "£5.45–£5.95",
+          "priceMin": 5.45,
+          "priceMax": 5.95,
+          "caloriesText": "280 kcal",
+          "calories": 280,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rose Milk Tea",
+          "description": "Delicate floral rose syrup blended with creamy milk tea.",
+          "priceText": "£5.45–£5.95",
+          "priceMin": 5.45,
+          "priceMax": 5.95,
+          "caloriesText": "285 kcal",
+          "calories": 285,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Almond Milk Tea",
+          "description": "Sweet roasted almond and vanilla notes in creamy milk tea.",
+          "priceText": "£5.45–£5.95",
+          "priceMin": 5.45,
+          "priceMax": 5.95,
+          "caloriesText": "295 kcal",
+          "calories": 295,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fruit-teas",
+      "title": "Fruit Bubble Teas",
+      "description": "Light, dairy-free iced organic Jasmine green teas infused with real fruit syrups — Bubbleology's lowest-calorie range.",
+      "items": [
+        {
+          "name": "Mango Fruit Tea",
+          "description": "Chilled organic Jasmine green tea shaken with sweet tropical mango syrup.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Passion Fruit Tea",
+          "description": "Zesty passion fruit iced green tea, naturally dairy-free and vegan.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "White Peach Fruit Tea",
+          "description": "Refreshing iced Jasmine tea infused with sweet white peach.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lychee Fruit Tea",
+          "description": "Fragrant exotic lychee blended with freshly brewed green tea.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Fruit Tea",
+          "description": "Sweet strawberry iced green tea, customisable with your choice of popping boba.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple Fruit Tea",
+          "description": "Crisp green apple fruit tea shaken over ice.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "80 kcal",
+          "calories": 80,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Watermelon Fruit Tea",
+          "description": "Chilled watermelon-infused green tea ideal with fruit popping boba.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "105 kcal",
+          "calories": 105,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dragon Fruit Tea",
+          "description": "Vibrant pink dragon fruit iced green tea.",
+          "priceText": "£5.45–£5.75",
+          "priceMin": 5.45,
+          "priceMax": 5.75,
+          "caloriesText": "105 kcal",
+          "calories": 105,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "specials",
+      "title": "Signature Specials & Refreshers",
+      "description": "Indulgent dessert-inspired milk teas, brown sugar boba, and sparkling fruit refreshers.",
+      "items": [
+        {
+          "name": "Brown Sugar Milk Tea",
+          "description": "Fresh milk swirled with rich caramelised brown sugar syrup and warm tapioca pearls.",
+          "priceText": "£5.89–£6.45",
+          "priceMin": 5.89,
+          "priceMax": 6.45,
+          "caloriesText": "414 kcal",
+          "calories": 414,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bobatella Special",
+          "description": "Decadent chocolate-hazelnut Nutella-inspired milk tea.",
+          "priceText": "£5.89–£6.25",
+          "priceMin": 5.89,
+          "priceMax": 6.25,
+          "caloriesText": "527 kcal",
+          "calories": 527,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Biscoff Bliss Special",
+          "description": "Caramelised Lotus Biscoff milk tea layered with biscuit flavour.",
+          "priceText": "£5.89–£6.25",
+          "priceMin": 5.89,
+          "priceMax": 6.25,
+          "caloriesText": "669 kcal",
+          "calories": 669,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Oreo Special",
+          "description": "Cookies and cream milk tea topped with crushed Oreo biscuit crumbs.",
+          "priceText": "£5.89–£6.25",
+          "priceMin": 5.89,
+          "priceMax": 6.25,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Banoffee Brit Special",
+          "description": "Sweet banana and toffee milk tea inspired by classic British banoffee pie.",
+          "priceText": "£5.89–£6.25",
+          "priceMin": 5.89,
+          "priceMax": 6.25,
+          "caloriesText": "415 kcal",
+          "calories": 415,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberries & Cream Special",
+          "description": "Creamy strawberry milk tea paired with bursting strawberry popping boba.",
+          "priceText": "£5.89–£6.25",
+          "priceMin": 5.89,
+          "priceMax": 6.25,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla Chai Special",
+          "description": "Spiced vanilla chai milk tea with tapioca pearls and a dusting of cinnamon.",
+          "priceText": "£5.89–£6.25",
+          "priceMin": 5.89,
+          "priceMax": 6.25,
+          "caloriesText": "365 kcal",
+          "calories": 365,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Butterfly Yuzu Refresher",
+          "description": "Colour-changing butterfly pea flower iced refresher with zesty yuzu citrus.",
+          "priceText": "£6.15",
+          "priceMin": 6.15,
+          "priceMax": 6.15,
+          "caloriesText": "247 kcal",
+          "calories": 247,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "coffees-and-slushes",
+      "title": "Bubble Coffees, Frappes & Slushes",
+      "description": "Iced coffee bubble teas, blended frappes, and frozen fruit slushes.",
+      "items": [
+        {
+          "name": "Milk Coffee",
+          "description": "Chilled brewed coffee blended with velvety milk, designed to pair with tapioca pearls.",
+          "priceText": "£5.45",
+          "priceMin": 5.45,
+          "priceMax": 5.45,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Frappe",
+          "description": "Blended iced coffee with sweet caramel syrup.",
+          "priceText": "£5.45",
+          "priceMin": 5.45,
+          "priceMax": 5.45,
+          "caloriesText": "274 kcal",
+          "calories": 274,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha Coffee",
+          "description": "Iced chocolate and espresso milk blend.",
+          "priceText": "£5.45",
+          "priceMin": 5.45,
+          "priceMax": 5.45,
+          "caloriesText": "285 kcal",
+          "calories": 285,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fruit Slush (Mango / Passion Fruit / Strawberry)",
+          "description": "Ice-blended frozen fruit slush made with fruit syrup and ice.",
+          "priceText": "£5.95–£6.25",
+          "priceMin": 5.95,
+          "priceMax": 6.25,
+          "caloriesText": "298 kcal",
+          "calories": 298,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "toppings-and-kits",
+      "title": "Toppings & Take-Home Boba Jars",
+      "description": "Customise any drink with chewy tapioca pearls, fruit popping boba, or jellies, or take home a jar of popping boba.",
+      "items": [
+        {
+          "name": "Tapioca Pearls (Full Scoop)",
+          "description": "Classic chewy brown-sugar-sweetened cassava tapioca pearls.",
+          "priceText": "£0.70–£0.80",
+          "priceMin": 0.7,
+          "priceMax": 0.8,
+          "caloriesText": "84 kcal",
+          "calories": 84,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Topping"
+          ]
+        },
+        {
+          "name": "Caramelised Brown Sugar Tapioca (Full Scoop)",
+          "description": "Warm tapioca pearls simmered in rich brown sugar syrup.",
+          "priceText": "£0.80–£0.90",
+          "priceMin": 0.8,
+          "priceMax": 0.9,
+          "caloriesText": "138 kcal",
+          "calories": 138,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Topping"
+          ]
+        },
+        {
+          "name": "Mango Popping Boba (Full Scoop)",
+          "description": "Juice-filled mango pearls that burst in your mouth.",
+          "priceText": "£0.80–£0.90",
+          "priceMin": 0.8,
+          "priceMax": 0.9,
+          "caloriesText": "59 kcal",
+          "calories": 59,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Topping"
+          ]
+        },
+        {
+          "name": "Lychee Popping Boba (Full Scoop)",
+          "description": "Sweet lychee-juice-filled popping boba pearls.",
+          "priceText": "£0.80–£0.90",
+          "priceMin": 0.8,
+          "priceMax": 0.9,
+          "caloriesText": "62 kcal",
+          "calories": 62,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Topping"
+          ]
+        },
+        {
+          "name": "Passion Fruit Popping Boba (Full Scoop)",
+          "description": "Tangy passion fruit popping boba pearls.",
+          "priceText": "£0.80–£0.90",
+          "priceMin": 0.8,
+          "priceMax": 0.9,
+          "caloriesText": "62 kcal",
+          "calories": 62,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Topping"
+          ]
+        },
+        {
+          "name": "Strawberry Popping Boba (Full Scoop)",
+          "description": "Sweet strawberry-flavoured popping boba pearls.",
+          "priceText": "£0.80–£0.90",
+          "priceMin": 0.8,
+          "priceMax": 0.9,
+          "caloriesText": "60 kcal",
+          "calories": 60,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Topping"
+          ]
+        },
+        {
+          "name": "Fruit Jelly (Mango / Lychee / Strawberry)",
+          "description": "Chewy coconut-based fruit jelly cubes.",
+          "priceText": "£0.80–£0.90",
+          "priceMin": 0.8,
+          "priceMax": 0.9,
+          "caloriesText": "106 kcal",
+          "calories": 106,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Topping"
+          ]
+        },
+        {
+          "name": "Coffee Jelly (Full Scoop)",
+          "description": "Sweetened chilled coffee jelly topping for milk teas and coffees.",
+          "priceText": "£0.80–£0.90",
+          "priceMin": 0.8,
+          "priceMax": 0.9,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Topping"
+          ]
+        },
+        {
+          "name": "Cheese Foam Topping",
+          "description": "Whipped savoury-sweet cream cheese foam layer.",
+          "priceText": "£1.20",
+          "priceMin": 1.2,
+          "priceMax": 1.2,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Topping"
+          ]
+        },
+        {
+          "name": "Popping Boba Jar (Take-Home)",
+          "description": "Retail jar of Bubbleology fruit popping boba (mango, lychee, passion fruit, or strawberry) for making bubble tea at home.",
+          "priceText": "£4.95–£6.95",
+          "priceMin": 4.95,
+          "priceMax": 6.95,
+          "caloriesText": "412–431 kcal",
+          "calories": 421,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "customisation-and-calories",
+      "title": "Customising Sweetness, Milk & Calories at Bubbleology",
+      "paragraphs": [
+        "Every Bubbleology drink is freshly shaken to order using brewed organic Assam black tea or organic Jasmine green tea. Customers can select their sweetness level (typically 100%, 75%, 50%, or 25%), ice level, milk base (creamer, organic whole milk, organic oat, or organic soya), and toppings.",
+        "According to Bubbleology's official FAQ and UK calorie records, a 500ml fruit tea contains just 80–120 kcal before toppings, whereas standard dairy milk teas sit around 269–386 kcal and indulgent specials like Bobatella or Biscoff Bliss reach 527–669 kcal. Switching to oat or soya milk and choosing 50% sweetness significantly lowers calories."
+      ],
+      "bullets": [
+        "Lowest-calorie picks: Apple Fruit Tea (80 kcal), Mango or White Peach Fruit Tea (~110–115 kcal), and half-scoop popping boba (+30 kcal).",
+        "Allergen caution: Bubbleology notes in its FAQ that many flavoured milk-tea powders still contain dairy milk derivatives even when ordered with oat or soya milk — strict vegans and dairy-allergy sufferers should choose fruit teas or check the in-store allergen book.",
+        "Toppings are priced separately: factor in £0.70–£0.90 for tapioca pearls or popping boba when budgeting."
+      ]
+    },
+    {
+      "id": "pricing-and-kits",
+      "title": "In-Store Pricing vs Delivery & Supermarket Home Kits",
+      "paragraphs": [
+        "In UK high-street kiosks and shopping centres, a standard Bubbleology milk tea or fruit tea costs around £5.45–£5.95 before toppings, rising to £6.15–£6.65 once tapioca or popping boba is added. Delivery platforms (Uber Eats, Deliveroo, Just Eat) and central London kiosks can sit slightly higher.",
+        "Bubbleology also sells retail take-home Bubble Tea Mixology Kits and Popping Boba Jars online and in major UK supermarkets such as Sainsbury's, Tesco, and Asda."
+      ],
+      "bullets": [
+        "Realistic total spend: £6.15–£6.85 for a large bubble tea with one topping.",
+        "Most drinks are naturally gluten-free (except biscuit-topped specials such as Oreo and Biscoff Bliss)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a bubble tea at Bubbleology UK?",
+      "answer": "Standard Milk Teas and Fruit Teas typically cost £5.45 to £5.95 before toppings, while Specials such as Brown Sugar Milk Tea, Bobatella, and Biscoff Bliss cost £5.89 to £6.45. Adding a scoop of tapioca pearls (£0.70–£0.80) or popping boba (£0.80–£0.90) brings a typical drink to £6.15–£6.85."
+    },
+    {
+      "question": "How many calories are in a Bubbleology bubble tea?",
+      "answer": "A standard 500ml Fruit Tea is around 80–120 kcal before toppings, while a classic Milk Tea is 269–386 kcal. A full scoop of tapioca pearls adds 84 kcal (42 kcal for a half scoop) and popping boba adds roughly 60 kcal (30 kcal for a half scoop)."
+    },
+    {
+      "question": "Are Bubbleology drinks vegan and dairy-free?",
+      "answer": "All Fruit Teas, fruit slushes, tapioca pearls, popping boba, and fruit jellies are vegan and dairy-free. While Bubbleology offers organic oat and soya milk for milk teas, the brand advises checking its allergen book because several milk-tea flavour powders contain milk derivatives."
+    },
+    {
+      "question": "Is Bubbleology gluten-free?",
+      "answer": "Yes, nearly all Bubbleology fruit teas, classic milk teas, tapioca pearls, popping boba, and jellies contain no gluten ingredients. Avoid biscuit-based specials such as Oreo Special and Biscoff Bliss if you avoid gluten."
+    },
+    {
+      "question": "Is Bubbleology UK halal?",
+      "answer": "Bubbleology's standard UK tea, boba, and jelly menu is alcohol-free and widely listed as halal-friendly across UK shopping centres. A small number of flagship bars (such as Soho) have historically offered separate alcoholic bubble tea cocktails on request."
+    },
+    {
+      "question": "Can you reduce the sugar level at Bubbleology?",
+      "answer": "Yes. You can customise both sweetness (100%, 75%, 50%, or 25%) and ice level on most drinks, and Bubbleology also offers half-scoops of tapioca pearls or popping boba."
+    }
+  ],
+  "locations": {
+    "summary": "Launched in Soho, London in 2011, Bubbleology operates around 30 UK tea bars and kiosks, heavily concentrated in London alongside major shopping centres and city centres in Manchester, Birmingham, Bristol, Reading, Nottingham, and Liverpool. Most kiosks open from 11:00 AM until 8:00 PM–10:00 PM.",
+    "branches": [
+      "49 Rupert Street, Soho, London, W1D 7PF — Original London flagship bar.",
+      "Westfield Stratford City, London, E20 1EJ — High-footfall East London kiosk.",
+      "44 Cross Street, Manchester, M2 7AR — Central Manchester tea bar.",
+      "Upper Level, Bullring Shopping Centre, Birmingham, B5 4BU — City-centre shopping kiosk.",
+      "Unit K10, Cabot Circus, Bristol, BS1 3BD — Central Bristol shopping centre kiosk."
+    ]
+  },
+  "relatedSlugs": [
+    "kaspas-desserts",
+    "creams-cafe",
+    "bens-cookies",
+    "starbucks"
+  ],
+  "sources": [
+    "https://bubbleology.co.uk/drinks/",
+    "https://bubbleology.co.uk/more/learn-more/",
+    "https://menuverse.uk/bubbleology-menu/",
+    "https://www.menuu.co.uk/restaurants/bubbleology",
+    "https://uk.pricelisto.com/menu-prices/bubbleology-uk"
+  ],
+  "stats": {
+    "totalItems": 40,
+    "totalSections": 5,
+    "minPrice": 0.7,
+    "maxPrice": 6.15,
+    "avgMainPrice": 4.51,
+    "avgCalories": 244,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 40,
+    "veganCount": 19,
+    "gfCount": 38
+  }
+}

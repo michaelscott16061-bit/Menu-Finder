@@ -1,0 +1,852 @@
+{
+  "slug": "cozy-club",
+  "legacySlug": null,
+  "name": "Cosy Club",
+  "cuisine": "Casual Dining & Pub Chains",
+  "cuisineSlug": "casual-dining-and-pub-chains",
+  "subCuisines": [
+    "British",
+    "All-Day Dining",
+    "Brunch",
+    "Cocktails"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£18–£30",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Cosy Club UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the 2026 Cosy Club UK menu with 51 dishes, verified GBP prices, calorie counts, brunch, small plates, British mains, burgers, steaks, vegan & GF options.",
+  "summary": "Cosy Club is the grander, occasion-led sister brand to Loungers, occupying ornate heritage buildings across more than 37 UK towns and cities including Bristol, Manchester, Birmingham, Nottingham, Cardiff, and Westfield Stratford City. Serving elevated British all-day dining from brunch through to cocktails and dinner, most main courses and burgers cost £14.95 to £19.95, with Aubrey Allen steaks from £23.95 and dedicated vegan and gluten-free menus.",
+  "sections": [
+    {
+      "id": "breakfast-and-brunch",
+      "title": "Breakfast & Brunch",
+      "description": "Served daily until 12pm (with selected brunch favourites continuing into lunch until 4pm), featuring organic sourdough, free-range eggs, and Cumberland sausages.",
+      "items": [
+        {
+          "name": "Classic Breakfast",
+          "description": "British Cumberland sausage, smoked back bacon, free-range egg any style, hash browns, beans, thyme-roasted mushroom, roasted cherry tomatoes, and toasted organic sourdough.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "1055 kcal",
+          "calories": 1055,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Cosy Butcher's Brunch",
+          "description": "Two British Cumberland sausages, smoked back bacon, treacle-cured pork belly, two free-range eggs any style, hash browns, chorizo beans, and toasted organic sourdough.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "1537 kcal",
+          "calories": 1537,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Garden Brunch",
+          "description": "Halloumi, free-range egg any style, hash browns, thyme-roasted mushroom, wilted spinach, roasted cherry tomatoes, smashed avocado, and toasted organic sourdough.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "944 kcal",
+          "calories": 944,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Brunch",
+          "description": "Vegan sausage, hash browns, beans, thyme-roasted mushroom, wilted spinach, roasted cherry tomatoes, smashed avocado, and toasted organic sourdough.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "802 kcal",
+          "calories": 802,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "American Buttermilk Pancakes (3 Stack)",
+          "description": "Three buttermilk pancakes topped with smoked streaky bacon, blueberries, and maple syrup (6 stack available for £14.95, 1,263 kcal).",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "666 kcal",
+          "calories": 666,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Eggs Benedict",
+          "description": "Toasted English muffin topped with free-range poached eggs, smoked back bacon, and hollandaise sauce.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "652 kcal",
+          "calories": 652,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Eggs Royale",
+          "description": "Toasted English muffin topped with free-range poached eggs, smoked salmon, and hollandaise sauce.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Smoked Salmon, Scrambled Eggs & Avocado",
+          "description": "Smoked salmon, creamy free-range scrambled eggs, and avocado served on toasted organic sourdough.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "606 kcal",
+          "calories": 606,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Chilli Eggs & Avocado",
+          "description": "Free-range fried egg on toasted organic sourdough with lemon-whipped ricotta, Kasundi jam, chilli oil, avocado, hot honey, and dukkah.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "635 kcal",
+          "calories": 635,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smashed Avocado",
+          "description": "Smashed avocado on toasted organic sourdough with aged balsamic cherry tomatoes, toasted sunflower seeds, and crispy chilli oil.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "439 kcal",
+          "calories": 439,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Brioche French Toast",
+          "description": "Served with caramelised banana, whipped salted caramel butter, blueberries, and maple syrup.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "608 kcal",
+          "calories": 608,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Cosy Breakfast Bun",
+          "description": "British Cumberland sausage, smoked bacon, house bacon jam, hash brown, and free-range fried egg in a brioche bun.",
+          "priceText": "£11.75",
+          "priceMin": 11.75,
+          "priceMax": 11.75,
+          "caloriesText": "896 kcal",
+          "calories": 896,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "small-plates",
+      "title": "Small Plates",
+      "description": "Starters and sharing plates designed for the table; Cosy Club recommends three dishes between two people.",
+      "items": [
+        {
+          "name": "Nocellara Olives",
+          "description": "Marinated Sicilian Nocellara green olives.",
+          "priceText": "£4.50–£4.75",
+          "priceMin": 4.5,
+          "priceMax": 4.75,
+          "caloriesText": "163 kcal",
+          "calories": 163,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sharing Monkey Bread",
+          "description": "Tear-and-share bread enriched with Cornish clotted cream and finished with a miso glaze, baked exclusively by Baker Tom's Bread in Cornwall.",
+          "priceText": "£7.95–£8.25",
+          "priceMin": 7.95,
+          "priceMax": 8.25,
+          "caloriesText": "819 kcal",
+          "calories": 819,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Asian Buttermilk Fried Chicken",
+          "description": "Crispy buttermilk fried chicken served with sticky soy, ginger, sesame, and chilli glaze.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "321 kcal",
+          "calories": 321,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pulled Beef & Smoked Bacon Croquettes",
+          "description": "Three crispy croquettes served with black garlic aioli and crispy leeks.",
+          "priceText": "£8.50–£8.75",
+          "priceMin": 8.5,
+          "priceMax": 8.75,
+          "caloriesText": "367 kcal",
+          "calories": 367,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Charred Tenderstem Broccoli",
+          "description": "Charred broccoli with chermoula, pickled golden raisins, chilli, and red pepper vinaigrette.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "294 kcal",
+          "calories": 294,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Arancini Cacio e Pepe",
+          "description": "Golden cheese and black pepper risotto balls served with black pepper aioli and parmesan.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "366 kcal",
+          "calories": 366,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ecuadorian King Prawns",
+          "description": "King prawns served on a sherry-chilli butter crumpet with pickled fennel and dill.",
+          "priceText": "£9.25",
+          "priceMin": 9.25,
+          "priceMax": 9.25,
+          "caloriesText": "465 kcal",
+          "calories": 465,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Cauliflower",
+          "description": "Crispy cauliflower tossed in sweet chilli glaze with satay mayonnaise, sesame seeds, and curry leaves.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "441 kcal",
+          "calories": 441,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Halloumi & Hot Honey",
+          "description": "Warm grilled halloumi drizzled with hot honey, served with a mizuna and pickled onion salad.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "title": "Mains",
+      "description": "Elevated British and global comfort dishes including line-caught cod, coastal Malvani curries, sea bream, and salads.",
+      "items": [
+        {
+          "name": "Panko-Crusted Cod & Chips",
+          "description": "Line-caught cod in crisp panko crumbs with caper butter sauce, sautéed spinach, and chunky chips.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "850 kcal",
+          "calories": 850,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Buttermilk Fried Chicken",
+          "description": "Crispy buttermilk fried chicken served with caramelised butter, frisée and green bean salad, and fries.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "1044 kcal",
+          "calories": 1044,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "King Prawn & Cod Linguine",
+          "description": "King prawns and line-caught cod tossed in a creamy saffron, lemon zest, and white wine sauce.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "698 kcal",
+          "calories": 698,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pan-Fried Fillet of Sea Bream",
+          "description": "Sea bream fillet in coconut and kaffir lime sauce with Asian greens, sushi ginger, lotus root, and sticky rice.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "694 kcal",
+          "calories": 694,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spanish Chicken",
+          "description": "Butter-roasted skin-on chicken breast with sautéed chorizo and baby potatoes in a rich tomato and green olive sauce.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "771 kcal",
+          "calories": 771,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Malvani Chicken Curry",
+          "description": "Chargrilled chicken breast simmered in a 15-spice Malvani coconut, red onion, and tamarind curry sauce with cumin rice and cooling raita.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "829 kcal",
+          "calories": 829,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wild Chestnut Mushroom, Tomato & Spinach Curry",
+          "description": "Chestnut mushrooms, tomato, and spinach in Cosy Club's homemade Malvani coconut and tamarind curry sauce with cumin rice and cucumber-tomato salad.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "673 kcal",
+          "calories": 673,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sticky Asian Chicken Salad",
+          "description": "Soy-glazed buttermilk fried chicken with kimchi, shredded leaves, pickled mooli, edamame beans, and rice wine dressing (swap for cauliflower for VG, 515 kcal).",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "537 kcal",
+          "calories": 537,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Warm Salad of Harissa & Maple Roasted Carrots",
+          "description": "Harissa and maple roasted carrots with lemon and herb bulgar wheat, cumin yoghurt, chermoula, and spiced pumpkin seed dukkah.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "733 kcal",
+          "calories": 733,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers-and-grills",
+      "title": "Burgers & Grills",
+      "description": "Dry-aged grass-fed Cornish beef burgers from Philip Warren Butchers served with fries or salad, plus Aubrey Allen British steaks.",
+      "items": [
+        {
+          "name": "Cosy Smash Burger",
+          "description": "Double beef rib patty loaded with cheddar, house pickles, bacon jam, caramelised onions, and gravy mayonnaise, served with dipping gravy and fries.",
+          "priceText": "£18.95–£19.50",
+          "priceMin": 18.95,
+          "priceMax": 19.5,
+          "caloriesText": "1561 kcal",
+          "calories": 1561,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Cosy House Burger",
+          "description": "Dry-aged beef rib patty with house pickles, bacon jam, and mizuna in a brioche bun with fries or salad.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "1542 kcal",
+          "calories": 1542,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Korean Fried Chicken Burger",
+          "description": "Crispy chicken breast in a gochujang glaze with carrot and sesame slaw, garlic aioli, crispy onions, and pickled gherkins, served with fries.",
+          "priceText": "£17.75–£18.50",
+          "priceMin": 17.75,
+          "priceMax": 18.5,
+          "caloriesText": "1245 kcal",
+          "calories": 1245,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cosy Vegan Smash Burger",
+          "description": "Double plant-based patty with caramelised onion, tomato, black pepper aioli, and house pickles, served with fries (add vegan cheddar for £1.50).",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "1651 kcal",
+          "calories": 1651,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "6oz Flat Iron Steak",
+          "description": "Grass-fed British beef from Aubrey Allen served with shallot and mustard butter, gem salad, Caesar dressing, and fries.",
+          "priceText": "£23.95",
+          "priceMin": 23.95,
+          "priceMax": 23.95,
+          "caloriesText": "1052 kcal",
+          "calories": 1052,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Grill"
+          ]
+        },
+        {
+          "name": "10oz Rib-Eye Steak",
+          "description": "28-day dry-aged grass-fed British rib-eye from Aubrey Allen served with shallot and mustard butter, gem salad, Caesar dressing, and fries.",
+          "priceText": "£35.95",
+          "priceMin": 35.95,
+          "priceMax": 35.95,
+          "caloriesText": "1241 kcal",
+          "calories": 1241,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Grill"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Fries, greens, and indulgent British sides to pair with mains and steaks.",
+      "items": [
+        {
+          "name": "Fries",
+          "description": "Classic seasoned skin-on fries.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "381 kcal",
+          "calories": 381,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweet Potato Fries",
+          "description": "Crisp sweet potato fries.",
+          "priceText": "£4.95–£5.50",
+          "priceMin": 4.95,
+          "priceMax": 5.5,
+          "caloriesText": "233 kcal",
+          "calories": 233,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle & Parmesan Fries",
+          "description": "Skin-on fries tossed with truffle oil and aged Italian cheese.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "460 kcal",
+          "calories": 460,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Macaroni Cheese",
+          "description": "Creamy macaroni cheese made with Barber's Vintage Cheddar and a crisp panko crust.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "599 kcal",
+          "calories": 599,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Steamed Tenderstem Broccoli",
+          "description": "Lightly steamed tenderstem broccoli.",
+          "priceText": "£4.75–£4.95",
+          "priceMin": 4.75,
+          "priceMax": 4.95,
+          "caloriesText": "28 kcal",
+          "calories": 28,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        },
+        {
+          "name": "Creamed Spinach",
+          "description": "Rich creamed spinach topped with crispy onions.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "182 kcal",
+          "calories": 182,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crushed Baby Potatoes",
+          "description": "Crushed baby potatoes with olive oil, butter, and sea salt.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "64 kcal",
+          "calories": 64,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Desserts & Drinks",
+      "description": "House-created desserts, signature cocktails, probiotic smoothies, and barista coffee.",
+      "items": [
+        {
+          "name": "Rich Chocolate Delice",
+          "description": "Smooth chocolate truffle on a biscuit base with caramel sauce, vanilla pod ice cream, and chocolate shavings.",
+          "priceText": "£8.75–£8.95",
+          "priceMin": 8.75,
+          "priceMax": 8.95,
+          "caloriesText": "635 kcal",
+          "calories": 635,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Brûléed Miso Caramel Custard Tart",
+          "description": "Caramelised miso custard tart served with vanilla pod ice cream and shortbread crumb.",
+          "priceText": "£8.25–£8.50",
+          "priceMin": 8.25,
+          "priceMax": 8.5,
+          "caloriesText": "1091 kcal",
+          "calories": 1091,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lemon & Raspberry Semifreddo",
+          "description": "Plant-based lemon and raspberry parfait served with raspberry coulis and fresh raspberries.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "230 kcal",
+          "calories": 230,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lemon Posset",
+          "description": "Silky citrus lemon posset served with fresh raspberries.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "354 kcal",
+          "calories": 354,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salted Caramel & Chocolate Mousse",
+          "description": "Whipped salted caramel and chocolate mousse finished with honeycomb crunch.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Aperol Spritz",
+          "description": "Aperol, soda water, and sparkling wine served over ice.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Cocktail"
+          ]
+        },
+        {
+          "name": "Wonder Greens Probiotic Smoothie",
+          "description": "Spinach, kale, avocado, mango, apple, and banana boosted with spirulina and probiotics.",
+          "priceText": "£5.90–£6.00",
+          "priceMin": 5.9,
+          "priceMax": 6,
+          "caloriesText": "134 kcal",
+          "calories": 134,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Double espresso with velvety steamed milk (plant milk options available).",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "97 kcal",
+          "calories": 97,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "pricing-and-service",
+      "title": "Cosy Club Pricing Bands, Cocktails & Service Charge",
+      "paragraphs": [
+        "Cosy Club uses two regional pricing bands (Band A and Band B) across the UK, so dishes at city-centre or southern sites can sit £0.25 to £0.75 higher than regional venues. A discretionary 10% service charge is typically added to dine-in bills, with 100% distributed to the restaurant team."
+      ],
+      "bullets": [
+        "Weekday and early-evening cocktail offers (such as Teatime Tipple two-for deals on selected evenings) vary by branch — check your local Cosy Club page.",
+        "Beef burgers use dry-aged grass-fed Cornish beef from Philip Warren Butchers, and steaks are sourced from Aubrey Allen."
+      ]
+    },
+    {
+      "id": "dietary-options",
+      "title": "Cosy Club Gluten-Free & Vegan Menus",
+      "paragraphs": [
+        "Like its sister brand Loungers, Cosy Club publishes dedicated Gluten-Free and Vegan menus across breakfast, lunch, dinner, and desserts."
+      ],
+      "bullets": [
+        "Gluten-free highlights include the Malvani Chicken Curry, Pan-Fried Sea Bream, Spanish Chicken, Aubrey Allen steaks, Asian Buttermilk Fried Chicken, and gluten-free burger buns on request.",
+        "Vegan options include the Vegan Brunch, Cosy Vegan Smash Burger, Wild Chestnut Mushroom, Tomato & Spinach Curry, Crispy Cauliflower, and Lemon & Raspberry Semifreddo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Cosy Club cost in the UK?",
+      "answer": "Breakfast and brunch dishes cost around £9.50 to £17.25, small plates are £4.50 to £9.25, main courses and burgers typically range from £14.95 to £19.95, and steaks are £23.95 to £35.95. With a drink and optional 10% service charge, most diners spend £18 to £30 per person."
+    },
+    {
+      "question": "What time does Cosy Club stop serving breakfast?",
+      "answer": "The full Breakfast menu is served until 12:00 PM daily, while a smaller selection of signature brunch plates (such as The Cosy Butcher's Brunch, Garden Brunch, and American Pancakes) remains available on the Lunch menu until 4:00 PM."
+    },
+    {
+      "question": "Does Cosy Club have dedicated gluten-free and vegan menus?",
+      "answer": "Yes. Every Cosy Club offers separate Gluten-Free and Vegan menus covering brunch, small plates, mains, burgers, sides, and desserts. Diners with coeliac disease or severe allergies should still notify staff before ordering."
+    },
+    {
+      "question": "Is Cosy Club halal?",
+      "answer": "No. Cosy Club does not serve halal-certified meat in the UK, though it offers a wide selection of vegetarian, vegan, and fish dishes."
+    },
+    {
+      "question": "Does Cosy Club add a service charge?",
+      "answer": "Yes, a discretionary 10% service charge is added to dine-in bills at Cosy Club restaurants, all of which goes to the team."
+    },
+    {
+      "question": "Is Cosy Club owned by Loungers?",
+      "answer": "Yes. Cosy Club is operated by Loungers Ltd alongside Lounge café bars and Brightside roadside diners. Cosy Club venues are larger, grander spaces often housed in listed banks, guildhalls, and historic buildings, with private dining rooms for group bookings."
+    }
+  ],
+  "locations": {
+    "summary": "Cosy Club operates 37+ restaurants across England and Wales as of late 2026, including major city-centre venues in Bristol, Birmingham, Manchester, Leeds, Liverpool, Nottingham, Cardiff, Bath, York, Oxford, Exeter, and its first London site at Westfield Stratford City (opened August 2026) followed by Swansea (November 2026). Most branches open daily from 9:00 AM until 11:00 PM (midnight or 1:00 AM on Fridays and Saturdays).",
+    "branches": [
+      "31 Corn Street, Bristol, BS1 1HT — Set in a historic former banking hall in central Bristol.",
+      "33 Bennetts Hill, Birmingham, B2 5SN — Grand city-centre venue near New Street Station.",
+      "16–18 Victoria Street, Nottingham, NG1 2EX — Former Reform Club building in the heart of Nottingham.",
+      "Corn Exchange, 37 Hanging Ditch, Manchester, M4 3TR — Refurbished flagship in Manchester's Corn Exchange.",
+      "1 Hills Street, St David's Dewi Sant, Cardiff, CF10 2LE — Central Cardiff restaurant and cocktail bar."
+    ]
+  },
+  "relatedSlugs": [
+    "bills",
+    "miller-and-carter",
+    "las-iguanas",
+    "nandos"
+  ],
+  "sources": [
+    "https://cosyclub.co.uk/menu/nottingham/",
+    "https://content.cosyclub.co.uk/wp-content/uploads/2025/07/BAND-A-DINNER-TAW25.pdf",
+    "https://content.cosyclub.co.uk/wp-content/uploads/2025/06/CC_Dessert-BAND-B_web.pdf",
+    "https://loungers.co.uk/news/cosy-club-to-open-first-london-site/"
+  ],
+  "stats": {
+    "totalItems": 51,
+    "totalSections": 6,
+    "minPrice": 3.7,
+    "maxPrice": 35.95,
+    "avgMainPrice": 13.49,
+    "avgCalories": 662,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 28,
+    "veganCount": 13,
+    "gfCount": 21
+  }
+}

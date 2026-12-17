@@ -1,0 +1,939 @@
+{
+  "slug": "pho",
+  "legacySlug": null,
+  "name": "Pho",
+  "cuisine": "Fast Casual & Asian Street Food",
+  "cuisineSlug": "fast-casual-and-asian-street-food",
+  "subCuisines": [
+    "Vietnamese",
+    "Noodle Soup",
+    "Street Food"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£24",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Pho UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Pho UK Vietnamese menu with verified GBP prices, calorie counts, Coeliac UK gluten-free options, vegan bowls, curries, and noodle soups.",
+  "summary": "Pho is the UK's leading Vietnamese street food restaurant group, famed for its 12-hour simmered phở noodle soups, fresh summer rolls, fragrant curries, wok-fried noodles, and rice bowls made from scratch daily in every kitchen. Accredited by Coeliac UK since 2015 with around 98% of the main menu gluten-free, typical regional England dine-in mains cost £12.50–£15.75 and starters range from £3.95 to £9.95.",
+  "sections": [
+    {
+      "id": "starters-and-sides",
+      "title": "Starters & Sides (Món Khai Vị)",
+      "description": "Vietnamese street-food starters, summer rolls, spring rolls, and wok-fried greens designed for sharing.",
+      "items": [
+        {
+          "name": "Prawn or 'Prawnless' Crackers",
+          "description": "Crisp prawn crackers or plant-based prawnless crackers served with sweet chilli dipping sauce.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "253–320 kcal",
+          "calories": 253,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Crispy Spring Rolls (Chả Giò)",
+          "description": "Crispy pork or vegetable spring rolls served with lettuce and fresh herbs to wrap and dip, with nước chấm or peanut sauce.",
+          "priceText": "£7.75–£7.95",
+          "priceMin": 7.75,
+          "priceMax": 7.95,
+          "caloriesText": "318–360 kcal",
+          "calories": 318,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Fresh Summer Rolls (Gỏi Cuốn)",
+          "description": "Fresh rice paper rolls packed with herbs, vermicelli noodles, and pickle — choose veggie, chicken, prawn, or THIS Isn't Chicken.",
+          "priceText": "£7.25–£7.75",
+          "priceMin": 7.25,
+          "priceMax": 7.75,
+          "caloriesText": "145–196 kcal",
+          "calories": 183,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Wings (Cánh Gà)",
+          "description": "Seasoned, crispy fried chicken wings served with sriracha dipping sauce.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "587 kcal",
+          "calories": 587,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pork & Lemongrass Meatballs (Nem Nướng)",
+          "description": "Chargrilled pork and lemongrass meatballs served with lettuce, herbs, and dipping sauce.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "349 kcal",
+          "calories": 349,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Baby Squid (Mực Chiên Giòn)",
+          "description": "Tender fried baby squid served with a zesty salt, pepper, and fresh lime dip.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "315 kcal",
+          "calories": 315,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Seafood Spring Roll (Nem Hải Sản)",
+          "description": "Large crispy spring roll filled with king prawn, crab, and pork, served with nước chấm.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "208 kcal",
+          "calories": 208,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beef in Betel Leaf (Bò Lá Lốt)",
+          "description": "Spiced minced beef wrapped in aromatic betel leaves, served with rice vermicelli sheets and nước chấm.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "365 kcal",
+          "calories": 365,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stir-Fried Morning Glory (Rau Muống Xào)",
+          "description": "Wok-fried water spinach tossed in garlic, available classic or spicy with fresh red chillies.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "101–109 kcal",
+          "calories": 101,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stir-Fried Chinese Leaf (Cải Thảo Xào)",
+          "description": "Wok-fried Chinese leaf in gluten-free soy sauce, available classic or with fresh red chillies.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "67–136 kcal",
+          "calories": 67,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vietnamese Pancake (Bánh Xèo)",
+          "description": "Savoury crispy rice-flour pancake served with rice papers and fresh herbs — choose chicken & prawn, tofu, or THIS Isn't Chicken (evenings only).",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "226–289 kcal",
+          "calories": 281,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vietnamese-noodle-soups",
+      "title": "Vietnamese Noodle Soups (Phở)",
+      "description": "Aromatic 12-hour simmered rice noodle soups served with a side plate of fresh herbs, beansprouts, chilli, and lime.",
+      "items": [
+        {
+          "name": "Beef Brisket Phở (Phở Chín)",
+          "description": "Tender slow-cooked beef brisket with flat rice noodles in fragrant beef broth.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "397 kcal",
+          "calories": 397,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Steak Phở (Phở Tái)",
+          "description": "Thinly sliced tender beef steak cooked in piping-hot aromatic beef broth with rice noodles.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "287 kcal",
+          "calories": 287,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Steak with Garlic Phở (Phở Tái Lăn)",
+          "description": "Hanoi-style flash-fried garlic steak served in rich beef broth with flat rice noodles.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "468 kcal",
+          "calories": 468,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beef Combo Phở (Phở Bò Combo)",
+          "description": "Thinly sliced steak, slow-cooked beef brisket, and Vietnamese beef meatballs in beef broth.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "396 kcal",
+          "calories": 396,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Phở (Phở Gà)",
+          "description": "Tender chicken breast meat with flat rice noodles in aromatic chicken broth.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "347 kcal",
+          "calories": 347,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "King Prawns Phở (Phở Tôm)",
+          "description": "King prawns with rice noodles in your choice of chicken or vegan vegetable broth.",
+          "priceText": "£14.25",
+          "priceMin": 14.25,
+          "priceMax": 14.25,
+          "caloriesText": "305 kcal",
+          "calories": 305,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tofu & Button Mushrooms Phở (Phở Chay)",
+          "description": "Tofu and button mushrooms with rice noodles in vegan veggie broth (or chicken broth on request).",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "356 kcal",
+          "calories": 356,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "3 Mushrooms Phở (Phở Nấm Rơm)",
+          "description": "Enoki, shiitake, and button mushrooms with rice noodles in fragrant veggie broth.",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "290 kcal",
+          "calories": 290,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Super Green Phở",
+          "description": "Morning glory, green beans, pak choi, fresh lime, and Thai basil with rice noodles in vegan veggie broth.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "381 kcal",
+          "calories": 381,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spicy Green Phở",
+          "description": "Morning glory, green beans, pak choi, lime, and Thai basil in spicy veggie broth with chicken, THIS Isn't Chicken, or tofu.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "448–460 kcal",
+          "calories": 455,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Phở House Special (Phở Đặc Biệt)",
+          "description": "King prawns, chicken, and flash-fried garlic steak in rich beef broth; 25p donated to the Christina Noble Children's Foundation.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "351 kcal",
+          "calories": 351,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-spicy-and-curry-soups",
+      "title": "Hot & Spicy & Curry Noodle Soups",
+      "description": "Huế-style spicy broths and rich Vietnamese curry noodle soups served with phở or bún rice noodles.",
+      "items": [
+        {
+          "name": "Hot & Spicy Chicken (Bún Gà Huế)",
+          "description": "Aromatic hot and spicy broth with chicken breast and rice noodles.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "353 kcal",
+          "calories": 353,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Hot & Spicy Beef Brisket (Bún Bò Huế)",
+          "description": "Fiery spicy broth seasoned with chilli shrimp paste, tender beef brisket, and rice noodles.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "454 kcal",
+          "calories": 454,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot & Spicy King Prawn (Bún Tôm Huế)",
+          "description": "Spicy Huế-style broth with king prawns and rice noodles.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "301 kcal",
+          "calories": 301,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Hot & Spicy THIS Isn't Chicken",
+          "description": "Plant-based THIS Isn't Chicken in a hot and spicy vegan broth with rice noodles.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "349 kcal",
+          "calories": 349,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chicken Curry Noodle Soup",
+          "description": "Classic fragrant Vietnamese curry broth with chicken, fresh herb salad, red chilli, and rice noodles.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "589 kcal",
+          "calories": 589,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tofu & Mushroom Curry Noodle Soup",
+          "description": "Plant-based Vietnamese curry noodle soup with tofu, mushrooms, fresh herbs, and red chilli.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "631 kcal",
+          "calories": 631,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "curries",
+      "title": "Vietnamese Curries (Cà-Ri)",
+      "description": "Rich, fragrant Vietnamese curries with vegetables and mushrooms, topped with peanuts and served with broken rice or cauliflower rice.",
+      "items": [
+        {
+          "name": "Classic Chicken Curry",
+          "description": "Fragrant mild-to-medium Vietnamese chicken curry with vegetables, mushrooms, peanuts, and broken rice.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "587 kcal",
+          "calories": 587,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Classic Beef Brisket Curry",
+          "description": "Slow-cooked beef brisket in rich Vietnamese curry sauce with mushrooms, vegetables, and broken rice.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "682 kcal",
+          "calories": 682,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic King Prawn Curry",
+          "description": "King prawns simmered in fragrant Vietnamese curry sauce with vegetables, peanuts, and broken rice.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "599 kcal",
+          "calories": 599,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Tofu Curry",
+          "description": "Plant-based Vietnamese curry with tofu, mushrooms, vegetables, peanuts, and broken rice.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "769 kcal",
+          "calories": 769,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spicy Chicken Curry",
+          "description": "Spicy Vietnamese chicken curry cooked with fresh red chillies and betel leaf, served with broken rice.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "623 kcal",
+          "calories": 623,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wok-fried-noodles-and-rice",
+      "title": "Wok-Fried Noodles & Rice",
+      "description": "Wok-fried flat rice noodles (Phở Xào) with lemongrass, chilli, and Asian greens, plus spicy wok-fried broken rice (Cơm Chiên).",
+      "items": [
+        {
+          "name": "Wok-Fried Noodles — Chicken (Phở Xào)",
+          "description": "Wok-fried flat rice noodles with chicken, lemongrass, chilli, Asian greens, peanuts, and nước chấm.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "447 kcal",
+          "calories": 447,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wok-Fried Noodles — Beef",
+          "description": "Wok-fried flat rice noodles with beef, lemongrass, chilli, Asian greens, peanuts, and nước chấm.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "442 kcal",
+          "calories": 442,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wok-Fried Noodles — Chicken & Prawn",
+          "description": "Wok-fried flat rice noodles with chicken, king prawns, lemongrass, chilli, Asian greens, and peanuts.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "446 kcal",
+          "calories": 446,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wok-Fried Noodles — Tofu & Mushroom",
+          "description": "Wok-fried flat rice noodles with tofu, mushrooms, lemongrass, chilli, greens, peanuts, and vegan nước chấm chay.",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "527 kcal",
+          "calories": 527,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wok-Fried Noodles — THIS Isn't Chicken",
+          "description": "Wok-fried flat rice noodles with plant-based THIS Isn't Chicken, lemongrass, chilli, Asian greens, and peanuts.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "419 kcal",
+          "calories": 419,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wok-Fried Rice — Chicken & Dried Shrimp (Cơm Chiên)",
+          "description": "Aromatic, spicy wok-fried broken rice with chicken and dried shrimp (add fried egg +£1.25).",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "794 kcal",
+          "calories": 794,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Wok-Fried Rice — Shiitake & Thai Basil",
+          "description": "Aromatic spicy wok-fried broken rice tossed with shiitake mushrooms and fresh Thai basil.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "796 kcal",
+          "calories": 796,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rice-bowls-and-bun",
+      "title": "Rice Bowls & Vermicelli Noodles (Món Cơm & Bún)",
+      "description": "Broken rice bowls topped with wok-fried greens, pickles, and herbs, plus room-temperature vermicelli noodle salads.",
+      "items": [
+        {
+          "name": "Chargrilled Chicken Thigh Rice Bowl",
+          "description": "Broken rice topped with chargrilled chicken thigh, wok-fried Chinese leaf, radish, cucumber, pickles, peanuts, herbs, and chillies.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "609 kcal",
+          "calories": 609,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chargrilled Pork Rice Bowl",
+          "description": "Broken rice topped with chargrilled pork loin, wok-fried greens, pickles, peanuts, fresh herbs, chillies, and nước chấm.",
+          "priceText": "£14.25",
+          "priceMin": 14.25,
+          "priceMax": 14.25,
+          "caloriesText": "651 kcal",
+          "calories": 651,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Beef in Betel Leaf Rice Bowl",
+          "description": "Broken rice topped with aromatic beef in betel leaf, wok-fried greens, cucumber, pickles, peanuts, and herbs.",
+          "priceText": "£14.25",
+          "priceMin": 14.25,
+          "priceMax": 14.25,
+          "caloriesText": "660 kcal",
+          "calories": 660,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "3 Meat Combo Rice Bowl",
+          "description": "Chargrilled chicken, chargrilled pork, and crispy beef in betel leaf over broken rice with pickles, herbs, and peanuts.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "718 kcal",
+          "calories": 718,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tofu & Grilled Veg Rice Bowl",
+          "description": "Broken rice topped with tofu, grilled vegetables, wok-fried greens, pickles, peanuts, herbs, and vegan sauce.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "638 kcal",
+          "calories": 638,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bún Vermicelli — Chargrilled Chicken Thigh",
+          "description": "Room-temperature rice vermicelli noodles with chargrilled chicken thigh, fresh herbs, peanuts, and veggie spring roll (request without spring roll for GF).",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "403 kcal",
+          "calories": 403,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Chả Cá Lã Vọng",
+          "description": "Hanoi classic of turmeric-marinated grilled fish with dill, spring onion, rice vermicelli noodles, peanuts, and prawn crackers.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "676 kcal",
+          "calories": 676,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "vietnamese-salads",
+      "title": "Vietnamese Salads (Gỏi)",
+      "description": "Light, crunchy Vietnamese herb salads tossed in chilli-ginger or tangy lime dressings.",
+      "items": [
+        {
+          "name": "Chicken Salad (Gỏi Gà)",
+          "description": "Shredded chicken with Asian herbs, crisp peppers, and a chilli-ginger dressing.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Veggie Salad (Gỏi Chay)",
+          "description": "Crunchy Asian greens, herbs, and peppers tossed in a zesty vegan chilli-ginger dressing.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "153 kcal",
+          "calories": 153,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Green Papaya Salad (Gỏi Đu Đủ)",
+          "description": "Crunchy green papaya salad with peanuts and prawn or prawnless crackers.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "189 kcal",
+          "calories": 189,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Prawn & Pomelo Salad (Gỏi Bưởi)",
+          "description": "Smaller starter-sized salad of prawns, fresh pomelo, red chillies, Vietnamese herbs, roasted coconut, and peanuts.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "182 kcal",
+          "calories": 182,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "coeliac-uk-and-vegan",
+      "title": "Coeliac UK Gluten-Free Accreditation & Vegan Menu",
+      "paragraphs": [
+        "Pho is one of the strongest high-street chains in the UK for gluten-free dining. Accredited by Coeliac UK since 2015 — with independent kitchen audits and testing — roughly 98% of Pho's main food menu is naturally gluten-free, using rice noodles, broken rice, and gluten-free Kikkoman soy sauce. Only the crispy spring rolls (Chả Giò and Nem Hải Sản) contain gluten.",
+        "Plant-based diners are equally well served: around 40% of the menu can be made vegan using tofu, mushrooms, or THIS Isn't Chicken, paired with vegan vegetable broth and vegan nước chấm chay dipping sauce. Most Pho dishes are also naturally dairy-free and notably low in calories (many phở bowls sit between 290 and 460 kcal)."
+      ],
+      "bullets": [
+        "Coeliac UK accredited since 2015; ~98% of the main menu is gluten-free.",
+        "Extensive vegan lineup featuring tofu, 3 mushrooms, Super Green broth, and THIS Isn't Chicken.",
+        "15% student discount on dine-in food (for the student and one guest) at participating regional branches with valid student ID.",
+        "Kids' menu available for dine-in families, with smaller portions of noodles, rice, and chicken."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal cost at Pho in the UK?",
+      "answer": "At typical regional England Pho restaurants, starters range from £3.95 (crackers) to £8.95, while main phở noodle soups, wok-fried noodles, rice bowls, and curries cost between £12.50 and £15.75. A main dish with a drink typically totals £16–£22 per person."
+    },
+    {
+      "question": "Is Pho gluten-free and safe for coeliacs?",
+      "answer": "Yes. Pho has been accredited by Coeliac UK since 2015 and states that around 98% of its main menu is gluten-free. Only the crispy spring rolls contain gluten (and bún vermicelli bowls can be ordered without the spring roll to make them gluten-free)."
+    },
+    {
+      "question": "What vegan options does Pho serve?",
+      "answer": "Pho offers a wide vegan range, including Prawnless Crackers, Veggie Summer Rolls, Morning Glory, Tofu & Mushroom Phở, 3 Mushrooms Phở, Super Green Phở, Hot & Spicy THIS Isn't Chicken, Tofu Curry, Wok-Fried Noodles with Tofu or THIS Isn't Chicken, and Tofu Rice Bowls."
+    },
+    {
+      "question": "Does Pho offer a student discount?",
+      "answer": "Yes. Students can get 15% off dine-in food (for the student plus one guest) with valid student ID or Student Beans at participating UK branches, including Birmingham, Cardiff, Edinburgh, Leeds, Liverpool, Manchester, Newcastle, Nottingham, Oxford, Reading, and Sheffield."
+    },
+    {
+      "question": "Is Pho UK halal?",
+      "answer": "Pho is not a halal-certified restaurant chain and serves pork dishes and alcohol across its UK sites. Diners who avoid non-halal meat have a large choice of vegan, vegetarian, and seafood dishes."
+    },
+    {
+      "question": "Are Pho noodle soups low in calories?",
+      "answer": "Yes. Most classic phở bowls contain between 287 and 468 kcal, making Pho one of the lightest high-street casual dining options in the UK. Curries and wok-fried rice bowls are heartier at roughly 587–796 kcal."
+    }
+  ],
+  "locations": {
+    "summary": "Founded in Clerkenwell, London in 2005, Pho operates over 45 restaurants across England, Scotland, and Wales, spanning central London neighbourhoods and major regional cities. Most restaurants open daily from 11:30 AM or 12:00 PM until 9:00 PM–10:00 PM.",
+    "branches": [
+      "48 Brushfield Street, Spitalfields, London, E1 6AG — Popular East London branch near Spitalfields Market.",
+      "Grand Central, Stephenson Place, Birmingham, B2 4BQ — Convenient city-centre restaurant above New Street station.",
+      "79 Bold Street, Liverpool, L1 4EZ — Lively city-centre branch on Liverpool's independent dining strip.",
+      "Trinity Leeds, Boar Lane, Leeds, LS1 5ER — Shopping-centre restaurant in central Leeds.",
+      "5–10 Church Street, Cardiff, CF10 1BG — Central Cardiff restaurant near St David's.",
+      "12 Black Lion Street, Brighton, BN1 1ND — Popular South Coast branch in The Lanes."
+    ]
+  },
+  "relatedSlugs": [
+    "wagamama",
+    "itsu",
+    "wasabi",
+    "bunsik"
+  ],
+  "sources": [
+    "https://www.mcarthurglen.com/globalassets-v12/cheshire-oaks/food--beverage/pho/pho-menu.pdf",
+    "https://content.phocafe.co.uk/wp-content/uploads/2024/05/Pho-Allergen-Guide-2024_web-new.pdf",
+    "https://www.studentbeans.com/student-discount/uk/pho",
+    "https://deliveroo.co.uk/menu/london/kingston/pho-kingston"
+  ],
+  "stats": {
+    "totalItems": 51,
+    "totalSections": 7,
+    "minPrice": 3.95,
+    "maxPrice": 15.75,
+    "avgMainPrice": 12.78,
+    "avgCalories": 431,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 13,
+    "veganCount": 13,
+    "gfCount": 48
+  }
+}

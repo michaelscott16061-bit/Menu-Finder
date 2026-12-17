@@ -1,0 +1,737 @@
+{
+  "slug": "kokoro",
+  "legacySlug": null,
+  "name": "Kokoro",
+  "cuisine": "Fast Casual & Asian Street Food",
+  "cuisineSlug": "fast-casual-and-asian-street-food",
+  "subCuisines": [
+    "Korean",
+    "Japanese",
+    "Sushi & Katsu"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£8–£14",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Kokoro UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Kokoro UK menu with GBP prices, official calories, Chicken Katsu Curry, Sweet Chilli Chicken, handmade sushi sets, kimbap, udon, and meal deals.",
+  "summary": "Kokoro is a fast-growing UK Korean-Japanese quick-service chain founded in Kingston upon Thames, operating over 80 high-street branches across England, Scotland, and Wales. Known for generous hot rice and noodle bowls, Chicken Katsu Curry, handmade sushi boxes, and Korean kimbap, most regular hot bowls cost £7.99–£9.49 and sushi sets sit between £9.99 and £12.99.",
+  "sections": [
+    {
+      "id": "hearty-bowls",
+      "title": "Hearty Hot Bowls",
+      "description": "Generous hot bowls served over steamed rice, yakisoba noodles, egg fried rice, or kimchi fried rice. Calories shown reflect regular portion with steamed rice where officially published.",
+      "items": [
+        {
+          "name": "Mix & Match Bowl",
+          "description": "Customisable hot bowl letting you pick any two hot toppings over steamed rice, noodles, or fried rice.",
+          "priceText": "£7.99–£11.95",
+          "priceMin": 7.99,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Katsu Curry",
+          "description": "Hand-cut crispy breaded chicken cutlet served with Kokoro's rich aromatic Japanese curry sauce and steamed rice.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "754 kcal",
+          "calories": 754,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sweet Chilli Chicken",
+          "description": "Crispy chicken pieces glazed in Kokoro's signature sweet and lightly spicy chilli sauce over rice or noodles.",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sweet & Sour Chicken",
+          "description": "Korean-style crispy chicken coated in tangy sweet and sour sauce over steamed rice or noodles.",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Teriyaki",
+          "description": "Grilled chicken glazed in savoury-sweet teriyaki sauce served over steamed rice or noodles.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Korean Chilli Chicken",
+          "description": "Grilled chicken thighs stir-fried with onions in a spicy Gochujang-based Korean chilli sauce over steamed rice.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "530 kcal",
+          "calories": 530,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Korean Chilli Pork",
+          "description": "Tender pork stir-fried with white onion, spring onion, and garlic in a spicy Gochujang Korean sauce over steamed rice.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "622 kcal",
+          "calories": 622,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Pumpkin Katsu Curry",
+          "description": "Crispy breaded pumpkin katsu served with aromatic Japanese curry sauce over steamed rice.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Prawn Katsu Curry",
+          "description": "Golden breaded king prawns served with aromatic curry sauce over steamed rice.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Potato Katsu Curry",
+          "description": "Crispy Japanese potato croquettes served with Kokoro's aromatic curry sauce over steamed rice.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kimbap-and-korean-classics",
+      "title": "Kimbap & Korean Classics",
+      "description": "Freshly rolled 10-piece Korean seaweed rice rolls (kimbap), slow-braised beef short ribs, japchae glass noodles, and kimchi fried rice.",
+      "items": [
+        {
+          "name": "Veggie Kimbap (10 pcs)",
+          "description": "Korean seaweed rice roll filled with seasoned tofu skin (inari), pickled radish, burdock, carrot, and cucumber.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "396 kcal",
+          "calories": 396,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kimchi Kimbap (10 pcs)",
+          "description": "Korean seaweed rice roll filled with stir-fried kimchi, egg, crabstick, carrot, cucumber, and pickled radish.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "473 kcal",
+          "calories": 473,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Tuna Mayo Kimbap (10 pcs)",
+          "description": "Korean seaweed rice roll packed with creamy tuna mayo, egg, crabstick, pickled radish, carrot, and cucumber.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "543 kcal",
+          "calories": 543,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bulgogi Kimbap (10 pcs)",
+          "description": "Korean seaweed rice roll filled with marinated stir-fried beef bulgogi, egg, crabstick, pickled radish, and fresh vegetables.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "587 kcal",
+          "calories": 587,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beef Bulgogi",
+          "description": "Tender ribeye beef marinated in Kokoro's signature sweet pear and soy marinade, served over steamed rice.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "728 kcal",
+          "calories": 728,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Korean Galbi Jjim",
+          "description": "Slow-braised Korean-style beef short ribs and shin cooked with carrots, mushrooms, and garlic soy sauce over steamed rice.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "798 kcal",
+          "calories": 798,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Japchae",
+          "description": "Savoury, slightly sweet Korean stir-fried sweet potato glass noodles tossed with mixed vegetables and sesame oil.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "298 kcal",
+          "calories": 298,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kimchi Fried Rice",
+          "description": "Fluffy rice wok-fried with fermented kimchi, soy sauce, sesame oil, chilli powder, and spring onions.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "798 kcal",
+          "calories": 798,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Kimchi Pancake (Kimchi Jeon)",
+          "description": "Three crispy savoury Korean pancakes made with tangy, lightly spicy chopped kimchi.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sushi-sets",
+      "title": "Handmade Sushi Sets",
+      "description": "Freshly prepared sushi boxes made in-store daily, with spicy and no-chilli options.",
+      "items": [
+        {
+          "name": "All Salmon Love",
+          "description": "Fresh selection of salmon nigiri, salmon maki, and salmon rolls.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "All Salmon No Chilli",
+          "description": "Assorted fresh salmon nigiri and rolls prepared without chilli mayonnaise.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Salmon & Tuna Love",
+          "description": "Selection of fresh salmon and tuna nigiri and sushi rolls.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Salmon & Prawn Love",
+          "description": "Combination of fresh salmon and prawn nigiri and rolls.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "All Prawn Love",
+          "description": "Assorted cooked prawn nigiri and crunchy prawn rolls with dipping sauce.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Prawn & Tuna Love",
+          "description": "Selection of prawn and tuna nigiri paired with sushi rolls.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pink Koala Set",
+          "description": "Assorted speciality sushi set featuring salmon, prawn, and colourful rolls.",
+          "priceText": "£11.49",
+          "priceMin": 11.49,
+          "priceMax": 11.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Hokkaido Set",
+          "description": "Premium nigiri and sashimi-inspired selection box.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "gyoza-udon-and-salads",
+      "title": "Gyoza, Udon & Salads",
+      "description": "Hot udon noodle soups, crispy dumplings, and chilled Japanese-Korean sides.",
+      "items": [
+        {
+          "name": "Chicken Gyoza (5 pcs)",
+          "description": "Five crispy pan-fried chicken dumplings served with savoury dipping sauce.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Shrimp Gyoza (4 pcs)",
+          "description": "Four crispy pan-fried prawn dumplings with dipping sauce.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegetable Gyoza (4 pcs)",
+          "description": "Four crispy pan-fried vegetable dumplings with dipping sauce.",
+          "priceText": "£4.29",
+          "priceMin": 4.29,
+          "priceMax": 4.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Katsu Udon",
+          "description": "Thick udon noodles in savoury dashi broth topped with sliced crispy chicken katsu.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Prawn Katsu Udon",
+          "description": "Warm udon noodle soup topped with golden breaded prawn katsu.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kake Udon",
+          "description": "Classic Japanese thick udon noodles in light savoury broth with spring onions.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Edamame",
+          "description": "Lightly salted steamed edamame soybean pods.",
+          "priceText": "£2.99",
+          "priceMin": 2.99,
+          "priceMax": 2.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Seaweed Salad",
+          "description": "Chilled seasoned wakame seaweed salad with sesame dressing.",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kimchi Side Pot",
+          "description": "Traditional spicy fermented Korean napa cabbage side pot.",
+          "priceText": "£2.99",
+          "priceMin": 2.99,
+          "priceMax": 2.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meal-deals-and-kids",
+      "title": "Meal Deals & Kids",
+      "description": "Value bundles combining hot bowls, sushi sets, and sides for solo diners, pairs, and families.",
+      "items": [
+        {
+          "name": "Kids Meal",
+          "description": "Smaller-portion hot rice or noodle meal designed for children.",
+          "priceText": "£5.45",
+          "priceMin": 5.45,
+          "priceMax": 5.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kokoro Hot Meal Deal for 1",
+          "description": "One regular hot bowl paired with your choice of two sides.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Kokoro Hot Meal Deal for 2",
+          "description": "Two hot bowls paired with four sides for sharing.",
+          "priceText": "£23.95",
+          "priceMin": 23.95,
+          "priceMax": 23.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Combo Meal Deal for 2",
+          "description": "Sharing bundle combining a mix & match hot bowl with a handmade sushi set.",
+          "priceText": "£25.95",
+          "priceMin": 25.95,
+          "priceMax": 25.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks-and-drinks",
+      "title": "Snacks & Drinks",
+      "description": "Japanese sweet dorayaki pancakes and chilled Asian and classic soft drinks.",
+      "items": [
+        {
+          "name": "Dorayaki (Chocolate)",
+          "description": "Sweet Japanese sponge pancake sandwich filled with chocolate cream.",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dorayaki (Custard)",
+          "description": "Sweet Japanese sponge pancake sandwich filled with vanilla custard.",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Aloe Vera Drink (500ml)",
+          "description": "Chilled aloe vera juice drink in Original or Mango flavour.",
+          "priceText": "£2.49",
+          "priceMin": 2.49,
+          "priceMax": 2.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Milkis (500ml)",
+          "description": "Popular Korean creamy carbonated soft drink.",
+          "priceText": "£2.29",
+          "priceMin": 2.29,
+          "priceMax": 2.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mogu Mogu Lychee",
+          "description": "Chilled lychee juice drink with chewy nata de coco pieces.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "value-and-portions",
+      "title": "Kokoro Portion Sizes, Mix & Match Bowls & Value",
+      "paragraphs": [
+        "Kokoro has built a loyal UK following for offering larger hot portions at lower prices than many sit-down Asian chains. Most hot rice or noodle bowls are available in Regular and Large sizes, and the Mix & Match Bowl lets you combine two hot toppings (such as Sweet Chilli Chicken and Chicken Katsu Curry) in a single box.",
+        "Because Kokoro operates as a franchise across more than 80 UK branches, exact dish availability and prices can vary slightly by store — and delivery prices on Deliveroo, Uber Eats, and Just Eat are typically higher than walk-in counter prices."
+      ],
+      "bullets": [
+        "Best value solo lunch: Regular Sweet Chilli Chicken (£8.49) or Chicken Katsu Curry (£8.99).",
+        "Customise your base with steamed rice, yakisoba noodles, egg fried rice, or kimchi fried rice.",
+        "End-of-day markdowns on chilled sushi boxes are common at selected branches shortly before closing."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegetarian, Vegan, Gluten-Free & Halal Notes at Kokoro",
+      "paragraphs": [
+        "Kokoro publishes full ingredient lists and allergen breakdowns on kokorouk.com/menu. Vegetarian and plant-based choices include Pumpkin Katsu Curry, Potato Katsu Curry, Veggie Kimbap, Japchae glass noodles, Vegetable Gyoza, Edamame, and Seaweed Salad — though note that Kokoro's kimchi contains anchovy/fish sauce, so Kimchi Kimbap and Kimchi Fried Rice are not vegetarian.",
+        "Most sauces and marinades at Kokoro use standard wheat-based soy sauce, meaning gluten-free options are limited (Edamame and selected plain items only). Kokoro's UK meat menu is not uniformly halal-certified across the franchise network, so halal diners should confirm locally or choose vegetarian and seafood items."
+      ],
+      "bullets": []
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal cost at Kokoro UK?",
+      "answer": "Most regular hot bowls (such as Chicken Katsu Curry, Sweet Chilli Chicken, or Chicken Teriyaki) cost £7.99 to £9.49, kimbap rolls are £5.99–£6.49, and handmade sushi sets are £9.99–£12.99. A hot bowl with a drink typically costs £10–£12 in-store."
+    },
+    {
+      "question": "What are the most popular dishes at Kokoro?",
+      "answer": "Kokoro's bestsellers are Chicken Katsu Curry, Sweet Chilli Chicken, Chicken Teriyaki, Beef Bulgogi, the All Salmon Love sushi set, and Mix & Match bowls combining two hot toppings."
+    },
+    {
+      "question": "Is Kokoro UK halal?",
+      "answer": "Kokoro is not uniformly halal-certified across its UK franchise estate, and branches serve pork dishes such as Korean Chilli Pork. Halal diners should check directly with their local branch or opt for seafood and vegetarian items."
+    },
+    {
+      "question": "Does Kokoro have vegan and vegetarian options?",
+      "answer": "Yes. Vegetarian and vegan options include Veggie Kimbap, Japchae glass noodles, Pumpkin Katsu Curry, Potato Katsu Curry, Vegetable Gyoza, Edamame, and Seaweed Salad. Note that Kokoro's kimchi contains fish sauce/anchovy, so kimchi dishes are not vegetarian."
+    },
+    {
+      "question": "Are there gluten-free options at Kokoro?",
+      "answer": "Gluten-free options are limited because most hot sauces, marinades, and soy sauces contain wheat. Plain Edamame and selected drinks are gluten-free, and guests with allergies should check the official allergen chart at kokorouk.com/menu before ordering."
+    },
+    {
+      "question": "Do Kokoro prices differ between in-store and delivery apps?",
+      "answer": "Yes. Walk-in counter prices are generally lower than Deliveroo, Uber Eats, and Just Eat listings, where items can carry a 10–20% platform markup plus delivery fees."
+    }
+  ],
+  "locations": {
+    "summary": "Founded in Kingston upon Thames in 2010, Kokoro has expanded into a franchise network of over 80 UK branches across London, the South East, Midlands, North of England, Wales, and Scotland. Most stores open daily from around 11:00 AM until 8:00 PM or 9:00 PM for quick dine-in and takeaway.",
+    "branches": [
+      "10 Castle Street, Kingston upon Thames, KT1 1SS — The original flagship Kokoro store in South West London.",
+      "57 North Street, Brighton, BN1 1RH — Busy central Brighton branch near Churchill Square.",
+      "23–25 Queens Road, Bristol, BS8 1QE — Popular Clifton/city-centre branch near the University of Bristol.",
+      "37 St Mary Street, Cardiff, CF10 1AD — Central Cardiff branch for grab-and-go sushi and hot bowls.",
+      "33 Stall Street, Bath, BA1 1QG — City-centre branch on Bath's main pedestrian shopping street.",
+      "53 Old Christchurch Road, Bournemouth, BH1 1DT — Central Bournemouth takeaway and casual dining branch."
+    ]
+  },
+  "relatedSlugs": [
+    "wasabi",
+    "itsu",
+    "wagamama",
+    "bunsik"
+  ],
+  "sources": [
+    "https://kokorouk.com/menu",
+    "https://kokorouk.com/locations",
+    "https://kokorouk.com/franchising",
+    "https://menuspot.uk/menu/kokoro/"
+  ],
+  "stats": {
+    "totalItems": 45,
+    "totalSections": 6,
+    "minPrice": 1.99,
+    "maxPrice": 25.95,
+    "avgMainPrice": 10.72,
+    "avgCalories": 593,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 7,
+    "gfCount": 4
+  }
+}

@@ -1,0 +1,924 @@
+{
+  "slug": "rosas-thai",
+  "legacySlug": null,
+  "name": "Rosa's Thai",
+  "cuisine": "Fast Casual & Asian Street Food",
+  "cuisineSlug": "fast-casual-and-asian-street-food",
+  "subCuisines": [
+    "Thai",
+    "Curries & Noodles",
+    "Street Food"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£16–£26",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Rosa's Thai UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Rosa's Thai UK menu with verified regional GBP prices, official calorie counts, Pad Thai, curries, small plates, and vegan & halal info.",
+  "summary": "Rosa's Thai is a popular UK Thai restaurant group founded by chef Saiphin Moore, serving home-style Bangkok comfort food made with imported Thai tamarind, curry pastes, and fresh herbs across more than 40 UK locations. At typical non-London England restaurants, small plates cost £4.50–£9.00, curries and noodles range from £13.50 to £19.50, and weekday set lunch menus offer dishes from £12.",
+  "sections": [
+    {
+      "id": "sharing-and-small-plates",
+      "title": "Sharing Platters & Small Plates",
+      "description": "Thai street-food starters, crispy crackers, skewers, and sharing platters for two.",
+      "items": [
+        {
+          "name": "Prawn Crackers (Khao Krieb Goong)",
+          "description": "Crisp Thai prawn crackers served with Rosa's homemade peanut dipping sauce.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "304 kcal",
+          "calories": 304,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pumpkin Crackers (Khao Krieb Faktong)",
+          "description": "Crunchy pumpkin crackers served with sweet chilli dipping sauce.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "270 kcal",
+          "calories": 270,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Platter for 2",
+          "description": "Sharing starter platter with chicken satay, crispy pad cha aubergine, Thai calamari, veggie spring rolls, and prawn crackers.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "1195 kcal",
+          "calories": 1195,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Veggie Platter for 2",
+          "description": "Vegetarian sharing platter with fresh summer rolls, sweetcorn fritter bites, kale tempura, veggie spring rolls, and pumpkin crackers.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "1048 kcal",
+          "calories": 1048,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Tom Yum Soup",
+          "description": "Sweet and sour Thai broth balancing tomatoes, mushrooms, aromatic herbs, evaporated milk, and sharp lime.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "142 kcal",
+          "calories": 142,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Kale Tempura (Kale Tod)",
+          "description": "Crispy kale tempura dusted with tom yum seasoning and served with sweet chilli sauce.",
+          "priceText": "£5.10",
+          "priceMin": 5.1,
+          "priceMax": 5.1,
+          "caloriesText": "197 kcal",
+          "calories": 197,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Veggie Spring Rolls (Por Pia Tod)",
+          "description": "Crispy spring rolls filled with cabbage, carrot, celery, and vermicelli noodles, served with sweet chilli sauce.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "261 kcal",
+          "calories": 261,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sweetcorn Fritter Bites (Khaopod Tod)",
+          "description": "Golden crispy sweetcorn bites seasoned with kaffir lime leaves and red curry paste, served with sweet chilli sauce.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "354 kcal",
+          "calories": 354,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Thai Fried Chicken (TFC)",
+          "description": "Crispy marinated Thai chicken wings topped with fried shallots and served with sweet chilli sauce.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "534 kcal",
+          "calories": 534,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Chicken Satay (Gai Satay)",
+          "description": "Grilled lemongrass-marinated chicken thigh skewers served with peanut sauce and cucumber relish.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "535 kcal",
+          "calories": 535,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Thai Calamari (Plamuek Tod)",
+          "description": "Crispy calamari served with shake-your-own tom yum seasoning and sweet chilli sauce.",
+          "priceText": "£8.85",
+          "priceMin": 8.85,
+          "priceMax": 8.85,
+          "caloriesText": "276 kcal",
+          "calories": 276,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Prawn Doughnuts (Tod Mun Goong)",
+          "description": "Panko-coated crispy prawn doughnuts seasoned with coriander and garlic, served with sticky plum sauce.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "305 kcal",
+          "calories": 305,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fresh Summer Rolls (Por Pia Sod)",
+          "description": "Crunchy vegetables, fresh herbs, vermicelli noodles, and peanut dressing wrapped in soft rice paper.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "590 kcal",
+          "calories": 590,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "title": "Thai Salads",
+      "description": "Zingy, spicy Thai salads available in starter or main sizes.",
+      "items": [
+        {
+          "name": "Green Papaya Salad (Som Tum — Small)",
+          "description": "Finely sliced Thai green papaya pounded with green beans, tomatoes, chillies, lime, and cashews.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "202 kcal",
+          "calories": 202,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Green Papaya Salad (Som Tum — Regular)",
+          "description": "Full-size green papaya salad balancing sweet, sour, salty, and spicy Thai flavours with cashews.",
+          "priceText": "£12.75",
+          "priceMin": 12.75,
+          "priceMax": 12.75,
+          "caloriesText": "335 kcal",
+          "calories": 335,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Minced Chicken Salad (Larb Gai — Small)",
+          "description": "Northern-style minced chicken salad with chilli, lime, fresh herbs, fish sauce, roasted rice, and crispy shallots.",
+          "priceText": "£6.35",
+          "priceMin": 6.35,
+          "priceMax": 6.35,
+          "caloriesText": "177 kcal",
+          "calories": 177,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Minced Chicken Salad (Larb Gai — Regular)",
+          "description": "Main-size minced chicken larb salad with lime, chilli, herbs, crushed roasted rice, and crispy shallots.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "348 kcal",
+          "calories": 348,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Halal chicken supplier"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one-plate-dishes",
+      "title": "One-Plate 'Jarn Diew' Dishes",
+      "description": "Complete Thai street-food meals served with jasmine or sticky rice.",
+      "items": [
+        {
+          "name": "Chilli & Basil Stir-Fry — Veg & Tofu (Pad Kra Prow)",
+          "description": "Thai holy basil, fresh chillies, and green beans stir-fried with tofu and veg, served with jasmine rice and crispy wok-fried egg.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "920 kcal",
+          "calories": 920,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chilli & Basil Stir-Fry — Minced Chicken (Pad Kra Prow)",
+          "description": "Rosa's iconic spicy holy basil minced chicken stir-fry with green beans, jasmine rice, crispy fried egg, and prik nam pla.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "782 kcal",
+          "calories": 782,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Khao Mun Gai (Steamed Chicken Rice)",
+          "description": "Hainanese-style steamed chicken thigh over garlic-fried rice with spicy soybean dipping sauce and fragrant chicken broth.",
+          "priceText": "£15.70",
+          "priceMin": 15.7,
+          "priceMax": 15.7,
+          "caloriesText": "789 kcal",
+          "calories": 789,
+          "dietary": [],
+          "tags": [
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Khao Mun Gai (Crispy Chicken Rice)",
+          "description": "Crispy breadcrumbed chicken over garlic-fried rice with spicy soybean dipping sauce and fragrant chicken broth.",
+          "priceText": "£16.70",
+          "priceMin": 16.7,
+          "priceMax": 16.7,
+          "caloriesText": "1088 kcal",
+          "calories": 1088,
+          "dietary": [],
+          "tags": [
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Waterfall Beef (Nuea Nam Tok)",
+          "description": "Slow-cooked marinated beef served with smoky, spicy nam jim jaew dipping sauce, fresh herbs, and sticky rice.",
+          "priceText": "£21.00",
+          "priceMin": 21,
+          "priceMax": 21,
+          "caloriesText": "939 kcal",
+          "calories": 939,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Thai-Spiced Pork Ribs",
+          "description": "Half rack of slow-cooked pork ribs marinated in black pepper and garlic, piled onto jasmine rice with spicy sauce and sriracha.",
+          "priceText": "£25.50",
+          "priceMin": 25.5,
+          "priceMax": 25.5,
+          "caloriesText": "1486 kcal",
+          "calories": 1486,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "curries",
+      "title": "Signature & Classic Curries",
+      "description": "Authentic Thai curries made with Rosa's own curry pastes from Thailand. Rice is ordered separately.",
+      "items": [
+        {
+          "name": "Green Curry — Veg & Tofu (Gaeng Kiew Wan)",
+          "description": "Fiery, creamy green curry made with Trang province curry paste, Thai aubergines, and sweet basil.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "932 kcal",
+          "calories": 932,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Green Curry — Chicken",
+          "description": "Thailand's best-loved hot and aromatic green curry with chicken, bamboo shoots, and Thai basil.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "912 kcal",
+          "calories": 912,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Red Curry — Veg & Tofu (Gaeng Dang)",
+          "description": "Rich coconut red curry with Thai aubergines, bamboo shoots, basil, and fresh chillies.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "829 kcal",
+          "calories": 829,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Red Curry — Chicken",
+          "description": "Creamy coconut red curry with chicken, bamboo shoots, Thai aubergines, and fresh chillies.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "797 kcal",
+          "calories": 797,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Panang Curry — Veg & Tofu",
+          "description": "Rich, salty-sweet-spicy Panang curry infused with kaffir lime leaves, krachai, and Thai aubergines.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "745 kcal",
+          "calories": 745,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Panang Curry — Chicken",
+          "description": "Aromatic Panang curry with chicken, kaffir lime leaves, krachai, and coconut milk.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "712 kcal",
+          "calories": 712,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Green Curry — Prawns",
+          "description": "Spicy coconut green curry cooked with juicy king prawns and Thai herbs.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "783 kcal",
+          "calories": 783,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Massaman Beef Curry (Gaeng Massaman)",
+          "description": "Rosa's signature slow-cooked beef curry with potatoes, cashews, and mild Southern Thai Silk Road spices.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "1206 kcal",
+          "calories": 1206,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Red Duck Pineapple Curry",
+          "description": "Slow-cooked duck leg in a creamy red curry with sweet pineapple, fresh chillies, and kaffir lime leaves.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "1186 kcal",
+          "calories": 1186,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Seabass Chu Chi (Chu Chi Pla)",
+          "description": "Lightly battered seabass fillets in a thick red curry sauce infused with kaffir lime leaves and chillies.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "910 kcal",
+          "calories": 910,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noodle-soups",
+      "title": "Noodle Soups",
+      "description": "Northern Thai Khao Soi coconut curry noodle soups and hot-and-sour Tom Yum noodle bowls.",
+      "items": [
+        {
+          "name": "Khao Soi Noodle Soup — Veg & Tofu",
+          "description": "Northern Thai creamy red curry noodle soup with pickled vegetables, herbs, lime, and crispy noodles.",
+          "priceText": "£14.15",
+          "priceMin": 14.15,
+          "priceMax": 14.15,
+          "caloriesText": "753 kcal",
+          "calories": 753,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Khao Soi Noodle Soup — Chicken",
+          "description": "Rich red curry broth with tender chicken, pickled veg, herbs, soft egg noodles, and crunchy noodle topping.",
+          "priceText": "£15.15",
+          "priceMin": 15.15,
+          "priceMax": 15.15,
+          "caloriesText": "750 kcal",
+          "calories": 750,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Khao Soi Noodle Soup — Beef",
+          "description": "Slow-cooked beef in creamy Northern Thai red curry broth with noodles, herbs, and lime.",
+          "priceText": "£18.75",
+          "priceMin": 18.75,
+          "priceMax": 18.75,
+          "caloriesText": "1047 kcal",
+          "calories": 1047,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Tom Yum Noodle Soup — Chicken",
+          "description": "Sweet, sour, and spicy tom yum broth with chicken, tomatoes, mushrooms, evaporated milk, lime, and rice noodles.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "497 kcal",
+          "calories": 497,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Tom Yum Seafood Hot Pot (Sharing)",
+          "description": "Sharing tom yum soup with Mama noodles, squid, prawn balls, prawns, and shell-on jumbo prawns.",
+          "priceText": "£26.00",
+          "priceMin": 26,
+          "priceMax": 26,
+          "caloriesText": "785 kcal",
+          "calories": 785,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stir-fries-and-noodles",
+      "title": "Stir-Fries & Noodles",
+      "description": "Wok-fried Pad Thai with Phetchabun tamarind, Pad See Ewe flat noodles, Drunken Noodles, and classic Thai stir-fries.",
+      "items": [
+        {
+          "name": "Pad Thai — Veg & Tofu",
+          "description": "Wok-fried rice noodles in Rosa's homemade Phetchabun tamarind sauce with egg, tofu, vegetables, crushed peanuts, and lime.",
+          "priceText": "£13.85",
+          "priceMin": 13.85,
+          "priceMax": 13.85,
+          "caloriesText": "1247 kcal",
+          "calories": 1247,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pad Thai — Chicken",
+          "description": "Rosa's signature tamarind Pad Thai wok-fried to order with chicken, egg, beansprouts, crushed peanuts, and fresh lime.",
+          "priceText": "£14.85",
+          "priceMin": 14.85,
+          "priceMax": 14.85,
+          "caloriesText": "1216 kcal",
+          "calories": 1216,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Pad Thai — Prawns",
+          "description": "Tamarind Pad Thai stir-fried with king prawns, egg, peanuts, and fresh lime.",
+          "priceText": "£15.85",
+          "priceMin": 15.85,
+          "priceMax": 15.85,
+          "caloriesText": "1090 kcal",
+          "calories": 1090,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pad See Ewe — Chicken",
+          "description": "Wide flat rice noodles wok-fried with chicken, egg, and spring greens in Rosa's savoury soy sauce.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "700 kcal",
+          "calories": 700,
+          "dietary": [],
+          "tags": [
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Drunken Noodles — Veg & Tofu (Pad Kee Mao)",
+          "description": "Fiery wok-fried wide noodles with tofu, Thai basil, krachai, and fresh chillies.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "717 kcal",
+          "calories": 717,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Drunken Noodles — Minced Chicken",
+          "description": "Spicy stir-fried noodles with minced chicken, Thai basil, krachai, and fresh chillies.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "658 kcal",
+          "calories": 658,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Cashew Stir-Fry — Veg & Tofu (Pad Metmamuang)",
+          "description": "Wok-fried tofu and vegetables with soy sauce, roasted cashews, spring onion, chillies, and mushrooms.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "916 kcal",
+          "calories": 916,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cashew Stir-Fry — Chicken",
+          "description": "Classic Thai cashew chicken stir-fry with soy, spring onion, fresh chillies, and mushrooms.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "926 kcal",
+          "calories": 926,
+          "dietary": [],
+          "tags": [
+            "Halal chicken supplier"
+          ]
+        },
+        {
+          "name": "Rosa's Fried Rice — Chicken (Khao Pad)",
+          "description": "Jasmine rice wok-fried with chicken, eggs, onion, cherry tomatoes, and spring greens.",
+          "priceText": "£14.80",
+          "priceMin": 14.8,
+          "priceMax": 14.8,
+          "caloriesText": "756 kcal",
+          "calories": 756,
+          "dietary": [],
+          "tags": [
+            "Halal chicken supplier"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rice-and-sides",
+      "title": "Rice & Sides",
+      "description": "Steamed, sticky, brown, and coconut rice plus flaky roti bread and wok-fried greens.",
+      "items": [
+        {
+          "name": "Steamed Jasmine Rice",
+          "description": "Fragrant steamed Thai jasmine rice.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "333 kcal",
+          "calories": 333,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sticky Rice",
+          "description": "Traditional steamed glutinous Thai sticky rice.",
+          "priceText": "£4.10",
+          "priceMin": 4.1,
+          "priceMax": 4.1,
+          "caloriesText": "301 kcal",
+          "calories": 301,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coconut Rice",
+          "description": "Steamed jasmine rice infused with rich coconut milk.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "498 kcal",
+          "calories": 498,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Egg Fried Rice",
+          "description": "Wok-fried jasmine rice tossed with egg.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "358 kcal",
+          "calories": 358,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roti Bread",
+          "description": "Flaky pan-griddled Thai roti flatbread, ideal for mopping up curries.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "279 kcal",
+          "calories": 279,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stir-Fried Vegetables",
+          "description": "Crunchy broccoli stems, spring greens, carrots, and chillies stir-fried in soy sauce.",
+          "priceText": "£5.55",
+          "priceMin": 5.55,
+          "priceMax": 5.55,
+          "caloriesText": "86 kcal",
+          "calories": 86,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stir-Fried Broccoli",
+          "description": "Tenderstem broccoli wok-fried with rice wine, chilli, and shallots.",
+          "priceText": "£5.55",
+          "priceMin": 5.55,
+          "priceMax": 5.55,
+          "caloriesText": "142 kcal",
+          "calories": 142,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stir-Fried Morning Glory",
+          "description": "Thai water spinach wok-fried with fermented soybean paste, garlic, and chilli.",
+          "priceText": "£6.55",
+          "priceMin": 6.55,
+          "priceMax": 6.55,
+          "caloriesText": "160 kcal",
+          "calories": 160,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "set-lunch-and-deals",
+      "title": "Rosa's Thai Set Lunch, Group Feasts & Value Tips",
+      "paragraphs": [
+        "Rosa's Thai offers strong weekday value through Saiphin's Set Lunch menu (available weekdays 12:00 PM–5:00 PM at participating restaurants, with selected weekend availability), alongside its Thai 12 weekday lunch selection featuring popular curries, noodles, and rice plates around £12. Larger groups can book the Feast Menu from £25 per person for a curated spread of starters, classic mains, and mini desserts.",
+        "Bear in mind that classic Thai curries (Green, Red, Panang, Massaman) do not include rice by default — adding Steamed Jasmine Rice (£3.85) or Coconut Rice (£4.60) brings a curry meal to roughly £18–£23 before drinks, whereas One-Plate 'Jarn Diew' dishes and Pad Thai are complete meals on their own."
+      ],
+      "bullets": [
+        "Weekday Set Lunch menu available 12:00 PM–5:00 PM at participating UK restaurants.",
+        "Group Feast Menu from £25 per person for sharing starters, mains, and mini desserts.",
+        "Delivery platforms (Uber Eats, Deliveroo) often carry higher prices than dine-in — ordering direct via rosasthai.com/order-online can be cheaper."
+      ]
+    },
+    {
+      "id": "dietary-and-halal",
+      "title": "Vegan, Gluten-Free & Halal Policy at Rosa's Thai",
+      "paragraphs": [
+        "According to Rosa's Thai, around 70% of its menu can be prepared vegetarian or vegan, and many dishes can be adapted with gluten-free sauces on request (guests should ask their server for the dedicated gluten information menu). Spice levels can be customised on salads and stir-fries, though curry pastes are blended in Thailand and have fixed heat.",
+        "On halal dining, Rosa's Thai confirms that all chicken served across its UK restaurants is sourced from a halal butcher. However, Rosa's Thai is not a halal-certified restaurant because it also serves pork, non-halal beef/duck, and alcohol in the same kitchens."
+      ],
+      "bullets": []
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal cost at Rosa's Thai in the UK?",
+      "answer": "At regional England locations (outside central London), small plates cost £4.50–£9.00, Pad Thai and noodle mains are £13.50–£16.00, and curries are £14.00–£19.50 plus £3.85–£4.60 for rice. Expect to spend around £16–£26 per person."
+    },
+    {
+      "question": "Is Rosa's Thai UK halal?",
+      "answer": "All chicken served at Rosa's Thai UK restaurants comes from a halal butcher. However, Rosa's Thai is not a halal-certified restaurant as it also serves pork, non-halal meats, and alcohol in shared kitchens."
+    },
+    {
+      "question": "Does Rosa's Thai have vegan and vegetarian options?",
+      "answer": "Yes. Rosa's Thai notes that roughly 70% of its menu is naturally vegetarian or vegan, including Vegan Green, Red, and Panang Curries, Veg Khao Soi, Drunken Noodles, Cashew Stir-Fry, Fresh Summer Rolls, and Roti Bread."
+    },
+    {
+      "question": "Does Rosa's Thai offer gluten-free dishes?",
+      "answer": "Yes. Many dishes can be cooked with gluten-free sauces on request — ask staff for the gluten information menu when ordering. Note that peanuts, nuts, and gluten are present in the kitchen, so strict cross-contamination cannot be ruled out."
+    },
+    {
+      "question": "Does Rosa's Thai have a lunch deal?",
+      "answer": "Yes. Participating branches run Saiphin's Set Lunch menu on weekdays from 12:00 PM to 5:00 PM (with selected dishes from around £12), plus a Group Feast Menu from £25 per person."
+    },
+    {
+      "question": "Can I adjust the spice level of dishes at Rosa's Thai?",
+      "answer": "Salads and stir-fries can usually be made milder or spicier on request, but Thai curry pastes are made in Thailand to founder Saiphin Moore's recipes, so curry heat levels cannot be lowered."
+    }
+  ],
+  "locations": {
+    "summary": "Founded on Brick Lane in 2008, Rosa's Thai operates over 40 restaurants across the UK — including more than 20 London sites plus regional cities such as Manchester, Leeds, Liverpool, Birmingham, Bath, Oxford, Reading, Cheltenham, Cardiff, and Glasgow. Most restaurants open daily from 11:30 AM or 12:00 PM until 9:30 PM–10:30 PM.",
+    "branches": [
+      "48 Dean Street, Soho, London, W1D 5BF — Flagship West End restaurant in the heart of Soho.",
+      "15–17 Caledonian Road, King's Cross, London, N1 9DX — Busy central London branch near King's Cross St Pancras.",
+      "16 Promenade, Cheltenham, GL50 1LR — Regional England restaurant in central Cheltenham.",
+      "1–9 King's Road, Reading, RG1 2HG — City-centre restaurant in historic Jackson's Corner.",
+      "27–29 George Street, Oxford, OX1 2AU — Central Oxford branch with private dining room.",
+      "4 Cheap Street, Bath, BA1 1NE — City-centre Bath restaurant near the Roman Baths."
+    ]
+  },
+  "relatedSlugs": [
+    "wagamama",
+    "mowgli-street-food",
+    "dishoom",
+    "wahaca"
+  ],
+  "sources": [
+    "https://rosasthai.com/menus",
+    "https://rosasthai.com/nutrition",
+    "https://rosasthai.com/faqs",
+    "https://www.ezmenus.co.uk/menu/rosas-thai/",
+    "https://www.thefork.co.uk/restaurant/rosa-s-thai-cheltnham-r854829/menu"
+  ],
+  "stats": {
+    "totalItems": 55,
+    "totalSections": 7,
+    "minPrice": 3.75,
+    "maxPrice": 26,
+    "avgMainPrice": 14.48,
+    "avgCalories": 660,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 23,
+    "veganCount": 14,
+    "gfCount": 0
+  }
+}

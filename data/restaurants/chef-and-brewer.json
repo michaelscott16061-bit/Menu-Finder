@@ -1,0 +1,852 @@
+{
+  "slug": "chef-and-brewer",
+  "legacySlug": null,
+  "name": "Chef & Brewer",
+  "cuisine": "Casual Dining & Pub Chains",
+  "cuisineSlug": "casual-dining-and-pub-chains",
+  "subCuisines": [
+    "Country Pub",
+    "British",
+    "Sunday Roast",
+    "Grill"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£18–£30",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Chef & Brewer UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the 2026 Chef & Brewer UK pub menu with 54 dishes, verified GBP prices, calorie counts, pies, fish & chips, steaks, burgers, vegan & vegetarian options.",
+  "summary": "Chef & Brewer is Greene King's collection of over 140 traditional countryside and heritage pubs across England, Scotland, and Wales, known for characterful listed buildings, cask ales, Sunday roasts, and classic British pub cooking. Main courses typically cost £14.25 to £20.25 (with 28-day aged sirloin steak and mixed grills at £22.75–£23.75), alongside dedicated no-gluten-containing menus, vegan pies and curries, and weekday lunch offers.",
+  "sections": [
+    {
+      "id": "nibbles-and-starters",
+      "title": "Nibbles & Starters",
+      "description": "Pub nibbles, classic British starters, and sharing plates such as whole baked Camembert.",
+      "items": [
+        {
+          "name": "Bread & Oil",
+          "description": "Warm crusty bread served with olive oil and balsamic vinegar.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "517 kcal",
+          "calories": 517,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Olives",
+          "description": "Bowl of marinated Mediterranean olives.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "326 kcal",
+          "calories": 326,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Squid",
+          "description": "Lightly dusted crispy squid served with garlic aioli.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Soup of the Day",
+          "description": "Seasonal freshly prepared soup served with crusty bread and butter (vegan option served with bread).",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Garlic Mushrooms",
+          "description": "Mushrooms in a creamy garlic sauce served on toasted sourdough.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baked Prawn & Devon Crab Gratin",
+          "description": "Prawns and Devon crab baked in a rich cheese sauce, served with wild garlic sourdough.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "456 kcal",
+          "calories": 456,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sticky Duck Salad (Starter)",
+          "description": "Crispy roast hoisin duck with roasted peppers, chilli-pickled pineapple, and vegetable ribbons.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "593 kcal",
+          "calories": 593,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Liver Pâté",
+          "description": "Smooth chicken liver pâté made with brandy, served with toasted bread and fig and pear chutney.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "563 kcal",
+          "calories": 563,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Burrata",
+          "description": "Whole creamy burrata served with heritage tomatoes and balsamic drizzle.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "302 kcal",
+          "calories": 302,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Korean Chicken",
+          "description": "Crispy chicken pieces coated in a sticky Korean BBQ sauce.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "396 kcal",
+          "calories": 396,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Baked Camembert (Serves 2)",
+          "description": "Whole Camembert studded with garlic and rosemary, served with warm seeded rolls and fig and pear chutney.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "1559 kcal",
+          "calories": 1559,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "title": "Pub Classics & Mains",
+      "description": "Hearty British pub favourites alongside coastal Malabar curries and seasonal mains.",
+      "items": [
+        {
+          "name": "Bangers & Mash",
+          "description": "Cumberland sausages served with chive mashed potato, carrots, chutney, and rich gravy.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "1111 kcal",
+          "calories": 1111,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cod & Chips",
+          "description": "Hand-battered cod fillet served with chunky chips and tartare sauce.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "958 kcal",
+          "calories": 958,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Steak & Ale Pie",
+          "description": "Slow-cooked steak and ale pie served with seasonal vegetables and gravy.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "943 kcal",
+          "calories": 943,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hunter's Chicken",
+          "description": "Grilled chicken breast topped with smoked bacon, melted Cheddar, and BBQ sauce, served with onion rings and chips.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "1472 kcal",
+          "calories": 1472,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Lasagne",
+          "description": "Red wine, beef, and pancetta lasagne served with wild garlic sourdough.",
+          "priceText": "£17.75",
+          "priceMin": 17.75,
+          "priceMax": 17.75,
+          "caloriesText": "1157 kcal",
+          "calories": 1157,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Gammon Steak",
+          "description": "7oz gammon steak topped with a fried free-range egg and grilled pineapple, served with chips and garden peas.",
+          "priceText": "£14.25",
+          "priceMin": 14.25,
+          "priceMax": 14.25,
+          "caloriesText": "1011 kcal",
+          "calories": 1011,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mushroom & Ale Pie",
+          "description": "Plant-based mushroom and ale pie served with seasonal vegetables and rich vegan gravy.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "905 kcal",
+          "calories": 905,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lamb Duo",
+          "description": "Roasted lamb rump (served pink) and a mini lamb pie with crushed new potatoes, seasonal veg, carrot and red pepper purée, and minted gravy.",
+          "priceText": "£25.25",
+          "priceMin": 25.25,
+          "priceMax": 25.25,
+          "caloriesText": "1502 kcal",
+          "calories": 1502,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Korean Chicken",
+          "description": "Chicken breast and crispy chicken strips glazed in Korean BBQ sauce, served with rice and kimchi.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "1004 kcal",
+          "calories": 1004,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Malabar Curry & Butternut Squash",
+          "description": "Creamy mango and coconut Malabar curry with roasted butternut squash and steamed rice.",
+          "priceText": "£19.75",
+          "priceMin": 19.75,
+          "priceMax": 19.75,
+          "caloriesText": "499 kcal",
+          "calories": 499,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        },
+        {
+          "name": "Malabar Curry & Chicken",
+          "description": "Creamy mango and coconut Malabar curry with tender chicken and steamed rice.",
+          "priceText": "£19.75",
+          "priceMin": 19.75,
+          "priceMax": 19.75,
+          "caloriesText": "779 kcal",
+          "calories": 779,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Malabar Curry & Prawns",
+          "description": "Creamy mango and coconut Malabar curry with king prawns and steamed rice.",
+          "priceText": "£20.25",
+          "priceMin": 20.25,
+          "priceMax": 20.25,
+          "caloriesText": "503 kcal",
+          "calories": 503,
+          "dietary": [],
+          "tags": [
+            "Lighter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgers-and-grill",
+      "title": "Burgers & Grill",
+      "description": "Indulgent pub burgers, 28-day aged British steaks, and hearty mixed grills.",
+      "items": [
+        {
+          "name": "Our Signature Burger",
+          "description": "Beef burger stacked with BBQ pulled pork, Camembert cheese sauce, crispy onions, and a Serrano ham croquette.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "2023 kcal",
+          "calories": 2023,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese & Bacon Burger",
+          "description": "Beef burger topped with melted Cheddar cheese and smoked streaky bacon.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "1696 kcal",
+          "calories": 1696,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Chicken Burger",
+          "description": "Rosemary-seasoned crispy chicken fillet with smoked bacon, Cheddar, and aioli, served with chipotle mayo.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "1582 kcal",
+          "calories": 1582,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Falafel Burger (Vegetarian)",
+          "description": "Spiced falafel burger topped with melted cheese, roasted peppers, aioli, and fig and pear chutney, served with chipotle mayo.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "1515 kcal",
+          "calories": 1515,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Falafel Burger (Vegan)",
+          "description": "Spiced falafel burger with roasted peppers, fig and pear chutney, and vegan aioli.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "1253 kcal",
+          "calories": 1253,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mixed Grill",
+          "description": "4oz rump steak, grilled chicken breast, 7oz gammon steak, and Cumberland sausage with a fried free-range egg, heritage tomato, and chips.",
+          "priceText": "£23.75",
+          "priceMin": 23.75,
+          "priceMax": 23.75,
+          "caloriesText": "1442 kcal",
+          "calories": 1442,
+          "dietary": [],
+          "tags": [
+            "Grill"
+          ]
+        },
+        {
+          "name": "8oz Sirloin Steak",
+          "description": "28-day aged sirloin steak served with grilled heritage tomato, flat mushroom, and chips.",
+          "priceText": "£22.75",
+          "priceMin": 22.75,
+          "priceMax": 22.75,
+          "caloriesText": "951 kcal",
+          "calories": 951,
+          "dietary": [],
+          "tags": [
+            "Grill",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "title": "Salads",
+      "description": "Main-course salads featuring citrus yuzu grain bowls, classic Caesar, and crispy hoisin duck.",
+      "items": [
+        {
+          "name": "Caesar Salad with Chicken & Bacon",
+          "description": "Salad leaves, croutons, parmesan, and anchovy fillets topped with chicken, bacon, and classic Caesar dressing.",
+          "priceText": "£18.75",
+          "priceMin": 18.75,
+          "priceMax": 18.75,
+          "caloriesText": "1364 kcal",
+          "calories": 1364,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Roasted Vegetable & Yuzu Grain Salad",
+          "description": "Salad leaves, couscous, roasted red onion, squash, and cucumber ribbons tossed in citrusy yuzu dressing.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "569 kcal",
+          "calories": 569,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        },
+        {
+          "name": "Roasted Vegetable & Halloumi Yuzu Salad",
+          "description": "Grilled halloumi over couscous, roasted red onion, squash, cucumber ribbons, and citrusy yuzu dressing.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "991 kcal",
+          "calories": 991,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roasted Vegetable & Chicken Yuzu Salad",
+          "description": "Grilled chicken with couscous, roasted red onion, squash, cucumber ribbons, and citrusy yuzu dressing.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "901 kcal",
+          "calories": 901,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Our Crispy Duck Salad",
+          "description": "Crispy roast hoisin duck with couscous, roasted peppers, chilli-pickled pineapple, vegetable ribbons, and crispy rice noodles.",
+          "priceText": "£20.25",
+          "priceMin": 20.25,
+          "priceMax": 20.25,
+          "caloriesText": "1378 kcal",
+          "calories": 1378,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Pub chips, truffle parmesan fries, garlic breads, and seasonal greens.",
+      "items": [
+        {
+          "name": "Chips",
+          "description": "Thick-cut pub chips.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "422 kcal",
+          "calories": 422,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Skin-on Fries",
+          "description": "Crisp skin-on fries.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "429 kcal",
+          "calories": 429,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle & Parmesan Topped Fries",
+          "description": "Skin-on fries finished with truffle oil and grated parmesan.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Heritage Tomato & Watercress Salad",
+          "description": "Dressed heritage tomatoes and peppery watercress.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "146 kcal",
+          "calories": 146,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        },
+        {
+          "name": "Seasonal Vegetables",
+          "description": "Medley of steamed seasonal vegetables.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "170 kcal",
+          "calories": 170,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        },
+        {
+          "name": "Garlic Bread",
+          "description": "Toasted garlic bread.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "626 kcal",
+          "calories": 626,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Garlic Bread",
+          "description": "Toasted garlic bread topped with melted Cheddar.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "840 kcal",
+          "calories": 840,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings",
+          "description": "Crispy battered onion rings.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "522 kcal",
+          "calories": 522,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "puddings",
+      "title": "Puddings",
+      "description": "Traditional British pub desserts alongside vegan crumble, vegan Bakewell tart, and coffee-and-mini-pudding pairings.",
+      "items": [
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Warm date and sultana sponge with rich toffee sauce, served with custard or clotted cream ice cream.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "807 kcal",
+          "calories": 807,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Triple Chocolate Brownie",
+          "description": "Warm chocolate brownie served with chocolate sauce and clotted cream ice cream.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "657 kcal",
+          "calories": 657,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tiramisu",
+          "description": "Shortbread soaked in coffee with mascarpone and coffee cream.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "512 kcal",
+          "calories": 512,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio Choux Bun",
+          "description": "Chocolate-topped choux bun filled with whipped cream and pistachio sauce.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "697 kcal",
+          "calories": 697,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bakewell Tart",
+          "description": "Classic almond Bakewell tart served with raspberry coulis and warm custard.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "532 kcal",
+          "calories": 532,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Bakewell Tart",
+          "description": "Plant-based Bakewell tart served with raspberry coulis and vegan ice cream.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "581 kcal",
+          "calories": 581,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salted Caramel Sundae",
+          "description": "Chocolate and clotted cream ice creams layered with brownie pieces, crushed shortbread, whipped cream, and salted caramel sauce.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "658 kcal",
+          "calories": 658,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple & Blackberry Crumble",
+          "description": "Warm fruit crumble served with custard or clotted cream ice cream.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Apple & Blackberry Crumble",
+          "description": "Warm apple and blackberry crumble served with plant-based ice cream.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "644 kcal",
+          "calories": 644,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Our Lemon Cheesecake Bomb",
+          "description": "White chocolate lemon shell hiding a smooth, tangy lemon cheesecake centre.",
+          "priceText": "£9.75",
+          "priceMin": 9.75,
+          "priceMax": 9.75,
+          "caloriesText": "547 kcal",
+          "calories": 547,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mini Pudding & Hot Drink",
+          "description": "Choice of mini Bakewell tart, tiramisu, or chocolate brownie paired with a hot drink.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "pricing-and-offers",
+      "title": "Chef & Brewer Regional Pricing, Sunday Roasts & Weekday Deals",
+      "paragraphs": [
+        "Owned by Greene King, Chef & Brewer uses regional pricing tiers across its UK country pub estate. Prices above reflect a typical England non-London pub (Buckinghamshire / West Midlands); northern pubs can sit £0.25 to £0.50 lower on mains, while South East and commuter-belt pubs (such as Essex and Surrey) can be £0.75 to £1.50 higher."
+      ],
+      "bullets": [
+        "Traditional Sunday Roasts are served every Sunday across the collection alongside a dedicated No-Gluten-Containing Sunday menu.",
+        "Selected pubs run weekday Lunch Offers, Fixed Price Menus, and 2-for-£12 cocktail promotions; check your local pub page before visiting.",
+        "Many Chef & Brewer pubs are dog-friendly in bar and garden areas and several offer on-site hotel accommodation."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Chef & Brewer Vegan & No-Gluten-Containing Menus",
+      "paragraphs": [
+        "Every Chef & Brewer pub publishes separate No-Gluten-Containing menus for Main, Lunch, Breakfast, Little Ones, and Sunday Roast service, alongside clearly marked Vegetarian (V) and Vegan (VE) options on the standard menu."
+      ],
+      "bullets": [
+        "Vegan highlights include the Mushroom & Ale Pie, Malabar Curry & Butternut Squash, Vegan Falafel Burger, Roasted Vegetable & Yuzu Grain Salad, Vegan Bakewell Tart, and Vegan Apple & Blackberry Crumble.",
+        "Chef & Brewer does not serve halal-certified meat across its UK pub estate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Chef & Brewer cost in the UK?",
+      "answer": "Starters typically cost £6.75 to £10.75, pub classics and burgers range from £14.25 to £20.25, steaks and mixed grills are £22.75 to £23.75, and puddings are £7.25 to £9.75. Most diners spend £18 to £30 per person including drinks."
+    },
+    {
+      "question": "Does Chef & Brewer serve Sunday roasts?",
+      "answer": "Yes. Chef & Brewer is best known for its traditional Sunday roast menu, served every Sunday alongside a No-Gluten-Containing Sunday menu and vegetarian/vegan roast options. Booking ahead is recommended."
+    },
+    {
+      "question": "Does Chef & Brewer have a gluten-free menu?",
+      "answer": "Yes. Chef & Brewer offers dedicated No-Gluten-Containing menus covering Main, Lunch, Breakfast, Kids, and Sunday dining. Because dishes are prepared in shared pub kitchens, guests with coeliac disease should always inform staff before ordering."
+    },
+    {
+      "question": "Are Chef & Brewer pubs dog-friendly?",
+      "answer": "Many Chef & Brewer country pubs welcome dogs in designated bar areas and beer gardens, often located near popular countryside walking routes. Check your specific pub's webpage before visiting."
+    },
+    {
+      "question": "Is Chef & Brewer halal?",
+      "answer": "No. Chef & Brewer does not offer halal-certified meat, though vegetarian, vegan, and fish dishes are available on every menu."
+    },
+    {
+      "question": "Does Chef & Brewer have a kids menu?",
+      "answer": "Yes. The Little Ones menu (plus a No-Gluten-Containing Little Ones menu) offers child-sized pub classics, burgers, and desserts for younger diners."
+    }
+  ],
+  "locations": {
+    "summary": "Part of Greene King, the Chef & Brewer Collection comprises over 140 countryside, village, and heritage pubs across England, Scotland, and Wales, many housed in listed buildings with beer gardens, open fires, and adjoining hotel rooms. Most pubs open daily from 11:00 AM (or 7:00–9:00 AM at hotel/breakfast sites) until 10:00 PM or 11:00 PM.",
+    "branches": [
+      "Ye Olde Swan — Newport Road, Woughton-on-the-Green, Milton Keynes, MK6 3BS.",
+      "The Himley House — Wolverhampton Road, Himley, Dudley, West Midlands, DY3 4LD.",
+      "The Cross Keys — Main Road, Slyne, Lancaster, Lancashire, LA2 6AZ.",
+      "The Horse & Groom — Roxwell Road, Writtle, Chelmsford, Essex, CM1 3RU.",
+      "The Kings Head — Market Place, Masham, Ripon, North Yorkshire, HG4 4EF."
+    ]
+  },
+  "relatedSlugs": [
+    "hungry-horse",
+    "toby-carvery",
+    "harvester",
+    "miller-and-carter"
+  ],
+  "sources": [
+    "https://www.chefandbrewer.com/pubs/buckinghamshire/ye-olde-swan/menu",
+    "https://www.chefandbrewer.com/pubs/west-midlands/himley-house/menu",
+    "https://www.chefandbrewer.com/pubs/lancashire/cross-keys/menu",
+    "https://www.chefandbrewer.com/allergens-and-nutrition"
+  ],
+  "stats": {
+    "totalItems": 54,
+    "totalSections": 6,
+    "minPrice": 2.5,
+    "maxPrice": 25.25,
+    "avgMainPrice": 13.9,
+    "avgCalories": 828,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 30,
+    "veganCount": 10,
+    "gfCount": 0
+  }
+}

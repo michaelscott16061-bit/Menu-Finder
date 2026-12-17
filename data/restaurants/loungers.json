@@ -1,0 +1,959 @@
+{
+  "slug": "loungers",
+  "legacySlug": null,
+  "name": "Loungers (Lounge)",
+  "cuisine": "Casual Dining & Pub Chains",
+  "cuisineSlug": "casual-dining-and-pub-chains",
+  "subCuisines": [
+    "All-Day Café Bar",
+    "Brunch",
+    "Tapas",
+    "British"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£20",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Loungers (Lounge) UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Loungers (Lounge) UK menu with 58 dishes, verified GBP prices, calorie counts, all-day brunch, burgers, tapas, vegan & gluten-free options.",
+  "summary": "Loungers operates over 260 neighbourhood Lounge café bars across England and Wales, serving an eclectic all-day menu from full English breakfasts and sourdough toasties to smashed burgers, mezze bowls, Panang curries, and sharing tapas. Mains and burgers typically cost £10.25 to £17.95, with dedicated vegan, gluten-free, milk-free, and egg-free menus plus popular weekly promotions such as Cheeky Mondays and Tapas Tuesdays.",
+  "sections": [
+    {
+      "id": "brunch",
+      "title": "All-Day Brunch",
+      "description": "Served all day with free-range eggs, ranging from classic Lounge cooked breakfasts to sourdough brunches and triple-stacked buttermilk pancakes.",
+      "items": [
+        {
+          "name": "Lounge Breakfast",
+          "description": "Smoked back bacon, Cumberland sausage, hash browns, baked beans, roasted tomato, flat mushroom, fried egg, and toast.",
+          "priceText": "£11.85",
+          "priceMin": 11.85,
+          "priceMax": 11.85,
+          "caloriesText": "963 kcal",
+          "calories": 963,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "All-day"
+          ]
+        },
+        {
+          "name": "Big Lounge Breakfast",
+          "description": "Smoked back bacon, Cumberland sausages, hash browns, baked beans, roasted tomatoes, black pudding, flat mushroom, two fried eggs, and two slices of toast.",
+          "priceText": "£16.85",
+          "priceMin": 16.85,
+          "priceMax": 16.85,
+          "caloriesText": "1689 kcal",
+          "calories": 1689,
+          "dietary": [],
+          "tags": [
+            "All-day"
+          ]
+        },
+        {
+          "name": "Veggie Breakfast",
+          "description": "Veggie sausage, cheddar and sweetcorn fritters, hash browns, baked beans, roasted tomato, flat mushroom, fried egg, and toast.",
+          "priceText": "£11.85",
+          "priceMin": 11.85,
+          "priceMax": 11.85,
+          "caloriesText": "834 kcal",
+          "calories": 834,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "All-day"
+          ]
+        },
+        {
+          "name": "Big Veggie Breakfast",
+          "description": "Veggie sausages, cheddar and sweetcorn fritters, halloumi, hash browns, baked beans, roasted tomatoes, flat mushroom, two fried eggs, and two slices of toast.",
+          "priceText": "£16.85",
+          "priceMin": 16.85,
+          "priceMax": 16.85,
+          "caloriesText": "1565 kcal",
+          "calories": 1565,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "All-day"
+          ]
+        },
+        {
+          "name": "Breakfast Muffin with Streaky Bacon",
+          "description": "Toasted English muffin topped with a fried egg, American cheese, and smoked streaky bacon.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Scandi Smoked Salmon",
+          "description": "Crispy rösti bites with smoked salmon, poached eggs, avocado, dill yoghurt, and pickled red onions.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "677 kcal",
+          "calories": 677,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smashed Avocado Brunch",
+          "description": "Guacamole, feta, cherry tomatoes, pickled red onion, and coriander on toasted sourdough, topped with a poached egg, harissa and lime honey, and Aleppo chilli.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "500 kcal",
+          "calories": 500,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Shakshuka",
+          "description": "Two poached eggs in a spiced Mediterranean tomato and red pepper sauce with spinach, crispy chickpeas, and Greek yoghurt, served with toasted sourdough.",
+          "priceText": "£12.25",
+          "priceMin": 12.25,
+          "priceMax": 12.25,
+          "caloriesText": "583 kcal",
+          "calories": 583,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Byron Bay Brunch",
+          "description": "Sweetcorn fritters with feta, avocado, tomato salsa, poached eggs, guacamole, green chilli sauce, pickled red onion, coriander, and hot honey.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "663 kcal",
+          "calories": 663,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lounge Eggs Benedict",
+          "description": "Two poached eggs and smoked back bacon served with hollandaise sauce on a toasted English muffin.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "613 kcal",
+          "calories": 613,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Buttermilk Pancakes with Streaky Bacon & Maple Syrup",
+          "description": "Triple-stacked buttermilk pancakes topped with smoked streaky bacon and maple syrup.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "742 kcal",
+          "calories": 742,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Buttermilk Pancakes with Blueberries & Maple Mascarpone",
+          "description": "Triple-stacked buttermilk pancakes served with blueberries, maple mascarpone, and berry compote.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "661 kcal",
+          "calories": 661,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "toasties-and-flatbreads",
+      "title": "Toasties, Sarnies & Folded Flatbreads",
+      "description": "Sourdough toasties topped with aged Italian cheese, club sandwiches, and warm hand-stretched Iraqi folded flatbreads. Add fries for £2.75.",
+      "items": [
+        {
+          "name": "Grilled Cheese Toastie",
+          "description": "Mature cheddar, mozzarella, and tomato chutney in toasted sourdough topped with aged Italian cheese.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "840 kcal",
+          "calories": 840,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese & Bacon Toastie",
+          "description": "Smoked streaky bacon, mature cheddar, mozzarella, and tomato chutney on sourdough.",
+          "priceText": "£9.75",
+          "priceMin": 9.75,
+          "priceMax": 9.75,
+          "caloriesText": "933 kcal",
+          "calories": 933,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Tuna Melt Toastie",
+          "description": "Tuna mayo, red onion, and mature cheddar grilled on sourdough.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "832 kcal",
+          "calories": 832,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Twisted Chicken Club Sandwich",
+          "description": "Buttermilk fried chicken, smoked streaky bacon, mature cheddar, guacamole, tomato, spinach, and chipotle mayo on toasted ciabatta.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "1006 kcal",
+          "calories": 1006,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Rainbow Falafel Sandwich",
+          "description": "Falafel with sesame hummus, avocado, pickled red cabbage, Bombay mayo, lettuce, and chilli jam.",
+          "priceText": "£10.25",
+          "priceMin": 10.25,
+          "priceMax": 10.25,
+          "caloriesText": "847 kcal",
+          "calories": 847,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan BLT",
+          "description": "Vegan bacon, lettuce, tomato, and roasted garlic mayo on toasted sourdough or a brioche bun.",
+          "priceText": "£9.25",
+          "priceMin": 9.25,
+          "priceMax": 9.25,
+          "caloriesText": "721 kcal",
+          "calories": 721,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Shawarma Folded Flatbread",
+          "description": "Warm hand-stretched Iraqi flatbread filled with spiced chicken shawarma, sesame hummus, ezme tomato salsa, pickled red cabbage, carrot, red onion, and herb yoghurt.",
+          "priceText": "£10.25",
+          "priceMin": 10.25,
+          "priceMax": 10.25,
+          "caloriesText": "816 kcal",
+          "calories": 816,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Grilled Halloumi Folded Flatbread",
+          "description": "Warm Iraqi flatbread filled with grilled halloumi, sesame hummus, ezme tomato salsa, pickled red cabbage, carrot, red onion, and herb yoghurt.",
+          "priceText": "£10.25",
+          "priceMin": 10.25,
+          "priceMax": 10.25,
+          "caloriesText": "982 kcal",
+          "calories": 982,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Falafel Folded Flatbread",
+          "description": "Hand-stretched Iraqi flatbread filled with falafel, sesame hummus, ezme tomato salsa, pickled red cabbage, carrot, red onion, and fresh mint.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "915 kcal",
+          "calories": 915,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Burgers",
+      "description": "Served in a toasted brioche bun with house slaw and a choice of fries (+376 kcal) or side salad (+45 kcal); upgrade to sweet potato fries for £1.10.",
+      "items": [
+        {
+          "name": "Lounge Burger",
+          "description": "British beef patty with lettuce, tomato, red onion, gherkin, and burger sauce, served with house slaw and fries or salad.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "802 kcal",
+          "calories": 802,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bacon Cheese Smash Burger",
+          "description": "Two smashed beef patties with smoked streaky bacon, American cheese, lettuce, red onion, gherkins, and burger sauce.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "1002 kcal",
+          "calories": 1002,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Smokehouse Smash Burger",
+          "description": "Two smashed beef patties, spicy brisket, hash brown bites, American cheese, maple BBQ sauce, crispy onions, lettuce, and gravy mayo.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "1236 kcal",
+          "calories": 1236,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken, Bacon & Avocado Burger",
+          "description": "Grilled herby chicken breast, smoked streaky bacon, avocado, lettuce, tomato, red onion, roasted garlic mayo, and burger sauce.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "771 kcal",
+          "calories": 771,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Burger",
+          "description": "Crispy-crumbed halloumi, sweet potato fritter, chipotle mayo, roasted peppers, pickled red onion, chilli jam, and lettuce.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "869 kcal",
+          "calories": 869,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beyond Cheeseburger",
+          "description": "Beyond Meat plant-based patty with vegan smoked Applewood cheese, lettuce, tomato, pickled red onion, and roasted garlic mayo.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "846 kcal",
+          "calories": 846,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "mains-and-mezze",
+      "title": "Mains, Salads & Mezze Bowls",
+      "description": "Global comfort plates including aromatic Thai Panang curries, Nasi Goreng, Louisiana fried chicken, hearty salads, and Mediterranean mezze bowls.",
+      "items": [
+        {
+          "name": "Roasted Sweet Potato & Chickpea Panang Curry",
+          "description": "Spicy aromatic coconut Thai curry with roasted sweet potato, chickpeas, pak choi, coriander rice, and sesame seeds.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "576 kcal",
+          "calories": 576,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Marinated Chicken Panang Curry",
+          "description": "Spicy aromatic coconut Thai curry with marinated chicken, pak choi, coriander rice, and sesame seeds.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "606 kcal",
+          "calories": 606,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Shredded Duck Panang Curry",
+          "description": "Spicy aromatic coconut Thai curry with shredded duck, pak choi, coriander rice, and sesame seeds.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "714 kcal",
+          "calories": 714,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Louisiana Fried Chicken with Chipotle Mayo",
+          "description": "Lightly spiced buttermilk chicken tenders served with house slaw, fries, and chipotle mayo (also available with maple BBQ sauce).",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "1254 kcal",
+          "calories": 1254,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Nasi Goreng",
+          "description": "Malaysian-style fried rice with chicken, king prawns, red chilli, spring onion, sesame seeds, and chilli sauce, topped with a fried egg.",
+          "priceText": "£15.25",
+          "priceMin": 15.25,
+          "priceMax": 15.25,
+          "caloriesText": "681 kcal",
+          "calories": 681,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cauliflower Shawarma",
+          "description": "Crispy roasted cauliflower with golden giant couscous, green goddess sauce, pickled red cabbage, pomegranate seeds, sesame dressing, savoury granola, and mint.",
+          "priceText": "£15.25",
+          "priceMin": 15.25,
+          "priceMax": 15.25,
+          "caloriesText": "940 kcal",
+          "calories": 940,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mediterranean Grill",
+          "description": "Harissa-marinated chicken skewers, lamb kofte, and smoky pork belly served with paprika fries, salad, flatbread, and herb yoghurt.",
+          "priceText": "£22.50",
+          "priceMin": 22.5,
+          "priceMax": 22.5,
+          "caloriesText": "1973 kcal",
+          "calories": 1973,
+          "dietary": [],
+          "tags": [
+            "Grill"
+          ]
+        },
+        {
+          "name": "Super Grain Salad",
+          "description": "Crumbled feta, roasted sweet potato, pickled red cabbage, mixed leaves, mint yoghurt, Persian grains, toasted sesame seeds, cherry tomatoes, and pomegranate.",
+          "priceText": "£12.25",
+          "priceMin": 12.25,
+          "priceMax": 12.25,
+          "caloriesText": "382 kcal",
+          "calories": 382,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        },
+        {
+          "name": "Chicken Shawarma Mezze Bowl",
+          "description": "Spiced chicken shawarma with sesame hummus, ezme tomato salsa, pickled red cabbage, cucumber salad, green chilli sauce, golden giant couscous, and mint.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "718 kcal",
+          "calories": 718,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Falafel Mezze Bowl",
+          "description": "Crispy falafel with sesame hummus, ezme tomato salsa, pickled red cabbage, cucumber salad, green chilli sauce, golden giant couscous, and mint.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "778 kcal",
+          "calories": 778,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "tapas",
+      "title": "Tapas",
+      "description": "Small plates priced individually at £5.50 or as a Tapas Board of any 3 for £14.50; add a garlic flatbread to any board for £2.95.",
+      "items": [
+        {
+          "name": "Tapas Board Deal (Your Choice of 3)",
+          "description": "Sharing board of any three Lounge tapas dishes; also featured in Tapas Tuesday from 5pm with a drink included.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Salt & Pepper Squid",
+          "description": "Crispy salt and pepper squid served with roasted garlic mayo.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "362 kcal",
+          "calories": 362,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Duck Pancakes",
+          "description": "Shredded duck with cucumber, spring onion, and hoisin sauce.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "213 kcal",
+          "calories": 213,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bao Bun with Chinese Pork Belly",
+          "description": "Steamed bao bun filled with Chinese pork belly, ssamjang mayo, pickled cabbage, and sesame seeds.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "337 kcal",
+          "calories": 337,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bao Bun with Sticky Soy Mushrooms",
+          "description": "Steamed bao bun filled with sticky soy mushrooms, ssamjang mayo, pickled cabbage, and sesame seeds.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Shawarma Chicken Skewers",
+          "description": "Spiced chicken skewers served with herb yoghurt and harissa honey.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "184 kcal",
+          "calories": 184,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Whipped Feta",
+          "description": "Whipped feta with hot honey and Aleppo chilli, served with toasted sourdough.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "348 kcal",
+          "calories": 348,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bombay Cauliflower",
+          "description": "Spiced crispy cauliflower with curry mayo and chilli jam.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "357 kcal",
+          "calories": 357,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Patatas Bravas",
+          "description": "Paprika-seasoned potatoes with smoky tomato sauce and roasted garlic mayo.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "586 kcal",
+          "calories": 586,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Loaded hash bites, halloumi fries, skin-on fries, and greens to accompany mains or tapas.",
+      "items": [
+        {
+          "name": "Fries",
+          "description": "Classic seasoned skin-on fries.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "628 kcal",
+          "calories": 628,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweet Potato Fries",
+          "description": "Crispy sweet potato fries.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "465 kcal",
+          "calories": 465,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Fries",
+          "description": "Golden fried halloumi sticks served with chipotle chilli jam.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheesy Garlic Hash Bites",
+          "description": "Crispy hash bites topped with garlic mayo, aged Italian cheese, and spring onions.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "856 kcal",
+          "calories": 856,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Triple Cheese & Bacon Hash Bites",
+          "description": "Crispy hash bites loaded with cheese sauce, mozzarella, mature cheddar, and bacon.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "1054 kcal",
+          "calories": 1054,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tenderstem Broccoli",
+          "description": "Tenderstem broccoli finished with Aleppo chilli and lime.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "152 kcal",
+          "calories": 152,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puds-and-bakes",
+      "title": "Puds, Cakes & Bakes",
+      "description": "Warm pub-style puddings and counter bakes for coffee and cake catch-ups.",
+      "items": [
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Warm sticky toffee sponge served with vanilla ice cream, custard, or cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "389 kcal",
+          "calories": 389,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Warm Chocolate Brownie",
+          "description": "Rich chocolate brownie served with vanilla ice cream and chocolate sauce.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "572 kcal",
+          "calories": 572,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cookie Dough & Ice Cream",
+          "description": "Warm baked cookie dough with a salted caramel lava centre, vanilla ice cream, and chocolate sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "697 kcal",
+          "calories": 697,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Churros",
+          "description": "Crispy cinnamon-dusted churros served with chocolate and toffee dipping sauces.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "525 kcal",
+          "calories": 525,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Passion Fruit Semifreddo",
+          "description": "Plant-based passion fruit semifreddo topped with berry compote and pomegranate pearls.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "568 kcal",
+          "calories": 568,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carrot Cake",
+          "description": "Vegan spiced carrot cake from the Lounge cakes and bakes counter.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "434 kcal",
+          "calories": 434,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "weekly-deals",
+      "title": "Loungers Weekly Deals & Value Tips",
+      "paragraphs": [
+        "Most UK Lounge café bars run a consistent set of weekly dine-in promotions alongside their all-day menu, with modest price differences between regional towns and higher-rent southern locations."
+      ],
+      "bullets": [
+        "Cheeky Mondays (from 5pm): Order any burger, main, or salad and receive a complimentary 175ml glass of house wine, pint of Cruzcampo, soft drink, or pudding.",
+        "Tapas Tuesday (from 5pm): Any three tapas dishes plus a glass of house wine, pint of Cruzcampo, or soft drink for £13.95–£14.50 depending on branch.",
+        "Lounge Cocktail Club (daily from 5pm): Two of the same cocktail for £13.25–£13.50.",
+        "Weekday Lunch Deal (Mon–Fri, 12pm–5pm): Mug of soup and half a Grilled Cheese Toastie for £6.95–£7.50."
+      ]
+    },
+    {
+      "id": "dietary-menus",
+      "title": "Dedicated Vegan, Gluten-Free & Allergen Menus",
+      "paragraphs": [
+        "Loungers is widely regarded as one of the most accommodating UK high-street chains for special diets. Every branch offers separate dedicated menus for Vegan, Gluten-Free, Milk-Free, and Egg-Free diners, alongside an interactive online allergen filter."
+      ],
+      "bullets": [
+        "Vegan standouts include the Beyond Cheeseburger, Cauliflower Shawarma, Roasted Sweet Potato & Chickpea Panang Curry, Rainbow Falafel Sandwich, and Passion Fruit Semifreddo.",
+        "Gluten-free diners can choose from Panang curries, Nasi Goreng, Scandi Smoked Salmon, Byron Bay Brunch, halloumi fries, and dedicated GF burger buns and breads, though kitchens handle gluten and cannot guarantee zero cross-contamination."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Loungers (Lounge) cost in the UK?",
+      "answer": "All-day brunch dishes typically cost £6.95 to £13.75 (or £16.85 for the Big Lounge Breakfast), toasties and flatbreads are £8.25 to £11.25, and burgers or mains generally range from £13.50 to £17.95. Tapas plates are £5.50 each or three for £14.50."
+    },
+    {
+      "question": "Is brunch served all day at Lounge café bars?",
+      "answer": "Yes. Unlike many UK chains that stop serving breakfast at midday, Loungers serves its full Brunch section all day until kitchen close."
+    },
+    {
+      "question": "Do I need to book a table at Loungers?",
+      "answer": "Loungers operates primarily on a walk-in basis for parties of six or fewer, keeping tables available for neighbourhood drop-ins. Larger groups can enquire directly with their local Lounge for bookings."
+    },
+    {
+      "question": "Does Loungers have separate vegan and gluten-free menus?",
+      "answer": "Yes. Every Lounge provides dedicated Vegan, Gluten-Free, Milk-Free, and Egg-Free menus, as well as an online allergen tool on thelounges.co.uk."
+    },
+    {
+      "question": "Is Loungers UK halal?",
+      "answer": "Loungers does not operate as a halal-certified chain in the UK. Diners seeking halal options usually choose from the extensive vegetarian, vegan, and fish dishes on the all-day menu."
+    },
+    {
+      "question": "Does Loungers have a kids menu?",
+      "answer": "Yes. The Little Loungers kids menu includes child-sized mains such as mini burgers, macaroni cheese, and sausages, accompanied by a free hummus snack pot and Cawston Press juice drink."
+    }
+  ],
+  "locations": {
+    "summary": "Founded in Bristol in 2002, Loungers Ltd operates over 260 Lounge café bars across England and Wales (part of a wider group of 325 sites including Cosy Club and Brightside as of late 2026). Every Lounge has an individual local name and eclectic neighbourhood interior, typically opening daily from 9:00 AM until 10:00 PM or 11:00 PM.",
+    "branches": [
+      "The Lounge — 249 North Street, Bedminster, Bristol, BS3 1JN (The original 2002 Lounge).",
+      "Puerto Lounge — 34–38 Commercial Road, Exeter Quay, EX2 4AE.",
+      "Benito Lounge — 595–597 Wilbraham Road, Chorlton, Manchester, M21 9AN.",
+      "Fino Lounge — 49 Merthyr Road, Whitchurch, Cardiff, CF14 1DD.",
+      "Truro Lounge — 12 Princes Street, Truro, Cornwall, TR1 2ES."
+    ]
+  },
+  "relatedSlugs": [
+    "bills",
+    "nandos",
+    "las-iguanas",
+    "jd-wetherspoon"
+  ],
+  "sources": [
+    "https://thelounges.co.uk/puerto/menus/",
+    "https://thelounges.co.uk/whats-on/autumn-winter-2026-menu/",
+    "https://thelounges.co.uk/little-loungers/",
+    "https://loungers.co.uk/about/"
+  ],
+  "stats": {
+    "totalItems": 58,
+    "totalSections": 7,
+    "minPrice": 3.95,
+    "maxPrice": 22.5,
+    "avgMainPrice": 12.21,
+    "avgCalories": 732,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 31,
+    "veganCount": 15,
+    "gfCount": 17
+  }
+}
