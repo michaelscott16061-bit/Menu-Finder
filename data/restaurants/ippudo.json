@@ -1,0 +1,774 @@
+{
+  "slug": "ippudo",
+  "legacySlug": null,
+  "name": "Ippudo",
+  "cuisine": "Kebab, Middle Eastern & Chicken",
+  "cuisineSlug": "kebab-middle-eastern-and-chicken",
+  "subCuisines": [
+    "Japanese",
+    "Hakata Tonkotsu Ramen",
+    "Ramen Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£16–£26",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Ippudo UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "View the latest Ippudo London UK menu with verified GBP dine-in prices for Shiromaru Classic, Akamaru Modern, Karaka-Men, Veggie Ramen, Hirata Buns, curry & sides.",
+  "summary": "Ippudo is the globally renowned Hakata ramen chain founded in Fukuoka, Japan in 1985 by Shigemi Kawahara, operating five London restaurants across Central Saint Giles, Canary Wharf, Villiers Street, Goodge Street, and Essex Road. Famous for its 18-hour silky tonkotsu pork broth, homemade thin noodles with custom firmness, and pillowy Hirata steamed buns, classic ramen bowls cost £13.50–£15.50 dine-in (£21.00–£24.50 for fully loaded Specials).",
+  "sections": [
+    {
+      "id": "tonkotsu-ramen",
+      "title": "Tonkotsu Ramen",
+      "description": "Ippudo's signature 18-hour silky Hakata pork broth with homemade thin straight noodles (choose Soft, Medium, Firm, or Very Firm). Dine-in prices shown; takeaway 'TO GO' bowls start from £11.50.",
+      "items": [
+        {
+          "name": "Shiromaru Classic",
+          "description": "Original creamy tonkotsu pork broth with homemade thin noodles, pork belly chashu, sesame kikurage mushrooms, bean sprouts, and spring onions.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Shiromaru Tamago",
+          "description": "Shiromaru Classic tonkotsu ramen topped with a soft-boiled soy-marinated nitamago egg.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Shiromaru Chashu",
+          "description": "Shiromaru Classic served with an extra portion of slow-simmered pork belly chashu.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Shiromaru Special",
+          "description": "Shiromaru Classic loaded with extra pork belly chashu, nitamago egg, bean sprouts, spring onions, kikurage mushrooms, and roasted nori seaweed.",
+          "priceText": "£22.50",
+          "priceMin": 22.5,
+          "priceMax": 22.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Loaded"
+          ]
+        },
+        {
+          "name": "Akamaru Modern",
+          "description": "Creamy tonkotsu broth enhanced with Ippudo's secret umami-dama blended miso paste and fragrant black garlic oil, pork belly chashu, bean sprouts, kikurage mushrooms, and spring onions.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Akamaru Tamago",
+          "description": "Akamaru Modern ramen topped with a soy-marinated soft-boiled nitamago egg.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Akamaru Special",
+          "description": "Akamaru Modern loaded with extra pork belly chashu, nitamago egg, bean sprouts, spring onions, kikurage mushrooms, and nori seaweed.",
+          "priceText": "£23.50",
+          "priceMin": 23.5,
+          "priceMax": 23.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Loaded"
+          ]
+        },
+        {
+          "name": "Karaka-Men",
+          "description": "Original tonkotsu broth and thin noodles topped with spicy 'Karaka' miso paste, pork belly chashu, bean sprouts, kikurage mushrooms, spring onions, sansho pepper, and garlic oil.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Karaka Tamago",
+          "description": "Spicy Karaka-Men tonkotsu ramen topped with a marinated soft-boiled nitamago egg.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Karaka Special",
+          "description": "Karaka-Men loaded with extra pork belly chashu, nitamago egg, bean sprouts, spring onions, kikurage mushrooms, and nori seaweed.",
+          "priceText": "£24.50",
+          "priceMin": 24.5,
+          "priceMax": 24.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Loaded"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "veggie-ramen",
+      "title": "Vegetarian Ramen",
+      "description": "Homemade medium-thin noodles in a rich seaweed and mushroom dashi broth enriched with miso paste and fragrant garlic oil.",
+      "items": [
+        {
+          "name": "Veggie Ramen",
+          "description": "Mushroom and kelp dashi broth with special-blended miso paste, garlic oil, bean sprouts, sesame kikurage mushrooms, spring onions, and marinated fried tofu.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Veggie Tamago",
+          "description": "Ippudo's Veggie Ramen topped with a soft-boiled soy-marinated nitamago egg.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Veggie Special",
+          "description": "Veggie Ramen loaded with extra fried tofu, nitamago egg, bean sprouts, spring onions, kikurage mushrooms, and nori seaweed.",
+          "priceText": "£21.00",
+          "priceMin": 21,
+          "priceMax": 21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spicy Veggie Ramen",
+          "description": "Seaweed and mushroom dashi broth spiced with Karaka miso paste, sansho pepper, fragrant garlic oil, fried tofu, bean sprouts, kikurage mushrooms, and spring onions.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy",
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Spicy Veggie Special",
+          "description": "Spicy Veggie Ramen loaded with extra fried tofu, nitamago egg, bean sprouts, spring onions, kikurage mushrooms, and nori seaweed.",
+          "priceText": "£22.00",
+          "priceMin": 22,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ramen-toppings-and-kaedama",
+      "title": "Kaedama & Ramen Toppings",
+      "description": "Customise your bowl with extra noodles (kaedama) or additional traditional ramen toppings.",
+      "items": [
+        {
+          "name": "Kaedama (Extra Noodles)",
+          "description": "An extra freshly cooked portion of thin straight noodles to add to your remaining ramen broth.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Nitamago (Marinated Soft-Boiled Egg)",
+          "description": "Soy-marinated soft-boiled ramen egg (Onsen poached egg also £2.00).",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pork Belly Chashu (4 Slices)",
+          "description": "Four slices of Ippudo's slow-simmered soy-braised pork belly chashu.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Karaka Miso Paste",
+          "description": "Homemade spicy miso paste to add heat and umami to any bowl.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Ajikiku (Sesame Kikurage Mushrooms)",
+          "description": "Seasoned wood-ear mushrooms tossed with sesame.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Nori (Roasted Seaweed)",
+          "description": "Crisp roasted nori seaweed sheets.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hirata-buns",
+      "title": "Hirata Buns",
+      "description": "Ippudo's famous pillowy steamed bao buns served individually (£4.50), as a pair (£8.00), or as a trio (£12.00).",
+      "items": [
+        {
+          "name": "Pork Belly Chashu Hirata Bun (1pc / 2pcs / 3pcs)",
+          "description": "Melt-in-the-mouth braised pork belly chashu with crisp lettuce, sweet & spicy sauce, and Japanese mayo in a steamed Hirata bun.",
+          "priceText": "£4.50–£12.00",
+          "priceMin": 4.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Chicken Katsu Hirata Bun (1pc / 2pcs / 3pcs)",
+          "description": "Crispy chicken cutlet with shredded lettuce and Japanese mayo in a fluffy steamed bun.",
+          "priceText": "£4.50–£12.00",
+          "priceMin": 4.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Veggie Croquette Hirata Bun (1pc / 2pcs / 3pcs)",
+          "description": "Crispy vegetable croquette with shredded lettuce and Japanese mayo in a steamed Hirata bun.",
+          "priceText": "£4.50–£12.00",
+          "priceMin": 4.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Sweet Chilli Shrimp Hirata Bun (1pc / 2pcs / 3pcs)",
+          "description": "Panko-breaded crispy prawn with shredded lettuce and sweet chilli mayonnaise in a steamed bun.",
+          "priceText": "£4.50–£12.00",
+          "priceMin": 4.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "donburi-and-curry-rice",
+      "title": "Donburi & Japanese Curry Rice",
+      "description": "Hearty rice bowls and vegetable-based Japanese curries served with steamed Japanese white rice.",
+      "items": [
+        {
+          "name": "Chashu Don",
+          "description": "Steamed rice topped with pork belly chashu in sweet and spicy sauce, Japanese mayo, shredded lettuce, spring onions, and sesame seeds.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Inferno Chicken Don",
+          "description": "Crispy chicken kara-age tossed in extra spicy sauce over rice with lettuce, Japanese mayo, spring onions, red ginger, and sesame.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chicken Katsu Don",
+          "description": "Crispy chicken cutlet over steamed rice with special katsu sauce, shredded lettuce, red ginger, spring onions, and sesame.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tofu Don",
+          "description": "Sweet-and-spicy marinated tofu and shiitake mushrooms over rice with lettuce, Japanese mayo, spring onions, and sesame.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Plain Japanese Curry Rice",
+          "description": "Homemade vegetable-based Japanese curry sauce served with steamed white rice.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Chicken Katsu Curry Rice",
+          "description": "Homemade Japanese curry sauce with steamed rice and crispy breaded chicken katsu.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pork Chashu Curry Rice",
+          "description": "Japanese curry rice topped with tender braised pork belly chashu.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veggie Croquette Curry Rice",
+          "description": "Japanese curry rice topped with a golden crispy vegetable croquette.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otsumami-appetisers",
+      "title": "Otsumami (Japanese Appetisers)",
+      "description": "Small plates and crispy bar snacks designed to enjoy before or alongside your ramen.",
+      "items": [
+        {
+          "name": "Salted Edamame",
+          "description": "Boiled green edamame soybeans tossed with sea salt.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Goma Q",
+          "description": "Crunchy Japanese cucumber drizzled with homemade roasted sesame dressing (Spicy Goma Q £6.50).",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spicy Otsumami Menma",
+          "description": "Seasoned bamboo shoots dressed in homemade Japanese chilli oil.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Crispy Gyoza (5pcs)",
+          "description": "Deep-fried Japanese chicken and vegetable dumplings served with sweet chilli mayo dip (Vegetarian 4pcs £8.00).",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Home-Made Chicken Kara-Age (3pcs / 6pcs)",
+          "description": "Ippudo-style juicy Japanese fried chicken bites.",
+          "priceText": "£6.50–£9.50",
+          "priceMin": 6.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Age-Takoyaki (5pcs)",
+          "description": "Crisp fried octopus batter balls topped with takoyaki sauce, Japanese mayo, green seaweed, and bonito flakes.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Wings (5pcs)",
+          "description": "Crispy deep-fried chicken wings glazed in BBQ Sauce or spicy Inferno Sauce.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Desserts & Drinks",
+      "description": "Mochi ice cream, homemade matcha brownie, Japanese green teas, soft drinks, and bottled Japanese lagers.",
+      "items": [
+        {
+          "name": "Mochi Ice Cream (1pc / 3pcs / 5pcs)",
+          "description": "Soft rice-cake mochi filled with Vanilla, Mango, Raspberry, Chocolate, or Green Tea ice cream.",
+          "priceText": "£2.00–£8.00",
+          "priceMin": 2,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Dessert"
+          ]
+        },
+        {
+          "name": "Matcha Brownie",
+          "description": "Homemade Japanese matcha green tea brownie with dark chocolate.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Dessert"
+          ]
+        },
+        {
+          "name": "Japanese Hot Tea (Sencha or Houjicha)",
+          "description": "Brewed Japanese Sencha green tea or roasted Houjicha tea.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soft Drinks (Coke, Diet Coke, 7Up, Iced Green Tea)",
+          "description": "Chilled soft drink served with ice.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Asahi Super Dry / Kirin Ichiban / Sapporo (330ml)",
+          "description": "Chilled 330ml bottle of authentic Japanese lager.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "ramen-craft-and-ordering",
+      "title": "How to Order at Ippudo London: Noodle Firmness & Kaedama",
+      "paragraphs": [
+        "Like traditional Hakata ramen bars in Fukuoka, Ippudo lets diners choose their exact noodle texture: Soft (Yawa), Medium (Futsu), Firm (Kata), or Very Firm (Bari Kata). Firm is the classic Hakata choice because thin alkaline wheat noodles continue to soften gently in the hot broth.",
+        "If you still have broth left halfway through your bowl, order Kaedama (£2.00) for a fresh portion of noodles cooked in under a minute. Note that Ippudo London does not pack leftover dine-in ramen for takeaway, though selected branches offer a dedicated 'TO GO' menu via Deliveroo starting from £11.50 for Shiromaru TO GO."
+      ],
+      "bullets": [
+        "Best value mains: Plain Japanese Curry Rice (£9.00), Veggie Croquette Curry (£10.00), and Shiromaru Classic (£13.50).",
+        "Ordering three Hirata Buns together (£12.00) saves £1.50 compared with buying three single buns (£4.50 each).",
+        "A discretionary 12.5% service charge is added to dine-in bills at London branches."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegetarian, Vegan, Gluten-Free & Halal Notes",
+      "paragraphs": [
+        "Ippudo's core Shiromaru, Akamaru, and Karaka-Men broths are slow-cooked pork bone (tonkotsu) stocks, so Ippudo is not halal-certified. However, vegetarians have strong choices including Veggie Ramen (£14.50) and Spicy Veggie Ramen (£15.50) made with mushroom and kelp dashi, plus Tofu Don, Veggie Croquette Curry, and Veggie Croquette Hirata Buns.",
+        "Ippudo UK does not publish official calorie figures online and its ramen noodles contain wheat gluten; diners with coeliac disease or severe allergies should check directly with restaurant staff before ordering."
+      ],
+      "bullets": [
+        "Top vegetarian picks: Veggie Ramen (£14.50), Spicy Veggie Ramen (£15.50), Goma Q (£5.50), and Salted Edamame (£4.50).",
+        "All five UK Ippudo branches are located in Greater London, so prices reflect London dining rates."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does ramen cost at Ippudo UK?",
+      "answer": "Dine-in ramen bowls at Ippudo London cost £13.50 for Shiromaru Classic, £14.50 for Akamaru Modern or Veggie Ramen, and £15.50 for Karaka-Men or Spicy Veggie Ramen. Fully loaded Special bowls with extra chashu, marinated egg, and seaweed range from £21.00 to £24.50. Takeaway 'TO GO' bowls on Deliveroo start from £11.50."
+    },
+    {
+      "question": "Where are Ippudo's UK restaurants located?",
+      "answer": "Ippudo operates five branches in London: Central Saint Giles (Holborn), Canary Wharf (Crossrail Place), Villiers Street (Charing Cross/Embankment), Goodge Street (Fitzrovia), and Essex Road (Islington). There are currently no branches outside London."
+    },
+    {
+      "question": "What is the difference between Shiromaru, Akamaru, and Karaka-Men?",
+      "answer": "Shiromaru Classic is Ippudo's original, clean-tasting creamy tonkotsu pork broth. Akamaru Modern deepens that broth with blended miso paste (umami-dama) and fragrant black garlic oil. Karaka-Men adds spicy Karaka miso paste and tingling sansho pepper for heat."
+    },
+    {
+      "question": "Does Ippudo London have vegetarian or vegan options?",
+      "answer": "Yes. Vegetarian dishes include Veggie Ramen, Spicy Veggie Ramen, Tofu Don, Plain and Veggie Croquette Japanese Curry, Veggie Croquette Hirata Buns, Salted Edamame, and Goma Q cucumber. Ask staff regarding vegan suitability for specific miso sauces and noodle recipes."
+    },
+    {
+      "question": "Is Ippudo UK halal or gluten-free?",
+      "answer": "No, Ippudo UK is not halal because its signature broths are pork-based and alcohol is served. Its ramen noodles are made from wheat flour, so the menu is not suitable for strict gluten-free diets."
+    },
+    {
+      "question": "Does Ippudo publish calorie counts in the UK?",
+      "answer": "No, Ippudo UK operates five London sites (below England's 250-employee mandatory calorie-labelling threshold) and does not publish official UK calorie counts online."
+    }
+  ],
+  "locations": {
+    "summary": "Ippudo operates five UK restaurants, all in London — spanning the West End, Fitzrovia, Charing Cross, Islington, and Canary Wharf. Most sites open from 12:00 PM to 9:00 PM (until 9:30 PM on Fridays and Saturdays, and 8:00 PM on Sundays); Goodge Street and Central Saint Giles may operate split lunch/dinner hours on weekdays.",
+    "branches": [
+      "3 Central Saint Giles Piazza, St Giles High Street, London, WC2H 8AG — Original London flagship near Tottenham Court Road.",
+      "Unit CR28, Level Minus One, 1 Crossrail Place, Canary Wharf, London, E14 5AR — Docklands restaurant in the Crossrail retail mall.",
+      "31A Villiers Street, London, WC2N 6ND — Central branch between Charing Cross and Embankment stations.",
+      "40 Goodge Street, Fitzrovia, London, W1T 2QP — West End branch just off Tottenham Court Road.",
+      "196 Essex Road, Islington, London, N1 8LZ — North London neighbourhood branch."
+    ]
+  },
+  "relatedSlugs": [
+    "wagamama",
+    "marugame-udon",
+    "itsu",
+    "yo-sushi"
+  ],
+  "sources": [
+    "https://www.ippudo.co.uk/menu/",
+    "http://www.ippudo.co.uk/wordpress/wp-content/uploads/2024/05/VS-Grand-Menu-Revised20240408-.pdf",
+    "https://stores.ippudo.com/en_gb/united-kingdom/city-of-london/london",
+    "https://deliveroo.co.uk/menu/london/fitzrovia/ippudo"
+  ],
+  "stats": {
+    "totalItems": 45,
+    "totalSections": 7,
+    "minPrice": 1.5,
+    "maxPrice": 24.5,
+    "avgMainPrice": 14.39,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 22,
+    "veganCount": 8,
+    "gfCount": 0
+  }
+}

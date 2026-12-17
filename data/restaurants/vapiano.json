@@ -1,0 +1,959 @@
+{
+  "slug": "vapiano",
+  "legacySlug": null,
+  "name": "Vapiano",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Fresh Handmade Pasta",
+    "Sourdough Pizza",
+    "Italian Fast-Casual"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£24",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Vapiano UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Vapiano UK menu with 55 dishes, verified GBP prices, handmade fresh pasta, light sourdough pizza, risotto, vegan & halal-meat options.",
+  "summary": "Vapiano is a fast-casual Italian restaurant chain operating four UK sites in London and Manchester, known for making fresh egg-free pasta daily in-house and cooking every pasta, risotto, and light sourdough pizza to order in open kitchens. Main pasta and pizza dishes typically cost £11.95 to £16.95 (with Go Grande pasta upgrades around £16.40–£21.40), and students and NHS staff receive 20% off every day.",
+  "sections": [
+    {
+      "id": "starters-and-sides",
+      "title": "To Start, Share & Sides",
+      "description": "Freshly baked sourdough garlic breads, handmade dough balls, bruschetta, and grilled chicken skewers.",
+      "items": [
+        {
+          "name": "Ciabatta",
+          "description": "Two slices of freshly baked Italian ciabatta.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Italian Olives",
+          "description": "Green and black Italian olives marinated in fresh garlic and basil.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Dough Balls",
+          "description": "Handmade dough balls finished with Italian cheese and served with basil aioli dip.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic Bread",
+          "description": "Light sourdough pizza garlic bread brushed with garlic butter (vegan on request).",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Classic Bruschetta",
+          "description": "Toasted ciabatta topped with marinated heirloom tomatoes, fresh basil, and extra virgin olive oil.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle Dough Balls",
+          "description": "Handmade dough balls with truffle crumb, Italian cheese, and truffle oil, served with truffle aioli.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Garlic Bread",
+          "description": "Sourdough pizza garlic bread topped with melted mozzarella and garlic butter.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Gamberetti Bruschetta",
+          "description": "Toasted ciabatta topped with grilled king prawns, marinated heirloom tomatoes, and fresh basil.",
+          "priceText": "£8.85",
+          "priceMin": 8.85,
+          "priceMax": 8.85,
+          "caloriesText": "345 kcal",
+          "calories": 345,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Limone Chicken Skewers",
+          "description": "Lemon-marinated chicken breast skewers served with basil aioli dip and fresh rocket.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Harissa Chicken Skewers",
+          "description": "Spicy harissa-marinated chicken breast skewers served with aioli dip and fresh rocket.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy",
+            "Halal meat (shared kitchen)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fresh-pasta",
+      "title": "Handmade Fresh Pasta",
+      "description": "Egg-free pasta extruded fresh every morning from durum wheat semolina and water, cooked to order with your choice of shape (gluten-free penne and courgette zoodles also available; Go Grande upgrades +£3.95–£4.45).",
+      "items": [
+        {
+          "name": "Pasta Alla Vodka",
+          "description": "Creamy Italian tomato sauce infused with fresh garlic and vodka.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "All'arrabbiata",
+          "description": "House Italian tomato sauce with roasted cherry tomatoes, fresh chilli, and garlic.",
+          "priceText": "£12.75",
+          "priceMin": 12.75,
+          "priceMax": 12.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Pomodoro",
+          "description": "House Italian tomato sauce with roasted cherry tomatoes and garlic, finished with Fior di Latte cheese.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Pesto Basilico",
+          "description": "Fresh basil pesto tossed with handmade pasta and toasted pine nuts.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Crema di Funghi",
+          "description": "Fresh mushrooms, garlic, and Gran Levanto cheese in a herby porcini cream sauce.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Vegan Crema di Funghi",
+          "description": "Plant-based version of Vapiano's mushroom and garlic porcini cream pasta.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Carbonara",
+          "description": "Crisp pancetta cooked in Vapiano's classic carbonara sauce of free-range egg yolk, cream, and Italian cheese.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "935 kcal",
+          "calories": 935,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Bolognese",
+          "description": "Classic slow-simmered beef Bolognese with red wine and fresh basil.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Vegan Bolognese",
+          "description": "Rich plant-based Bolognese ragù cooked with tomatoes, herbs, and fresh basil.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Chicken Alfredo",
+          "description": "Tender chicken breast, mushrooms, and sweet onions in a velvety cream sauce (vegan version also £15.95).",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option",
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Marry Me Chicken",
+          "description": "Chicken breast, sun-blushed tomatoes, onions, spinach, and spices in a herby cream and tomato sauce.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Pollo e Gamberetti",
+          "description": "Chicken breast, king prawns, onions, fresh chilli, tomato sauce, cream, and fresh parsley.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Pasta Porcini e Tartufo",
+          "description": "Porcini mushroom and truffle cream sauce topped with crispy prosciutto ham.",
+          "priceText": "£16.25",
+          "priceMin": 16.25,
+          "priceMax": 16.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pollo Piccante",
+          "description": "Chicken breast with pak choi, red and yellow peppers, and Vapiano's sweet and tangy chilli sauce.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Gamberetti e Spinaci",
+          "description": "King prawns, cherry tomatoes, and baby spinach in a creamy basil pesto sauce.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Hot Smoked Salmon Pasta",
+          "description": "Flaked hot smoked salmon, garlic, baby spinach, and fresh lemon in a herby cream sauce.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Beef Shin Ragu",
+          "description": "Slow-braised beef shin ragù tossed with fresh handmade pasta.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Halal meat (shared kitchen)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sourdough-pizza",
+      "title": "Light Sourdough Pizza",
+      "description": "Hand-stretched light sourdough pizzas baked to order with Emilia-Romagna tomato sauce and fresh toppings.",
+      "items": [
+        {
+          "name": "Marinara",
+          "description": "House Italian tomato sauce topped with fresh garlic and basil leaves.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Margherita",
+          "description": "Italian tomato sauce, melted mozzarella, and fresh basil (vegan cheese available on request).",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "1030 kcal",
+          "calories": 1030,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Funghi",
+          "description": "Tomato sauce topped with sliced shiitake mushrooms and smoked mozzarella.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diavola",
+          "description": "Tomato sauce, mozzarella, Calabrian 'nduja, pepperoni, fresh chilli, burrata cream chilli oil, and Calabrian chilli flakes.",
+          "priceText": "£15.25",
+          "priceMin": 15.25,
+          "priceMax": 15.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Hawaiian",
+          "description": "Tomato sauce, mozzarella, cotto ham, caramelised golden pineapple, and fresh parsley.",
+          "priceText": "£15.25",
+          "priceMin": 15.25,
+          "priceMax": 15.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Quattro Formaggi",
+          "description": "Tomato sauce topped with goat's cheese, Gorgonzola Piccante, mozzarella, and Gran Levanto cheese.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pizza Crudo e Tartufo",
+          "description": "Truffle cream base, Fior di Latte, porcini mushrooms, truffle carpaccio, Parma ham, chives, and truffle oil.",
+          "priceText": "£16.25",
+          "priceMin": 16.25,
+          "priceMax": 16.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pepperoni",
+          "description": "Tomato sauce, mozzarella, and crisp pepperoni slices (halal pepperoni available on request; hot honey +£0.95).",
+          "priceText": "£16.75",
+          "priceMin": 16.75,
+          "priceMax": 16.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal option"
+          ]
+        },
+        {
+          "name": "BBQ Pollo",
+          "description": "BBQ tomato sauce, marinated chicken breast, pickled red onions, smoked mozzarella, and BBQ drizzle (vegan version also £16.95).",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option",
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Nonna's Hot One",
+          "description": "Tomato sauce, mozzarella, pepperoni, jalapeños, and pickled red onions (halal option available on request).",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Pesto e Pollo",
+          "description": "Basil pesto base topped with marinated chicken breast, sun-blushed tomatoes, pine nuts, rocket, and mozzarella.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Prosciutto e Funghi",
+          "description": "Tomato sauce, mozzarella, cotto ham, crispy prosciutto, mushrooms, chives, and Gran Levanto cheese.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "risotto-and-insalata",
+      "title": "Risotto & Insalata",
+      "description": "Made-to-order Arborio risottos and crisp Italian salads tossed with house dressings.",
+      "items": [
+        {
+          "name": "Risotto Crema di Funghi",
+          "description": "Arborio rice cooked with fresh mushrooms, garlic, and Gran Levanto cheese in a herby mushroom cream sauce (vegan on request).",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Risotto Chicken Alfredo",
+          "description": "Creamy Arborio risotto with chicken breast, mushrooms, and sweet onions (vegan on request).",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Vegan option",
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Risotto Gamberetti e Spinaci",
+          "description": "Creamy pesto risotto with king prawns, cherry tomatoes, and baby spinach.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Caesar Salad",
+          "description": "Baby gem lettuce tossed with traditional Caesar dressing, ciabatta croutons, and Gran Levanto cheese.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Caesar Pollo Salad",
+          "description": "Grilled chicken breast pieces over baby gem lettuce with Caesar dressing, ciabatta croutons, and Gran Levanto cheese.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Halal meat (shared kitchen)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolci-and-kids",
+      "title": "Dolci, Gelato & Kids Menu",
+      "description": "Handmade Italian desserts, artisan gelato and sorbetto, plus Vapiano's £8.95 children's meal deal.",
+      "items": [
+        {
+          "name": "Tiramisú",
+          "description": "Classic handmade mascarpone and Illy espresso tiramisú (upgrade to Pistachio Tiramisú +£1.00).",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate Brownie",
+          "description": "Warm double chocolate brownie with vanilla ice cream and chocolate sauce (pistachio upgrade +£1.00).",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Two Scoops of Italian Gelato or Sorbetto",
+          "description": "Choose two scoops from Vanilla, Chocolate, Pistachio, Birthday Cake, vegan Salted Caramel Gelato, or Lemon Sorbetto.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "225 kcal",
+          "calories": 225,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Coconut Shell Sorbetto",
+          "description": "Creamy coconut sorbetto served in its natural coconut shell.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kids Meal (Main & Drink)",
+          "description": "Child-sized Margherita, Pepperoni, or Prosciutto pizza, or Pomodoro, Pesto, Butter & Cheese, or Bolognese pasta, served with a drink.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Vegetarian option",
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Soft Drinks, Beer & Wine",
+      "description": "Chilled soft drinks, Italian beers, and wines (bar cocktails and prosecco also available when dining in).",
+      "items": [
+        {
+          "name": "Canned Coca-Cola Classic",
+          "description": "Chilled 330ml can of Coca-Cola Classic.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Canned Diet Coke",
+          "description": "Chilled 330ml can of sugar-free Diet Coke.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Canned Fanta Orange",
+          "description": "Chilled 330ml can of sparkling Fanta Orange.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "63 kcal",
+          "calories": 63,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Canned Appletiser",
+          "description": "Sparkling 100% pressed apple juice.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "118 kcal",
+          "calories": 118,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Canned Birra Moretti",
+          "description": "Chilled Italian lager.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Copper Crew Canned Wine (Red or White)",
+          "description": "Single-serve canned Italian-style red or white wine.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "loyalty-and-discounts",
+      "title": "Vapiano Lovers App, Student & NHS Discounts",
+      "paragraphs": [
+        "Vapiano UK operates a digital QR table-ordering model where guests choose a seat, personalise their pasta or pizza on their phone (extra chilli, no garlic, gluten-free pasta, or Go Grande portion upgrades), and have dishes delivered to the table. Cash and American Express are not accepted; payment is by Visa, Mastercard, Apple Pay, or Google Pay.",
+        "Students and NHS staff get 20% off the total bill all day, every day. Regular diners can also download the Vapiano Lovers UK app to earn 10 points per £1 spent (redeemable from 250 points for free sides or £10 gift cards) plus a 30% off reward after their first app order."
+      ],
+      "bullets": [
+        "All handmade pasta is egg-free, making vegan swaps straightforward across multiple sauces.",
+        "An optional 10% service charge is added to dine-in bills and can be removed in the ordering app or by staff.",
+        "Vappy Hour and weekday lunch promotions run at selected times across London and Manchester."
+      ]
+    },
+    {
+      "id": "halal-vegan-and-gluten-free",
+      "title": "Halal Status, Vegan Swaps & Gluten-Free Options",
+      "paragraphs": [
+        "Vapiano UK states on its official FAQ that its chicken and fillet beef are certified halal — and marks eligible dishes with an 'H' icon on its menu (with halal pepperoni available on request for Pepperoni and Nonna's Hot One pizzas). However, Vapiano is not an officially certified halal restaurant overall because pork (pancetta, ham, prosciutto) and alcohol are handled in the same kitchens.",
+        "Gluten-free diners can request gluten-free penne, courgette zoodles, or Arborio risotto, and chefs follow a dedicated allergen procedure using clean utensils and unopened stock when notified."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Vapiano UK cost?",
+      "answer": "Most handmade pasta dishes and light sourdough pizzas cost £11.95 to £16.95, starters and garlic breads are £4.50 to £8.95, desserts are £5.50 to £6.95, and soft drinks are £3.75. Expect a typical spend of £15 to £24 per person, or less with the 20% student/NHS discount."
+    },
+    {
+      "question": "Is Vapiano UK halal?",
+      "answer": "Vapiano UK's chicken and fillet beef are certified halal (and halal pepperoni is available on request for selected pizzas), with eligible dishes marked 'H' on the menu. However, Vapiano clarifies that it is not an officially certified halal restaurant because non-halal ingredients are prepared in the same kitchens."
+    },
+    {
+      "question": "Does Vapiano offer student or NHS discounts?",
+      "answer": "Yes. Vapiano UK offers 20% off the total bill for both students and NHS staff all day, every day across its London and Manchester restaurants."
+    },
+    {
+      "question": "What vegan and gluten-free options does Vapiano serve?",
+      "answer": "Because Vapiano's fresh pasta is egg-free, vegan options include All'arrabbiata (£12.75), Vegan Crema di Funghi (£14.95), Vegan Bolognese (£15.95), Vegan Chicken Alfredo (£15.95), Marinara Pizza (£11.95), Vegan BBQ Pollo Pizza (£16.95), and Classic Bruschetta (£6.95). Gluten-free penne, courgette zoodles, and risottos are also available."
+    },
+    {
+      "question": "Where are Vapiano's UK restaurants located?",
+      "answer": "Vapiano operates four UK restaurants: three in London (Tower Bridge, Tottenham Court Road, and Paddington) and one in Manchester (The Corn Exchange)."
+    },
+    {
+      "question": "How does ordering and payment work at Vapiano?",
+      "answer": "Guests choose a table, scan the QR code to customise and order their dishes via Vapiano's online ordering platform, and pay digitally using Visa, Mastercard, Apple Pay, or Google Pay (cash and Amex are not accepted). Food is brought directly to your table as soon as it is cooked."
+    }
+  ],
+  "locations": {
+    "summary": "Vapiano operates four UK restaurants — three in central London (Tower Bridge, Tottenham Court Road, and Paddington) and one in Manchester city centre (The Corn Exchange). Branches generally open daily from 11:30 AM until 9:30 PM or 10:00 PM Sunday–Thursday and 10:30 PM or 11:00 PM on Fridays and Saturdays.",
+    "branches": [
+      "Unit 2, 1 Tower Bridge, London, SE1 2AA — Riverside flagship near Tower Bridge with outdoor seating and event space.",
+      "19–21 Great Portland Street / St Giles Square, Tottenham Court Road, London, WC2H 8AP — West End branch with outdoor terrace.",
+      "11–13 Praed Street, Paddington, London, W2 1NJ — Central London restaurant steps from Paddington Station.",
+      "13 The Corn Exchange, 98 Corporation Street, Manchester, M4 3TR — Two-floor Manchester city-centre restaurant near Victoria Station."
+    ]
+  },
+  "relatedSlugs": [
+    "carluccios",
+    "ask-italian",
+    "zizzi",
+    "pasta-evangelists"
+  ],
+  "sources": [
+    "https://uk.vapiano.com/menu/",
+    "https://uk.vapiano.com/faq/",
+    "https://uk.vapiano.com/restaurants/",
+    "https://menuspot.uk/menu/vapiano/"
+  ],
+  "stats": {
+    "totalItems": 55,
+    "totalSections": 6,
+    "minPrice": 3.5,
+    "maxPrice": 17.95,
+    "avgMainPrice": 13.6,
+    "avgCalories": 357,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 29,
+    "veganCount": 12,
+    "gfCount": 11
+  }
+}

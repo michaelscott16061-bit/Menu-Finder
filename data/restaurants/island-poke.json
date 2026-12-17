@@ -1,0 +1,781 @@
+{
+  "slug": "island-poke",
+  "legacySlug": null,
+  "name": "Island Poké",
+  "cuisine": "Fast Casual & Asian Street Food",
+  "cuisineSlug": "fast-casual-and-asian-street-food",
+  "subCuisines": [
+    "Hawaiian Poké",
+    "Sushi Bowls",
+    "Healthy Fast Casual"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£16",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Island Poké UK Menu, Prices & Allergens (2026) | MenuFinder",
+  "metaDescription": "Browse the Island Poké UK menu with 42 Hawaiian poké house bowls, Build Your Own Kaizen bowls, katsu sides, snacks, drinks, and verified GBP prices.",
+  "summary": "Island Poké is a UK Hawaiian-inspired fast-casual chain serving fresh sashimi-grade Scottish salmon, marinated ahi tuna, sweet chilli king prawns, katsu curry bowls, and vegan tofu poké across London and Brighton. House Bowls range from £9.95 to £14.95, Build Your Own Kaizen Bowls run £12.45 to £17.95 (1, 3, or 5 proteins), and diners can save 50% in the final 30 minutes before closing.",
+  "sections": [
+    {
+      "id": "house-bowls",
+      "title": "House Bowls",
+      "description": "Signature Hawaiian poké and warm Japanese katsu bowls served on your choice of sushi rice, brown rice, quinoa, green leaves, or tortilla chips.",
+      "items": [
+        {
+          "name": "Classic Ahi Tuna",
+          "description": "Marinated ahi tuna with pineapple, wakame seaweed, smashed avocado, spring onion, sesame seeds, and shoyu sauce.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lomi Lomi Salmon",
+          "description": "Marinated Scottish salmon with pico de gallo, sweet mango, cucumber salad, sesame seeds, and miso yuzu sauce.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Big Kahuna",
+          "description": "Double-fish signature bowl with salmon and marinated tuna, smashed avocado, pickled cucumber, pickled ginger, mango, red chilli, sesame seeds, and miso yuzu sauce.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "High protein"
+          ]
+        },
+        {
+          "name": "King Prawns & Avocado",
+          "description": "Sweet chilli king prawns with pickled cucumber, smashed avocado, mango, carrots, furikake, and tiger milk mayo.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Katsu Curry",
+          "description": "Crispy breaded chicken katsu with Japanese pickled cabbage, fresh coriander, sesame seeds, and warm Japanese curry sauce on your choice of base.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Teriyaki Tofu",
+          "description": "Organic tofu with pineapple, wakame seaweed, pickled red cabbage, spring onion, super seeds, and sweet teriyaki sauce.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pumpkin Katsu Curry",
+          "description": "Crispy vegan pumpkin katsu croquette with coriander, Japanese pickled salad, sesame seeds, and Japanese curry sauce.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "build-your-own-and-deals",
+      "title": "Build Your Own Kaizen Bowls & Meal Deals",
+      "description": "Customise your own poké bowl with 1, 3, or 5 proteins (extra protein +£2.50), or bundle a House Bowl with a snack and drink.",
+      "items": [
+        {
+          "name": "The Kaizen Bowl — Solo (1 Protein)",
+          "description": "Build-your-own poké bowl with one protein (salmon, tuna, Lomi Lomi salmon, swicy prawns, crab salad, organic tofu, chicken katsu, or pumpkin katsu), base, toppings, crunch, and sauce.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Customisable",
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "The Kaizen Bowl — Trio (3 Proteins)",
+          "description": "Build-your-own poké bowl choosing three proteins on your preferred base with fresh toppings, crunch, and sauce.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "High protein",
+            "Customisable"
+          ]
+        },
+        {
+          "name": "The Kaizen Bowl — Five Way (5 Proteins)",
+          "description": "High-protein build-your-own poké bowl loaded with five protein choices plus base, toppings, finishings, and sauce.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "High protein",
+            "Customisable"
+          ]
+        },
+        {
+          "name": "Poké Meal for One",
+          "description": "Value bundle including any House Bowl, one selected snack or dessert, and one selected drink.",
+          "priceText": "£13.45",
+          "priceMin": 13.45,
+          "priceMax": 13.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Poké Meal for Two",
+          "description": "Sharing bundle including any two House Bowls, two selected snacks or desserts, and two selected drinks.",
+          "priceText": "£26.90",
+          "priceMin": 26.9,
+          "priceMax": 26.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-and-warm-sides",
+      "title": "Cold & Warm Sides",
+      "description": "Fresh Japanese-Hawaiian side salads, warming miso soup, and crispy katsu bites.",
+      "items": [
+        {
+          "name": "Chicken Katsu Bites",
+          "description": "Crispy breaded chicken katsu bites served with warm Japanese curry dipping sauce.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pumpkin Katsu Croquettes (x2)",
+          "description": "Two crispy vegan pumpkin katsu croquettes served with Japanese curry dipping sauce.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Miso Soup",
+          "description": "Traditional warming savoury Japanese miso broth (contains fish and soya).",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crab Salad",
+          "description": "Chilled savoury crab salad side pot.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smashed Avocado",
+          "description": "Portion of freshly smashed avocado topped with sliced red chilli.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wakame Seaweed Salad",
+          "description": "Hydrated wakame kaiso seaweed salad finished with toasted sesame seeds.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kimchi",
+          "description": "Tangy, spicy fermented Korean kimchi side pot.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Japanese Pickled Salad",
+          "description": "Crisp pickled vegetable salad in Japanese sesame dressing.",
+          "priceText": "£2.45",
+          "priceMin": 2.45,
+          "priceMax": 2.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Edamame Beans",
+          "description": "Steamed edamame beans lightly seasoned with Maldon sea salt.",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pickled Ginger",
+          "description": "Portion of sweet-and-tangy sushi-style pickled ginger.",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sauces",
+      "title": "House Sauces",
+      "description": "Extra pots of Island Poké's signature dressings and warm curry sauce.",
+      "items": [
+        {
+          "name": "Teriyaki Sauce",
+          "description": "Sweet and savoury shiitake teriyaki dressing pot.",
+          "priceText": "£0.50",
+          "priceMin": 0.5,
+          "priceMax": 0.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Miso Yuzu Sauce",
+          "description": "Bright citrusy yuzu and savoury miso dressing pot.",
+          "priceText": "£0.50",
+          "priceMin": 0.5,
+          "priceMax": 0.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Shoyu Sauce",
+          "description": "Classic Hawaiian-style soy dressing pot.",
+          "priceText": "£0.50",
+          "priceMin": 0.5,
+          "priceMax": 0.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tiger Milk Mayo",
+          "description": "Zesty Peruvian-inspired citrus chilli mayo.",
+          "priceText": "£0.50",
+          "priceMin": 0.5,
+          "priceMax": 0.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sriracha Mayo",
+          "description": "Creamy spicy chilli mayonnaise pot.",
+          "priceText": "£0.50",
+          "priceMin": 0.5,
+          "priceMax": 0.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Japanese Curry Sauce",
+          "description": "Warm, rich Japanese katsu curry sauce pot.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-snacks",
+      "title": "Desserts & Snacks",
+      "description": "Baked sweet treats, roasted crisps, corn chips, chocolate, and protein bars.",
+      "items": [
+        {
+          "name": "Double Chocolate Brownie",
+          "description": "Rich, fudgy baked double chocolate brownie.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Banana Bread",
+          "description": "Moist baked banana bread slice.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Simply Roasted Crisps",
+          "description": "Oven-roasted British crisps (Sea Salt & Cider Vinegar, Mature Cheddar, or Black Truffle).",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Manomasa Corn Chips",
+          "description": "Crunchy wholegrain corn tortilla chips (Chipotle & Lime or Serrano Chilli & Yucatan Honey).",
+          "priceText": "£2.15",
+          "priceMin": 2.15,
+          "priceMax": 2.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kind Nut Bar",
+          "description": "Whole-nut snack bar (Peanut Butter & Dark Chocolate or Caramel, Almond & Sea Salt).",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Barebells Protein Bar",
+          "description": "High-protein snack bar (Cookies & Cream or White Chocolate Salty Peanut).",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Tony's Chocolonely Bar",
+          "description": "Small Fairtrade chocolate bar (Milk Chocolate, Milk Caramel Sea Salt, or 51% Dark Almond Sea Salt).",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Drinks & Cold-Pressed Juices",
+      "description": "Iced teas, organic Lemonaid sodas, kombucha, prebiotic sodas, and cold-pressed juices.",
+      "items": [
+        {
+          "name": "Diet Coke (330ml Can)",
+          "description": "Chilled zero-sugar Diet Coke can.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Voss Water (Still or Sparkling)",
+          "description": "Chilled bottle of Voss still or sparkling water.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Marna Iced Tea (Lemon or Peach)",
+          "description": "Refreshing chilled iced tea in Lemon or Peach flavour.",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lemonaid Organic Soda",
+          "description": "Fairtrade organic sparkling fruit drink (Lime, Passion Fruit, or Blood Orange).",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Poppi Prebiotic Soda",
+          "description": "Light prebiotic sparkling soda (Orange or Strawberry Lemon).",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Juice Smith Cold-Pressed Juice",
+          "description": "Cold-pressed fruit and vegetable juices (Go Glow, Easy Green, Sun Kick, Orange, or Apple).",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Momo Kombucha",
+          "description": "Small-batch unfiltered organic kombucha (Ginger Lemon or Elderflower).",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-and-sustainability",
+      "title": "Island Poké Meal Deals, Embargo App & 50% Off Before Closing",
+      "paragraphs": [
+        "Island Poké offers several straightforward ways to bring down the cost of lunch. In-store diners can upgrade any poké bowl or hot broth into a meal by adding a selected fridge drink or snack for £3.25, while delivery apps list a Poké Meal for One at £13.45 (any House Bowl, snack or dessert, and selected drink) and a Poké Meal for Two at £26.90.",
+        "To combat food waste, Island Poké also runs a daily '50% Off Before We Close' initiative, discounting poké bowls, broths, and desserts by half price during the final 30 minutes before closing time. Direct ordering via the Embargo app also offers free delivery on orders over £15."
+      ],
+      "bullets": [
+        "Make it a Meal in-store: add a selected drink or snack for £3.25.",
+        "50% off poké bowls, broths, and desserts during the last 30 minutes before closing.",
+        "Build Your Own Kaizen Bowls let you choose 1 (£12.45), 3 (£13.95), or 5 (£17.95) proteins."
+      ]
+    },
+    {
+      "id": "dietary-allergens-calories",
+      "title": "Vegan, Gluten-Free & Calorie Information",
+      "paragraphs": [
+        "Island Poké's standard menu includes two dedicated vegan House Bowls — Teriyaki Tofu (£9.95) and Pumpkin Katsu Curry (£9.95) — alongside plant-based sides such as Pumpkin Katsu Croquettes, Edamame Beans, Wakame Seaweed Salad, and Smashed Avocado. Vegans can also build custom Kaizen Bowls with organic tofu or pumpkin katsu.",
+        "According to Island Poké's April 2026 Allergen Matrix, standard House Bowls contain gluten (primarily in shoyu, teriyaki, and katsu curry sauces). Diners avoiding gluten should build a custom Kaizen Bowl with sushi rice, brown rice, or leafy greens, plain salmon or tuna, fresh veg toppings, and Gluten Free Soy Sauce, noting that all kitchens handle all 14 major allergens. Island Poké does not publish per-bowl UK calorie counts on its menu PDF or delivery platforms, though it states poké bowls start from around 300 kcal."
+      ],
+      "bullets": [
+        "Two dedicated vegan House Bowls (£9.95) plus customisable vegan Kaizen Bowls.",
+        "Gluten Free Soy Sauce is available for custom bowls, though cross-contamination cannot be ruled out.",
+        "Exact per-bowl calorie counts are not published on Island Poké's UK menu."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a poké bowl at Island Poké UK?",
+      "answer": "House Bowls cost £9.95 for vegan bowls (Teriyaki Tofu and Pumpkin Katsu Curry), £10.95 for Chicken Katsu Curry, £11.95 for Classic Ahi Tuna, Lomi Lomi Salmon, and King Prawns & Avocado, and £14.95 for The Big Kahuna. Build Your Own Kaizen Bowls cost £12.45 (1 protein), £13.95 (3 proteins), or £17.95 (5 proteins)."
+    },
+    {
+      "question": "What vegan options are on the Island Poké menu?",
+      "answer": "Island Poké serves two dedicated vegan House Bowls — Teriyaki Tofu (£9.95) and Pumpkin Katsu Curry (£9.95) — plus vegan sides including Pumpkin Katsu Croquettes, Edamame Beans, Wakame Seaweed Salad, Japanese Pickled Salad, Smashed Avocado, and Pickled Ginger. You can also build a vegan Kaizen Bowl."
+    },
+    {
+      "question": "Are Island Poké bowls gluten-free?",
+      "answer": "Standard House Bowls contain gluten in their marinades or katsu coatings. However, you can build a gluten-free Kaizen Bowl using sushi rice, brown rice, or leafy greens, salmon or tuna, fresh toppings, and Gluten Free Soy Sauce. Because all 14 allergens are handled in Island Poké kitchens, strict coeliacs should exercise caution."
+    },
+    {
+      "question": "Does Island Poké publish calorie counts?",
+      "answer": "Island Poké notes on its website that poké bowls start from around 300 kcal, but as a smaller UK operator it does not publish individual calorie figures for each House Bowl or custom Kaizen combination on its UK menu PDF or delivery apps."
+    },
+    {
+      "question": "Does Island Poké offer any discounts or meal deals?",
+      "answer": "Yes. In-store you can add a selected drink or snack to any bowl for £3.25, delivery platforms offer a Poké Meal for One (£13.45) and Meal for Two (£26.90), and all sites offer 50% off poké, broths, and desserts during the final 30 minutes before closing."
+    },
+    {
+      "question": "Where are Island Poké locations in the UK?",
+      "answer": "Island Poké operates four flagship UK stores listed on its official site: Soho (8 Kingly Street), Bank (40 Bow Lane), Victoria (137 Victoria Street), and Brighton (38 West Street), with delivery and Click & Collect via Embargo, Deliveroo, and Uber Eats."
+    }
+  ],
+  "locations": {
+    "summary": "Island Poké operates four core UK sites across central London (Soho, Bank, and Victoria) and Brighton, offering dine-in, Click & Collect via the Embargo app, and delivery across central London and Brighton.",
+    "branches": [
+      "Brighton — 38 West Street, Brighton BN1 2RE (open daily 12:00–20:00).",
+      "London Soho — 8 Kingly Street, London W1B 5PQ (flagship West End site).",
+      "London Bank — 40 Bow Lane, London EC4M 9DT (Monday–Friday lunchtime hub).",
+      "London Victoria — 137 Victoria Street, Westminster, London SW1E 6RD (Monday–Friday)."
+    ]
+  },
+  "relatedSlugs": [
+    "itsu",
+    "wasabi",
+    "yo-sushi",
+    "leon"
+  ],
+  "sources": [
+    "https://www.islandpoke.com/propeller/uploads/sites/3/2026/10/IP-A4.pdf",
+    "https://www.islandpoke.com/propeller/uploads/sites/3/2026/04/IP-Allergen-Matrix-April-2026.pdf",
+    "https://www.islandpoke.com/our-food/",
+    "https://www.islandpoke.com/our-locations/",
+    "https://www.ubereats.com/gb/store/island-poke-bank/750_2-i1Svq47SywnKdUDw"
+  ],
+  "stats": {
+    "totalItems": 42,
+    "totalSections": 6,
+    "minPrice": 0.5,
+    "maxPrice": 26.9,
+    "avgMainPrice": 13.86,
+    "avgCalories": 1,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 28,
+    "veganCount": 19,
+    "gfCount": 14
+  }
+}

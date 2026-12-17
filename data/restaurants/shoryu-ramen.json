@@ -1,0 +1,807 @@
+{
+  "slug": "shoryu-ramen",
+  "legacySlug": null,
+  "name": "Shoryu Ramen",
+  "cuisine": "Kebab, Middle Eastern & Chicken",
+  "cuisineSlug": "kebab-middle-eastern-and-chicken",
+  "subCuisines": [
+    "Japanese",
+    "Hakata Tonkotsu Ramen",
+    "Izakaya"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£16–£26",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Shoryu Ramen UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Shoryu Ramen UK menu with verified GBP prices across Hakata tonkotsu ramen, vegan ramen, udon, katsu curry, bao buns, izakaya plates & matcha.",
+  "summary": "Shoryu Ramen & Izakaya brings authentic Hakata-style tonkotsu ramen from Fukuoka, Japan to London, Manchester, and Oxford, built around a 12-hour simmered pork bone broth alongside vegan tonyu soy-milk ramen, 11-spice Japanese katsu curry, steamed bao buns, and izakaya sharing plates. Signature ramen bowls cost £14.50–£17.90, bao buns are £6.95 each, and katsu curries range from £14.90 to £16.90.",
+  "sections": [
+    {
+      "id": "tonkotsu-ramen",
+      "title": "Hakata Tonkotsu & Signature Ramen",
+      "description": "12-hour simmered Hakata pork bone broth served with thin straight ramen noodles and traditional toppings. Spice levels can be customised to mild, regular, or extra spicy.",
+      "items": [
+        {
+          "name": "Shoryu Ganso Tonkotsu",
+          "description": "Signature 12-hour tonkotsu pork broth with char siu barbecue pork belly, nitamago marinated soft-boiled egg, red ginger, kikurage mushrooms, spring onion, and nori.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Kotteri Hakata Tonkotsu",
+          "description": "Backstreet Hakata-style tonkotsu supercharged with a richer, thicker broth and double nitamago egg.",
+          "priceText": "£16.90",
+          "priceMin": 16.9,
+          "priceMax": 16.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Origin Tonkotsu",
+          "description": "Classic pared-back tonkotsu with three traditional toppings: char siu pork belly, kikurage mushrooms, and spring onion.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Piri Piri Tonkotsu",
+          "description": "Fiery tonkotsu ramen infused with jalapeños and gochujang, topped with char siu pork belly, nitamago egg, red ginger, kikurage mushrooms, spring onion, and nori.",
+          "priceText": "£15.90",
+          "priceMin": 15.9,
+          "priceMax": 15.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Dracula Tonkotsu",
+          "description": "Rich tonkotsu powered up with smoky black garlic mayu oil and crispy garlic chips, char siu pork belly, nitamago egg, kikurage mushrooms, red ginger, and nori.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Karamiso Tonkotsu",
+          "description": "Spicy miso-infused tonkotsu broth topped with char siu pork belly, pak choi, nitamago egg, red ginger, kikurage mushrooms, spring onion, and nori.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chicken Katsu Curry Ramen",
+          "description": "Rich curry tonkotsu broth topped with crispy chicken katsu, pak choi, coriander, nitamago egg, menma, naruto, red ginger, and nori.",
+          "priceText": "£17.90",
+          "priceMin": 17.9,
+          "priceMax": 17.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kimchi King Prawn Tonkotsu",
+          "description": "Spicy tonkotsu broth with king prawns, kimchi, beansprouts, nitamago egg, naruto, kikurage mushrooms, red ginger, spring onion, and nori.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Tantanmen \"Chilli Miso\" Tonkotsu",
+          "description": "Tonkotsu broth with chilli-miso marinated minced pork, nitamago egg, kikurage mushrooms, red ginger, spring onion, and nori.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Shoryu Mazemen Noodle Salad",
+          "description": "Brothless warm thick futomen noodles tossed in soy tare, topped with char siu pork belly, cress, naruto, spring onion, nori, fried garlic, bonito powder, and egg yolk.",
+          "priceText": "£15.90",
+          "priceMin": 15.9,
+          "priceMax": 15.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "natural-and-vegan-ramen",
+      "title": "Tonyu Natural & Vegan Ramen",
+      "description": "Lighter plant-based ramen built on a creamy tonyu soy milk, miso, konbu seaweed, and shiitake mushroom broth.",
+      "items": [
+        {
+          "name": "Vegan White Natural Ramen",
+          "description": "Creamy vegan tonyu soy-milk and miso broth with atsuage fried tofu, kikurage mushrooms, menma bamboo shoots, spring onion, tenderstem broccoli, and nori.",
+          "priceText": "£15.90",
+          "priceMin": 15.9,
+          "priceMax": 15.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Vegan Spicy White Natural Ramen",
+          "description": "Spicy miso-boosted vegan tonyu broth topped with atsuage tofu, kikurage mushrooms, menma, spring onion, tenderstem broccoli, and nori.",
+          "priceText": "£16.90",
+          "priceMin": 16.9,
+          "priceMax": 16.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy",
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Miso Wafu Chicken Ramen",
+          "description": "Creamy tonyu miso broth topped with crispy Japanese chicken karaage, kikurage mushrooms, spring onion, red ginger, and nori.",
+          "priceText": "£14.90",
+          "priceMin": 14.9,
+          "priceMax": 14.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pork-free"
+          ]
+        },
+        {
+          "name": "Kimchi King Prawn Natural Ramen",
+          "description": "Fiery vegan tonyu miso broth topped with king prawns, kimchi, beansprouts, nitamago egg, red ginger, kikurage mushrooms, spring onion, and nori.",
+          "priceText": "£16.90",
+          "priceMin": 16.9,
+          "priceMax": 16.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Pork-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "udon",
+      "title": "Udon Noodles",
+      "description": "Thick, chewy wheat udon noodles served in a traditional savoury tsuyu bonito dashi broth.",
+      "items": [
+        {
+          "name": "Wakame Udon",
+          "description": "Traditional udon noodles in tsuyu bonito broth topped with wakame seaweed and kamaboko fish cake.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Vegetable Kakiage Udon",
+          "description": "Udon noodles in tsuyu bonito broth topped with crispy shredded vegetable tempura, spring onion, and kamaboko.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Prawn Tempura Udon",
+          "description": "Udon noodles in tsuyu bonito broth with crisp tiger prawn tempura, spring onion, and kamaboko.",
+          "priceText": "£13.90",
+          "priceMin": 13.9,
+          "priceMax": 13.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Beef Sukiyaki Udon",
+          "description": "Udon noodles in tsuyu bonito broth with sweet soy-marinated beef sukiyaki, spring onion, and kamaboko.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "curry-and-donburi",
+      "title": "Japanese Curry & Donburi",
+      "description": "Shoryu's secret 11-spice Japanese curry sauce and rice bowls served with steamed Japanese white rice, pickles, and broccoli.",
+      "items": [
+        {
+          "name": "Shoryu Katsu Curry",
+          "description": "Generous double portion of crispy panko chicken katsu served with 11-spice Japanese curry sauce, steamed white rice, pickles, and broccoli.",
+          "priceText": "£15.90",
+          "priceMin": 15.9,
+          "priceMax": 15.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Best Seller"
+          ]
+        },
+        {
+          "name": "Karaage Curry",
+          "description": "Soy-marinated Japanese fried chicken served with Shoryu's 11-spice curry sauce, rice, pickles, and broccoli.",
+          "priceText": "£14.90",
+          "priceMin": 14.9,
+          "priceMax": 14.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Prawn Katsu Curry",
+          "description": "Golden crispy prawn katsu with rich Japanese curry sauce, steamed white rice, pickles, and broccoli.",
+          "priceText": "£16.90",
+          "priceMin": 16.9,
+          "priceMax": 16.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pumpkin Korokke Curry",
+          "description": "Crispy Japanese pumpkin croquettes served with classic curry sauce, white rice, pickles, and broccoli.",
+          "priceText": "£14.90",
+          "priceMin": 14.9,
+          "priceMax": 14.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Curry Rice",
+          "description": "Steamed Japanese white rice with rich 11-spice curry sauce, pickles, and broccoli.",
+          "priceText": "£10.70",
+          "priceMin": 10.7,
+          "priceMax": 10.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Genki Don",
+          "description": "Steamed Japanese rice topped with blowtorched char siu pork belly, nitamago egg, shibazuke pickles, tenderstem broccoli, and nori.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kakiage Don",
+          "description": "Steamed Japanese rice topped with crisp vegetable tempura, shibazuke pickles, tenderstem broccoli, and nori.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "izakaya-small-plates",
+      "title": "Izakaya Small Plates",
+      "description": "Japanese pub-style sharing dishes designed to pair with ramen, curry, or drinks.",
+      "items": [
+        {
+          "name": "Tetsunabe Pork Gyoza",
+          "description": "Pork and cabbage dumplings seasoned with garlic, chives, onion, and ginger, served sizzling in a cast-iron skillet with yuzu kosho dip.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Karaage",
+          "description": "Soy-marinated Japanese-style crispy fried chicken served with Japanese mayonnaise.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Takoyaki",
+          "description": "Crispy Osaka-style octopus batter balls topped with Japanese mayo, okonomi sauce, bonito flakes, aonori seaweed, and pickled ginger.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spicy Loaded Takoyaki",
+          "description": "Crispy octopus balls loaded with jalapeños, spicy Japanese mayo, okonomi sauce, bonito flakes, aonori, and beni shoga.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Edamame",
+          "description": "Steamed edamame pods sprinkled with Kyushu yuzu sea salt.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kimchi",
+          "description": "Spicy, tangy fermented cabbage with chilli and garlic.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Broccoli Gomaae",
+          "description": "Tenderstem broccoli dressed in a creamy roasted sesame dressing.",
+          "priceText": "£5.70",
+          "priceMin": 5.7,
+          "priceMax": 5.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Goma Kyuri Cucumber",
+          "description": "Chilled sliced cucumber tossed with shichimi togarashi chilli, sesame, and sea salt.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Yamitsuki Cabbage",
+          "description": "Crunchy shredded cabbage tossed in Shoryu's savoury soy umami dressing.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wakame Seaweed & Green Leaf Salad",
+          "description": "Fresh mixed leaves and wakame seaweed with zesty wasabi yuzu dressing.",
+          "priceText": "£6.70",
+          "priceMin": 6.7,
+          "priceMax": 6.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bao-buns-and-kids",
+      "title": "Shoryu Bao Buns & Kids Menu",
+      "description": "Fluffy steamed hirata bao buns served individually (£6.95 each), plus a dedicated kids menu available at all UK branches.",
+      "items": [
+        {
+          "name": "Braised Pork Belly Bao Bun",
+          "description": "Steamed bao filled with slow-braised char siu pork belly, lettuce, cucumber, spicy sauce, and Japanese mayo.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spicy Chicken Karaage Bao Bun",
+          "description": "Steamed bao filled with soy-marinated crispy chicken karaage, lettuce, cucumber, coriander, and spicy sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Pumpkin Korokke Bao Bun",
+          "description": "Steamed bao filled with crispy Japanese pumpkin croquette, lettuce, cucumber, spicy sauce, and Japanese mayo.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Kids Menu Set",
+          "description": "Child-sized ramen or curry meal available at all UK Shoryu Ramen restaurants.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matcha-and-drinks",
+      "title": "Matcha, Soft Drinks & Japanese Bar",
+      "description": "Ceremonial Japanese matcha lattes, retro kissaten floats, Fukuoka Yame teas, Japanese beers, cocktails, and sake.",
+      "items": [
+        {
+          "name": "Matcha Latte (Hot or Iced)",
+          "description": "Stone-ground Japanese matcha green tea blended with steamed or chilled milk.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Iced Strawberry Matcha Latte",
+          "description": "Layered iced matcha latte with muddled fresh strawberries and almond cordial.",
+          "priceText": "£5.70",
+          "priceMin": 5.7,
+          "priceMax": 5.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Yuzu Matcha Latte",
+          "description": "Iced matcha latte layered with bright citrus yuzu jam.",
+          "priceText": "£5.70",
+          "priceMin": 5.7,
+          "priceMax": 5.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Affogato",
+          "description": "Hot ceremonial Japanese matcha poured tableside over creamy vanilla ice cream.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Dessert"
+          ]
+        },
+        {
+          "name": "Melon Cream Soda Float",
+          "description": "Retro Japanese kissaten bright green melon soda topped with vanilla ice cream and a maraschino cherry.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ramune Soda (200ml)",
+          "description": "Classic Japanese marble-stoppered fizzy soda in Original, Yuzu, or Strawberry.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Yuzu Hot Tea",
+          "description": "Shoryu's bestselling blend of jasmine tea, green tea, lemongrass, lemon, and yuzu peel.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Asahi Super Dry Draft (Pint)",
+          "description": "Crisp Japanese dry lager (5.0% ABV) served on draught.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Nomikurabe Sake Flight",
+          "description": "Three 35ml tasting pours of Junmai sake, Nigori cloudy sake, and fruity Umeshu plum wine.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-and-student-discount",
+      "title": "Shoryu Ramen Deals, Early Bird & Student Discount",
+      "paragraphs": [
+        "While standard dine-in ramen bowls sit between £14.50 and £17.90, Shoryu Ramen regularly runs value promotions across London, Manchester, and Oxford. These include set two-course-and-drink menus (around £24), happy hour cocktails (£8) and pints, and periodic Early Bird ramen offers on Ganso Tonkotsu or White Natural Ramen.",
+        "Students with a valid Student Beans or UNiDAYS ID can claim 10% off ramen and curry dishes (typically Sunday to Wednesday, subject to branch terms). Note that Shoryu does not publish official calorie counts online."
+      ],
+      "bullets": [
+        "Set meal bundles on delivery platforms (Just Eat, Deliveroo, Uber Eats) start from £25.00 for one (ramen, 3 gyoza, edamame) or £39.00 for two.",
+        "Extra noodles (kaedama) and extra toppings such as char siu pork belly, nitamago egg, and menma can be added in-restaurant.",
+        "Prices above reflect Shoryu Manchester's dine-in menu; central London branches may vary slightly and add a discretionary service charge."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegan, Vegetarian, Gluten-Free & Halal Information",
+      "paragraphs": [
+        "Shoryu caters well for plant-based diners through its Vegan White Natural and Vegan Spicy White Natural ramen (made with soy-milk tonyu, miso, konbu, and shiitake broth), plus Pumpkin Korokke Curry, Pumpkin Korokke Bao, Edamame, and Yamitsuki Cabbage.",
+        "However, Shoryu's official UK FAQ confirms that the chain does not offer gluten-free dishes and cannot guarantee any item is 100% gluten-free due to wheat noodles, soy sauce, and shared kitchen equipment. Because traditional tonkotsu broth is pork-based, Shoryu is also not halal-certified."
+      ],
+      "bullets": [
+        "Best vegan picks: Vegan White Natural Ramen (£15.90), Vegan Spicy White Natural Ramen (£16.90), Edamame (£5.50), and Yamitsuki Cabbage (£4.70).",
+        "Pork-free meat options: Miso Wafu Chicken Ramen (£14.90), Shoryu Katsu Curry (£15.90), and Karaage Curry (£14.90)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Shoryu Ramen cost in the UK?",
+      "answer": "Expect to spend £16–£26 per person dining in. Signature tonkotsu and vegan ramen bowls cost £14.50–£17.90, Japanese curries are £14.90–£16.90, bao buns are £6.95 each, and izakaya sides range from £4.70 to £10.50, plus drinks and a discretionary service charge."
+    },
+    {
+      "question": "Does Shoryu Ramen have vegan and vegetarian options?",
+      "answer": "Yes. Shoryu serves Vegan White Natural and Vegan Spicy White Natural ramen made with a soy-milk, miso, konbu, and shiitake broth, alongside vegetarian Pumpkin Korokke Curry, Pumpkin Korokke Bao, Kakiage Don, Edamame, and Yamitsuki Cabbage."
+    },
+    {
+      "question": "Does Shoryu Ramen offer gluten-free dishes?",
+      "answer": "No. Shoryu's official UK FAQs state that they do not offer gluten-free dishes and cannot guarantee any dish is free of gluten due to kitchen processes and soy-based ingredients."
+    },
+    {
+      "question": "Is Shoryu Ramen halal?",
+      "answer": "No, Shoryu Ramen is not halal-certified. Its signature tonkotsu ramen is made from a 12-hour pork bone broth, and alcohol (beer, sake, cocktails) is served."
+    },
+    {
+      "question": "Does Shoryu Ramen publish calorie counts?",
+      "answer": "Shoryu Ramen does not currently publish an official UK calorie chart online. Diners with specific nutritional or allergen needs are advised to speak with Shoryu's allergy ambassadors in-restaurant."
+    },
+    {
+      "question": "Where are Shoryu Ramen's UK restaurants located?",
+      "answer": "Shoryu operates eight full-service UK restaurants: six in London (Regent Street, Soho Denman Street, Carnaby Kingly Court, Covent Garden, Shoreditch, and Westfield Stratford City) plus regional sites in Manchester Piccadilly Gardens and Oxford Westgate."
+    }
+  ],
+  "locations": {
+    "summary": "Shoryu Ramen operates eight full-service restaurants in England — six across central and east London plus branches in Manchester and Oxford — alongside Shoryu Konbini at Westfield Stratford City and Ichiba at Westfield London.",
+    "branches": [
+      "9 Regent Street, St James's, London, SW1Y 4LR — Original 2012 flagship branch.",
+      "G3–5 Kingly Court, Carnaby, London, W1B 5PJ — Popular Soho courtyard location.",
+      "3 Denman Street, Soho, London, W1D 7HB — Flagship with an extensive sake and shochu bar.",
+      "1 Piccadilly Gardens, Manchester, M1 1RG — Northern flagship near Manchester Piccadilly.",
+      "134 The Westgate, Queen Street, Oxford, OX1 1PB — City-centre Westgate shopping centre branch."
+    ]
+  },
+  "relatedSlugs": [
+    "wagamama",
+    "marugame-udon",
+    "itsu",
+    "yo-sushi"
+  ],
+  "sources": [
+    "https://www.shoryuramen.com/menus",
+    "https://www.shoryuramen.com/stores",
+    "https://www.shoryuramen.com/faqs",
+    "https://www.thefork.co.uk/restaurant/shoryu-manchester-r602493/menu"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 7,
+    "minPrice": 4.6,
+    "maxPrice": 17.9,
+    "avgMainPrice": 12.87,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 21,
+    "veganCount": 10,
+    "gfCount": 0
+  }
+}

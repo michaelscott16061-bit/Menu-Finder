@@ -1,0 +1,792 @@
+{
+  "slug": "supermacs",
+  "legacySlug": null,
+  "name": "Supermac's",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "Irish Fast Food",
+    "Burgers",
+    "Fried Chicken"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£7–£12",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Supermac's UK & Ireland Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Supermac's menu with 49 dishes, estimated GBP prices, verified calorie counts, Mighty Mac burgers, Snack Boxes, loaded fries, and kids meals.",
+  "summary": "Supermac's is Ireland's largest home-grown fast-food chain, famous for 100% Irish beef burgers, hand-breaded Southern fried chicken Snack Boxes, and loaded curry, garlic, and taco fries. While its 114+ active restaurants are located across the Republic of Ireland — following the July 2025 closure of its Foyleside Shopping Centre branch in Derry, Northern Ireland — the brand remains a cross-border favourite with plans to return to Northern Ireland. GBP prices below are conservative sterling equivalents based on current Irish counter prices (most meals sit between £7.50 and £11.95).",
+  "sections": [
+    {
+      "id": "burgers",
+      "title": "Beef & Veggie Burgers",
+      "description": "100% fresh Irish beef burgers and a plant-forward veggie burger, available on their own or as a Meal with regular fries and a drink (typically +£3.50–£4.25).",
+      "items": [
+        {
+          "name": "Regular Burger",
+          "description": "Classic Irish beef patty with ketchup, mustard, and diced onion in a soft bun.",
+          "priceText": "£2.35",
+          "priceMin": 2.35,
+          "priceMax": 2.35,
+          "caloriesText": "235 kcal",
+          "calories": 235,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Cheese Burger",
+          "description": "Irish beef patty topped with melted cheddar cheese, ketchup, mustard, and onion.",
+          "priceText": "£2.55",
+          "priceMin": 2.55,
+          "priceMax": 2.55,
+          "caloriesText": "367 kcal",
+          "calories": 367,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Mighty Mac Burger",
+          "description": "Supermac's signature double-patty burger with cheddar cheese, shredded lettuce, onion, and house burger sauce in a three-tier sesame bun.",
+          "priceText": "£5.30",
+          "priceMin": 5.3,
+          "priceMax": 5.3,
+          "caloriesText": "481 kcal",
+          "calories": 481,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Smokey Bacon Burger",
+          "description": "Beef patty layered with smoky streaky bacon, melted cheese, lettuce, onion, and smoky BBQ burger sauce.",
+          "priceText": "£5.30",
+          "priceMin": 5.3,
+          "priceMax": 5.3,
+          "caloriesText": "568 kcal",
+          "calories": 568,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Supermac's 5oz Burger",
+          "description": "Freshly grilled 5oz 100% Irish beef patty topped with lettuce, tomato, red onion, and burger sauce in a toasted bun.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "633 kcal",
+          "calories": 633,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Supermac's 5oz Bacon & Cheese Burger",
+          "description": "Fresh 5oz Irish beef patty with crispy bacon, mature cheddar, lettuce, tomato, red onion, and burger sauce.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "719 kcal",
+          "calories": 719,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Supermac's 7.5oz Burger",
+          "description": "Generous 7.5oz fresh Irish beef patty dressed with cheddar cheese, lettuce, tomato, red onion, and house sauce.",
+          "priceText": "£8.05",
+          "priceMin": 8.05,
+          "priceMax": 8.05,
+          "caloriesText": "822 kcal",
+          "calories": 822,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veggie Burger",
+          "description": "Crispy seasoned vegetable patty with lettuce, tomato, onion, and mayo in a sesame seed bun.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "513 kcal",
+          "calories": 513,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "title": "Chicken Sandwiches, Tenders & Boxes",
+      "description": "100% Irish chicken prepared fresh and hand-breaded in-store, including the iconic Chicken Breast Sandwich and Chicken Snack Box.",
+      "items": [
+        {
+          "name": "Chicken Burger",
+          "description": "Breaded chicken burger topped with shredded lettuce, onion, and burger sauce in a sesame seed bun.",
+          "priceText": "£5.30",
+          "priceMin": 5.3,
+          "priceMax": 5.3,
+          "caloriesText": "452 kcal",
+          "calories": 452,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fresh Chicken Breast Sandwich",
+          "description": "Hand-breaded 100% Irish Southern fried chicken breast fillet with lettuce and burger sauce in a Kaiser bun.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "423 kcal",
+          "calories": 423,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Chicken Breast Sandwich Bacon & Cheddar",
+          "description": "Hand-breaded Irish chicken breast fillet topped with crispy bacon, cheddar cheese, lettuce, and burger sauce.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "509 kcal",
+          "calories": 509,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wholemeal Grilled Chicken Sandwich",
+          "description": "Grilled 100% Irish chicken breast in a wholemeal bun with red onion, lettuce, seasoning, and choice of sauce.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [],
+          "tags": [
+            "Lighter choice"
+          ]
+        },
+        {
+          "name": "Chicken Wrap",
+          "description": "Two Southern fried Irish chicken tenders with salad and sauce rolled in a soft tomato tortilla wrap.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "433 kcal",
+          "calories": 433,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "3 Chicken Tenders",
+          "description": "Three freshly breaded Southern fried 100% Irish chicken breast tenders.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "282 kcal",
+          "calories": 282,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "5 Chicken Tenders",
+          "description": "Five Southern fried 100% Irish chicken breast tenders, ideal on their own or as a Meal.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "470 kcal",
+          "calories": 470,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "6 Chicken Nuggets",
+          "description": "Six golden crispy breaded chicken nuggets.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "289 kcal",
+          "calories": 289,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Snack Box",
+          "description": "Supermac's classic box with two pieces of hand-breaded Southern fried Irish chicken (typically drumstick and thigh) and large fries.",
+          "priceText": "£7.85",
+          "priceMin": 7.85,
+          "priceMax": 7.85,
+          "caloriesText": "989 kcal",
+          "calories": 989,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Chicken Lunch Box",
+          "description": "One Southern fried chicken breast plus two bone-in chicken pieces served with a generous portion of large fries.",
+          "priceText": "£9.55",
+          "priceMin": 9.55,
+          "priceMax": 9.55,
+          "caloriesText": "1199 kcal",
+          "calories": 1199,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Breast Sandwich Meal",
+          "description": "Fresh Chicken Breast Sandwich served with regular fries and a regular soft drink.",
+          "priceText": "£10.15",
+          "priceMin": 10.15,
+          "priceMax": 10.15,
+          "caloriesText": "948 kcal",
+          "calories": 948,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Meal deal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fish-and-sharing",
+      "title": "Fish, Family & Party Boxes",
+      "description": "Chip-shop style battered fish alongside sharing boxes for families and groups.",
+      "items": [
+        {
+          "name": "Battered Fish (Fish Only)",
+          "description": "Golden battered white fish fillet cooked to order.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "310 kcal",
+          "calories": 310,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fish & Chips",
+          "description": "Golden battered fish fillet paired with regular Supermac's fries.",
+          "priceText": "£9.30",
+          "priceMin": 9.3,
+          "priceMax": 9.3,
+          "caloriesText": "678 kcal",
+          "calories": 678,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Family Box",
+          "description": "Two Southern fried chicken breasts, four bone-in chicken pieces, and two large portions of fries for sharing.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "1735 kcal",
+          "calories": 1735,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Super Family Meal Deal",
+          "description": "Family bundle combining burgers, chicken pieces, fries, and soft drinks (contents vary slightly by store).",
+          "priceText": "£27.95",
+          "priceMin": 27.95,
+          "priceMax": 27.95,
+          "caloriesText": "2858 kcal",
+          "calories": 2858,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Party Box: Chicken Nuggets",
+          "description": "Large sharing party box filled with crispy golden chicken nuggets (selected stores).",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "2020 kcal",
+          "calories": 2020,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fries-and-loaded-chips",
+      "title": "Fries & Loaded Chips",
+      "description": "Regular and large Supermac's chips plus Ireland's cult-favourite curry, garlic, cheese, and taco fries.",
+      "items": [
+        {
+          "name": "Regular Fries",
+          "description": "Crisp golden fries seasoned with Supermac's house salt.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "368 kcal",
+          "calories": 368,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Fries",
+          "description": "Generous large portion of golden seasoned fries.",
+          "priceText": "£3.35",
+          "priceMin": 3.35,
+          "priceMax": 3.35,
+          "caloriesText": "497 kcal",
+          "calories": 497,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Curry Fries (Regular)",
+          "description": "Golden fries smothered in Supermac's signature warm chip-shop curry sauce.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "444 kcal",
+          "calories": 444,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic Fries (Regular)",
+          "description": "Crisp fries topped with Supermac's rich creamy garlic mayonnaise.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "581 kcal",
+          "calories": 581,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheese Fries (Regular)",
+          "description": "Hot fries topped with grated Irish cheddar cheese.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Curry & Cheese Fries (Regular)",
+          "description": "Fries layered with signature curry sauce and melted grated cheddar cheese.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "556 kcal",
+          "calories": 556,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic & Cheese Fries (Regular)",
+          "description": "Fries loaded with creamy garlic mayo and grated cheddar cheese.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "693 kcal",
+          "calories": 693,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Taco Fries (Regular)",
+          "description": "Supermac's famous fries topped with spiced Irish beef taco mince, grated cheddar, and tangy taco sauce.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "601 kcal",
+          "calories": 601,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-dips",
+      "title": "Sides & Sauces",
+      "description": "Individual chicken pieces, onion rings, sausages, and signature sauce tubs.",
+      "items": [
+        {
+          "name": "6 Onion Rings",
+          "description": "Six crispy golden battered onion rings.",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "429 kcal",
+          "calories": 429,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "2 Jumbo Sausages",
+          "description": "Two chip-shop style deep-fried pork sausages.",
+          "priceText": "£2.35",
+          "priceMin": 2.35,
+          "priceMax": 2.35,
+          "caloriesText": "316 kcal",
+          "calories": 316,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Single Chicken Piece",
+          "description": "One piece of hand-breaded Southern fried Irish chicken (drumstick, thigh, or wing).",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Single Chicken Breast",
+          "description": "One large hand-breaded Southern fried Irish chicken breast piece on the bone.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "333 kcal",
+          "calories": 333,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Dips & Sauces (Curry, Garlic, Burger, or Sweet Chilli)",
+          "description": "Individual dipping tub of Supermac's signature curry, garlic mayo, burger, or sweet chilli sauce.",
+          "priceText": "£1.10",
+          "priceMin": 1.1,
+          "priceMax": 1.1,
+          "caloriesText": "60 kcal",
+          "calories": 60,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-meals",
+      "title": "Kids Meals",
+      "description": "Child-sized meals served with regular kids fries and a small drink.",
+      "items": [
+        {
+          "name": "Regular Burger Kids Meal",
+          "description": "Plain or dressed beef burger with kids fries and a drink.",
+          "priceText": "£5.05",
+          "priceMin": 5.05,
+          "priceMax": 5.05,
+          "caloriesText": "541 kcal",
+          "calories": 541,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Cheese Burger Kids Meal",
+          "description": "Cheeseburger served with kids fries and a drink.",
+          "priceText": "£5.35",
+          "priceMin": 5.35,
+          "priceMax": 5.35,
+          "caloriesText": "673 kcal",
+          "calories": 673,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Chicken Nugget Kids Meal",
+          "description": "Crispy chicken nuggets served with kids fries and a drink.",
+          "priceText": "£5.05",
+          "priceMin": 5.05,
+          "priceMax": 5.05,
+          "caloriesText": "595 kcal",
+          "calories": 595,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Piece Kids Meal",
+          "description": "One piece of Southern fried chicken served with kids fries and a drink.",
+          "priceText": "£5.05",
+          "priceMin": 5.05,
+          "priceMax": 5.05,
+          "caloriesText": "486 kcal",
+          "calories": 486,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Sausage Kids Meal",
+          "description": "Jumbo sausages served with kids fries and a drink.",
+          "priceText": "£5.05",
+          "priceMin": 5.05,
+          "priceMax": 5.05,
+          "caloriesText": "517 kcal",
+          "calories": 517,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Desserts, Milkshakes & Drinks",
+      "description": "Whipped ice cream cones, Swirlies, warm cookies, thick milkshakes, and cold soft drinks.",
+      "items": [
+        {
+          "name": "99 Ice Cream Cone",
+          "description": "Classic soft-serve vanilla ice cream in a wafer cone with a chocolate flake.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel or Chocolate Sundae",
+          "description": "Soft-serve vanilla ice cream drizzled with warm caramel or rich chocolate sauce.",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mint Aero or Giant Buttons Swirly",
+          "description": "Whipped dairy ice cream swirled with Mint Aero Bubbles, Cadbury Giant Buttons, or Caramel Nibbles.",
+          "priceText": "£3.35",
+          "priceMin": 3.35,
+          "priceMax": 3.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Warm Cookie & Ice Cream",
+          "description": "Warm baked chocolate chip cookie served with soft-serve vanilla ice cream.",
+          "priceText": "£3.35",
+          "priceMin": 3.35,
+          "priceMax": 3.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Thick Milkshake (Chocolate, Vanilla, or Strawberry)",
+          "description": "Regular thick dairy milkshake blended to order.",
+          "priceText": "£3.35",
+          "priceMin": 3.35,
+          "priceMax": 3.35,
+          "caloriesText": "280–300 kcal",
+          "calories": 280,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Coca-Cola / Fanta / Sprite (Regular)",
+          "description": "Chilled regular fountain soft drink.",
+          "priceText": "£2.55",
+          "priceMin": 2.55,
+          "priceMax": 2.55,
+          "caloriesText": "157 kcal",
+          "calories": 157,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diet Coke / Coke Zero (Regular)",
+          "description": "Sugar-free chilled regular fountain soft drink.",
+          "priceText": "£2.55",
+          "priceMin": 2.55,
+          "priceMax": 2.55,
+          "caloriesText": "3 kcal",
+          "calories": 3,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "northern-ireland-and-pricing",
+      "title": "Supermac's in Northern Ireland & GBP Price Guide",
+      "paragraphs": [
+        "Founded in Ballinasloe, County Galway in 1978, Supermac's operates more than 114 restaurants across the Republic of Ireland — many co-located with Papa John's Pizza and SuperSubs. In the United Kingdom, Supermac's previously traded in Northern Ireland, most notably at Foyleside Shopping Centre in Derry/Londonderry (alongside earlier branches in Belfast and Dungannon). Its Foyleside outlet closed in July 2025 during food court redevelopment, though the group has publicly stated its intention to return to Northern Ireland and has pursued planning for a motorway plaza near Ballygawley in County Tyrone.",
+        "Because Supermac's active menu is priced in euro across Ireland, the GBP prices listed on this page are conservative sterling equivalents calculated from verified December 2026 Irish counter prices. Actual prices on delivery apps such as Just Eat, Uber Eats, and Deliveroo in border towns are typically 10%–20% higher than in-store counter rates."
+      ],
+      "bullets": [
+        "Most solo meals (burger or chicken sandwich + regular fries + drink) cost roughly £8.00–£11.50 equivalent.",
+        "Signature Irish favourites include the Mighty Mac Burger, Fresh Chicken Breast Sandwich, Chicken Snack Box, and Taco Fries.",
+        "Calorie figures are taken from Supermac's official nutritional sheet (checked late 2026)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Supermac's have branches in the UK or Northern Ireland?",
+      "answer": "Supermac's has no branches in Great Britain. Its UK presence has historically been in Northern Ireland, where its last operating outlet — inside Foyleside Shopping Centre in Derry/Londonderry — closed in July 2025. The company has stated it aims to return to Northern Ireland, and UK visitors can find more than 114 active Supermac's restaurants across the border in the Republic of Ireland, including Donegal, Letterkenny, Monaghan, Dundalk, and Sligo."
+    },
+    {
+      "question": "How much does a meal at Supermac's cost in GBP?",
+      "answer": "Based on current Irish counter prices converted to sterling, a standard burger or chicken meal (main, regular fries, and drink) costs around £6.60–£11.50. A Regular Burger starts near £2.35, a Mighty Mac is roughly £5.30 (£9.30 as a meal), and a Chicken Snack Box is around £7.85."
+    },
+    {
+      "question": "What is the most famous item on the Supermac's menu?",
+      "answer": "Supermac's is best known for its Chicken Snack Box (two pieces of hand-breaded Southern fried Irish chicken with large fries), the Fresh Chicken Breast Sandwich, the Mighty Mac Burger, and loaded Taco Fries topped with spiced beef mince, grated cheddar, and taco sauce."
+    },
+    {
+      "question": "How many calories are in a Supermac's Snack Box or Mighty Mac?",
+      "answer": "According to Supermac's official nutritional guide, a Chicken Snack Box (two pieces of chicken and fries) contains 989 kcal, while a Mighty Mac Burger is 481 kcal on its own (around 1,006 kcal as a regular meal with Coca-Cola). Lighter options include the Wholemeal Grilled Chicken Sandwich (340 kcal) and 3 Chicken Tenders (282 kcal)."
+    },
+    {
+      "question": "Does Supermac's have vegetarian, vegan, or gluten-free options?",
+      "answer": "Vegetarians can order the Veggie Burger (513 kcal), Regular or Large Fries, Curry Fries, Garlic Fries, Cheese Fries, Onion Rings, milkshakes, and desserts. Vegan choices are limited to plain fries and soft drinks, and because fryers and preparation areas are shared across kitchens, Supermac's cannot guarantee gluten-free or allergen-free preparation."
+    },
+    {
+      "question": "Is Supermac's halal?",
+      "answer": "No, Supermac's is not a halal-certified chain. Its beef and chicken are sourced from Irish suppliers, and pork products such as bacon and jumbo sausages are cooked in the same kitchens."
+    }
+  ],
+  "locations": {
+    "summary": "Supermac's operates over 114 restaurants across the Republic of Ireland, spanning high streets, drive-thrus, and motorway plazas (often alongside Papa John's and SuperSubs). In Northern Ireland (UK), its Foyleside Shopping Centre branch in Derry closed in July 2025, with plans announced to re-enter the Northern Ireland market. Below are key nearby border and flagship Irish locations.",
+    "branches": [
+      "Letterkenny, Co. Donegal — Pearse Road (nearest major Supermac's to Derry/Londonderry, ~30 mins across the border).",
+      "Dundalk, Co. Louth — Marshes Shopping Centre & Dublin Road (convenient from Newry and Belfast via the M1/A1).",
+      "Monaghan Town, Co. Monaghan — Dublin Street (nearest branch to Armagh, Omagh, and Dungannon).",
+      "Galway City — Eyre Square (flagship restaurant in Supermac's home county).",
+      "Dublin City Centre — 75 O'Connell Street Upper, Dublin 1."
+    ]
+  },
+  "relatedSlugs": [
+    "mcdonalds",
+    "burger-king",
+    "kfc"
+  ],
+  "sources": [
+    "https://supermacs.ie/",
+    "https://supermacsmenuprices.com/menu-prices/",
+    "https://supermacsmenuprices.com/calories/",
+    "https://papajohns.ie/wp-content/uploads/2025/09/Nutritional-SUPERMACS-PAPA-JOHNS-Rev005-1.pdf"
+  ],
+  "stats": {
+    "totalItems": 49,
+    "totalSections": 7,
+    "minPrice": 1.1,
+    "maxPrice": 27.95,
+    "avgMainPrice": 10.67,
+    "avgCalories": 601,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 17,
+    "veganCount": 4,
+    "gfCount": 3
+  }
+}

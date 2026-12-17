@@ -1,0 +1,864 @@
+{
+  "slug": "dixy-chicken",
+  "legacySlug": null,
+  "name": "Dixy Chicken",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "Fried Chicken",
+    "Halal",
+    "Burgers"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£10",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Dixy Chicken UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Dixy Chicken UK menu with 49 dishes, typical GBP counter prices, estimated calories, Sizzler wings, fillet burgers, buckets, and halal info.",
+  "summary": "Dixy Chicken is one of the UK's largest halal fried chicken chains, operating around 148–150 franchised takeaways across England, Wales, and Scotland since 1986. Best known for its milder Classic Recipe chicken pieces and spicier Sizzler wings, fillet burgers, and value box meals, most solo counter meals cost between £4.50 and £7.50 outside central London. Because branches are independently franchised, exact prices and optional extras like pizza or peri-peri chicken vary by store, and calorie counts below are conservative estimates based on branch listings and UK fried chicken benchmarks.",
+  "sections": [
+    {
+      "id": "fried-chicken-and-wings",
+      "title": "Fried Chicken Pieces, Wings & Strips",
+      "description": "Freshly coated Classic Recipe bone-in chicken pieces alongside Dixy's signature spicy Sizzler wings, BBQ wings, and boneless strips.",
+      "items": [
+        {
+          "name": "2 Pieces Chicken & Chips",
+          "description": "Two pieces of Classic Recipe Southern fried chicken served with regular fries.",
+          "priceText": "£3.50–£4.60",
+          "priceMin": 3.5,
+          "priceMax": 4.6,
+          "caloriesText": "700 kcal",
+          "calories": 700,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "3 Pieces Chicken & Chips",
+          "description": "Three pieces of Classic Recipe fried chicken served with regular fries.",
+          "priceText": "£4.50–£5.80",
+          "priceMin": 4.5,
+          "priceMax": 5.8,
+          "caloriesText": "950 kcal",
+          "calories": 950,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "5 Pieces Chicken Only",
+          "description": "Five pieces of bone-in Classic Recipe fried chicken without sides.",
+          "priceText": "£5.50–£7.50",
+          "priceMin": 5.5,
+          "priceMax": 7.5,
+          "caloriesText": "1250 kcal",
+          "calories": 1250,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "3 Sizzler Chicken Wings",
+          "description": "Three crispy chicken wings in Dixy's signature spicy Sizzler coating.",
+          "priceText": "£2.00–£2.80",
+          "priceMin": 2,
+          "priceMax": 2.8,
+          "caloriesText": "315 kcal",
+          "calories": 315,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "6 Sizzler Hot Wings",
+          "description": "Six spicy Sizzler coated fried chicken wings, one of Dixy's most popular orders.",
+          "priceText": "£3.20–£4.50",
+          "priceMin": 3.2,
+          "priceMax": 4.5,
+          "caloriesText": "630 kcal",
+          "calories": 630,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "10 Sizzler Hot Wings",
+          "description": "Ten spicy Sizzler fried chicken wings for sharing or a hearty solo order.",
+          "priceText": "£5.00–£7.00",
+          "priceMin": 5,
+          "priceMax": 7,
+          "caloriesText": "1050 kcal",
+          "calories": 1050,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "6 BBQ Wings",
+          "description": "Six crispy wings glazed in sticky sweet and smoky barbecue sauce.",
+          "priceText": "£3.50–£4.80",
+          "priceMin": 3.5,
+          "priceMax": 4.8,
+          "caloriesText": "600 kcal",
+          "calories": 600,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "4 Chicken Strips",
+          "description": "Four crispy boneless chicken breast strips in Classic or spicy Sizzler coating.",
+          "priceText": "£3.50–£4.80",
+          "priceMin": 3.5,
+          "priceMax": 4.8,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Regular Chicken Bites (Popcorn Chicken)",
+          "description": "Bite-sized pieces of seasoned breaded chicken breast.",
+          "priceText": "£3.00–£4.20",
+          "priceMin": 3,
+          "priceMax": 4.2,
+          "caloriesText": "310 kcal",
+          "calories": 310,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Chicken, Beef & Veggie Burgers",
+      "description": "Prices shown are for burgers on their own; making any burger a meal with regular fries and a can typically adds £1.50–£2.50.",
+      "items": [
+        {
+          "name": "Mini Fillet Burger",
+          "description": "Budget-friendly crispy mini chicken fillet with lettuce and mayo in a soft bun.",
+          "priceText": "£1.49–£2.99",
+          "priceMin": 1.49,
+          "priceMax": 2.99,
+          "caloriesText": "324 kcal",
+          "calories": 324,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value",
+            "Lighter choice"
+          ]
+        },
+        {
+          "name": "Classic Chicken Fillet Burger",
+          "description": "Whole breaded chicken breast fillet with crisp lettuce and mayonnaise in a toasted sesame bun.",
+          "priceText": "£3.00–£4.99",
+          "priceMin": 3,
+          "priceMax": 4.99,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sizzler Spicy Chicken Fillet Burger",
+          "description": "Spicy Sizzler-coated chicken breast fillet topped with lettuce and creamy mayo.",
+          "priceText": "£3.20–£4.50",
+          "priceMin": 3.2,
+          "priceMax": 4.5,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Classic Supreme Fillet Burger",
+          "description": "Chicken breast fillet stacked with a crispy hash brown, melted cheese, lettuce, and mayo.",
+          "priceText": "£4.20–£5.50",
+          "priceMin": 4.2,
+          "priceMax": 5.5,
+          "caloriesText": "550 kcal",
+          "calories": 550,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Double Decker Fillet Burger",
+          "description": "Two crispy chicken fillets layered with cheese, lettuce, and mayo in a sesame bun.",
+          "priceText": "£4.50–£5.80",
+          "priceMin": 4.5,
+          "priceMax": 5.8,
+          "caloriesText": "750 kcal",
+          "calories": 750,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dixy Mexican Burger",
+          "description": "Spicy Sizzler fillet topped with melted cheese, crunchy tortilla chips, salsa, onion, and tomato.",
+          "priceText": "£4.50–£5.80",
+          "priceMin": 4.5,
+          "priceMax": 5.8,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Quarter Pounder with Cheese",
+          "description": "Grilled halal beef patty topped with American cheese, salad, and burger sauce.",
+          "priceText": "£4.00–£5.20",
+          "priceMin": 4,
+          "priceMax": 5.2,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fish Fillet Burger",
+          "description": "Crispy breaded fish fillet with shredded lettuce and tartare or mayo sauce.",
+          "priceText": "£3.20–£4.20",
+          "priceMin": 3.2,
+          "priceMax": 4.2,
+          "caloriesText": "345 kcal",
+          "calories": 345,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Veggie / Bean Burger",
+          "description": "Crispy spiced vegetable and bean patty with lettuce and mayo in a seeded bun.",
+          "priceText": "£3.20–£4.30",
+          "priceMin": 3.2,
+          "priceMax": 4.3,
+          "caloriesText": "325 kcal",
+          "calories": 325,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wraps-and-paninis",
+      "title": "Wraps & Paninis",
+      "description": "Toasted tortilla wraps and hot pressed paninis filled with fried or grilled chicken, cheese, or veggie fillings.",
+      "items": [
+        {
+          "name": "Classic Chicken Wrap",
+          "description": "Crispy chicken strips with fresh lettuce and mayonnaise wrapped in a soft tortilla.",
+          "priceText": "£3.00–£4.00",
+          "priceMin": 3,
+          "priceMax": 4,
+          "caloriesText": "435 kcal",
+          "calories": 435,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sizzler Spicy Chicken Wrap",
+          "description": "Spicy Sizzler chicken strips with salad and sauce in a warm tortilla wrap.",
+          "priceText": "£3.20–£4.20",
+          "priceMin": 3.2,
+          "priceMax": 4.2,
+          "caloriesText": "435 kcal",
+          "calories": 435,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Peri Peri Chicken Wrap",
+          "description": "Grilled peri-peri marinated chicken breast with crisp salad and sauce (selected branches).",
+          "priceText": "£3.50–£4.60",
+          "priceMin": 3.5,
+          "priceMax": 4.6,
+          "caloriesText": "440 kcal",
+          "calories": 440,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Veggie Wrap",
+          "description": "Crispy veggie strips with lettuce, tomato, and mayo in a toasted tortilla wrap.",
+          "priceText": "£3.00–£3.90",
+          "priceMin": 3,
+          "priceMax": 3.9,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Wrap Meal",
+          "description": "Classic or Sizzler chicken wrap served with regular fries and a 330ml can of drink.",
+          "priceText": "£5.00–£6.50",
+          "priceMin": 5,
+          "priceMax": 6.5,
+          "caloriesText": "850 kcal",
+          "calories": 850,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Meal deal"
+          ]
+        },
+        {
+          "name": "Sizzler Chicken Panini",
+          "description": "Pressed toasted panini filled with spicy Sizzler chicken strips, melted cheese, and sauce.",
+          "priceText": "£4.20–£5.50",
+          "priceMin": 4.2,
+          "priceMax": 5.5,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "box-meals",
+      "title": "Box Meals & Combo Meals",
+      "description": "All-in-one value boxes combining burgers, wings, or strips with fries, a regular side, and a soft drink.",
+      "items": [
+        {
+          "name": "Dixy Value Box",
+          "description": "Budget meal box typically featuring chicken pieces or mini fillet burger, regular fries, and a can of drink.",
+          "priceText": "£4.39–£6.99",
+          "priceMin": 4.39,
+          "priceMax": 6.99,
+          "caloriesText": "760 kcal",
+          "calories": 760,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Chicken Fillet Burger Meal",
+          "description": "Classic or Sizzler Chicken Fillet Burger served with regular fries and a 330ml canned drink.",
+          "priceText": "£4.50–£6.50",
+          "priceMin": 4.5,
+          "priceMax": 6.5,
+          "caloriesText": "900 kcal",
+          "calories": 900,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Meal deal"
+          ]
+        },
+        {
+          "name": "Classic Loaded Box Meal",
+          "description": "Fillet burger, one piece of fried chicken, regular fries, one regular side (beans, coleslaw, or gravy), and a drink.",
+          "priceText": "£6.99–£8.99",
+          "priceMin": 6.99,
+          "priceMax": 8.99,
+          "caloriesText": "1150 kcal",
+          "calories": 1150,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sizzler Loaded Box Meal",
+          "description": "Sizzler burger, three spicy Sizzler wings, regular fries, one regular side, and a drink.",
+          "priceText": "£6.99–£8.99",
+          "priceMin": 6.99,
+          "priceMax": 8.99,
+          "caloriesText": "1180 kcal",
+          "calories": 1180,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Boneless Loaded Box Meal",
+          "description": "Three chicken strips, small chicken bites, regular fries, one regular side, and a drink.",
+          "priceText": "£6.99–£8.99",
+          "priceMin": 6.99,
+          "priceMax": 8.99,
+          "caloriesText": "1050 kcal",
+          "calories": 1050,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dixy Mexican Mega Box Meal",
+          "description": "Mexican Sizzler burger with tortilla chips and cheese, three Sizzler wings, regular fries, side, and a drink.",
+          "priceText": "£7.49–£9.49",
+          "priceMin": 7.49,
+          "priceMax": 9.49,
+          "caloriesText": "1250 kcal",
+          "calories": 1250,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buckets-and-sharing",
+      "title": "Buckets & Family Deals",
+      "description": "Sharing buckets built for families and groups; exact piece counts and sides vary slightly between franchisees.",
+      "items": [
+        {
+          "name": "Bargain Bucket (6 Pieces)",
+          "description": "Six pieces of Classic Recipe fried chicken served with two regular fries.",
+          "priceText": "£10.00–£14.00",
+          "priceMin": 10,
+          "priceMax": 14,
+          "caloriesText": "2100 kcal",
+          "calories": 2100,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Family Bucket (8–10 Pieces)",
+          "description": "Eight to ten pieces of fried chicken with four regular fries, two regular sides, and a 1.5L bottle of soft drink.",
+          "priceText": "£16.00–£22.00",
+          "priceMin": 16,
+          "priceMax": 22,
+          "caloriesText": "3600 kcal",
+          "calories": 3600,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Boneless Bucket",
+          "description": "Eight to twelve crispy chicken strips, two regular chicken bites, two regular sides, four fries, dips, and a 1.5L drink.",
+          "priceText": "£15.99–£19.99",
+          "priceMin": 15.99,
+          "priceMax": 19.99,
+          "caloriesText": "3400 kcal",
+          "calories": 3400,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Combo Bucket",
+          "description": "Six pieces of chicken, six Sizzler wings, two fillet burgers, four regular fries, and a bottled drink.",
+          "priceText": "£16.99–£21.99",
+          "priceMin": 16.99,
+          "priceMax": 21.99,
+          "caloriesText": "3594 kcal",
+          "calories": 3594,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Sizzler Wing Mega Deal (30 Wings)",
+          "description": "Thirty spicy Sizzler wings served with three to four regular fries and a 1.5L bottled drink.",
+          "priceText": "£16.99–£21.99",
+          "priceMin": 16.99,
+          "priceMax": 21.99,
+          "caloriesText": "4500 kcal",
+          "calories": 4500,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-dips",
+      "title": "Sides & Dips",
+      "description": "Chips, cheesy chips, coleslaw, beans, corn, and dipping pots.",
+      "items": [
+        {
+          "name": "Regular Fries",
+          "description": "Golden straight-cut fried chips.",
+          "priceText": "£1.50–£2.20",
+          "priceMin": 1.5,
+          "priceMax": 2.2,
+          "caloriesText": "275 kcal",
+          "calories": 275,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Large Fries",
+          "description": "Large portion of golden straight-cut chips.",
+          "priceText": "£2.20–£3.20",
+          "priceMin": 2.2,
+          "priceMax": 3.2,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Chips",
+          "description": "Hot fries topped with melted cheddar cheese.",
+          "priceText": "£2.50–£3.80",
+          "priceMin": 2.5,
+          "priceMax": 3.8,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "6 Onion Rings",
+          "description": "Six crispy golden battered onion rings.",
+          "priceText": "£1.80–£2.80",
+          "priceMin": 1.8,
+          "priceMax": 2.8,
+          "caloriesText": "280 kcal",
+          "calories": 280,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "4 Mozzarella Sticks",
+          "description": "Four breaded mozzarella cheese sticks served hot.",
+          "priceText": "£2.50–£3.60",
+          "priceMin": 2.5,
+          "priceMax": 3.6,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Regular Coleslaw",
+          "description": "Creamy shredded cabbage and carrot coleslaw tub.",
+          "priceText": "£1.00–£1.80",
+          "priceMin": 1,
+          "priceMax": 1.8,
+          "caloriesText": "160 kcal",
+          "calories": 160,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Regular Baked Beans",
+          "description": "Warm tub of baked beans in tomato sauce.",
+          "priceText": "£1.00–£1.80",
+          "priceMin": 1,
+          "priceMax": 1.8,
+          "caloriesText": "90 kcal",
+          "calories": 90,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Lighter choice"
+          ]
+        },
+        {
+          "name": "Corn on the Cob",
+          "description": "Steamed sweetcorn cobette.",
+          "priceText": "£1.20–£2.00",
+          "priceMin": 1.2,
+          "priceMax": 2,
+          "caloriesText": "65 kcal",
+          "calories": 65,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Lighter choice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-desserts-and-drinks",
+      "title": "Kids Meals, Desserts & Drinks",
+      "description": "Child-sized nugget or burger meals, sweet treats, and cold drinks.",
+      "items": [
+        {
+          "name": "Kids Nuggets Meal",
+          "description": "Four chicken nuggets with regular fries and a kids drink.",
+          "priceText": "£3.00–£4.50",
+          "priceMin": 3,
+          "priceMax": 4.5,
+          "caloriesText": "500 kcal",
+          "calories": 500,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Apple Pie",
+          "description": "Warm crisp pastry turnover filled with spiced apple.",
+          "priceText": "£1.20–£2.00",
+          "priceMin": 1.2,
+          "priceMax": 2,
+          "caloriesText": "275 kcal",
+          "calories": 275,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Ring Doughnut",
+          "description": "Soft ring doughnut glazed with milk chocolate icing.",
+          "priceText": "£1.00–£1.80",
+          "priceMin": 1,
+          "priceMax": 1.8,
+          "caloriesText": "200 kcal",
+          "calories": 200,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Regular Milkshake",
+          "description": "Thick milkshake in classic flavours such as chocolate, strawberry, or vanilla.",
+          "priceText": "£2.50–£3.80",
+          "priceMin": 2.5,
+          "priceMax": 3.8,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soft Drink Can (330ml)",
+          "description": "Chilled 330ml can of Pepsi, Diet Pepsi, 7Up, Tango, or Mirinda.",
+          "priceText": "£1.00–£1.50",
+          "priceMin": 1,
+          "priceMax": 1.5,
+          "caloriesText": "1–140 kcal",
+          "calories": 140,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "1.5L Bottled Soft Drink",
+          "description": "Large sharing bottle of Pepsi, Diet Pepsi, or 7Up.",
+          "priceText": "£2.50–£3.50",
+          "priceMin": 2.5,
+          "priceMax": 3.5,
+          "caloriesText": "630 kcal",
+          "calories": 630,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "franchise-pricing-and-halal",
+      "title": "Dixy Chicken Franchise Pricing, Halal Status & Nutrition Notes",
+      "paragraphs": [
+        "Founded in 1986, Dixy Chicken operates on a franchise model with roughly 148–150 UK shops. Every branch sets its own counter menu prices, so suburban takeaways in Yorkshire, Lancashire, and the West Midlands generally sit at the lower end of the price ranges above, while central London shops and delivery apps (Just Eat, Uber Eats, Deliveroo) typically charge 15%–25% more.",
+        "Dixy Chicken does not publish a single national UK calorie or allergen PDF because individual franchisees operate as small businesses below England's 250-employee mandatory calorie-labelling threshold. Calorie figures on this page are conservative estimates cross-referenced against UK branch delivery listings and standard fried chicken benchmarks."
+      ],
+      "bullets": [
+        "Core items across almost all branches: Classic Recipe chicken pieces, Sizzler wings, fillet burgers, wraps, and sharing buckets.",
+        "Many franchisees also add local extras such as 9\"–15\" pizzas, peri-peri grilled chicken, kebabs, or milkshakes.",
+        "Most UK branches display halal certification in-store, though certifying bodies vary by franchisee — always check locally if required."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Dixy Chicken UK halal?",
+      "answer": "Dixy Chicken is widely known as a halal fried chicken brand in the UK, and the vast majority of branches display a halal certificate in-store. Because stores are independently franchised, the certifying authority can vary by location, so diners with strict requirements should check the certificate displayed at their local branch."
+    },
+    {
+      "question": "How much does a meal at Dixy Chicken cost?",
+      "answer": "At the counter outside central London, a standard Chicken Fillet Burger Meal or 2-Piece Chicken Meal typically costs £4.50 to £6.50, while Loaded Box Meals run around £6.99 to £8.99. Family Buckets generally range from £16.00 to £22.00. Expect prices on Uber Eats, Deliveroo, and Just Eat to be 10%–25% higher."
+    },
+    {
+      "question": "What is the difference between Classic and Sizzler at Dixy Chicken?",
+      "answer": "Classic Recipe is Dixy Chicken's milder, seasoned Southern fried coating used mainly on bone-in chicken pieces and standard fillet burgers. Sizzler is the spicier, hotter coating used on Sizzler wings, spicy fillet burgers, and strips."
+    },
+    {
+      "question": "Does Dixy Chicken publish official calorie information?",
+      "answer": "No. Because individual Dixy Chicken franchises typically employ fewer than 250 staff, there is no single official company-wide calorie PDF. Some branches publish approximate figures on Deliveroo or Uber Eats; the calorie counts listed here are conservative estimates for guidance."
+    },
+    {
+      "question": "What vegetarian or vegan options are on the Dixy Chicken menu?",
+      "answer": "Most branches offer a Veggie or Bean Burger, Veggie Wrap, fries, cheesy chips, onion rings, mozzarella sticks, coleslaw, baked beans, and corn on the cob. Vegan options are largely limited to fries, baked beans, and corn on the cob, and diners should ask staff about shared fryers."
+    },
+    {
+      "question": "Do all Dixy Chicken branches sell pizza and peri-peri chicken?",
+      "answer": "Not all of them. While fried chicken pieces, wings, burgers, wraps, and buckets are standard across the chain, extras such as pizzas, grilled peri-peri chicken, kebabs, and full dessert counters depend on the individual franchisee."
+    }
+  ],
+  "locations": {
+    "summary": "Dixy Chicken operates approximately 148–150 franchised takeaways across the UK, with the highest concentration in London, Birmingham, Manchester, Leeds, Bradford, Wolverhampton, Coventry, and Luton, alongside branches in Wales and Scotland (including Edinburgh). Most branches open from 11:00 AM or 12:00 PM until 11:00 PM–1:00 AM, with city-centre sites often trading past 2:00 AM at weekends.",
+    "branches": [
+      "349 Dudley Road, Birmingham, B18 4HB — Busy West Midlands branch offering chicken, burgers, and pizza.",
+      "45 New Briggate, Leeds, LS2 8JD — Late-night Leeds city-centre takeaway.",
+      "171A Fortess Road, Kentish Town, London, NW5 2HR — North London high-street branch.",
+      "46–48 Birmingham Road, Sutton Coldfield, B72 1QQ — West Midlands branch with dine-in and delivery.",
+      "513 Foleshill Road, Coventry, CV6 5AU — Established Midlands branch."
+    ]
+  },
+  "relatedSlugs": [
+    "chicken-cottage",
+    "morleys",
+    "kfc"
+  ],
+  "sources": [
+    "https://dixychicken.co/our-menu/",
+    "https://dixychickeninfo.com/uk/",
+    "https://dixychickeninfo.com/dixy-chicken-calories-and-nutrition-full-menu-breakdown/",
+    "https://deliveroo.co.uk/menu/leeds/leeds-city-centre/dixy-chicken-leeds"
+  ],
+  "stats": {
+    "totalItems": 49,
+    "totalSections": 7,
+    "minPrice": 1,
+    "maxPrice": 16.99,
+    "avgMainPrice": 11.6,
+    "avgCalories": 844,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 15,
+    "veganCount": 6,
+    "gfCount": 5
+  }
+}

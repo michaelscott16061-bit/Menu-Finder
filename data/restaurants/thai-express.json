@@ -1,0 +1,886 @@
+{
+  "slug": "thai-express",
+  "legacySlug": null,
+  "name": "Thai Express",
+  "cuisine": "Fast Casual & Asian Street Food",
+  "cuisineSlug": "fast-casual-and-asian-street-food",
+  "subCuisines": [
+    "Thai",
+    "Wok Noodles",
+    "Street Food"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£18",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Thai Express UK Menu, Prices & Allergens (2026) | MenuFinder",
+  "metaDescription": "Browse the Thai Express UK menu with 46 wok-fried noodles, curries, stir-fries, Thairacha sides, GBP prices, plus vegan, gluten-free & halal options.",
+  "summary": "Thai Express (including its sit-down Thai Express Kitchen concept) is a fast-casual Thai wok chain with nine UK locations across shopping centres and BOXPARK venues. Every main dish is cooked fresh to order with your choice of protein (chicken, beef, prawns, tofu, or vegetables) and spice level, with noodles, curries, and stir-fries typically priced from £12.20 to £16.00.",
+  "sections": [
+    {
+      "id": "noodles-and-specials",
+      "title": "Noodles & Specials",
+      "description": "Wok-fried rice noodles cooked fresh to order with your choice of protein and spice level. Rice noodles contain no wheat and gluten-free soya sauce is available on request.",
+      "items": [
+        {
+          "name": "Pad Thai",
+          "description": "Flagship thin rice noodles stir-fried in sweet and sour tamarind sauce with egg, bean sprouts, spring onion, tofu, salted radish, lime, and peanuts. Available gluten-free and vegetarian/vegan.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Pad Thai (Vegetarian / Vegan)",
+          "description": "Thin rice noodles stir-fried with meat-free vegetarian sauce (no fish sauce or chicken broth), tofu, vegetables, bean sprouts, and peanuts. Can be prepared without egg for vegans.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Pad Thai Satay",
+          "description": "Signature Pad Thai rice noodles tossed with creamy Thai peanut satay sauce and your choice of protein.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Pad Thai Loaded",
+          "description": "Generous house Pad Thai loaded with chicken, beef, and king prawns.",
+          "priceText": "£17.75",
+          "priceMin": 17.75,
+          "priceMax": 17.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pad Sew Ew",
+          "description": "Broad rice noodles wok-tossed with house soya sauce, egg, and Chinese broccoli with your choice of protein. Available gluten-free and vegetarian/vegan.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Chili Chili Bangkok",
+          "description": "Spicy house special wok dish with bold chilli seasoning and your choice of protein.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curries",
+      "title": "Thai Curries",
+      "description": "Fragrant coconut-milk curries served with steamed sweet jasmine rice. All Thai Express curries are prepared without gluten ingredients.",
+      "items": [
+        {
+          "name": "Green Curry",
+          "description": "Lime-leaf infused coconut milk green curry with peppers, onion, aubergine, Thai basil, and your choice of protein, served with jasmine rice.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Red Curry",
+          "description": "Spicy red curry cooked with coconut milk, onions, peppers, bamboo shoots, Thai basil, and your choice of protein, served with jasmine rice.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Spicy",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Yellow Curry",
+          "description": "Mild, subtly sweet turmeric-based coconut curry with peppers, onions, potatoes, pineapple, and carrot, served with jasmine rice.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Massaman Curry (Jackfruit)",
+          "description": "Mild, fragrant vegan Massaman curry cooked with chunky green jackfruit, potatoes, carrots, chickpeas, onions, and peppers, served with jasmine rice.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stir-fries-and-general-thai",
+      "title": "Stir-Fries & General Thaï",
+      "description": "Fresh wok-tossed vegetable and protein stir-fries served with steamed sweet jasmine rice. Most stir-fries can be ordered gluten-free or vegan on request.",
+      "items": [
+        {
+          "name": "General Thaï™",
+          "description": "Thai Express trademarked crispy battered chicken in sweet and sour sauce with peppers, onions, diced carrot, pineapple, and tomatoes, served with jasmine rice.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "General Tofu™",
+          "description": "Crispy puff tofu tossed in house sweet and sour sauce with peppers, onions, carrot, pineapple, and tomatoes, served with jasmine rice.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stir Fry Basil",
+          "description": "Thai sweet basil wok-fried in house soya sauce with mixed vegetables and your choice of protein, served with jasmine rice.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Stir Fry Cashew",
+          "description": "Roasted cashews stir-fried in house soya sauce with peppers, onions, carrots, Chinese leaf, and your choice of protein, served with jasmine rice.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Stir Fry Satay",
+          "description": "Stir-fried peppers, onions, carrot, broccoli, and your choice of protein glazed in peanut satay sauce, served with jasmine rice.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Stir Fry Sweet & Sour",
+          "description": "House sweet and sour stir-fry with peppers, onions, carrot, pineapple, tomatoes, and your choice of protein, served with jasmine rice.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Stir Fry Oyster",
+          "description": "Savoury house sauce stir-fry with peppers, onions, carrots, broccoli, and your choice of protein, served with jasmine rice.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Stir Fry Aubergine",
+          "description": "Thin slices of aubergine stir-fried with house soya sauce, onions, carrots, peppers, and basil, served with jasmine rice.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Stir Fry Ginger",
+          "description": "Aromatic fresh ginger stir-fry with mixed vegetables and your choice of protein, served with steamed jasmine rice.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fried-rice-and-soups",
+      "title": "Fried Rice & Soups",
+      "description": "Wok-fried Thai rice bowls and fragrant noodle soups made to order.",
+      "items": [
+        {
+          "name": "Thaï Fried Rice",
+          "description": "Fragrant fried rice with egg, diced carrot, spring onion, onions, pineapple, tomatoes, and your choice of protein. Available gluten-free and vegetarian/vegan.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Basil Fried Rice",
+          "description": "Savoury fried rice wok-tossed with egg, Thai sweet basil, diced carrot, spring onion, and your choice of protein. Available gluten-free and vegetarian/vegan.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Tom Yum Soup",
+          "description": "Spicy sweet-and-sour lemongrass broth with rice noodles, spring onion, carrot, onion, bean sprouts, tomatoes, and coriander.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Thaï Chicken Soup",
+          "description": "Comforting chicken broth with rice noodles, bean sprouts, onion, carrot, spring onion, coriander, and crispy fried red shallot.",
+          "priceText": "£12.20",
+          "priceMin": 12.2,
+          "priceMax": 12.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tom Kha Soup",
+          "description": "Fragrant Thai coconut soup with lemongrass, galangal, kaffir lime leaves, mushrooms, lime, fresh herbs, and your choice of protein.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "thairacha-and-sides",
+      "title": "Thairacha & Sides",
+      "description": "Crispy street-food snacks, Thairacha-seasoned chicken and prawns, sharing Yum Boxes, and fresh Thai salads.",
+      "items": [
+        {
+          "name": "Thairacha Wings (6 pcs)",
+          "description": "Tender chicken wings glazed in Thai Express's signature spicy Sriracha-inspired Thairacha sauce.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Thairacha Bites",
+          "description": "Crispy bite-sized chicken pieces tossed in spicy Thairacha seasoning.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Crispy Thairacha Prawns",
+          "description": "Crispy battered prawns tossed in fiery, tangy Thairacha spice.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Thairacha Fries",
+          "description": "Crispy fries dusted in spicy Thairacha seasoning.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Yum Box (Meat)",
+          "description": "Snack box with Thairacha wings, Thairacha chicken bites, Thairacha fries, and your choice of dips.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Yum Box (Vegan / Vegetarian)",
+          "description": "Plant-friendly snack box with spicy Thairacha tofu bites, signature spring rolls, Thairacha fries, and dips.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Dumplings",
+          "description": "Steamed or pan-seared Thai-style dumplings served with dipping sauce.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spring Rolls (x2)",
+          "description": "Two crispy Thai Express vegetarian spring rolls served with sweet chilli sauce (vegetarian, not vegan).",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Prawn Crackers",
+          "description": "Crispy, lightly spiced Thai prawn crackers.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mango Salad",
+          "description": "Fresh, crisp julienned mango salad tossed in tangy Thai Express dressing.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Plain Fries",
+          "description": "Portion of classic crispy fries.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-condiments",
+      "title": "Desserts & Condiments",
+      "description": "Sweet Thai desserts and extra sauce pots to customise heat and flavour.",
+      "items": [
+        {
+          "name": "Coconut Rice Dessert",
+          "description": "Creamy sweet coconut rice pudding topped with mango sauce and chunks or honey and coconut flakes.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Banana Fritters",
+          "description": "Warm golden battered banana fritters served sweet and crispy.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple Dumpling & Ice Cream",
+          "description": "Warm sweet apple gyozas served with creamy ice cream.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Satay Sauce (2oz)",
+          "description": "Rich peanut satay dipping sauce pot.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweet Chilli Sauce (2oz)",
+          "description": "Classic sweet Thai chilli dipping sauce pot.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sriracha Sauce (2oz)",
+          "description": "Tangy, fiery Sriracha chilli sauce pot.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Soft Drinks",
+      "description": "Bottled soft drinks and spring water available across UK branches.",
+      "items": [
+        {
+          "name": "Coca-Cola (500ml)",
+          "description": "Chilled 500ml bottle of Coca-Cola Classic.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Coke Zero (500ml)",
+          "description": "Zero-sugar cola bottle.",
+          "priceText": "£2.30",
+          "priceMin": 2.3,
+          "priceMax": 2.3,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fanta Orange (500ml)",
+          "description": "Sparkling orange fruit soft drink.",
+          "priceText": "£2.30",
+          "priceMin": 2.3,
+          "priceMax": 2.3,
+          "caloriesText": "95 kcal",
+          "calories": 95,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sprite (500ml)",
+          "description": "Crisp lemon-lime sparkling soft drink.",
+          "priceText": "£2.30",
+          "priceMin": 2.3,
+          "priceMax": 2.3,
+          "caloriesText": "10 kcal",
+          "calories": 10,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Harrogate Still Water (500ml)",
+          "description": "Bottled British still spring water.",
+          "priceText": "£1.80",
+          "priceMin": 1.8,
+          "priceMax": 1.8,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "customisation-and-dietary",
+      "title": "Customising Your Order: Vegan, Gluten-Free & Halal Options",
+      "paragraphs": [
+        "Thai Express cooks every wok dish fresh to order, allowing diners to choose their preferred protein (chicken, beef, prawns, tofu, or mixed vegetables) and spice level from mild to very spicy. According to Thai Express UK, its vegetarian cooking sauces contain no fish sauce or chicken broth, vegetarian dishes are prepared using a meat-free cooking process, and egg can be omitted on request for vegans.",
+        "For gluten-free diners, Thai Express uses gluten-free soya sauce on request, rice noodles (wheat-free) in its Pad Thai and Pad Sew Ew, and gluten-free curry pastes across Green, Red, Yellow, and Massaman curries. However, Thai Express notes on its official allergen page that it cannot guarantee zero cross-contamination and does not recommend its dishes for people with coeliac disease."
+      ],
+      "bullets": [
+        "Halal meat options are served at selected UK locations (check your local branch before ordering).",
+        "Curries, Pad Thai, Pad Sew Ew, fried rice, and stir-fries all have dedicated vegetarian/vegan and gluten-free preparations.",
+        "Prices listed reflect regional UK delivery menus (Bristol & Edinburgh); in-store counter prices may be slightly lower."
+      ]
+    },
+    {
+      "id": "thai-express-kitchen-vs-express",
+      "title": "Thai Express vs Thai Express Kitchen",
+      "paragraphs": [
+        "In the UK, the brand operates both quick-service food-court counters (Thai Express) and a larger casual dining concept unique to the UK called Thai Express Kitchen (in Bristol Cabot Circus and Edinburgh St James Quarter). Both formats share the core wok-fried menu, while Thai Express Kitchen sites add an expanded range of specials, Thairacha bites, and plated desserts.",
+        "Kids' meals (such as Hippo Noodle Soup, Kid Kong Stir-Fry, General Thaï-Ger, and Elephant Noodles) are also available at selected dine-in locations, served mild with a children's drink."
+      ],
+      "bullets": [
+        "Core wok mains (curries, stir-fries, Pad Thai, fried rice) sit consistently around £12.20–£12.50.",
+        "Signature General Thaï™ (£16.00) and Pad Thai Loaded (£17.75) are the largest single-plate mains.",
+        "UK calorie totals are not published per finished UK dish because protein and sauce combinations are built to order."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Thai Express UK cost?",
+      "answer": "Most core mains — including Pad Thai, Pad Sew Ew, Thai Fried Rice, Green/Red/Yellow Curry, and Stir-Fries — cost £12.20 to £12.50 on regional UK menus. Premium mains like General Thaï™ (£16.00) and Pad Thai Loaded (£17.75) cost more, while sides range from £3.00 to £8.95. Delivery app prices may be slightly higher than walk-in counter prices."
+    },
+    {
+      "question": "Is Thai Express UK halal?",
+      "answer": "Thai Express offers halal options at selected UK branches (including locations such as Birmingham, Bristol, Croydon, and Wembley). Because halal certification varies by franchise site, always confirm with your specific branch before ordering."
+    },
+    {
+      "question": "What vegan and vegetarian options does Thai Express have?",
+      "answer": "Nearly all core wok dishes — including Pad Thai, Pad Sew Ew, Thai Fried Rice, Basil Fried Rice, and all major stir-fries — are available in dedicated vegetarian/vegan versions using fish-sauce-free sauces and tofu or vegetables (ask for no egg for vegan). The Massaman Jackfruit Curry and General Tofu™ are also plant-based highlights."
+    },
+    {
+      "question": "Does Thai Express offer gluten-free food?",
+      "answer": "Yes, Thai Express prepares gluten-free versions of its Pad Thai, Pad Sew Ew, fried rice, curries, and stir-fries using wheat-free rice noodles and gluten-free soya sauce. However, the chain states it cannot guarantee zero cross-contamination and advises against its menu for people with coeliac disease."
+    },
+    {
+      "question": "Why are calorie counts not listed for every Thai Express UK dish?",
+      "answer": "Thai Express UK operates under 250 employees and builds each wok dish to order with selectable proteins and spice levels, so finished UK per-dish calorie figures are not published on its UK website or delivery menus."
+    },
+    {
+      "question": "Where are Thai Express restaurants located in the UK?",
+      "answer": "Thai Express operates nine UK sites, including Thai Express Kitchen restaurants in Bristol (Cabot Circus) and Edinburgh (St James Quarter), plus quick-service branches in Birmingham (Grand Central), Nottingham (Victoria Centre), Leicester (Fosse Park), Guildford (The Friary), Thurrock (Lakeside), BOXPARK Croydon, and BOXPARK Wembley."
+    }
+  ],
+  "locations": {
+    "summary": "Thai Express operates nine UK locations spanning England and Scotland, combining quick-service shopping-centre and BOXPARK counters with full-service Thai Express Kitchen restaurants in Bristol and Edinburgh.",
+    "branches": [
+      "Bristol — Thai Express Kitchen, Unit SU79, Glass Walk, Cabot Circus, Bristol BS1 3BX.",
+      "Birmingham — Unit 36 (Floor 2), Grand Central, 50 Stephenson Street, Birmingham B5 4AH.",
+      "Edinburgh — Thai Express Kitchen, St James Quarter, Edinburgh EH1 3AD.",
+      "Nottingham — 1st Floor, Clocktower Restaurants, Victoria Centre, Nottingham NG1 3QN.",
+      "Leicester — Unit 15, Food Central, Fosse Park Avenue, Leicester LE19 1HY.",
+      "London Croydon — Unit 32–33, BOXPARK, 99 George Street, Croydon CR0 1LD."
+    ]
+  },
+  "relatedSlugs": [
+    "rosas-thai",
+    "wagamama",
+    "pho",
+    "chopstix"
+  ],
+  "sources": [
+    "https://thaiexpress.co.uk/the-menu/",
+    "https://thaiexpress.co.uk/locations/",
+    "https://thaiexpress.co.uk/nutritional-and-allergen-information/",
+    "https://thaiexpress.co.uk/wp-content/uploads/2024/10/Updated-allergen-Oct.24.pdf",
+    "https://www.ubereats.com/gb/store/thai-express-kitchen-bristol/Z41OLpG1XvqAiGn5g0djcA"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 1.5,
+    "maxPrice": 17.75,
+    "avgMainPrice": 11.56,
+    "avgCalories": 79,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 19,
+    "veganCount": 11,
+    "gfCount": 25
+  }
+}

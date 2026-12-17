@@ -1,0 +1,988 @@
+{
+  "slug": "banana-tree",
+  "legacySlug": null,
+  "name": "Banana Tree",
+  "cuisine": "Fast Casual & Asian Street Food",
+  "cuisineSlug": "fast-casual-and-asian-street-food",
+  "subCuisines": [
+    "Southeast Asian",
+    "Pan-Asian",
+    "Noodles & Curries"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£24",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Banana Tree UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the Banana Tree UK menu with 55 Southeast Asian dishes, verified GBP prices, calorie counts, vegan, gluten-free & halal all-day options.",
+  "summary": "Banana Tree is a UK Southeast Asian restaurant group (part of The Big Table Group) serving Indochinese street food, curries, laksa, ramen, and wok-tossed noodles inspired by Thailand, Vietnam, Malaysia, Indonesia, and Singapore. Non-London mains typically cost £15.75 to £22.95, with over 40% of the menu suitable for vegans, gluten-free adaptations on major dishes, halal meat across the All Day menu, and weekday Express Lunch deals from £10.95.",
+  "sections": [
+    {
+      "id": "for-the-table-and-sharing",
+      "title": "For The Table & Sharing",
+      "description": "Table snacks and sharing plates to start your meal, with vegan and gluten-free options clearly marked.",
+      "items": [
+        {
+          "name": "Prawn Cracker Basket",
+          "description": "Crispy prawn crackers served with a sweet chilli dipping sauce.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "361 kcal",
+          "calories": 361,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Vegan Cracker Basket",
+          "description": "Light and crunchy plant-based crackers served with sweet chilli dip.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "216 kcal",
+          "calories": 216,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Edamame",
+          "description": "Steamed edamame pods seasoned in traditional Japanese izakaya style. Available gluten-free on request (174 kcal).",
+          "priceText": "£5.10",
+          "priceMin": 5.1,
+          "priceMax": 5.1,
+          "caloriesText": "177 kcal",
+          "calories": 177,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Duck Pancakes (To Share)",
+          "description": "Crispy duck breast with spring onions, cucumber, hoisin sauce, and six pancakes for sharing.",
+          "priceText": "£16.25",
+          "priceMin": 16.25,
+          "priceMax": 16.25,
+          "caloriesText": "981 kcal",
+          "calories": 981,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-plates",
+      "title": "Small Plates",
+      "description": "Southeast Asian starters and street-food plates ideal as individual starters or ordered for the table.",
+      "items": [
+        {
+          "name": "Sweetcorn Fritter Balls (Spicy Mayo)",
+          "description": "House-made crispy sweetcorn fritters served with vegan spicy mayo.",
+          "priceText": "£7.65",
+          "priceMin": 7.65,
+          "priceMax": 7.65,
+          "caloriesText": "630 kcal",
+          "calories": 630,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sweetcorn Fritter Balls (Sweet Chilli)",
+          "description": "House-made crispy sweetcorn fritters served with sweet chilli dipping sauce.",
+          "priceText": "£7.65",
+          "priceMin": 7.65,
+          "priceMax": 7.65,
+          "caloriesText": "589 kcal",
+          "calories": 589,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bang Bang Broccoli",
+          "description": "Lightly battered broccoli seasoned with turmeric and spiced salt, served with sweet chilli dip.",
+          "priceText": "£7.45",
+          "priceMin": 7.45,
+          "priceMax": 7.45,
+          "caloriesText": "592 kcal",
+          "calories": 592,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vietnamese Spring Rolls",
+          "description": "Crispy vegetable spring rolls served with lettuce leaves, fresh herbs, and Nuoc Cham dipping sauce.",
+          "priceText": "£8.35",
+          "priceMin": 8.35,
+          "priceMax": 8.35,
+          "caloriesText": "595 kcal",
+          "calories": 595,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Shredded Duck Spring Rolls",
+          "description": "Crispy shredded duck spring rolls served with lettuce, herbs, and dipping sauce.",
+          "priceText": "£8.85",
+          "priceMin": 8.85,
+          "priceMax": 8.85,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Steamed Chicken Dumplings",
+          "description": "Steamed chicken and vegetable dumplings finished in a savoury garlic and fresh herb sauce.",
+          "priceText": "£8.65",
+          "priceMin": 8.65,
+          "priceMax": 8.65,
+          "caloriesText": "606 kcal",
+          "calories": 606,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Thai Calamari",
+          "description": "Breaded calamari tossed with lemongrass, ginger, and fresh herbs, served with tamarind sauce.",
+          "priceText": "£9.15",
+          "priceMin": 9.15,
+          "priceMax": 9.15,
+          "caloriesText": "703 kcal",
+          "calories": 703,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Korean BBQ Wings",
+          "description": "Chicken wings glazed in sticky Korean BBQ sauce and topped with toasted sesame seeds.",
+          "priceText": "£9.15",
+          "priceMin": 9.15,
+          "priceMax": 9.15,
+          "caloriesText": "911 kcal",
+          "calories": 911,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Firecracker Wings",
+          "description": "Chicken wings coated in a spicy Thai firecracker glaze.",
+          "priceText": "£9.15",
+          "priceMin": 9.15,
+          "priceMax": 9.15,
+          "caloriesText": "963 kcal",
+          "calories": 963,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Malaysian Grilled Chicken Satay Skewers",
+          "description": "Chargrilled chicken skewers served with Banana Tree's signature Kajang-style peanut satay sauce.",
+          "priceText": "£9.15",
+          "priceMin": 9.15,
+          "priceMax": 9.15,
+          "caloriesText": "359 kcal",
+          "calories": 359,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Malaysian Vegan Satay Skewers",
+          "description": "Plant-based satay skewers served with traditional Malaysian peanut satay sauce.",
+          "priceText": "£9.15",
+          "priceMin": 9.15,
+          "priceMax": 9.15,
+          "caloriesText": "401 kcal",
+          "calories": 401,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mekong Prawns",
+          "description": "Crispy butterfly prawns served with chilli salsa, crushed peanuts, and fresh herbs.",
+          "priceText": "£9.15",
+          "priceMin": 9.15,
+          "priceMax": 9.15,
+          "caloriesText": "477 kcal",
+          "calories": 477,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "laksa-and-ramen",
+      "title": "Laksa & Ramen",
+      "description": "Aromatic Southeast Asian coconut laksa noodle bowls and warming ramen broths.",
+      "items": [
+        {
+          "name": "Singapore Laksa with Grilled Chicken",
+          "description": "Rice noodles in spiced coconut broth with aubergine, tofu, bean sprouts, coriander, crispy shallots, and grilled chicken.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "779 kcal",
+          "calories": 779,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Singapore Laksa with Prawns",
+          "description": "Rice noodles in spiced coconut broth with aubergine, tofu, bean sprouts, coriander, crispy shallots, and king prawns.",
+          "priceText": "£16.75",
+          "priceMin": 16.75,
+          "priceMax": 16.75,
+          "caloriesText": "712 kcal",
+          "calories": 712,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Singapore Laksa with Tofu",
+          "description": "Plant-based spiced coconut laksa broth with rice noodles, aubergine, bean sprouts, coriander, crispy shallots, and tofu.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "675 kcal",
+          "calories": 675,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Ramen with Chicken Gyozas",
+          "description": "Ramen noodles in savoury broth with shiitake mushrooms, radish, chilli, half a soft-boiled egg, and chicken gyozas.",
+          "priceText": "£15.85",
+          "priceMin": 15.85,
+          "priceMax": 15.85,
+          "caloriesText": "475 kcal",
+          "calories": 475,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ramen with Spiced Chicken",
+          "description": "Ramen noodles in savoury broth with shiitake mushrooms, radish, chilli, half a soft-boiled egg, and spiced chicken.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "541 kcal",
+          "calories": 541,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ramen with Steak",
+          "description": "Ramen noodles in savoury broth with shiitake mushrooms, radish, chilli, half a soft-boiled egg, and sliced steak.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "638 kcal",
+          "calories": 638,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wok-tossed-noodles",
+      "title": "Wok Tossed Noodles",
+      "description": "High-heat wok-fried noodle classics including Banana Tree's signature Pad Thai (available gluten-free on request), teriyaki soba, and vegan Drunken Monks noodles.",
+      "items": [
+        {
+          "name": "Chicken Pad Thai",
+          "description": "Wok-fried rice noodles in tamarind and palm sugar with chicken, egg, bean sprouts, spring onion, peanuts, crispy shallots, and crackers. Gluten-free version available (1,059 kcal).",
+          "priceText": "£16.05",
+          "priceMin": 16.05,
+          "priceMax": 16.05,
+          "caloriesText": "1,122 kcal",
+          "calories": 1122,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Prawn Pad Thai",
+          "description": "Wok-fried rice noodles in tamarind and palm sugar with prawns, egg, bean sprouts, spring onion, peanuts, and shallots. Gluten-free version available (988 kcal).",
+          "priceText": "£16.75",
+          "priceMin": 16.75,
+          "priceMax": 16.75,
+          "caloriesText": "1,051 kcal",
+          "calories": 1051,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Chicken & Prawn Pad Thai",
+          "description": "Wok-fried rice noodles with both chicken and prawns in tamarind sauce with egg, bean sprouts, peanuts, and crispy shallots.",
+          "priceText": "£17.05",
+          "priceMin": 17.05,
+          "priceMax": 17.05,
+          "caloriesText": "1,174 kcal",
+          "calories": 1174,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Tofu Pad Thai",
+          "description": "Vegan wok-fried rice noodles with tofu, tamarind sauce, bean sprouts, spring onion, peanuts, and crispy shallots. Gluten-free version available (960 kcal).",
+          "priceText": "£16.05",
+          "priceMin": 16.05,
+          "priceMax": 16.05,
+          "caloriesText": "985 kcal",
+          "calories": 985,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "THIS™ ISN'T CHICKEN Vegan Pad Thai",
+          "description": "Vegan wok-fried rice noodles with plant-based chicken bites, tamarind sauce, bean sprouts, and peanuts. Gluten-free version available (960 kcal).",
+          "priceText": "£16.05",
+          "priceMin": 16.05,
+          "priceMax": 16.05,
+          "caloriesText": "995 kcal",
+          "calories": 995,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Steak Pad Thai",
+          "description": "Wok-fried rice noodles in tamarind and palm sugar topped with sliced steak, egg, bean sprouts, and peanuts.",
+          "priceText": "£20.85",
+          "priceMin": 20.85,
+          "priceMax": 20.85,
+          "caloriesText": "1,384 kcal",
+          "calories": 1384,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Korean Crispy Chicken Noodles",
+          "description": "Wok-tossed wheat noodles with vegetables and herbs topped with crispy chicken bites in smoky Korean BBQ katsu sauce and sesame seeds.",
+          "priceText": "£17.55",
+          "priceMin": 17.55,
+          "priceMax": 17.55,
+          "caloriesText": "1,109 kcal",
+          "calories": 1109,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Banana Tree Spiced Noodles",
+          "description": "Thick wheat noodles wok-tossed with prawns, chicken, egg, vegetables, and house spiced paste, served with prawn crackers and Nuoc Cham.",
+          "priceText": "£17.55",
+          "priceMin": 17.55,
+          "priceMax": 17.55,
+          "caloriesText": "1,134 kcal",
+          "calories": 1134,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chicken Singapore Noodles",
+          "description": "Curry-spiced vermicelli noodles stir-fried with chicken, scrambled egg, red peppers, carrots, and green beans, served with prawn crackers.",
+          "priceText": "£17.05",
+          "priceMin": 17.05,
+          "priceMax": 17.05,
+          "caloriesText": "902 kcal",
+          "calories": 902,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Drunken Monks Noodles",
+          "description": "Vegan wok-tossed rice noodles with crunchy vegetables, THIS™ ISN'T CHICKEN bites, and blackened chilli-soy sauce.",
+          "priceText": "£17.05",
+          "priceMin": 17.05,
+          "priceMax": 17.05,
+          "caloriesText": "725 kcal",
+          "calories": 725,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Steak Teriyaki Soba Noodles",
+          "description": "Wok-tossed soba noodles with green beans, red peppers, onions, and bean sprouts in soy-garlic sauce, topped with steak.",
+          "priceText": "£21.25",
+          "priceMin": 21.25,
+          "priceMax": 21.25,
+          "caloriesText": "952 kcal",
+          "calories": 952,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salmon Teriyaki Soba Noodles",
+          "description": "Wok-tossed soba noodles with green beans, red peppers, onions, and bean sprouts in soy-garlic sauce, topped with grilled salmon.",
+          "priceText": "£21.95",
+          "priceMin": 21.95,
+          "priceMax": 21.95,
+          "caloriesText": "986 kcal",
+          "calories": 986,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "regional-curries",
+      "title": "Regional Curries",
+      "description": "Slow-cooked curries from Malaysia, Indonesia, Thailand, and Japan, served with steamed jasmine rice (273 kcal) unless stated otherwise.",
+      "items": [
+        {
+          "name": "Chicken Katsu Curry",
+          "description": "Crispy panko-breaded chicken fillet with Japanese curry sauce, Japanese rice, edamame, and sesame seeds.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "809 kcal",
+          "calories": 809,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Katsu Curry",
+          "description": "Crispy plant-based katsu fillet served with Japanese curry sauce, Japanese rice, edamame, and sesame seeds.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "753 kcal",
+          "calories": 753,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Legendary Beef Rendang",
+          "description": "Slow-cooked Indonesian-Malaysian coconut beef curry served with steamed jasmine rice. Gluten-free version available (695 kcal curry).",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "1,068 kcal",
+          "calories": 1068,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Chicken Thai Massaman Curry",
+          "description": "Mild, rich tamarind and coconut curry with chicken, sweet spices, lemongrass, and peanuts, served with steamed jasmine rice.",
+          "priceText": "£18.35",
+          "priceMin": 18.35,
+          "priceMax": 18.35,
+          "caloriesText": "930 kcal",
+          "calories": 930,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Beef Thai Massaman Curry",
+          "description": "Slow-cooked beef in fragrant tamarind, lemongrass, and coconut massaman sauce topped with peanuts, served with jasmine rice.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "1,105 kcal",
+          "calories": 1105,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Chicken Thai Green Curry",
+          "description": "Chicken with sweet basil, galangal, lime leaves, broccoli, peppers, and bamboo shoots in creamy green curry sauce with jasmine rice.",
+          "priceText": "£17.85",
+          "priceMin": 17.85,
+          "priceMax": 17.85,
+          "caloriesText": "905 kcal",
+          "calories": 905,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Spicy",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Prawn Thai Green Curry",
+          "description": "Prawns simmered with green curry paste, coconut milk, sweet basil, broccoli, peppers, and bamboo shoots, served with jasmine rice.",
+          "priceText": "£18.35",
+          "priceMin": 18.35,
+          "priceMax": 18.35,
+          "caloriesText": "833 kcal",
+          "calories": 833,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Spicy",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Chicken Banana Tree Curry",
+          "description": "Signature house creamy Southeast Asian curry with chicken, served with steamed jasmine rice.",
+          "priceText": "£17.85",
+          "priceMin": 17.85,
+          "priceMax": 17.85,
+          "caloriesText": "926 kcal",
+          "calories": 926,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Tofu Banana Tree Curry",
+          "description": "Vegan signature house curry with tofu, served with steamed jasmine rice. Gluten-free version available.",
+          "priceText": "£17.85",
+          "priceMin": 17.85,
+          "priceMax": 17.85,
+          "caloriesText": "711 kcal",
+          "calories": 711,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more-to-explore",
+      "title": "More to Explore",
+      "description": "Grilled dishes, katsu burgers, and crispy Southeast Asian mains served with jasmine rice, Asian slaw, and crackers (or chilli chips for burgers).",
+      "items": [
+        {
+          "name": "Chicken Katsu Burger",
+          "description": "Crispy chicken fillet with spicy mayo, lettuce, puffed noodles, and katsu sauce in a soft Shokupan bun, served with salt 'n' pepper chilli chips.",
+          "priceText": "£17.35",
+          "priceMin": 17.35,
+          "priceMax": 17.35,
+          "caloriesText": "1,052 kcal",
+          "calories": 1052,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Veggie Katsu Burger",
+          "description": "Crispy vegan fillet with spicy mayo, lettuce, puffed noodles, and katsu sauce in a soft Shokupan bun, served with salt 'n' pepper chilli chips.",
+          "priceText": "£17.35",
+          "priceMin": 17.35,
+          "priceMax": 17.35,
+          "caloriesText": "1,077 kcal",
+          "calories": 1077,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken in Mango & Sweet Lime Sauce",
+          "description": "Crispy seasoned chicken supreme topped with sweet-and-tangy mango and lime sauce, served with steamed jasmine rice.",
+          "priceText": "£17.35",
+          "priceMin": 17.35,
+          "priceMax": 17.35,
+          "caloriesText": "1,161 kcal",
+          "calories": 1161,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Spiced Chicken",
+          "description": "Chargrilled chicken thighs marinated in aromatic Jawa market spice, served with steamed jasmine rice. Gluten-free version available.",
+          "priceText": "£17.35",
+          "priceMin": 17.35,
+          "priceMax": 17.35,
+          "caloriesText": "883 kcal",
+          "calories": 883,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Classic Sweet & Sour Crispy Chicken",
+          "description": "Crispy chicken stir-fried with pineapple, peppers, broccoli, and onions in tangy fruit-juice sweet and sour sauce, served with jasmine rice.",
+          "priceText": "£17.35",
+          "priceMin": 17.35,
+          "priceMax": 17.35,
+          "caloriesText": "1,194 kcal",
+          "calories": 1194,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sriracha Coconut Seabass",
+          "description": "Grilled seabass fillet on aromatic lemongrass, ginger, turmeric, and cranberry rice with coconut sriracha drizzle and blistered dragon peppers.",
+          "priceText": "£22.95",
+          "priceMin": 22.95,
+          "priceMax": 22.95,
+          "caloriesText": "1,268 kcal",
+          "calories": 1268,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-kids",
+      "title": "Sides, Extras & Kids",
+      "description": "Rice upgrades, wok-fried greens, toppings, and value kids' bundle meals.",
+      "items": [
+        {
+          "name": "Blistered Dragon Peppers",
+          "description": "Wok-blistered green peppers seasoned with savoury soy glaze.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "172 kcal",
+          "calories": 172,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stir Fried Broccoli",
+          "description": "Crunchy broccoli wok-tossed with sesame and savoury soy sauce.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "162 kcal",
+          "calories": 162,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Egg Fried Rice (Upgrade)",
+          "description": "Jasmine rice stir-fried with egg and spring onions as a main-meal rice upgrade.",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "326 kcal",
+          "calories": 326,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coconut Rice (Upgrade)",
+          "description": "Fluffy jasmine rice gently infused with creamy coconut milk as a main-meal rice upgrade.",
+          "priceText": "£1.90",
+          "priceMin": 1.9,
+          "priceMax": 1.9,
+          "caloriesText": "328 kcal",
+          "calories": 328,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Korean Drug Egg",
+          "description": "Soft-boiled egg marinated in savoury-sweet soy sauce with garlic, chilli, and sesame.",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "188 kcal",
+          "calories": 188,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kids' Bundle Meal (Chicken or Vegan Katsu)",
+          "description": "Children's main (such as Chicken Katsu 456 kcal or Vegan Katsu 483 kcal with jasmine rice or soy noodles), drink, and dessert. Free on Sundays with an adult main.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "456 kcal",
+          "calories": 456,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Kids",
+            "Vegan option"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dietary-halal-vegan",
+      "title": "Banana Tree Halal, Vegan & Gluten-Free Guide",
+      "paragraphs": [
+        "Banana Tree is one of the most accessible Pan-Asian chains in the UK for mixed dietary groups. According to Banana Tree's official UK FAQs, all meat served on the All Day menu is halal across every UK location (only the breakfast menu served exclusively at Greenwich is not halal, and restaurants do serve alcohol).",
+        "Over 40% of the menu is plant-based, featuring dedicated vegan versions of Pad Thai (with tofu or THIS™ ISN'T CHICKEN bites), Katsu Curry, Katsu Burger, Singapore Laksa, Drunken Monks Noodles, and Malaysian Satay Skewers. Gluten-free versions are also prepared on request for Pad Thai, Beef Rendang, Thai Green Curry, Thai Massaman Curry, Banana Tree Curry, Grilled Spiced Chicken, and Edamame."
+      ],
+      "bullets": [
+        "All Day menu meat is halal at all UK branches (alcohol is served on site).",
+        "Over 40% of dishes are vegan, with clear allergen filters on the official menu.",
+        "Gluten-free adaptations are available across major curries and Pad Thai dishes."
+      ]
+    },
+    {
+      "id": "deals-and-value",
+      "title": "Express Lunch, Kids Eat Free & Deals",
+      "paragraphs": [
+        "While evening main courses generally sit between £15.75 and £22.95 outside central London, Banana Tree runs regular value promotions that lower the cost of dining in. The Express Lunch Deal offers a selected main (including Pad Thai, Singapore Laksa, Katsu Burger, or Chicken in Mango & Lime Sauce) plus a soft drink from £10.95.",
+        "Families can take advantage of Kids Eat Free Every Sunday (one free kids' main, drink, and dessert with every adult main purchased), while standard kids' bundles start from £7.75 on other days. Banana Tree also runs 2-for-1 cocktails and mocktails, Bottomless Brunch, and member perks via its Big Flavour Club."
+      ],
+      "bullets": [
+        "Express Lunch Deal: selected main plus a soft drink from £10.95.",
+        "Kids Eat Free Every Sunday with each adult main purchased (normally from £7.75).",
+        "London branches (such as Soho and Covent Garden) may price £1–£2 higher than regional England sites."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Banana Tree cost in the UK?",
+      "answer": "At regional England sites such as Milton Keynes, starters and small plates cost £3.95–£9.15 and mains (laksa, ramen, Pad Thai, and curries) typically range from £15.75 to £22.95. A main and drink generally works out to £18–£24 per person, or from £10.95 with the Express Lunch Deal."
+    },
+    {
+      "question": "Is Banana Tree halal in the UK?",
+      "answer": "Yes. Banana Tree confirms on its official UK website that all meat on its All Day menu is halal across all UK branches. The only exception is the breakfast menu served exclusively at the Greenwich branch, and restaurants serve alcohol."
+    },
+    {
+      "question": "Does Banana Tree have a vegan menu?",
+      "answer": "Yes — over 40% of Banana Tree's menu is vegan, including Vegan Katsu Curry, Tofu or THIS™ ISN'T CHICKEN Pad Thai, Drunken Monks Noodles, Singapore Laksa with Tofu, Veggie Katsu Burger, Malaysian Vegan Satay Skewers, Sweetcorn Fritter Balls, and Bang Bang Broccoli."
+    },
+    {
+      "question": "What gluten-free options are on the Banana Tree menu?",
+      "answer": "Banana Tree offers gluten-free versions on request for Pad Thai (chicken, prawn, steak, tofu, or vegan bites), Beef Rendang, Thai Green Curry, Thai Massaman Curry, Banana Tree Curry, Grilled Spiced Chicken, Edamame, and rice sides. Always inform your server of coeliac disease or allergies before ordering."
+    },
+    {
+      "question": "Does Banana Tree offer Kids Eat Free?",
+      "answer": "Yes. Kids Eat Free runs every Sunday all year round at participating UK restaurants, giving one child a free main, drink, and dessert with each adult main purchased. On other days, kids' bundle meals start from £7.75."
+    },
+    {
+      "question": "Does Banana Tree have a lunch deal?",
+      "answer": "Yes, Banana Tree's Express Lunch Deal includes a choice of popular mains (such as Pad Thai, Singapore Laksa, Katsu Burger, or Chicken in Mango & Sweet Lime Sauce) with a soft drink starting from £10.95."
+    }
+  ],
+  "locations": {
+    "summary": "Banana Tree operates around 20–21 restaurants across England and Wales, spanning Greater London (including Soho, Covent Garden, Islington, Maida Vale, West Hampstead, Battersea, Greenwich, and The O2) and regional centres including Birmingham Bullring, Bath, Cardiff, Chelmsford, Haywards Heath, Henley, Milton Keynes, Oxford, Portsmouth, Salford Quays, Stevenage, and Windsor.",
+    "branches": [
+      "Milton Keynes — 12th Street, 301 Avebury Blvd, Milton Keynes MK9 2GA (non-London pricing benchmark).",
+      "Birmingham Bullring — Unit 4, St Martin's Square, Bullring, Birmingham B5 4BW.",
+      "Cardiff — Mill Lane, Cardiff CF10 1FL.",
+      "London Soho — 103 Wardour Street, Soho, London W1F 0UG.",
+      "Oxford — 63 George Street, Oxford OX1 2BQ."
+    ]
+  },
+  "relatedSlugs": [
+    "wagamama",
+    "rosas-thai",
+    "pho",
+    "mowgli-street-food"
+  ],
+  "sources": [
+    "https://bananatree.co.uk/restaurants/milton-keynes/menu",
+    "https://bananatree.co.uk/faqs",
+    "https://bananatree.co.uk/locations",
+    "https://bananatree.co.uk/lunch",
+    "https://bananatree.co.uk/kids-eat-free"
+  ],
+  "stats": {
+    "totalItems": 55,
+    "totalSections": 7,
+    "minPrice": 1.9,
+    "maxPrice": 22.95,
+    "avgMainPrice": 15.22,
+    "avgCalories": 759,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 19,
+    "veganCount": 17,
+    "gfCount": 17
+  }
+}

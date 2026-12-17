@@ -1,0 +1,827 @@
+{
+  "slug": "carluccios",
+  "legacySlug": null,
+  "name": "Carluccio's",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Regional Italian",
+    "Pasta & Risotto",
+    "Italian Deli & Caffè"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£18–£28",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Carluccio's UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Carluccio's UK menu with 48 dishes, verified GBP prices, official calorie counts, pasta, risotto, Italian mains, vegan & gluten-free options.",
+  "summary": "Carluccio's is an all-day Italian restaurant and deli chain founded in London in 1999 by Antonio and Priscilla Carluccio, serving regional pasta, risotto, antipasti, freshly baked focaccia, and Italian grill mains across around 17 England locations. Pasta and risotto dishes typically cost £13.95 to £18.45, while a Monday–Friday set menu offers two courses for £21.00 or three for £24.00.",
+  "sections": [
+    {
+      "id": "olives-and-bread",
+      "title": "Olives & Freshly Baked Breads",
+      "description": "Marinated Italian olives and freshly baked house focaccia served with extra virgin olive oil and balsamic.",
+      "items": [
+        {
+          "name": "Mixed Olives",
+          "description": "Mixed marinated Italian olives.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "97 kcal",
+          "calories": 97,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Focaccia",
+          "description": "Freshly baked rosemary focaccia served with extra virgin olive oil and balsamic vinegar.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "505 kcal",
+          "calories": 505,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Focaccia",
+          "description": "Freshly baked focaccia brushed with rich garlic butter.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "666 kcal",
+          "calories": 666,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic Focaccia with Mozzarella",
+          "description": "Freshly baked focaccia topped with garlic butter and melted mozzarella cheese.",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "840 kcal",
+          "calories": 840,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Selection of Breads",
+          "description": "Focaccia, ciabatta, grissini, and ciappe Italian flatbread served with extra virgin olive oil and balsamic.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "758 kcal",
+          "calories": 758,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-plates-and-sharers",
+      "title": "Small Plates & Sharers",
+      "description": "Italian starters and sharing boards including bruschetta, arancini, burrata, calamari, and regional antipasti.",
+      "items": [
+        {
+          "name": "Zuppa di Funghi",
+          "description": "Rich, earthy soup of porcini, shiitake, and oyster mushrooms served with freshly baked focaccia.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "501 kcal",
+          "calories": 501,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tomato Bruschetta",
+          "description": "Mixed tomatoes, fresh basil, and garlic on grilled ciabatta finished with extra virgin olive oil.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "452 kcal",
+          "calories": 452,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Arancini",
+          "description": "Sicilian crisp rice balls filled with spinach and smoked mozzarella, served with spicy tomato sauce.",
+          "priceText": "£9.45",
+          "priceMin": 9.45,
+          "priceMax": 9.45,
+          "caloriesText": "310 kcal",
+          "calories": 310,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Calamari Fritti (Small)",
+          "description": "Hand-cut crispy squid rings lightly floured and fried, served with lemon mayonnaise.",
+          "priceText": "£9.45",
+          "priceMin": 9.45,
+          "priceMax": 9.45,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Calamari Fritti (Large)",
+          "description": "Sharing-sized portion of hand-cut crispy squid rings served with lemon mayonnaise.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "720 kcal",
+          "calories": 720,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Garlic & Mozzarella Pinsa Bread",
+          "description": "Roman-style crisp pinsa flatbread topped with garlic butter and Fior di Latte mozzarella.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "1564 kcal",
+          "calories": 1564,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Prawns Marinara",
+          "description": "Butterflied king prawns marinated in chilli and fennel seeds in a tomato, white wine, and garlic sauce with toasted focaccia.",
+          "priceText": "£12.25",
+          "priceMin": 12.25,
+          "priceMax": 12.25,
+          "caloriesText": "625 kcal",
+          "calories": 625,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Burrata e Crudo",
+          "description": "Creamy burrata with 24-month-aged Parma ham, roasted tomatoes, basil oil, toasted focaccia, and aged balsamic.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "868 kcal",
+          "calories": 868,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Antipasti Board (For One / To Share)",
+          "description": "24-month-aged Parma ham, spianata Calabrese, 'nduja and burrata crostini, focaccia, chargrilled courgettes, roasted peppers, pesto, olives, and grissini.",
+          "priceText": "£11.45–£21.95",
+          "priceMin": 11.45,
+          "priceMax": 21.95,
+          "caloriesText": "717–1435 kcal",
+          "calories": 717,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Fritto Misto",
+          "description": "Lightly floured and fried sea bass, prawns, calamari, and tempura vegetables with lemon mayo, pesto mayo, and spicy tomato sauce.",
+          "priceText": "£23.95",
+          "priceMin": 23.95,
+          "priceMax": 23.95,
+          "caloriesText": "1222 kcal",
+          "calories": 1222,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasta-and-risotto",
+      "title": "Pasta & Risotto",
+      "description": "Regional Italian pasta and Arborio risotto classics. Many pasta dishes are available with gluten-free pasta via Carluccio's dedicated Gluten-Free Menu.",
+      "items": [
+        {
+          "name": "Penne Regine All'Arrabbiata",
+          "description": "Giant Pugliese penne tossed in Carluccio's spicy garlic, chilli, and tomato sauce.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "715 kcal",
+          "calories": 715,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Penne Giardiniera",
+          "description": "Carluccio's signature pasta with crispy spinach balls, sautéed courgette, garlic, chilli, and Italian cheese on giant Pugliese penne.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "929 kcal",
+          "calories": 929,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Ricotta & Spinach Ravioli",
+          "description": "Fresh pasta parcels filled with ricotta and spinach, served in a sage butter sauce with basil oil.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "813 kcal",
+          "calories": 813,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carbonara",
+          "description": "Traditional Roman carbonara made with eggs, crisp guanciale, aged Italian cheese, and cracked black pepper.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "1029 kcal",
+          "calories": 1029,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Lasagne",
+          "description": "Slow-cooked beef ragù layered with egg pasta sheets, creamy béchamel sauce, and melted cheese.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "781 kcal",
+          "calories": 781,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Risotto ai Funghi",
+          "description": "Creamy Arborio rice cooked with porcini, shiitake, and oyster mushrooms and garlic, topped with a truffle crisp.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "574 kcal",
+          "calories": 574,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pappardelle Braised Beef Ragu",
+          "description": "Slow-braised beef cooked in red wine, black olives, and aromatic herbs tossed with wide pappardelle ribbons.",
+          "priceText": "£16.25",
+          "priceMin": 16.25,
+          "priceMax": 16.25,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Gnocchi Piccante",
+          "description": "Potato gnocchi in spicy tomato sauce with Italian sausage, Calabrian 'nduja, cream, burrata, and crispy spianata piccante.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "888 kcal",
+          "calories": 888,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Seafood Linguine",
+          "description": "Linguine pasta tossed with king prawns, whole mussels, and squid in a rich crab and chilli sauce.",
+          "priceText": "£18.45",
+          "priceMin": 18.45,
+          "priceMax": 18.45,
+          "caloriesText": "845 kcal",
+          "calories": 845,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grill-and-mains",
+      "title": "Grill, Mains & Salads",
+      "description": "Classic Italian chicken, seafood, and 28-day-aged beef dishes alongside hearty Italian salads and burgers.",
+      "items": [
+        {
+          "name": "Chicken Milanese",
+          "description": "Flattened chicken breast in crispy rosemary breadcrumbs served with roasted tomatoes and dressed salad leaves.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Milanese Burger",
+          "description": "Crispy rosemary-breaded chicken breast with pancetta, mayonnaise, and baby gem in a brioche bun with fries.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "998 kcal",
+          "calories": 998,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Goat's Cheese Salad",
+          "description": "Grilled soft goat's cheese with roasted peppers, semi-dried tomatoes, olives, capers, croutons, and pine nuts on balsamic leaves.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "944 kcal",
+          "calories": 944,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Saltimbocca",
+          "description": "Chicken escalope wrapped with 24-month-aged Parma ham and sage in white wine sauce, served with roasted potatoes, rocket, and pesto.",
+          "priceText": "£17.45",
+          "priceMin": 17.45,
+          "priceMax": 17.45,
+          "caloriesText": "709 kcal",
+          "calories": 709,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Carluccio's Burger",
+          "description": "Grilled beef patty topped with melted mozzarella and mayonnaise in a brioche bun, served with potato fries.",
+          "priceText": "£17.45",
+          "priceMin": 17.45,
+          "priceMax": 17.45,
+          "caloriesText": "1145 kcal",
+          "calories": 1145,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Grilled Chicken Caesar Salad",
+          "description": "Grilled chicken, pancetta, little gem, baby spinach, croutons, Caesar dressing, Parmigiano Reggiano, and white anchovies.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "1210 kcal",
+          "calories": 1210,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pan-Fried Sea Bass Fillets",
+          "description": "Crisp-skinned sea bass fillets served with crushed potatoes, olives, capers, and zesty salsa verde.",
+          "priceText": "£19.45",
+          "priceMin": 19.45,
+          "priceMax": 19.45,
+          "caloriesText": "912 kcal",
+          "calories": 912,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "8oz Sirloin Steak",
+          "description": "28-day-aged Angus and Hereford sirloin steak served with your choice of fries or rosemary and garlic roasted potatoes (calories for steak only).",
+          "priceText": "£29.95",
+          "priceMin": 29.95,
+          "priceMax": 29.95,
+          "caloriesText": "539 kcal",
+          "calories": 539,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-set-menu",
+      "title": "Sides & Weekday Set Menu",
+      "description": "Italian vegetable and potato sides plus Carluccio's Monday–Friday all-day set menu.",
+      "items": [
+        {
+          "name": "Patatine Fritte",
+          "description": "Crisp golden potato fries.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "333 kcal",
+          "calories": 333,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rosemary & Garlic Roasted Potatoes",
+          "description": "Skin-on roasted potatoes tossed with rosemary and garlic.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "255 kcal",
+          "calories": 255,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mixed Salad",
+          "description": "Crisp mixed salad leaves tossed in balsamic dressing.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "140 kcal",
+          "calories": 140,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tenderstem Broccoli",
+          "description": "Charred Tenderstem broccoli tossed with chilli, garlic, and toasted pine nuts.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "296 kcal",
+          "calories": 296,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Weekday Set Menu (2 Courses)",
+          "description": "Two courses from the marked All Day Menu selection, available all day Monday to Friday.",
+          "priceText": "£21.00",
+          "priceMin": 21,
+          "priceMax": 21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Weekday Set Menu (3 Courses)",
+          "description": "Three courses from the marked All Day Menu selection, available all day Monday to Friday.",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Vegetarian option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Classic Italian puddings and cakes alongside deli pastries and gelato.",
+      "items": [
+        {
+          "name": "Tiramisu",
+          "description": "Traditional Venetian dessert of espresso-soaked sponge layered with mascarpone cream and cocoa.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Polenta Cake",
+          "description": "Warm almond and citrus Italian polenta cake.",
+          "priceText": "£8.45",
+          "priceMin": 8.45,
+          "priceMax": 8.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bread & Butter Pudding",
+          "description": "Italian panettone bread and butter pudding served warm.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie",
+          "description": "Warm rich dark chocolate brownie served with vanilla ice cream.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Soft Drinks & Italian Sodas",
+      "description": "San Pellegrino sparkling fruit drinks, freshly pressed juices, and soft drinks (Italian wines, coffees, and aperitivo cocktails also served in-restaurant).",
+      "items": [
+        {
+          "name": "Coca-Cola Classic",
+          "description": "Chilled bottle of Coca-Cola Classic.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diet Coke / Coca-Cola Zero Sugar",
+          "description": "Chilled bottle of sugar-free cola.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Limonata / Aranciata",
+          "description": "Sparkling Italian lemon or orange citrus drink.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Lemonade",
+          "description": "House-made still or sparkling lemonade.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple or Orange Juice",
+          "description": "Chilled fruit juice.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still or Sparkling Water",
+          "description": "Large bottle of chilled Italian still or sparkling mineral water.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "set-menu-and-all-day-dining",
+      "title": "Weekday Set Menu, Breakfast & Value Tips",
+      "paragraphs": [
+        "Carluccio's operates as an all-day Italian caffè, restaurant, and food shop. Alongside its All Day Menu, branches serve an Italian breakfast menu in the morning, a dedicated Pinsa flatbread menu, a Kids Menu, and a Sunday Roast menu at selected sites.",
+        "For the strongest value Monday to Friday, the Weekday Set Menu gives you two courses for £21.00 or three courses for £24.00 from a broad selection of marked dishes including Garlic Focaccia, Tomato Bruschetta, Arancini, Zuppa di Funghi, Ricotta & Spinach Ravioli, Risotto ai Funghi, Penne All'Arrabbiata, and Chicken Milanese."
+      ],
+      "bullets": [
+        "All-day menu prices shown reflect standard England branches such as Manchester Piccadilly; central London sites (such as St Pancras) and delivery platforms can be £0.50–£1.50 higher per dish.",
+        "Carluccio's publishes interactive per-branch allergen and nutritional calculators directly on its official website.",
+        "Newsletter sign-ups receive seasonal promotions and deli offers, though there is no points-based loyalty app."
+      ]
+    },
+    {
+      "id": "gluten-free-and-vegan",
+      "title": "Carluccio's Gluten-Free & Vegan Menu",
+      "paragraphs": [
+        "Carluccio's is widely recognised in the UK for its dedicated Gluten-Free Menu, with kitchen processes designed to keep dishes on that menu below 20 ppm of gluten. Naturally gluten-free All Day options include Mixed Olives, Risotto ai Funghi, Pan-Fried Sea Bass Fillets, 8oz Sirloin Steak, Mixed Salad, and Tenderstem Broccoli, alongside gluten-free pasta swaps.",
+        "Vegan options include Mixed Olives, Focaccia, Tomato Bruschetta, Penne Regine All'Arrabbiata, Mixed Salad, and Tenderstem Broccoli. Deep-fried sides such as fries share fryers with gluten-containing items, so always alert your server to severe allergies."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Carluccio's cost in the UK?",
+      "answer": "Expect to spend around £18 to £28 per person for a main course and drink, or £21.00 for two courses / £24.00 for three courses on the Monday–Friday Set Menu. Pasta and risotto dishes range from £13.95 to £18.45, grill mains are £16.95 to £29.95, and desserts are around £8.25–£8.75."
+    },
+    {
+      "question": "Does Carluccio's have a dedicated gluten-free menu?",
+      "answer": "Yes. Carluccio's offers a dedicated Gluten-Free Menu across its UK restaurants with kitchen controls aimed at keeping dishes below 20 ppm of gluten, including gluten-free pasta dishes, Risotto ai Funghi, Pan-Fried Sea Bass, and Sirloin Steak."
+    },
+    {
+      "question": "What vegan and vegetarian dishes are on the Carluccio's menu?",
+      "answer": "Vegan options include Mixed Olives (£4.50), Focaccia (£5.25), Tomato Bruschetta (£8.75), Penne Regine All'Arrabbiata (£13.95), Mixed Salad (£5.50), and Tenderstem Broccoli (£5.95). Vegetarians also have Penne Giardiniera (£14.75), Ricotta & Spinach Ravioli (£14.75), Risotto ai Funghi (£15.95), Arancini (£9.45), Zuppa di Funghi (£8.25), and Goat's Cheese Salad (£16.95)."
+    },
+    {
+      "question": "Is Carluccio's UK halal?",
+      "answer": "Carluccio's is not a halal-certified restaurant chain, and many classic dishes contain pork products such as Parma ham, guanciale, pancetta, or 'nduja, or are cooked with wine. Diners seeking halal-friendly options can choose from seafood or vegetarian dishes after checking ingredients on Carluccio's allergen tool."
+    },
+    {
+      "question": "Does Carluccio's serve breakfast and a kids menu?",
+      "answer": "Yes. Carluccio's opens in the morning for Italian coffee, pastries, and cooked breakfasts (generally from 8:00 AM or 9:00 AM depending on branch) and offers a dedicated Kids Menu alongside its All Day Menu."
+    },
+    {
+      "question": "How many Carluccio's restaurants are open in the UK?",
+      "answer": "Carluccio's operates around 17 restaurants across England (plus an Irish branch in Dublin), spanning London (St Pancras, South Kensington, and Marriott hotel sites) and regional towns including Manchester Piccadilly, Cambridge, Solihull, Stratford-upon-Avon, Portsmouth, Reading, Beverley, Colchester, Leamington Spa, and Sheffield Meadowhall."
+    }
+  ],
+  "locations": {
+    "summary": "Carluccio's operates approximately 17 restaurants across England (plus Dublin in Ireland), including central London sites at St Pancras International and South Kensington, London Marriott hotel locations, and regional restaurants in Manchester, Cambridge, Solihull, Stratford-upon-Avon, Portsmouth, Reading, Derby, Colchester, Beverley, Leamington Spa, Southampton, and Sheffield Meadowhall. Most sites open from 8:00 AM or 9:00 AM until 9:00 PM–10:00 PM.",
+    "branches": [
+      "St Pancras International, Grand Terrace, London, N1C 4QP — Flagship station restaurant open for breakfast, lunch, dinner, and deli shopping.",
+      "1–5 Old Brompton Road, South Kensington, London, SW7 3HZ — Busy West London restaurant close to the Natural History Museum.",
+      "Piccadilly Station Approach, Manchester, M1 2PB — Central Manchester restaurant offering the full All Day and Breakfast menus.",
+      "One Fisher Square, Grand Arcade, Cambridge, CB2 3QF — City-centre Cambridge branch near the historic colleges.",
+      "159–161 High Street, Solihull, B91 3SR — West Midlands high-street restaurant and Italian deli.",
+      "Unit R20, Blake House, Gunwharf Quays, Portsmouth, PO1 3TA — Waterfront restaurant at Gunwharf Quays."
+    ]
+  },
+  "relatedSlugs": [
+    "ask-italian",
+    "zizzi",
+    "bella-italia",
+    "prezzo"
+  ],
+  "sources": [
+    "https://www.carluccios.com/pages/menu/carluccios-manchester-piccadilly",
+    "https://www.carluccios.com/pages/menu",
+    "https://www.carluccios.com/pages/carluccios-gluten-free-dishes",
+    "https://www.carluccios.com/pages/restaurant",
+    "https://menuspot.uk/menu/carluccio/"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 7,
+    "minPrice": 3.8,
+    "maxPrice": 29.95,
+    "avgMainPrice": 15.11,
+    "avgCalories": 662,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 28,
+    "veganCount": 12,
+    "gfCount": 12
+  }
+}

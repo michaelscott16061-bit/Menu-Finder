@@ -1,0 +1,843 @@
+{
+  "slug": "zambrero",
+  "legacySlug": null,
+  "name": "Zambrero",
+  "cuisine": "Mexican, Burrito & Tex-Mex",
+  "cuisineSlug": "mexican-burrito-and-tex-mex",
+  "subCuisines": [
+    "Burritos",
+    "Mexican Fast-Casual",
+    "Bowls & Nachos"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£17",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Zambrero UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Zambrero UK menu with 46 dishes, verified GBP prices, official calorie counts, burritos, bowls, nachos, vegan & gluten-free options.",
+  "summary": "Zambrero is an Australian-founded Mexican fast-casual chain serving customisable burritos, burrito bowls, nachos, tacos, and quesadillas across 18+ UK locations. Regular burritos and bowls typically cost £10.95 to £11.95 (with BIG portions around £13.45–£14.45), and every burrito or bowl purchased funds a donated meal through its Plate 4 Plate humanitarian programme.",
+  "sections": [
+    {
+      "id": "burritos",
+      "title": "Burritos",
+      "description": "Customisable flour tortilla burritos filled with slow-cooked meats or plant-based fillings, rice, black beans, cheese, sour cream, lettuce, fresh salsas, and specialty sauces. Calories shown are for grilled chicken without sauce.",
+      "items": [
+        {
+          "name": "Small Classic Burrito",
+          "description": "Smaller flour tortilla filled with your choice of slow-cooked filling, rice, black beans, cheese, sour cream, lettuce, fresh salsas, and sauce.",
+          "priceText": "£8.95–£9.95",
+          "priceMin": 8.95,
+          "priceMax": 9.95,
+          "caloriesText": "523 kcal",
+          "calories": 523,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Regular Classic Burrito",
+          "description": "12-inch flour tortilla packed with your choice of filling, rice, black beans, cheese, sour cream, lettuce, fresh salsas, and specialty sauce.",
+          "priceText": "£10.95–£11.95",
+          "priceMin": 10.95,
+          "priceMax": 11.95,
+          "caloriesText": "776 kcal",
+          "calories": 776,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Vegetarian option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "BIG Classic Burrito",
+          "description": "Large burrito with extra slow-cooked filling, rice, black beans, cheese, sour cream, lettuce, fresh salsas, and your choice of sauce.",
+          "priceText": "£13.45–£14.45",
+          "priceMin": 13.45,
+          "priceMax": 14.45,
+          "caloriesText": "953 kcal",
+          "calories": 953,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "High protein",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Regular Toasted Burrito",
+          "description": "Classic burrito without lettuce, upgraded with double melted cheese and toasted on the press until golden.",
+          "priceText": "£12.25–£13.25",
+          "priceMin": 12.25,
+          "priceMax": 13.25,
+          "caloriesText": "867 kcal",
+          "calories": 867,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "BIG Toasted Burrito",
+          "description": "Large toasted burrito with extra filling, rice, beans, double cheese, salsas, and specialty sauce, pressed crisp without lettuce.",
+          "priceText": "£14.75–£15.75",
+          "priceMin": 14.75,
+          "priceMax": 15.75,
+          "caloriesText": "1030 kcal",
+          "calories": 1030,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Regular Queso Loaded Toasted Burrito",
+          "description": "Regular toasted burrito filled with molten queso cheese sauce, your choice of filling, rice, beans, salsa, and specialty sauce.",
+          "priceText": "£12.95–£13.90",
+          "priceMin": 12.95,
+          "priceMax": 13.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "BIG Queso Loaded Toasted Burrito",
+          "description": "Large toasted burrito loaded with warm queso cheese sauce, extra filling, rice, beans, and fresh salsas.",
+          "priceText": "£15.25–£16.20",
+          "priceMin": 15.25,
+          "priceMax": 16.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bowls-and-nachos",
+      "title": "Bowls & Nachos",
+      "description": "Naturally gluten-free tortilla-free burrito bowls and crispy corn-chip nachos topped with slow-cooked fillings, cheese, guacamole, sour cream, and salsas.",
+      "items": [
+        {
+          "name": "Small Classic Bowl",
+          "description": "Lighter burrito bowl with your choice of slow-cooked filling, rice, black beans, cheese, sour cream, lettuce, salsa, and sauce.",
+          "priceText": "£8.95–£9.95",
+          "priceMin": 8.95,
+          "priceMax": 9.95,
+          "caloriesText": "316 kcal",
+          "calories": 316,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Vegetarian option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Regular Classic Bowl",
+          "description": "All the classic burrito ingredients served in a bowl without the tortilla, customisable with your choice of protein, salsas, and sauces.",
+          "priceText": "£10.95–£11.95",
+          "priceMin": 10.95,
+          "priceMax": 11.95,
+          "caloriesText": "492 kcal",
+          "calories": 492,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegetarian option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "BIG Classic Bowl",
+          "description": "Generous double-sized burrito bowl with extra protein, rice, black beans, cheese, sour cream, lettuce, fresh salsas, and sauce.",
+          "priceText": "£13.45–£14.45",
+          "priceMin": 13.45,
+          "priceMax": 14.45,
+          "caloriesText": "657 kcal",
+          "calories": 657,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "High protein",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Regular Loaded Nachos",
+          "description": "Crispy corn tortilla chips layered with your chosen filling, melted cheese, fresh guacamole, sour cream, tomato salsa, and specialty sauce.",
+          "priceText": "£10.95–£11.95",
+          "priceMin": 10.95,
+          "priceMax": 11.95,
+          "caloriesText": "785 kcal",
+          "calories": 785,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Vegetarian option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "BIG Loaded Nachos",
+          "description": "Large sharing-style plate of crispy corn chips loaded with extra filling, melted cheese, guacamole, sour cream, salsa, and sauce.",
+          "priceText": "£13.45–£14.45",
+          "priceMin": 13.45,
+          "priceMax": 14.45,
+          "caloriesText": "1130 kcal",
+          "calories": 1130,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Regular Queso Loaded Nachos",
+          "description": "Crispy corn chips topped with your choice of filling, warm queso cheese sauce, melted cheese, guacamole, sour cream, and tomato salsa.",
+          "priceText": "£11.95–£12.90",
+          "priceMin": 11.95,
+          "priceMax": 12.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "BIG Queso Loaded Nachos",
+          "description": "Large plate of corn tortilla chips topped with extra filling, molten queso sauce, melted cheese, fresh guacamole, sour cream, and salsa.",
+          "priceText": "£14.25–£15.20",
+          "priceMin": 14.25,
+          "priceMax": 15.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing",
+            "Vegetarian option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signature-burritos-and-bowls",
+      "title": "One-Click Signatures",
+      "description": "Chef-curated burritos and bowls built with Zambrero's most popular flavour combinations for fast ordering.",
+      "items": [
+        {
+          "name": "Zam's Signature Burrito",
+          "description": "Chipotle chicken, white rice, black beans, cheese, sour cream, lettuce, and fresh salsa wrapped in a soft flour tortilla.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "940 kcal",
+          "calories": 940,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Zam's Signature Vegetarian Burrito",
+          "description": "Chilli non carne, white rice, black beans, cheese, sour cream, lettuce, and fresh salsa wrapped in a flour tortilla.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "1080 kcal",
+          "calories": 1080,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Zam's Signature Vegan Burrito",
+          "description": "Chilli non carne, white rice, black beans, vegan cheese, lettuce, and fresh salsa wrapped in a soft flour tortilla.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Zam's Signature Bowl",
+          "description": "Chipotle chicken, white rice, black beans, cheese, sour cream, lettuce, and fresh salsa served in a tortilla-free bowl.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "643 kcal",
+          "calories": 643,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Zam's Signature Vegetarian Bowl",
+          "description": "Chilli non carne, white rice, black beans, cheese, sour cream, lettuce, and fresh salsa served in a bowl.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "782 kcal",
+          "calories": 782,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Zam's Signature Vegan Bowl",
+          "description": "Chilli non carne, white rice, black beans, vegan cheese, lettuce, and fresh salsa served in a gluten-free bowl.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "tacos-and-quesadillas",
+      "title": "Tacos & Quesadillas",
+      "description": "Soft flour or crunchy corn tacos available individually or in bundles, alongside toasted melted-cheese quesadilla stacks.",
+      "items": [
+        {
+          "name": "Soft Flour Taco (Single)",
+          "description": "Soft flour tortilla topped with your choice of slow-cooked filling, cheese, sour cream, lettuce, fresh salsa, and specialty sauce.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "224 kcal",
+          "calories": 224,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Crunchy Corn Taco (Single)",
+          "description": "Crunchy corn taco shell filled with your chosen slow-cooked protein or veggie filling, cheese, sour cream, lettuce, and fresh salsa.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "227 kcal",
+          "calories": 227,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Vegetarian option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Taco Trio (3 Tacos)",
+          "description": "Three soft flour or crunchy corn tacos with your choice of fillings, cheese, sour cream, lettuce, salsas, and sauces.",
+          "priceText": "£10.50–£11.50",
+          "priceMin": 10.5,
+          "priceMax": 11.5,
+          "caloriesText": "672 kcal",
+          "calories": 672,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Quesadilla Stack",
+          "description": "Toasted 10-inch flour tortilla stacked with your choice of filling, melted cheese, fresh salsas, and specialty sauce.",
+          "priceText": "£9.35–£9.75",
+          "priceMin": 9.35,
+          "priceMax": 9.75,
+          "caloriesText": "538 kcal",
+          "calories": 538,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Vegetarian option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Queso Loaded Quesadilla Stack",
+          "description": "Toasted quesadilla stack filled with your chosen filling, melted cheese, warm queso sauce, fresh salsa, and specialty sauce.",
+          "priceText": "£10.20",
+          "priceMin": 10.2,
+          "priceMax": 10.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feast-bundles",
+      "title": "Feast Bundles",
+      "description": "Value meal combos pairing a build-your-own main with seasoned Zam Tortilla Chips, a large pot of guacamole, and a soft drink.",
+      "items": [
+        {
+          "name": "Quesadilla Feast",
+          "description": "Build-your-own Quesadilla Stack served with Zam Tortilla Chips, a large pot of guacamole, and a cold drink.",
+          "priceText": "£15.25",
+          "priceMin": 15.25,
+          "priceMax": 15.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Burrito Feast",
+          "description": "Regular build-your-own Classic Burrito served with Zam Tortilla Chips, large guacamole, and a drink.",
+          "priceText": "£16.45–£17.90",
+          "priceMin": 16.45,
+          "priceMax": 17.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Bowl Feast",
+          "description": "Regular build-your-own Classic Bowl served with Zam Tortilla Chips, large guacamole, and a drink.",
+          "priceText": "£16.45–£17.90",
+          "priceMin": 16.45,
+          "priceMax": 17.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Value",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Nacho Feast",
+          "description": "Regular build-your-own Loaded Nachos paired with extra chips, large guacamole, and a drink.",
+          "priceText": "£16.45–£17.90",
+          "priceMin": 16.45,
+          "priceMax": 17.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Value",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "BIG Burrito Feast",
+          "description": "BIG build-your-own Classic Burrito served with Zam Tortilla Chips, large guacamole, and a cold drink.",
+          "priceText": "£18.95–£19.90",
+          "priceMin": 18.95,
+          "priceMax": 19.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "BIG Toasted Burrito Feast",
+          "description": "BIG build-your-own Toasted Burrito paired with Zam Tortilla Chips, large guacamole, and a drink.",
+          "priceText": "£18.95–£21.00",
+          "priceMin": 18.95,
+          "priceMax": 21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Vegetarian option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks-sides-and-kids",
+      "title": "Snacks, Sides & Kids",
+      "description": "Blanco Niño corn tortilla chips, freshly smashed guacamole, house salsas, specialty dipping sauces, and child-sized meals.",
+      "items": [
+        {
+          "name": "Zam Tortilla Chips",
+          "description": "Crispy Blanco Niño corn tortilla chips tossed in Zambrero's signature Zam Spice seasoning.",
+          "priceText": "£2.45–£2.75",
+          "priceMin": 2.45,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chips & Guacamole",
+          "description": "Seasoned Blanco Niño corn tortilla chips served with a pot of freshly made guacamole.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pot of Guacamole",
+          "description": "Side pot of Zambrero's freshly smashed avocado guacamole.",
+          "priceText": "£3.10–£3.25",
+          "priceMin": 3.1,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pot of Fresh Salsa",
+          "description": "Side pot of freshly prepared tomato, corn, or jalapeño salsa.",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Specialty Sauce Pot (Chipotle, Garlic, Red Chilli, or Verde)",
+          "description": "Side dipping pot of Zambrero's house sauces, ranging from mild garlic and verde to smoky chipotle and hot red chilli.",
+          "priceText": "£1.25",
+          "priceMin": 1.25,
+          "priceMax": 1.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Kids Meal (Burrito or Bowl)",
+          "description": "Child-sized mild burrito or bowl served with corn tortilla chips, a drink, and a sweet treat.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Gluten-free option",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Kids Quesadilla with Corn Chips",
+          "description": "Child-sized melted cheese or mild chicken toasted quesadilla served with crispy corn tortilla chips.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "580 kcal",
+          "calories": 580,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Vegetarian option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-treats-and-drinks",
+      "title": "Sweet Treats & Drinks",
+      "description": "Bakery treats, Fairtrade Tony's Chocolonely bars, soft drinks, pressed juices, and sparkling presses.",
+      "items": [
+        {
+          "name": "Chocolate Brownie",
+          "description": "Rich baked chocolate brownie square.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Shortbread",
+          "description": "Buttery shortbread topped with smooth caramel and milk chocolate.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tony's Chocolonely Caramel Sea Salt Bar (Milk or Dark)",
+          "description": "Ethically sourced Belgian chocolate bar with crunchy caramel and sea salt pieces.",
+          "priceText": "£2.25–£2.75",
+          "priceMin": 2.25,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola Classic (330ml Can)",
+          "description": "Chilled 330ml can of original Coca-Cola.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola Zero Sugar / Diet Coke (330ml Can)",
+          "description": "Chilled 330ml can of sugar-free cola.",
+          "priceText": "£2.25",
+          "priceMin": 2.25,
+          "priceMax": 2.25,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sprite Zero / Fanta Zero (330ml Can)",
+          "description": "Chilled 330ml sugar-free lemon-lime or orange sparkling drink.",
+          "priceText": "£2.25",
+          "priceMin": 2.25,
+          "priceMax": 2.25,
+          "caloriesText": "4 kcal",
+          "calories": 4,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Frobishers Fruit Juice (250ml)",
+          "description": "Pressed fruit juice available in Orange, Apple, or Mango flavours.",
+          "priceText": "£3.70–£4.35",
+          "priceMin": 3.7,
+          "priceMax": 4.35,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bottlegreen Sparkling Pressé (275ml)",
+          "description": "Lightly sparkling botanical drink in Ginger Beer or Raspberry Lemonade.",
+          "priceText": "£4.10",
+          "priceMin": 4.1,
+          "priceMax": 4.1,
+          "caloriesText": "95 kcal",
+          "calories": 95,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "plate-4-plate-and-value",
+      "title": "Plate 4 Plate Mission & Value Tips",
+      "paragraphs": [
+        "Founded in Canberra, Australia in 2005 by Dr Sam Prince, Zambrero pairs fast-casual Mexican food with its Plate 4 Plate humanitarian initiative. For every burrito or bowl purchased in-store or online, Zambrero donates a meal to someone in need through international food-relief partner Rise Against Hunger, surpassing 110 million meals donated worldwide.",
+        "For everyday value in the UK, a Regular Classic Burrito or Bowl (£10.95–£11.95) offers a substantial single meal, while Feast Bundles (£15.25–£19.90) save money compared with ordering chips, guacamole, and a drink separately. Ordering in-store or via Zam Club also avoids the 10–15% delivery app markup typically seen on Uber Eats and Deliveroo."
+      ],
+      "bullets": [
+        "Join Zam Club via the Zambrero UK website or app for periodic member offers and click-and-collect convenience.",
+        "Classic Bowls remove roughly 280 kcal compared with the equivalent flour-tortilla burrito at the same price.",
+        "Most sauces range from mild (Garlic, Verde) to medium-hot (Chipotle, Red Chilli) and can be mixed on request."
+      ]
+    },
+    {
+      "id": "dietary-guide",
+      "title": "Vegetarian, Vegan & Gluten-Free Options at Zambrero",
+      "paragraphs": [
+        "Zambrero is well suited to plant-based and gluten-avoiding diners because meals are assembled to order on a visible production line. Chilli non carne, black beans, rice, guacamole, fresh salsas, and vegan cheese allow any burrito, bowl, nachos, or quesadilla to be built vegan.",
+        "Classic Bowls, Loaded Nachos, Crunchy Corn Tacos, and Blanco Niño corn tortilla chips contain no gluten ingredients. However, Zambrero notes that wheat flour tortillas are handled on the same assembly line, so diners with coeliac disease should inform staff before ordering."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a burrito or bowl cost at Zambrero UK?",
+      "answer": "A Regular Classic Burrito or Classic Bowl costs around £10.95 in-store (up to £11.95 on delivery apps), while a BIG Classic Burrito or Bowl is £13.45–£14.45. Toasted burritos start at £12.25 and Feast bundles with chips, guacamole, and a drink range from £15.25 to £21.00."
+    },
+    {
+      "question": "Is Zambrero UK halal?",
+      "answer": "According to Zambrero UK's official FAQ, Zambrero is not a halal-approved restaurant chain. Diners seeking halal-friendly options can choose from Zambrero's vegetarian and vegan fillings such as chilli non carne, black beans, and guacamole, or confirm locally with individual franchise branches."
+    },
+    {
+      "question": "What are the best vegan options at Zambrero?",
+      "answer": "Zambrero offers One-Click Signature Vegan Burritos and Vegan Bowls (£11.95) made with chilli non carne, white rice, black beans, vegan cheese, lettuce, and fresh salsa. Chips & Guacamole (£4.75), Zam Tortilla Chips (£2.45–£2.75), and custom bowls or tacos with vegan cheese are also plant-based."
+    },
+    {
+      "question": "Are Zambrero bowls and nachos gluten-free?",
+      "answer": "Yes, Zambrero's Classic Bowls, Loaded Nachos, Crunchy Corn Tacos, and Blanco Niño tortilla chips are made without gluten-containing ingredients. Because wheat tortillas are prepared on the same counter line, cross-contamination traces cannot be completely ruled out."
+    },
+    {
+      "question": "How many calories are in a Zambrero burrito or bowl?",
+      "answer": "Based on Zambrero's official nutritional guide (for grilled chicken without sauce), a Regular Classic Burrito is 776 kcal, a BIG Classic Burrito is 953 kcal, and a Regular Toasted Burrito is 867 kcal. Choosing a Regular Classic Bowl drops this to 492 kcal (or 316 kcal for a Small Bowl)."
+    },
+    {
+      "question": "What is Zambrero's Plate 4 Plate programme?",
+      "answer": "Through Plate 4 Plate, every burrito or bowl purchased at Zambrero triggers a meal donation to a person experiencing food insecurity via charity partner Rise Against Hunger. The company has donated over 110 million meals globally since launch."
+    }
+  ],
+  "locations": {
+    "summary": "Zambrero operates approximately 18 UK restaurants across England and Scotland after launching in the UK in 2021, with multiple branches in London alongside regional sites in Birmingham, Manchester, Reading, Chelmsford, Basingstoke, Northampton, Rochdale, and Glasgow. Most high-street branches open daily from 11:00 AM until 9:00 PM or 10:00 PM, while City of London branches trade mainly weekday lunchtimes.",
+    "branches": [
+      "198 Kentish Town Road, London, NW5 2AE — North London neighbourhood branch open daily for dine-in, takeaway, and delivery.",
+      "31 Colmore Row, Birmingham, B3 2BS — Central Birmingham business-district restaurant near Snow Hill.",
+      "Unit 526, Central Street, Bullring, Birmingham, B5 4BU — Shopping centre counter in central Birmingham.",
+      "59 Cross Street, Manchester, M2 4JW — City-centre Manchester restaurant near Royal Exchange.",
+      "31 Queen Victoria Street, Reading, RG1 1SY — Central Reading high-street branch close to Reading Station.",
+      "333 Byres Road, Glasgow, G12 8UQ — West End Glasgow branch serving students and local diners."
+    ]
+  },
+  "relatedSlugs": [
+    "tortilla",
+    "barburrito",
+    "boojum",
+    "wahaca"
+  ],
+  "sources": [
+    "https://www.zambrero.co.uk/menu",
+    "https://www.zambrero.co.uk/faq",
+    "https://www.zambrero.co.uk/locations",
+    "https://dph95f73vdxmz.cloudfront.net/uploads/ops/resources/Zambrero-Nutritional-Information-JULY-2026.pdf",
+    "https://menuspot.uk/menu/zambrero/"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 1.25,
+    "maxPrice": 18.95,
+    "avgMainPrice": 12.64,
+    "avgCalories": 558,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 17,
+    "veganCount": 11,
+    "gfCount": 23
+  }
+}
