@@ -1,0 +1,878 @@
+{
+  "slug": "chicken-cottage",
+  "legacySlug": null,
+  "name": "Chicken Cottage",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "Halal Fast Food",
+    "Fried Chicken",
+    "Peri Peri Grill"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£7–£13",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Chicken Cottage UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Chicken Cottage UK menu with 51 dishes, verified GBP prices, calorie counts, 100% halal grilled peri peri & fried chicken, boxes, and sides.",
+  "summary": "Founded in Wembley, London in 1994, Chicken Cottage is one of the UK's original 100% halal fried and flame-grilled peri peri chicken chains, operating over 65 branches nationwide. Solo burger, wrap, and fried chicken meals typically cost £7.00 to £10.75, while signature Box Meals range from £9.50 to £13.25.",
+  "sections": [
+    {
+      "id": "grilled-peri-peri",
+      "title": "Grilled Peri Peri Chicken",
+      "description": "Halal chicken marinated and flame-grilled in your choice of Peri Peri spice levels, served solo or with sides and a drink.",
+      "items": [
+        {
+          "name": "Half Peri Peri Grilled Chicken",
+          "description": "Half a flame-grilled halal chicken basted in your chosen Peri Peri marinade.",
+          "priceText": "£7.75–£12.00",
+          "priceMin": 7.75,
+          "priceMax": 12,
+          "caloriesText": "715 kcal",
+          "calories": 715,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Half Peri Peri Grilled Chicken Meal (1 Side & Drink)",
+          "description": "Half flame-grilled Peri Peri chicken served with one regular side and a drink.",
+          "priceText": "£10.50–£14.00",
+          "priceMin": 10.5,
+          "priceMax": 14,
+          "caloriesText": "1012 kcal",
+          "calories": 1012,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Whole Peri Peri Grilled Chicken",
+          "description": "Whole flame-grilled halal chicken basted in Peri Peri spice.",
+          "priceText": "£14.00–£20.00",
+          "priceMin": 14,
+          "priceMax": 20,
+          "caloriesText": "1430 kcal",
+          "calories": 1430,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Whole Peri Peri Grilled Chicken Meal (3 Sides & Drink)",
+          "description": "Whole flame-grilled Peri Peri chicken paired with three regular sides and a drink.",
+          "priceText": "£18.50–£26.00",
+          "priceMin": 18.5,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "5 Grilled Peri Peri Wings",
+          "description": "Five flame-grilled Peri Peri chicken wings basted to order.",
+          "priceText": "£6.25–£8.25",
+          "priceMin": 6.25,
+          "priceMax": 8.25,
+          "caloriesText": "416 kcal",
+          "calories": 416,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5 Grilled Peri Peri Wings Meal",
+          "description": "Five flame-grilled Peri Peri wings with regular fries and a drink.",
+          "priceText": "£8.50–£10.75",
+          "priceMin": 8.5,
+          "priceMax": 10.75,
+          "caloriesText": "713 kcal",
+          "calories": 713,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Peri Peri Chicken Fillet Burger",
+          "description": "Flame-grilled Peri Peri chicken breast fillet with lettuce and sauce in a soft bun.",
+          "priceText": "£6.25–£8.25",
+          "priceMin": 6.25,
+          "priceMax": 8.25,
+          "caloriesText": "359 kcal",
+          "calories": 359,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grilled Peri Peri Chicken Wrap",
+          "description": "Flame-grilled Peri Peri chicken strips wrapped in a toasted tortilla with crisp salad and sauce.",
+          "priceText": "£6.75–£8.25",
+          "priceMin": 6.75,
+          "priceMax": 8.25,
+          "caloriesText": "231 kcal",
+          "calories": 231,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Rice Box",
+          "description": "Flame-grilled Peri Peri chicken strips served over seasoned Cottage Peri Peri rice.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fried-chicken-and-wings",
+      "title": "Fried Chicken, Wings & Boneless",
+      "description": "Classic crispy Southern-style halal fried chicken, spicy and BBQ wings, boneless bites, and saucy strips.",
+      "items": [
+        {
+          "name": "2 Pieces Original Fried Chicken",
+          "description": "Two pieces of Chicken Cottage's crispy seasoned halal fried chicken.",
+          "priceText": "£4.50–£5.75",
+          "priceMin": 4.5,
+          "priceMax": 5.75,
+          "caloriesText": "698 kcal",
+          "calories": 698,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "2 Piece Fried Chicken Meal",
+          "description": "Two pieces of Original fried chicken served with regular fries and a drink.",
+          "priceText": "£7.00–£7.75",
+          "priceMin": 7,
+          "priceMax": 7.75,
+          "caloriesText": "995 kcal",
+          "calories": 995,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "3 Piece Fried Chicken Meal",
+          "description": "Three pieces of Original fried chicken served with regular fries and a drink.",
+          "priceText": "£7.50–£8.75",
+          "priceMin": 7.5,
+          "priceMax": 8.75,
+          "caloriesText": "1344 kcal",
+          "calories": 1344,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5 Spicy Wings",
+          "description": "Five crispy hot and spicy breaded chicken wings.",
+          "priceText": "£5.25–£7.00",
+          "priceMin": 5.25,
+          "priceMax": 7,
+          "caloriesText": "1005 kcal",
+          "calories": 1005,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "5 Spicy Wings Meal",
+          "description": "Five hot and spicy chicken wings served with regular fries and a drink.",
+          "priceText": "£7.75–£9.00",
+          "priceMin": 7.75,
+          "priceMax": 9,
+          "caloriesText": "1302 kcal",
+          "calories": 1302,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "8 Spicy Wings",
+          "description": "Eight crispy hot and spicy breaded chicken wings.",
+          "priceText": "£7.25–£8.50",
+          "priceMin": 7.25,
+          "priceMax": 8.5,
+          "caloriesText": "1610 kcal",
+          "calories": 1610,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "5 BBQ Wings",
+          "description": "Five crispy chicken wings coated in smoky barbecue glaze.",
+          "priceText": "£6.00–£7.50",
+          "priceMin": 6,
+          "priceMax": 7.5,
+          "caloriesText": "1258 kcal",
+          "calories": 1258,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5 Crispy Strips",
+          "description": "Five hand-breaded halal chicken breast strips.",
+          "priceText": "£5.25–£7.00",
+          "priceMin": 5.25,
+          "priceMax": 7,
+          "caloriesText": "454 kcal",
+          "calories": 454,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Boneless Bites",
+          "description": "Bite-sized crispy halal chicken pieces, also available in BBQ or Sweet Chilli glaze.",
+          "priceText": "£4.50–£6.75",
+          "priceMin": 4.5,
+          "priceMax": 6.75,
+          "caloriesText": "502 kcal",
+          "calories": 502,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "6 Chicken Nuggets",
+          "description": "Six crispy golden halal chicken nuggets.",
+          "priceText": "£5.25–£6.50",
+          "priceMin": 5.25,
+          "priceMax": 6.5,
+          "caloriesText": "314 kcal",
+          "calories": 314,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Korean BBQ or Hot Honey Sriracha Strips",
+          "description": "Crispy chicken strips tossed in sticky Korean BBQ or sweet-heat Hot Honey Sriracha glaze.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgers-and-wraps",
+      "title": "Burgers & Wraps",
+      "description": "Crispy chicken fillet burgers, the stacked Mountain Burger, halal beef Quarter Pounder, wraps, and vegetarian options.",
+      "items": [
+        {
+          "name": "Chicken Fillet Burger",
+          "description": "Crispy seasoned chicken breast fillet with lettuce and mayo in a seeded bun.",
+          "priceText": "£5.25–£6.50",
+          "priceMin": 5.25,
+          "priceMax": 6.5,
+          "caloriesText": "526 kcal",
+          "calories": 526,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Fillet Burger Meal",
+          "description": "Classic Chicken Fillet Burger served with regular fries and a drink.",
+          "priceText": "£7.75–£8.50",
+          "priceMin": 7.75,
+          "priceMax": 8.5,
+          "caloriesText": "823 kcal",
+          "calories": 823,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mountain Fillet Burger",
+          "description": "Crispy chicken fillet topped with a hash brown, melted cheese, lettuce, and mayo.",
+          "priceText": "£6.25–£8.00",
+          "priceMin": 6.25,
+          "priceMax": 8,
+          "caloriesText": "761 kcal",
+          "calories": 761,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Mountain Fillet Burger Meal",
+          "description": "Mountain Fillet Burger served with regular fries and a drink.",
+          "priceText": "£8.50–£10.50",
+          "priceMin": 8.5,
+          "priceMax": 10.5,
+          "caloriesText": "1058 kcal",
+          "calories": 1058,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "BBQ Chicken Fillet Burger",
+          "description": "Crispy chicken fillet glazed in smoky BBQ sauce with lettuce and cheese.",
+          "priceText": "£5.50–£7.50",
+          "priceMin": 5.5,
+          "priceMax": 7.5,
+          "caloriesText": "577 kcal",
+          "calories": 577,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Inferno Dipped Burger",
+          "description": "Crispy chicken fillet dipped in fiery Inferno sauce with lettuce and cool mayo.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Beef Quarter Pounder",
+          "description": "Halal quarter pounder beef patty with melted cheese, salad, and burger sauce.",
+          "priceText": "£6.25–£8.00",
+          "priceMin": 6.25,
+          "priceMax": 8,
+          "caloriesText": "596 kcal",
+          "calories": 596,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Fillet Wrap",
+          "description": "Crispy chicken fillet strips wrapped in a warm tortilla with lettuce and mayo.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "335 kcal",
+          "calories": 335,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegetable Burger",
+          "description": "Crispy spiced vegetable patty with fresh lettuce and mayonnaise in a toasted bun.",
+          "priceText": "£5.25–£6.50",
+          "priceMin": 5.25,
+          "priceMax": 6.5,
+          "caloriesText": "471 kcal",
+          "calories": 471,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegetable Wrap",
+          "description": "Crispy vegetable patty strips with crisp salad and sauce in a warm tortilla.",
+          "priceText": "£5.75–£6.50",
+          "priceMin": 5.75,
+          "priceMax": 6.5,
+          "caloriesText": "344 kcal",
+          "calories": 344,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "box-meals",
+      "title": "Box Meals & Combos",
+      "description": "Complete box meals combining a burger or chicken pieces with wings or strips, fries, a regular side, and a drink.",
+      "items": [
+        {
+          "name": "Cottage Box",
+          "description": "Value box meal with fried chicken pieces, spicy wings, regular fries, side, and a drink.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Chicken Fillet Box",
+          "description": "Classic or Hot & Spicy Chicken Fillet Burger with wings or chicken piece, fries, side, and a drink.",
+          "priceText": "£9.50–£12.00",
+          "priceMin": 9.5,
+          "priceMax": 12,
+          "caloriesText": "1421 kcal",
+          "calories": 1421,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Boneless Chicken Box",
+          "description": "Crispy chicken strips and boneless bites served with fries, a side, and a drink.",
+          "priceText": "£9.50–£12.00",
+          "priceMin": 9.5,
+          "priceMax": 12,
+          "caloriesText": "1574 kcal",
+          "calories": 1574,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grilled Peri Peri Chicken Box",
+          "description": "Grilled Peri Peri chicken burger or strips with grilled wings, fries, side, and a drink.",
+          "priceText": "£10.00–£12.50",
+          "priceMin": 10,
+          "priceMax": 12.5,
+          "caloriesText": "1070 kcal",
+          "calories": 1070,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mighty Box",
+          "description": "Large feast box combining a signature burger, fried chicken, spicy wings, fries, side, and a drink.",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "family-sharing",
+      "title": "Family & Sharing Boxes",
+      "description": "Multi-person fried and grilled Peri Peri buckets and sharing boxes for families and groups.",
+      "items": [
+        {
+          "name": "Family Feast (6 Piece Cottage Box)",
+          "description": "Six pieces of Original fried chicken with spicy wings, fries, sides, and a sharing bottle of drink.",
+          "priceText": "£18.50–£20.00",
+          "priceMin": 18.5,
+          "priceMax": 20,
+          "caloriesText": "3353 kcal",
+          "calories": 3353,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Boneless Sharing Box",
+          "description": "Generous sharing box of crispy chicken strips, boneless bites, fries, dips, and a sharing drink.",
+          "priceText": "£24.00–£26.00",
+          "priceMin": 24,
+          "priceMax": 26,
+          "caloriesText": "3739 kcal",
+          "calories": 3739,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Peri Peri Sharing Box",
+          "description": "Flame-grilled Peri Peri chicken, grilled wings, spicy rice, fries, and a sharing drink.",
+          "priceText": "£32.00–£35.00",
+          "priceMin": 32,
+          "priceMax": 35,
+          "caloriesText": "4732 kcal",
+          "calories": 4732,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Mixed Grilled & Fried Box",
+          "description": "Large group box combining whole grilled Peri Peri chicken, fried chicken pieces, wings, sides, and drinks.",
+          "priceText": "£38.00–£52.00",
+          "priceMin": 38,
+          "priceMax": 52,
+          "caloriesText": "5690 kcal",
+          "calories": 5690,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-kids",
+      "title": "Sides, Sauces & Kids Chick Meals",
+      "description": "Fries, spicy rice, corn on the cob, cheesy bites, kids' meal boxes, and signature Peri Peri dips.",
+      "items": [
+        {
+          "name": "Regular / Large Fries",
+          "description": "Golden crispy French fries in regular or large portions.",
+          "priceText": "£2.00–£4.25",
+          "priceMin": 2,
+          "priceMax": 4.25,
+          "caloriesText": "297 kcal",
+          "calories": 297,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cottage Peri Peri Rice",
+          "description": "Fluffy spiced Peri Peri rice side.",
+          "priceText": "£3.50–£3.75",
+          "priceMin": 3.5,
+          "priceMax": 3.75,
+          "caloriesText": "326 kcal",
+          "calories": 326,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Corn on the Cob",
+          "description": "Warm sweetcorn cob side.",
+          "priceText": "£2.00–£2.50",
+          "priceMin": 2,
+          "priceMax": 2.5,
+          "caloriesText": "60 kcal",
+          "calories": 60,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "BBQ Beans or Gravy",
+          "description": "Warm pot of smoky BBQ beans (115 kcal) or savoury chicken gravy (114 kcal).",
+          "priceText": "£2.00–£2.50",
+          "priceMin": 2,
+          "priceMax": 2.5,
+          "caloriesText": "114–115 kcal",
+          "calories": 114,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings (6 Pieces)",
+          "description": "Six crispy battered onion rings.",
+          "priceText": "£3.50–£3.75",
+          "priceMin": 3.5,
+          "priceMax": 3.75,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mozzarella Sticks or Jalapeño Cheese Bites",
+          "description": "Crispy breaded cheese sticks or spicy jalapeño cream cheese bites.",
+          "priceText": "£3.75–£4.00",
+          "priceMin": 3.75,
+          "priceMax": 4,
+          "caloriesText": "574–590 kcal",
+          "calories": 574,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kids Chick Meal (Nuggets, Strips, Bites or Drumstick)",
+          "description": "Children's meal box with choice of chicken nuggets, boneless bites, 3 strips, or drumstick, fries, and a Fruit Shoot.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Dipping Sauces (Peri Peri, Garlic Mayo, BBQ, Lemon & Herb)",
+          "description": "Individual dipping pots (22–55 kcal depending on flavour).",
+          "priceText": "£0.50–£0.75",
+          "priceMin": 0.5,
+          "priceMax": 0.75,
+          "caloriesText": "22–55 kcal",
+          "calories": 22,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Desserts & Drinks",
+      "description": "Warm desserts, Wallings ice cream pots, and chilled soft drinks.",
+      "items": [
+        {
+          "name": "Chocolate Fudge Cake",
+          "description": "Rich layered chocolate fudge cake slice.",
+          "priceText": "£3.25–£4.50",
+          "priceMin": 3.25,
+          "priceMax": 4.5,
+          "caloriesText": "429 kcal",
+          "calories": 429,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cookie Dough or Sticky Toffee Pudding",
+          "description": "Warm baked cookie dough (449 kcal) or sticky toffee pudding (338 kcal).",
+          "priceText": "£3.25–£4.50",
+          "priceMin": 3.25,
+          "priceMax": 4.5,
+          "caloriesText": "338–449 kcal",
+          "calories": 338,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wallings Ice Cream or Mango Sorbet (125ml)",
+          "description": "125ml tub in Vanilla, Strawberry, Chocolate, Blue Banana, or Mango Sorbet.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soft Drinks (330ml Can — Pepsi, Pepsi Max, Tango, 7Up, Vimto)",
+          "description": "Chilled 330ml can or 500ml mineral water (0–158 kcal depending on choice).",
+          "priceText": "£1.50–£2.50",
+          "priceMin": 1.5,
+          "priceMax": 2.5,
+          "caloriesText": "0–158 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "halal-and-grilled-vs-fried",
+      "title": "100% Halal Menu: Fried & Grilled Peri Peri",
+      "paragraphs": [
+        "Chicken Cottage has built its reputation in the UK as a 100% halal fast-food chain since opening its first store in Wembley in 1994. Unlike traditional fried-only chicken shops, every UK branch pairs Southern-style fried chicken and spicy wings with a full flame-grilled Peri Peri range.",
+        "Diners watching calories can save substantially by choosing grilled over fried: a Grilled Peri Peri Chicken Fillet Burger is 359 kcal and a Grilled Chicken Wrap is 231 kcal, compared with 526 kcal for a fried Chicken Fillet Burger and 761 kcal for a Mountain Fillet Burger."
+      ],
+      "bullets": [
+        "100% Halal: All chicken and beef served across Chicken Cottage UK branches is halal-certified.",
+        "Lighter choices: Grilled Chicken Wrap (231 kcal), Grilled Chicken Fillet Burger (359 kcal), Corn on the Cob (60 kcal).",
+        "Vegetarian options: Vegetable Burger (471 kcal), Vegetable Wrap (344 kcal), Fries, Peri Peri Rice, and selected branches also stock Impossible™ plant-based nuggets."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Chicken Cottage 100% halal in the UK?",
+      "answer": "Yes. Chicken Cottage positions itself explicitly as a halal chain across the UK ('Grilled · Halal · Fried'), and all chicken and beef served in its UK branches is halal-certified."
+    },
+    {
+      "question": "How much does a Chicken Cottage meal cost?",
+      "answer": "Standard burger, wrap, or 2-piece fried chicken meals typically cost £7.00 to £9.00 in-store (and up to £10.75 for grilled Peri Peri meals or delivery-app orders). Larger Box Meals generally cost £9.50 to £13.25."
+    },
+    {
+      "question": "Does Chicken Cottage serve grilled chicken as well as fried?",
+      "answer": "Yes. Alongside classic fried chicken and spicy wings, Chicken Cottage serves flame-grilled Peri Peri half and whole chickens, grilled burgers, grilled wraps, grilled wings, and rice boxes."
+    },
+    {
+      "question": "What vegetarian or vegan options are on the Chicken Cottage menu?",
+      "answer": "Vegetarians can order the Vegetable Burger (471 kcal), Vegetable Wrap (344 kcal), Fries, Onion Rings, Mozzarella Sticks, and desserts. Vegan-friendly sides include Cottage Peri Peri Rice, Corn on the Cob, Fresh Salad, and selected branches offer plant-based Impossible™ nuggets."
+    },
+    {
+      "question": "How many Chicken Cottage branches are in the UK?",
+      "answer": "Chicken Cottage operates over 65 franchised restaurants across the UK, concentrated heavily in Greater London and major English cities including Birmingham, Manchester, Leeds, and Bradford."
+    },
+    {
+      "question": "Why do Chicken Cottage prices vary between branches?",
+      "answer": "Chicken Cottage is a franchised brand, so prices vary slightly between London and regional high streets, and third-party apps (Deliveroo, Uber Eats, Just Eat) typically carry a 10–25% markup over counter prices."
+    }
+  ],
+  "locations": {
+    "summary": "Chicken Cottage operates over 65 franchised UK stores, with its strongest footprint across Greater London (where it launched in Wembley in 1994) plus regional sites in Manchester, Leeds, Birmingham, Slough, and Southall. Most branches open from 11:00 AM until midnight or 2:00 AM–4:00 AM on weekends.",
+    "branches": [
+      "128 Tooley Street, London Bridge, London, SE1 2TU — Central Southwark branch open late.",
+      "327 High Road, Harrow Wealdstone, London, HA3 5EQ — North-West London neighbourhood store.",
+      "64 South Road, Southall, Middlesex, UB1 1RQ — High-footfall West London branch open until 4:00 AM.",
+      "215 Wilmslow Road, Rusholme, Manchester, M14 5AG — Popular student and Curry Mile location.",
+      "70 Queen Street, Morley, Leeds, LS27 9BP — West Yorkshire regional branch."
+    ]
+  },
+  "relatedSlugs": [
+    "kfc",
+    "pepes-piri-piri",
+    "roosters-piri-piri",
+    "popeyes"
+  ],
+  "sources": [
+    "https://chickencottage.com/",
+    "https://chickencottage.com/our-food/",
+    "https://allmenu.uk/chicken-cottage-menu/",
+    "https://menuspot.uk/menu/chicken-cottage/"
+  ],
+  "stats": {
+    "totalItems": 51,
+    "totalSections": 7,
+    "minPrice": 0.5,
+    "maxPrice": 38,
+    "avgMainPrice": 10.43,
+    "avgCalories": 1047,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 3,
+    "gfCount": 3
+  }
+}

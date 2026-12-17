@@ -1,0 +1,839 @@
+{
+  "slug": "dunkin",
+  "legacySlug": null,
+  "name": "Dunkin'",
+  "cuisine": "Coffee Shops & Bakery Cafes",
+  "cuisineSlug": "coffee-shops-and-bakery-cafes",
+  "subCuisines": [
+    "Donuts",
+    "American Café",
+    "Coffee Shop",
+    "Bakery"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£10",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Dunkin' UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "View the latest Dunkin' UK menu with 45 items, GBP prices, verified calorie counts, vegan-friendly donuts, Munchkins, iced coffee, matcha & value boxes.",
+  "summary": "Dunkin' UK is the British arm of the iconic American coffee and donut brand, operating 10 stores across England including drive-thru sites and central London cafés. Known for hand-finished daily donuts, Munchkins donut holes, value 6-pack (£10 in store) and 12-pack (£15 in store) sharing boxes, and hot or iced espresso and matcha drinks, a coffee and donut typically costs £5 to £7.",
+  "sections": [
+    {
+      "id": "donuts",
+      "title": "Signature Donuts",
+      "description": "Hand-finished donuts made daily, including a dedicated range of vegan-friendly classics alongside filled and frosted indulgent flavours.",
+      "items": [
+        {
+          "name": "Original Glazed (OG)",
+          "description": "Classic light yeast ring donut coated in Dunkin's signature sweet sugar glaze.",
+          "priceText": "£2.25–£3.30",
+          "priceMin": 2.25,
+          "priceMax": 3.3,
+          "caloriesText": "222 kcal",
+          "calories": 222,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan friendly"
+          ]
+        },
+        {
+          "name": "Boston Kreme",
+          "description": "Soft yeast shell filled with smooth Bavarian vanilla custard and dipped in chocolate icing.",
+          "priceText": "£2.35–£3.30",
+          "priceMin": 2.35,
+          "priceMax": 3.3,
+          "caloriesText": "318 kcal",
+          "calories": 318,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular",
+            "Vegan friendly"
+          ]
+        },
+        {
+          "name": "Smiley",
+          "description": "Yeast shell donut topped with bright yellow icing and a chocolate smiley face.",
+          "priceText": "£2.45–£3.30",
+          "priceMin": 2.45,
+          "priceMax": 3.3,
+          "caloriesText": "337 kcal",
+          "calories": 337,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan friendly"
+          ]
+        },
+        {
+          "name": "Strawberry Rainbow",
+          "description": "Fluffy ring donut dipped in strawberry-flavoured icing and topped with colourful rainbow sprinkles.",
+          "priceText": "£2.45–£3.30",
+          "priceMin": 2.45,
+          "priceMax": 3.3,
+          "caloriesText": "264 kcal",
+          "calories": 264,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan friendly"
+          ]
+        },
+        {
+          "name": "Chocolate Monster",
+          "description": "Ring donut dipped in rich chocolate icing and finished with chocolate sprinkles.",
+          "priceText": "£2.45–£3.30",
+          "priceMin": 2.45,
+          "priceMax": 3.3,
+          "caloriesText": "299 kcal",
+          "calories": 299,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan friendly"
+          ]
+        },
+        {
+          "name": "Strawberry Jelly",
+          "description": "Classic sugar-dusted yeast shell donut filled with sweet strawberry jam.",
+          "priceText": "£2.35–£3.30",
+          "priceMin": 2.35,
+          "priceMax": 3.3,
+          "caloriesText": "282 kcal",
+          "calories": 282,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan friendly"
+          ]
+        },
+        {
+          "name": "Banoffee Pie",
+          "description": "Filled donut inspired by classic banoffee pie with caramel and banana-flavoured cream and biscuit crumb.",
+          "priceText": "£2.75–£3.30",
+          "priceMin": 2.75,
+          "priceMax": 3.3,
+          "caloriesText": "386 kcal",
+          "calories": 386,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cookie Kreme Blast",
+          "description": "Filled donut topped with creamy icing and crushed chocolate sandwich cookies.",
+          "priceText": "£2.75–£3.30",
+          "priceMin": 2.75,
+          "priceMax": 3.3,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Rocky Road",
+          "description": "Chocolate-frosted donut loaded with mini marshmallows, biscuit pieces, and chocolate drizzle.",
+          "priceText": "£2.75–£3.30",
+          "priceMin": 2.75,
+          "priceMax": 3.3,
+          "caloriesText": "443 kcal",
+          "calories": 443,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Hazelnut Pie",
+          "description": "Indulgent filled donut packed with chocolate hazelnut cream and topped with chocolate icing and nuts.",
+          "priceText": "£2.75–£3.30",
+          "priceMin": 2.75,
+          "priceMax": 3.3,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Speculoos Sensation",
+          "description": "Filled donut finished with spiced caramelised biscuit spread and speculoos biscuit crumb.",
+          "priceText": "£2.75–£3.30",
+          "priceMin": 2.75,
+          "priceMax": 3.3,
+          "caloriesText": "467 kcal",
+          "calories": 467,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Raspberry & White Chocolate",
+          "description": "Donut filled with tangy raspberry jam and topped with creamy white chocolate icing.",
+          "priceText": "£2.75–£3.30",
+          "priceMin": 2.75,
+          "priceMax": 3.3,
+          "caloriesText": "433 kcal",
+          "calories": 433,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "donut-boxes-and-munchkins",
+      "title": "Donut Boxes & Munchkins®",
+      "description": "Multi-buy donut boxes for sharing—including Dunkin's everyday in-store 6 for £10 and 12 for £15 deals—plus bite-sized Munchkins donut holes.",
+      "items": [
+        {
+          "name": "Box of 3 Donuts",
+          "description": "Your choice of any three freshly hand-finished Dunkin' donuts.",
+          "priceText": "£7.50–£9.90",
+          "priceMin": 7.5,
+          "priceMax": 9.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Box of 6 Donuts",
+          "description": "Half-dozen sharing box of assorted Dunkin' donuts (£10 in store; around £12 on delivery apps).",
+          "priceText": "£10.00–£12.00",
+          "priceMin": 10,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Value",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Box of 12 Donuts (Dunkin' Dozen)",
+          "description": "Full dozen sharing box of assorted Dunkin' donuts (£15 every day in store, £12 on the 12th of each month; around £18 on delivery apps).",
+          "priceText": "£15.00–£18.00",
+          "priceMin": 15,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Value",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Cup of 6 Original Glazed Munchkins®",
+          "description": "Six bite-sized glazed donut holes (73 kcal each).",
+          "priceText": "£4.50–£5.00",
+          "priceMin": 4.5,
+          "priceMax": 5,
+          "caloriesText": "438 kcal",
+          "calories": 438,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cup of 6 Caramel Munchkins®",
+          "description": "Six bite-sized Munchkins donut holes drizzled with sweet caramel sauce.",
+          "priceText": "£5.00–£5.70",
+          "priceMin": 5,
+          "priceMax": 5.7,
+          "caloriesText": "485 kcal",
+          "calories": 485,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cup of 6 Chocolate Munchkins®",
+          "description": "Six bite-sized Munchkins donut holes finished with chocolate sauce.",
+          "priceText": "£5.00–£5.70",
+          "priceMin": 5,
+          "priceMax": 5.7,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bakery-and-cookies",
+      "title": "Bakery & Cookies",
+      "description": "Freshly baked croissants, sweet cinnamon rolls, bretzels, and chunky cookies.",
+      "items": [
+        {
+          "name": "Butter Croissant",
+          "description": "Flaky golden all-butter breakfast croissant.",
+          "priceText": "£2.25–£2.75",
+          "priceMin": 2.25,
+          "priceMax": 2.75,
+          "caloriesText": "197 kcal",
+          "calories": 197,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cinnamon Roll",
+          "description": "Soft baked sweet dough swirl layered with cinnamon sugar and topped with vanilla icing.",
+          "priceText": "£3.25–£3.50",
+          "priceMin": 3.25,
+          "priceMax": 3.5,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Custard & Almond Bretzel",
+          "description": "Twisted sweet pastry bretzel filled with vanilla custard and topped with flaked almonds.",
+          "priceText": "£3.85–£4.20",
+          "priceMin": 3.85,
+          "priceMax": 4.2,
+          "caloriesText": "445 kcal",
+          "calories": 445,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Double Chocolate Cookie",
+          "description": "Soft-baked cookie packed with milk chocolate and Belgian chocolate chunks.",
+          "priceText": "£2.75–£3.00",
+          "priceMin": 2.75,
+          "priceMax": 3,
+          "caloriesText": "369 kcal",
+          "calories": 369,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oatmeal Cookie",
+          "description": "Chewy baked oatmeal cookie with warm spiced notes.",
+          "priceText": "£2.75–£3.00",
+          "priceMin": 2.75,
+          "priceMax": 3,
+          "caloriesText": "366 kcal",
+          "calories": 366,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Raspberry & White Chocolate Cookie",
+          "description": "Soft cookie loaded with sweet raspberry pieces and white chocolate chunks.",
+          "priceText": "£2.75–£3.00",
+          "priceMin": 2.75,
+          "priceMax": 3,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-coffee-and-chocolate",
+      "title": "Hot Coffee, Tea & Hot Chocolate",
+      "description": "100% Arabica espresso drinks, brewed filter coffee, flavoured seasonal lattes, and indulgent hot chocolates.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Freshly brewed shot of Dunkin' 100% Arabica espresso.",
+          "priceText": "£2.20–£2.49",
+          "priceMin": 2.2,
+          "priceMax": 2.49,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Filter Coffee",
+          "description": "Dunkin's signature freshly brewed American-style filter coffee, served black or with milk.",
+          "priceText": "£2.49",
+          "priceMin": 2.49,
+          "priceMax": 2.49,
+          "caloriesText": "5 kcal",
+          "calories": 5,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Americano",
+          "description": "Rich espresso lengthened with hot water (medium, black or white).",
+          "priceText": "£2.49–£3.10",
+          "priceMin": 2.49,
+          "priceMax": 3.1,
+          "caloriesText": "0–29 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Double espresso topped with smooth velvety steamed milk.",
+          "priceText": "£2.99–£3.50",
+          "priceMin": 2.99,
+          "priceMax": 3.5,
+          "caloriesText": "113 kcal",
+          "calories": 113,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Hot Latte",
+          "description": "Creamy steamed milk poured over freshly pulled espresso (small/medium).",
+          "priceText": "£2.49–£3.60",
+          "priceMin": 2.49,
+          "priceMax": 3.6,
+          "caloriesText": "113–170 kcal",
+          "calories": 113,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Hot Cappuccino",
+          "description": "Fresh espresso topped with steamed milk and thick foam (medium).",
+          "priceText": "£2.49–£3.60",
+          "priceMin": 2.49,
+          "priceMax": 3.6,
+          "caloriesText": "113 kcal",
+          "calories": 113,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Hot Mocha",
+          "description": "Espresso blended with rich chocolate and steamed milk (medium).",
+          "priceText": "£3.80–£4.80",
+          "priceMin": 3.8,
+          "priceMax": 4.8,
+          "caloriesText": "193–250 kcal",
+          "calories": 193,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Salted Caramel Hot Latte",
+          "description": "Creamy espresso latte swirled with buttery salted caramel syrup (medium).",
+          "priceText": "£4.40–£5.20",
+          "priceMin": 4.4,
+          "priceMax": 5.2,
+          "caloriesText": "235 kcal",
+          "calories": 235,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Velvety steamed milk blended with rich cocoa (medium).",
+          "priceText": "£3.80–£4.80",
+          "priceMin": 3.8,
+          "priceMax": 4.8,
+          "caloriesText": "284 kcal",
+          "calories": 284,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Breakfast Tea",
+          "description": "Classic hot English Breakfast tea served black or with milk.",
+          "priceText": "£2.75–£3.70",
+          "priceMin": 2.75,
+          "priceMax": 3.7,
+          "caloriesText": "0–28 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "iced-coffee-and-matcha",
+      "title": "Iced Coffee & Matcha",
+      "description": "Chilled espresso drinks, cold brew, and flavoured iced matcha lattes served over ice.",
+      "items": [
+        {
+          "name": "Iced Latte",
+          "description": "Freshly pulled espresso poured over cold milk and ice (medium).",
+          "priceText": "£2.49–£3.80",
+          "priceMin": 2.49,
+          "priceMax": 3.8,
+          "caloriesText": "113–170 kcal",
+          "calories": 113,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Iced Mocha",
+          "description": "Chilled espresso, chocolate, and cold milk served over ice (medium).",
+          "priceText": "£3.95–£4.80",
+          "priceMin": 3.95,
+          "priceMax": 4.8,
+          "caloriesText": "193–250 kcal",
+          "calories": 193,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Cappuccino",
+          "description": "Espresso poured over cold milk and ice with a frothy finish (medium).",
+          "priceText": "£2.49–£3.80",
+          "priceMin": 2.49,
+          "priceMax": 3.8,
+          "caloriesText": "113 kcal",
+          "calories": 113,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salted Caramel Iced Latte",
+          "description": "Bold espresso and buttery salted caramel poured over cold milk and ice (medium).",
+          "priceText": "£4.40–£5.20",
+          "priceMin": 4.4,
+          "priceMax": 5.2,
+          "caloriesText": "179 kcal",
+          "calories": 179,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spanish Iced Latte",
+          "description": "Sweetened condensed-milk style iced latte with espresso over ice (medium).",
+          "priceText": "£4.40–£5.20",
+          "priceMin": 4.4,
+          "priceMax": 5.2,
+          "caloriesText": "310 kcal",
+          "calories": 310,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Strawberry & White Chocolate Iced Matcha",
+          "description": "Vibrant matcha whisked over milk and ice with strawberry and white chocolate flavours (medium).",
+          "priceText": "£4.60–£5.40",
+          "priceMin": 4.6,
+          "priceMax": 5.4,
+          "caloriesText": "255 kcal",
+          "calories": 255,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refreshers-frappes-and-combos",
+      "title": "Refreshers, Frappes & Combos",
+      "description": "Fruity iced refreshers, blended ice frappes, and value drink-and-donut combos.",
+      "items": [
+        {
+          "name": "Mango Pineapple Refresher",
+          "description": "Chilled tropical mango and pineapple fruit refresher served over ice.",
+          "priceText": "£4.20–£4.70",
+          "priceMin": 4.2,
+          "priceMax": 4.7,
+          "caloriesText": "185 kcal",
+          "calories": 185,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Dragonfruit Refresher",
+          "description": "Iced fruity refresher blending sweet strawberry and dragonfruit flavours.",
+          "priceText": "£4.20–£4.70",
+          "priceMin": 4.2,
+          "priceMax": 4.7,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Caramel Fudge Frappe",
+          "description": "Ice-blended creamy caramel fudge frappe finished with whipped cream.",
+          "priceText": "£4.95–£5.60",
+          "priceMin": 4.95,
+          "priceMax": 5.6,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coffee Frappe",
+          "description": "Chilled ice-blended coffee frappe topped with whipped cream.",
+          "priceText": "£4.95–£5.60",
+          "priceMin": 4.95,
+          "priceMax": 5.6,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Treat Yourself Combo",
+          "description": "Value bundle pairing your choice of drink with freshly hand-finished Dunkin' donuts.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value",
+            "Combo"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "vegan-and-allergen-guide",
+      "title": "Dunkin' UK Vegan-Friendly Donuts & Allergen Information",
+      "paragraphs": [
+        "Dunkin' UK offers a notable line-up of Vegan Friendly donuts—including the Original Glazed (222 kcal), Boston Kreme (318 kcal), Smiley (337 kcal), Strawberry Rainbow (264 kcal), Chocolate Monster (299 kcal), and Strawberry Jelly (282 kcal)—alongside plant-milk alternatives for hot and iced coffees and fruit Refreshers.",
+        "Because all Dunkin' UK donuts and baked goods are prepared, stored, and served on shared equipment, the brand labels its plant-based donuts 'Vegan Friendly' and explicitly warns that unpackaged products may contain traces of milk, egg, peanuts, tree nuts, soya, and gluten. Dunkin' UK does not offer certified gluten-free donuts."
+      ],
+      "bullets": [
+        "Vegan-friendly classics: Original Glazed, Boston Kreme, Smiley, Strawberry Rainbow, and Chocolate Monster are all made without dairy or egg ingredients.",
+        "Halal note: Most Dunkin' UK donuts contain no meat or alcohol, though items like Rocky Road contain marshmallows; Dunkin' UK does not hold blanket halal certification across all stores.",
+        "Shared equipment: Severe allergy sufferers should review dunkin.co.uk/allergens before ordering."
+      ]
+    },
+    {
+      "id": "deals-and-rewards",
+      "title": "Dunkin' UK Deals, Dozen Day & App Rewards",
+      "paragraphs": [
+        "Dunkin' UK runs some of the best multi-buy donut deals on the British high street. In-store customers can buy 6 donuts for £10 or 12 donuts for £15 every day, and on the 12th of every month 'Dunkin' Dozen Day' drops the price of 12 donuts to £12 in store.",
+        "Downloading the DUNKIN' UK App unlocks a welcome free coffee, loyalty points on purchases, and rotating seasonal vouchers (such as £2 small coffees or large-for-small upgrades). Delivery platform prices (Deliveroo, Uber Eats, Just Eat) are typically £1–£3 higher on boxes and single donuts than in-store counter prices."
+      ],
+      "bullets": [
+        "Everyday in-store boxes: 6 donuts for £10 or 12 donuts for £15 (in-store only).",
+        "Dunkin' Dozen Day: 12 donuts for £12 on the 12th of every month in store.",
+        "DUNKIN' App: Free coffee on sign-up plus ongoing points and exclusive drink deals."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a box of 6 or 12 donuts at Dunkin' UK?",
+      "answer": "In store, Dunkin' UK offers everyday pricing of £10.00 for a Box of 6 donuts and £15.00 for a Box of 12 donuts (around £12 and £18 on delivery apps). On the 12th of every month, Dunkin' Dozen Day drops a Box of 12 to £12 in store."
+    },
+    {
+      "question": "Which Dunkin' UK donuts are vegan?",
+      "answer": "Dunkin' UK lists Original Glazed (222 kcal), Boston Kreme (318 kcal), Smiley (337 kcal), Strawberry Rainbow (264 kcal), Chocolate Monster (299 kcal), and Strawberry Jelly (282 kcal) as Vegan Friendly, though they are made in environments handling milk and eggs."
+    },
+    {
+      "question": "How much is a coffee at Dunkin' UK?",
+      "answer": "Standard brewed filter coffee, Americano, and promotional small/regular coffees start from £2.49, while standard lattes and cappuccinos range from £2.49 to £3.60 and flavoured lattes, iced matchas, and frappes cost £4.40 to £5.60."
+    },
+    {
+      "question": "Is Dunkin' UK halal?",
+      "answer": "Most Dunkin' UK donuts and drinks are meat-free and vegetarian-friendly, though items with marshmallows (such as Rocky Road) may contain gelatine. Dunkin' UK does not advertise blanket halal certification, so check ingredients in store."
+    },
+    {
+      "question": "How many Dunkin' stores are in the UK?",
+      "answer": "Dunkin' UK operates 10 stores across England, including two central London cafés (Baker Street and Wardour Street), Liverpool Lord Street, Leicester Fosse Park, Sheffield, Doncaster, Hull, Chesterfield, Mansfield, and Preston—several with drive-thru lanes."
+    },
+    {
+      "question": "Does Dunkin' UK sell Munchkins donut holes?",
+      "answer": "Yes. Munchkins® are sold in cups of 6—in Original Glazed (73 kcal each), Caramel, or Chocolate—for approximately £4.50 to £5.70."
+    }
+  ],
+  "locations": {
+    "summary": "Dunkin' UK operates 10 stores across England, combining central London high-street sites with Northern and Midlands retail park and drive-thru branches. Most stores open daily from 7:00 AM or 8:00 AM until 9:00 PM or 10:00 PM.",
+    "branches": [
+      "182 Wardour Street, Soho, London, W1F 8FS — Central London flagship café.",
+      "191 Baker Street, Marylebone, London, NW1 6UY — Busy Marylebone commuter store.",
+      "51 Lord Street, Liverpool, L2 6PB — City-centre Liverpool store.",
+      "Unit 14, Fosse Park West, Leicester, LE19 1HX — Popular East Midlands retail park store.",
+      "Unit 6, Herten Way, Herten Triangle, Doncaster, DN4 7NW — Yorkshire drive-thru store."
+    ]
+  },
+  "relatedSlugs": [
+    "krispy-kreme",
+    "tim-hortons",
+    "starbucks"
+  ],
+  "sources": [
+    "https://dunkin.co.uk/",
+    "https://dunkin.co.uk/allergens-donuts",
+    "https://dunkin.co.uk/allergens-hot-drinks",
+    "https://dunkin.co.uk/allergens-cold-drinks",
+    "https://dunkin.co.uk/allergens-cookies",
+    "https://dunkin.co.uk/allergens-munchkins",
+    "https://dunkin.co.uk/stores/",
+    "https://menuspot.uk/menu/dunkin/"
+  ],
+  "stats": {
+    "totalItems": 45,
+    "totalSections": 6,
+    "minPrice": 2.2,
+    "maxPrice": 15,
+    "avgMainPrice": 10.38,
+    "avgCalories": 304,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 44,
+    "veganCount": 12,
+    "gfCount": 17
+  }
+}

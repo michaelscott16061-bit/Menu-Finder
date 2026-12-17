@@ -1,0 +1,772 @@
+{
+  "slug": "brewdog",
+  "legacySlug": null,
+  "name": "BrewDog",
+  "cuisine": "Steak, Wings & American Style",
+  "cuisineSlug": "steak-wings-and-american-style",
+  "subCuisines": [
+    "Craft Beer Bars",
+    "Burgers",
+    "Wings"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£25",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "BrewDog UK Bar Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the BrewDog UK bar food menu with 44 dishes, GBP prices, calorie counts, smashed burgers, Wings Wednesday, loaded fries, and vegan options.",
+  "summary": "BrewDog's UK craft beer bars pair draught IPAs, lagers, and stouts with American-style bar food including hand-smashed beef burgers, buttermilk chicken wings and tenders, loaded fries, weekday deli subs, and a dedicated plant-based burger and cauliflower wing range. Most burgers come with fries for £12.95–£16.95 at regional England bars, with Wings Wednesday unlimited wings priced at £17.95 outside London (£18.95 in London) and weekday Lunch Club deals from £14.95.",
+  "sections": [
+    {
+      "id": "stacked-and-smashed-burgers",
+      "title": "Stacked & Smashed Burgers",
+      "description": "Hand-smashed beef and buttermilk fried chicken burgers served in toasted brioche buns with a portion of fries. Lettuce wraps are available on request.",
+      "items": [
+        {
+          "name": "The Punk Burger",
+          "description": "Hand-smashed beef patty, American cheese, pickles, onion, secret sauce, and lettuce, served with fries.",
+          "priceText": "£12.95–£14.95",
+          "priceMin": 12.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Patriot Burger",
+          "description": "Beef patty, smoked bacon, cheddar, pickles, onion, baby gem lettuce, and smoky BBQ sauce in a seeded brioche bun, served with fries.",
+          "priceText": "£13.50–£15.50",
+          "priceMin": 13.5,
+          "priceMax": 15.5,
+          "caloriesText": "810 kcal",
+          "calories": 810,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Oklahoma Stack Burger",
+          "description": "Hand-smashed beef patty, caramelised onion, onion rings, bacon jam, mustard glaze, American cheese, lettuce, pickles, and special sauce, served with fries.",
+          "priceText": "£15.75–£16.75",
+          "priceMin": 15.75,
+          "priceMax": 16.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Pit Burger",
+          "description": "Hand-smashed beef patty, crispy slow-braised pork, Black Heart BBQ sauce, bacon jam, Punk jammy onions, chopped slaw, and pickles, served with fries.",
+          "priceText": "£16.25",
+          "priceMin": 16.25,
+          "priceMax": 16.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Big Pastrami Burger",
+          "description": "Hand-smashed beef patty, crispy pastrami, Emmental cheese, pickles, jammy onions, house burger sauce, and lettuce, served with fries.",
+          "priceText": "£16.25",
+          "priceMin": 16.25,
+          "priceMax": 16.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cluck Norris 2.0 Burger",
+          "description": "Buttermilk fried chicken breast, pickles, ranch mayo, red onion, and lettuce in a toasted bun, served with fries.",
+          "priceText": "£14.95–£15.95",
+          "priceMin": 14.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Buffalo Chicken Burger",
+          "description": "Buttermilk fried chicken tossed in hot sauce and honey glaze with blue cheese sauce and baby gem lettuce, served with fries.",
+          "priceText": "£14.25–£14.95",
+          "priceMin": 14.25,
+          "priceMax": 14.95,
+          "caloriesText": "1098 kcal",
+          "calories": 1098,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plant-based-burgers",
+      "title": "Plant-Based Burgers",
+      "description": "Four dedicated vegan burgers served with fries, featuring Beyond Meat, Impossible, and TiNDLE plant-based patties.",
+      "items": [
+        {
+          "name": "BBQ Beyond Burger",
+          "description": "Smashed Beyond Meat patty, Black Heart BBQ sauce, vegan cheese, crispy onion rings, lettuce, and pickles, served with fries.",
+          "priceText": "£13.75–£14.95",
+          "priceMin": 13.75,
+          "priceMax": 14.95,
+          "caloriesText": "740 kcal",
+          "calories": 740,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hazy & Hash Burger",
+          "description": "Crispy Impossible chicken patty, smoky Hazy ketchup, vegan cheese, smashed tater tots, rainbow slaw, lettuce, and pickled pink onions, served with fries.",
+          "priceText": "£15.95–£16.95",
+          "priceMin": 15.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "What The Cluck Burger",
+          "description": "Crispy TiNDLE plant-based chicken patty with vegan mayo, lettuce, pickles, and red onion, served with fries.",
+          "priceText": "£14.95–£16.95",
+          "priceMin": 14.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Return of the Veg Burger",
+          "description": "Quinoa-crusted pumpkin and spinach patty with sweet and spicy onions, dragon mayo, and crispy onion rings, served with fries.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wings-and-tenders",
+      "title": "Wings, Tenders & Cauliflower Wings",
+      "description": "Buttermilk chicken wings, crispy chicken tenders, and beer-battered cauliflower wings coated in a choice of five sauces, plus unlimited Wings Wednesday.",
+      "items": [
+        {
+          "name": "10x Buffalo Chicken Wings",
+          "description": "Ten buttermilk chicken wings glazed in buffalo hot sauce and honey, served with blue cheese dip.",
+          "priceText": "£12.45–£14.25",
+          "priceMin": 12.45,
+          "priceMax": 14.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "15x Buffalo Chicken Wings",
+          "description": "Fifteen buttermilk chicken wings glazed in buffalo hot sauce and honey, served with blue cheese dip.",
+          "priceText": "£16.95–£18.95",
+          "priceMin": 16.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "10x Korean BBQ Chicken Wings",
+          "description": "Ten buttermilk chicken wings coated in Korean BBQ glaze, served with sriracha mayo dip.",
+          "priceText": "£12.45–£14.25",
+          "priceMin": 12.45,
+          "priceMax": 14.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "10x Black Heart Smoky BBQ Chicken Wings",
+          "description": "Ten buttermilk chicken wings tossed in Black Heart stout smoky BBQ sauce, served with ranch dip.",
+          "priceText": "£12.45–£14.25",
+          "priceMin": 12.45,
+          "priceMax": 14.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "10x Buffalo Chicken Tenders",
+          "description": "Ten crispy buttermilk chicken tenders tossed in buffalo sauce with blue cheese dip.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "10x Korean BBQ Chicken Tenders",
+          "description": "Ten crispy buttermilk chicken tenders with Korean BBQ sauce and sriracha mayo dip.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "10x Dragon Spice Chicken Tenders",
+          "description": "Ten crispy buttermilk chicken tenders tossed in Dragon Spice seasoning with vegan mayo dip.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "10x Buffalo Cauli Wings",
+          "description": "Ten beer-battered crispy cauliflower wings tossed in buffalo sauce with blue cheese dip (vegan option available).",
+          "priceText": "£12.45–£14.25",
+          "priceMin": 12.45,
+          "priceMax": 14.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "10x Korean BBQ Cauli Wings",
+          "description": "Ten beer-battered crispy cauliflower wings in Korean BBQ sauce with sriracha mayo dip.",
+          "priceText": "£12.45–£14.25",
+          "priceMin": 12.45,
+          "priceMax": 14.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "10x Dragon Spice Cauli Wings",
+          "description": "Ten beer-battered crispy cauliflower wings tossed in fiery Dragon Spice with vegan mayo dip.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Wings Wednesday (All-You-Can-Eat)",
+          "description": "Unlimited buttermilk chicken wings or beer-battered cauliflower wings across five sauces every Wednesday (pre-booking required; £17.95 regional, £18.95 London).",
+          "priceText": "£17.95–£18.95",
+          "priceMin": 17.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Value",
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melts-subs-and-salads",
+      "title": "Melts, Subs & Salads",
+      "description": "Deli-style toasted melts and subs served weekdays until 4pm, plus salads and the weekday Lunch Club bundle.",
+      "items": [
+        {
+          "name": "The Cuban Melt",
+          "description": "Slow-braised pork, ham, melted Swiss cheese, pickles, and mustard pressed in a toasted deli-style sub roll.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "New Yorker Sub",
+          "description": "Stacked pastrami, melted cheese, pickles, and tangy mustard dressing on a toasted deli sub.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Chicken Parm Sub",
+          "description": "Crispy fried chicken breast topped with rich tomato marinara and melted cheese in a toasted sub roll.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Plant-Based Meatball Sub",
+          "description": "Vegan meatballs simmered in herby tomato sauce with melted plant-based cheese on a toasted sub roll.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Chicken & Bacon Caesar Salad",
+          "description": "Grilled chicken breast, crispy smoked bacon, crisp romaine lettuce, Caesar dressing, croutons, and shaved hard cheese.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Lunch Club Deal (Mon–Fri until 4pm)",
+          "description": "Selected burger or toasted sub with fries and a pint of headliner BrewDog beer or soft drink.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fries-loaded-goods-and-sides",
+      "title": "Fries, Loaded Goods & Sides",
+      "description": "Loaded fries, skin-on chips, crispy onion rings, and shareable bar snacks designed to accompany a round of pints.",
+      "items": [
+        {
+          "name": "Loaded Fries (Spicy Buffalo Chicken)",
+          "description": "Skin-on fries topped with sliced buttermilk fried chicken, hot sauce and honey glaze, and blue cheese dip.",
+          "priceText": "£10.45",
+          "priceMin": 10.45,
+          "priceMax": 10.45,
+          "caloriesText": "843 kcal",
+          "calories": 843,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Korean Loaded Fries",
+          "description": "Skin-on fries loaded with sliced buttermilk fried chicken, Korean BBQ sauce, kimchi, and sriracha mayo.",
+          "priceText": "£10.45–£10.95",
+          "priceMin": 10.45,
+          "priceMax": 10.95,
+          "caloriesText": "843 kcal",
+          "calories": 843,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheeseburger Loaded Fries",
+          "description": "Skin-on fries piled with seasoned smashed beef, melted cheese sauce, pickles, onions, and burger sauce.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Truffle Cheese Fries",
+          "description": "Skin-on fries drizzled with truffle oil and garlic butter, topped with vegetarian Parmesan-style cheese, spring onion, and crispy onions.",
+          "priceText": "£9.25–£9.95",
+          "priceMin": 9.25,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Large Fries",
+          "description": "Generous portion of crisp seasoned skin-on fries.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "417 kcal",
+          "calories": 417,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings",
+          "description": "Crispy battered onion rings served hot for dipping.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "362 kcal",
+          "calories": 362,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-and-desserts",
+      "title": "Kids Hoppy Meal & Desserts",
+      "description": "Family-friendly kids meal boxes and indulgent bar desserts.",
+      "items": [
+        {
+          "name": "The Hoppy Meal (Kids)",
+          "description": "Children's meal box with choice of mini burger or chicken tenders, fries or salad, soft drink, and ice cream.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Deep Fried Oreos",
+          "description": "Warm battered Oreo cookies dusted with icing sugar and served with dipping sauce.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sauces-and-drinks",
+      "title": "Sauces, Craft Beer & Soft Drinks",
+      "description": "Signature dipping sauces alongside BrewDog's core headliner craft beers, alcohol-free cans, and soft drinks.",
+      "items": [
+        {
+          "name": "Buffalo Sauce Dip",
+          "description": "Tangy spiced buffalo hot sauce pot.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "26 kcal",
+          "calories": 26,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Garlic Mayo Dip",
+          "description": "Creamy garlic mayonnaise dipping pot.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "158 kcal",
+          "calories": 158,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Creamy Sriracha Dip",
+          "description": "Chilli-spiced creamy sriracha dipping sauce.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "165 kcal",
+          "calories": 165,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Smoky BBQ Sauce Dip",
+          "description": "Sweet and smoky vegan BBQ dipping sauce.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "61 kcal",
+          "calories": 61,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blue Cheese Dip",
+          "description": "Classic cool blue cheese dip for wings and tenders.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "140 kcal",
+          "calories": 140,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Punk IPA (Pint / Draught)",
+          "description": "BrewDog's flagship 5.4% ABV tropical, hoppy IPA with notes of grapefruit, pineapple, and lychee.",
+          "priceText": "£5.95–£7.25",
+          "priceMin": 5.95,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lost Lager (Pint / Draught)",
+          "description": "Crisp 4.5% ABV German-style pilsner brewed with Saphir and Spalter Select hops.",
+          "priceText": "£5.50–£6.75",
+          "priceMin": 5.5,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola / Coke Zero / Diet Coke",
+          "description": "Chilled soft drink served over ice.",
+          "priceText": "£2.50–£3.50",
+          "priceMin": 2.5,
+          "priceMax": 3.5,
+          "caloriesText": "0–139 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-and-student-discounts",
+      "title": "BrewDog Wings Wednesday, Lunch Club & Student Discounts",
+      "paragraphs": [
+        "BrewDog bars are well known for recurring weekly food promotions that bring down the cost of dining out. Wings Wednesday offers pre-booked unlimited buttermilk chicken wings or beer-battered cauliflower wings across five sauces for £17.95 per person at regional UK bars (and £18.95 at London sites such as Waterloo, Canary Wharf, and Paddington).",
+        "Students with valid ID receive 25% off food all week (and 25% off draught drinks in England), rising to 50% off food and drink on Student Sundays after 4pm. Remote workers can also book DeskDog co-working for £10 per person, which includes unlimited tea and coffee all day plus a pint at the end of the session."
+      ],
+      "bullets": [
+        "Lunch Club (Mon–Fri until 4pm): selected burger or toasted sub, fries, and a pint from £14.95.",
+        "Wings Wednesday: unlimited chicken or cauliflower wings for £17.95 outside London / £18.95 in London (pre-booking required).",
+        "Student discount: 25% off food all week and 50% off food & drink on Sundays from 4pm with valid student ID.",
+        "The Hoppy Meal for kids includes a main, fries or salad, soft drink, and ice cream for £9.95."
+      ]
+    },
+    {
+      "id": "vegan-and-allergens",
+      "title": "Vegan, Vegetarian & Dietary Guide",
+      "paragraphs": [
+        "Plant-based diners are unusually well catered for at BrewDog compared with typical burger-and-wings pubs. The bar menu features four dedicated vegan burgers (including the BBQ Beyond, Hazy & Hash, What The Cluck, and Return of the Veg) alongside vegan cauliflower wings in multiple glazes.",
+        "Because BrewDog publishes menu pricing and allergen matrices on a per-bar basis and prepares fried items in shared bar kitchens, diners with coeliac disease or severe allergies should check the bar-specific allergen guide before ordering. Burger buns can be swapped for a lettuce wrap on request."
+      ],
+      "bullets": [
+        "Four dedicated vegan burgers plus vegan-friendly sauces (Buffalo, BBQ, Vegan Mayo).",
+        "Beer-battered cauliflower wings available in vegan glazes such as Korean BBQ and Dragon Spice.",
+        "BrewDog UK bars are not halal-certified and serve pork and alcohol throughout."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does food cost at BrewDog UK bars?",
+      "answer": "Most BrewDog burgers cost between £12.95 and £16.95 and include a portion of fries. Ten chicken or cauliflower wings typically cost £12.45–£14.25, loaded fries are £9.25–£12.95, and weekday Lunch Club deals (burger or sub, fries, and a pint) start from £14.95. Prices are published per bar and are usually £1–£2 higher in central London."
+    },
+    {
+      "question": "How much is BrewDog Wings Wednesday?",
+      "answer": "BrewDog's all-you-can-eat Wings Wednesday costs £17.95 per person at regional UK bars (including Birmingham, Manchester Peter Street, Bristol Harbourside, Edinburgh, and Belfast) and £18.95 per person at London bars (Waterloo, Canary Wharf, and Paddington). Pre-booking is required and cauliflower wings are included."
+    },
+    {
+      "question": "Does BrewDog offer a student discount?",
+      "answer": "Yes. Students with valid student ID receive 25% off food all week in England and Scotland (plus 25% off draught drinks in England). On Sundays from 4pm, Student Sundays increases the discount to 50% off food and drink."
+    },
+    {
+      "question": "What vegan options are on the BrewDog menu?",
+      "answer": "BrewDog serves four dedicated vegan burgers (BBQ Beyond, Hazy & Hash, What The Cluck, and Return of the Veg), beer-battered cauliflower wings with vegan sauces (such as Korean BBQ and Dragon Spice), a Plant-Based Meatball Sub at lunch, Large Fries, and vegan dips."
+    },
+    {
+      "question": "Is BrewDog UK halal?",
+      "answer": "No. BrewDog's UK bars are not halal-certified; pork is served across the menu and craft beer and spirits are central to the venues. Muslim diners seeking meat-free choices can order from the vegan menu, though food is prepared in kitchens where alcohol and non-halal meats are handled."
+    },
+    {
+      "question": "Does BrewDog have a kids menu?",
+      "answer": "Yes. The Hoppy Meal costs £9.95 and includes a choice of kids' burger or chicken tenders, fries or garden salad, a soft drink, and ice cream."
+    },
+    {
+      "question": "Are dogs allowed in BrewDog bars?",
+      "answer": "Yes, BrewDog bars across the UK are dog-friendly and welcome well-behaved dogs inside."
+    }
+  ],
+  "locations": {
+    "summary": "BrewDog operates flagship UK bars and DogHouse hotels across England, Scotland, and Northern Ireland — including major city-centre venues in London, Manchester, Birmingham, Bristol, Edinburgh, Aberdeen/Ellon, and Belfast — following a restructuring of its UK bar estate in 2026. Most bars open from midday (with earlier brunch service at select sites like Waterloo and DogHouse hotels) until 10:30 PM–1:00 AM.",
+    "branches": [
+      "81 John Bright Street, Birmingham, B1 1BL — City-centre bar moments from Birmingham New Street station.",
+      "35 Peter Street, Manchester, M2 5BG — Lively central Manchester craft beer bar.",
+      "Cathedral Walk, Millennium Promenade, Bristol, BS1 5UB — Waterside BrewDog bar at Bristol Harbourside.",
+      "Unit G, 01 The Sidings, Waterloo Station, London, SE1 7BH — Flagship London destination bar.",
+      "50 Lothian Road, Edinburgh, EH3 9BY — Central Edinburgh bar near the West End."
+    ]
+  },
+  "relatedSlugs": [
+    "honest-burger",
+    "wingstop",
+    "hickorys-smokehouse",
+    "tgi-fridays"
+  ],
+  "sources": [
+    "https://brewdog.com/pages/brewdog-bars-food",
+    "https://brewdog.com/pages/wings-wednesday",
+    "https://brewdog.com/pages/bars/birmingham",
+    "https://menuspot.uk/menu/brewdog-2/"
+  ],
+  "stats": {
+    "totalItems": 44,
+    "totalSections": 7,
+    "minPrice": 1,
+    "maxPrice": 17.95,
+    "avgMainPrice": 13.17,
+    "avgCalories": 472,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 20,
+    "veganCount": 13,
+    "gfCount": 1
+  }
+}

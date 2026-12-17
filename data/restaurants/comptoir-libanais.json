@@ -1,0 +1,906 @@
+{
+  "slug": "comptoir-libanais",
+  "legacySlug": null,
+  "name": "Comptoir Libanais",
+  "cuisine": "Kebab, Middle Eastern & Chicken",
+  "cuisineSlug": "kebab-middle-eastern-and-chicken",
+  "subCuisines": [
+    "Lebanese",
+    "Mezze",
+    "Middle Eastern"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£16–£28",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Comptoir Libanais UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the Comptoir Libanais UK menu with 50 dishes, verified GBP prices, official calorie counts, mezze platters, grills, tagines, vegan & halal options.",
+  "summary": "Comptoir Libanais is a colourful UK Lebanese and Middle Eastern restaurant chain founded by Tony Kitous, serving hot and cold mezze, charcoal-style grills, slow-cooked tagines, wrap platters, and homemade lemonades. At regional UK restaurants, mezze dishes cost £6.75–£9.95, wrap platters are £14.50–£15.50, and grills range from £18.75 to £23.75, with all meat sourced from certified halal suppliers.",
+  "sections": [
+    {
+      "id": "nibbles-and-warm-bread",
+      "title": "Nibbles & Warm Bread",
+      "description": "Light Middle Eastern nibbles and oven-baked flatbreads to start or share alongside mezze.",
+      "items": [
+        {
+          "name": "Lebanese Pickles",
+          "description": "Traditional crisp pickled turnips, cucumber, and chillies.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "29 kcal",
+          "calories": 29,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Marinated Mixed Olives",
+          "description": "Green and black olives marinated with herbs and olive oil.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "221 kcal",
+          "calories": 221,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roasted Almonds with Rosemary",
+          "description": "Crunchy roasted almonds tossed with sea salt and fragrant rosemary.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "246 kcal",
+          "calories": 246,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Warm Olive Oil Bread",
+          "description": "Soft warm Lebanese flatbread brushed with olive oil.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "241 kcal",
+          "calories": 241,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Za'atar & Garlic Flatbread",
+          "description": "Warm baked flatbread topped with aromatic za'atar herbs, sesame, and garlic.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Halloumi & Za'atar Manousha",
+          "description": "Oven-baked Lebanese flatbread topped with melted halloumi and akawi cheese, nigella seeds, wild thyme, and fresh mint.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "645 kcal",
+          "calories": 645,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mezze-to-share",
+      "title": "Mezze to Share",
+      "description": "Hot and cold Lebanese small plates, dips served with warm flatbread, and signature sharing platters.",
+      "items": [
+        {
+          "name": "Mezze Platter for One",
+          "description": "Hommos, baba ghanuj, tabbouleh, falafel, natural labné, cheese samboussek, warm flatbread, and pickles.",
+          "priceText": "£16.25–£16.50",
+          "priceMin": 16.25,
+          "priceMax": 16.5,
+          "caloriesText": "793 kcal",
+          "calories": 793,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mezze Platter for Two",
+          "description": "Generous sharing platter of hommos, baba ghanuj, tabbouleh, falafel, natural labné, cheese samboussek, warm flatbread, and pickles.",
+          "priceText": "£29.95",
+          "priceMin": 29.95,
+          "priceMax": 29.95,
+          "caloriesText": "1586 kcal",
+          "calories": 1586,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hommos",
+          "description": "Comptoir's signature creamy chickpea and tahina dip served with warm flatbread.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "277 kcal",
+          "calories": 277,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Baba Ghanuj",
+          "description": "Smooth smoked aubergine and tahina dip served with warm flatbread.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "283 kcal",
+          "calories": 283,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Feta & Pepper Dip",
+          "description": "Whipped red pepper and feta dip topped with rocket and toasted sunflower seeds, served with warm flatbread.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "256 kcal",
+          "calories": 256,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tabbouleh",
+          "description": "Traditional Middle Eastern salad of freshly chopped parsley, quinoa, tomato, mint, and onion.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "228 kcal",
+          "calories": 228,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fattoush",
+          "description": "Crisp Lebanese house salad tossed with pomegranate molasses dressing and toasted pitta pieces.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "145 kcal",
+          "calories": 145,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lentil Soup",
+          "description": "Hearty spiced red lentil soup finished with lemon and zhug, served with warm flatbread.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "386 kcal",
+          "calories": 386,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Falafel",
+          "description": "Crisp chickpea, coriander, and parsley patties finished with creamy tahina sauce.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "372 kcal",
+          "calories": 372,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese Samboussek",
+          "description": "Handmade crisp pastry parcels filled with melted cheese and fresh mint.",
+          "priceText": "£8.75–£8.95",
+          "priceMin": 8.75,
+          "priceMax": 8.95,
+          "caloriesText": "476 kcal",
+          "calories": 476,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Sambousek",
+          "description": "Handmade pastry parcels filled with spiced halal chicken, sumac, and caramelised onion with tahina sauce.",
+          "priceText": "£9.25–£9.50",
+          "priceMin": 9.25,
+          "priceMax": 9.5,
+          "caloriesText": "202 kcal",
+          "calories": 202,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lamb Kibbeh",
+          "description": "Lightly spiced handmade ground lamb parcels finished with cool mint yoghurt sauce.",
+          "priceText": "£9.25–£9.50",
+          "priceMin": 9.25,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lebanese Wings",
+          "description": "Slow-grilled halal chicken wings marinated in lemon, garlic, and onion, served with cinnamon and garlic sauce.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "456 kcal",
+          "calories": 456,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Steak",
+          "description": "Thick-cut grilled halloumi marinated with rose water figs, toasted pistachios, and rose petals.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Batata Harra",
+          "description": "Crispy roasted potatoes tossed with garlic, tomato, peppers, sumac, coriander, and a kick of chilli.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "528 kcal",
+          "calories": 528,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grills",
+      "title": "Grills",
+      "description": "Marinated halal chicken and lamb skewers grilled to order and served with Comptoir salad and vermicelli rice.",
+      "items": [
+        {
+          "name": "Mixed Grill",
+          "description": "Selection of lamb kofta, chicken kofta, and marinated chicken taouk skewers served with Comptoir salad and vermicelli rice.",
+          "priceText": "£23.50–£23.75",
+          "priceMin": 23.5,
+          "priceMax": 23.75,
+          "caloriesText": "1135 kcal",
+          "calories": 1135,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Taouk Grill",
+          "description": "Marinated grilled chicken breast skewers with garlic and fresh thyme, served with Comptoir salad and vermicelli rice.",
+          "priceText": "£18.75–£19.25",
+          "priceMin": 18.75,
+          "priceMax": 19.25,
+          "caloriesText": "683 kcal",
+          "calories": 683,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Kofta Grill",
+          "description": "Grilled spiced ground chicken skewers with herbs and onion, served with Comptoir salad and vermicelli rice.",
+          "priceText": "£18.75–£19.25",
+          "priceMin": 18.75,
+          "priceMax": 19.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lamb Kofta Grill",
+          "description": "Grilled spiced ground lamb skewers with herbs and onion, served with Comptoir salad and vermicelli rice.",
+          "priceText": "£19.75–£20.25",
+          "priceMin": 19.75,
+          "priceMax": 20.25,
+          "caloriesText": "761 kcal",
+          "calories": 761,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Kofta Burger",
+          "description": "Grilled chicken kofta patty with Comptoir sauce, tomato, pickled cucumber, and lettuce in a sesame bun with fries.",
+          "priceText": "£16.45",
+          "priceMin": 16.45,
+          "priceMax": 16.45,
+          "caloriesText": "1078 kcal",
+          "calories": 1078,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "house-specialities-and-tagines",
+      "title": "House Specialities & Tagines",
+      "description": "Slow-cooked North African tagines served with couscous, vermicelli rice, or quinoa, alongside Comptoir's signature bowls and roasted mains.",
+      "items": [
+        {
+          "name": "Chicken Shawarma Bowl",
+          "description": "Shawarma-spiced chicken over tomato, chickpea, and herb-scented rice with Comptoir salad, Comptoir sauce, pickled peppers, and crispy onions.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "974 kcal",
+          "calories": 974,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Harissa & Honey Chicken",
+          "description": "Grilled half chicken marinated in honey, harissa, and warming spices, served with Comptoir salad, batata harra, pomegranate seeds, and coriander.",
+          "priceText": "£23.50",
+          "priceMin": 23.5,
+          "priceMax": 23.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Roasted Salmon",
+          "description": "Oven-roasted marinated salmon fillet served over slow-cooked shakshuka tomatoes with Kalamata olives, pomegranate seeds, crispy onions, and coriander.",
+          "priceText": "£21.50",
+          "priceMin": 21.5,
+          "priceMax": 21.5,
+          "caloriesText": "827 kcal",
+          "calories": 827,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Aubergine Tagine",
+          "description": "Slow-cooked aubergine stew with tomato, onion, and chickpeas, served with couscous, vermicelli rice, or quinoa.",
+          "priceText": "£16.75",
+          "priceMin": 16.75,
+          "priceMax": 16.75,
+          "caloriesText": "598 kcal",
+          "calories": 598,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Chicken Tagine",
+          "description": "Marinated halal chicken slow-cooked with carrots, lemon confit, and green olives, served with couscous, vermicelli rice, or quinoa.",
+          "priceText": "£17.75",
+          "priceMin": 17.75,
+          "priceMax": 17.75,
+          "caloriesText": "382 kcal",
+          "calories": 382,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wrap-platters",
+      "title": "Wrap Platters",
+      "description": "Warm Lebanese flatbread wraps served as open platters with hommos and salad.",
+      "items": [
+        {
+          "name": "Chicken Taouk Wrap Platter",
+          "description": "Marinated grilled chicken breast wrap with garlic sauce, pickled cucumber, and tomato, served with hommos and salad.",
+          "priceText": "£14.75–£14.95",
+          "priceMin": 14.75,
+          "priceMax": 14.95,
+          "caloriesText": "875 kcal",
+          "calories": 875,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Falafel Wrap Platter",
+          "description": "Crisp chickpea patties with tahina, tomato, pickled turnips, and parsley in warm flatbread, served with hommos and salad.",
+          "priceText": "£14.50–£14.75",
+          "priceMin": 14.5,
+          "priceMax": 14.75,
+          "caloriesText": "1039 kcal",
+          "calories": 1039,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Wrap Platter",
+          "description": "Marinated grilled halloumi with extra virgin olive oil, Kalamata olives, tomato, and fresh mint, served with hommos and salad.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "1326 kcal",
+          "calories": 1326,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lamb Kofta Wrap Platter",
+          "description": "Spiced ground lamb wrap with hommos, pickled cucumber, onion, and tomato, served with hommos and salad.",
+          "priceText": "£15.25–£15.50",
+          "priceMin": 15.25,
+          "priceMax": 15.5,
+          "caloriesText": "986 kcal",
+          "calories": 986,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "large-salads",
+      "title": "Large Salads",
+      "description": "Generous main-course Lebanese salads topped with grilled chicken or marinated halloumi.",
+      "items": [
+        {
+          "name": "Mama Zohra Salad",
+          "description": "Marinated grilled chicken, feta, and Lebanese salad topped with crispy pitta and Mama Zohra sauce.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "691 kcal",
+          "calories": 691,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halloumi Salad",
+          "description": "Marinated grilled halloumi over fattoush salad with Kalamata olives, pomegranate seeds, and crispy pitta.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "900 kcal",
+          "calories": 900,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Halloumi Quinoa & Kale Salad",
+          "description": "Grilled halloumi served with quinoa, kale leaves, cherry tomatoes, pomegranate seeds, pickled red cabbage, rose-water figs, and toasted sesame seeds.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-selection",
+      "title": "Sides Selection",
+      "description": "Grains, fries, and fresh vegetables to accompany grills, tagines, and wraps.",
+      "items": [
+        {
+          "name": "Steamed Couscous",
+          "description": "Light fluffy steamed couscous.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "365 kcal",
+          "calories": 365,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Quinoa",
+          "description": "Plain cooked quinoa grain side.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "266 kcal",
+          "calories": 266,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fries & Garlic Dip",
+          "description": "Crisp fries served with Comptoir's creamy garlic dipping sauce.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "594 kcal",
+          "calories": 594,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lebanese Crudites",
+          "description": "Fresh crisp vegetable batons for dipping into hommos or baba ghanuj.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Desserts & Signature Drinks",
+      "description": "Middle Eastern pastries, cakes, and rose-scented teas alongside Comptoir's signature homemade lemonades.",
+      "items": [
+        {
+          "name": "Mango & Vanilla Cheesecake",
+          "description": "Creamy vanilla cheesecake topped with sweet mango, pomegranate seeds, and pistachios.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "638 kcal",
+          "calories": 638,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Orange & Almond Cake",
+          "description": "Moist orange and almond sponge cake served with orange compote and natural labné.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "699 kcal",
+          "calories": 699,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie",
+          "description": "Warm chocolate brownie with date and tahini molasses, halva, rose petals, pistachios, and vanilla ice cream.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "769 kcal",
+          "calories": 769,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Orange Blossom Mouhalabia",
+          "description": "Traditional Lebanese milk pudding flavoured with orange blossom, topped with figs, prunes, sultana compote, and toasted sesame seeds.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baklawa Selection",
+          "description": "Crisp filo pastry pieces layered with pistachios, cashews, walnuts, and honey.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "548 kcal",
+          "calories": 548,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Baklawa & Mint Tea for 1",
+          "description": "Selection of baklawa paired with fresh mint, steeped green tea, and rose water.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "528 kcal",
+          "calories": 528,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Roomana (Pomegranate & Orange Blossom Lemonade)",
+          "description": "Signature homemade lemonade blended with pomegranate and fragrant orange blossom.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "102 kcal",
+          "calories": 102,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fresh Rose Mint Tea",
+          "description": "Fresh mint leaves steeped with green tea and a delicate hint of rose water.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "60 kcal",
+          "calories": 60,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "halal-and-dietary-overview",
+      "title": "Comptoir Libanais Halal, Vegan & Allergen Guide",
+      "paragraphs": [
+        "All chicken and lamb served across Comptoir Libanais UK restaurants comes from approved and certified halal suppliers, making the chain a popular choice for halal dining in major UK cities. Note that Comptoir Libanais is licensed and serves Lebanese wine, Beirut Beer, and cocktails alongside its extensive range of homemade lemonades and mocktails.",
+        "Vegetarians and vegans have broad menu coverage across nibbles, cold and hot mezze, wraps, and tagines. Vegan standouts include Hommos, Baba Ghanuj, Tabbouleh, Fattoush, Lentil Soup, Falafel, Batata Harra, the Falafel Wrap Platter, and the Aubergine Tagine. Comptoir Libanais publishes a full official Allergen & Calorie Menu PDF, though dishes such as falafel, fries, and batata harra are cooked in shared fryers with potential cross-contact with gluten, milk, and egg."
+      ],
+      "bullets": [
+        "Halal meat: chicken and lamb are sourced from certified halal suppliers across UK sites (alcohol is served on the premises).",
+        "Vegan highlights: Hommos, Baba Ghanuj, Tabbouleh, Falafel, Batata Harra, Falafel Wrap Platter, and Aubergine Tagine.",
+        "Lower-calorie picks: Fattoush (145 kcal), Tabbouleh (228 kcal), Hommos (277 kcal), and Chicken Tagine (382 kcal without grains)."
+      ]
+    },
+    {
+      "id": "value-and-feasts",
+      "title": "Sharing Feasts & Best Value Tips",
+      "paragraphs": [
+        "Dining with two or more people is the easiest way to sample Comptoir Libanais without overspending: the Mezze Platter for Two (£29.95) bundles hommos, baba ghanuj, tabbouleh, falafel, labné, cheese samboussek, warm flatbread, and pickles for under £15 per person.",
+        "For solo lunches, Wrap Platters (£14.50–£15.50) include both hommos and salad, while Click & Collect and weekday lunch wrap deals offer lower entry prices than full evening grills. Delivery app prices on Deliveroo and Uber Eats can sit 10–15% above dine-in prices."
+      ],
+      "bullets": [
+        "Mezze Platter for Two (£29.95) covers seven classic cold and hot mezze items.",
+        "Baklawa & Mint Tea for 1 (£6.75) or for 2 (£10.50) is better value than ordering dessert and tea separately.",
+        "Regional sites (such as Bath, Birmingham, Exeter, Manchester, and Reading) typically sit £0.25–£0.50 below central London branches."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Comptoir Libanais cost in the UK?",
+      "answer": "A typical meal at Comptoir Libanais costs £16 to £28 per person. Individual mezze dishes range from £6.75 to £9.95, wrap platters with hommos and salad cost £14.50–£15.50, tagines are £16.75–£17.75, and charcoal-style grills cost £18.75–£23.75."
+    },
+    {
+      "question": "Is Comptoir Libanais halal?",
+      "answer": "Yes, Comptoir Libanais states that the chicken and lamb served across its UK restaurants come from approved and certified halal suppliers. However, restaurants also serve alcoholic drinks, so diners should check individual branch practices if required."
+    },
+    {
+      "question": "What are the best vegan options at Comptoir Libanais?",
+      "answer": "Vegan favourites include Hommos (277 kcal), Baba Ghanuj (283 kcal), Tabbouleh (228 kcal), Fattoush (145 kcal), Lentil Soup (386 kcal), Falafel (372 kcal), Batata Harra (528 kcal), Falafel Wrap Platter (1,039 kcal), and Aubergine Tagine (598 kcal)."
+    },
+    {
+      "question": "Does Comptoir Libanais have gluten-free options?",
+      "answer": "Yes. Dishes without gluten-containing ingredients include Lebanese Pickles, Marinated Mixed Olives, Tabbouleh (made with quinoa), Lebanese Wings, Halloumi Steak, Roasted Salmon, Quinoa, and Orange Blossom Mouhalabia. Because kitchens handle wheat flatbreads and shared fryers, Comptoir Libanais cannot guarantee dishes are 100% free from cross-contamination."
+    },
+    {
+      "question": "Does Comptoir Libanais serve breakfast and a kids menu?",
+      "answer": "Selected UK branches serve a Lebanese breakfast menu featuring Shakshuka, Full Lebanese Breakfast, Man'ousha flatbreads, and pastries. Most restaurants also offer a Kids Menu with options such as Chicken Taouk Bites, Cheesy Tomato Flatbread, Chicken or Halloumi Wraps, and a Mezze Adventure Platter."
+    },
+    {
+      "question": "Where are Comptoir Libanais restaurants located in the UK?",
+      "answer": "Comptoir Libanais operates around 17–18 UK restaurants across London (including Wigmore Street, South Kensington, London Bridge, Southbank, Liverpool Street, Chelsea, Ealing, Kingston, and Westfield) and regional hubs including Birmingham, Manchester, Bath, Oxford, Reading, Exeter, Cheshire Oaks, and London Stansted Airport."
+    }
+  ],
+  "locations": {
+    "summary": "Comptoir Libanais operates around 18 UK restaurants, split between central and Greater London neighbourhoods and major regional cities including Birmingham, Manchester, Bath, Oxford, Reading, Exeter, and Cheshire Oaks (plus an airside site at London Stansted Airport). Most sites open daily from 11:30 AM until 9:30 PM–10:30 PM.",
+    "branches": [
+      "Unit 29, Grand Central, Stephenson Place, Birmingham, B2 4BF — Busy city-centre restaurant above Birmingham New Street station.",
+      "18–19 The Avenue, Spinningfields, Manchester, M3 3HF — Flagship North West restaurant in central Manchester.",
+      "227 The Westgate, Queen Street, Oxford, OX1 1PE — Popular Westgate shopping centre dining spot.",
+      "65 Wigmore Street, Marylebone, London, W1U 1JT — Well-known West End flagship near Oxford Street.",
+      "82 Tooley Street, London Bridge, London, SE1 2TF — Central London restaurant near London Bridge station."
+    ]
+  },
+  "relatedSlugs": [
+    "german-doner-kebab",
+    "nandos",
+    "dishoom",
+    "mowgli-street-food"
+  ],
+  "sources": [
+    "https://www.comptoirlibanais.com/menus/",
+    "https://www.comptoirlibanais.com/wp-content/uploads/2025/04/Comptoir_AllergenMenuA4_April2025_v01-1.pdf",
+    "https://www.comptoirlibanais.com/locations/"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 8,
+    "minPrice": 3,
+    "maxPrice": 29.95,
+    "avgMainPrice": 13.04,
+    "avgCalories": 573,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 35,
+    "veganCount": 19,
+    "gfCount": 13
+  }
+}

@@ -1,0 +1,835 @@
+{
+  "slug": "paul-uk",
+  "legacySlug": null,
+  "name": "PAUL UK",
+  "cuisine": "Coffee Shops & Bakery Cafes",
+  "cuisineSlug": "coffee-shops-and-bakery-cafes",
+  "subCuisines": [
+    "French Bakery",
+    "Patisserie",
+    "Coffee Shop",
+    "Sandwiches"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£8–£15",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "PAUL UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest PAUL UK menu with 46 items, GBP prices, calorie counts, French croissants, baguettes, croque monsieur, quiches, patisserie tarts & coffee.",
+  "summary": "PAUL UK is the British arm of the heritage French family bakery founded in Lille in 1889, operating over 30 bakeries and cafés across London, Oxford, Reading, and Surrey. Best known for freshly baked all-butter viennoiserie, crisp French baguettes, hot croques and quiches, and classic patisserie tarts and éclairs, a pastry and coffee costs roughly £6.35 to £8.50 while a baguette sandwich and drink totals £10.50 to £13.50.",
+  "sections": [
+    {
+      "id": "viennoiserie",
+      "title": "Viennoiserie & Morning Pastries",
+      "description": "Traditional French laminated all-butter croissants, pains au chocolat, escargots, and sweet pastries baked fresh throughout the day.",
+      "items": [
+        {
+          "name": "Butter Croissant",
+          "description": "Classic flaky French all-butter croissant baked fresh daily.",
+          "priceText": "£2.95–£3.50",
+          "priceMin": 2.95,
+          "priceMax": 3.5,
+          "caloriesText": "308 kcal",
+          "calories": 308,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Crisp laminated butter pastry wrapped around two batons of dark French chocolate.",
+          "priceText": "£3.25–£3.90",
+          "priceMin": 3.25,
+          "priceMax": 3.9,
+          "caloriesText": "342 kcal",
+          "calories": 342,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Almond Croissant (Croissant aux Amandes)",
+          "description": "PAUL croissant filled with rich almond frangipane, baked and finished with flaked almonds and icing sugar.",
+          "priceText": "£3.85–£5.05",
+          "priceMin": 3.85,
+          "priceMax": 5.05,
+          "caloriesText": "486 kcal",
+          "calories": 486,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pistachio Croissant (Croissant Pistache)",
+          "description": "All-butter croissant filled with pistachio frangipane and topped with chopped pistachios.",
+          "priceText": "£4.45–£5.20",
+          "priceMin": 4.45,
+          "priceMax": 5.2,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Almond Pain au Chocolat",
+          "description": "Pain au Chocolat filled with almond frangipane and topped with toasted flaked almonds.",
+          "priceText": "£4.45–£5.20",
+          "priceMin": 4.45,
+          "priceMax": 5.2,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Escargot aux Raisins",
+          "description": "Spiralled puff pastry layered with vanilla crème pâtissière and plump raisins.",
+          "priceText": "£3.45–£4.15",
+          "priceMin": 3.45,
+          "priceMax": 4.15,
+          "caloriesText": "395 kcal",
+          "calories": 395,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chausson aux Pommes",
+          "description": "Golden flaky puff pastry turnover filled with smooth stewed French apple compote.",
+          "priceText": "£3.65–£4.25",
+          "priceMin": 3.65,
+          "priceMax": 4.25,
+          "caloriesText": "370 kcal",
+          "calories": 370,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Palmier",
+          "description": "Crisp heart-shaped caramelised puff pastry biscuit.",
+          "priceText": "£3.25–£3.85",
+          "priceMin": 3.25,
+          "priceMax": 3.85,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Canelé",
+          "description": "Traditional Bordeaux caramelised custard pastry with a crisp dark crust and soft vanilla centre.",
+          "priceText": "£3.15–£3.65",
+          "priceMin": 3.15,
+          "priceMax": 3.65,
+          "caloriesText": "225 kcal",
+          "calories": 225,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chouquettes (Bag of 10)",
+          "description": "Light hollow French choux pastry puffs scattered with crunchy pearl sugar.",
+          "priceText": "£4.50–£5.25",
+          "priceMin": 4.5,
+          "priceMax": 5.25,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "artisan-breads",
+      "title": "Artisan French Breads",
+      "description": "Traditional French baguettes and rustic loaves baked fresh in store from stone-milled French flour.",
+      "items": [
+        {
+          "name": "Baguette PAUL (250g)",
+          "description": "PAUL's signature crisp-crusted white French baguette with a light open crumb.",
+          "priceText": "£3.25–£3.45",
+          "priceMin": 3.25,
+          "priceMax": 3.45,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Signature",
+            "Whole loaf"
+          ]
+        },
+        {
+          "name": "Baguette Sésame",
+          "description": "Crisp white French baguette coated in toasted sesame seeds.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "595 kcal",
+          "calories": 595,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Whole loaf"
+          ]
+        },
+        {
+          "name": "Baguette Pavot (Poppy Seed)",
+          "description": "Traditional French baguette generously dusted with nutty poppy seeds.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "585 kcal",
+          "calories": 585,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Whole loaf"
+          ]
+        },
+        {
+          "name": "Pain de Campagne",
+          "description": "Rustic French country sourdough loaf with a flour-dusted crust and chewy crumb.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "980 kcal",
+          "calories": 980,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Whole loaf"
+          ]
+        },
+        {
+          "name": "Brioche Boulangère (400g)",
+          "description": "Rich, tender French all-butter brioche loaf ideal for breakfast or French toast.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "1380 kcal",
+          "calories": 1380,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Whole loaf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sandwiches-and-baguettes",
+      "title": "Artisan Baguette Sandwiches",
+      "description": "Hand-filled sandwiches prepared daily on freshly baked PAUL baguettes and wraps.",
+      "items": [
+        {
+          "name": "Sandwich Mixte (Ham & Emmental Baguette)",
+          "description": "Crisp white French baguette spread with butter and filled with cooked ham and Emmental cheese.",
+          "priceText": "£6.95–£7.90",
+          "priceMin": 6.95,
+          "priceMax": 7.9,
+          "caloriesText": "586 kcal",
+          "calories": 586,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sandwich Tomate Mozzarella Pesto",
+          "description": "Fresh baguette filled with sliced mozzarella, ripe tomato, basil pesto, and mixed leaves.",
+          "priceText": "£6.95–£7.90",
+          "priceMin": 6.95,
+          "priceMax": 7.9,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sandwich Pavot Poulet (Chicken & Mustard Mayo)",
+          "description": "Poppy-seed baguette filled with roast chicken breast, tomato, lettuce, and wholegrain mustard mayonnaise.",
+          "priceText": "£7.25–£7.95",
+          "priceMin": 7.25,
+          "priceMax": 7.95,
+          "caloriesText": "668 kcal",
+          "calories": 668,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sandwich Dieppois (Tuna & Egg Baguette)",
+          "description": "Baguette filled with tuna mayonnaise, sliced free-range egg, tomato, and crisp salad leaves.",
+          "priceText": "£6.95–£7.90",
+          "priceMin": 6.95,
+          "priceMax": 7.9,
+          "caloriesText": "590 kcal",
+          "calories": 590,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sandwich Saumon Fumé (Smoked Salmon Baguette)",
+          "description": "Seeded baguette filled with smoked salmon, lemon cream cheese, cucumber, and fresh dill.",
+          "priceText": "£7.45–£8.25",
+          "priceMin": 7.45,
+          "priceMax": 8.25,
+          "caloriesText": "530 kcal",
+          "calories": 530,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegan Falafel & Houmous Wrap",
+          "description": "Soft tortilla wrap filled with spiced chickpea falafel, creamy houmous, crunchy slaw, and salad leaves.",
+          "priceText": "£6.75–£7.50",
+          "priceMin": 6.75,
+          "priceMax": 7.5,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-savoury-and-quiches",
+      "title": "Hot Savoury, Croques & Quiches",
+      "description": "Warm French café classics including toasted croques, buttery filled breakfast croissants, and savoury quiches.",
+      "items": [
+        {
+          "name": "Croque Monsieur",
+          "description": "Toasted French pain de mie layered with ham, creamy béchamel sauce, and grilled Emmental cheese.",
+          "priceText": "£6.95–£7.95",
+          "priceMin": 6.95,
+          "priceMax": 7.95,
+          "caloriesText": "655 kcal",
+          "calories": 655,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Croque Halloumi & Red Pepper",
+          "description": "Toasted bread filled with grilled halloumi, roasted red pepper, and melted cheese.",
+          "priceText": "£6.95–£7.95",
+          "priceMin": 6.95,
+          "priceMax": 7.95,
+          "caloriesText": "640 kcal",
+          "calories": 640,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Croissant Jambon Fromage",
+          "description": "Warm PAUL all-butter croissant split and filled with cooked ham and melted Emmental cheese.",
+          "priceText": "£5.45–£6.25",
+          "priceMin": 5.45,
+          "priceMax": 6.25,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Croissant Fromage",
+          "description": "Warm all-butter croissant filled with melted Emmental cheese.",
+          "priceText": "£4.95–£5.75",
+          "priceMin": 4.95,
+          "priceMax": 5.75,
+          "caloriesText": "460 kcal",
+          "calories": 460,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Quiche Lorraine",
+          "description": "Shortcrust pastry tart baked with smoked bacon lardons, free-range eggs, cream, and Emmental.",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "486 kcal",
+          "calories": 486,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Goat's Cheese Quiche",
+          "description": "Savoury French shortcrust quiche baked with creamy goat's cheese, spinach, and herbs.",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "465 kcal",
+          "calories": 465,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Bacon Roll",
+          "description": "Warm PAUL bread roll filled with crispy streaky bacon.",
+          "priceText": "£5.45–£6.25",
+          "priceMin": 5.45,
+          "priceMax": 6.25,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brunch-tartines-and-crepes",
+      "title": "Brunch Tartines & Crêpes",
+      "description": "Freshly prepared open sourdough tartines and sweet or savoury French crêpes served at seated PAUL cafés.",
+      "items": [
+        {
+          "name": "Avocado Tartine",
+          "description": "Toasted PAUL country bread topped with smashed avocado, lemon, seeds, and fresh herbs.",
+          "priceText": "£8.95–£9.95",
+          "priceMin": 8.95,
+          "priceMax": 9.95,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Brunch"
+          ]
+        },
+        {
+          "name": "Poached Eggs, Avocado & Salmon Tartine",
+          "description": "Toasted artisan bread topped with smashed avocado, smoked salmon, and two poached free-range eggs.",
+          "priceText": "£11.95–£12.95",
+          "priceMin": 11.95,
+          "priceMax": 12.95,
+          "caloriesText": "580 kcal",
+          "calories": 580,
+          "dietary": [],
+          "tags": [
+            "Brunch",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ham & Cheese Crêpe",
+          "description": "Freshly made savoury French crêpe folded with cooked ham and melted Emmental cheese.",
+          "priceText": "£8.95–£9.95",
+          "priceMin": 8.95,
+          "priceMax": 9.95,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [],
+          "tags": [
+            "Brunch"
+          ]
+        },
+        {
+          "name": "Truffled Mushroom & Cheese Crêpe",
+          "description": "Savoury crêpe filled with sautéed mushrooms, truffle oil, and melted cheese.",
+          "priceText": "£9.45–£10.45",
+          "priceMin": 9.45,
+          "priceMax": 10.45,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Brunch"
+          ]
+        },
+        {
+          "name": "Berries & Whipped Cream Crêpe",
+          "description": "Warm sweet French crêpe topped with fresh seasonal berries and Chantilly whipped cream.",
+          "priceText": "£7.95–£8.95",
+          "priceMin": 7.95,
+          "priceMax": 8.95,
+          "caloriesText": "460 kcal",
+          "calories": 460,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Brunch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cakes-and-patisserie",
+      "title": "French Patisserie & Tarts",
+      "description": "Individual handcrafted French patisserie tarts, éclairs, millefeuilles, and macarons.",
+      "items": [
+        {
+          "name": "Chocolate Éclair",
+          "description": "Choux pastry filled with velvety dark chocolate crème pâtissière and glazed with chocolate fondant.",
+          "priceText": "£4.45–£5.25",
+          "priceMin": 4.45,
+          "priceMax": 5.25,
+          "caloriesText": "312 kcal",
+          "calories": 312,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mixed Fruit Tartlet",
+          "description": "Crisp sweet pastry case filled with vanilla crème pâtissière and glazed fresh seasonal fruit.",
+          "priceText": "£5.45–£6.90",
+          "priceMin": 5.45,
+          "priceMax": 6.9,
+          "caloriesText": "374 kcal",
+          "calories": 374,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tartelette au Citron (Lemon Tart)",
+          "description": "All-butter sweet pastry tart filled with sharp, silky French lemon curd.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "385 kcal",
+          "calories": 385,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Millefeuille",
+          "description": "Classic layered puff pastry with vanilla crème pâtissière and feathered fondant icing.",
+          "priceText": "£5.45–£6.50",
+          "priceMin": 5.45,
+          "priceMax": 6.5,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Craquant au Chocolat",
+          "description": "Individual dark chocolate mousse cake layered with crunchy hazelnut praline feuilletine.",
+          "priceText": "£5.45–£6.50",
+          "priceMin": 5.45,
+          "priceMax": 6.5,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "French Macarons (Box of 6)",
+          "description": "Assorted almond meringue macarons in classic French flavours such as pistachio, raspberry, vanilla, and chocolate.",
+          "priceText": "£10.95–£12.50",
+          "priceMin": 10.95,
+          "priceMax": 12.5,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-tea-and-chocolate",
+      "title": "Barista Coffee, Tea & Hot Chocolate",
+      "description": "House-blend barista espresso drinks, matcha lattes, fine teas, and rich French-style PAUL hot chocolate.",
+      "items": [
+        {
+          "name": "Single / Double Espresso",
+          "description": "Richly extracted shot of PAUL house-blend espresso.",
+          "priceText": "£2.95–£3.45",
+          "priceMin": 2.95,
+          "priceMax": 3.45,
+          "caloriesText": "4 kcal",
+          "calories": 4,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Smooth PAUL espresso lengthened with hot water.",
+          "priceText": "£3.00–£4.10",
+          "priceMin": 3,
+          "priceMax": 4.1,
+          "caloriesText": "4–10 kcal",
+          "calories": 4,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte",
+          "description": "Espresso blended with silky steamed milk.",
+          "priceText": "£3.40–£4.55",
+          "priceMin": 3.4,
+          "priceMax": 4.55,
+          "caloriesText": "107–172 kcal",
+          "calories": 107,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Balanced espresso, steamed milk, and airy micro-foam.",
+          "priceText": "£3.40–£4.55",
+          "priceMin": 3.4,
+          "priceMax": 4.55,
+          "caloriesText": "93 kcal",
+          "calories": 93,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "House espresso blended with rich PAUL hot chocolate and steamed milk.",
+          "priceText": "£3.95–£5.00",
+          "priceMin": 3.95,
+          "priceMax": 5,
+          "caloriesText": "261 kcal",
+          "calories": 261,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "PAUL Hot Chocolate",
+          "description": "Signature thick, velvety French-style hot chocolate.",
+          "priceText": "£4.25–£5.40",
+          "priceMin": 4.25,
+          "priceMax": 5.4,
+          "caloriesText": "414 kcal",
+          "calories": 414,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Japanese green tea matcha whisked with steamed milk or plant milk.",
+          "priceText": "£4.45–£4.95",
+          "priceMin": 4.45,
+          "priceMax": 4.95,
+          "caloriesText": "191 kcal",
+          "calories": 191,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dietary-and-allergens",
+      "title": "PAUL UK Dietary, Vegan & Allergen Guidance",
+      "paragraphs": [
+        "PAUL UK's viennoiserie, patisserie, and cheese sandwiches offer plenty of vegetarian choices, while vegan diners can choose classic French baguettes (Baguette PAUL, Sésame, Pavot, Pain de Campagne), the Vegan Falafel & Houmous Wrap, Avocado Tartine, and plant-milk coffees.",
+        "Because PAUL operates traditional French bakeries using wheat flour, butter, eggs, milk, and tree nuts across shared benches and ovens, the company explicitly states it cannot guarantee any food product is free from gluten or nut cross-contamination. Note also that selected speciality pastries (such as the Pistachio Croissant) contain trace alcohol."
+      ],
+      "bullets": [
+        "Vegan options: Classic French baguettes, sourdough loaves, Vegan Falafel Wrap, Avocado Tartine, and black or plant-milk coffees.",
+        "Allergen file: PAUL UK updates its official in-store allergen guide regularly at paul-uk.com/allergens.",
+        "Halal note: PAUL UK is not halal-certified and serves pork ham and bacon alongside vegetarian and fish items."
+      ]
+    },
+    {
+      "id": "loyalty-and-pricing",
+      "title": "PAUL Loyalty App, Dine-In Pricing & Online Catering",
+      "paragraphs": [
+        "PAUL UK's Loyalty App awards digital stamps and points towards free hot drinks and bakery treats, while paul-uk.com offers free Click & Collect and 1-hour London and Oxford delivery slots for celebration cakes, macarons, and office sandwich platters.",
+        "At branches with seated cafés, eat-in prices can be slightly higher than takeaway counter prices due to UK VAT rules on hot and eat-in food, and delivery apps (Deliveroo and Uber Eats) typically add 15–20% over takeaway counter prices—reflected in the price ranges listed above."
+      ],
+      "bullets": [
+        "Takeaway vs dine-in: Counter takeaway prices for croissants (£2.95) and lattes (£3.40) undercut GAIL's Bakery slightly.",
+        "Breakfast & bakery bundles: Look for Breakfast for Two (~£19.80) and Bakery Bundles on delivery platforms.",
+        "Celebration cakes: Whole French patisserie cakes (Fraisier, Craquant, Millefeuille) can be ordered online by 12 noon for next-day collection."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a croissant and coffee at PAUL UK?",
+      "answer": "In store for takeaway, a Butter Croissant costs around £2.95 and a Latte costs £3.40 (roughly £6.35 together). Eating in at a seated café or ordering via delivery apps brings the combined cost to £7.50–£8.50."
+    },
+    {
+      "question": "Is PAUL UK cheaper than GAIL's Bakery?",
+      "answer": "For takeaway pastries and standard coffee, PAUL UK is typically slightly cheaper on core lines—for example, a Butter Croissant is around £2.95 and a Pain au Chocolat £3.25—though baguette sandwiches (£6.95–£7.95) sit in a similar price bracket."
+    },
+    {
+      "question": "What vegan options are available at PAUL UK?",
+      "answer": "Vegan items include PAUL's traditional French baguettes and Pain de Campagne loaves, the Vegan Falafel & Houmous Wrap, Avocado Tartine (at brunch cafés), and coffees made with plant-based milk."
+    },
+    {
+      "question": "Is PAUL UK suitable for gluten-free or coeliac diners?",
+      "answer": "PAUL UK does not offer certified gluten-free bread or pastries, and all bakeries handle large quantities of wheat flour on shared surfaces. Coeliac diners should stick to naturally gluten-free hot or cold drinks."
+    },
+    {
+      "question": "Does PAUL UK have a loyalty card or app?",
+      "answer": "Yes. The PAUL UK Loyalty App lets customers collect points and digital stamps for free drinks and bakery items, alongside exclusive newsletter offers."
+    },
+    {
+      "question": "Where are PAUL bakeries located in the UK?",
+      "answer": "PAUL operates over 30 UK bakeries, heavily concentrated across central and Greater London (including Regent Street, South Kensington, Baker Street, Earls Court, and Kingston) plus regional sites in Oxford High Street, Reading, and Surrey."
+    }
+  ],
+  "locations": {
+    "summary": "PAUL UK operates over 30 bakeries and cafés across England, anchored in central and West London (27+ sites) alongside regional locations in Oxford, Reading, and Surrey (including Kingston and Guildford). Most bakeries open around 7:00 AM until 7:00 PM or 8:00 PM daily.",
+    "branches": [
+      "277–278 Regent Street, London, W1B 2HQ — Flagship West End French bakery and café near Oxford Circus.",
+      "47 Thurloe Street, South Kensington, London, SW7 2LQ — Iconic South Kensington bakery near the museums.",
+      "138 High Street, Oxford, OX1 4DN — Central Oxford bakery and café in the heart of the city.",
+      "185 Earls Court Road, London, SW5 9AN — Large seated neighbourhood bakery opposite Earls Court station.",
+      "5 Eden Walk, Kingston upon Thames, KT1 1BP — Popular South West London / Surrey shopping branch."
+    ]
+  },
+  "relatedSlugs": [
+    "gails-bakery",
+    "pret-a-manger",
+    "caffe-nero"
+  ],
+  "sources": [
+    "https://www.paul-uk.com/in-store-menu",
+    "https://www.paul-uk.com/viennoiserie-in-store",
+    "https://www.paul-uk.com/savoury-hot-range-in-store",
+    "https://www.paul-uk.com/lunch/sandwiches",
+    "https://www.paul-uk.com/allergens",
+    "https://www.paul-uk.com/find-a-paul/",
+    "https://menuverse.uk/paul-menu/"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 2.95,
+    "maxPrice": 11.95,
+    "avgMainPrice": 8.17,
+    "avgCalories": 463,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 36,
+    "veganCount": 8,
+    "gfCount": 7
+  }
+}

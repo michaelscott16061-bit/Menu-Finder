@@ -1,0 +1,820 @@
+{
+  "slug": "meatliquor",
+  "legacySlug": null,
+  "name": "MEATliquor",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "Craft Burgers",
+    "American Diner",
+    "Cocktail Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£18–£30",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "MEATliquor UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the official MEATliquor London menu with 48 dishes, verified GBP prices, Dead Hippie burger, Monkey Fingers, vegan & halal chicken options, and shakes.",
+  "summary": "MEATliquor is London's cult late-night burger bar, famous for mustard-fried British beef burgers like the Dead Hippie™ (£14.25), Buffalo-coated Monkey Fingers™ (£10.95), loaded fries, and hardshakes. All chicken on the menu is halal, plant-based options are clearly marked across burgers, dogs, and fries, and any burger can be ordered 'rabbit style' wrapped in lettuce.",
+  "sections": [
+    {
+      "id": "beef-burgers",
+      "title": "Beef Burgers",
+      "description": "Made with 100% higher-welfare British beef in a sesame-seeded bun, or 'rabbit style' wrapped in lettuce. Burgers are priced solo without fries.",
+      "items": [
+        {
+          "name": "Plain Jane",
+          "description": "Single aged British beef patty and American cheese in a sesame bun.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Cheese Burger",
+          "description": "Double British beef patty with American cheese, ketchup, mustard, pickles, and diced white onion.",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Green Chilli Cheese",
+          "description": "Double beef patty, American cheese, spicy green chilli butter, mustard, pickled jalapeños, pickles, and diced white onion.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Dead Hippie™",
+          "description": "MEATliquor's signature mustard-fried double beef patty with American cheese, Dead Hippie™ sauce, lettuce, pickles, and diced white onion.",
+          "priceText": "£14.25",
+          "priceMin": 14.25,
+          "priceMax": 14.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chillionaire",
+          "description": "Double beef patty topped with beef chilli, American cheese, pickled jalapeños, diced white onion, and mustard.",
+          "priceText": "£15.25",
+          "priceMin": 15.25,
+          "priceMax": 15.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Reubenesque",
+          "description": "Mustard-fried beef patty stacked with corned beef, Swiss cheese, sauerkraut, and spicy burger sauce.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "chicken-and-vegan-burgers",
+      "title": "Chicken & Plant-Based Burgers",
+      "description": "All MEATliquor chicken is certified halal, served fried in a sesame bun alongside the plant-based Tempeh Tantrum.",
+      "items": [
+        {
+          "name": "Half Coq'ed",
+          "description": "Half fried halal chicken breast with Dead Hippie™ sauce, lettuce, and pickles.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Dirty Chicken Cheese",
+          "description": "Fried halal chicken breast with American cheese, mayonnaise, lettuce, and diced white onion.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Clustercluck",
+          "description": "Fried halal chicken breast with spicy green chilli butter, American cheese, mayo, lettuce, and diced white onion.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Buffalo Chicken",
+          "description": "Fried halal chicken breast coated in house Buffalo sauce with blue cheese sauce, lettuce, and diced white onion.",
+          "priceText": "£14.25",
+          "priceMin": 14.25,
+          "priceMax": 14.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tower Block",
+          "description": "Fried halal chicken breast stacked with American cheese, hash brown, pickled jalapeños, slaw, and burger sauce.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tempeh Tantrum",
+          "description": "Double tempeh and mushroom patty with plant-based cheese, burger sauce, pickles, lettuce, and diced white onion.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-dogs",
+      "title": "Hot Dogs",
+      "description": "American-style beef and plant-based hot dogs, plus the sharing Hot Dog Tower for groups.",
+      "items": [
+        {
+          "name": "Sports Dog (Beef or Plant-Based)",
+          "description": "Classic hot dog topped with grilled onions, mustard, and ketchup.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Chicago Dog (Beef or Plant-Based)",
+          "description": "Hot dog loaded with mustard, sweet pickle relish, diced white onion, tomato, pickled peppers, dill pickle, celery salt, and poppy seeds.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Ripper",
+          "description": "Deep-fried bacon-wrapped beef hot dog topped with remoulade, pickled cucumbers, crispy onion, and mustard.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chili Dog",
+          "description": "Beef hot dog smothered in beef chilli, cheddar cheese, diced white onions, pickles, and mustard.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Black Bean Chili Dog",
+          "description": "Plant-based frank topped with black bean chilli, vegan cheese, diced white onions, and pickled jalapeños.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Dog Tower (Sharing)",
+          "description": "6 beef or plant-based hot dogs, 2x fried pickles, 3x Salt 'n' Peppered fries, plus bowls of chilli, pickle spears, fried onions, and relish.",
+          "priceText": "£75.00",
+          "priceMin": 75,
+          "priceMax": 75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fingers-and-wings",
+      "title": "Fingers & Wings",
+      "description": "Dredged and fried halal chicken breast fingers and wings tossed in house-made sauces.",
+      "items": [
+        {
+          "name": "Monkey Fingers™",
+          "description": "Sliced halal chicken breast dredged, fried, and coated in house-made Buffalo sauce with blue cheese dip.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlicky Fingers",
+          "description": "Fried halal chicken breast fingers tossed in garlic butter and garlic 'Parmesan' seasoning with garlic ranch and crispy onions.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "K.C. BBQ Fingers",
+          "description": "Fried halal chicken breast fingers coated in sticky smoky-sweet Kansas City BBQ sauce with pickled cucumbers.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Buffalo Wings",
+          "description": "Crispy halal chicken wings tossed in house-made Buffalo sauce, served with blue cheese dip.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlicky Wings",
+          "description": "Halal chicken wings tossed in garlic butter and garlic 'Parmesan' seasoning with garlic ranch and crispy onions.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "K.C. BBQ Wings",
+          "description": "Halal chicken wings glazed in thick smoky-sweet Kansas City BBQ sauce with pickled cucumbers.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bits-and-sides",
+      "title": "Bits & Sides",
+      "description": "Vegetarian and plant-based small plates, fried snacks, and salads ideal for sharing.",
+      "items": [
+        {
+          "name": "Impossible 'Chicken' Nuggets (6 / 9 / 20 Pieces)",
+          "description": "Plant-based crispy nuggets served naked or Nashville dusted with your choice of dipping sauce.",
+          "priceText": "£7.25–£19.45",
+          "priceMin": 7.25,
+          "priceMax": 19.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Deep-Fried Mac 'n' Cheese",
+          "description": "Crispy golden breaded mac 'n' cheese bites served with marinara dip.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Onion Blings",
+          "description": "Large, fluffy beer-battered plant-based onion rings.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fried Pickles",
+          "description": "Crispy breaded dill pickle slices served with garlic ranch dip.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Southern Style Slaw",
+          "description": "Crunchy plant-based Southern-style coleslaw.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hash Browns",
+          "description": "Crispy potato cakes dusted with vegetarian 'Parmesan' seasoning.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Mess",
+          "description": "Crispy hash browns loaded with Buffalo sauce, blue cheese sauce, jalapeños, and pickles.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Nashville Dusted Mozzarella Sticks",
+          "description": "Fried mozzarella sticks dusted with spicy Nashville hot seasoning.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chopped Salad",
+          "description": "Lettuce, cucumber, tomato, Nashville fried chickpeas, charred corn, crispy onion, crumbled blue cheese, and jalapeño ranch dressing.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fries-and-dips",
+      "title": "Fries & Dips",
+      "description": "Seasoned skinny fries and heavily loaded cheese, chilli, and Buffalo fries, plus house dips.",
+      "items": [
+        {
+          "name": "Salt 'n' Peppered Fries",
+          "description": "Classic crispy skinny fries seasoned with salt and black pepper.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Nashville Hot Dusted Fries",
+          "description": "Crispy fries tossed in fiery Nashville hot spice rub.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Cheese & Onion Fries",
+          "description": "Fries topped with melted cheddar cheese, diced white onion, and crispy onion.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hippie Fries",
+          "description": "Crispy fries topped with grilled onions and signature Dead Hippie™ sauce.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlicky Fries",
+          "description": "Fries tossed in garlic butter and 'Parmesan' seasoning with garlic ranch, crispy onions, and parsley.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Green Chilli Cheese Fries",
+          "description": "Fries topped with spicy green chilli butter, pickled jalapeños, and melted cheddar cheese.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chili Cheese Fries",
+          "description": "Fries loaded with beef chilli, cheddar cheese, diced white onion, pickled jalapeños, and mustard.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Black Bean Chili Cheese Fries",
+          "description": "Fries loaded with plant-based black bean chilli, vegan cheese, diced white onion, pickled jalapeños, and mustard.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Dips (Small / Large)",
+          "description": "Choice of Marinara, Buffalo, Burger, K.C. BBQ (all vegan), or Garlic Ranch, Blue Cheese, Dead Hippie™ (vegetarian).",
+          "priceText": "£1.50–£4.00",
+          "priceMin": 1.5,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-shakes-and-drinks",
+      "title": "Desserts, Shakes & Drinks",
+      "description": "Ice Cream Union sundaes, warm pies, classic milkshakes, boozy hardshakes, craft beers, and cocktails.",
+      "items": [
+        {
+          "name": "Brown Butter & Popcorn Sundae",
+          "description": "Ice Cream Union brown butter ice cream topped with dulce de leche and popcorn.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Filth Pie",
+          "description": "Warm Oreo, coconut, marshmallow, and chocolate pie served with milk ice cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Belgian Milk & Dark Chocolate Brownie",
+          "description": "Warm rich chocolate brownie served with milk ice cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Milkshakes (Salted Caramel, PB & J, Biscoff, Chocolate, Vanilla, Strawberry)",
+          "description": "Thick American-style diner milkshakes (boozy Hardshakes available at £8.95).",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ice Cream Floats",
+          "description": "Two scoops of milk ice cream topped with Root Beer, Cream Soda, Cherry Soda, Ginger Beer, or Pepsi.",
+          "priceText": "£6.65",
+          "priceMin": 6.65,
+          "priceMax": 6.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soft Drinks (Pepsi, Pepsi Max, Lemonade)",
+          "description": "Chilled soft drinks served over ice.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dietary-halal-and-vegan",
+      "title": "MEATliquor Vegan, Halal Chicken & 'Rabbit Style' Options",
+      "paragraphs": [
+        "Despite its name, MEATliquor offers one of the broader vegetarian and plant-based menus among London burger bars. Items marked 'P' on the official menu are plant-based, including the Tempeh Tantrum burger (£13.75), Black Bean Chili Dog (£15.00), Impossible™ 'Chicken' Nuggets (£7.25–£19.45), Onion Blings (£6.95), and Black Bean Chili Cheese Fries (£10.75).",
+        "MEATliquor states on its official menu that 100% of its chicken is halal (including all chicken burgers, Monkey Fingers™, and wings), while beef and pork/bacon items are not halal. Because MEATliquor is an independent London group with fewer than 250 employees, official calorie counts are not published on the menu."
+      ],
+      "bullets": [
+        "Halal chicken: All chicken burgers, wings, and Monkey Fingers™ use halal-certified chicken (note kitchens also cook beef and pork).",
+        "Low-carb / bun-free: Any burger can be ordered 'rabbit style' wrapped in crisp lettuce instead of a sesame bun.",
+        "Cocktails & craft beer: Classic cocktails (Old Fashioned, Negroni, Freezer Martinis) are £8.50, signature cocktails £11.50–£12.75, and pints/cans of craft beer from £4.75–£7.25."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at MEATliquor cost?",
+      "answer": "Burgers are priced individually without sides — most double beef or fried chicken burgers cost £13.25 to £15.75 (with the single Plain Jane at £7.95). Adding Salt 'n' Peppered Fries (£5.25) and a soft drink (£4.00) or shake (£5.95) brings a typical spend to £22–£28 per person before service charge."
+    },
+    {
+      "question": "Is MEATliquor halal?",
+      "answer": "All chicken served at MEATliquor (including chicken burgers, Monkey Fingers™, and wings) is officially stated to be halal. However, MEATliquor also serves non-halal British beef, bacon, and alcohol in the same kitchens."
+    },
+    {
+      "question": "Does MEATliquor have vegan and vegetarian options?",
+      "answer": "Yes. Plant-based highlights include the Tempeh Tantrum burger (£13.75), Black Bean Chili Dog (£15.00), Impossible™ 'Chicken' Nuggets (£7.25+), Onion Blings (£6.95), and Black Bean Chili Cheese Fries (£10.75). Vegetarians also have Deep-Fried Mac 'n' Cheese, Fried Pickles, Hippie Fries, and desserts."
+    },
+    {
+      "question": "Where are MEATliquor restaurants located?",
+      "answer": "MEATliquor operates in London at MEATliquor W1 (37–38 Margaret Street, near Oxford Circus) and MEATliquor East Dulwich (37 Lordship Lane), alongside its sister sports bar BLOODsports by MEATliquor in Covent Garden (27–29 Endell Street). MEATliquor Shoreditch closed permanently in December 2025."
+    },
+    {
+      "question": "Does MEATliquor publish calorie information?",
+      "answer": "No. As a smaller London restaurant group below England's 250-employee calorie-labelling threshold, MEATliquor does not publish official calorie counts. Full allergen menus are available on meatliquor.com and in venues."
+    },
+    {
+      "question": "What does 'rabbit style' mean at MEATliquor?",
+      "answer": "Ordering any MEATliquor burger 'rabbit style' replaces the sesame-seeded bun with crisp lettuce leaves — a popular low-carb or lighter option."
+    }
+  ],
+  "locations": {
+    "summary": "MEATliquor is a London-based burger bar group operating two core MEATliquor restaurants (W1 near Oxford Circus and East Dulwich) plus its Covent Garden sister venue BLOODsports by MEATliquor, which serves the same core food menu. MEATliquor W1 is famous for late-night trading until 3:00 AM daily.",
+    "branches": [
+      "MEATliquor W1 — 37–38 Margaret Street, London, W1G 0JF (Open daily 12:00 PM–3:00 AM near Oxford Circus).",
+      "MEATliquor East Dulwich — 37 Lordship Lane, London, SE22 8EW (South-East London neighbourhood restaurant & bar).",
+      "BLOODsports by MEATliquor — 27–29 Endell Street, Covent Garden, London, WC2H 9BA (Late-night sports bar serving the MEATliquor food menu)."
+    ]
+  },
+  "relatedSlugs": [
+    "honest-burger",
+    "five-guys",
+    "shake-shack",
+    "wingstop"
+  ],
+  "sources": [
+    "https://meatliquor.com/menu/",
+    "https://meatliquor.com/restaurant/meatliquor-w1/",
+    "https://meatliquor.com/restaurant/meatliquor-east-dulwich/",
+    "https://bloodsports.co/food-menu/"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 7,
+    "minPrice": 1.5,
+    "maxPrice": 75,
+    "avgMainPrice": 10.48,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 25,
+    "veganCount": 9,
+    "gfCount": 1
+  }
+}

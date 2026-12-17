@@ -1,0 +1,968 @@
+{
+  "slug": "fireaway-pizza",
+  "legacySlug": null,
+  "name": "Fireaway Pizza",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Fast-Fired Pizza",
+    "Halal Pizza",
+    "Italian-American"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£19",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Fireaway Pizza UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Fireaway Pizza UK menu with 54 dishes, verified GBP prices, calorie counts, 100% halal meats, build-your-own pizzas, pasta, sides, and Nutella pizza.",
+  "summary": "Fireaway Pizza is a fast-fired UK pizza chain founded in London in 2016, known for stone-baked dough cooked in 400°C ovens in around 180 seconds, customisable build-your-own pizzas, and 100% halal-certified meats across all UK branches. Most 12-inch large pizzas cost £11.99 to £15.99, alongside oven-baked pasta from £8.99, sides from £5.99, Nutella pizza, and thick milkshakes.",
+  "sections": [
+    {
+      "id": "classic-pizzas",
+      "title": "Classic Pizzas (12\" Large)",
+      "description": "Fireaway's core 12-inch stone-baked pizzas on regular crust. Smaller 7\" (-£7.00) and 9\" (-£4.00) or 14\" (+£2.00) sizes, gluten-free bases, and vegan cheese (+£2.00) are available at most branches.",
+      "items": [
+        {
+          "name": "Margherita Pizza",
+          "description": "Classic Italian tomato base, shredded mozzarella, and fresh basil.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "907 kcal",
+          "calories": 907,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "King Pepperoni Pizza",
+          "description": "Tomato base and mozzarella loaded with halal poultry and beef pepperoni slices.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "1062 kcal",
+          "calories": 1062,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "BBQ Boss Pizza",
+          "description": "Smoky BBQ base topped with mozzarella, red onions, sweetcorn, and chicken.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "1011 kcal",
+          "calories": 1011,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Veggie Supreme Pizza",
+          "description": "Tomato base, mozzarella, onions, bell peppers, sweetcorn, mushrooms, and mixed olives.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "1012 kcal",
+          "calories": 1012,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Vegan Supreme Pizza",
+          "description": "Tomato base topped with vegan cheese, bell peppers, red onions, mushrooms, sweetcorn, and mixed olives.",
+          "priceText": "£15.99",
+          "priceMin": 15.99,
+          "priceMax": 15.99,
+          "caloriesText": "1028 kcal",
+          "calories": 1028,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Asian Fusion Pizza",
+          "description": "Tomato base, mozzarella, tandoori chicken, bell peppers, onions, and jalapeños.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "971 kcal",
+          "calories": 971,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Medium spice",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Twisted Hawaiian Pizza",
+          "description": "Tomato base, mozzarella, halal turkey bacon, and sweet pineapple pieces.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "964 kcal",
+          "calories": 964,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Amalfi Pizza",
+          "description": "Tomato base, mozzarella, black olives, parmesan, and fresh basil.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "999 kcal",
+          "calories": 999,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Roma Pizza",
+          "description": "Tomato base, mozzarella, jalapeños, and halal poultry and beef pepperoni.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "1066 kcal",
+          "calories": 1066,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Mild spice",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Cheesy Pizza",
+          "description": "Tomato base layered with mozzarella, parmesan, and cheddar cheese.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "1131 kcal",
+          "calories": 1131,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Mexicano Pizza",
+          "description": "Tomato base, mozzarella, spicy beef sausage, red onions, jalapeños, and mushrooms.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "978 kcal",
+          "calories": 978,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Medium spice",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Burner Pizza",
+          "description": "Tomato base, mozzarella, jalapeños, fresh chillies, and mixed peppers.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "923 kcal",
+          "calories": 923,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Medium spice",
+            "Gluten-free option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signature-and-build-your-own",
+      "title": "Signature, Build Your Own & Kids Pizzas",
+      "description": "Loaded 12-inch signature pizzas, customisable Build Your Own bases (calories shown for base before toppings), and the Kids Margherita.",
+      "items": [
+        {
+          "name": "Meat Heaven Pizza",
+          "description": "Tomato base, mozzarella, meatballs, spicy beef sausage, turkey bacon, and pepperoni.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "1218 kcal",
+          "calories": 1218,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Meat Head Pizza",
+          "description": "Tomato base, mozzarella, chicken, turkey ham, and poultry & beef pepperoni.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "1157 kcal",
+          "calories": 1157,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Fireaway Special Pizza",
+          "description": "BBQ base, mozzarella, cheddar, meatballs, red onions, mushrooms, and crispy onions.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "1270 kcal",
+          "calories": 1270,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Buffalo² Chicken Pizza",
+          "description": "Tomato and buffalo base with mozzarella, crispy buffalo chicken, and buffalo mozzarella.",
+          "priceText": "£15.99",
+          "priceMin": 15.99,
+          "priceMax": 15.99,
+          "caloriesText": "1274 kcal",
+          "calories": 1274,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Medium spice"
+          ]
+        },
+        {
+          "name": "American Hot Pizza",
+          "description": "Tomato sauce, shredded mozzarella, jalapeños, pepperoni, hot honey drizzle, and chilli flakes.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "1096 kcal",
+          "calories": 1096,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Medium spice",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Cheeseburger Pizza",
+          "description": "Cheddar cheese base, mozzarella, crushed meatballs, red onions, gherkin, crispy onions, and burger sauce.",
+          "priceText": "£15.49",
+          "priceMin": 15.49,
+          "priceMax": 15.49,
+          "caloriesText": "1118 kcal",
+          "calories": 1118,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pestoroni Pizza",
+          "description": "No-tomato-sauce white base with mozzarella, basil pesto, hot honey, and pepperoni.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "1254 kcal",
+          "calories": 1254,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Mild spice"
+          ]
+        },
+        {
+          "name": "Diavola Pizza",
+          "description": "Tomato base, mozzarella, spicy beef sausage, chicken, vegan 'nduja sauce, onions, peppers, and chilli flakes.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "1058 kcal",
+          "calories": 1058,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Medium spice"
+          ]
+        },
+        {
+          "name": "Arrabbiata Pizza",
+          "description": "Spicy arrabbiata sauce, buffalo mozzarella, parmesan, fresh basil, chilli flakes, and chilli oil.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "1225 kcal",
+          "calories": 1225,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Hot"
+          ]
+        },
+        {
+          "name": "Build Your Own — 4 Toppings (12\")",
+          "description": "Customise a 12-inch stone-baked pizza with your choice of base, cheese, and up to four toppings.",
+          "priceText": "£15.99",
+          "priceMin": 15.99,
+          "priceMax": 15.99,
+          "caloriesText": "656 kcal",
+          "calories": 656,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Customisable",
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Build Your Own — Unlimited Toppings (12\")",
+          "description": "Customise a 12-inch pizza with your choice of base, cheese, and unlimited standard toppings.",
+          "priceText": "£16.99",
+          "priceMin": 16.99,
+          "priceMax": 16.99,
+          "caloriesText": "656 kcal",
+          "calories": 656,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Customisable",
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Kids Margherita Pizza",
+          "description": "Child-sized margherita with tomato base, mozzarella, BBQ sauce eyes, and béchamel ears.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "844 kcal",
+          "calories": 844,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasta",
+      "title": "Oven-Baked Pasta",
+      "description": "Stone-oven baked fusilli pasta dishes made to order.",
+      "items": [
+        {
+          "name": "Mac & Cheese",
+          "description": "Fusilli pasta baked until golden in a rich béchamel, parmesan, mozzarella, and cheddar cheese sauce.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "848 kcal",
+          "calories": 848,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pasta Rosé",
+          "description": "Fusilli pasta baked in a creamy tomato and béchamel rosé sauce with mozzarella, parmesan, and pesto.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "719 kcal",
+          "calories": 719,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Pesto Pasta",
+          "description": "Fusilli pasta in creamy pesto sauce with tender halal chicken, mushrooms, onions, and parmesan.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "741 kcal",
+          "calories": 741,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pasta Diavola",
+          "description": "Fusilli pasta in rich tomato sauce with spicy beef sausage, chicken, sautéed peppers, pesto, vegan 'nduja, and chilli oil.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "549 kcal",
+          "calories": 549,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Medium spice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-salads",
+      "title": "Sides, Chicken & Salads",
+      "description": "Freshly baked garlic breads, dough bites, halal chicken sides, vegan strips, Italian salads, and dipping sauces.",
+      "items": [
+        {
+          "name": "Garlic Bread (9\")",
+          "description": "Freshly baked 9-inch stone-baked pizza base brushed with Fireaway garlic oil.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "704 kcal",
+          "calories": 704,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Garlic Bread (9\")",
+          "description": "Freshly baked 9-inch base topped with garlic oil and 100% mozzarella cheese.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "847 kcal",
+          "calories": 847,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheesy Olive Doughbites",
+          "description": "Freshly baked dough bites topped with mozzarella, olives, sundried tomatoes, mixed bell peppers, and rosemary.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "473 kcal",
+          "calories": 473,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Potato Wedges",
+          "description": "Seasoned potato wedges with garlic, herbs, and optional parmesan cheese.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "277 kcal",
+          "calories": 277,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Chicken Strips (6 pcs)",
+          "description": "Six 100% halal chicken breast strips in seasoned breading finished with your choice of flavour.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "462 kcal",
+          "calories": 462,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Wings (6 pcs)",
+          "description": "Six crispy halal chicken wings tossed in your choice of sauce or seasoning.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "555 kcal",
+          "calories": 555,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Mild spice"
+          ]
+        },
+        {
+          "name": "Vegan Strips (4 pcs)",
+          "description": "Four golden, crispy plant-based breaded strips.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "454 kcal",
+          "calories": 454,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caprese Salad",
+          "description": "Mixed salad leaves with cherry tomatoes, buffalo mozzarella, fresh basil, pesto, and balsamic glaze.",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "328 kcal",
+          "calories": 328,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Feta Salad",
+          "description": "Rocket, sundried tomatoes, green olives, red onion, cherry tomatoes, mozzarella, cheddar, parmesan, pesto, and balsamic glaze.",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "456 kcal",
+          "calories": 456,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Single Dip",
+          "description": "Choice of Buttermilk Ranch, Garlic & Herb, BBQ, Sweet Chilli, or Tomato Ketchup.",
+          "priceText": "£0.79",
+          "priceMin": 0.79,
+          "priceMax": 0.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Signature warm Nutella pizza, Italian cannoli, chunky NYC-style cookies, and gelato tubs.",
+      "items": [
+        {
+          "name": "Nutella Pizza (9\")",
+          "description": "Freshly baked 9-inch pizza base topped with warm Nutella and a dusting of icing sugar.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "935 kcal",
+          "calories": 935,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Cannoli (4 pcs)",
+          "description": "Four crisp Sicilian pastry shells filled with creamy hazelnut chocolate, lemon, or pistachio filling.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "1013 kcal",
+          "calories": 1013,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The OG Cookie",
+          "description": "Handmade NYC-style chunky chocolate chip cookie.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "533 kcal",
+          "calories": 533,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gelato Ice Cream Tub (500ml)",
+          "description": "Smooth Italian-style gelato tub in Vanilla, Strawberry, or Chocolate.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milkshakes",
+      "title": "Milkshakes",
+      "description": "Thick ice-cream milkshakes blended to order in classic, biscuit, and nutty flavours.",
+      "items": [
+        {
+          "name": "Oreo Milkshake",
+          "description": "Creamy vanilla ice cream blended with crushed Oreo cookies.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "607 kcal",
+          "calories": 607,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lotus Biscoff Milkshake",
+          "description": "Smooth milkshake blended with Lotus Biscoff spread and caramelised biscuit crumbs.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "595 kcal",
+          "calories": 595,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Nutella Milkshake",
+          "description": "Rich chocolate-hazelnut milkshake blended with creamy Nutella.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "607 kcal",
+          "calories": 607,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla Milkshake",
+          "description": "Classic smooth and creamy vanilla ice-cream milkshake.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "445 kcal",
+          "calories": 445,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio Milkshake",
+          "description": "Creamy ice-cream milkshake infused with nutty pistachio flavour.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "742 kcal",
+          "calories": 742,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks-and-meal-deals",
+      "title": "Soft Drinks & Sharing Deals",
+      "description": "Chilled soft drinks and direct-order value bundles from fireaway.co.uk.",
+      "items": [
+        {
+          "name": "Coca-Cola (330ml)",
+          "description": "Chilled 330ml can of Coca-Cola Classic.",
+          "priceText": "£1.69",
+          "priceMin": 1.69,
+          "priceMax": 1.69,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola Zero Sugar (330ml)",
+          "description": "Chilled 330ml can of Coca-Cola Zero Sugar.",
+          "priceText": "£1.69",
+          "priceMin": 1.69,
+          "priceMax": 1.69,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fanta Orange (330ml)",
+          "description": "Chilled 330ml can of sparkling Fanta Orange.",
+          "priceText": "£1.69",
+          "priceMin": 1.69,
+          "priceMax": 1.69,
+          "caloriesText": "63 kcal",
+          "calories": 63,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola (1.25L Bottle)",
+          "description": "Sharing 1.25-litre bottle of Coca-Cola.",
+          "priceText": "£3.79",
+          "priceMin": 3.79,
+          "priceMax": 3.79,
+          "caloriesText": "525 kcal",
+          "calories": 525,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Dynamic Duo Bundle",
+          "description": "Any two large 12-inch pizzas plus two 330ml soft drinks.",
+          "priceText": "£26.99",
+          "priceMin": 26.99,
+          "priceMax": 26.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Meal Deal 2",
+          "description": "Two large 12-inch pizzas, one classic side, and one 1.25L sharing soft drink.",
+          "priceText": "£29.99",
+          "priceMin": 29.99,
+          "priceMax": 29.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Full House Bundle",
+          "description": "Three large 12-inch pizzas, two classic sides, and one 1.25L sharing soft drink.",
+          "priceText": "£44.99",
+          "priceMin": 44.99,
+          "priceMax": 44.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Sharing"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "halal-vegan-and-gluten-free",
+      "title": "Fireaway Pizza Halal, Vegan & Gluten-Free Guide",
+      "paragraphs": [
+        "Fireaway Pizza states on its official UK website that all meats served across its UK branches are 100% halal certified, using beef and poultry pepperoni, turkey ham, and turkey bacon in place of pork. This makes it one of the most widely accessible halal pizza chains in Britain.",
+        "Plant-based diners can order the Vegan Supreme Pizza, Vegan Strips, or customise any Build Your Own pizza with vegan cheese (+£2.00). Gluten-free pizza bases are also available at most branches, though pizzas are baked in shared stone ovens and kitchens that handle wheat flour, so diners with coeliac disease should check local preparation procedures before ordering."
+      ],
+      "bullets": [
+        "100% halal-certified meats across UK branches (no pork products on the menu).",
+        "Vegan cheese (+£2.00) and plant-based Vegan Strips available.",
+        "Four pizza sizes: 7\" Small, 9\" Medium, 12\" Large (standard menu price), and 14\" Extra Large."
+      ]
+    },
+    {
+      "id": "deals-and-ordering-tips",
+      "title": "How to Save Money at Fireaway Pizza",
+      "paragraphs": [
+        "Ordering directly via fireaway.co.uk or the Fireaway app is almost always cheaper than third-party delivery apps such as Deliveroo or Uber Eats, where individual 12-inch pizzas frequently carry a £1.50 to £2.50 markup.",
+        "Direct Price Slice promotions regularly drop 12-inch Classic pizzas to £7.99 for collection (or £10.99 for delivery) and Signature pizzas to £8.99 for collection, while sharing bundles like Meal Deal 2 (£29.99) offer strong value for two to three people."
+      ],
+      "bullets": [
+        "Price Slice collection deals frequently offer Classic 12\" pizzas from £7.99.",
+        "Build Your Own Unlimited (£16.99 for 12\") beats paying per extra topping if you want five or more toppings.",
+        "Email newsletter sign-up on fireaway.co.uk typically includes 10% off your next direct order."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Fireaway Pizza halal in the UK?",
+      "answer": "Yes. Fireaway Pizza confirms on its official UK website that all meats served across its UK branches are 100% halal certified. Pepperoni is made from poultry and beef, and bacon and ham toppings use turkey."
+    },
+    {
+      "question": "How much is a pizza at Fireaway Pizza?",
+      "answer": "Standard 12-inch large pizzas cost £11.99 for a Margherita, £13.99 for Classics such as King Pepperoni or BBQ Boss, and £14.99–£15.99 for Signatures. Build Your Own 12-inch pizzas cost £15.99 (4 toppings) or £16.99 (unlimited toppings), with direct collection promos often lower."
+    },
+    {
+      "question": "What pizza sizes does Fireaway Pizza offer?",
+      "answer": "Fireaway offers 7-inch Small, 9-inch Medium, 12-inch Large (the default menu size), and 14-inch Extra Large crusts. Compared to the 12-inch price, 7-inch is typically £7.00 less, 9-inch is £4.00 less, and 14-inch is £2.00 more."
+    },
+    {
+      "question": "Does Fireaway Pizza have vegan and gluten-free options?",
+      "answer": "Yes. Vegan options include the Vegan Supreme Pizza (£15.99), Vegan Strips (£7.49), and vegan cheese swaps (+£2.00) on custom pizzas. Gluten-free bases are offered at most locations, though shared ovens mean cross-contamination cannot be ruled out for coeliacs."
+    },
+    {
+      "question": "What is Fireaway's Nutella Pizza?",
+      "answer": "The Nutella Pizza (£6.99, 935 kcal) is a freshly stone-baked 9-inch sweet pizza base spread with warm Nutella and dusted with icing sugar, with optional extra toppings such as strawberries or bananas."
+    },
+    {
+      "question": "Are Fireaway Pizza prices higher on Uber Eats and Deliveroo?",
+      "answer": "Yes. Third-party delivery platforms typically list 12-inch Fireaway pizzas around £1.50 to £2.50 higher than direct ordering on fireaway.co.uk, and many Price Slice collection offers are exclusive to Fireaway's own site and app."
+    }
+  ],
+  "locations": {
+    "summary": "Founded in London in 2016 by Mario Aleppo, Fireaway Pizza has grown to over 150 franchised branches across England, Scotland, Wales, and Northern Ireland. Most locations offer collection, delivery, and casual dine-in, typically opening daily from 12:00 PM until 10:00 PM or 11:00 PM (with late-night weekend hours in busy city centres).",
+    "branches": [
+      "13 Gloucester Road, Kensington, London, SW7 4PP — Central West London branch open daily until midnight.",
+      "16B Garrick Walk, 12th Street, Milton Keynes, MK9 3XS — Late-night Buckinghamshire dine-in and takeaway branch.",
+      "56 Earl Street, Maidstone, ME14 1PS — Kent high-street location.",
+      "Unit 3, Hamilton District Centre, Leicester, LE5 1TT — East Midlands collection and delivery branch."
+    ]
+  },
+  "relatedSlugs": [
+    "dominos-pizza",
+    "papa-johns",
+    "pizza-hut",
+    "franco-manca"
+  ],
+  "sources": [
+    "https://www.fireaway.co.uk/menu/pizza",
+    "https://www.fireaway.co.uk/menu/sides",
+    "https://www.fireaway.co.uk/menu/pasta",
+    "https://www.fireaway.co.uk/menu/desserts",
+    "https://www.fireaway.co.uk/menu/milkshakes",
+    "https://www.fireaway.co.uk/menu/drinks",
+    "https://www.fireaway.co.uk/promotions",
+    "https://www.fireaway.co.uk/our-story"
+  ],
+  "stats": {
+    "totalItems": 54,
+    "totalSections": 7,
+    "minPrice": 0.79,
+    "maxPrice": 44.99,
+    "avgMainPrice": 13.12,
+    "avgCalories": 786,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 33,
+    "veganCount": 6,
+    "gfCount": 6
+  }
+}

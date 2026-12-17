@@ -1,0 +1,930 @@
+{
+  "slug": "coffee1",
+  "legacySlug": null,
+  "name": "Coffee#1",
+  "cuisine": "Coffee Shops & Bakery Cafes",
+  "cuisineSlug": "coffee-shops-and-bakery-cafes",
+  "subCuisines": [
+    "Coffee Shop",
+    "Bakery & Cakes",
+    "Breakfast & Lunch"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£4–£10",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Coffee#1 UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Coffee#1 UK menu with 53 drinks & food items, GBP prices, official calorie counts, coffees, toasties, cakes, vegan options, and loyalty perks.",
+  "summary": "Coffee#1 is a British high-street coffeehouse chain with over 100 cosy, book-lined cafés concentrated across Wales, the South West, Southern England, and the Midlands (majority-owned by Caffè Nero). Regular barista coffees typically cost £3.20 to £4.55, toasties and ciabattas sit around £5.25 to £6.35, and counter cakes range from £3.25 to £4.60.",
+  "sections": [
+    {
+      "id": "hot-coffees-and-cortados",
+      "title": "Coffees & Cortados",
+      "description": "House blend, seasonal single-origin, or decaf espresso drinks. Oat, soya, and coconut milk alternatives are available on request. Calories shown are for standard whole milk (regular / large).",
+      "items": [
+        {
+          "name": "Espresso (Single / Double)",
+          "description": "Rich house-blend espresso shot (3 kcal single; 5 kcal double).",
+          "priceText": "£2.40–£2.95",
+          "priceMin": 2.4,
+          "priceMax": 2.95,
+          "caloriesText": "3–5 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Double-shot black coffee topped with hot water.",
+          "priceText": "£3.20–£3.85",
+          "priceMin": 3.2,
+          "priceMax": 3.85,
+          "caloriesText": "24–37 kcal",
+          "calories": 24,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Flat White",
+          "description": "Double-shot espresso topped with velvety steamed micro-foam milk for a stronger coffee.",
+          "priceText": "£3.65–£4.55",
+          "priceMin": 3.65,
+          "priceMax": 4.55,
+          "caloriesText": "93 kcal",
+          "calories": 93,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Double-shot espresso with steamed milk micro-foam and a dusting of chocolate powder.",
+          "priceText": "£3.65–£4.55",
+          "priceMin": 3.65,
+          "priceMax": 4.55,
+          "caloriesText": "100–131 kcal",
+          "calories": 100,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Latte",
+          "description": "Double-shot espresso with smooth steamed milk.",
+          "priceText": "£3.65–£4.55",
+          "priceMin": 3.65,
+          "priceMax": 4.55,
+          "caloriesText": "156–188 kcal",
+          "calories": 156,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Caramel Macchiato",
+          "description": "Double-shot espresso with caramel syrup and steamed milk, finished with caramel sauce.",
+          "priceText": "£4.25–£5.15",
+          "priceMin": 4.25,
+          "priceMax": 5.15,
+          "caloriesText": "220–269 kcal",
+          "calories": 220,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha",
+          "description": "Double-shot espresso blended with rich chocolate and steamed milk.",
+          "priceText": "£3.95–£4.85",
+          "priceMin": 3.95,
+          "priceMax": 4.85,
+          "caloriesText": "248–311 kcal",
+          "calories": 248,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "White Mocha",
+          "description": "Double-shot espresso blended with creamy white chocolate and steamed milk.",
+          "priceText": "£4.15–£4.95",
+          "priceMin": 4.15,
+          "priceMax": 4.95,
+          "caloriesText": "270–331 kcal",
+          "calories": 270,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cortado",
+          "description": "Short, intense double-shot espresso topped with lightly steamed milk.",
+          "priceText": "£3.40–£4.15",
+          "priceMin": 3.4,
+          "priceMax": 4.15,
+          "caloriesText": "66 kcal",
+          "calories": 66,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Matcha Cortado",
+          "description": "Ceremonial-grade matcha topped with lightly steamed milk.",
+          "priceText": "£3.75–£4.50",
+          "priceMin": 3.75,
+          "priceMax": 4.5,
+          "caloriesText": "56 kcal",
+          "calories": 56,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-chocolate-tea-and-speciality",
+      "title": "Hot Chocolate, Loose Leaf Tea & Speciality Drinks",
+      "description": "Rich velvety hot chocolates, ceremonial matcha, spiced chai, and pots of loose-leaf tea.",
+      "items": [
+        {
+          "name": "Hot Chocolate",
+          "description": "Velvety rich hot chocolate steamed with whole milk (Deluxe with cream & marshmallows: 395–486 kcal).",
+          "priceText": "£3.85–£4.70",
+          "priceMin": 3.85,
+          "priceMax": 4.7,
+          "caloriesText": "243–306 kcal",
+          "calories": 243,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "White Hot Chocolate",
+          "description": "Creamy white hot chocolate steamed with whole milk.",
+          "priceText": "£3.95–£4.85",
+          "priceMin": 3.95,
+          "priceMax": 4.85,
+          "caloriesText": "265–326 kcal",
+          "calories": 265,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spiced Chai Latte",
+          "description": "Aromatic spiced chai tea blended with steamed milk.",
+          "priceText": "£3.95–£4.90",
+          "priceMin": 3.95,
+          "priceMax": 4.9,
+          "caloriesText": "240–301 kcal",
+          "calories": 240,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Ceremonial matcha whisked with steamed milk.",
+          "priceText": "£4.15–£4.90",
+          "priceMin": 4.15,
+          "priceMax": 4.9,
+          "caloriesText": "148–173 kcal",
+          "calories": 148,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Hot Apple & Cinnamon",
+          "description": "Steamed apple juice infused with warming cinnamon spice.",
+          "priceText": "£3.75–£4.45",
+          "priceMin": 3.75,
+          "priceMax": 4.45,
+          "caloriesText": "142–194 kcal",
+          "calories": 142,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pot of Loose Leaf Tea",
+          "description": "Freshly brewed pot of English Breakfast, Decaf, Earl Grey, China Green Sencha, Peppermint, or Red Berry tea.",
+          "priceText": "£2.95–£3.60",
+          "priceMin": 2.95,
+          "priceMax": 3.6,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "iced-drinks-frappes-and-smoothies",
+      "title": "Iced Drinks, Frappes & Smoothies",
+      "description": "Cold-poured iced coffees, cold foam specials, iced matcha lattes, blended frappes, fruit smoothies, and quenchers.",
+      "items": [
+        {
+          "name": "Iced Americano",
+          "description": "Double-shot espresso poured over ice and cold water.",
+          "priceText": "£3.20–£3.85",
+          "priceMin": 3.2,
+          "priceMax": 3.85,
+          "caloriesText": "5 kcal",
+          "calories": 5,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Latte",
+          "description": "Double-shot espresso poured over ice and chilled milk.",
+          "priceText": "£3.65–£4.55",
+          "priceMin": 3.65,
+          "priceMax": 4.55,
+          "caloriesText": "100–144 kcal",
+          "calories": 100,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cold Foam Iced Cappuccino",
+          "description": "Double-shot espresso over ice and cold milk topped with skimmed-milk cold foam.",
+          "priceText": "£3.75–£4.55",
+          "priceMin": 3.75,
+          "priceMax": 4.55,
+          "caloriesText": "87–119 kcal",
+          "calories": 87,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Mocha",
+          "description": "Double-shot espresso with rich chocolate and chilled milk poured over ice.",
+          "priceText": "£3.95–£4.85",
+          "priceMin": 3.95,
+          "priceMax": 4.85,
+          "caloriesText": "201–285 kcal",
+          "calories": 201,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Matcha Latte (Original, Vanilla, Blueberry or Strawberry)",
+          "description": "Ceremonial matcha poured over ice and cold milk, plain or with fruit/vanilla syrup.",
+          "priceText": "£4.25–£5.45",
+          "priceMin": 4.25,
+          "priceMax": 5.45,
+          "caloriesText": "143–234 kcal",
+          "calories": 143,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Espresso Frappe",
+          "description": "Double-shot espresso blended with ice, milk, and frappe syrup, topped with whipped cream.",
+          "priceText": "£4.45–£5.20",
+          "priceMin": 4.45,
+          "priceMax": 5.2,
+          "caloriesText": "279 kcal",
+          "calories": 279,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha Frappe",
+          "description": "Double-shot espresso and rich chocolate blended with ice and milk, topped with whipped cream.",
+          "priceText": "£4.45–£5.20",
+          "priceMin": 4.45,
+          "priceMax": 5.2,
+          "caloriesText": "374 kcal",
+          "calories": 374,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dubai Style Mocha Frappe",
+          "description": "Double-shot espresso frappe blended with chocolate and pistachio syrup, whipped cream, and dark chocolate sauce.",
+          "priceText": "£4.55–£5.20",
+          "priceMin": 4.55,
+          "priceMax": 5.2,
+          "caloriesText": "424 kcal",
+          "calories": 424,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tropical Milkshake",
+          "description": "Dairy-free coconut milk shake blended with mango-passionfruit syrup and topped with vegan whip.",
+          "priceText": "£4.45–£5.20",
+          "priceMin": 4.45,
+          "priceMax": 5.2,
+          "caloriesText": "241 kcal",
+          "calories": 241,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fruit Smoothies (Strawberry & Mango, Super Green, Berries & Cherries)",
+          "description": "Blended fruit smoothies (175–224 kcal depending on flavour and size).",
+          "priceText": "£4.25–£4.90",
+          "priceMin": 4.25,
+          "priceMax": 4.9,
+          "caloriesText": "175–224 kcal",
+          "calories": 175,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sparkling Quenchers (Mango & Passionfruit / Lemon Yuzu & Ginger)",
+          "description": "Fruit fusion syrup poured over ice and sparkling water (63–98 kcal).",
+          "priceText": "£3.35–£3.80",
+          "priceMin": 3.35,
+          "priceMax": 3.8,
+          "caloriesText": "63–98 kcal",
+          "calories": 63,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast-and-toast",
+      "title": "Breakfast, Porridge & Toast",
+      "description": "Hot breakfast baps and bagels, creamy porridge pots, yoghurt granola bowls, and bloomer toast.",
+      "items": [
+        {
+          "name": "Bacon Bap",
+          "description": "Smoked British streaky bacon served warm in a buttered ciabatta bap.",
+          "priceText": "£4.25–£4.85",
+          "priceMin": 4.25,
+          "priceMax": 4.85,
+          "caloriesText": "384 kcal",
+          "calories": 384,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sausage Bap",
+          "description": "Seasoned pork and lentil sausage in a buttered ciabatta bap.",
+          "priceText": "£4.25–£4.85",
+          "priceMin": 4.25,
+          "priceMax": 4.85,
+          "caloriesText": "464 kcal",
+          "calories": 464,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Bagel",
+          "description": "British streaky bacon, free-range egg mayo, and Ballymaloe tomato relish in a toasted bagel.",
+          "priceText": "£4.75–£5.45",
+          "priceMin": 4.75,
+          "priceMax": 5.45,
+          "caloriesText": "406 kcal",
+          "calories": 406,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Ham & Cheese Croissant",
+          "description": "British smoked ham and mature West Country Cheddar baked in an all-butter croissant.",
+          "priceText": "£4.25–£4.85",
+          "priceMin": 4.25,
+          "priceMax": 4.85,
+          "caloriesText": "431 kcal",
+          "calories": 431,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Porridge (Plain / Banana & Honey / Blueberry & Maple)",
+          "description": "Warm oat porridge served plain (276 kcal) or topped with fruit, seeds, and honey or maple syrup (396–451 kcal).",
+          "priceText": "£3.15–£3.95",
+          "priceMin": 3.15,
+          "priceMax": 3.95,
+          "caloriesText": "276–451 kcal",
+          "calories": 276,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Banana or Blueberry Yoghurt & Granola",
+          "description": "Creamy yoghurt layered with crunchy granola and fresh banana (376 kcal) or blueberry compote (359 kcal).",
+          "priceText": "£3.75–£4.25",
+          "priceMin": 3.75,
+          "priceMax": 4.25,
+          "caloriesText": "359–376 kcal",
+          "calories": 359,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Toasted Teacake",
+          "description": "Warm fruited teacake served with butter and jam.",
+          "priceText": "£2.95–£3.45",
+          "priceMin": 2.95,
+          "priceMax": 3.45,
+          "caloriesText": "332 kcal",
+          "calories": 332,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toasties-and-ciabattas",
+      "title": "Toasties & Ciabattas",
+      "description": "Hot toasted bloomer sandwiches and filled Italian-style ciabattas prepared to order.",
+      "items": [
+        {
+          "name": "Ham & Cheese Toastie",
+          "description": "British smoked ham and mature West Country Cheddar melted in toasted bloomer bread.",
+          "priceText": "£5.25–£5.90",
+          "priceMin": 5.25,
+          "priceMax": 5.9,
+          "caloriesText": "581 kcal",
+          "calories": 581,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese & Chutney Toastie",
+          "description": "Mozzarella, mature Cheddar, and sweet caramelised red onion chutney in a cheese-topped bloomer.",
+          "priceText": "£5.15–£5.70",
+          "priceMin": 5.15,
+          "priceMax": 5.7,
+          "caloriesText": "532 kcal",
+          "calories": 532,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Triple Cheese & Tomato Toastie",
+          "description": "Three melted cheeses with sliced tomato in a cheese-topped bloomer.",
+          "priceText": "£5.15–£5.70",
+          "priceMin": 5.15,
+          "priceMax": 5.7,
+          "caloriesText": "589 kcal",
+          "calories": 589,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Pesto Ciabatta",
+          "description": "Sliced chicken breast with mozzarella, Cheddar, and basil pesto mayo in toasted ciabatta.",
+          "priceText": "£5.65–£6.25",
+          "priceMin": 5.65,
+          "priceMax": 6.25,
+          "caloriesText": "492 kcal",
+          "calories": 492,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tuna Melt Ciabatta",
+          "description": "Tuna mayo with melted mozzarella, mature West Country Cheddar, and sliced red onion.",
+          "priceText": "£5.45–£6.00",
+          "priceMin": 5.45,
+          "priceMax": 6,
+          "caloriesText": "516 kcal",
+          "calories": 516,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Italian Antipasti Ciabatta",
+          "description": "Grilled artichokes and roasted red peppers with basil mayo, vegan cheese, and spinach in toasted ciabatta.",
+          "priceText": "£5.45–£6.00",
+          "priceMin": 5.45,
+          "priceMax": 6,
+          "caloriesText": "419 kcal",
+          "calories": 419,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pastries-and-tarts",
+      "title": "Pastries & Tarts",
+      "description": "Freshly baked croissants, sweet pastries, and Portuguese custard tarts.",
+      "items": [
+        {
+          "name": "All-Butter Croissant",
+          "description": "Flaky golden all-butter French croissant.",
+          "priceText": "£2.45–£2.95",
+          "priceMin": 2.45,
+          "priceMax": 2.95,
+          "caloriesText": "222 kcal",
+          "calories": 222,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "Butter croissant filled with sweet almond frangipane and topped with flaked almonds.",
+          "priceText": "£3.15–£3.65",
+          "priceMin": 3.15,
+          "priceMax": 3.65,
+          "caloriesText": "338 kcal",
+          "calories": 338,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Flaky laminated pastry filled with dark chocolate batons.",
+          "priceText": "£2.65–£3.15",
+          "priceMin": 2.65,
+          "priceMax": 3.15,
+          "caloriesText": "281 kcal",
+          "calories": 281,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Raspberry Croissant",
+          "description": "Plant-based flaky pastry filled with sweet raspberry compote.",
+          "priceText": "£2.95–£3.45",
+          "priceMin": 2.95,
+          "priceMax": 3.45,
+          "caloriesText": "296 kcal",
+          "calories": 296,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cinnamon Bun",
+          "description": "Soft swirled brioche bun spiced with cinnamon and sugar glaze.",
+          "priceText": "£3.45–£3.95",
+          "priceMin": 3.45,
+          "priceMax": 3.95,
+          "caloriesText": "592 kcal",
+          "calories": 592,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Portuguese Tart",
+          "description": "Crisp puff pastry tart filled with caramelised egg custard.",
+          "priceText": "£2.45–£2.95",
+          "priceMin": 2.45,
+          "priceMax": 2.95,
+          "caloriesText": "184 kcal",
+          "calories": 184,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cakes-and-bakes",
+      "title": "Cakes & Bakes",
+      "description": "Signature counter cakes, traybakes, cheesecakes, and Welsh Cakes — including a free cake on your birthday via the C#1 Loyalty app.",
+      "items": [
+        {
+          "name": "Victoria Sponge",
+          "description": "Classic sponge cake layered with strawberry jam and vanilla buttercream.",
+          "priceText": "£3.45–£3.85",
+          "priceMin": 3.45,
+          "priceMax": 3.85,
+          "caloriesText": "441 kcal",
+          "calories": 441,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Carrot Cake",
+          "description": "Spiced carrot sponge topped with rich cream cheese frosting.",
+          "priceText": "£3.55–£3.95",
+          "priceMin": 3.55,
+          "priceMax": 3.95,
+          "caloriesText": "498 kcal",
+          "calories": 498,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lemon Drizzle Cake",
+          "description": "Zesty lemon sponge finished with a crunchy lemon sugar glaze.",
+          "priceText": "£3.45–£3.95",
+          "priceMin": 3.45,
+          "priceMax": 3.95,
+          "caloriesText": "406 kcal",
+          "calories": 406,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Triple Chocolate Brownie",
+          "description": "Fudgy triple-chocolate traybake square.",
+          "priceText": "£3.25–£3.75",
+          "priceMin": 3.25,
+          "priceMax": 3.75,
+          "caloriesText": "317 kcal",
+          "calories": 317,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Shortbread",
+          "description": "Buttery shortbread base layered with thick caramel and milk chocolate.",
+          "priceText": "£3.15–£3.65",
+          "priceMin": 3.15,
+          "priceMax": 3.65,
+          "caloriesText": "377 kcal",
+          "calories": 377,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lotus Biscoff Cheesecake",
+          "description": "Creamy baked cheesecake swirled with caramelised Biscoff spread on a biscuit base.",
+          "priceText": "£3.95–£4.50",
+          "priceMin": 3.95,
+          "priceMax": 4.5,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Welsh Cake",
+          "description": "Traditional griddled Welsh spiced currant cake dusted with caster sugar.",
+          "priceText": "£1.50–£1.95",
+          "priceMin": 1.5,
+          "priceMax": 1.95,
+          "caloriesText": "111 kcal",
+          "calories": 111,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "loyalty-and-discounts",
+      "title": "Coffee#1 Loyalty App, Student Discount & Birthday Cake",
+      "paragraphs": [
+        "Coffee#1's free loyalty app is one of the more generous on the UK high street. You collect one stamp per barista-made drink (hot or iced), and 8 stamps unlock any regular or large handcrafted drink for free. Members subscribed to marketing emails also receive a free slice of cake of their choice on their birthday (valid for 14 days in the app wallet).",
+        "Students verified inside the Coffee#1 loyalty app receive 15% off drinks and food when scanning at the till, and Coffee#1 also runs Health Service Discounts for NHS workers."
+      ],
+      "bullets": [
+        "8 stamps = 1 free barista-made drink via the C#1 Loyalty app.",
+        "15% Student Discount on food and drinks once verified inside the app.",
+        "Free birthday cake voucher automatically added to the app wallet for email subscribers.",
+        "Delivery note: Prices shown span typical in-store high-street rates at the lower end and Uber Eats / Deliveroo rates at the upper end."
+      ]
+    },
+    {
+      "id": "vegan-and-allergens",
+      "title": "Vegan, Dairy-Free & Gluten-Free Options at Coffee#1",
+      "paragraphs": [
+        "All espresso drinks, teas, and matcha lattes can be customised with oat, soya, or coconut milk, and vegan whipped cream is available for hot chocolates and frappes. On the food counter, vegan highlights include the Italian Antipasti Ciabatta (419 kcal), Vegan Raspberry Croissant (296 kcal), Tropical Milkshake (241 kcal), and fruit smoothies.",
+        "Coffee#1 publishes regularly updated Allergen, Ingredient & Nutrition PDFs on coffee1.co.uk/allergy-advice/, including gluten-free cake recipes at selected branches, though shared display counters mean cross-contamination cannot be completely ruled out."
+      ],
+      "bullets": [
+        "Dairy alternatives: Oat (59 kcal/100ml), Soya (44 kcal/100ml), and Coconut (53 kcal/100ml).",
+        "Vegan lunch pick: Italian Antipasti Ciabatta with vegan cheese and roasted peppers (419 kcal).",
+        "Coeliac note: Staff use shared tongs, steam wands, and display cabinets — always check the in-store allergen guide before ordering."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a coffee at Coffee#1?",
+      "answer": "In-store regular coffees typically cost £3.20 for an Americano and £3.65 to £3.95 for a Flat White, Latte, Cappuccino, or Mocha. Delivery-app prices on Uber Eats and Deliveroo are generally £0.50–£0.90 higher (around £3.85–£4.85)."
+    },
+    {
+      "question": "How does the Coffee#1 loyalty scheme work?",
+      "answer": "Download the Coffee#1 Loyalty app and scan at the till to collect 1 stamp per barista-made drink. Collect 8 stamps to redeem a free handcrafted drink, plus enjoy a free birthday cake voucher and refer-a-friend free coffee rewards."
+    },
+    {
+      "question": "Does Coffee#1 offer student or NHS discounts?",
+      "answer": "Yes. Verified students receive 15% off drinks and food through the Coffee#1 app, and NHS staff can access discounts via Health Service Discounts."
+    },
+    {
+      "question": "Is Coffee#1 owned by Caffè Nero?",
+      "answer": "Yes. Caffè Nero acquired a majority stake in Coffee#1 in 2019, though Coffee#1 continues to operate under its own brand, independent-style cosy interiors, and distinct menu."
+    },
+    {
+      "question": "What vegan options does Coffee#1 serve?",
+      "answer": "Coffee#1 offers oat, soya, and coconut milk for all coffees and teas, vegan whipped cream, the Italian Antipasti Ciabatta (419 kcal), Vegan Raspberry Croissant (296 kcal), Tropical Milkshake (241 kcal), Hot Apple & Cinnamon, and fruit smoothies."
+    },
+    {
+      "question": "Where are Coffee#1 cafés located in the UK?",
+      "answer": "Headquartered in Bristol, Coffee#1 operates over 100 cafés mainly across Wales, the South West, Southern England, and the Midlands — including Bristol, Cardiff, Bath, Southampton, Exeter, Newbury, Cirencester, and Epsom."
+    }
+  ],
+  "locations": {
+    "summary": "Coffee#1 operates over 100 cafés across England and Wales, with its densest network in Wales, the South West, Southern England, and the Midlands. Most high-street branches open around 7:30 AM Monday–Friday (8:00 AM Saturdays, 8:30 AM Sundays) and close between 5:00 PM and 6:00 PM, with dog-friendly zones and free WiFi at most sites.",
+    "branches": [
+      "60 Union Street, Bristol, BS1 2DL — Busy city-centre flagship near Coffee#1's Bristol headquarters.",
+      "90 Above Bar Street, Southampton, SO14 7DT — Central Hampshire café open daily.",
+      "Parkway Shopping Centre, 27 Middle Street, Newbury, RG14 1AY — Market-town high-street branch.",
+      "Unit 1–2, 12 Castle Street, Cirencester, GL7 1QA — Cotswolds town-centre café.",
+      "56 High Street, Epsom, KT19 8AJ — Surrey commuter-town location."
+    ]
+  },
+  "relatedSlugs": [
+    "caffe-nero",
+    "costa-coffee",
+    "starbucks",
+    "gails-bakery"
+  ],
+  "sources": [
+    "https://www.coffee1.co.uk/menu-kcal/",
+    "https://www.coffee1.co.uk/allergy-advice/",
+    "https://www.coffee1.co.uk/terms-and-conditions/",
+    "https://www.workingfromcoffeeshops.co.uk/blog/coffee-number-one-coffee-menu"
+  ],
+  "stats": {
+    "totalItems": 53,
+    "totalSections": 7,
+    "minPrice": 1.5,
+    "maxPrice": 5.65,
+    "avgMainPrice": 3.81,
+    "avgCalories": 279,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 46,
+    "veganCount": 10,
+    "gfCount": 26
+  }
+}

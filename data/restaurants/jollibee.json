@@ -1,0 +1,901 @@
+{
+  "slug": "jollibee",
+  "legacySlug": null,
+  "name": "Jollibee",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "Filipino Fast Food",
+    "Fried Chicken",
+    "Burgers"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£8–£15",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Jollibee UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Jollibee UK menu with 52 dishes, GBP prices, official calorie counts, Chickenjoy, Jolly Spaghetti, Peach Mango Pie, and 100% halal info.",
+  "summary": "Jollibee is the Philippines' flagship fast-food chain, best known in the UK for its hand-breaded Chickenjoy fried chicken served with savoury gravy, sweet-style Jolly Spaghetti, and crispy Peach Mango Pie. All UK restaurants are fully halal, with solo meals typically costing £6.99 to £14.59 and sharing buckets starting from £18.99.",
+  "sections": [
+    {
+      "id": "chickenjoy",
+      "title": "Chickenjoy",
+      "description": "Jollibee's signature hand-breaded fried chicken, available in Original or Spicy and served with savoury gravy. Meal calories are calculated with fries, gravy, and Diet Coke.",
+      "items": [
+        {
+          "name": "1 Piece Chickenjoy",
+          "description": "One piece of crispy hand-breaded Chickenjoy fried chicken in Original or Spicy.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "324 kcal",
+          "calories": 324,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "2 Piece Chickenjoy with Gravy",
+          "description": "Two pieces of Original or Spicy Chickenjoy served with a side pot of Jollibee gravy.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "679 kcal",
+          "calories": 679,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "3 Piece Chickenjoy with Gravy",
+          "description": "Three pieces of Original or Spicy Chickenjoy served with a side pot of savoury gravy.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "1003 kcal",
+          "calories": 1003,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "2 Piece Chickenjoy Meal",
+          "description": "Two pieces of Original or Spicy Chickenjoy with fries, gravy, and a medium drink.",
+          "priceText": "£8.79",
+          "priceMin": 8.79,
+          "priceMax": 8.79,
+          "caloriesText": "1065 kcal",
+          "calories": 1065,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "3 Piece Chickenjoy Meal",
+          "description": "Three pieces of Original or Spicy Chickenjoy with fries, gravy, and a medium drink.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "1389 kcal",
+          "calories": 1389,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "1 Piece Chickenjoy with Jolly Spaghetti",
+          "description": "One piece of crispy Chickenjoy paired with Jollibee's sweet-style Jolly Spaghetti.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "689 kcal",
+          "calories": 689,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "2 Piece Chickenjoy with Jolly Spaghetti & Drink",
+          "description": "Two pieces of Chickenjoy served with sweet-style Jolly Spaghetti and a medium drink.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "1015 kcal",
+          "calories": 1015,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chicken-sandwiches",
+      "title": "Jollibee Chicken Sandwiches",
+      "description": "Double hand-breaded chicken breast fillets with peppery breading and fresh lettuce in a toasted brioche bun.",
+      "items": [
+        {
+          "name": "Jollibee Chicken Sandwich",
+          "description": "Double hand-breaded chicken breast fillet with garlic mayo and fresh lettuce in a toasted brioche bun.",
+          "priceText": "£6.79",
+          "priceMin": 6.79,
+          "priceMax": 6.79,
+          "caloriesText": "568 kcal",
+          "calories": 568,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Jollibee Chicken Sandwich Meal",
+          "description": "Original Jollibee Chicken Sandwich served with fries and a medium drink.",
+          "priceText": "£9.29",
+          "priceMin": 9.29,
+          "priceMax": 9.29,
+          "caloriesText": "954 kcal",
+          "calories": 954,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jollibee Spicy Chicken Sandwich",
+          "description": "Double hand-breaded spicy chicken breast fillet with hot sriracha mayo and lettuce in a toasted brioche bun.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "557 kcal",
+          "calories": 557,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Jollibee Spicy Chicken Sandwich Meal",
+          "description": "Spicy Jollibee Chicken Sandwich served with fries and a medium drink.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "943 kcal",
+          "calories": 943,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "K-Spicy Chicken Sandwich",
+          "description": "Spicy hand-breaded breast fillet with fiery Buldak-style Korean mayo and lettuce in a toasted brioche bun.",
+          "priceText": "£7.29",
+          "priceMin": 7.29,
+          "priceMax": 7.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "K-Spicy Chicken Sandwich Meal",
+          "description": "K-Spicy Chicken Sandwich served with fries and a medium drink.",
+          "priceText": "£9.79",
+          "priceMin": 9.79,
+          "priceMax": 9.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Double Jollibee Chicken Sandwich",
+          "description": "Two double hand-breaded chicken breast fillets with garlic mayo and lettuce in a toasted brioche bun.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "835 kcal",
+          "calories": 835,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Double Jollibee Chicken Sandwich Meal",
+          "description": "Double Jollibee Chicken Sandwich served with fries and a medium drink.",
+          "priceText": "£11.49",
+          "priceMin": 11.49,
+          "priceMax": 11.49,
+          "caloriesText": "1221 kcal",
+          "calories": 1221,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "jolli-tenders-and-nuggets",
+      "title": "Jolli Tenders & Nuggets",
+      "description": "Crispy hand-breaded chicken tenders and bite-sized chicken nuggets served with your choice of dipping sauce.",
+      "items": [
+        {
+          "name": "3 Piece Jolli Tenders",
+          "description": "Three crispy hand-breaded chicken tenders served with a dipping sauce.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5 Piece Jolli Tenders",
+          "description": "Five crispy hand-breaded chicken tenders served with a dipping sauce.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "696 kcal",
+          "calories": 696,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "3 Piece Jolli Tenders Meal",
+          "description": "Three crispy Jolli Tenders with dipping sauce, fries, and a medium drink.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "816 kcal",
+          "calories": 816,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "5 Piece Jolli Tenders Meal",
+          "description": "Five crispy Jolli Tenders with dipping sauce, fries, and a medium drink.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "1082 kcal",
+          "calories": 1082,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "6 Piece Chicken Nuggets",
+          "description": "Six crispy golden chicken nuggets served with your choice of dipping sauce.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "6 Piece Chicken Nuggets Meal",
+          "description": "Six crispy chicken nuggets served with fries, dipping sauce, and a medium drink.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "jollibee-classics-and-rice",
+      "title": "Jollibee Classics & Rice Bowls",
+      "description": "Iconic Filipino fast-food staples including the beef Yumburger, sweet-style Jolly Spaghetti, Jolly Hotdog, and Chicken Rice Bowl.",
+      "items": [
+        {
+          "name": "Yumburger",
+          "description": "Beef burger topped with Jollibee's signature sweet-savoury burger sauce.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "304 kcal",
+          "calories": 304,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Yumburger with Cheese",
+          "description": "Beef patty topped with melted cheese and Jollibee's special burger sauce.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "389 kcal",
+          "calories": 389,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Double Yumburger with Cheese",
+          "description": "Two beef patties with double cheese and Jollibee's signature burger sauce.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "446 kcal",
+          "calories": 446,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Yumburger Meal",
+          "description": "Classic beef Yumburger served with fries and a medium drink.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Yumburger with Cheese Meal",
+          "description": "Cheesy Yumburger served with fries and a medium drink.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "775 kcal",
+          "calories": 775,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Double Yumburger with Cheese Meal",
+          "description": "Double Yumburger with cheese served with fries and a medium drink.",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "832 kcal",
+          "calories": 832,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jolly Spaghetti",
+          "description": "Filipino sweet-style spaghetti topped with chopped halal hot dog slices and melted cheese.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "365 kcal",
+          "calories": 365,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Jolly Spaghetti & Drink Meal",
+          "description": "Sweet-style Jolly Spaghetti served with a medium drink of choice.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "367 kcal",
+          "calories": 367,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jolly Hotdog",
+          "description": "Hot dog topped with Jollibee's house-made special sauce and melted cheese.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "447 kcal",
+          "calories": 447,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jolly Hotdog Meal",
+          "description": "Jolly Hotdog served with fries and a medium drink.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "833 kcal",
+          "calories": 833,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Rice Bowl",
+          "description": "Crispy chicken strips served over steamed rice with rainbow slaw and Asian ginger chilli sauce.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "533 kcal",
+          "calories": 533,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "combos-and-buckets",
+      "title": "Combo Meals & Sharing Buckets",
+      "description": "All-in-one individual combo boxes with Peach Mango Pie and family-sized Chickenjoy buckets.",
+      "items": [
+        {
+          "name": "Chicken Sandwich & Chickenjoy Combo Meal",
+          "description": "Original or Spicy Chicken Sandwich with 1pc Chickenjoy, fries, Peach Mango Pie, and a drink.",
+          "priceText": "£13.59",
+          "priceMin": 13.59,
+          "priceMax": 13.59,
+          "caloriesText": "1550 kcal",
+          "calories": 1550,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chickenjoy & Spaghetti Combo Meal",
+          "description": "Three pieces of Chickenjoy served with Jolly Spaghetti, Peach Mango Pie, and a drink.",
+          "priceText": "£14.59",
+          "priceMin": 14.59,
+          "priceMax": 14.59,
+          "caloriesText": "1369 kcal",
+          "calories": 1369,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chickenjoy & Loaded Fries Combo Meal",
+          "description": "Three pieces of Chickenjoy with Sriracha or Gravy Loaded Fries, Peach Mango Pie, and a drink.",
+          "priceText": "£14.59",
+          "priceMin": 14.59,
+          "priceMax": 14.59,
+          "caloriesText": "1720 kcal",
+          "calories": 1720,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Sandwich & Spaghetti Combo Meal",
+          "description": "Original or Spicy Chicken Sandwich with Jolly Spaghetti, Peach Mango Pie, and a drink.",
+          "priceText": "£14.59",
+          "priceMin": 14.59,
+          "priceMax": 14.59,
+          "caloriesText": "1206 kcal",
+          "calories": 1206,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "6 Piece Chickenjoy Bucket",
+          "description": "Six pieces of Original or Spicy Chickenjoy served with three dipping sauces.",
+          "priceText": "£18.99",
+          "priceMin": 18.99,
+          "priceMax": 18.99,
+          "caloriesText": "2037 kcal",
+          "calories": 2037,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "8 Piece Chickenjoy Bucket",
+          "description": "Eight pieces of Original or Spicy Chickenjoy served with four dipping sauces (serves 4).",
+          "priceText": "£24.99",
+          "priceMin": 24.99,
+          "priceMax": 24.99,
+          "caloriesText": "2716 kcal",
+          "calories": 2716,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "12 Piece Chickenjoy Bucket",
+          "description": "Twelve pieces of Original or Spicy Chickenjoy served with six dipping sauces.",
+          "priceText": "£33.99",
+          "priceMin": 33.99,
+          "priceMax": 33.99,
+          "caloriesText": "4074 kcal",
+          "calories": 4074,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Chickenjoy & Spaghetti Bucket Feast",
+          "description": "Six pieces of Chickenjoy with 3x Jolly Spaghetti, 3x plain rice, 3x Peach Mango Pies, and 3x drinks.",
+          "priceText": "£43.29",
+          "priceMin": 43.29,
+          "priceMax": 43.29,
+          "caloriesText": "4614 kcal",
+          "calories": 4614,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loaded-fries-and-sides",
+      "title": "Loaded Fries, Sides & Dips",
+      "description": "Chicken-topped loaded fries, classic sides, steamed rice, and signature dipping sauces.",
+      "items": [
+        {
+          "name": "Sriracha Chicken Loaded Fries",
+          "description": "Golden fries topped with sliced crispy chicken strips, sriracha mayo, and spring onion.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "716 kcal",
+          "calories": 716,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Gravy Chicken Loaded Fries",
+          "description": "Golden fries topped with sliced crispy chicken strips, grated cheese, and savoury gravy.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "636 kcal",
+          "calories": 636,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fries (Medium / Large)",
+          "description": "Crispy golden French fries available in medium or large portions.",
+          "priceText": "£2.49–£3.49",
+          "priceMin": 2.49,
+          "priceMax": 3.49,
+          "caloriesText": "384 kcal",
+          "calories": 384,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Plain Rice",
+          "description": "Steamed white rice side to pair with Chickenjoy and savoury gravy.",
+          "priceText": "£2.49",
+          "priceMin": 2.49,
+          "priceMax": 2.49,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gravy (Regular / Big Bucket)",
+          "description": "Jollibee's signature savoury gravy dip (31 kcal regular; 102 kcal Big Bucket).",
+          "priceText": "£1.29–£2.49",
+          "priceMin": 1.29,
+          "priceMax": 2.49,
+          "caloriesText": "31–102 kcal",
+          "calories": 31,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dipping Sauces (Sriracha Mayo, Sweet Chilli, Asian Ginger Chilli)",
+          "description": "Choice of individual dipping pots (92–226 kcal depending on flavour).",
+          "priceText": "£0.80",
+          "priceMin": 0.8,
+          "priceMax": 0.8,
+          "caloriesText": "92–226 kcal",
+          "calories": 92,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Desserts & Drinks",
+      "description": "Iconic Filipino-inspired sweet treats including the flaky Peach Mango Pie, soft-serve sundaes, and chilled soft drinks.",
+      "items": [
+        {
+          "name": "Peach Mango Pie",
+          "description": "Crispy, flaky fried pastry pocket filled with real peach and Philippine mango filling.",
+          "priceText": "£2.49",
+          "priceMin": 2.49,
+          "priceMax": 2.49,
+          "caloriesText": "282 kcal",
+          "calories": 282,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mango Coconut Sundae",
+          "description": "Vanilla soft serve topped with mango sauce, mango pieces, and coconut.",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "241 kcal",
+          "calories": 241,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Coconut Sundae",
+          "description": "Vanilla soft serve topped with rich chocolate sauce and coconut.",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "321 kcal",
+          "calories": 321,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cookies 'n Cream Sundae",
+          "description": "Vanilla soft serve swirled with chocolate cookie crumble.",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "374 kcal",
+          "calories": 374,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ube Cloud Crunch Sundae",
+          "description": "Purple yam (ube) sundae layered with ube sauce and crunchy meringue pieces.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Soft Drinks (Pepsi, Pepsi Max, 7UP, Tango)",
+          "description": "Chilled 330ml cans or fountain drinks (0–190 kcal depending on choice).",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "0–190 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "halal-and-dietary",
+      "title": "Jollibee UK Halal Status & Dietary Guide",
+      "paragraphs": [
+        "All Jollibee UK restaurants are 100% halal. According to Jollibee UK's official Halal Statement, all meat served across every UK branch is approved by recognised Islamic certification bodies in its country of origin, and halal certificates are available to view in store. Unlike in the Philippines, UK Jolly Spaghetti and Jolly Hotdogs use halal-certified meat rather than pork.",
+        "Jollibee's UK menu is strongly focused on fried chicken and beef, so vegetarian, vegan, and gluten-free choices are limited mainly to sides and desserts."
+      ],
+      "bullets": [
+        "100% Halal: Every UK Jollibee restaurant serves halal-certified chicken and beef.",
+        "Vegetarian options: Peach Mango Pie (282 kcal), Fries (384 kcal), Plain Rice (210 kcal), and soft-serve sundaes.",
+        "Vegan & gluten-free note: Plain Rice and soft drinks are free from animal and gluten ingredients, though shared fryers and kitchens mean cross-contamination cannot be ruled out."
+      ]
+    },
+    {
+      "id": "value-and-ordering",
+      "title": "Best Value Combos & Delivery Price Notes",
+      "paragraphs": [
+        "For solo diners, the 2 Piece Chickenjoy Meal (£8.79) and Yumburger Meal (£6.49) offer the best entry-level value. If you want to sample multiple signatures at once, the Individual Combo Meals (£13.59–£14.59) bundle Chickenjoy or a Chicken Sandwich with Jolly Spaghetti or Loaded Fries, a Peach Mango Pie, and a drink.",
+        "Menu prices shown reflect typical UK pricing; ordering through Deliveroo, Uber Eats, or Just Eat can cost 10–20% more than in-store or Click & Collect, plus delivery and service fees."
+      ],
+      "bullets": [
+        "Budget pick: Yumburger (£3.99) or 1 Piece Chickenjoy (£3.99).",
+        "Signature combo: Chickenjoy & Spaghetti Combo Meal (£14.59) includes 3pc Chickenjoy, Jolly Spaghetti, Peach Mango Pie, and a drink.",
+        "Group sharing: 6pc, 8pc, and 12pc Chickenjoy Buckets (£18.99–£33.99) include multiple dipping sauces."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Jollibee UK halal?",
+      "answer": "Yes. Jollibee UK confirms on its official website that all UK restaurants are fully halal, with halal certificates available to view in store."
+    },
+    {
+      "question": "How much does a Jollibee meal cost in the UK?",
+      "answer": "A standard solo meal such as a 2 Piece Chickenjoy Meal costs around £8.79, Chicken Sandwich meals are £9.29–£9.79, and larger combo meals with Jolly Spaghetti or Loaded Fries plus a Peach Mango Pie cost £13.59–£14.59."
+    },
+    {
+      "question": "What is Jollibee famous for?",
+      "answer": "Jollibee is best known for its crispy hand-breaded Chickenjoy fried chicken served with savoury gravy, sweet-style Filipino Jolly Spaghetti topped with hot dog slices and melted cheese, and warm flaky Peach Mango Pie."
+    },
+    {
+      "question": "How many calories are in Jollibee Chickenjoy?",
+      "answer": "According to Jollibee UK's official menu, 1 Piece Chickenjoy averages 324 kcal, 2 Piece Chickenjoy with Gravy is 679 kcal, and a 2 Piece Chickenjoy Meal with fries, gravy, and Diet Coke is 1,065 kcal."
+    },
+    {
+      "question": "Does Jollibee UK have vegetarian or vegan mains?",
+      "answer": "Jollibee UK does not currently offer a dedicated plant-based burger or main. Vegetarians can choose sides and desserts such as Fries, Plain Rice, Peach Mango Pie, and soft-serve sundaes."
+    },
+    {
+      "question": "Where are Jollibee restaurants located in the UK?",
+      "answer": "Jollibee operates over a dozen UK sites, including London (Leicester Square, Earl's Court, Oxford Street), Liverpool, Leeds, Leicester, Nottingham, Reading, Newcastle, Cardiff, Edinburgh, and Glasgow."
+    }
+  ],
+  "locations": {
+    "summary": "Jollibee operates over a dozen company-owned restaurants across England, Scotland, and Wales, including three London sites and major regional city centres. Many branches open daily from 9:00 AM or 10:00 AM until 11:00 PM, with city-centre locations such as Liverpool, Cardiff, Nottingham, Leicester, and Reading frequently trading until 3:00 AM.",
+    "branches": [
+      "22 Leicester Square, London, WC2H 7LE — Central West End flagship just off Leicester Square station.",
+      "180 Earl's Court Road, Kensington, London, SW5 9QG — Jollibee's first-ever UK restaurant.",
+      "9–11 Whitechapel, Liverpool, L1 6DS — Two-floor city-centre branch near Liverpool Central.",
+      "92 Briggate, Leeds, LS1 6NP — Pedestrianised city-centre shopping street location.",
+      "78 Queen Street, Cardiff, CF10 2GR — Central Cardiff restaurant with late-night hours.",
+      "136 Princes Street, Edinburgh, EH2 4TG — Scottish flagship overlooking Princes Street Gardens."
+    ]
+  },
+  "relatedSlugs": [
+    "kfc",
+    "popeyes",
+    "slim-chickens",
+    "wingstop"
+  ],
+  "sources": [
+    "https://www.jollibee.uk/menu",
+    "https://www.jollibee.uk/nutritional-info",
+    "https://www.jollibee.uk/halal-statement",
+    "https://www.jollibee.uk/findus",
+    "https://menuspot.uk/menu/jollibee/"
+  ],
+  "stats": {
+    "totalItems": 52,
+    "totalSections": 7,
+    "minPrice": 0.8,
+    "maxPrice": 43.29,
+    "avgMainPrice": 10.45,
+    "avgCalories": 931,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 9,
+    "veganCount": 2,
+    "gfCount": 2
+  }
+}

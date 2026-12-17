@@ -1,0 +1,811 @@
+{
+  "slug": "morleys",
+  "legacySlug": null,
+  "name": "Morley's",
+  "cuisine": "Fast Food & Burgers",
+  "cuisineSlug": "fast-food-and-burgers",
+  "subCuisines": [
+    "Fried Chicken",
+    "Takeaway",
+    "Burgers"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£12",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Morley's UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Morley's UK fried chicken menu with 50 dishes, GBP prices, box meals, spicy wings, Triple M & Magnum burgers, halal guidance, and locations.",
+  "summary": "Morley's is a cult South London fried chicken chain founded in Sydenham in 1985 and now trading across roughly 95 UK branches. Known for crisp seasoned fried chicken, spicy wings, and value-packed boxes like the Morley's Dinner Box (£9.79–£11.99), most solo burger and chicken meals cost between £5.49 and £9.99.",
+  "sections": [
+    {
+      "id": "box-meals",
+      "title": "Box Meals",
+      "description": "Hearty all-in-one boxes pairing a signature burger or chicken pieces with spicy wings, fries, a side (coleslaw or BBQ beans), and a 330ml drink.",
+      "items": [
+        {
+          "name": "Morley's Dinner Box",
+          "description": "Chicken Fillet Burger, 3 spicy wings, 2 chicken strips, regular fries, and a 330ml drink.",
+          "priceText": "£9.79–£11.99",
+          "priceMin": 9.79,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Classic Chicken Fillet Box",
+          "description": "Classic Chicken Fillet Burger, 3 spicy wings, coleslaw or BBQ beans, regular fries, and a 330ml drink.",
+          "priceText": "£9.29–£10.99",
+          "priceMin": 9.29,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Spicy Chicken Fillet Box",
+          "description": "Spicy Chicken Fillet Burger, 3 spicy wings, coleslaw or BBQ beans, regular fries, and a 330ml drink.",
+          "priceText": "£9.29–£11.99",
+          "priceMin": 9.29,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Magnum Box",
+          "description": "Magnum Burger (chicken fillet, hash brown, cheese), 3 spicy wings, coleslaw or BBQ beans, regular fries, and a drink.",
+          "priceText": "£9.79–£11.99",
+          "priceMin": 9.79,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Morley's Lunch Box",
+          "description": "Chicken Fillet Burger, 1 piece of fried chicken, coleslaw or BBQ beans, regular fries, and a drink.",
+          "priceText": "£9.29–£11.99",
+          "priceMin": 9.29,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Morley's Variety Box",
+          "description": "2 pieces of fried chicken, 3 spicy wings, coleslaw or BBQ beans, regular fries, and a drink.",
+          "priceText": "£9.29–£11.99",
+          "priceMin": 9.29,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Morley's Boneless Box",
+          "description": "4 chicken strips, popcorn chicken, coleslaw or BBQ beans, regular fries, and a soft drink.",
+          "priceText": "£9.79–£11.49",
+          "priceMin": 9.79,
+          "priceMax": 11.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgers-and-wraps",
+      "title": "Burgers & Wraps",
+      "description": "Crispy chicken fillet burgers, double-stacked beef classics like the Triple M, wraps, and veggie or fish alternatives. Prices shown are on their own.",
+      "items": [
+        {
+          "name": "Classic Chicken Fillet Burger",
+          "description": "Crispy seasoned chicken breast fillet with mayonnaise and shredded lettuce in a seeded bun.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Spicy Chicken Fillet Burger",
+          "description": "Spicy breaded chicken fillet topped with mayonnaise and lettuce in a seeded bun.",
+          "priceText": "£5.49–£6.99",
+          "priceMin": 5.49,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Popular",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Magnum Fillet Burger",
+          "description": "Chicken fillet burger stacked with a crispy hash brown, melted cheese, mayo, and lettuce.",
+          "priceText": "£5.49–£6.99",
+          "priceMin": 5.49,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Ringer Chicken Burger",
+          "description": "Chicken fillet burger topped with crispy onion rings, cheese, mayo, and lettuce.",
+          "priceText": "£5.99–£6.49",
+          "priceMin": 5.99,
+          "priceMax": 6.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Double Chicken Fillet Burger",
+          "description": "Two crispy chicken breast fillets with mayonnaise and lettuce in a bun.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Premium Chicken Burger",
+          "description": "Chicken fillet burger loaded with onion rings, hash brown, cheese, lettuce, and mayo.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Bossman Burger",
+          "description": "Crispy chicken patty topped with lettuce and Heinz x Morley's Fried Chicken Sauce.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Triple M Burger",
+          "description": "Two beef patties separated by a middle bun layer with cheese, lettuce, ketchup, and burger sauce.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Quarter Pounder Cheese Burger",
+          "description": "Quarter pounder beef patty with melted cheese, ketchup, burger sauce, and lettuce.",
+          "priceText": "£5.49–£5.99",
+          "priceMin": 5.49,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Half Pounder Cheese Burger",
+          "description": "Double beef patties with cheese, ketchup, burger sauce, and lettuce.",
+          "priceText": "£6.99–£7.49",
+          "priceMin": 6.99,
+          "priceMax": 7.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheeseburger",
+          "description": "Beef patty with melted cheese, ketchup, and burger sauce in a soft bun.",
+          "priceText": "£3.99–£4.29",
+          "priceMin": 3.99,
+          "priceMax": 4.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Chicken Wrap",
+          "description": "Crispy chicken strips wrapped in a toasted tortilla with mayonnaise and fresh lettuce.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Fish Fillet Burger",
+          "description": "Crispy breaded fish fillet with mayonnaise and lettuce in a bun.",
+          "priceText": "£4.79–£4.99",
+          "priceMin": 4.79,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veggie Burger",
+          "description": "Crispy vegetable patty served with mayonnaise and lettuce in a bun.",
+          "priceText": "£4.49–£4.99",
+          "priceMin": 4.49,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "meal-for-one",
+      "title": "Meal Deals for One",
+      "description": "Solo combo meals served with regular fries and a 330ml can or bottled water.",
+      "items": [
+        {
+          "name": "1 Piece Chicken Meal",
+          "description": "1 piece of crispy fried chicken served with regular fries and a 330ml drink.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "2 Piece Chicken Meal",
+          "description": "2 pieces of crispy fried chicken served with regular fries and a 330ml drink.",
+          "priceText": "£6.29–£6.99",
+          "priceMin": 6.29,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "3 Piece Chicken Meal",
+          "description": "3 pieces of crispy fried chicken served with regular fries and a 330ml drink.",
+          "priceText": "£7.99–£8.49",
+          "priceMin": 7.99,
+          "priceMax": 8.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Combo Meal 1",
+          "description": "1 piece of fried chicken and 3 hot wings served with regular fries and a 330ml drink.",
+          "priceText": "£6.79–£6.99",
+          "priceMin": 6.79,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "6 Spicy Wings Meal",
+          "description": "6 crispy spicy chicken wings served with regular fries and a 330ml drink.",
+          "priceText": "£6.79–£7.99",
+          "priceMin": 6.79,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Popular",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "5 BBQ Wings Meal",
+          "description": "5 smoky BBQ glazed chicken wings served with regular fries and a 330ml drink.",
+          "priceText": "£6.49–£7.49",
+          "priceMin": 6.49,
+          "priceMax": 7.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Classic Chicken Fillet Burger Meal",
+          "description": "Classic Chicken Fillet Burger served with regular fries and a 330ml drink.",
+          "priceText": "£7.49–£7.99",
+          "priceMin": 7.49,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Spicy Chicken Fillet Burger Meal",
+          "description": "Spicy Chicken Fillet Burger served with regular fries and a 330ml drink.",
+          "priceText": "£7.99–£8.99",
+          "priceMin": 7.99,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Magnum Burger Meal",
+          "description": "Magnum Burger served with regular fries and a 330ml drink.",
+          "priceText": "£7.49–£8.99",
+          "priceMin": 7.49,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Veggie Burger Meal",
+          "description": "Crispy veggie patty burger served with regular fries and a 330ml drink.",
+          "priceText": "£6.49–£6.79",
+          "priceMin": 6.49,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fried-chicken-and-wings",
+      "title": "Fried Chicken & Wings",
+      "description": "Freshly battered chicken pieces on the bone plus Morley's signature spicy and BBQ wings.",
+      "items": [
+        {
+          "name": "Fried Chicken (1 Piece)",
+          "description": "Single piece of Morley's seasoned crispy fried chicken.",
+          "priceText": "£1.99–£2.29",
+          "priceMin": 1.99,
+          "priceMax": 2.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Fried Chicken (2 Pieces)",
+          "description": "Two pieces of seasoned crispy fried chicken.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Fried Chicken (6 Pieces)",
+          "description": "Six pieces of seasoned crispy fried chicken for sharing.",
+          "priceText": "£10.49–£11.99",
+          "priceMin": 10.49,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Fried Chicken (10 Pieces)",
+          "description": "Ten pieces of seasoned crispy fried chicken for groups.",
+          "priceText": "£17.99–£19.99",
+          "priceMin": 17.99,
+          "priceMax": 19.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "4 Spicy Wings",
+          "description": "Four crispy seasoned spicy chicken wings.",
+          "priceText": "£2.79–£3.79",
+          "priceMin": 2.79,
+          "priceMax": 3.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "8 Spicy Wings",
+          "description": "Eight crispy seasoned spicy chicken wings.",
+          "priceText": "£5.59–£6.49",
+          "priceMin": 5.59,
+          "priceMax": 6.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Popular",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "20 Spicy Wings",
+          "description": "Twenty crispy spicy chicken wings for sharing.",
+          "priceText": "£12.99–£13.99",
+          "priceMin": 12.99,
+          "priceMax": 13.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Sharing",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "5 BBQ Wings",
+          "description": "Five chicken wings tossed in sweet and smoky barbecue glaze.",
+          "priceText": "£4.19–£4.99",
+          "priceMin": 4.19,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boneless-and-family",
+      "title": "Boneless Chicken, Kids & Family Deals",
+      "description": "Chicken nuggets, strips, popcorn chicken, kids' meal boxes, and large family sharing bundles.",
+      "items": [
+        {
+          "name": "Chicken Nuggets (6 / 9 Pieces)",
+          "description": "Crispy golden chicken nuggets available in 6-piece or 9-piece portions.",
+          "priceText": "£3.99–£5.49",
+          "priceMin": 3.99,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Chicken Strips (4 Pieces)",
+          "description": "Four crispy breaded chicken breast strips.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Popcorn Chicken (Regular / Large)",
+          "description": "Bite-sized pieces of seasoned crispy chicken.",
+          "priceText": "£3.99–£5.49",
+          "priceMin": 3.99,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Kids Chicken Nuggets (6) Meal",
+          "description": "Six chicken nuggets with regular fries and a kids' drink.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Halal at most sites"
+          ]
+        },
+        {
+          "name": "Family Treat",
+          "description": "Family sharing bucket with fried chicken pieces, spicy wings, fries, sides, and a 1.5L bottle of soft drink.",
+          "priceText": "£29.99",
+          "priceMin": 29.99,
+          "priceMax": 29.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Halal at most sites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-sauces-and-drinks",
+      "title": "Sides, Sauces, Desserts & Drinks",
+      "description": "Fries, classic chicken-shop sides, house dipping sauces, warm Apple Pie, and chilled drinks.",
+      "items": [
+        {
+          "name": "Regular / Large Fries",
+          "description": "Crispy salted French fries in regular or large portions.",
+          "priceText": "£2.99–£3.99",
+          "priceMin": 2.99,
+          "priceMax": 3.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "BBQ Beans or Coleslaw",
+          "description": "Classic chicken-shop side pot of smoky BBQ beans or creamy coleslaw.",
+          "priceText": "£2.49",
+          "priceMin": 2.49,
+          "priceMax": 2.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings (8 Pieces)",
+          "description": "Eight crispy battered onion rings.",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple Pie",
+          "description": "Warm crispy fried pastry filled with spiced apple.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dipping Sauces (BBQ, Burger Sauce, Chilli, Mayo, Ketchup)",
+          "description": "1oz dipping pot for wings, strips, and fries.",
+          "priceText": "£0.50",
+          "priceMin": 0.5,
+          "priceMax": 0.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soft Drinks (330ml Can — Pepsi, 7UP, Tango, Mirinda, Diet Coke)",
+          "description": "Chilled 330ml soft drink can or 500ml bottled water.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "0–190 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "halal-and-franchises",
+      "title": "Morley's Halal Status & Franchise Pricing",
+      "paragraphs": [
+        "Morley's operates primarily as a franchise network, which means menu prices and halal certification can vary slightly from branch to branch. A Morley's spokesperson has confirmed that most UK stores serve halal chicken, including newer regional openings such as Nottingham and Fulham, though a minority of branches do not. Diners looking for halal meat should check the certificate displayed in store or on the branch's delivery listing.",
+        "Because individual franchisees generally operate below England's 250-employee mandatory calorie-labelling threshold, Morley's does not publish an official chain-wide calorie chart. Allergen charts are available via morleyschicken.com/allergens and at every counter."
+      ],
+      "bullets": [
+        "Halal check: Most Morley's branches are halal, but not all — confirm locally before ordering.",
+        "Price ranges: Regional England branches (e.g. Brighton, Birmingham, Nottingham) often sit at the lower end of the price ranges shown, while London delivery apps sit at the upper end.",
+        "Dietary note: Vegetarian options are limited to the Veggie Burger, Fries, Coleslaw, BBQ Beans, Onion Rings, and Apple Pie, with shared fryers in most kitchens."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Morley's Chicken halal in the UK?",
+      "answer": "Most Morley's branches in the UK serve halal-certified chicken, including major London and regional sites such as Nottingham and Birmingham. However, because Morley's is franchised and a small number of branches are not halal, always check the in-store certificate or ask staff."
+    },
+    {
+      "question": "How much is a Morley's Dinner Box?",
+      "answer": "A Morley's Dinner Box (Chicken Fillet Burger, 3 spicy wings, 2 strips, regular fries, and a 330ml drink) typically costs £9.79 to £11.99 depending on branch location and whether you order in-store or via a delivery app."
+    },
+    {
+      "question": "Does Morley's publish official calorie counts?",
+      "answer": "No. Because Morley's is operated through independent franchisees that fall below England's 250-employee mandatory calorie-labelling threshold, official item-by-item calorie counts are not published chain-wide."
+    },
+    {
+      "question": "What is the Triple M Burger at Morley's?",
+      "answer": "The Triple M Burger (£4.99 solo; £7.49–£7.99 as a meal) is Morley's signature double beef burger stacked with a middle bun slice, melted cheese, lettuce, ketchup, and burger sauce."
+    },
+    {
+      "question": "Where are Morley's branches located?",
+      "answer": "Founded in Sydenham in 1985, Morley's has around 95 branches concentrated heavily across South London, with newer locations in North and East London as well as regional towns including Brighton, Worthing, Birmingham, Nottingham, Stockton-on-Tees, and Hartlepool."
+    },
+    {
+      "question": "Are there vegetarian or vegan options at Morley's?",
+      "answer": "Vegetarian diners can order the Veggie Burger (£4.49–£4.99), Fries, Onion Rings, Coleslaw, BBQ Beans, and Apple Pie. Dedicated vegan mains are not standard on the menu."
+    }
+  ],
+  "locations": {
+    "summary": "Morley's operates roughly 95 franchised takeaway shops across the UK, with its historic heartland in South London (Lewisham, Peckham, Brixton, Croydon, Sydenham, Brockley) and growing reach across North/East London, Kent, Sussex, the Midlands, and the North East. Most branches open daily from 11:00 AM until 11:00 PM or later on weekends.",
+    "branches": [
+      "192 Sydenham Road, Sydenham, London, SE26 5RP — Historic South-East London home where Morley's began in 1985.",
+      "148 Brick Lane, London, E1 6RU — High-footfall East London flagship.",
+      "22 St James's Street, Brighton, BN2 1RF — South Coast regional branch.",
+      "158 Dudley Road, Birmingham, B18 7QX — West Midlands franchise branch.",
+      "182 Broxtowe Lane, Aspley, Nottingham, NG8 5NG — East Midlands halal-certified opening."
+    ]
+  },
+  "relatedSlugs": [
+    "kfc",
+    "popeyes",
+    "wingstop",
+    "pepes-piri-piri"
+  ],
+  "sources": [
+    "https://www.morleyschicken.com/",
+    "https://www.morleyschicken.com/allergens",
+    "https://uk.pricelisto.com/menu-prices/morleys-chicken-uk",
+    "https://menuspot.uk/menu/morleys/"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 6,
+    "minPrice": 0.5,
+    "maxPrice": 29.99,
+    "avgMainPrice": 9.89,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 8,
+    "veganCount": 1,
+    "gfCount": 1
+  }
+}

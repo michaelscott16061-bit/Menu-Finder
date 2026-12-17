@@ -1,0 +1,862 @@
+{
+  "slug": "bundobust",
+  "legacySlug": null,
+  "name": "Bundobust",
+  "cuisine": "Kebab, Middle Eastern & Chicken",
+  "cuisineSlug": "kebab-middle-eastern-and-chicken",
+  "subCuisines": [
+    "Indian Street Food",
+    "Vegetarian",
+    "Craft Beer"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£14–£22",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Bundobust Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Explore the 100% vegetarian Bundobust UK menu with 43 dishes, verified GBP prices, okra fries, Bundo Chaat, sharing combos, Lunch Express, and vegan options.",
+  "summary": "Bundobust is a Northern England Indian street food and craft beer institution with four venues across Leeds, Manchester, and Liverpool (including its own Bundobust Brewery). Its entire food menu is 100% vegetarian — with the majority of dishes vegan and many gluten-free — served in small sharing pots priced from £2.10 to £8.50, alongside a weekday Lunch Express deal (2 dishes for £11.25) and group sharing combos from £38.50.",
+  "sections": [
+    {
+      "id": "combos-and-lunch-express",
+      "title": "Sharing Combos & Lunch Express",
+      "description": "Curated sharing feasts for couples and groups, plus the weekday Lunch Express deal (Monday–Friday, 12pm–4pm).",
+      "items": [
+        {
+          "name": "Lunch Express (2 Dishes)",
+          "description": "Weekday lunch deal (Mon–Fri, 12pm–4pm): choose one starter (Bean Kachumber, Bhajis, Okra Fries, or Bundo Chaat) plus one curry or main (Pav Bhaji, Egg Bhurji, Chole Saag, or Dhal & Rice).",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value",
+            "Lunch",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Combo for 2",
+          "description": "Six sharing dishes (Bean Kachumber, Bundo Chaat, Sprout Bhajis, Paneer Tikka, Festive Dhal & Rice, and Pav Bhaji) saving £5.50 versus ordering individually.",
+          "priceText": "£38.50",
+          "priceMin": 38.5,
+          "priceMax": 38.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Vegan Combo for 2",
+          "description": "Six 100% plant-based dishes (Vegan Bundo Chaat, Masala Makai Ribs, Sprout Bhajis, Okra Fries, Festive Dhal & Rice, and Chole Saag) saving £4.00.",
+          "priceText": "£38.50",
+          "priceMin": 38.5,
+          "priceMax": 38.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Combo for 4",
+          "description": "Eleven dishes for four diners (Papadams, Smacked Khakri, Bundo Chaat, Masala Makai Ribs, Okra Fries, Sprout Bhajis, Paneer Tikka, Egg Bhurji, Chole Saag, Festive Dhal & Rice, and Pav Bhaji).",
+          "priceText": "£66.00",
+          "priceMin": 66,
+          "priceMax": 66,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Bundo Combo (Feeds 6–8)",
+          "description": "Full table feast featuring every Chatpat, Farsan, and Shaak dish on the menu plus all five snacks, saving £29.50.",
+          "priceText": "£135.00",
+          "priceMin": 135,
+          "priceMax": 135,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "title": "Snacks",
+      "description": "Crunchy, spiced Indian bar snacks served straight away alongside craft beer.",
+      "items": [
+        {
+          "name": "Far Far",
+          "description": "Freshly fried Indian rice and tapioca crisps tossed in tangy chaat masala.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bombay Mix",
+          "description": "Bundobust's house blend of sweet and spicy crisps, roasted nuts, and fried peas.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spicy Nuts",
+          "description": "Peanuts, almonds, crispy lentils, and peas tossed in Bundobust's signature spice blend.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Papadams",
+          "description": "Assorted papadam, kichu, and papads made specifically for Bundobust in India.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chana Koliwada",
+          "description": "Crispy-coated, super crunchy spiced chickpeas.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chatpat",
+      "title": "Chatpat",
+      "description": "Fresh, zesty, and palate-cleansing chaats, salads, and cold street snacks.",
+      "items": [
+        {
+          "name": "Masala Makai Ribs",
+          "description": "Sweetcorn ribs tossed in a tangy, spicy dry masala rub for the table.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Dhokla Chaat",
+          "description": "Gujarati steamed ginger and turmeric savoury cake with fresh onion, mustard tarka, and garlic, coconut, and coriander chutney.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chilli Crisp Raita",
+          "description": "Creamy hung yoghurt topped with house Desi chilli crisp and crunchy pickles for dipping.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Bundo Chaat",
+          "description": "Signature cool layered chaat of samosa pastry, chickpeas, potato, yoghurt, tamarind chutney, and chilli (vegan option available).",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Bean Kachumber",
+          "description": "Desi superfood salad of black chickpeas, edamame, tomatoes, cucumber, foxnuts, and seeds in a zingy panch phoron dressing.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bhel Puri",
+          "description": "Classic Mumbai street snack of broken samosa pastry and puffed rice tossed in tamarind chutney with tomato and pomegranate.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Smacked Khakri",
+          "description": "Chilled smacked cucumber in a lemon, garlic, chilli, and black salt quick pickle.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "farsan",
+      "title": "Farsan",
+      "description": "Crispy, fried, and barbecued Gujarati savoury bites made for dipping and sharing.",
+      "items": [
+        {
+          "name": "Okra Fries",
+          "description": "Bundobust's best-seller: whole okra fried in crisp chickpea batter, dusted with black salt and mango powder.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Galouti Kebab",
+          "description": "Mughlai masala mushroom and rajma bean kebab patties served on a puri with pickled red onion and spinach-mint chutney.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Manchurian Wings",
+          "description": "Crispy fried Indo-Chinese cauliflower and carrot wings served with tangy soy, garlic, and chilli sauce.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Paneer Tikka",
+          "description": "Barbecued paneer, mushrooms, and peppers marinated in tikka yoghurt, served with red pepper ketchup and spinach chutney.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Gunpowder Potatoes",
+          "description": "Crispy smashed skin-on potatoes tossed in spicy gunpowder masala, served with spiced kasundi yoghurt.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Sprout Bhajis (Seasonal / Onion Bhajis)",
+          "description": "Festive-spiced crispy bhajis of shredded sprouts, chestnuts, onion, and cranberries with spicy cranberry chutney (rotates to classic onion, kale & broccoli bhajis outside winter).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shaak",
+      "title": "Shaak",
+      "description": "Saucy, richly spiced curries and hearty street-food bowls served with basmati rice, bhatura, puri, or toasted pav.",
+      "items": [
+        {
+          "name": "Christmas Kofta Curry & Disco Rice",
+          "description": "Malai-stuffed spinach and cardamom koftas simmered in creamy makhani sauce, served with fragrant lemon-saffron rice.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Pav Bhaji",
+          "description": "Spiced buttery mixed vegetable masala topped with fresh cucumber and onion, served with masala-buttered toasted pav bread.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Paneer Dopiaza",
+          "description": "Cubes of paneer cooked in a rich, savoury double-onion masala sauce, served with fried bhatura flatbread.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Litti Choka",
+          "description": "Fire-roasted dough balls filled with masala-spiced crushed peas and raisins, served over a warm smoked aubergine and tomato spread.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chole Saag",
+          "description": "Delhi-style chickpeas and spinach stewed in garam masala, onion, and ginger, served with two puffed puris.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Festive Dhal & Rice (Seasonal / Tarka Dhal & Rice)",
+          "description": "Warming, smoky lentil dhal makhani spiced with black cardamom, clove, and cinnamon over steamed basmati rice (rotates to classic Tarka Dhal & Rice year-round).",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Egg Bhurji",
+          "description": "Cumin and green chilli-spiced scrambled eggs with green peas and coriander, served with bhatura flatbread.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "butties",
+      "title": "Butties",
+      "description": "Indian street-food burgers and sliders ideal for dunking into dhal or pairing with okra fries.",
+      "items": [
+        {
+          "name": "Vada Pav Slider (Single)",
+          "description": "Deep-fried spiced mashed potato vada slider with red and green chutneys, fried green chilli, and crunchy garlic crumb.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vada Pav Sliders (2 for £8)",
+          "description": "Pair of Vada Pav sliders (or mix and match with Sprout Bhaji Butty Slider) with chutneys and garlic crumb.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Sprout Bhaji Butty Slider (Single)",
+          "description": "Crispy Sprout Bhaji patty in a slider bun with spicy cranberry chutney and house pickles (50p donated to Bundobust charity initiatives; 2 for £8).",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Dabeli",
+          "description": "Sweet and spicy Bombay sandwich pakora quarters dipped in crunchy sev and served with coriander and tamarind chutney.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "title": "Extras & Breads",
+      "description": "Freshly cooked Indian flatbreads, parathas, rice, salad, and chutneys for scooping up sauces.",
+      "items": [
+        {
+          "name": "Mince Pie Paratha",
+          "description": "Seasonal sweet tawa paratha stuffed with sultanas, coconut, dried fruit, and mince pie spices.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Desi Salad",
+          "description": "Fresh tomato, onion, and cucumber tossed in lemon, herb, and chaat masala dressing.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sauce Trio",
+          "description": "Trio of mango ketchup, roasted green chilli yoghurt, and tamarind sauce.",
+          "priceText": "£2.10",
+          "priceMin": 2.1,
+          "priceMax": 2.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Lacha Paratha",
+          "description": "Flaky layered spiced paratha stuffed and grilled with melted Red Leicester cheese.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bhatura",
+          "description": "Pillowy, chewy fermented fried Indian flatbread.",
+          "priceText": "£2.15",
+          "priceMin": 2.15,
+          "priceMax": 2.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Steamed Basmati Rice",
+          "description": "Portion of fluffy steamed basmati rice.",
+          "priceText": "£2.15",
+          "priceMin": 2.15,
+          "priceMax": 2.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Puri (Portion of 2)",
+          "description": "Two stone-ground whole wheat puffed fried flatbreads.",
+          "priceText": "£2.15",
+          "priceMin": 2.15,
+          "priceMax": 2.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sweet",
+      "title": "Sweet",
+      "description": "Indian-inspired desserts and spiced kulfi ice cream on a stick.",
+      "items": [
+        {
+          "name": "Rum & Raisin Cheesecake",
+          "description": "Whipped cream cheese with rum-soaked raisins on a Parle G biscuit and pistachio Soan Papdi base, topped with candied fennel seeds.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Orange Kulfi",
+          "description": "Traditional Indian ice cream on a stick flavoured with chocolate, orange zest, cinnamon, nutmeg, and cardamom.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "vegetarian-vegan-and-gluten-free",
+      "title": "100% Vegetarian Indian Street Food & Vegan Guide",
+      "paragraphs": [
+        "Founded in Leeds in 2014 by Mayur Patel (of Bradford's renowned vegetarian restaurant Prashad) and craft beer expert Marko Husak, Bundobust serves a 100% meat-free menu inspired by Gujarati and Mumbai street food. Nearly three-quarters of the menu is vegan as standard — marked (v) on Bundobust's own menu — and favourites like Bundo Chaat can be ordered vegan on request.",
+        "Gluten-free diners also have a strong line-up, including Okra Fries (fried in chickpea batter), Bhajis, Dhokla Chaat, Masala Makai Ribs, Bean Kachumber, Manchurian Wings, Paneer Tikka, Dhal & Rice, and Kulfi. Bundobust advises that because kitchens handle wheat, nuts, and dairy in shared spaces, cross-contamination risks exist for severe allergies."
+      ],
+      "bullets": [
+        "Entire food menu is 100% vegetarian, with a dedicated Vegan Combo for 2 (£38.50).",
+        "Calorie note: with four Northern England venues (under England's 250-employee threshold), Bundobust does not publish official kcal figures.",
+        "Seasonal specials rotate through the year (e.g. Sprout Bhajis and Festive Dhal in Nov–Jan, classic Onion Bhajis and Tarka Dhal in spring–autumn)."
+      ]
+    },
+    {
+      "id": "combos-and-brewery-pairings",
+      "title": "Lunch Express, Sharing Combos & Bundobust Brewery",
+      "paragraphs": [
+        "Food at Bundobust is served in compostable bowls designed for sharing, with most diners ordering 2–3 dishes per person. The weekday Lunch Express (Monday–Friday, 12pm–4pm) offers two dishes for £11.25 — one starter such as Okra Fries or Bundo Chaat paired with a curry or Pav Bhaji.",
+        "At the bar, Bundobust pours its own beers brewed at Bundobust Brewery on Oxford Street in Manchester (including Peela, Dhania Pilsner, and seasonal mango lassi or chai-inspired brews) alongside guest keg and cask ales, cocktails, mango lassi, and house masala chai."
+      ],
+      "bullets": [
+        "Lunch Express (Mon–Fri, 12pm–4pm): 2 dishes for £11.25.",
+        "Combo for 2 (£38.50) and Vegan Combo for 2 (£38.50) save £4.00–£5.50 versus ordering dishes individually.",
+        "Combo for 4 (£66.00) and Bundo Combo for 6–8 (£135.00) cover most or all of the menu for groups."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Bundobust cost?",
+      "answer": "Most small plates at Bundobust cost between £6.00 and £8.50, while bar snacks are £4.00 and extra breads or rice are £2.15–£5.00. Expect to spend £14 to £22 per person for 2–3 dishes plus a drink, or £11.25 for two dishes on the weekday Lunch Express deal."
+    },
+    {
+      "question": "Is Bundobust completely vegetarian and vegan friendly?",
+      "answer": "Yes. Bundobust is 100% vegetarian across all four venues, with no meat or fish on the menu. Most dishes are vegan as standard (including Okra Fries, Bhel Puri, Chole Saag, Pav Bhaji, Vada Pav Sliders, and Dhal & Rice), and there is a dedicated Vegan Combo for 2 (£38.50)."
+    },
+    {
+      "question": "Does Bundobust publish calorie information?",
+      "answer": "No. Because Bundobust operates four UK venues and sits below England's 250-employee mandatory calorie-labelling threshold, official calorie counts are not published on its menu."
+    },
+    {
+      "question": "Is Bundobust halal?",
+      "answer": "All food at Bundobust is 100% vegetarian (and largely vegan), so there is no meat on the menu. However, Bundobust is a craft beer bar and brewery serving alcoholic drinks, and a small number of desserts (such as the seasonal Rum & Raisin Cheesecake) contain alcohol, so diners should check individual dishes."
+    },
+    {
+      "question": "What is the Bundobust Lunch Express deal?",
+      "answer": "Available Monday to Friday from 12pm to 4pm, Lunch Express gives you two Bundobust classics for £11.25: a choice of Bean Kachumber, Bhajis, Okra Fries, or Bundo Chaat paired with Pav Bhaji, Egg Bhurji, Chole Saag, or Tarka Dhal & Rice."
+    },
+    {
+      "question": "Where are Bundobust restaurants located?",
+      "answer": "Bundobust operates four venues in Northern England: Leeds (Mill Hill), Manchester Piccadilly, Bundobust Brewery on Oxford Street in Manchester, and Liverpool (Bold Street)."
+    }
+  ],
+  "locations": {
+    "summary": "Bundobust operates four city-centre venues across Northern England — Leeds, Liverpool, and two sites in Manchester (including its in-house Bundobust Brewery taproom). All venues open daily from 12:00 PM until 10:30 PM–11:00 PM (9:00 PM–10:00 PM on Sundays), with kitchens closing roughly one hour before the bar.",
+    "branches": [
+      "6 Mill Hill, Leeds, LS1 5DQ — The original 2014 Bundobust near Leeds railway station.",
+      "61 Piccadilly, Manchester, M1 2AG — Flagship basement beer hall off Piccadilly Gardens.",
+      "St James's Building, 61–69 Oxford Street, Manchester, M1 6EQ — Bundobust Brewery and 150-seat taproom.",
+      "1st Floor, 17–19 Bold Street, Liverpool, L1 4DN — Open-plan beer hall overlooking Bold Street."
+    ]
+  },
+  "relatedSlugs": [
+    "dishoom",
+    "mowgli-street-food",
+    "wahaca",
+    "nandos"
+  ],
+  "sources": [
+    "https://bundobust.com/menu/",
+    "https://bundobust.com/locations/leeds/",
+    "https://bundobust.com/locations/liverpool/"
+  ],
+  "stats": {
+    "totalItems": 43,
+    "totalSections": 8,
+    "minPrice": 2.1,
+    "maxPrice": 135,
+    "avgMainPrice": 7.8,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 43,
+    "veganCount": 28,
+    "gfCount": 19
+  }
+}

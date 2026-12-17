@@ -1,0 +1,840 @@
+{
+  "slug": "yard-sale-pizza",
+  "legacySlug": null,
+  "name": "Yard Sale Pizza",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Artisan Pizza",
+    "Stone-Baked Pizza",
+    "London Delivery Pizza"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£13–£22",
+  "lastVerified": "2026-12-17",
+  "metaTitle": "Yard Sale Pizza UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Yard Sale Pizza UK menu with 45 dishes, verified 12-inch and 18-inch GBP prices, vegan pizzas, Marmite garlic bread, dips, and Happy Endings ice cream sandwiches.",
+  "summary": "Yard Sale Pizza is a London neighbourhood pizza chain founded in Hackney in 2014, famous for double-fermented stone-baked 12-inch solo and 18-inch sharing pizzas delivered exclusively by its own in-house riders rather than third-party apps. Classic 12-inch pizzas cost £10.50 to £16.50 and 18-inch sharing pizzas run £20.50 to £31.90, alongside vegan dough as standard, Marmite cheesy garlic bread, signature dips, and craft ice cream sandwiches.",
+  "sections": [
+    {
+      "id": "house-pizzas",
+      "title": "House Pizzas (12\" & 18\")",
+      "description": "Double-fermented stone-baked pizzas topped with slow-cooked tomato sauce and Fior di Latte mozzarella unless stated. Prices show 12-inch (feeds one) and 18-inch (feeds two). Vegan cheese and 12-inch gluten-free bases are available.",
+      "items": [
+        {
+          "name": "Margherita",
+          "description": "Slow-cooked tomato sauce, Fior di Latte mozzarella, extra virgin olive oil, and fresh basil leaves.",
+          "priceText": "£10.50–£20.50",
+          "priceMin": 10.5,
+          "priceMax": 20.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "NY Marg",
+          "description": "New York twist on the classic Margherita with provolone picante, parmesan, oregano, garlic, chilli flakes, and extra virgin olive oil.",
+          "priceText": "£12.70–£24.90",
+          "priceMin": 12.7,
+          "priceMax": 24.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "TSB",
+          "description": "Tenderstem broccoli, parmesan, pine nuts, garlic, and olive oil.",
+          "priceText": "£13.30–£26.10",
+          "priceMin": 13.3,
+          "priceMax": 26.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Contains nuts"
+          ]
+        },
+        {
+          "name": "Holy Pepperoni",
+          "description": "Regular pepperoni, smoky Gyula pepperoni, and spicy Calabrian 'nduja.",
+          "priceText": "£13.80–£27.10",
+          "priceMin": 13.8,
+          "priceMax": 27.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Unholy Pepperoni",
+          "description": "Properoni collaboration with double-stacked regular and smoky Gyula pepperoni, hot honey drizzle, and parmesan.",
+          "priceText": "£16.20–£31.90",
+          "priceMin": 16.2,
+          "priceMax": 31.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "The Aubergine 2.0",
+          "description": "Roasted aubergines, provolone picante, parmesan, crispy breadcrumbs, fresh basil, and garlic oil.",
+          "priceText": "£13.70–£26.90",
+          "priceMin": 13.7,
+          "priceMax": 26.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Full House",
+          "description": "Pepperoni, fennel sausage, spicy ground beef, mushrooms, mixed peppers, and black olives.",
+          "priceText": "£15.70–£30.90",
+          "priceMin": 15.7,
+          "priceMax": 30.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sloppy G",
+          "description": "Spicy ground beef, red onions, and pickled guindilla chillies.",
+          "priceText": "£13.70–£26.90",
+          "priceMin": 13.7,
+          "priceMax": 26.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "New Porker",
+          "description": "Fresh Sicilian pork sausage, guindilla chillies, garlic oil, oregano, and fresh basil.",
+          "priceText": "£14.20–£27.90",
+          "priceMin": 14.2,
+          "priceMax": 27.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Guindillas in the Mist",
+          "description": "Pickled guindilla chillies, red onion, garlic oil, and parmesan.",
+          "priceText": "£12.70–£24.90",
+          "priceMin": 12.7,
+          "priceMax": 24.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Mr Lava Lava",
+          "description": "Mushrooms, mixed peppers, black olives, guindilla chillies, and chilli flakes.",
+          "priceText": "£13.20–£25.90",
+          "priceMin": 13.2,
+          "priceMax": 25.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Feliz Ragudad (Seasonal Special)",
+          "description": "Slow-cooked Genovese-style beef ragu and oregano on a classic tomato and mozzarella base finished with parmesan.",
+          "priceText": "£16.50–£31.90",
+          "priceMin": 16.5,
+          "priceMax": 31.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Limited time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vegan-pizzas",
+      "title": "Vegan Pizzas (12\" & 18\")",
+      "description": "Yard Sale Pizza's standard dough is naturally vegan; these house pizzas are topped with plant-based vegan mozzarella.",
+      "items": [
+        {
+          "name": "Vegan Margherita",
+          "description": "Slow-cooked tomato sauce, vegan mozzarella, extra virgin olive oil, and fresh basil.",
+          "priceText": "£11.70–£22.90",
+          "priceMin": 11.7,
+          "priceMax": 22.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "American Not",
+          "description": "Tomato sauce, vegan mozzarella, plant-based vegan pepperoni, and guindilla chillies.",
+          "priceText": "£13.70–£26.90",
+          "priceMin": 13.7,
+          "priceMax": 26.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Mr Lava Lava Vegan",
+          "description": "Vegan mozzarella, mushrooms, mixed peppers, black olives, guindilla chillies, and chilli flakes.",
+          "priceText": "£13.70–£26.90",
+          "priceMin": 13.7,
+          "priceMax": 26.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-garlic-breads",
+      "title": "Garlic Breads & Sides",
+      "description": "Stone-baked garlic pizza breads (including cult-favourite Marmite cheese, vegan, and gluten-free versions) plus Spanish Gordal olives.",
+      "items": [
+        {
+          "name": "Garlic Pizza Bread",
+          "description": "Stone-baked vegan dough brushed with garlic oil, rosemary, and sea salt.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Pizza Bread with Cheese",
+          "description": "Garlic pizza bread topped with melted Fior di Latte mozzarella.",
+          "priceText": "£6.70",
+          "priceMin": 6.7,
+          "priceMax": 6.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic Pizza Bread with Cheese & Marmite",
+          "description": "Garlic pizza bread topped with melted mozzarella and savoury Marmite.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Camembert Garlic Bread",
+          "description": "Cheesy garlic bread topped with baked Le Rustique Camembert.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Limited time"
+          ]
+        },
+        {
+          "name": "Garlic Bread with Vegan Cheese",
+          "description": "Vegan garlic pizza bread topped with melted plant-based cheese.",
+          "priceText": "£6.70",
+          "priceMin": 6.7,
+          "priceMax": 6.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Bread with Vegan Cheese & Marmite",
+          "description": "Vegan garlic pizza bread topped with melted plant-based cheese and Marmite.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gluten-Free Garlic Bread with Cheese",
+          "description": "Gluten-free pizza base brushed with garlic oil and topped with mozzarella (prepared on a shared line).",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free base"
+          ]
+        },
+        {
+          "name": "Gluten-Free Garlic Bread with Vegan Cheese",
+          "description": "Vegan gluten-free base topped with garlic oil and vegan mozzarella (prepared on a shared line).",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free base"
+          ]
+        },
+        {
+          "name": "Gordal Olives",
+          "description": "Large, fleshy pitted Spanish Gordal olives marinated with a mild guindilla chilli kick.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "dips",
+      "title": "Crust Dips",
+      "description": "House-made crust dips and collaboration hot sauces. Order any three dips for £5.50 with The Big Dipper.",
+      "items": [
+        {
+          "name": "Garlic & Herb Dip",
+          "description": "Classic creamy garlic and herb pizza dip (XL size also available for £3.50).",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Garlic & Herb Dip",
+          "description": "Plant-based creamy garlic and herb crust dip.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ranch Dip",
+          "description": "Tangy buttermilk ranch dipping sauce.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chimichurri Dip",
+          "description": "Herby Argentinian-style parsley, garlic, and chilli oil dip.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hickory Smoked BBQ Dip",
+          "description": "Sweet and smoky hickory barbecue dipping sauce.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle Mayo",
+          "description": "Rich mayonnaise infused with aromatic truffle.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Ribman Holy F**k Hot Sauce",
+          "description": "Fiery Scotch bonnet chilli sauce made by East London's The Ribman.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Very spicy"
+          ]
+        },
+        {
+          "name": "Vegan Holy F**k Mayo",
+          "description": "Spicy vegan mayonnaise blended with The Ribman's Holy F**k hot sauce.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chilli Oil",
+          "description": "House-infused chilli olive oil pot.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Big Dipper (3 Dips)",
+          "description": "Choose any three Yard Sale Pizza dipping sauces.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "East London craft ice cream sandwiches from Happy Endings.",
+      "items": [
+        {
+          "name": "Malty Ice Cream Sandwich",
+          "description": "Malted milk chocolate ice cream in a Hobnob-style oat biscuit with milk crumb, half-dipped in dark milk chocolate.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Naughty One Ice Cream Sandwich",
+          "description": "Salted caramel and miso parfait layered between chocolate Guinness cake and soy sauce dulce de leche.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "East Side Vegan Ice Cream Sandwich",
+          "description": "Plant-based corn and cashew ice cream with smoky salted caramel sandwiched in a corn and miso cookie.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Contains nuts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks-and-beer",
+      "title": "Soft Drinks, Beer & Wine",
+      "description": "Cold soft drinks, London craft beers brewed with Gipsy Hill Brewery, alcohol-free lager, and natural pizza wines.",
+      "items": [
+        {
+          "name": "Coke (330ml)",
+          "description": "Chilled 330ml can of Coca-Cola Classic.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diet Coke (330ml)",
+          "description": "Chilled 330ml can of Diet Coke.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Blood Orange (330ml)",
+          "description": "Sparkling Italian blood orange soda.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Lemon (330ml)",
+          "description": "Sparkling Italian lemon soda.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still or Sparkling Water",
+          "description": "Chilled bottled still or sparkling water.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pyramid Scheme Lager (330ml, 4.2% ABV)",
+          "description": "Yard Sale Pizza's house lager brewed in collaboration with Gipsy Hill Brewery.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Gipsy Hill Hepcat IPA (330ml, 4.6% ABV)",
+          "description": "Session IPA brewed in South London by Gipsy Hill Brewery.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Lucky Saint Alcohol-Free Lager (330ml, 0.5% ABV)",
+          "description": "Unfiltered low-alcohol lager.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Alcohol-free"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "sizing-delivery-and-value",
+      "title": "18-Inch Value & In-House Delivery",
+      "paragraphs": [
+        "Yard Sale Pizza operates exclusively through its own ordering platform and in-house delivery fleet — never through Deliveroo, Uber Eats, or Just Eat. Delivery carries a flat £3.25 charge with a £13.50 minimum spend (excluding delivery), and menu prices are identical for delivery and collection.",
+        "One 18-inch sharing pizza has more surface area than two 12-inch pizzas combined and can be ordered half-and-half across two flavours, making it the best-value way to order for two or more people."
+      ],
+      "bullets": [
+        "18\" pizzas feed two hungry people and can be customised half-and-half.",
+        "Same prices for collection and in-house delivery (£3.25 delivery fee, £13.50 minimum spend).",
+        "Frequent limited-edition collaborations with London restaurants and chefs (such as Dishoom and Properoni)."
+      ]
+    },
+    {
+      "id": "dietary-and-nutrition",
+      "title": "Vegan, Gluten-Free & Calorie Information",
+      "paragraphs": [
+        "All standard Yard Sale Pizza dough is naturally vegan, and shops offer vegan mozzarella, dedicated vegan pizzas (including American Not and Mr Lava Lava Vegan), vegan dips, and the East Side Vegan Ice Cream Sandwich.",
+        "12-inch gluten-free pizza bases are available (and are also vegan), but Yard Sale explicitly states that all pizzas are prepared on a line in contact with gluten, milk, soy, and pine nuts, so gluten-free pizzas are not recommended for coeliacs. Yard Sale Pizza does not publish official calorie counts on its menu."
+      ],
+      "bullets": [
+        "Standard dough is 100% vegan; vegan cheese available across the menu.",
+        "12\" gluten-free bases available, but not suitable for coeliacs due to shared preparation lines.",
+        "Pork pepperoni, 'nduja, and Sicilian sausage are served; Yard Sale Pizza is not halal-certified."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a Yard Sale Pizza cost?",
+      "answer": "12-inch solo pizzas cost £10.50 for a Margherita up to £16.50 for loaded signatures and specials. 18-inch sharing pizzas range from £20.50 to £31.90, garlic breads cost £5.50–£8.50, and dips are £1.50–£2.40 (or three for £5.50)."
+    },
+    {
+      "question": "Is Yard Sale Pizza on Deliveroo or Uber Eats?",
+      "answer": "No. Yard Sale Pizza handles all deliveries exclusively through its own in-house delivery service via yardsalepizza.com, with a £13.50 minimum spend and a £3.25 delivery charge."
+    },
+    {
+      "question": "Does Yard Sale Pizza publish calorie counts?",
+      "answer": "No. Yard Sale Pizza publishes detailed allergen matrices for its pizzas, sides, dips, and desserts, but does not currently list official calorie counts on its UK menu."
+    },
+    {
+      "question": "Does Yard Sale Pizza have vegan and gluten-free options?",
+      "answer": "Yes. The regular dough is vegan, and there are three dedicated vegan pizzas (Vegan Margherita, American Not, Mr Lava Lava Vegan), vegan garlic breads, vegan dips, and a vegan ice cream sandwich. 12-inch gluten-free bases are available, though Yard Sale advises they are not suitable for coeliacs due to shared kitchen lines."
+    },
+    {
+      "question": "Is Yard Sale Pizza halal?",
+      "answer": "No. Yard Sale Pizza uses pork pepperoni, Sicilian pork sausage, and 'nduja on its meat pizzas and is not halal-certified, though it offers a wide selection of vegetarian and vegan pizzas."
+    },
+    {
+      "question": "Where are Yard Sale Pizza branches located?",
+      "answer": "Yard Sale Pizza is a London-only chain with around 19 neighbourhood shops across North, East, South, and West London — including Clapton, Finsbury Park, Walthamstow, Hackney Road, Balham, East Dulwich, Crystal Palace, Bermondsey, Angel, Queen's Park, and Chiswick."
+    }
+  ],
+  "locations": {
+    "summary": "Founded in Clapton, East London in 2014, Yard Sale Pizza operates around 19 neighbourhood shops across North, East, South, and West London, plus partnerships with local London pubs. Most shops open Monday–Thursday 4:00 PM–10:00 PM, Friday–Saturday 12:00 PM–10:30 PM, and Sunday 12:00 PM–10:00 PM.",
+    "branches": [
+      "105 Lower Clapton Road, Clapton, London, E5 0NP — The original East London Yard Sale Pizza shop.",
+      "54 Blackstock Road, Finsbury Park, London, N4 2DW — Popular North London dine-in and delivery branch.",
+      "15 Hoe Street, Walthamstow, London, E17 4SD — East London neighbourhood pizzeria.",
+      "184 Hackney Road, Bethnal Green, London, E2 7QL — Bustling East London location.",
+      "63 Bedford Hill, Balham, London, SW12 9HA — South West London branch.",
+      "88 Chiswick High Road, Chiswick, London, W4 1SH — West London shop."
+    ]
+  },
+  "relatedSlugs": [
+    "pizza-pilgrims",
+    "franco-manca",
+    "rudys-pizza",
+    "pizza-express"
+  ],
+  "sources": [
+    "https://yardsalepizza.com/menu/",
+    "https://blackstock-road.yardsalepizzaorder.com/menu",
+    "https://yardsalepizza.com/allergen-information/",
+    "https://yardsalepizza.com/"
+  ],
+  "stats": {
+    "totalItems": 45,
+    "totalSections": 6,
+    "minPrice": 1.5,
+    "maxPrice": 16.5,
+    "avgMainPrice": 11.76,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 39,
+    "veganCount": 23,
+    "gfCount": 7
+  }
+}
