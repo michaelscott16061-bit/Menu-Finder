@@ -1,0 +1,782 @@
+{
+  "slug": "baskin-robbins",
+  "legacySlug": null,
+  "name": "Baskin-Robbins",
+  "cuisine": "Desserts, Gelato & Shakes",
+  "cuisineSlug": "desserts-gelato-and-shakes",
+  "subCuisines": [
+    "American Ice Cream",
+    "Sundaes & Waffles",
+    "Ice Cream Cakes & Shakes"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£5–£12",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Baskin-Robbins UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Baskin-Robbins UK menu with 46 scoops, 31 flavours, sundaes, waffles, shakes & ice cream cakes, with 2026 GBP prices and official kcal.",
+  "summary": "Baskin-Robbins is the iconic American ice cream parlour chain famous for its rotating '31 Flavours' counter—featuring classics like Pralines 'N Cream, Jamoca Almond Fudge, and World Class Chocolate—alongside layered sundaes, warm Belgian waffles, thick milkshakes, and custom ice cream cakes. Across its UK parlours and delivery hubs in London, Manchester, Birmingham, Edinburgh, and Glasgow, single scoops start around £4.19–£4.75, while warm bakery desserts and sundaes typically cost £8.50 to £12.99.",
+  "sections": [
+    {
+      "id": "scoops-and-fresh-packs",
+      "title": "Scoops & Take-Home Fresh Packs",
+      "description": "Choose your scoop size or a hand-packed takeaway tub filled with your favourite flavours from the dipping cabinet.",
+      "items": [
+        {
+          "name": "Kids' Single Scoop",
+          "description": "Child-sized single scoop of any Baskin-Robbins ice cream or sherbet flavour.",
+          "priceText": "£3.39",
+          "priceMin": 3.39,
+          "priceMax": 3.39,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Single Scoop (1 Scoop)",
+          "description": "One regular 4oz (113g) scoop of your chosen flavour in a cup or cone.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "147–297 kcal",
+          "calories": 250,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Double Scoop (2 Scoops)",
+          "description": "Two regular scoops of any Baskin-Robbins flavours.",
+          "priceText": "£7.19–£8.50",
+          "priceMin": 7.19,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Triple Scoop (3 Scoops)",
+          "description": "Three regular scoops from Baskin-Robbins' dipping cabinet.",
+          "priceText": "£8.99–£10.95",
+          "priceMin": 8.99,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Happy 4 U",
+          "description": "Four mini scoops of ice cream topped with rainbow sprinkles and a chocolate flake.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Regular Fresh Pack (340g)",
+          "description": "Hand-packed 340g takeaway tub with your choice of flavours.",
+          "priceText": "£9.90–£10.99",
+          "priceMin": 9.9,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Large Fresh Pack (680g)",
+          "description": "Hand-packed 680g sharing tub filled with your chosen ice cream flavours.",
+          "priceText": "£16.25–£16.99",
+          "priceMin": 16.25,
+          "priceMax": 16.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signature-ice-cream-flavours",
+      "title": "Signature Ice Cream & Sherbet Flavours (Per 113g Scoop)",
+      "description": "Core UK scoop flavours with official calorie counts per 4oz (113g) scoop from Baskin-Robbins UK's nutrition index. Prices shown are for a single scoop.",
+      "items": [
+        {
+          "name": "Pralines 'N Cream",
+          "description": "Vanilla-flavoured ice cream swirled with praline-coated pecan pieces and a caramel ribbon.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "282 kcal",
+          "calories": 282,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Jamoca Almond Fudge",
+          "description": "Coffee-flavoured ice cream with roasted almonds and a rich chocolate fudge ribbon.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "265 kcal",
+          "calories": 265,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cookies 'N Cream",
+          "description": "Creamy vanilla ice cream loaded with crunchy chocolate sandwich cookie pieces.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "273 kcal",
+          "calories": 273,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate Chip Cookie Dough",
+          "description": "Vanilla ice cream packed with chunks of chocolate chip cookie dough and chocolate chips.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "297 kcal",
+          "calories": 297,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mint Chocolate Chip",
+          "description": "Refreshing mint-flavoured ice cream speckled with dark chocolate chips.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "262 kcal",
+          "calories": 262,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "World Class Chocolate",
+          "description": "Swirl of creamy white chocolate mousse and rich milk chocolate mousse ice creams.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "254 kcal",
+          "calories": 254,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Very Berry Strawberry",
+          "description": "Classic strawberry ice cream folded with real strawberry pieces.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "234 kcal",
+          "calories": 234,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla",
+          "description": "Traditional rich dairy ice cream flavoured with classic vanilla.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "236 kcal",
+          "calories": 236,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate",
+          "description": "Smooth, rich classic chocolate dairy ice cream.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "249 kcal",
+          "calories": 249,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cotton Candy",
+          "description": "Pink and purple spun-sugar cotton candy flavoured ice cream.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "237 kcal",
+          "calories": 237,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gold Medal Ribbon",
+          "description": "Vanilla and chocolate ice creams swirled together with a thick caramel ribbon.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "261 kcal",
+          "calories": 261,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mississippi Mud",
+          "description": "Chocolate fudge ice cream with brownie pieces and a chocolate fudge ribbon.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "269 kcal",
+          "calories": 269,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Nutty Salted Caramel",
+          "description": "Salted caramel ice cream with roasted nuts and caramel swirl.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "284 kcal",
+          "calories": 284,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Honeycomb Candy",
+          "description": "White chocolate and caramel flavoured ice cream studded with crunchy honeycomb candy.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "264 kcal",
+          "calories": 264,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "America's Birthday Cake",
+          "description": "Birthday cake flavoured ice cream with cake pieces, frosting swirl, and candy confetti.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "253 kcal",
+          "calories": 253,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sea Salt Caramel Espresso",
+          "description": "Espresso coffee ice cream laced with a salted caramel ribbon.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "282 kcal",
+          "calories": 282,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango Tango",
+          "description": "Light, fruity mango ice cream swirled with tangy mango ribbon.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "175 kcal",
+          "calories": 175,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rainbow Sherbet",
+          "description": "Zesty blend of orange, pineapple, and raspberry flavoured sherbet.",
+          "priceText": "£4.19–£4.75",
+          "priceMin": 4.19,
+          "priceMax": 4.75,
+          "caloriesText": "147 kcal",
+          "calories": 147,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sundaes",
+      "title": "Layered & Classic Sundaes",
+      "description": "Indulgent sundaes layering Baskin-Robbins scoops with hot fudge, brownie or cookie pieces, nuts, and whipped cream.",
+      "items": [
+        {
+          "name": "Double Scoop Sundae",
+          "description": "Two scoops of your chosen ice cream topped with hot fudge sauce, whipped cream, roasted chopped almonds, and a cherry.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Brownie Sundae",
+          "description": "Two scoops of ice cream layered with warm brownie pieces, hot fudge sauce, and whipped cream.",
+          "priceText": "£9.99–£11.85",
+          "priceMin": 9.99,
+          "priceMax": 11.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cookie Layered Sundae",
+          "description": "Ice cream scoops layered with cookie pieces, chocolate sauce, and whipped cream.",
+          "priceText": "£9.99–£12.99",
+          "priceMin": 9.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Nutty Layered Sundae",
+          "description": "Layered ice cream sundae finished with caramel or fudge sauce, chopped nuts, and whipped cream.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "warm-bakery-and-waffles",
+      "title": "Warm Waffles & Bakery Treats",
+      "description": "Hot Belgian waffles, molten chocolate cakes, brownies, and apple pie served with Baskin-Robbins ice cream.",
+      "items": [
+        {
+          "name": "Warm Belgian Waffle (with Ice Cream)",
+          "description": "Freshly warmed Belgian waffle served with your chosen scoop of ice cream and sauce.",
+          "priceText": "£8.75–£10.99",
+          "priceMin": 8.75,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla Indulgence Waffle",
+          "description": "Warm waffle paired with vanilla ice cream, chocolate sauce, and sweet toppings.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Brownie Waffle",
+          "description": "Warm Belgian waffle topped with chocolate brownie chunks, hot fudge sauce, and ice cream.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Create Your Own Waffle",
+          "description": "Customisable Belgian waffle with your choice of sauces, toppings, and ice cream scoop.",
+          "priceText": "£11.49",
+          "priceMin": 11.49,
+          "priceMax": 11.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Molten Chocolate Cake (with Ice Cream)",
+          "description": "Warm dark chocolate cake with a melted chocolate centre, served with Cookies 'N Cream ice cream and milk chocolate sauce.",
+          "priceText": "£9.25–£9.79",
+          "priceMin": 9.25,
+          "priceMax": 9.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Rockslide Brownie (with Ice Cream)",
+          "description": "Warm caramel brownie topped with brownie cubes, pecan nuts, hot chocolate fudge sauce, and a scoop of ice cream.",
+          "priceText": "£8.99–£9.25",
+          "priceMin": 8.99,
+          "priceMax": 9.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Triple Chocolate Brownie (with Ice Cream)",
+          "description": "Warm triple chocolate brownie served alongside a scoop of vanilla ice cream.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Apple Pie (with Ice Cream)",
+          "description": "Warm spiced apple pie drizzled with caramel and served with a scoop of ice cream.",
+          "priceText": "£6.99–£8.59",
+          "priceMin": 6.99,
+          "priceMax": 8.59,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "milkshakes",
+      "title": "Thick Ice Cream Milkshakes",
+      "description": "Hand-spun shakes blended with milk and any flavour from the Baskin-Robbins scoop counter, available in Regular (16oz) or Large (24oz).",
+      "items": [
+        {
+          "name": "Create Your Own Milkshake (Regular 16oz)",
+          "description": "Two scoops of your chosen ice cream flavour spun with chilled milk.",
+          "priceText": "£7.79–£8.99",
+          "priceMin": 7.79,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Create Your Own Milkshake (Large 24oz)",
+          "description": "Generous 24oz thick milkshake blended from your favourite Baskin-Robbins ice cream flavours.",
+          "priceText": "£9.49–£10.49",
+          "priceMin": 9.49,
+          "priceMax": 10.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pralines 'N Cream Milkshake",
+          "description": "Thick shake blended with Pralines 'N Cream ice cream and milk.",
+          "priceText": "£7.79–£8.99",
+          "priceMin": 7.79,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cookies 'N Cream Milkshake",
+          "description": "Creamy vanilla and chocolate cookie chunk ice cream spun into a thick shake.",
+          "priceText": "£7.79–£8.99",
+          "priceMin": 7.79,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Chip Cookie Dough Milkshake",
+          "description": "Thick milkshake made with real chocolate chip cookie dough ice cream.",
+          "priceText": "£7.79–£8.99",
+          "priceMin": 7.79,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mint Chocolate Chip Milkshake",
+          "description": "Cool mint chocolate chip ice cream blended with milk.",
+          "priceText": "£7.79–£8.99",
+          "priceMin": 7.79,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "ice-cream-cakes",
+      "title": "Ice Cream Cakes & Slices",
+      "description": "Celebration ice cream cakes layered with sponge and Baskin-Robbins ice cream, plus individual slices at selected parlours.",
+      "items": [
+        {
+          "name": "Neapolitan Ice Cream Cake Slice",
+          "description": "Individual slice of classic chocolate, vanilla, and strawberry ice cream cake.",
+          "priceText": "£5.79",
+          "priceMin": 5.79,
+          "priceMax": 5.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cookies 'N Cream Ice Cream Cake (Celebration)",
+          "description": "Whole celebration ice cream cake layered with Cookies 'N Cream ice cream and chocolate sponge.",
+          "priceText": "£30.49",
+          "priceMin": 30.49,
+          "priceMax": 30.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Cookies 'N Cream Ice Cream Cake (Choc Glaze Top)",
+          "description": "Whole Cookies 'N Cream ice cream cake finished with a glossy chocolate glaze.",
+          "priceText": "£30.49",
+          "priceMin": 30.49,
+          "priceMax": 30.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "flavours-calories-and-dietary",
+      "title": "31 Flavours, Calories & Dietary Information at Baskin-Robbins UK",
+      "paragraphs": [
+        "Baskin-Robbins UK publishes an official allergen and nutrition index listing calories per 113g (4oz) scoop across its core ice cream range, running from 147 kcal for Rainbow Sherbet and 175 kcal for Mango Tango up to 282–297 kcal for richer nut and cookie-dough flavours such as Pralines 'N Cream and Chocolate Chip Cookie Dough. Because sundaes, waffles, and milkshakes are customised with different scoops and sauces, store nutrition guides focus primarily on individual scoop figures.",
+        "Most Baskin-Robbins UK ice cream flavours are suitable for vegetarians, and the official UK flavour filter notes selected flavours as Halal and/or Kosher (while Rum Raisin contains alcohol). Because UK parlours are franchised and stock varies by site, halal certification and vegan availability should be confirmed with your local branch."
+      ],
+      "bullets": [
+        "Delivery platform prices (Deliveroo, Uber Eats, Just Eat) vary between London and regional franchised parlours and can be 10–20% above counter prices.",
+        "Selected 500ml retail tubs (including Pralines 'N Cream, Mississippi Mud, and Nutty Salted Caramel) are also sold at around 400 UK Morrisons supermarkets for £4.50.",
+        "All dipping cabinets handle milk, tree nuts, peanuts, soya, eggs, and gluten; ask staff for the current Baskin-Robbins UK allergen sheet if you have an allergy."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does Baskin-Robbins cost in the UK?",
+      "answer": "On UK delivery and parlour menus, a single scoop typically costs £4.19–£4.75, a double scoop £7.19–£8.50, and a triple scoop £8.99–£10.95. Fresh Pack takeaway tubs cost £9.90–£10.99 (340g) or £16.25–£16.99 (680g), while sundaes and warm waffles generally range from £8.75 to £12.99."
+    },
+    {
+      "question": "How many calories are in a Baskin-Robbins scoop?",
+      "answer": "According to Baskin-Robbins UK's published nutrition index (per 113g / 4oz scoop), classic scoops range from 147 kcal (Rainbow Sherbet) and 175 kcal (Mango Tango) to 236 kcal (Vanilla), 265 kcal (Jamoca Almond Fudge), 282 kcal (Pralines 'N Cream), and 297 kcal (Chocolate Chip Cookie Dough)."
+    },
+    {
+      "question": "Is Baskin-Robbins halal in the UK?",
+      "answer": "Baskin-Robbins UK's official flavour directory marks many individual scoop flavours as Halal (and vegetarian), though flavours such as Rum Raisin contain alcohol and the UK estate is not uniformly halal-certified as a whole chain. Check the allergen and dietary chart at your local parlour before ordering."
+    },
+    {
+      "question": "Does Baskin-Robbins UK have vegan or gluten-free options?",
+      "answer": "Many classic dairy flavours (such as Vanilla, Very Berry Strawberry, and Jamoca Almond Fudge) do not contain wheat gluten ingredients, though cross-contamination can occur in the dipping cabinet. Non-dairy vegan options vary widely by UK franchise, so check with your local store."
+    },
+    {
+      "question": "Can you buy Baskin-Robbins ice cream cakes in the UK?",
+      "answer": "Yes. Selected UK high-street parlours—including Baker Street, Harrow, Edgware, Finchley, Birmingham, Rusholme (Manchester), Leicester, Coventry, Edinburgh, and Aberdeen—offer ready-to-order whole ice cream cakes (around £30.49) as well as individual cake slices."
+    },
+    {
+      "question": "Where are Baskin-Robbins parlours located in the UK?",
+      "answer": "Baskin-Robbins operates high-street parlours, cinema kiosks, and delivery kitchens across the UK, including London (Baker Street, Harrow, Finchley, Edgware, Colindale), Manchester (Rusholme), Birmingham (Ladypool Road), Leicester, Coventry, Edinburgh, Glasgow, and Aberdeen."
+    }
+  ],
+  "locations": {
+    "summary": "Baskin-Robbins has a widespread UK footprint across high-street parlours, Cineworld kiosks, and delivery hubs in England and Scotland, alongside 500ml retail tubs stocked in around 400 Morrisons supermarkets. Many city-centre and suburban parlours open late into the evening (10:00 PM–midnight).",
+    "branches": [
+      "208 Baker Street, Marylebone, London, NW1 5RT — Central London flagship parlour open daily until 10:00 PM.",
+      "261 Station Road, Harrow, London, HA1 2TB — Busy North West London parlour serving scoops, sundaes, and cakes.",
+      "191 Wilmslow Road, Rusholme, Manchester, M14 5AQ — Late-night Curry Mile parlour open past midnight.",
+      "352 Ladypool Road, Sparkbrook, Birmingham, B12 8JY — Popular West Midlands parlour for scoops, waffles, and cakes.",
+      "Buchanan Street / City Centre, Glasgow — Scottish city-centre parlour and delivery location."
+    ]
+  },
+  "relatedSlugs": [
+    "amorino",
+    "creams-cafe",
+    "kaspas-desserts",
+    "little-dessert-shop"
+  ],
+  "sources": [
+    "https://baskinrobbins.co.uk/menu/",
+    "https://baskinrobbins.co.uk/flavours/",
+    "https://baskinrobbins.co.uk/faqs/",
+    "https://baskinrobbins.co.uk/wp-content/uploads/2024/06/NUTRITION-INDEX.pdf",
+    "https://numbite.com/chains/baskin-robbins",
+    "https://www.ubereats.com/gb/brand-city/london-eng/baskin-robbins",
+    "https://www.ubereats.com/gb/store/baskin-robbins-manchester/xckNpPlMSw6AzBPPb70WOg"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 6,
+    "minPrice": 3.39,
+    "maxPrice": 30.49,
+    "avgMainPrice": 9.27,
+    "avgCalories": 251,
+    "hasVegetarian": true,
+    "hasVegan": false,
+    "hasGlutenFree": false,
+    "vegetarianCount": 46,
+    "veganCount": 0,
+    "gfCount": 0
+  }
+}

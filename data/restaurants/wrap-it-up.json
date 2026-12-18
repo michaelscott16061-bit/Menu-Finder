@@ -1,0 +1,830 @@
+{
+  "slug": "wrap-it-up",
+  "legacySlug": null,
+  "name": "Wrap It Up!",
+  "cuisine": "Sandwiches & Grab-and-Go",
+  "cuisineSlug": "sandwiches-and-grab-and-go",
+  "subCuisines": [
+    "Global Wraps",
+    "Rice & Salad Boxes",
+    "Lunch Grab-and-Go"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£10–£15",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Wrap It Up! UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Wrap It Up! London menu with 48 items, verified GBP prices, calorie counts, global halal wraps, rice boxes, salad boxes, and vegan options.",
+  "summary": "Wrap It Up! is a London weekday grab-and-go chain built around globally inspired street-food wraps, rice boxes, and salad boxes spanning Mexican, Indian, Turkish, Portuguese, Caribbean, Lebanese, Tex-Mex, and American flavours. All meat options are halal, most wraps and boxes cost £9.99 to £12.99 on delivery platforms, and core wraps range from roughly 637 to 802 kcal while rice boxes sit around 485 to 606 kcal.",
+  "sections": [
+    {
+      "id": "wraps",
+      "title": "Global Wraps",
+      "description": "12-inch warm tortillas (or dhal puri roti for Caribbean wraps) filled to order with globally inspired proteins, rice, slaws, and sauces. All meat wraps are halal.",
+      "items": [
+        {
+          "name": "American Meat Wrap",
+          "description": "Pulled beef brisket, potato wedges, house slaw, mature cheddar cheese, BBQ sauce, and crispy fried onions in a 12-inch tortilla.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "736 kcal",
+          "calories": 736,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Caribbean Chicken Wrap",
+          "description": "Curried chicken, chickpeas and potatoes, and tangy tamarind sauce wrapped in a traditional dhal puri roti.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "802 kcal",
+          "calories": 802,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Caribbean Veg Wrap",
+          "description": "Spiced pumpkin, chickpeas and potatoes, and tamarind sauce wrapped in a warm dhal puri roti.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "716 kcal",
+          "calories": 716,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mexican Meat Wrap",
+          "description": "Grilled fajita chicken, lime and coriander rice, black beans, pico de gallo, mature cheddar cheese, guacamole, and sour cream.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "747 kcal",
+          "calories": 747,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mexican Veg Wrap",
+          "description": "Sautéed peppers and onions, lime and coriander rice, black beans, pico de gallo, mature cheddar cheese, guacamole, and sour cream.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "673 kcal",
+          "calories": 673,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Turkish Meat Wrap",
+          "description": "Spiced chicken kofta, crisp lettuce, tomatoes, gherkins, and garlic mayonnaise in a 12-inch tortilla.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "798 kcal",
+          "calories": 798,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Indian Meat Wrap",
+          "description": "Grilled tandoori chicken, turmeric and pilau rice, lettuce, kachumber salad, and sweet mango chutney.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "678 kcal",
+          "calories": 678,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Portuguese Meat Wrap",
+          "description": "Grilled peri-peri chicken, lettuce, roquito peppers, salsa, house slaw, and perinaise sauce.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "637 kcal",
+          "calories": 637,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tex Mex Wrap",
+          "description": "Southern fried chicken, potato wedges, house slaw, mature cheddar cheese, lettuce, tomatoes, and smoky tinga sauce.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lebanese Veg Wrap",
+          "description": "Baked falafel, crisp lettuce, houmous, fresh parsley salad, gherkins, and tahini sauce.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rice-boxes",
+      "title": "Rice Boxes",
+      "description": "The same global street-food fillings served over seasoned lime and coriander or turmeric pilau rice instead of a tortilla — typically 150–200 kcal lighter than the wrap equivalent.",
+      "items": [
+        {
+          "name": "American Meat Rice Box",
+          "description": "Pulled beef brisket, potato wedges, house slaw, mature cheddar cheese, BBQ sauce, and crispy onions over seasoned rice.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "592 kcal",
+          "calories": 592,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Caribbean Chicken Rice Box",
+          "description": "Curried chicken, chickpeas and potatoes, and tamarind sauce served over seasoned rice.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "606 kcal",
+          "calories": 606,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caribbean Veg Rice Box",
+          "description": "Spiced pumpkin, chickpeas and potatoes, and tamarind sauce served over seasoned rice.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mexican Meat Rice Box",
+          "description": "Grilled fajita chicken, lime and coriander rice, black beans, pico de gallo, mature cheddar cheese, guacamole, and sour cream.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "577 kcal",
+          "calories": 577,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mexican Veg Rice Box",
+          "description": "Sautéed peppers and onions, lime and coriander rice, black beans, pico de gallo, mature cheddar, guacamole, and sour cream.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "485 kcal",
+          "calories": 485,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Turkish Meat Rice Box",
+          "description": "Spiced chicken kofta, lettuce, tomatoes, gherkins, and garlic mayo over seasoned rice.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "581 kcal",
+          "calories": 581,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Indian Meat Rice Box",
+          "description": "Grilled tandoori chicken, turmeric and pilau rice, lettuce, kachumber salad, and mango chutney.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "505 kcal",
+          "calories": 505,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Portuguese Meat Rice Box",
+          "description": "Grilled peri-peri chicken, lettuce, roquito peppers, salsa, house slaw, and perinaise sauce over rice.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "517 kcal",
+          "calories": 517,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tex Mex Meat Rice Box",
+          "description": "Southern fried chicken, potato wedges, house slaw, mature cheddar, lettuce, tomatoes, and tinga sauce over rice.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lebanese Veg Rice Box",
+          "description": "Baked falafel, lettuce, houmous, parsley salad, gherkins, and tahini sauce served over seasoned rice.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salad-boxes",
+      "title": "Salad Boxes",
+      "description": "Lower-carb salad bowls pairing Wrap It Up!'s signature global proteins and toppings with crisp salad leaves instead of a tortilla or rice.",
+      "items": [
+        {
+          "name": "American Meat Salad Box",
+          "description": "Pulled beef brisket, potato wedges, house slaw, mature cheddar cheese, BBQ sauce, and crispy onions on a salad base.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Caribbean Chicken Salad Box",
+          "description": "Curried chicken, chickpeas and potatoes, and tamarind sauce served on crisp salad leaves.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caribbean Veg Salad Box",
+          "description": "Spiced pumpkin, chickpeas and potatoes, and tamarind sauce served on crisp salad leaves.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mexican Meat Salad Box",
+          "description": "Grilled fajita chicken, black beans, pico de gallo, mature cheddar cheese, guacamole, and sour cream on salad leaves.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mexican Veg Salad Box",
+          "description": "Peppers and onions, black beans, pico de gallo, mature cheddar cheese, guacamole, and sour cream on salad leaves.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Turkish Meat Salad Box",
+          "description": "Chicken kofta, lettuce, tomatoes, gherkins, and garlic mayo.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Indian Meat Salad Box",
+          "description": "Grilled tandoori chicken, lettuce, kachumber salad, and mango chutney.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Portuguese Meat Salad Box",
+          "description": "Grilled peri-peri chicken, lettuce, roquito peppers, salsa, house slaw, and perinaise sauce.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tex Mex Meat Salad Box",
+          "description": "Southern fried chicken, potato wedges, house slaw, mature cheddar cheese, lettuce, tomatoes, and tinga sauce.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lebanese Veg Salad Box",
+          "description": "Baked falafel, lettuce, houmous, parsley salad, gherkins, and tahini sauce.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-snacks",
+      "title": "Sides & Grab-and-Go Snacks",
+      "description": "Hot loaded sides alongside protein bars, lentil chips, and crisps.",
+      "items": [
+        {
+          "name": "Loaded Nachos",
+          "description": "Tortilla chips topped with cheese, pico de gallo, guacamole, sour cream, and jalapeños.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Loaded Wedges",
+          "description": "Seasoned potato wedges topped with melted cheese, pico de gallo, guacamole, sour cream, and jalapeños.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fulfil Chocolate Hazelnut Whip Bar",
+          "description": "High-protein, low-sugar chocolate hazelnut bar with 20g protein and 9 vitamins.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Fulfil Chocolate Peanut & Caramel Bar",
+          "description": "Milk chocolate coated peanut and caramel protein bar with 20g protein.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "KIND Caramel Almond & Sea Salt Bar",
+          "description": "Whole almonds drizzled with caramel and sea salt; high in fibre.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "KIND Peanut Butter Dark Chocolate Bar",
+          "description": "Gluten-free nut bar delivering 12g plant protein and high fibre.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Eat Real Hummus Tomato & Basil Chips",
+          "description": "Gluten-free chickpea chips with tomato and basil seasoning.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Eat Real Lentil Creamy Dill Chips",
+          "description": "Gluten-free lentil chips with creamy dill flavouring.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Eat Real Quinoa Sweet Chilli Chips",
+          "description": "Gluten-free quinoa chips with sweet chilli seasoning.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Cold Drinks & Kombucha",
+      "description": "Chilled soft drinks, Italian sparkling fruit cans, raw kombucha, and mineral water.",
+      "items": [
+        {
+          "name": "Coca-Cola (330ml Can)",
+          "description": "Chilled classic Coca-Cola can.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diet Coke (330ml Can)",
+          "description": "Zero-sugar Diet Coke can.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coke Zero (330ml Can)",
+          "description": "Zero-sugar Coca-Cola Zero Sugar can.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Orange (330ml Can)",
+          "description": "Sparkling Italian orange drink.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Blood Orange (330ml Can)",
+          "description": "Sparkling Italian blood orange drink.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Pomegranate & Orange (330ml Can)",
+          "description": "Sparkling Italian pomegranate and orange drink.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kombucha Raspberry Lemonade",
+          "description": "Raw fermented kombucha infused with hibiscus tea, raspberry, and lemon juice.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kombucha Ginger Lemon",
+          "description": "Raw fermented kombucha with ginger juice and lemon juice.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still or Sparkling Water (500ml Bottle)",
+          "description": "Chilled 500ml bottle of still or sparkling mineral water.",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "wraps-vs-rice-boxes",
+      "title": "Wraps vs Rice Boxes & Calories at Wrap It Up!",
+      "paragraphs": [
+        "Every flavour profile on the Wrap It Up! menu — Mexican, Indian, Turkish, Portuguese, Caribbean, Lebanese, Tex-Mex, and American — can be ordered as a 12-inch wrap (or dhal puri roti), a rice box, or a salad box at the same price point (£9.99–£12.99 on delivery platforms).",
+        "Swapping from a 12-inch tortilla to a rice box typically cuts 150 to 200 kcal per meal based on Wrap It Up!'s published nutritional guide (for example, the Mexican Meat Wrap is 747 kcal compared with 577 kcal for the Mexican Meat Rice Box, while the Indian Meat Rice Box comes in at 505 kcal)."
+      ],
+      "bullets": [
+        "All meat dishes on the Wrap It Up! menu are halal.",
+        "The Lebanese Veg range (baked falafel, houmous, parsley salad, gherkins, and tahini) is vegan as standard.",
+        "Kitchens handle peanuts, nuts, milk, egg, gluten, and sesame; check in-store allergen sheets if you have severe allergies.",
+        "Prices shown are taken from London Deliveroo and Uber Eats listings; walk-in store counter prices may be slightly lower."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a wrap or box cost at Wrap It Up!?",
+      "answer": "On London delivery platforms, vegetarian and vegan wraps, rice boxes, and salad boxes cost £9.99 to £10.49, standard chicken and kofta wraps or boxes are £10.99, Caribbean Chicken is £11.99, and American Pulled Beef Brisket is £12.99. In-store counter prices can be slightly lower."
+    },
+    {
+      "question": "Is Wrap It Up! halal?",
+      "answer": "Yes. All meat wraps, rice boxes, and salad boxes across Wrap It Up! London branches — including grilled fajita chicken, tandoori chicken, peri-peri chicken, chicken kofta, southern fried chicken, curried chicken, and pulled beef brisket — are listed as halal."
+    },
+    {
+      "question": "What vegan and vegetarian options does Wrap It Up! serve?",
+      "answer": "The Lebanese Veg Wrap, Rice Box, and Salad Box (baked falafel, houmous, parsley salad, gherkins, and tahini) are vegan. Vegetarians can also choose Mexican Veg (peppers, onions, black beans, cheese, guacamole, sour cream) and Caribbean Veg (spiced pumpkin, chickpeas, potatoes, and tamarind sauce), plus Loaded Nachos and Loaded Wedges."
+    },
+    {
+      "question": "How many calories are in a Wrap It Up! wrap or rice box?",
+      "answer": "According to Wrap It Up!'s published nutritional breakdown, core 12-inch wraps range from 637 kcal (Portuguese Meat) to 802 kcal (Caribbean Chicken roti), while the matching rice boxes range from 485 kcal (Mexican Veg) to 606 kcal (Caribbean Chicken)."
+    },
+    {
+      "question": "Where are Wrap It Up! branches located and when are they open?",
+      "answer": "Wrap It Up! focuses on City of London and West End office districts, including Fleet Street, Crown Passage (St James's), Blomfield Street (Liverpool Street), and Aldermanbury Square (Barbican / London Wall). Branches typically trade Monday to Friday for lunch (around 10:00 AM–3:30 PM or 5:00 PM) and are closed on weekends."
+    }
+  ],
+  "locations": {
+    "summary": "Wrap It Up! operates a focused group of weekday grab-and-go shops in central London, serving City and West End office workers Monday to Friday (typically 9:00 AM–10:30 AM until 3:30 PM–5:00 PM; closed weekends).",
+    "branches": [
+      "15–16 Crown Passage, St James's, London, SW1Y 6PP — West End lunch shop off Pall Mall.",
+      "151 Fleet Street, London, EC4A 2DQ — Busy legal and City district branch.",
+      "18 Blomfield Street, Liverpool Street, London, EC2M 7AJ — City commuter branch near Liverpool Street Station.",
+      "Unit 1, 5 Aldermanbury Square, Barbican, London, EC2V 7HR — London Wall / Guildhall lunch shop."
+    ]
+  },
+  "relatedSlugs": [
+    "pret-a-manger",
+    "pure",
+    "tossed",
+    "leon"
+  ],
+  "sources": [
+    "https://www.wrapitup.co.uk/our-menu/",
+    "https://www.wrapitup.co.uk/wp-content/uploads/2019/06/WRA029_A4_Nutritionals_250619.pdf",
+    "https://deliveroo.co.uk/menu/london/st-james's/wrap-it-up!-crown-passage",
+    "https://www.ubereats.com/gb/store/wrap-it-up/7JTAL08IV-yTkql3jrDvXQ"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 5,
+    "minPrice": 1.95,
+    "maxPrice": 12.99,
+    "avgMainPrice": 11.04,
+    "avgCalories": 543,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 27,
+    "veganCount": 15,
+    "gfCount": 14
+  }
+}

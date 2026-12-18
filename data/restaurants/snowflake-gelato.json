@@ -1,0 +1,968 @@
+{
+  "slug": "snowflake-gelato",
+  "legacySlug": null,
+  "name": "Snowflake Gelato",
+  "cuisine": "Desserts, Gelato & Shakes",
+  "cuisineSlug": "desserts-gelato-and-shakes",
+  "subCuisines": [
+    "Italian Gelato",
+    "Waffles & Crêpes",
+    "Ceremonial Matcha & Shakes"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£6–£12",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Snowflake Gelato UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Snowflake Gelato UK menu with 52 items, GBP prices, Snow Collection treats, ceremonial matcha, waffles, vegan sorbettos & halal info.",
+  "summary": "Snowflake Gelato is a British-born luxury Italian gelateria founded in London in 2012, handcrafting over 40 gelato and sorbetto flavours daily using organic Jersey milk from Somerset and natural seasonal ingredients. Across its UK boutiques in London, Manchester, Birmingham, Oxford, Sheffield, Newcastle, Reading, and Glasgow, gelato cups, waffles, crêpes, ceremonial matcha drinks, and viral Snow Collection treats typically cost £4.00 to £9.90, and all products are suitable for a halal diet with no gelatine or alcohol.",
+  "sections": [
+    {
+      "id": "gelato-and-tubs",
+      "title": "Gelato Scoops & Take-Home Tubs",
+      "description": "Artisan gelato and fruit sorbetto served fresh at minus 12 degrees in cones, cups, or insulated take-home tubs.",
+      "items": [
+        {
+          "name": "Small Gelato (1 Scoop Cone or Cup)",
+          "description": "Single scoop of handcrafted gelato or vegan sorbetto served in a cup or cone.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Regular Gelato (2 Scoops Cone or Cup)",
+          "description": "Two scoops of your chosen gelato or sorbetto flavours in a cup or cone.",
+          "priceText": "£6.00–£7.20",
+          "priceMin": 6,
+          "priceMax": 7.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Small Take-Home Gelato Tub (0.5kg)",
+          "description": "Insulated 500g takeaway box filled with your choice of two gelato or sorbetto flavours.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Large Take-Home Gelato Tub (1kg)",
+          "description": "Insulated 1kg sharing tub filled with your choice of up to three gelato or sorbetto flavours.",
+          "priceText": "£29.50–£31.00",
+          "priceMin": 29.5,
+          "priceMax": 31,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signature-gelato-and-sorbetto",
+      "title": "Signature Gelato & Vegan Sorbetto Flavours",
+      "description": "Bestselling flavours from Snowflake's rotating counter of 40+ handmade gelatos, soya- and rice-milk vegan gelatos, and fresh fruit sorbettos. Prices reflect a single scoop.",
+      "items": [
+        {
+          "name": "Pistachio Gelato",
+          "description": "Great Taste Award-winning Sicilian roasted pistachio gelato made with organic Jersey milk.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sea Salted Caramel Gelato",
+          "description": "Rich butter caramel gelato balanced with a delicate pinch of sea salt.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fior di Latte Gelato",
+          "description": "Extra-creamy classic Italian sweet milk gelato crafted from Somerset organic Jersey milk.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Organic Piedmont Hazelnut Gelato",
+          "description": "Velvety nut gelato made with gently roasted IGP Piedmont hazelnuts.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Madagascar Vanilla Gelato",
+          "description": "Aromatic vanilla gelato infused with rare vanilla pods from the Sava region of Madagascar.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stracciatella Gelato",
+          "description": "Creamy Fior di Latte gelato ribbons folded with crisp fine shards of dark chocolate.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "White Chocolate & Rose Water Gelato",
+          "description": "Silky white chocolate gelato delicately scented with floral rose water.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oreo Gelato",
+          "description": "Creamy milk gelato packed with crushed chocolate Oreo biscuit pieces.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango Sorbetto",
+          "description": "Dairy-free tropical sorbetto churned with ripe Alphonso mangoes and spring water.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Raspberry Sorbetto",
+          "description": "Vibrant, tangy vegan sorbetto crafted with British raspberries.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Banoffee Gelato",
+          "description": "Plant-based banana and toffee gelato made with rice milk.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Peanut Butter Gelato",
+          "description": "Salty-nutty plant-based peanut butter gelato crafted with soya milk.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "snow-collection",
+      "title": "The Snow Collection & Signature Treats",
+      "description": "Snowflake's viral fruit-shaped handcrafted gelato creations from The Little Gelato Cabinet, plus signature novelty desserts.",
+      "items": [
+        {
+          "name": "Snow Mango",
+          "description": "Vibrant mango sorbetto wrapped in a crisp white chocolate and lemon shell crafted to look like a real mango.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Snow Berry",
+          "description": "Handcrafted strawberry gelato dipped in a crisp chocolate shell.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Snow Banana",
+          "description": "Banoffee pie gelato with caramel crumble encased in a crisp white chocolate shell.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Snow Peanut",
+          "description": "Creamy peanut gelato with crunchy peanuts and caramel inside a chocolate shell.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Avolato",
+          "description": "Vegan avocado gelato served inside a real avocado half with a peanut butter and super-seed gelato stone.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Mini Cones Collection",
+          "description": "Assortment of chocolate-dipped mini gelato cones including Sea Salted Caramel with white chocolate and crispearls, and Praline.",
+          "priceText": "£7.50–£9.00",
+          "priceMin": 7.5,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gelato-cookies-and-stix",
+      "title": "Gelato Cookies & Gelato Stix",
+      "description": "Grab-and-go chocolate-dipped gelato cookie sandwiches and artisan gelato bars on a stick.",
+      "items": [
+        {
+          "name": "Hazelnut Gelato Cookie",
+          "description": "Hazelnut gelato sandwiched between two cookies, dunked in dark chocolate and rolled in hazelnut grains.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Praline Gelato Cookie",
+          "description": "Fior di Latte gelato sandwiched between two cookies and dipped in milk chocolate with hazelnuts.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sea Salted Caramel Gelato Cookie",
+          "description": "Sea salted caramel gelato between two cookies, dipped in white chocolate and topped with crispearls.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio Gelato Cookie",
+          "description": "Sicilian pistachio gelato sandwiched between two cookies and dipped in pistachio chocolate.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Strawberry Gelato Cookie",
+          "description": "Strawberry gelato sandwiched between two cookies and dunked in strawberry-flavoured chocolate.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Gelato Stix",
+          "description": "Strawberry gelato bar coated in strawberry chocolate.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hazelnut Gelato Stix",
+          "description": "Hazelnut gelato bar dipped in milk chocolate and roasted hazelnut pieces.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Praline Gelato Stix",
+          "description": "Fior di Latte gelato on a stick dipped in milk chocolate and chopped hazelnuts.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cookies & Cream Gelato Stix",
+          "description": "Oreo gelato bar dipped in an Oreo chocolate coating.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "warm-desserts",
+      "title": "Warm Waffles, Crêpes & Cookie Dough",
+      "description": "Freshly cooked warm desserts paired with sauces, toppings, and a scoop of Snowflake gelato.",
+      "items": [
+        {
+          "name": "Freshly Made Waffle",
+          "description": "Crispy waffle fresh off the iron with your choice of Belgian chocolate sauces, toppings, and gelato.",
+          "priceText": "£8.00–£9.50",
+          "priceMin": 8,
+          "priceMax": 9.5,
+          "caloriesText": "695 kcal",
+          "calories": 695,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Freshly Made Crêpe",
+          "description": "Delicate warm crêpe folded around your choice of sauces, toppings, and gelato.",
+          "priceText": "£6.00–£8.50",
+          "priceMin": 6,
+          "priceMax": 8.5,
+          "caloriesText": "285 kcal",
+          "calories": 285,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Warm Cookie Dough",
+          "description": "Baked soft cookie dough served warm with your choice of sauces, toppings, and gelato.",
+          "priceText": "£6.00–£8.00",
+          "priceMin": 6,
+          "priceMax": 8,
+          "caloriesText": "693 kcal",
+          "calories": 693,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Warm Chocolate Brownie",
+          "description": "Rich chocolate brownie served warm with chocolate fudge sauce.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Fondant",
+          "description": "Warm melting chocolate sponge with a rich molten lava centre, often paired with gelato.",
+          "priceText": "£7.50–£8.50",
+          "priceMin": 7.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iced-matcha-and-shakes",
+      "title": "Ceremonial Matcha & Gelato Shakes",
+      "description": "Organic ceremonial-grade matcha drinks, thick milkshakes blended with organic Jersey milk, and gelato coffee frappes.",
+      "items": [
+        {
+          "name": "Classic Iced Matcha",
+          "description": "Smooth organic ceremonial-grade matcha whisked with organic milk over ice.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Strawberry Matcha",
+          "description": "Layered organic ceremonial matcha paired with sweet strawberry compote and milk.",
+          "priceText": "£5.00–£5.95",
+          "priceMin": 5,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Blueberry Matcha",
+          "description": "Fruity iced blueberry milk topped with freshly whisked organic ceremonial matcha.",
+          "priceText": "£5.00–£5.95",
+          "priceMin": 5,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ube Matcha",
+          "description": "Creamy purple yam (ube) and milk layered with earthy ceremonial matcha.",
+          "priceText": "£5.25–£6.25",
+          "priceMin": 5.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coconut Cloud Matcha",
+          "description": "Iced organic ceremonial matcha finished with a soft coconut cream cloud.",
+          "priceText": "£5.25–£6.25",
+          "priceMin": 5.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Banoffee Matcha",
+          "description": "Seasonal matcha drink blending earthy ceremonial matcha with caramelised banoffee notes.",
+          "priceText": "£5.25–£6.25",
+          "priceMin": 5.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Soft Shake",
+          "description": "Creamy milkshake made with soft-serve vanilla and your chosen flavour mix.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "300 kcal",
+          "calories": 300,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Luxury Gelato Milkshake",
+          "description": "Thick milkshake blended to order with your choice of Snowflake gelato and organic Jersey milk.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Gelato Frappe",
+          "description": "Two scoops of gourmet gelato blended with artisan coffee and organic Jersey milk.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "183 kcal",
+          "calories": 183,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-and-soft-drinks",
+      "title": "Coffee & Soft Drinks",
+      "description": "Artisan Italian-style coffees and chilled 330ml soft drinks.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Single shot of freshly pulled Italian espresso.",
+          "priceText": "£2.90",
+          "priceMin": 2.9,
+          "priceMax": 2.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Double espresso lengthened with hot water.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso topped with steamed milk and velvety microfoam.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caffè Latte",
+          "description": "Smooth espresso blended with steamed milk.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Rich double espresso poured with silky textured milk.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha",
+          "description": "Espresso combined with rich chocolate and steamed milk.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino (Aranciata or Limonata 330ml)",
+          "description": "Chilled sparkling Italian citrus soft drink.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "ingredients-halal-and-vegan",
+      "title": "Ingredients, Halal Suitability & Vegan Gelato at Snowflake",
+      "paragraphs": [
+        "Snowflake Gelato makes its dairy gelato in small batches using raw organic Jersey milk from a Somerset family farm and pure Wenlock spring water, paired with Sicilian pistachios, IGP Piedmont hazelnuts, and Madagascar vanilla. Gelato is served at minus 12 degrees so it remains soft and creamy.",
+        "According to Snowflake's official UK FAQ, none of its gelato contains gelatine or alcohol, and all products are suitable for a halal diet. Vegan customers can choose from fruit sorbettos as well as creamy plant-based gelatos crafted with soya or rice milk (including Banoffee, Peanut Butter, Coconut, and Chocolate), plus the signature Avolato."
+      ],
+      "bullets": [
+        "All Snowflake Gelato products are halal-friendly, containing no gelatine and no alcohol-based flavours.",
+        "Calorie figures are published on selected delivery menu items (such as waffles, crêpes, cookie dough, and shakes), while individual bespoke scoop calories vary by flavour and portion.",
+        "Snowflake boutiques handle nuts, dairy, soya, eggs, and gluten on site; check the official allergen guide and inform staff before ordering if you have a severe allergy."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Snowflake Gelato halal in the UK?",
+      "answer": "Yes. Snowflake Gelato's official UK FAQ confirms that none of its gelato contains gelatine or alcohol, and all products are suitable for a halal diet."
+    },
+    {
+      "question": "How much does Snowflake Gelato cost in the UK?",
+      "answer": "Single scoops typically cost around £4.50–£5.50, Gelato Cookies are £4.00, Gelato Stix are £5.00, warm desserts (crêpes, waffles, cookie dough) run from £6.00 to £9.50, and 0.5kg take-home tubs are around £16.50. Delivery platform prices may be slightly higher than boutique counter prices."
+    },
+    {
+      "question": "Does Snowflake Gelato have vegan and dairy-free options?",
+      "answer": "Yes. Snowflake offers a wide selection of dairy-free fruit sorbettos (such as Mango, Raspberry, and Lemon) alongside vegan gelatos made with soya or rice milk (including Banoffee, Peanut Butter, Coconut, and Chocolate) and the vegan Avolato."
+    },
+    {
+      "question": "What is the Snowflake Gelato Snow Collection?",
+      "answer": "The Snow Collection is Snowflake's range of viral handcrafted fruit- and nut-shaped gelato treats from The Little Gelato Cabinet, including Snow Mango (mango sorbetto in a white chocolate and lemon shell), Snow Berry, Snow Banana, and Snow Peanut. Availability varies by boutique."
+    },
+    {
+      "question": "Is Snowflake Gelato gluten-free?",
+      "answer": "Many pure gelato and fruit sorbetto flavours do not contain gluten ingredients, whereas flavours with biscuit or cake pieces (such as Oreo), cones, waffles, and crêpes contain gluten. Ask in-store staff to consult the current allergen matrix and use a clean scoop if avoiding gluten."
+    },
+    {
+      "question": "Where are Snowflake Gelato boutiques located in the UK?",
+      "answer": "Snowflake operates 16 UK boutiques across London (Soho, South Kensington, Westfield London, Westfield Stratford, The O2) and major regional shopping destinations including Manchester (Trafford Centre & Arndale), Birmingham (Bullring), Oxford (Westgate), Sheffield (Meadowhall), Newcastle (Eldon Square & Metrocentre), Reading (The Oracle), Lakeside, and Glasgow (Braehead & Silverburn)."
+    }
+  ],
+  "locations": {
+    "summary": "Snowflake Gelato operates 16 UK boutiques across London and major regional shopping centres in England and Scotland, alongside international airport boutiques in Doha and Jeddah. Central London sites such as Soho and South Kensington typically open late into the evening (10:00 PM–11:00 PM+).",
+    "branches": [
+      "102 Wardour Street, Soho, London, W1F 0TP — Flagship West End boutique open late daily.",
+      "42–44 Thurloe Street, South Kensington, London, SW7 2LT — Popular boutique near South Kensington station with limited outdoor seating.",
+      "1st Floor, Westfield London, Ariel Way, White City, London, W12 7GF — West London shopping centre boutique.",
+      "Site 5, Ground Floor, Bullring & Grand Central, Birmingham, B5 4BU — Central Birmingham kiosk serving the Snow Collection and matcha.",
+      "Regent Crescent, The Trafford Centre, Manchester, M17 8AA — Large North West destination boutique.",
+      "Westgate Shopping Centre, Queen Street, Oxford, OX1 1TR — City-centre Oxford boutique."
+    ]
+  },
+  "relatedSlugs": [
+    "amorino",
+    "creams-cafe",
+    "heavenly-desserts",
+    "kaspas-desserts"
+  ],
+  "sources": [
+    "https://snowflakegelato.co.uk/gelato-menu-flavours/",
+    "https://snowflakegelato.co.uk/gelato/",
+    "https://snowflakegelato.co.uk/snow-collection/",
+    "https://snowflakegelato.co.uk/matcha-drinks-uk/",
+    "https://snowflakegelato.co.uk/boutiques/",
+    "https://snowflakegelato.co.uk/faq/",
+    "https://deliveroo.co.uk/menu/london/stratford/snowflake-gelato-stratford"
+  ],
+  "stats": {
+    "totalItems": 52,
+    "totalSections": 7,
+    "minPrice": 2.9,
+    "maxPrice": 29.5,
+    "avgMainPrice": 9.83,
+    "avgCalories": 431,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 52,
+    "veganCount": 8,
+    "gfCount": 22
+  }
+}

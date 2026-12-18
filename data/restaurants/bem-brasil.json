@@ -1,0 +1,861 @@
+{
+  "slug": "bem-brasil",
+  "legacySlug": null,
+  "name": "Bem Brasil",
+  "cuisine": "Steakhouses & American BBQ",
+  "cuisineSlug": "steakhouses-and-american-bbq",
+  "subCuisines": [
+    "Brazilian Rodízio",
+    "Churrascaria",
+    "Steakhouse"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£25–£45",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Bem Brasil UK Menu & Prices (2026) | Rodízio Steakhouse | MenuFinder",
+  "metaDescription": "Explore the latest Bem Brasil UK menu with verified GBP rodízio lunch and dinner prices, charcoal-grilled cuts, unlimited sides, halal selection, vegetarian and fish menus.",
+  "summary": "Bem Brasil is a Brazilian rodízio churrascaria operating in Manchester (Deansgate) and Liverpool (Hanover Street), where Passadores carve unlimited charcoal-grilled meats tableside alongside unlimited hot and cold Brazilian sides. Weekday rodízio lunch starts at £24.75, weekend lunch and Happy Mondays/Happy Hour dinner cost £29.75, and standard evening rodízio dinner is £39.75, with children under 9 eating free.",
+  "sections": [
+    {
+      "id": "rodizio-and-set-menus",
+      "title": "Rodízio, Vegetarian, Fish & Kids Menus",
+      "description": "All-inclusive Brazilian rodízio dining with unlimited hot and cold sides, plus dedicated vegetarian, fish, and children's options.",
+      "items": [
+        {
+          "name": "Rodízio Lunch (Monday–Friday, 12pm–4pm)",
+          "description": "Unlimited tableside-carved Lunch Selection charcoal-grilled meats plus unlimited hot and cold Brazilian side dishes.",
+          "priceText": "£24.75",
+          "priceMin": 24.75,
+          "priceMax": 24.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Rodízio Lunch (Weekends & Bank Holidays, 12pm–4pm)",
+          "description": "Weekend and bank holiday unlimited rodízio lunch with Passadores carving charcoal-grilled cuts at your table and unlimited sides.",
+          "priceText": "£29.75",
+          "priceMin": 29.75,
+          "priceMax": 29.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Weekend"
+          ]
+        },
+        {
+          "name": "Rodízio Dinner (Tuesday–Sunday, from 4pm)",
+          "description": "Full Evening Selection including all Lunch Selection cuts plus premium evening steaks, served with unlimited hot and cold sides.",
+          "priceText": "£39.75",
+          "priceMin": 39.75,
+          "priceMax": 39.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Dinner"
+          ]
+        },
+        {
+          "name": "Happy Mondays Rodízio Dinner (from 4pm)",
+          "description": "Discounted Monday evening full rodízio experience with unlimited meats and sides (excludes festive dates and bank holidays).",
+          "priceText": "£29.75",
+          "priceMin": 29.75,
+          "priceMax": 29.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Deal"
+          ]
+        },
+        {
+          "name": "Happy Hour Rodízio Dinner (Tuesday–Thursday, 4pm–6pm)",
+          "description": "Early-evening rodízio dinner offer available Tuesday to Thursday between 4pm and 6pm (excludes festive period and bank holidays).",
+          "priceText": "£29.75",
+          "priceMin": 29.75,
+          "priceMax": 29.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Deal"
+          ]
+        },
+        {
+          "name": "Vegetarian Menu (Lunch / Dinner)",
+          "description": "Includes unlimited hot and cold sides plus one choice of Vegetarian Lasagna, Pea Risotto, or Tomato Gnocchi (£19.75 lunch, £29.75 dinner).",
+          "priceText": "£19.75–£29.75",
+          "priceMin": 19.75,
+          "priceMax": 29.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        },
+        {
+          "name": "Prawn Skewers (with Unlimited Sides)",
+          "description": "Charcoal-grilled prawn skewers served with unlimited hot and cold Brazilian side dishes.",
+          "priceText": "£27.75",
+          "priceMin": 27.75,
+          "priceMax": 27.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pescatarian"
+          ]
+        },
+        {
+          "name": "Grilled Salmon (with Unlimited Sides)",
+          "description": "Grilled salmon fillet served with unlimited hot and cold Brazilian side dishes.",
+          "priceText": "£27.75",
+          "priceMin": 27.75,
+          "priceMax": 27.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pescatarian"
+          ]
+        },
+        {
+          "name": "Pan-Fried Sea Bass (with Unlimited Sides)",
+          "description": "Pan-fried sea bass fillet accompanied by unlimited hot and cold Brazilian side dishes.",
+          "priceText": "£27.75",
+          "priceMin": 27.75,
+          "priceMax": 27.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pescatarian"
+          ]
+        },
+        {
+          "name": "Children's Rodízio (Ages 9–11)",
+          "description": "Rodízio menu for children aged 9 to 11. Children under 9 eat free all day every day (one child per paying adult); ages 12+ pay full price.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rodizio-lunch-cuts",
+      "title": "Rodízio Cuts — Lunch & Evening Selection",
+      "description": "Charcoal-grilled cuts carved tableside during both lunch and evening rodízio service. Included in the all-inclusive rodízio price.",
+      "items": [
+        {
+          "name": "Picanha (Cap of Rump)",
+          "description": "Bem Brasil's signature Brazilian cut of cap of rump steak, seasoned simply and roasted over charcoal.",
+          "priceText": "Included in Rodízio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Alcatra (Rump Steak)",
+          "description": "28-day dry-aged rump steak, charcoal-grilled and carved to order. Available in the Halal lunch selection.",
+          "priceText": "Included in Rodízio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Alcatra com Pimenta (Rump Steak with Chilli)",
+          "description": "Tender rump steak medallions prepared with a chilli marinade. Available in the Halal lunch selection.",
+          "priceText": "Included in Rodízio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy",
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Frango com Limão (Chicken Drumstick with Lemon)",
+          "description": "Chicken drumsticks marinated in citrus and herbs (contains mustard and gluten). Available in the Halal lunch selection.",
+          "priceText": "Included in Rodízio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Frango com Pimenta (Chicken with Chilli)",
+          "description": "Charcoal-grilled chicken thighs marinated with chilli. Available in the Halal lunch selection.",
+          "priceText": "Included in Rodízio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy",
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Linguiça (Brazilian Pork Sausage)",
+          "description": "Savoury, crispy traditional Brazilian pork sausage cooked over charcoal.",
+          "priceText": "Included in Rodízio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Presunto Defumado (Smoked Gammon)",
+          "description": "Marbled cut of smoked gammon roasted on skewers for a rich smoky flavour.",
+          "priceText": "Included in Rodízio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pernil de Cordeiro (Leg of Lamb)",
+          "description": "Tender leg of lamb marinated in a herb-rich house recipe. Available in the Halal lunch selection.",
+          "priceText": "Included in Rodízio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Abacaxi com Canela (Pineapple with Cinnamon)",
+          "description": "Charcoal-roasted pineapple glazed with cinnamon, served tableside as a sweet palate cleanser.",
+          "priceText": "Included in Rodízio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pão de Alho (Garlic Bread)",
+          "description": "Artisan baguette coated in garlic, mayonnaise, and herbs, grilled over charcoal.",
+          "priceText": "Included in Rodízio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "rodizio-evening-cuts",
+      "title": "Rodízio Cuts — Evening Selection Additions",
+      "description": "Additional charcoal-grilled cuts served during evening rodízio dinner alongside the full Lunch Selection.",
+      "items": [
+        {
+          "name": "Picanha com Alho (Cap of Rump with Garlic)",
+          "description": "Medallions of signature Picanha steak roasted with fresh garlic.",
+          "priceText": "Included in Dinner",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Dinner"
+          ]
+        },
+        {
+          "name": "Frango com Bacon (Chicken and Bacon)",
+          "description": "Bacon-wrapped chicken breast grilled over charcoal.",
+          "priceText": "Included in Dinner",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Dinner"
+          ]
+        },
+        {
+          "name": "Maminha com Queijo (Steak and Cheese)",
+          "description": "Lean rump tail stuffed with melted mozzarella cheese. Available in the Halal evening selection.",
+          "priceText": "Included in Dinner",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Dinner",
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Coração de Frango (Chicken Hearts)",
+          "description": "Traditional Brazilian churrasco delicacy roasted on skewers. Available in the Halal evening selection.",
+          "priceText": "Included in Dinner",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Dinner",
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Contra-Filé (Black Angus Sirloin Steak)",
+          "description": "Richly flavoured Black Angus sirloin steak with a crisp fat cap. Available in the Halal evening selection.",
+          "priceText": "Included in Dinner",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Dinner",
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Bife Ancho (Rib-Eye Steak)",
+          "description": "Generously marbled rib-eye steak carved tableside. Available in the Halal evening selection.",
+          "priceText": "Included in Dinner",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Dinner",
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Lombo de Porco com Parmesão (Pork Loin with Parmesan)",
+          "description": "Pork loin medallions coated in parmesan cheese and roasted over charcoal.",
+          "priceText": "Included in Dinner",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Dinner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unlimited-sides",
+      "title": "Unlimited Hot & Cold Brazilian Sides",
+      "description": "Ordered at the table and included unlimited with all rodízio, vegetarian, and fish menus (Bem Brasil recommends starting with 4 sides per person).",
+      "items": [
+        {
+          "name": "Feijoada (Black Bean & Pork Stew)",
+          "description": "Traditional slow-cooked Brazilian black bean and pork stew.",
+          "priceText": "Included",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pão de Queijo (Brazilian Cheese Bread)",
+          "description": "Warm baked Brazilian cheese bread rolls (contains egg and milk).",
+          "priceText": "Included",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Polenta Frita (Deep-Fried Polenta)",
+          "description": "Crisp golden deep-fried polenta batons.",
+          "priceText": "Included",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Arroz Branco (Boiled Rice)",
+          "description": "Steamed white rice, a traditional pairing with feijoada and beef stew.",
+          "priceText": "Included",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Batata Frita (French Fries)",
+          "description": "Classic hot French fries served to the table.",
+          "priceText": "Included",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Purê de Batata Doce (Sweet Potato Mash)",
+          "description": "Creamy mashed sweet potato (contains milk).",
+          "priceText": "Included",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Banana Frita (Deep-Fried Banana)",
+          "description": "Sweet breaded deep-fried banana slices.",
+          "priceText": "Included",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Farofa (Toasted Cassava Flour)",
+          "description": "Savoury toasted cassava flour condiment, traditionally sprinkled over rice and beans.",
+          "priceText": "Included",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Brazilian Desserts",
+      "description": "Classic Brazilian puddings, cakes, ice cream, and Cheshire farm sorbets priced individually outside the rodízio package.",
+      "items": [
+        {
+          "name": "Pudim de Leite",
+          "description": "Traditional Brazilian condensed-milk caramel pudding.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mousse de Maracujá",
+          "description": "Light and tangy Brazilian passion fruit mousse.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesecake de Goiabada",
+          "description": "Creamy cheesecake topped with sweet Brazilian guava coulis.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bolo de Chocolate",
+          "description": "Warm chocolate fudge cake served with vanilla ice cream.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ice Cream (3 Scoops)",
+          "description": "Three scoops chosen from vanilla, chocolate, and strawberry.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheshire Farm Sorbet (3 Scoops)",
+          "description": "Three scoops chosen from lemon, mango, passion fruit, and raspberry.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cocktails-and-caipirinhas",
+      "title": "Caipirinhas & Cocktails",
+      "description": "Signature Brazilian cachaça cocktails, classics, and non-alcoholic serves.",
+      "items": [
+        {
+          "name": "Classic Caipirinha",
+          "description": "Brazil's national cocktail made with cachaça, fresh muddled limes, and sugar.",
+          "priceText": "£9.25",
+          "priceMin": 9.25,
+          "priceMax": 9.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Flavoured Caipirinha",
+          "description": "Cachaça cocktail available in strawberry, raspberry, lemon, mango, passion fruit, coconut, pineapple, or peach.",
+          "priceText": "£9.75",
+          "priceMin": 9.75,
+          "priceMax": 9.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Porn Star Martini",
+          "description": "Stolichnaya vanilla vodka, Passoã, vanilla syrup, pineapple juice, passion fruit purée, and a Prosecco shot.",
+          "priceText": "£9.75",
+          "priceMin": 9.75,
+          "priceMax": 9.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Brazilian Punch",
+          "description": "Cachaça, pineapple juice, passion fruit juice, vanilla syrup, and lime juice topped with Guaraná.",
+          "priceText": "£9.75",
+          "priceMin": 9.75,
+          "priceMax": 9.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Copacabana",
+          "description": "Cachaça blended with pineapple juice, coconut cream, and coconut syrup.",
+          "priceText": "£9.75",
+          "priceMin": 9.75,
+          "priceMax": 9.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Non-Alcoholic Cocktail",
+          "description": "Alcohol-free versions of selected Bem Brasil cocktails prepared to order.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Alcohol-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beers-wines-and-soft-drinks",
+      "title": "Beers, Wines, Soft Drinks & Coffee",
+      "description": "Brazilian and international beers, South American and European wines, Guaraná soft drinks, and Brazilian espresso.",
+      "items": [
+        {
+          "name": "Favela Lager (Gluten-Free, 330ml)",
+          "description": "Brazilian 5% ABV gluten-free bottled lager.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rio Lager (Draught Half / Pint)",
+          "description": "4.0% ABV draught lager (£2.75 half pint, £5.25 pint).",
+          "priceText": "£2.75–£5.25",
+          "priceMin": 2.75,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Healy & Gray Malbec (Argentina)",
+          "description": "High-altitude Argentine Malbec with plum, cherry, and blackberry notes (175ml £9.25, 250ml £12.50, bottle £32.95).",
+          "priceText": "£9.25–£32.95",
+          "priceMin": 9.25,
+          "priceMax": 32.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Guaraná (Bottled Soft Drink)",
+          "description": "Traditional sweet Brazilian fizzy drink made with guaraná berry extract.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bottled Cola (330ml)",
+          "description": "330ml glass bottle of Coca-Cola, Diet Coke, or Coca-Cola Zero.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Brazilian Espresso (Single / Double)",
+          "description": "Single (£2.50) or double (£3.00) shot of Brazilian coffee.",
+          "priceText": "£2.50–£3.00",
+          "priceMin": 2.5,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "how-bem-brasil-works",
+      "title": "How the Bem Brasil Rodízio Experience Works",
+      "paragraphs": [
+        "Bem Brasil follows the traditional southern Brazilian churrascaria format. Guests receive a two-sided table disc: flip it to green when you want Passadores to carve charcoal-grilled meats directly onto your plate, and turn it to red whenever you want to pause.",
+        "Unlike buffet-style rodízios, all hot and cold side dishes at Bem Brasil—including feijoada, pão de queijo, polenta frita, farofa, and salads—are ordered at the table and served unlimited as part of the set menu price."
+      ],
+      "bullets": [
+        "Weekday lunch (Mon–Fri, 12pm–4pm) is £24.75 and includes 10 lunch cuts plus unlimited sides.",
+        "Happy Mondays (from 4pm) and Happy Hour (Tue–Thu, 4pm–6pm) offer evening rodízio for £29.75 instead of £39.75.",
+        "Children under 9 eat free all day every day (one child per paying adult), and ages 9–11 pay £15.75."
+      ]
+    },
+    {
+      "id": "dietary-and-halal",
+      "title": "Halal, Vegetarian & Allergen Options at Bem Brasil",
+      "paragraphs": [
+        "Bem Brasil offers a dedicated Halal meat selection across both lunch and dinner services, as well as separate Vegetarian and Fish menus that include unlimited hot and cold side dishes.",
+        "Because Bem Brasil operates two UK restaurants (below England's 250-employee calorie-labelling threshold), official calorie counts are not published on the menu. Allergens are clearly marked on the official menu for every cut and side."
+      ],
+      "bullets": [
+        "Halal Lunch cuts: Leg of Lamb, Chilli Chicken, Lemon Chicken, Rump Steak, and Rump Steak with Chilli.",
+        "Halal Evening additions: Steak and Cheese, Rib-Eye, Chicken Hearts, and Sirloin Steak.",
+        "Vegetarian menu (£19.75 lunch / £29.75 dinner) includes unlimited sides plus Vegetarian Lasagna, Pea Risotto, or Tomato Gnocchi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is Bem Brasil rodízio in 2026?",
+      "answer": "Weekday rodízio lunch (Monday–Friday, 12pm–4pm) costs £24.75, while weekend and bank holiday lunch is £29.75. Standard evening rodízio dinner (Tuesday–Sunday from 4pm) is £39.75, with discounted £29.75 sessions on Happy Mondays (from 4pm) and Tuesday–Thursday Happy Hour (4pm–6pm)."
+    },
+    {
+      "question": "Does Bem Brasil serve halal meat?",
+      "answer": "Yes. Bem Brasil offers a dedicated Halal selection including Leg of Lamb, Chilli Chicken, Lemon Chicken, Rump Steak, and Rump Steak with Chilli at lunch, plus Steak and Cheese, Rib-Eye, Chicken Hearts, and Sirloin Steak in the evening. Inform your server on arrival so Passadores serve from the halal selection."
+    },
+    {
+      "question": "What are the vegetarian and pescatarian options at Bem Brasil?",
+      "answer": "Vegetarians can order the Vegetarian Menu (£19.75 lunch / £29.75 dinner), which includes unlimited sides plus a choice of Vegetarian Lasagna, Pea Risotto, or Tomato Gnocchi. Pescatarians can choose Prawn Skewers, Grilled Salmon, or Pan-Fried Sea Bass for £27.75 with unlimited sides."
+    },
+    {
+      "question": "Do kids eat free at Bem Brasil?",
+      "answer": "Yes. Children under 9 eat free all day every day (one child per paying adult). Children aged 9 to 11 pay £15.75, and ages 12 and over pay the full adult price."
+    },
+    {
+      "question": "Does Bem Brasil publish calorie counts?",
+      "answer": "No. Bem Brasil operates two UK sites (Manchester and Liverpool), so it falls below England's 250-employee mandatory calorie-labelling threshold and does not publish per-dish kcal values."
+    },
+    {
+      "question": "Where are Bem Brasil's UK restaurants located?",
+      "answer": "Bem Brasil has two UK restaurants: 118–124 Deansgate in Manchester (M3 2GQ) and 47–49 Hanover Street in Liverpool (L1 3DN)."
+    }
+  ],
+  "locations": {
+    "summary": "Bem Brasil operates two city-centre Brazilian rodízio restaurants in North West England—one on Deansgate in Manchester and one on Hanover Street in Liverpool. Both serve lunch from 12pm to 4pm and evening rodízio dinner from 4pm daily.",
+    "branches": [
+      "Manchester Deansgate — 118–124 Deansgate, Manchester, M3 2GQ",
+      "Liverpool — 47–49 Hanover Street, Liverpool, L1 3DN"
+    ]
+  },
+  "relatedSlugs": [
+    "fazenda",
+    "rio-steakhouse",
+    "miller-and-carter",
+    "hawksmoor"
+  ],
+  "sources": [
+    "https://www.bembrasilrestaurants.com/menu/",
+    "https://www.bembrasilrestaurants.com/"
+  ],
+  "stats": {
+    "totalItems": 53,
+    "totalSections": 7,
+    "minPrice": 2.5,
+    "maxPrice": 39.75,
+    "avgMainPrice": 18.61,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 16,
+    "veganCount": 1,
+    "gfCount": 1
+  }
+}

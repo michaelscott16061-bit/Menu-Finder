@@ -1,0 +1,696 @@
+{
+  "slug": "shakeaway",
+  "legacySlug": null,
+  "name": "Shakeaway",
+  "cuisine": "Desserts, Gelato & Shakes",
+  "cuisineSlug": "desserts-gelato-and-shakes",
+  "subCuisines": [
+    "Custom Milkshakes",
+    "Fruit Smoothies",
+    "Frozen Yoghurt & Shaved Ice"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£8",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Shakeaway UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Shakeaway UK menu with 38 custom milkshakes, famous named shakes, smoothies, fat-free frozen yoghurt, shaved ice & 2026 GBP prices.",
+  "summary": "Shakeaway is a British-founded milkshake bar chain launched in Bournemouth in 1999, famous for blending over 180 real chocolate bars, biscuits, sweets, cakes, and fresh fruit into made-to-order milkshakes, smoothies, fat-free frozen yoghurt desserts, and shaved ice. Most regular milkshakes and fruit smoothies cost around £5.50 (large £6.50), with vegan oat and soya bases available at no extra charge and extra ingredients adding around £0.90.",
+  "sections": [
+    {
+      "id": "size-and-bases",
+      "title": "Create Your Own Milkshakes & Bases",
+      "description": "Pick your cup size and base—standard ice cream, 100% fat-free frozen yoghurt, or dairy-free oat/soya—then blend with your chosen ingredients from the 180+ flavour wall.",
+      "items": [
+        {
+          "name": "Regular Milkshake (Any Standard Flavour)",
+          "description": "Regular made-to-order milkshake blended with vanilla ice cream, milk, and your chosen flavour.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "560–780 kcal",
+          "calories": 670,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Large Milkshake (Any Standard Flavour)",
+          "description": "Large hand-blended milkshake with ice cream, milk, and your choice from the flavour wall.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "780–1080 kcal",
+          "calories": 930,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Junior / Kids' Milkshake",
+          "description": "Smaller child-sized milkshake made to order with your chosen flavour.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Vegan Oat or Soya Milkshake (Regular)",
+          "description": "Plant-based regular shake made with dairy-free oat or soya base and vegan-friendly wall ingredients.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fit & Healthy Fat-Free Frozen Yoghurt Shake (Regular)",
+          "description": "Lighter regular shake blended with 100% fat-free frozen yoghurt instead of ice cream.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Milkshake (Regular)",
+          "description": "Signature Shakeaway warming hot shake steamed with your favourite chocolate bar or biscuit.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chocolate-and-biscuit-shakes",
+      "title": "Chocolate, Biscuit & Famous Named Shakes",
+      "description": "Popular chocolate bar, biscuit, and signature named combinations from Shakeaway's Choco and Biscuity ranges. Prices shown are Regular to Large.",
+      "items": [
+        {
+          "name": "Dave (Famous Named Shake)",
+          "description": "Shakeaway's bestselling named shake blending Ferrero Rocher and Kinder Bueno, topped with crumbled Cadbury Flake.",
+          "priceText": "£5.90–£6.90",
+          "priceMin": 5.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Ferrero Rocher Milkshake",
+          "description": "Whole Ferrero Rocher hazelnut chocolates blended into a thick, creamy shake.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kinder Bueno Milkshake",
+          "description": "Smooth hazelnut cream and crispy wafer Kinder Bueno bar spun with ice cream and milk.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Oreo Milkshake",
+          "description": "Classic chocolate Oreo sandwich biscuits blended with vanilla ice cream.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Lotus Biscoff Milkshake",
+          "description": "Caramelised Lotus Biscoff biscuits spun into a rich, spiced biscuit milkshake.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Maltesers Milkshake",
+          "description": "Crispy malted honeycomb Maltesers blended into a velvety chocolate-malt shake.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Aero Mint Milkshake",
+          "description": "Bubbly peppermint Aero chocolate bar blended with cold milk and ice cream.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Terry's Chocolate Orange Milkshake",
+          "description": "Zesty orange-flavoured milk chocolate segments blended into a thick shake.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Nutella Milkshake",
+          "description": "Rich chocolate-hazelnut Nutella spread spun smooth with ice cream.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Snickers Milkshake",
+          "description": "Roasted peanuts, caramel, nougat, and milk chocolate blended to order.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sweety-cakey-and-luxury-shakes",
+      "title": "Sweety, Cakey, Soda & Luxury Shakes",
+      "description": "Sweet-shop favourites, real cake shakes, fizzy soda floats, and indulgent luxury creations.",
+      "items": [
+        {
+          "name": "Skittles Milkshake",
+          "description": "Rainbow fruit-flavoured Skittles sweets blended into a bright, fruity shake.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Red Velvet Cake Luxury Shake",
+          "description": "Real red velvet sponge cake blended into a creamy luxury milkshake.",
+          "priceText": "£5.90–£6.90",
+          "priceMin": 5.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Fudge Brownie Shake",
+          "description": "Rich chocolate fudge brownie pieces blended into a thick dessert shake.",
+          "priceText": "£5.90–£6.90",
+          "priceMin": 5.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salted Caramel Luxury Shake",
+          "description": "Indulgent luxury milkshake swirled with sweet and salty caramel.",
+          "priceText": "£5.90–£6.90",
+          "priceMin": 5.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Millionaire's Milkshake",
+          "description": "Showstopping luxury shake finished with real 23-carat edible gold leaf.",
+          "priceText": "£7.50–£8.50",
+          "priceMin": 7.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Fizzy Soda Shake (Coca-Cola or Fanta)",
+          "description": "Classic ice-cream float style shake made with real Coca-Cola or Fanta Orange Zero.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fruitastic-smoothies-and-fit",
+      "title": "Fruitastic Smoothies & Fit & Healthy",
+      "description": "Lighter real-fruit smoothies blended with special crunchy ice, plus low-fat Fit & Healthy shakes.",
+      "items": [
+        {
+          "name": "Fruit Shake (Regular)",
+          "description": "Lower-calorie regular shake blended with fresh fruit such as strawberry, banana, mango, or berries.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "320–420 kcal",
+          "calories": 370,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Charlie Smoothie (Strawberry & Banana)",
+          "description": "Real fruit smoothie blending fresh strawberries and banana with crunchy ice.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Peach & Pineapple Fruitastic Smoothie",
+          "description": "Refreshing tropical fruit smoothie made with real peach, pineapple, and crunchy ice.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango & Passion Fruit Smoothie",
+          "description": "Vibrant mango and passion fruit smoothie blended to order with crunchy ice.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ivy (Fit & Healthy Shake)",
+          "description": "Low-fat shake made with 100% fat-free frozen yoghurt, crunchy ice, kale, banana, and mango.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "frozen-yoghurt-and-shaved-ice",
+      "title": "100% Fat-Free Frozen Yoghurt & Shaved Ice",
+      "description": "Available at selected UK stores: hand-blended 100% fat-free frozen yoghurt desserts and natural fruit purée shaved ice at under 160 kcal per serving.",
+      "items": [
+        {
+          "name": "Custom Frozen Yoghurt Dessert",
+          "description": "100% fat-free frozen yoghurt hand-blended with your choice of fresh fruit, biscuits, or chocolate.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Megan Frozen Yoghurt",
+          "description": "Signature 100% fat-free frozen yoghurt dessert blended with mango and peaches.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Alice Shaved Ice",
+          "description": "All-natural mango and strawberry fruit purée shaved ice topped with fresh kiwi and pineapple (under 160 kcal).",
+          "priceText": "£4.50–£5.20",
+          "priceMin": 4.5,
+          "priceMax": 5.2,
+          "caloriesText": "160 kcal",
+          "calories": 160,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Polly Shaved Ice",
+          "description": "Raspberry and cherry fruit purée shaved ice topped with fresh strawberries and blueberries (under 160 kcal).",
+          "priceText": "£4.50–£5.20",
+          "priceMin": 4.5,
+          "priceMax": 5.2,
+          "caloriesText": "160 kcal",
+          "calories": 160,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oscar Shaved Ice",
+          "description": "Pineapple and passion fruit shaved ice topped with fresh peach and blueberries (under 160 kcal).",
+          "priceText": "£4.50–£5.20",
+          "priceMin": 4.5,
+          "priceMax": 5.2,
+          "caloriesText": "160 kcal",
+          "calories": 160,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ralph Shaved Ice",
+          "description": "Zesty lemon and lime shaved ice topped with fresh pineapple and strawberries (under 160 kcal).",
+          "priceText": "£4.50–£5.20",
+          "priceMin": 4.5,
+          "priceMax": 5.2,
+          "caloriesText": "160 kcal",
+          "calories": 160,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "snacks-and-extras",
+      "title": "Lower-Fat Fries & Shake Extras",
+      "description": "Crispy lower-fat fries at selected stores plus extra mix-ins, cream, and thick-shake upgrades.",
+      "items": [
+        {
+          "name": "Crispy Lower-Fat Fries",
+          "description": "Shakeaway's oven-style crispy lower-fat fries available at selected UK stores.",
+          "priceText": "£3.20–£3.90",
+          "priceMin": 3.2,
+          "priceMax": 3.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Extra Flavour / Ingredient",
+          "description": "Add a second chocolate bar, sweet, biscuit, or fruit ingredient to any shake.",
+          "priceText": "£0.90",
+          "priceMin": 0.9,
+          "priceMax": 0.9,
+          "caloriesText": "60–250 kcal",
+          "calories": 150,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Whipped Cream Topping",
+          "description": "Swirl of freshly whipped cream on top of your shake.",
+          "priceText": "£0.70",
+          "priceMin": 0.7,
+          "priceMax": 0.7,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Thick Shake Upgrade",
+          "description": "Extra scoop of ice cream or frozen yoghurt for a thicker consistency.",
+          "priceText": "£0.80",
+          "priceMin": 0.8,
+          "priceMax": 0.8,
+          "caloriesText": "140 kcal",
+          "calories": 140,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Popping Bubbles / Extra Topping",
+          "description": "Add popping boba bubbles, sprinkles, crushed flake, or marshmallows.",
+          "priceText": "£0.70–£0.90",
+          "priceMin": 0.7,
+          "priceMax": 0.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "how-shakeaway-pricing-and-dietary-work",
+      "title": "How Pricing, Calories & Vegan Options Work at Shakeaway UK",
+      "paragraphs": [
+        "Shakeaway's core menu is priced primarily by cup size rather than by individual flavour: a standard regular shake is typically £5.50 and a large is £6.50, with over 180 chocolate bars, sweets, biscuits, cakes, and fresh fruit available on the ingredient wall. Adding an extra ingredient costs around £0.90, whipped cream £0.70, and a thick-shake upgrade £0.80.",
+        "Because every milkshake is blended to order from whole confectionery bars and bespoke combinations, Shakeaway does not publish an official item-by-item UK calorie table. Independent UK menu tracking puts a standard regular chocolate-bar shake at roughly 560–780 kcal (and a large at 780–1,080 kcal), while fruit shakes sit closer to 320–420 kcal and Shakeaway's official shaved ice range is under 160 kcal per serving."
+      ],
+      "bullets": [
+        "Dairy-free oat and soya shake bases are available at no extra charge, pairing with vegan-friendly ingredients such as Oreos, Lotus Biscoff, Skittles, and fresh fruit.",
+        "Gluten-free and reduced-sugar ice cream bases are also promoted on Shakeaway's UK menu, though blenders handle nuts, dairy, soya, and wheat—speak to staff in store about allergen cleaning procedures.",
+        "Shakeaway is a franchised estate, so prices, seasonal menus, and side items (frozen yoghurt, shaved ice, fries) vary by branch."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a Shakeaway milkshake in the UK?",
+      "answer": "A standard regular Shakeaway milkshake typically costs around £5.50 and a large costs £6.50, while a junior/kids' shake is around £4.20. Extra ingredients cost roughly £0.90 each and whipped cream is £0.70. Prices can vary slightly between franchised high-street and coastal branches."
+    },
+    {
+      "question": "What is the most famous Shakeaway milkshake?",
+      "answer": "The 'Dave' is Shakeaway's best-known Named Shake, blending Ferrero Rocher and Kinder Bueno with crumbled Cadbury Flake on top. Other named shakes include Ben, Colin, Josie, Arnie, and Farah."
+    },
+    {
+      "question": "Does Shakeaway do vegan and dairy-free milkshakes?",
+      "answer": "Yes. Shakeaway offers dairy-free oat and soya milk bases at no extra cost, along with vegan-friendly wall ingredients such as Oreos, Lotus Biscoff, Skittles, and fresh fruit, plus all-natural Fruitastic Smoothies and Shaved Ice."
+    },
+    {
+      "question": "How many calories are in a Shakeaway milkshake?",
+      "answer": "Shakeaway does not publish an official full calorie chart for custom combinations. Typical estimates are around 560–780 kcal for a regular chocolate-bar shake, 780–1,080 kcal for a large, and 320–420 kcal for a regular fruit shake. Shakeaway's natural fruit shaved ice is officially under 160 kcal per serving."
+    },
+    {
+      "question": "Does Shakeaway have gluten-free or low-fat options?",
+      "answer": "Yes. Shakeaway offers 100% fat-free frozen yoghurt bases, reduced-sugar ice cream, Fit & Healthy shakes, real fruit smoothies, and gluten-free ingredient options. Inform staff before ordering if you have coeliac disease or a food allergy so equipment can be cleaned."
+    },
+    {
+      "question": "Where are Shakeaway stores located in the UK?",
+      "answer": "Shakeaway operates franchised milkshake bars primarily across southern and central England and selected regional shopping centres, including Southampton (The Marlands), Bournemouth, Poole, Brighton, Kingston, Watford, Milton Keynes, Basingstoke, Crawley, Lakeside, and Meadowhall (Sheffield)."
+    }
+  ],
+  "locations": {
+    "summary": "Shakeaway operates franchised UK milkshake bars weighted towards southern England, coastal towns, and major shopping centres—including Bournemouth (where the brand was founded in 1999), Southampton, Poole, Brighton, Kingston, Watford, Milton Keynes, Crawley, Lakeside, and Sheffield. Because the estate is franchised, individual branch availability and winter opening hours can change.",
+    "branches": [
+      "Unit 7, The Marlands Shopping Centre, Civic Centre Road, Southampton, SO14 7SJ — Popular shopping-centre bar with seating.",
+      "Bournemouth Town Centre, Dorset — Birthplace of Shakeaway (founded 1999).",
+      "The Dolphin Centre, Poole, Dorset — Busy Dorset shopping centre branch.",
+      "Lakeside Shopping Centre, West Thurrock Way, Grays, RM20 2ZP — Major Essex shopping destination.",
+      "Meadowhall Centre, Sheffield, S9 1EP — Northern England shopping centre store."
+    ]
+  },
+  "relatedSlugs": [
+    "creams-cafe",
+    "kaspas-desserts",
+    "heavenly-desserts",
+    "millies-cookies"
+  ],
+  "sources": [
+    "https://www.shakeaway.com/index.php/menu/uk",
+    "https://www.shakeaway.com/index.php/menu/main-menu",
+    "https://www.shakeaway.com/index.php/menu/famous-named-shakes",
+    "https://www.shakeaway.com/index.php/all-stores",
+    "https://menuverse.uk/shakeaway-menu/",
+    "https://www.menuu.co.uk/restaurants/shakeaway"
+  ],
+  "stats": {
+    "totalItems": 38,
+    "totalSections": 6,
+    "minPrice": 0.7,
+    "maxPrice": 7.5,
+    "avgMainPrice": 7,
+    "avgCalories": 308,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 38,
+    "veganCount": 9,
+    "gfCount": 10
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "slug": "original-patty-men",
+  "legacySlug": null,
+  "name": "Original Patty Men",
+  "cuisine": "Burgers & Fast Food",
+  "cuisineSlug": "burgers-and-fast-food",
+  "subCuisines": [
+    "Craft Burgers",
+    "Fried Chicken",
+    "American Diner"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£22",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Original Patty Men Menu & Prices UK (2026) | Birmingham Burgers | MenuFinder",
+  "metaDescription": "Browse the latest Original Patty Men (OPM) Birmingham menu with verified GBP prices for dry-aged beef burgers, fried chicken slammers, vegan burgers, O.D.B fries, and wings.",
+  "summary": "Original Patty Men (OPM) is a cult independent Birmingham craft burger group founded in Digbeth, now operating across Digbeth (Shaw's Passage), The British Oak in Stirchley, and St Paul's Market in the Jewellery Quarter. Best known for dry-aged Longhorn beef patties, free-range fried chicken slammers, and loaded O.D.B fries, burgers typically cost £11.50–£14.00 and sides £3.00–£8.50 (prices below reflect verified UK delivery menus; dine-in prices may be slightly lower).",
+  "sections": [
+    {
+      "id": "beef-and-chicken-burgers",
+      "title": "Aged Beef & Free-Range Chicken Burgers",
+      "description": "Dry-aged beef patties and free-range fried chicken thigh burgers served in toasted buns. Gluten-free buns are available on request in-restaurant.",
+      "items": [
+        {
+          "name": "Cheezy-E",
+          "description": "Dry-aged beef patty, American cheese, shredded lettuce, fresh white onion, thick-cut pickle, and OPM Boss Man sauce.",
+          "priceText": "£11.50–£12.50",
+          "priceMin": 11.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Bacon Cheeseburger",
+          "description": "Dry-aged beef patty, streaky bacon, American cheese, red onion, lettuce, thick-cut pickle, ketchup, and American mustard.",
+          "priceText": "£12.75–£13.50",
+          "priceMin": 12.75,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Pineapple Express",
+          "description": "Dry-aged Longhorn beef patty, streaky maple-coated bacon, cheddar cheese, lettuce, Roquito chilli peppers, fresh tomato, and pineapple hot sauce.",
+          "priceText": "£13.00–£14.00",
+          "priceMin": 13,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Fried Mortadella Burger",
+          "description": "Dry-aged beef patty topped with sliced grilled Mortadella, American and Swiss cheese, mustard mayo, house-made sauerkraut, and thick-cut sweet cure pickles.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Alabama Slammer",
+          "description": "Deep-fried free-range boneless chicken thigh served with lime and ginger slaw and your choice of Alabama white BBQ sauce or Frank's hot sauce.",
+          "priceText": "£12.00–£12.50",
+          "priceMin": 12,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Louisiana Slammer",
+          "description": "Crispy deep-fried free-range chicken thigh tossed in Louisiana spice mix, topped with chilli honey butter, sweet thick-cut pickles, and lemon pepper mayo in a brioche bun.",
+          "priceText": "£12.25–£13.00",
+          "priceMin": 12.25,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "veggie-and-vegan-burgers",
+      "title": "Vegetarian & Vegan Burgers",
+      "description": "Dedicated plant-based and vegetarian burgers, including OPM's panko mushroom po'boy sub and vegan Impossible schnitzel tower.",
+      "items": [
+        {
+          "name": "Po Money, Po Mushroom",
+          "description": "Po'boy-style panko-breaded mushrooms served in a soft sub roll with American cheese, lettuce, onion, tomato, Cajun Boss Man sauce, and Frank's hot sauce.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Vegan One",
+          "description": "Crispy fried tofu, vegan cheese, lettuce, white onion, tomato, and vegan sriracha mayo in a glazed vegan bun.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Tower",
+          "description": "Spiced Impossible vegan schnitzel topped with vegan American cheese, a panko-fried hash brown, iceberg lettuce, salsa or chilli sauce, and vegan garlic mayo.",
+          "priceText": "£11.50–£12.00",
+          "priceMin": 11.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wings-and-nuggets",
+      "title": "Free-Range Chicken Wings & Nuggets",
+      "description": "Crispy free-range chicken thigh nuggets and wings coated in OPM's house glazes.",
+      "items": [
+        {
+          "name": "Boneless Nuggz 'n' Harmony",
+          "description": "Deep-fried free-range chicken thigh nuggets tossed in Old Bay seasoning and served with Cajun Boss Man sauce, Frank's hot sauce, and spring onions.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Buffalo Wings (6 pcs)",
+          "description": "Six crispy free-range chicken wings tossed in hot buffalo sauce, topped with chives, and served with blue cheese dressing.",
+          "priceText": "£8.00–£8.50",
+          "priceMin": 8,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "BBQ Wings",
+          "description": "Crispy free-range chicken wings smothered in OPM BBQ sauce and topped with sour cream and chives.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Alabama Wings",
+          "description": "Crispy free-range chicken wings coated in Alabama white BBQ sauce with Frank's hot sauce, spring onions, and crispy fried onions.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fries-and-sides",
+      "title": "Skin-On Fries, Loaded Fries & Sides",
+      "description": "Crispy triple-cooked skin-on fries, OPM's signature loaded O.D.B and Alabama fries, and house lime-coriander slaw.",
+      "items": [
+        {
+          "name": "Naked Fries",
+          "description": "Crispy skin-on fries seasoned simply with salt.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spiced Fries",
+          "description": "Crispy skin-on fries tossed in Original Patty Men's house spice mix.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Alabama Fries",
+          "description": "Skin-on fries topped with Alabama white BBQ sauce, Frank's hot sauce, chopped spring onions, and crispy fried onions.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "O.D.B Fries",
+          "description": "Crispy skin-on fries tossed in OPM spice mix and topped with creamy house slaw, sriracha mayonnaise, crispy fried onions, and spring onions.",
+          "priceText": "£5.55–£5.75",
+          "priceMin": 5.55,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "House Slaw",
+          "description": "Creamy shredded cabbage slaw finished with fresh lime and coriander.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sauces-and-dips",
+      "title": "House Sauces & Dips",
+      "description": "OPM's signature burger sauces, hot sauces, vegan dips, and classic condiments.",
+      "items": [
+        {
+          "name": "Boss Man Sauce",
+          "description": "Original Patty Men's house burger sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Alabama Sauce",
+          "description": "Creamy white BBQ sauce with black pepper and a vinegary bite.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "O.P.M BBQ Sauce",
+          "description": "Rich, spiced southern-style BBQ dipping sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sriracha Mayonnaise",
+          "description": "Creamy mayonnaise blended with chilli sriracha.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Vegan Sriracha Mayo",
+          "description": "Plant-based sriracha mayonnaise dip.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Frank's Hot Sauce",
+          "description": "Classic American cayenne pepper hot sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Pineapple Hot Sauce",
+          "description": "House green chilli and pineapple hot sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Blue Cheese Sauce",
+          "description": "Creamy, tangy blue cheese dipping sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Mayo",
+          "description": "Creamy garlic-infused mayonnaise dip.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Heinz Mayonnaise",
+          "description": "Classic Heinz mayonnaise pot.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Heinz Tomato Ketchup",
+          "description": "Classic Heinz tomato ketchup pot.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "French's American Mustard",
+          "description": "Classic yellow American mustard pot.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks",
+      "title": "Soft Drinks",
+      "description": "Chilled 330ml cans and bottled water. Dine-in venues also pour Siren Craft Brew beers on tap and cocktails (with Kilder bar next door in Digbeth).",
+      "items": [
+        {
+          "name": "Coca-Cola (330ml Can)",
+          "description": "Chilled 330ml can of Coca-Cola.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diet Coca-Cola (330ml Can)",
+          "description": "Chilled 330ml can of Diet Coke.",
+          "priceText": "£3.00–£3.50",
+          "priceMin": 3,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sprite (330ml Can)",
+          "description": "Chilled 330ml can of lemon-lime Sprite.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fanta (330ml Can)",
+          "description": "Chilled 330ml can of Fanta Orange.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Old Jamaica Ginger Beer (330ml Can)",
+          "description": "Chilled 330ml can of fiery Jamaican-style ginger beer.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still Water",
+          "description": "Bottled still water.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sparkling Water",
+          "description": "Bottled sparkling water.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dine-in-vs-delivery",
+      "title": "Dine-In Specials, Kilder Bar & Delivery Pricing",
+      "paragraphs": [
+        "Original Patty Men began as a Digbeth Dining Club street food trader before opening its permanent railway-arch restaurant on Shaw's Passage in Digbeth. Because OPM does not list prices on its official website menu, the GBP prices shown above are sourced from official Digbeth, Stirchley, and Stourbridge Deliveroo and Uber Eats listings—dine-in prices in-restaurant can be £1–£2 lower.",
+        "Dine-in menus at Digbeth and The British Oak also feature rotating monthly collaboration burgers, Buffalo Fries, Gravy Fries, Honey & Garlic BBQ Wings, Deep Fried Mars Bar, and four permanent Siren Craft Brew draught lines (plus natural wine and craft beer next door at OPM's sister bar, Kilder)."
+      ],
+      "bullets": [
+        "On Wednesdays and Thursdays at Digbeth, food is ordered and served inside sister bar Kilder next door (5 Shaw's Passage).",
+        "OPM's Digbeth flagship participates in First Table (50% off the food bill for early bookings when available).",
+        "St Paul's Market in Birmingham's Jewellery Quarter is OPM's newest food-hall kitchen."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegan, Vegetarian, Gluten-Free & Calorie Information",
+      "paragraphs": [
+        "Original Patty Men caters well to plant-based diners with The Vegan One (£11.50, crispy fried tofu) and the Vegan Tower (£11.50–£12.00, spiced Impossible schnitzel with hash brown), alongside vegan Naked Fries, Spiced Fries, and vegan dips including Pineapple Hot Sauce and Vegan Sriracha Mayo.",
+        "Gluten-free buns are available in-restaurant, though kitchens handle wheat, dairy, egg, and sesame so coeliac diners should check OPM's allergen guide with staff. As an independent Birmingham business under 250 employees, OPM does not publish per-dish calorie counts."
+      ],
+      "bullets": [
+        "Vegetarians can also order Po Money, Po Mushroom (£11.50), O.D.B Fries (£5.55–£5.75), Alabama Fries (£5.00), and House Slaw (£3.00).",
+        "All chicken used at Original Patty Men is free-range."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much do Original Patty Men burgers cost?",
+      "answer": "On official UK delivery menus (Deliveroo and Uber Eats), burgers range from £11.50 (Cheezy-E, Po Money Po Mushroom, The Vegan One) up to £14.00 (Pineapple Express, Fried Mortadella Burger). Fries cost £4.25–£5.75 and wings are £8.00–£8.50. Dine-in prices in Digbeth and Stirchley are typically slightly lower than delivery app prices."
+    },
+    {
+      "question": "Where are Original Patty Men's Birmingham locations?",
+      "answer": "OPM operates three Birmingham kitchens: its flagship restaurant at 9 Shaw's Passage in Digbeth (B5 5JG, next door to sister bar Kilder), The British Oak pub kitchen at 1364 Pershore Road in Stirchley (B30 2XS), and St Paul's Market at 4 Mary Ann Street in the Jewellery Quarter (B3 1RL)."
+    },
+    {
+      "question": "What vegan and vegetarian options does Original Patty Men have?",
+      "answer": "Vegan burgers include The Vegan One (crispy fried tofu, £11.50) and the Vegan Tower (spiced Impossible schnitzel and hash brown, £11.50–£12.00), plus Naked Fries, Spiced Fries, Pineapple Hot Sauce, and Vegan Sriracha Mayo. Vegetarians also have Po Money, Po Mushroom (£11.50), O.D.B Fries, and Alabama Fries."
+    },
+    {
+      "question": "Does Original Patty Men offer gluten-free buns?",
+      "answer": "Yes, gluten-free buns are available on request in-restaurant, though because OPM's kitchens handle gluten, dairy, and fried items, diners with severe allergies or coeliac disease should review the allergen information with staff before ordering."
+    },
+    {
+      "question": "Does Original Patty Men publish calories?",
+      "answer": "No. Original Patty Men is an independent Birmingham restaurant group below England's 250-employee calorie-labelling threshold and does not publish kcal figures."
+    },
+    {
+      "question": "Do I need to book a table at Original Patty Men?",
+      "answer": "Digbeth accepts online bookings for groups of 2 to 14 and holds tables for walk-ins (using a digital queue so you can wait with a drink next door at Kilder). The British Oak in Stirchley operates walk-in only with indoor and beer-garden seating."
+    }
+  ],
+  "locations": {
+    "summary": "Original Patty Men operates three Birmingham locations: its flagship restaurant under the railway arches in Digbeth (paired with sister craft beer bar Kilder), a pub kitchen at The British Oak in Stirchley, and a food-hall kitchen at St Paul's Market in the Jewellery Quarter.",
+    "branches": [
+      "Digbeth Flagship — 9 Shaw's Passage, Digbeth, Birmingham, B5 5JG",
+      "Stirchley — The British Oak, 1364 Pershore Road, Stirchley, Birmingham, B30 2XS",
+      "Jewellery Quarter — St Paul's Market, 4 Mary Ann Street, Birmingham, B3 1RL"
+    ]
+  },
+  "relatedSlugs": [
+    "honest-burger",
+    "five-guys",
+    "meatliquor",
+    "shake-shack"
+  ],
+  "sources": [
+    "https://www.originalpattymen.co.uk/menu",
+    "https://www.originalpattymen.co.uk/",
+    "https://deliveroo.co.uk/menu/birmingham/digbeth/original-patty-men-9-shaws-passage",
+    "https://www.ubereats.com/gb/store/original-patty-men-stirchley/rrlyiHJHT0uGWWY1BkWz1w"
+  ],
+  "stats": {
+    "totalItems": 37,
+    "totalSections": 6,
+    "minPrice": 1,
+    "maxPrice": 14,
+    "avgMainPrice": 10.94,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 24,
+    "veganCount": 16,
+    "gfCount": 7
+  }
+}
