@@ -1,0 +1,935 @@
+{
+  "slug": "mooboo",
+  "legacySlug": null,
+  "name": "Mooboo",
+  "cuisine": "Desserts, Bubble Tea & Sweets",
+  "cuisineSlug": "desserts-bubble-tea-and-sweets",
+  "subCuisines": [
+    "Bubble Tea",
+    "Boba",
+    "Matcha & Frappes"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£7",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Mooboo UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Mooboo UK bubble tea menu with 50 drinks and toppings, verified 2026 GBP prices, calorie counts, and vegan & dairy-free options.",
+  "summary": "Mooboo is the UK's largest specialist bubble tea chain, founded in Camden, London in 2012 and operating over 90 franchised stores across England and Scotland. Standard milk teas and fruit teas typically cost £4.70 to £5.50 for a regular cup, with oat or soya milk swaps, customisable ice and sugar levels, and toppings such as tapioca pearls and popping balls at £0.80 each.",
+  "sections": [
+    {
+      "id": "milk-teas",
+      "title": "Milk Teas",
+      "description": "Creamy bubble teas brewed with black, jasmine, or oolong tea, served hot or iced with optional soya or oat milk swaps. Calories reflect standard regular-size servings before toppings.",
+      "items": [
+        {
+          "name": "Mooboo Classic Milk Tea",
+          "description": "Signature Taiwanese-style black milk tea served hot or iced with customisable sugar and ice levels.",
+          "priceText": "£4.70–£5.30",
+          "priceMin": 4.7,
+          "priceMax": 5.3,
+          "caloriesText": "247 kcal",
+          "calories": 247,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Mooboo Jasmine Milk Tea",
+          "description": "Fragrant jasmine green tea blended into a smooth, creamy milk tea.",
+          "priceText": "£4.70–£5.30",
+          "priceMin": 4.7,
+          "priceMax": 5.3,
+          "caloriesText": "242 kcal",
+          "calories": 242,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Taro Milk Tea",
+          "description": "Sweet, nutty purple taro milk tea available with a caffeine-free base.",
+          "priceText": "£5.10–£5.50",
+          "priceMin": 5.1,
+          "priceMax": 5.5,
+          "caloriesText": "293 kcal",
+          "calories": 293,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Caffeine-free option"
+          ]
+        },
+        {
+          "name": "Brown Sugar Milk Tea",
+          "description": "Creamy milk tea swirled with caramelised brown sugar syrup; minimum 25% sweetness.",
+          "priceText": "£5.50–£5.99",
+          "priceMin": 5.5,
+          "priceMax": 5.99,
+          "caloriesText": "285 kcal",
+          "calories": 285,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Thai Milk Tea",
+          "description": "Spiced, fragrant Thai-style black tea blended with sweetened milk.",
+          "priceText": "£5.00–£5.50",
+          "priceMin": 5,
+          "priceMax": 5.5,
+          "caloriesText": "284 kcal",
+          "calories": 284,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Matcha Milk Tea",
+          "description": "Earthy Japanese green matcha whisked into smooth sweetened milk tea.",
+          "priceText": "£5.00–£5.40",
+          "priceMin": 5,
+          "priceMax": 5.4,
+          "caloriesText": "216 kcal",
+          "calories": 216,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Chocolate Milk Tea",
+          "description": "Rich cocoa flavour blended with freshly brewed milk tea.",
+          "priceText": "£5.10–£5.40",
+          "priceMin": 5.1,
+          "priceMax": 5.4,
+          "caloriesText": "228 kcal",
+          "calories": 228,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Milk Tea",
+          "description": "Classic black milk tea sweetened with buttery caramel syrup.",
+          "priceText": "£4.70–£5.30",
+          "priceMin": 4.7,
+          "priceMax": 5.3,
+          "caloriesText": "302 kcal",
+          "calories": 302,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coconut Milk Tea",
+          "description": "Smooth tropical coconut-flavoured milk tea served hot or over ice.",
+          "priceText": "£5.00–£5.30",
+          "priceMin": 5,
+          "priceMax": 5.3,
+          "caloriesText": "222 kcal",
+          "calories": 222,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Honeydew Melon Milk Tea",
+          "description": "Sweet honeydew melon flavour paired with chilled creamy milk tea.",
+          "priceText": "£5.00–£5.30",
+          "priceMin": 5,
+          "priceMax": 5.3,
+          "caloriesText": "244 kcal",
+          "calories": 244,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Milk Tea",
+          "description": "Fruity strawberry milk tea served chilled or hot.",
+          "priceText": "£5.10–£5.40",
+          "priceMin": 5.1,
+          "priceMax": 5.4,
+          "caloriesText": "299 kcal",
+          "calories": 299,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango Milk Tea",
+          "description": "Ripe mango-flavoured creamy milk tea served over ice.",
+          "priceText": "£5.10–£5.40",
+          "priceMin": 5.1,
+          "priceMax": 5.4,
+          "caloriesText": "267 kcal",
+          "calories": 267,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Peach Milk Tea",
+          "description": "Mellow peach-infused milk tea served chilled.",
+          "priceText": "£5.10–£5.40",
+          "priceMin": 5.1,
+          "priceMax": 5.4,
+          "caloriesText": "263 kcal",
+          "calories": 263,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oreo Milk Tea",
+          "description": "Signature milk tea topped and blended with crushed chocolate Oreo biscuit pieces.",
+          "priceText": "£5.70–£6.10",
+          "priceMin": 5.7,
+          "priceMax": 6.1,
+          "caloriesText": "397 kcal",
+          "calories": 397,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fruit-teas",
+      "title": "Fruit Teas",
+      "description": "Refreshing dairy-free fruit infusions served over ice with jasmine green tea, black tea, or a caffeine-free fruit base.",
+      "items": [
+        {
+          "name": "Mango Fruit Tea",
+          "description": "Tropical mango fruit tea served over ice; caffeine-free base available.",
+          "priceText": "£4.90–£5.10",
+          "priceMin": 4.9,
+          "priceMax": 5.1,
+          "caloriesText": "128 kcal",
+          "calories": 128,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Caffeine-free option"
+          ]
+        },
+        {
+          "name": "Passion Fruit Tea",
+          "description": "Tangy, sweet passion fruit iced tea with optional green tea or caffeine-free base.",
+          "priceText": "£4.90–£5.10",
+          "priceMin": 4.9,
+          "priceMax": 5.1,
+          "caloriesText": "132 kcal",
+          "calories": 132,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Caffeine-free option"
+          ]
+        },
+        {
+          "name": "Strawberry Fruit Tea",
+          "description": "Chilled sweet strawberry fruit tea served over ice.",
+          "priceText": "£4.90–£5.10",
+          "priceMin": 4.9,
+          "priceMax": 5.1,
+          "caloriesText": "116 kcal",
+          "calories": 116,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Caffeine-free option"
+          ]
+        },
+        {
+          "name": "Lychee Green Fruit Tea",
+          "description": "Delicate floral lychee fruit tea paired with fragrant green tea.",
+          "priceText": "£4.90–£5.10",
+          "priceMin": 4.9,
+          "priceMax": 5.1,
+          "caloriesText": "122 kcal",
+          "calories": 122,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Peach Fruit Tea",
+          "description": "Light, mellow peach-flavoured iced fruit tea.",
+          "priceText": "£4.90–£5.10",
+          "priceMin": 4.9,
+          "priceMax": 5.1,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Caffeine-free option"
+          ]
+        },
+        {
+          "name": "Green Apple Fruit Tea",
+          "description": "Crisp, tart green apple fruit tea served over ice.",
+          "priceText": "£4.90–£5.10",
+          "priceMin": 4.9,
+          "priceMax": 5.1,
+          "caloriesText": "149 kcal",
+          "calories": 149,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Caffeine-free option"
+          ]
+        },
+        {
+          "name": "Watermelon Fruit Tea",
+          "description": "Chilled, light watermelon-flavoured iced fruit tea.",
+          "priceText": "£4.90–£5.10",
+          "priceMin": 4.9,
+          "priceMax": 5.1,
+          "caloriesText": "127 kcal",
+          "calories": 127,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Caffeine-free option"
+          ]
+        },
+        {
+          "name": "Pineapple Fruit Tea",
+          "description": "Sweet tropical pineapple fruit tea served chilled.",
+          "priceText": "£4.90–£5.10",
+          "priceMin": 4.9,
+          "priceMax": 5.1,
+          "caloriesText": "131 kcal",
+          "calories": 131,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Caffeine-free option"
+          ]
+        },
+        {
+          "name": "Passion Mango Fruit Tea",
+          "description": "Dual-flavour tropical blend of tangy passion fruit and sweet mango.",
+          "priceText": "£5.10–£5.40",
+          "priceMin": 5.1,
+          "priceMax": 5.4,
+          "caloriesText": "133 kcal",
+          "calories": 133,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Strawberry Lychee Fruit Tea",
+          "description": "Sweet strawberry and fragrant lychee fruit tea over ice.",
+          "priceText": "£5.10–£5.40",
+          "priceMin": 5.1,
+          "priceMax": 5.4,
+          "caloriesText": "128 kcal",
+          "calories": 128,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "matcha-and-brulee",
+      "title": "Matcha & Brûlée Series",
+      "description": "Layered matcha fruit drinks, creamy matcha blends, and indulgent crème brûlée-topped bubble teas.",
+      "items": [
+        {
+          "name": "Mango Matcha",
+          "description": "Layered tropical mango drink topped with earthy Japanese matcha.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "133 kcal",
+          "calories": 133,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Passion Matcha",
+          "description": "Bright, tangy passion fruit layered with green matcha.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "126 kcal",
+          "calories": 126,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lychee Matcha",
+          "description": "Floral lychee fruit base finished with a layer of whisked matcha.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "156 kcal",
+          "calories": 156,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Matcha",
+          "description": "Sweet strawberry puree layered with green matcha for a fruity, earthy drink.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate Matcha",
+          "description": "Rich cocoa and creamy milk blended with Japanese matcha.",
+          "priceText": "£6.70",
+          "priceMin": 6.7,
+          "priceMax": 6.7,
+          "caloriesText": "323 kcal",
+          "calories": 323,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Taro Matcha",
+          "description": "Creamy purple taro layered with earthy green matcha.",
+          "priceText": "£6.70",
+          "priceMin": 6.7,
+          "priceMax": 6.7,
+          "caloriesText": "275 kcal",
+          "calories": 275,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Taro Brûlée",
+          "description": "Creamy taro milk tea finished with torched crème brûlée cream and caramelised brown sugar.",
+          "priceText": "£7.40–£8.20",
+          "priceMin": 7.4,
+          "priceMax": 8.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Special"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-and-frappes",
+      "title": "Coffee Series & Frappes",
+      "description": "Espresso-based boba coffees, fruit-infused iced coffees, and ice-blended frappes.",
+      "items": [
+        {
+          "name": "Boba Americano",
+          "description": "Bold espresso over water (hot or iced), ready to pair with tapioca pearls.",
+          "priceText": "£3.20–£3.70",
+          "priceMin": 3.2,
+          "priceMax": 3.7,
+          "caloriesText": "39 kcal",
+          "calories": 39,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Boba Latte",
+          "description": "Smooth espresso and milk served hot or iced with optional boba pearls.",
+          "priceText": "£4.70–£4.80",
+          "priceMin": 4.7,
+          "priceMax": 4.8,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Brown Sugar Boba Latte",
+          "description": "Creamy espresso latte sweetened with rich brown sugar syrup.",
+          "priceText": "£5.10–£5.50",
+          "priceMin": 5.1,
+          "priceMax": 5.5,
+          "caloriesText": "188 kcal",
+          "calories": 188,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tea & Coffee (Yuanyang)",
+          "description": "Hong Kong-style blend of brewed black tea and bold espresso.",
+          "priceText": "£4.30–£4.70",
+          "priceMin": 4.3,
+          "priceMax": 4.7,
+          "caloriesText": "64 kcal",
+          "calories": 64,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Lychee Coffee",
+          "description": "Chilled espresso paired with fragrant lychee fruit tea.",
+          "priceText": "£4.90–£5.60",
+          "priceMin": 4.9,
+          "priceMax": 5.6,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Frappe",
+          "description": "Ice-blended creamy coffee frappe sweetened with smooth caramel.",
+          "priceText": "£5.60–£5.70",
+          "priceMin": 5.6,
+          "priceMax": 5.7,
+          "caloriesText": "400 kcal",
+          "calories": 400,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla Frappe",
+          "description": "Ice-blended creamy coffee frappe infused with mellow vanilla.",
+          "priceText": "£5.60–£5.70",
+          "priceMin": 5.6,
+          "priceMax": 5.7,
+          "caloriesText": "407 kcal",
+          "calories": 407,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fresh-brews-and-lemon",
+      "title": "Fresh Brews & Lemon Series",
+      "description": "Plain freshly brewed loose-leaf teas and zesty citrus-infused iced teas.",
+      "items": [
+        {
+          "name": "Mooboo Fresh Black Tea",
+          "description": "Freshly brewed Assam-style black tea served hot or over ice with adjustable sweetness.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jasmine Fresh Tea",
+          "description": "Crisp, fragrant freshly brewed jasmine green tea.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oolong Fresh Tea",
+          "description": "Lightly roasted Taiwanese-style oolong tea served hot or iced.",
+          "priceText": "£4.10",
+          "priceMin": 4.1,
+          "priceMax": 4.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lemon Green Tea",
+          "description": "Crisp green tea shaken with zesty lemon over ice.",
+          "priceText": "£5.10",
+          "priceMin": 5.1,
+          "priceMax": 5.1,
+          "caloriesText": "108 kcal",
+          "calories": 108,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Passionade",
+          "description": "Refreshing green tea with tangy passion fruit and lemon.",
+          "priceText": "£5.40",
+          "priceMin": 5.4,
+          "priceMax": 5.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lychee Breeze",
+          "description": "Sweet lychee and zesty lemon shaken with chilled green tea.",
+          "priceText": "£5.40",
+          "priceMin": 5.4,
+          "priceMax": 5.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "toppings",
+      "title": "Toppings & Add-Ons",
+      "description": "Customise any Mooboo drink with chewy tapioca pearls, juice-filled popping balls, or fruit jellies.",
+      "items": [
+        {
+          "name": "Tapioca Pearls (Boba)",
+          "description": "Classic chewy brown-sugar-simmered cassava tapioca pearls.",
+          "priceText": "£0.80",
+          "priceMin": 0.8,
+          "priceMax": 0.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mango Popping Ball",
+          "description": "Juice-filled mango popping boba pearls that burst on the palate.",
+          "priceText": "£0.80",
+          "priceMin": 0.8,
+          "priceMax": 0.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lychee Popping Ball",
+          "description": "Sweet lychee-flavoured juice popping pearls.",
+          "priceText": "£0.80",
+          "priceMin": 0.8,
+          "priceMax": 0.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Passion Fruit Popping Ball",
+          "description": "Tangy passion fruit popping boba ideal for fruit teas.",
+          "priceText": "£0.80",
+          "priceMin": 0.8,
+          "priceMax": 0.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coconut Jelly",
+          "description": "Light, chewy coconut jelly cubes with a mild tropical sweetness.",
+          "priceText": "£0.80",
+          "priceMin": 0.8,
+          "priceMax": 0.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coffee Jelly",
+          "description": "Bouncy coffee-flavoured jelly cubes suited to milk teas and lattes.",
+          "priceText": "£0.80",
+          "priceMin": 0.8,
+          "priceMax": 0.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "customisation-and-dietary",
+      "title": "Customising Your Mooboo Order & Dietary Options",
+      "paragraphs": [
+        "Every Mooboo drink can be tailored by size (regular or large), temperature (iced or hot for most milk teas and coffees), ice level, and sugar level from 0% to 100%. Reducing sweetness to 25% or 50% lowers calories noticeably compared with standard full-sugar recipes.",
+        "Fruit teas, fresh brews, and most popping balls and coconut jellies are naturally dairy-free and suitable for vegans. Most classic milk teas can also be made vegan by swapping to oat or soya milk in-store or via delivery apps, though flavoured powders such as Taro and Brûlée cream toppings contain dairy."
+      ],
+      "bullets": [
+        "Toppings (tapioca pearls, popping balls, and jellies) typically cost £0.80 per scoop.",
+        "Fruit teas can be ordered caffeine-free without green or black tea bases.",
+        "Prices vary by franchisee and are often 10–15% higher on Uber Eats, Deliveroo, and Just Eat than at the counter."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a bubble tea at Mooboo cost in the UK?",
+      "answer": "Standard regular milk teas and fruit teas at Mooboo typically cost £4.70 to £5.50, while fresh brewed teas start around £3.20 and speciality matcha or brûlée drinks range from £5.50 to £8.20. Adding tapioca pearls, popping balls, or jelly costs around £0.80 per topping."
+    },
+    {
+      "question": "Does Mooboo have vegan and dairy-free bubble tea options?",
+      "answer": "Yes. All Mooboo fruit teas, fresh brews, and lemon teas are naturally dairy-free and vegan, and most milk teas can be ordered with soya or oat milk. Always confirm with staff before ordering flavoured powders such as taro or crème brûlée toppings, which contain dairy."
+    },
+    {
+      "question": "Are Mooboo bubble teas gluten-free?",
+      "answer": "Most plain teas, fruit teas, tapioca pearls, and popping balls do not contain gluten ingredients, whereas biscuit toppings such as Oreo crumbs and some flavoured powders may contain gluten or traces. Because drinks are prepared using shared shakers and counters, coeliac customers should check store allergen sheets before ordering."
+    },
+    {
+      "question": "Is Mooboo UK halal?",
+      "answer": "Mooboo's tea and fruit drinks contain no meat or alcohol, and some packaged mochi snacks are labelled halal-certified, though individual jelly or snack ingredients can vary by franchisee. Muslim customers should confirm specific toppings and snacks directly with their local branch."
+    },
+    {
+      "question": "Can I order caffeine-free drinks at Mooboo?",
+      "answer": "Yes. Mooboo offers caffeine-free options across its Fruit Tea range, Lemon Series, and Taro Milk Tea by preparing them without a black or green tea base."
+    },
+    {
+      "question": "Does Mooboo deliver via Uber Eats, Deliveroo, and Just Eat?",
+      "answer": "Yes, most UK Mooboo stores offer delivery and click-and-collect via Uber Eats, Deliveroo, and Just Eat, though delivery platform menu prices are typically slightly higher than in-store counter prices."
+    }
+  ],
+  "locations": {
+    "summary": "Mooboo is the UK's largest bubble tea franchise, with over 90 stores spanning Greater London, major English cities, shopping centres, and Scotland. High-street branches typically open from 11:00 AM or 11:30 AM until 7:00 PM–9:00 PM, while shopping-centre kiosks follow mall trading hours.",
+    "branches": [
+      "84 Parkway, Camden Town, London, NW1 7AN — Flagship North London store near Mooboo's Camden roots.",
+      "46 Preston Street, Brighton, BN1 2HP — Central Brighton high-street bubble tea shop.",
+      "The Friary, North Street, Guildford, GU1 4YT — Shopping-centre branch in central Guildford.",
+      "West Orchards Shopping Centre, Smithford Way, Coventry, CV1 1QX — City-centre Midlands branch.",
+      "Unit A13, Metrocentre, Gateshead, NE11 9YG — Major North East shopping-centre kiosk.",
+      "St. Enoch Centre, 55 St Enoch Square, Glasgow, G1 4BW — Central Glasgow shopping-centre location."
+    ]
+  },
+  "relatedSlugs": [
+    "bubbleology",
+    "creams-cafe",
+    "kaspas-desserts",
+    "heavenly-desserts"
+  ],
+  "sources": [
+    "https://www.just-eat.co.uk/restaurants-mooboo---guildford-guildford/menu",
+    "https://www.ubereats.com/gb/store/mooboo-bubble-tea/npHnfccGUl2QswGKd-Zi6w",
+    "https://www.ubereats.com/gb/store/mooboo-bubble-tea-king-st/_fCM26olQi6siIn1nzQ00A",
+    "https://www.ubereats.com/gb/store/mooboo-clapham/SCr3KktoRquRCQujQsEGlA",
+    "https://deliveroo.co.uk/menu/brighton/brighton-centre/mooboo-bubble-tea-brighton"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 6,
+    "minPrice": 0.8,
+    "maxPrice": 7.4,
+    "avgMainPrice": 6.93,
+    "avgCalories": 207,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 50,
+    "veganCount": 26,
+    "gfCount": 46
+  }
+}

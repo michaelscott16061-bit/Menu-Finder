@@ -1,0 +1,828 @@
+{
+  "slug": "warrens-bakery",
+  "legacySlug": null,
+  "name": "Warrens Bakery",
+  "cuisine": "Grab & Go, Sandwiches & Quick Bites",
+  "cuisineSlug": "grab-and-go-sandwiches-and-quick-bites",
+  "subCuisines": [
+    "Cornish Pasties",
+    "Craft Bakery",
+    "British",
+    "Coffee & Cakes"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£11",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Warrens Bakery UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Warrens Bakery UK menu with Cornish pasties, sausage rolls, sandwiches, sweet bakery, verified calories, GBP prices, and vegan & GF options.",
+  "summary": "Founded in St Just in 1860, Warrens Bakery is Cornwall's oldest craft bakery and the world's oldest Cornish pasty producer, operating around 40 stores across Cornwall, Devon, Somerset, the wider South West, South Wales, and selected travel hubs including London Liverpool Street. Medium Cornish pasties typically cost £5.50–£7.15 (with large pasties £7.90–£9.50), alongside flaky sausage rolls, savoury slices, sandwiches, doughnuts, scones, and freshly brewed coffee.",
+  "sections": [
+    {
+      "id": "cornish-pasties",
+      "title": "Cornish Pasties",
+      "description": "Hand-crimped Cornish pasties baked fresh in-store, including medium and large bestsellers plus vegan and gluten-free pasties. Calories are taken from Warrens Bakery's official UK nutrition guide.",
+      "items": [
+        {
+          "name": "Traditional Steak Pasty (Medium)",
+          "description": "Hand-crimped traditional Cornish pasty filled with skirt steak, swede, potato, onion, and Warrens' signature seasoning.",
+          "priceText": "£6.50–£8.15",
+          "priceMin": 6.5,
+          "priceMax": 8.15,
+          "caloriesText": "790 kcal",
+          "calories": 790,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Traditional Steak Pasty",
+          "description": "Extra-large hand-crimped Cornish steak pasty with skirt steak, potato, swede, onion, and peppery seasoning.",
+          "priceText": "£8.06–£9.50",
+          "priceMin": 8.06,
+          "priceMax": 9.5,
+          "caloriesText": "1271 kcal",
+          "calories": 1271,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Flaky Steak Pasty",
+          "description": "Diced beef and fresh vegetables encased in a golden, hand-crimped flaky pastry case.",
+          "priceText": "£7.15",
+          "priceMin": 7.15,
+          "priceMax": 7.15,
+          "caloriesText": "780 kcal",
+          "calories": 780,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheese & Onion Pasty (Medium)",
+          "description": "West Country mature Cheddar cheese, onion, potato, and signature seasoning in hand-crimped pastry.",
+          "priceText": "£6.25–£7.25",
+          "priceMin": 6.25,
+          "priceMax": 7.25,
+          "caloriesText": "822 kcal",
+          "calories": 822,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Cheese & Onion Pasty",
+          "description": "Large vegetarian Cornish pasty packed with West Country Cheddar cheese and onion.",
+          "priceText": "£7.93–£8.95",
+          "priceMin": 7.93,
+          "priceMax": 8.95,
+          "caloriesText": "1347 kcal",
+          "calories": 1347,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Creamy Chicken Pasty (Medium)",
+          "description": "Tender chicken and vegetables in a rich, creamy sauce encased in traditional pastry.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "706 kcal",
+          "calories": 706,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Large Creamy Chicken Pasty",
+          "description": "Large hand-crimped pasty filled with creamy chicken and vegetables.",
+          "priceText": "£8.45",
+          "priceMin": 8.45,
+          "priceMax": 8.45,
+          "caloriesText": "1347 kcal",
+          "calories": 1347,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chunky Vegetable Pasty",
+          "description": "Hand-filled with potato, mixed peppers, onion, swede, sweetcorn, and parsnip in vegan pastry.",
+          "priceText": "£6.43",
+          "priceMin": 6.43,
+          "priceMax": 6.43,
+          "caloriesText": "633 kcal",
+          "calories": 633,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Original Vegan Pasty",
+          "description": "Plant-based take on the traditional Cornish pasty, hand-crimped in vegan pastry.",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "649 kcal",
+          "calories": 649,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Peppered Steak Pasty",
+          "description": "Tender beef steak and vegetables in a cracked black pepper gravy inside traditional pasty pastry.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "690 kcal",
+          "calories": 690,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Steak Pasty (Gluten Free)",
+          "description": "Traditional steak pasty baked in gluten-free pastry (selected stores; prepared in a bakery handling gluten).",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "644 kcal",
+          "calories": 644,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free pastry"
+          ]
+        },
+        {
+          "name": "Cheese & Vegetable Pasty (Gluten Free)",
+          "description": "Vegetarian cheese and vegetable pasty made with gluten-free pastry (selected stores).",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "594 kcal",
+          "calories": 594,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free pastry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "savoury-rolls-and-slices",
+      "title": "Sausage Rolls & Savoury Bakes",
+      "description": "Flaky puff pastry sausage rolls, gourmet sausage rolls, slices, and warm turnovers.",
+      "items": [
+        {
+          "name": "Large Sausage Roll",
+          "description": "Seasoned pork sausage meat wrapped in melt-in-the-mouth flaky puff pastry.",
+          "priceText": "£3.51–£4.20",
+          "priceMin": 3.51,
+          "priceMax": 4.2,
+          "caloriesText": "458 kcal",
+          "calories": 458,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Roll",
+          "description": "Warrens' signature spiced plant-based sausage roll in flaky vegan pastry.",
+          "priceText": "£3.12–£4.00",
+          "priceMin": 3.12,
+          "priceMax": 4,
+          "caloriesText": "316 kcal",
+          "calories": 316,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Cheese & Chutney Gourmet Sausage Roll",
+          "description": "Large pork sausage roll with mature Cheddar cheese and caramelised red onion chutney in flaky pastry.",
+          "priceText": "£5.13–£6.45",
+          "priceMin": 5.13,
+          "priceMax": 6.45,
+          "caloriesText": "675 kcal",
+          "calories": 675,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Honey & Mustard Gourmet Sausage Roll",
+          "description": "Large pork sausage roll seasoned with honey and coarse-grain mustard in flaky pastry.",
+          "priceText": "£5.13–£6.45",
+          "priceMin": 5.13,
+          "priceMax": 6.45,
+          "caloriesText": "572 kcal",
+          "calories": 572,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Black Pepper & Herb Gourmet Sausage Roll",
+          "description": "Large pork sausage roll seasoned with cracked black pepper and herbs.",
+          "priceText": "£5.13–£6.45",
+          "priceMin": 5.13,
+          "priceMax": 6.45,
+          "caloriesText": "569 kcal",
+          "calories": 569,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Large Halal Sausage Roll (Railway Sites)",
+          "description": "Halal-certified sausage roll wrapped in flaky pastry, available exclusively at participating railway station sites.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "454 kcal",
+          "calories": 454,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Railway sites only"
+          ]
+        },
+        {
+          "name": "Steak Slice",
+          "description": "Golden puff pastry slice filled with tender steak in rich gravy.",
+          "priceText": "£3.25–£5.15",
+          "priceMin": 3.25,
+          "priceMax": 5.15,
+          "caloriesText": "532 kcal",
+          "calories": 532,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken & Mushroom Slice",
+          "description": "Puff pastry slice filled with chicken and mushrooms in a creamy sauce.",
+          "priceText": "£3.25–£4.95",
+          "priceMin": 3.25,
+          "priceMax": 4.95,
+          "caloriesText": "489 kcal",
+          "calories": 489,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheese & Onion Slice",
+          "description": "Puff pastry slice filled with mature cheese and onion in a creamy sauce.",
+          "priceText": "£4.10–£4.85",
+          "priceMin": 4.1,
+          "priceMax": 4.85,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bacon & Cheese Turnover",
+          "description": "Hand-prepared puff pastry turnover with mature cheese filling and a slice of rindless bacon.",
+          "priceText": "£3.83–£5.15",
+          "priceMin": 3.83,
+          "priceMax": 5.15,
+          "caloriesText": "539 kcal",
+          "calories": 539,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast-and-sandwiches",
+      "title": "Breakfast, Sandwiches & Paninis",
+      "description": "Morning pastries, freshly made malted-bread sandwiches, wraps, and hot barmarked paninis.",
+      "items": [
+        {
+          "name": "All Butter Croissant",
+          "description": "Light, flaky all-butter croissant baked fresh each morning.",
+          "priceText": "£2.45",
+          "priceMin": 2.45,
+          "priceMax": 2.45,
+          "caloriesText": "246 kcal",
+          "calories": 246,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Buttery morning pastry with dark chocolate centre.",
+          "priceText": "£2.65",
+          "priceMin": 2.65,
+          "priceMax": 2.65,
+          "caloriesText": "244 kcal",
+          "calories": 244,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "Flaky croissant filled with almond paste and topped with flaked almonds.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "341 kcal",
+          "calories": 341,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Breakfast Turnover",
+          "description": "Bacon, sausage, cheese, egg, and tomato sauce baked inside buttery pastry.",
+          "priceText": "£3.83–£4.75",
+          "priceMin": 3.83,
+          "priceMax": 4.75,
+          "caloriesText": "519 kcal",
+          "calories": 519,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bacon, Lettuce & Tomato Sandwich",
+          "description": "Sweetcure smoked bacon, sliced tomato, crisp lettuce, and mayonnaise on malted bread.",
+          "priceText": "£5.25–£6.20",
+          "priceMin": 5.25,
+          "priceMax": 6.2,
+          "caloriesText": "375 kcal",
+          "calories": 375,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Egg & Cress Sandwich",
+          "description": "Free-range egg mayonnaise and fresh salad cress on malted bread.",
+          "priceText": "£4.50–£5.25",
+          "priceMin": 4.5,
+          "priceMax": 5.25,
+          "caloriesText": "323 kcal",
+          "calories": 323,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tuna & Sweetcorn Sandwich",
+          "description": "Tuna, sweetcorn, and mayonnaise on malted bread.",
+          "priceText": "£4.75–£5.50",
+          "priceMin": 4.75,
+          "priceMax": 5.5,
+          "caloriesText": "308 kcal",
+          "calories": 308,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Greek Style Chicken Wrap",
+          "description": "Cooked chicken breast, Greek PDO feta, slow-roasted tomato, olives, spinach, and rocket in a tomato tortilla.",
+          "priceText": "£5.95–£6.75",
+          "priceMin": 5.95,
+          "priceMax": 6.75,
+          "caloriesText": "518 kcal",
+          "calories": 518,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Ham & Cheese Barmarked Panini",
+          "description": "Toasted barmarked panini filled with sliced ham and melted Cheddar cheese.",
+          "priceText": "£6.50–£7.73",
+          "priceMin": 6.5,
+          "priceMax": 7.73,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Hot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-bakery-and-cornish-classics",
+      "title": "Sweet Bakery, Doughnuts & Cornish Classics",
+      "description": "Traditional Cornish scones and saffron buns alongside loaded doughnuts, cookie pies, and traybakes.",
+      "items": [
+        {
+          "name": "Cornish Plain or Fruit Scone",
+          "description": "Traditional freshly baked Cornish scone, available plain (220 kcal) or fruited (219 kcal).",
+          "priceText": "£2.25",
+          "priceMin": 2.25,
+          "priceMax": 2.25,
+          "caloriesText": "219–220 kcal",
+          "calories": 219,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Cornish classic"
+          ]
+        },
+        {
+          "name": "Cornish Saffron Bun",
+          "description": "Traditional spiced Cornish yeast bun infused with saffron and dried fruit.",
+          "priceText": "£2.45",
+          "priceMin": 2.45,
+          "priceMax": 2.45,
+          "caloriesText": "220 kcal",
+          "calories": 220,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Cornish classic"
+          ]
+        },
+        {
+          "name": "Belgian Bun",
+          "description": "Soft sweet yeast bun with sultanas, topped with fondant icing and a glacé cherry.",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "323 kcal",
+          "calories": 323,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cinnamon Bun",
+          "description": "Soft swirled bakery bun flavoured with sweet cinnamon.",
+          "priceText": "£3.15",
+          "priceMin": 3.15,
+          "priceMax": 3.15,
+          "caloriesText": "287 kcal",
+          "calories": 287,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jam Doughnut",
+          "description": "Classic sugar-dusted doughnut filled with sweet fruit jam.",
+          "priceText": "£2.45",
+          "priceMin": 2.45,
+          "priceMax": 2.45,
+          "caloriesText": "271 kcal",
+          "calories": 271,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Biscoff Doughnut",
+          "description": "Loaded bakery doughnut topped and filled with caramelised biscuit spread and crumb.",
+          "priceText": "£3.65",
+          "priceMin": 3.65,
+          "priceMax": 3.65,
+          "caloriesText": "453 kcal",
+          "calories": 453,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Biscoff Cookie Pie",
+          "description": "Thick, indulgent baked cookie pie filled with spiced caramelised biscuit spread.",
+          "priceText": "£4.75–£5.65",
+          "priceMin": 4.75,
+          "priceMax": 5.65,
+          "caloriesText": "587 kcal",
+          "calories": 587,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Millionaire's Slice",
+          "description": "Buttery shortbread base layered with thick caramel and finished with Belgian chocolate.",
+          "priceText": "£3.45–£4.25",
+          "priceMin": 3.45,
+          "priceMax": 4.25,
+          "caloriesText": "418 kcal",
+          "calories": 418,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rolo Brownie",
+          "description": "Rich Belgian chocolate brownie layered with caramel, chocolate silk, and a Rolo topping.",
+          "priceText": "£3.95–£4.95",
+          "priceMin": 3.95,
+          "priceMax": 4.95,
+          "caloriesText": "601 kcal",
+          "calories": 601,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Triple Choc Chunk Cookie",
+          "description": "Large chewy bakery cookie loaded with dark, milk, and white chocolate chunks.",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "393 kcal",
+          "calories": 393,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Coffee, Tea & Cold Drinks",
+      "description": "Barista-made coffees, speciality teas, iced coffees, fruit smoothies, and chilled bottled soft drinks.",
+      "items": [
+        {
+          "name": "Americano (Regular)",
+          "description": "Freshly brewed espresso topped with hot water; 3 kcal black or 30 kcal with milk.",
+          "priceText": "£3.10–£3.60",
+          "priceMin": 3.1,
+          "priceMax": 3.6,
+          "caloriesText": "3 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Double espresso finished with velvety micro-foamed milk.",
+          "priceText": "£3.45–£3.95",
+          "priceMin": 3.45,
+          "priceMax": 3.95,
+          "caloriesText": "86 kcal",
+          "calories": 86,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino (Regular)",
+          "description": "Espresso with steamed milk and frothy foam.",
+          "priceText": "£3.45–£3.95",
+          "priceMin": 3.45,
+          "priceMax": 3.95,
+          "caloriesText": "87 kcal",
+          "calories": 87,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte (Regular)",
+          "description": "Smooth espresso combined with steamed milk; also available iced (63 kcal).",
+          "priceText": "£3.55–£4.10",
+          "priceMin": 3.55,
+          "priceMax": 4.1,
+          "caloriesText": "144 kcal",
+          "calories": 144,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mocha (Regular)",
+          "description": "Espresso blended with rich hot chocolate and steamed milk.",
+          "priceText": "£3.85–£4.35",
+          "priceMin": 3.85,
+          "priceMax": 4.35,
+          "caloriesText": "264 kcal",
+          "calories": 264,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate (Regular)",
+          "description": "Creamy milk or white hot chocolate, with optional marshmallows or whipped cream.",
+          "priceText": "£3.65–£4.15",
+          "priceMin": 3.65,
+          "priceMax": 4.15,
+          "caloriesText": "207 kcal",
+          "calories": 207,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Tea (Regular)",
+          "description": "Classic hot tea (2 kcal black, 25 kcal with milk); Earl Grey, green, and peppermint teas also available.",
+          "priceText": "£2.65–£3.10",
+          "priceMin": 2.65,
+          "priceMax": 3.1,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola / Diet Coke / Coke Zero (500ml)",
+          "description": "Chilled 500ml bottle of Coca-Cola (£3.31) or Diet Coke / Coke Zero / Fanta / Sprite (£2.66).",
+          "priceText": "£2.66–£3.31",
+          "priceMin": 2.66,
+          "priceMax": 3.31,
+          "caloriesText": "0–210 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fruit Smoothie (Berry Go Round / Pash 'n' Shoot)",
+          "description": "Blended fruit smoothie served cold; options include Berry Go Round (54 kcal) and Pash 'n' Shoot (75 kcal).",
+          "priceText": "£4.25–£4.95",
+          "priceMin": 4.25,
+          "priceMax": 4.95,
+          "caloriesText": "54–105 kcal",
+          "calories": 54,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "cornish-heritage-and-value",
+      "title": "Cornish Pasty Heritage & Regional Pricing",
+      "paragraphs": [
+        "Established in St Just, Cornwall in 1860, Warrens Bakery holds PGI-compliant Cornish pasty heritage and bakes its hand-crimped pasties, saffron buns, and scones daily. Regional high-street shops in Cornwall and Devon (such as Truro, Penzance, and Exeter) are typically cheaper than travel-hub or South East branches (such as Basingstoke or London Liverpool Street).",
+        "Multi-buy sweet treat boxes (such as 4 sweet bakes for £15 on selected menus) and pasty-plus-drink lunch combos offer the best value for families and commuters. Delivery prices on Deliveroo are typically 10–20% higher than in-store counter prices."
+      ],
+      "bullets": [
+        "Official UK calorie and allergen PDFs are published seasonally on warrensbakery.co.uk.",
+        "Large Cornish pasties (1,271–1,347 kcal) are substantial enough to serve as a full meal or share.",
+        "Seasonal specials rotate throughout the year, including the Turkey & Cranberry Christmas Pasty in November–December."
+      ]
+    },
+    {
+      "id": "dietary-vegan-gf-halal",
+      "title": "Vegan, Gluten-Free & Halal Options at Warrens Bakery",
+      "paragraphs": [
+        "Warrens Bakery caters well to plant-based diners with its Chunky Vegetable Pasty (633 kcal), Original Vegan Pasty (649 kcal), and spiced Vegan Roll (316 kcal). Selected stores also bake Gluten-Free Steak Pasties (644 kcal) and Gluten-Free Cheese & Vegetable Pasties (594 kcal).",
+        "Because all products are baked and displayed in open craft-bakery environments handling wheat, dairy, egg, soya, and nuts, Warrens Bakery states that it cannot guarantee any item is completely allergen-free. A Large Halal Sausage Roll (454 kcal) is stocked specifically at participating railway station sites."
+      ],
+      "bullets": [
+        "Vegan picks: Chunky Vegetable Pasty, Original Vegan Pasty, and Vegan Roll.",
+        "Gluten-free picks (selected stores): Gluten-Free Steak Pasty and Gluten-Free Cheese & Vegetable Pasty.",
+        "Halal: Large Halal Sausage Roll at participating railway station outlets."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a Cornish pasty at Warrens Bakery?",
+      "answer": "A medium Traditional Steak Pasty typically costs around £6.50 to £8.15 depending on branch and ordering channel (lower in Cornwall and Devon high streets, higher on delivery apps and at travel hubs). Large Traditional Steak Pasties cost roughly £8.06 to £9.50."
+    },
+    {
+      "question": "How many calories are in a Warrens Bakery pasty?",
+      "answer": "According to Warrens Bakery's official UK nutrition guide, a medium Traditional Steak Pasty has 790 kcal, a medium Cheese & Onion Pasty has 822 kcal, and a Chunky Vegetable Pasty has 633 kcal. Large pasties range from 1,271 kcal (Steak) to 1,347 kcal (Cheese & Onion or Creamy Chicken)."
+    },
+    {
+      "question": "Does Warrens Bakery have vegan options?",
+      "answer": "Yes. Vegan savoury options include the Chunky Vegetable Pasty (633 kcal), Original Vegan Pasty (649 kcal), and Vegan Roll (316 kcal), alongside black coffee, teas, and fruit smoothies."
+    },
+    {
+      "question": "Does Warrens Bakery sell gluten-free pasties?",
+      "answer": "Yes, selected stores stock a Gluten-Free Steak Pasty (644 kcal) and a Gluten-Free Cheese & Vegetable Pasty (594 kcal). However, because products are baked and displayed in a bakery handling wheat, Warrens cannot guarantee zero cross-contamination for people with coeliac disease."
+    },
+    {
+      "question": "Is Warrens Bakery halal?",
+      "answer": "Warrens Bakery is not a halal-certified bakery overall and sells pork products, but its official UK allergen guide lists a Large Halal Sausage Roll (454 kcal) available specifically at participating railway station sites."
+    },
+    {
+      "question": "Where are Warrens Bakery shops located in the UK?",
+      "answer": "Warrens Bakery operates around 40 stores, concentrated across Cornwall, Devon, and Somerset (including St Just, Penzance, St Ives, Truro, Plymouth, and Exeter), plus selected locations in South Wales, Basingstoke, and London Liverpool Street Station."
+    }
+  ],
+  "locations": {
+    "summary": "Warrens Bakery operates roughly 40 craft bakery shops across the UK, with its heartland in Cornwall, Devon, and Somerset alongside selected locations in South Wales, Hampshire, and London Liverpool Street Railway Station. Most high-street stores open from 7:00 AM–8:30 AM until 4:00 PM–6:00 PM.",
+    "branches": [
+      "St Just — Market Square, St Just, Penzance, TR19 7HE (historic birthplace of Warrens Bakery)",
+      "Penzance — Wharfside Shopping Centre, Penzance, TR18 2GB",
+      "Truro — 1 Pengelly Way, Threemilestone, Truro, TR3 6DP",
+      "Exeter — 194 High Street, Exeter, EX4 3DU",
+      "Basingstoke — Euskirchen Walk, Festival Place, Basingstoke, RG21 7BA",
+      "London Liverpool Street — Liverpool Street Railway Station, EC2M 7PY"
+    ]
+  },
+  "relatedSlugs": [
+    "west-cornwall-pasty-co",
+    "greggs",
+    "pret-a-manger",
+    "gails-bakery"
+  ],
+  "sources": [
+    "https://warrensbakery.co.uk/",
+    "https://warrensbakery.co.uk/about-us/calories-allergens/",
+    "https://warrensbakery.co.uk/content/uploads/2025/11/WB0998_WARRENS-NUTRITIONAL-AND-ALLERGY-SHEETS-NOV25-3.pdf",
+    "https://deliveroo.co.uk/menu/exeter/exeter-city-centre/warrens-bakery-exeter",
+    "https://deliveroo.co.uk/menu/truro/truro/warrens-bakery-threemilestone"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 5,
+    "minPrice": 2.25,
+    "maxPrice": 8.45,
+    "avgMainPrice": 7.15,
+    "avgCalories": 476,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 30,
+    "veganCount": 7,
+    "gfCount": 11
+  }
+}

@@ -1,0 +1,884 @@
+{
+  "slug": "pure",
+  "legacySlug": null,
+  "name": "Pure",
+  "cuisine": "Grab & Go, Sandwiches & Quick Bites",
+  "cuisineSlug": "grab-and-go-sandwiches-and-quick-bites",
+  "subCuisines": [
+    "Healthy Grab & Go",
+    "Salads & Grain Bowls",
+    "Wraps & Toasties",
+    "Coffee & Smoothies"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£8–£14",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Pure UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Pure London menu with official calorie counts, London GBP prices for Pure Bowls, wraps, salads, hot breakfast, porridge, coffee & vegan picks.",
+  "summary": "Pure (Pure – Made for You) is a London healthy grab-and-go food and coffee chain founded in 2009, operating shops across central London (including Moorgate, Victoria, Waterloo, Canary Wharf, High Holborn, and Baker Street) plus Gatwick Airport. Known for handmade food prepared on-site using Wildfarmed regenerative flour and Red Tractor British chicken, Pure serves hot rice bowls (£10.35–£12.55), toasted wraps (£6.50–£6.95), salads (£8.95–£12.95), soups, porridge, and high-protein breakfasts.",
+  "sections": [
+    {
+      "id": "pure-bowls",
+      "title": "Hot Pure Bowls",
+      "description": "Globally inspired hot stews, curries, and chillis served over wholegrain brown rice. All listed bowls are naturally made without gluten.",
+      "items": [
+        {
+          "name": "Chicken Shawarma Pure Bowl",
+          "description": "Richly spiced Persian-style stew with chargrilled British Red Tractor chicken, wholegrain brown rice, hummus, and pomegranate seeds.",
+          "priceText": "£11.80",
+          "priceMin": 11.8,
+          "priceMax": 11.8,
+          "caloriesText": "651 kcal",
+          "calories": 651,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "High protein"
+          ]
+        },
+        {
+          "name": "High Protein Chilli & Cheese Pure Bowl",
+          "description": "Spicy beef and venison kidney bean chilli over wholegrain brown rice, topped with mature Cheddar cheese and corn chips.",
+          "priceText": "£11.65",
+          "priceMin": 11.65,
+          "priceMax": 11.65,
+          "caloriesText": "874 kcal",
+          "calories": 874,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "High protein"
+          ]
+        },
+        {
+          "name": "Protein Chicken & Mushroom Pure Bowl",
+          "description": "Chargrilled British Red Tractor chicken in a creamy mushroom sauce with wholegrain brown rice, petit pois, and Grana Padano.",
+          "priceText": "£11.80",
+          "priceMin": 11.8,
+          "priceMax": 11.8,
+          "caloriesText": "597 kcal",
+          "calories": 597,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Protein Power Pure Bowl",
+          "description": "Chargrilled British chicken in Thai green coconut sauce with wholegrain brown rice, free-range poached egg, edamame beans, and spicy greens.",
+          "priceText": "£12.55",
+          "priceMin": 12.55,
+          "priceMax": 12.55,
+          "caloriesText": "615 kcal",
+          "calories": 615,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Feel Good Chicken Pure Bowl",
+          "description": "Chargrilled British chicken in a smoky paprika stew with cabbage, carrots, and mushrooms on brown rice, topped with sauerkraut, kale, and spring greens.",
+          "priceText": "£11.80",
+          "priceMin": 11.8,
+          "priceMax": 11.8,
+          "caloriesText": "573 kcal",
+          "calories": 573,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Sweet Potato & Coconut Curry Pure Bowl",
+          "description": "Sweet potato in a creamy Keralan-style coconut curry topped with spicy greens, shredded broccoli, and petit pois over wholegrain brown rice.",
+          "priceText": "£10.35",
+          "priceMin": 10.35,
+          "priceMax": 10.35,
+          "caloriesText": "556 kcal",
+          "calories": 556,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-soups-and-wrap-toasties",
+      "title": "Hot Soups & Wrap Toasties",
+      "description": "Freshly made hot soups and toasted wholemeal wraps made with Wildfarmed regenerative flour.",
+      "items": [
+        {
+          "name": "British Chicken Soup (Regular / Large)",
+          "description": "Chargrilled British chicken breast and thigh with carrots, celery, and orzo pasta in a wholesome broth (145 kcal regular / 226 kcal large).",
+          "priceText": "£5.95–£7.35",
+          "priceMin": 5.95,
+          "priceMax": 7.35,
+          "caloriesText": "145–226 kcal",
+          "calories": 145,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Autumn Minestrone Soup (Regular / Large)",
+          "description": "Hearty minestrone soup with borlotti beans, cannellini beans, pearl barley, and carrots in tomato broth (275 kcal regular / 372 kcal large).",
+          "priceText": "£5.75–£7.10",
+          "priceMin": 5.75,
+          "priceMax": 7.1,
+          "caloriesText": "275–372 kcal",
+          "calories": 275,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Thai Green Lentil Soup (Regular / Large)",
+          "description": "Fragrant vegan Thai green soup packed with lentils and vegetables.",
+          "priceText": "£5.75–£7.10",
+          "priceMin": 5.75,
+          "priceMax": 7.1,
+          "caloriesText": "312 kcal",
+          "calories": 312,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Turkey & Honey Roasted Veg Soup (Regular / Large)",
+          "description": "Seasonal turkey and honey-roasted vegetable soup with pearl barley, red lentils, garlic, and parsley (208 kcal regular / 325 kcal large).",
+          "priceText": "£5.95–£7.35",
+          "priceMin": 5.95,
+          "priceMax": 7.35,
+          "caloriesText": "208–325 kcal",
+          "calories": 208,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Halloumi Wrap Toastie",
+          "description": "Grilled halloumi with hummus, mushrooms, sun-dried tomatoes, and relish in a toasted Wildfarmed wholemeal wrap.",
+          "priceText": "£6.80",
+          "priceMin": 6.8,
+          "priceMax": 6.8,
+          "caloriesText": "633 kcal",
+          "calories": 633,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken New Yorker Wrap Toastie",
+          "description": "Chargrilled British chicken, mature Cheddar cheese, pickled cucumber, and mustard mayo in a toasted wholemeal wrap.",
+          "priceText": "£6.70",
+          "priceMin": 6.7,
+          "priceMax": 6.7,
+          "caloriesText": "519 kcal",
+          "calories": 519,
+          "dietary": [],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Chicken Picante Wrap Toastie",
+          "description": "Chargrilled British chicken with spicy picante sauce and melted cheese in a toasted wholemeal wrap.",
+          "priceText": "£6.70",
+          "priceMin": 6.7,
+          "priceMax": 6.7,
+          "caloriesText": "569 kcal",
+          "calories": 569,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Turkey, Brie & Bacon Wrap Toastie",
+          "description": "Roast turkey, sweet-cured bacon, melted brie, and cranberry sauce in a toasted Wildfarmed wholemeal wrap.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "586 kcal",
+          "calories": 586,
+          "dietary": [],
+          "tags": [
+            "Seasonal",
+            "High protein"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fresh-wraps",
+      "title": "Fresh Wholemeal Wraps",
+      "description": "Handmade cold wraps rolled in Wildfarmed regenerative wholemeal flour tortillas.",
+      "items": [
+        {
+          "name": "Fajita Chicken & Smashed Avo Wrap",
+          "description": "Chargrilled British chicken, smashed avocado, mature Cheddar cheese, and Sriracha dressing in a wholemeal wrap.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "576 kcal",
+          "calories": 576,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hail Caesar Wrap",
+          "description": "Chargrilled British chicken, Grana Padano, croutons, mayo, crunchy cos lettuce, and Caesar dressing.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "576 kcal",
+          "calories": 576,
+          "dietary": [],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "So Cluckin' Good Wrap",
+          "description": "Chargrilled British chicken, avocado, quick-pickled veg, coconut milk yoghurt alternative, cos lettuce, and mustard vinaigrette.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "503 kcal",
+          "calories": 503,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lock, Stock & Hot Smoked Salmon Wrap",
+          "description": "Hot smoked salmon, lemon mayonnaise, quick-pickled veg, cucumber, and mixed leaves.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "427 kcal",
+          "calories": 427,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Under 500 kcal"
+          ]
+        },
+        {
+          "name": "Falafalo Soldier Wrap",
+          "description": "Sweet potato falafel, hummus, Pure slaw, toasted flaked almonds, and mustard vinaigrette in a wholemeal wrap.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "702 kcal",
+          "calories": 702,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Turkey & The Trimmings Wrap",
+          "description": "Roast turkey, roasted root veg, sage stuffing, omega seeds, cranberry sauce, and mixed leaves.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "517 kcal",
+          "calories": 517,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salads-and-grain-bowls",
+      "title": "Salads & Grain Bowls",
+      "description": "Generous fresh salads made daily in-store with bespoke dressings served on the side. Calories shown are dressed portions.",
+      "items": [
+        {
+          "name": "Celebrity Skin Salad",
+          "description": "Hot-smoked salmon, smashed avocado, roasted cashew nuts, cucumber, and tomato on mixed leaves with Pure Vinaigrette.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "543 kcal",
+          "calories": 543,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pure Bibimbap Salad",
+          "description": "Salt beef, quick-pickled veg, free-range poached egg, cucumber, Pure slaw, and omega seeds on mixed leaves with spicy gochujang dressing.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "426 kcal",
+          "calories": 426,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Chicken Caesar Salad",
+          "description": "Chargrilled British chicken, free-range poached egg, Grana Padano, and croutons on crunchy cos lettuce with Caesar dressing.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "475 kcal",
+          "calories": 475,
+          "dietary": [],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Naked Chicken Burrito Salad",
+          "description": "Chargrilled British chicken with Mexican-style grains, beans, avocado, and zesty dressing on crisp greens.",
+          "priceText": "£10.45",
+          "priceMin": 10.45,
+          "priceMax": 10.45,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Salmon Lovin' Salad",
+          "description": "Hot-smoked salmon paired with fresh greens, crunchy vegetables, and light dressing.",
+          "priceText": "£9.30",
+          "priceMin": 9.3,
+          "priceMax": 9.3,
+          "caloriesText": "412 kcal",
+          "calories": 412,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rainbow Veg Salad",
+          "description": "Colourful plant-based salad bowl packed with seasonal roasted and crunchy vegetables, grains, and seeds.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "385 kcal",
+          "calories": 385,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-breakfast",
+      "title": "Hot Breakfast, Porridge & Super Eggs",
+      "description": "Wildfarmed regenerative oat porridge, three-egg scrambled Super Eggs pots, low-carb egg muffins, and hot breakfast wrap toasties.",
+      "items": [
+        {
+          "name": "Oat Milk Pure Porridge",
+          "description": "Wildfarmed regenerative jumbo oats soaked and cooked with gluten-free oat milk, served plain or with toppings.",
+          "priceText": "£3.65",
+          "priceMin": 3.65,
+          "priceMax": 3.65,
+          "caloriesText": "189 kcal",
+          "calories": 189,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast",
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Berry Strong Porridge",
+          "description": "Wildfarmed porridge cooked with organic dairy or oat milk, topped with forest berries, almonds, hazelnuts, seeds, and dates.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "465–473 kcal",
+          "calories": 465,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Super Eggs (Plain / with Avocado or Smoked Salmon)",
+          "description": "Three free-range eggs freshly scrambled with petit pois; optional avocado, bacon, mushrooms, or smoked salmon.",
+          "priceText": "£4.95–£6.45",
+          "priceMin": 4.95,
+          "priceMax": 6.45,
+          "caloriesText": "260 kcal",
+          "calories": 260,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Breakfast",
+            "High protein"
+          ]
+        },
+        {
+          "name": "Cheese, Tomato & Spinach Protein Egg Muffin",
+          "description": "Low-carb baked free-range egg muffin with mature Cheddar cheese, roasted tomato, and spinach (20g protein).",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "366 kcal",
+          "calories": 366,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Breakfast",
+            "High protein"
+          ]
+        },
+        {
+          "name": "Ham & Cheese Protein Egg Muffin",
+          "description": "Low-carb baked free-range egg muffin with ham hock and mature Cheddar cheese (25g protein).",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "499 kcal",
+          "calories": 499,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Breakfast",
+            "High protein"
+          ]
+        },
+        {
+          "name": "Bacon & Egg Breakfast Wrap Toastie",
+          "description": "Sweet-cured bacon, free-range egg mayo, and tomato relish in a toasted Wildfarmed wholemeal wrap.",
+          "priceText": "£5.45",
+          "priceMin": 5.45,
+          "priceMax": 5.45,
+          "caloriesText": "465 kcal",
+          "calories": 465,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Smoked Salmon Breakfast Wrap Toastie",
+          "description": "Scottish smoked salmon and free-range egg mayonnaise in a toasted Wildfarmed wholemeal wrap.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "445 kcal",
+          "calories": 445,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "The Very Vegan Breakfast Wrap Toastie",
+          "description": "Plant-based hot breakfast fillings in a toasted Wildfarmed wholemeal wrap.",
+          "priceText": "£5.45",
+          "priceMin": 5.45,
+          "priceMax": 5.45,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast",
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-breakfast-and-protein-pots",
+      "title": "Cold Breakfast, Birchers & Protein Pots",
+      "description": "Overnight oats, probiotic Greek yoghurt pots, fresh fruit pots, and grab-and-go high-protein snack pots.",
+      "items": [
+        {
+          "name": "Rise & Shine Bircher",
+          "description": "Wildfarmed regenerative oats soaked in Greek-style yoghurt with blueberries.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Top Banana Yoghurt & Granola",
+          "description": "Fresh banana and blossom honey topped with probiotic Greek-style yoghurt and nutty granola.",
+          "priceText": "£4.55",
+          "priceMin": 4.55,
+          "priceMax": 4.55,
+          "caloriesText": "385 kcal",
+          "calories": 385,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "24 Carrot & Houmous Pot",
+          "description": "Crunchy fresh carrot batons served with creamy houmous.",
+          "priceText": "£4.05",
+          "priceMin": 4.05,
+          "priceMax": 4.05,
+          "caloriesText": "234 kcal",
+          "calories": 234,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Snack"
+          ]
+        },
+        {
+          "name": "25g Protein Chicken & Hummus Pot",
+          "description": "British chargrilled chicken with creamy hummus and mixed seeds.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "317 kcal",
+          "calories": 317,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "20g Protein Chicken & Harissa Pot",
+          "description": "British chargrilled chicken with mixed seeds and smoky harissa dip.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "186 kcal",
+          "calories": 186,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "High protein",
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "10g Protein Eggs & Spicy Greens Pot",
+          "description": "Free-range poached eggs served over ginger-and-chilli spiced greens.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "125 kcal",
+          "calories": 125,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-smoothies-and-drinks",
+      "title": "Coffee, Smoothies & Cold Drinks",
+      "description": "Organic barista-made coffees, handmade plant-protein smoothies, and cold-pressed juices.",
+      "items": [
+        {
+          "name": "Flat White",
+          "description": "Double shot of organic espresso topped with velvety steamed milk (107–144 kcal depending on milk).",
+          "priceText": "£3.95–£4.75",
+          "priceMin": 3.95,
+          "priceMax": 4.75,
+          "caloriesText": "107 kcal",
+          "calories": 107,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Latte (Regular)",
+          "description": "Smooth organic espresso with steamed dairy or plant milk.",
+          "priceText": "£3.95–£4.75",
+          "priceMin": 3.95,
+          "priceMax": 4.75,
+          "caloriesText": "145 kcal",
+          "calories": 145,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Americano (Regular)",
+          "description": "Double shot of freshly ground Pure espresso topped with hot water.",
+          "priceText": "£3.45–£4.15",
+          "priceMin": 3.45,
+          "priceMax": 4.15,
+          "caloriesText": "10 kcal",
+          "calories": 10,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chai Latte",
+          "description": "Spiced black tea concentrate steamed with milk or oat milk.",
+          "priceText": "£4.25–£4.85",
+          "priceMin": 4.25,
+          "priceMax": 4.85,
+          "caloriesText": "185 kcal",
+          "calories": 185,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pure Protein Smoothie (Regular)",
+          "description": "Handmade daily in-store with oat milk and plant protein.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "165 kcal",
+          "calories": 165,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "High protein"
+          ]
+        },
+        {
+          "name": "Freshly Pressed Orange Juice (250ml)",
+          "description": "Chilled 100% pure orange juice.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "nutrition-and-ingredients",
+      "title": "Pure's Ingredients, Protein Focus & Transparency",
+      "paragraphs": [
+        "Pure positions itself as a health-led London alternative to standard sandwich chains, preparing dishes fresh each morning in on-site kitchens. Wraps and porridge use Wildfarmed regenerative flour and oats, chicken is Red Tractor-certified British chicken, and eggs are free-range.",
+        "Every item on pure.co.uk includes full per-portion and per-100g macros (energy, protein, fibre, saturates, and salt) alongside allergen filters—making Pure a favourite with London office workers tracking protein or calories. Note that Deliveroo prices shown for London branches are typically 10–15% above in-store grab-and-go counter prices."
+      ],
+      "bullets": [
+        "All Hot Pure Bowls are made without gluten-containing ingredients and most deliver 30g–40g of protein per bowl.",
+        "Reusable cup discounts and seasonal lunch meal-deal combos (such as wrap toastie + soup for £11.99) help cut weekday lunch spend.",
+        "Pure also runs a dedicated London business catering arm delivering wrap boxes, salad boxes, and breakfast packages."
+      ]
+    },
+    {
+      "id": "dietary-vegan-gf",
+      "title": "Vegan, Gluten-Free & Allergen Guidance at Pure",
+      "paragraphs": [
+        "Pure's menu is clearly tagged for V (vegetarian) and VG (vegan) items across hot bowls, soups, wraps, porridge, and smoothies—including the Sweet Potato & Coconut Curry Pure Bowl, Falafalo Soldier Wrap, Autumn Minestrone Soup, Oat Milk Pure Porridge, and Pure Protein Smoothie.",
+        "Because Pure's food is handmade in compact on-site kitchens handling gluten, dairy, eggs, nuts, sesame, and mustard, Pure states that it cannot guarantee any dish is 100% free from trace allergens."
+      ],
+      "bullets": [
+        "Naturally gluten-free choices: all Hot Pure Bowls, Super Eggs, Protein Egg Muffins, Protein Pots, and Celebrity Skin / Salmon Lovin' salads.",
+        "Gatwick Airport carries a few airport-exclusive dishes (such as Persian Chicken and High Protein Chilli & Guac)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does lunch cost at Pure in London?",
+      "answer": "In central London, Pure's fresh wraps and wrap toasties typically cost £6.25–£6.95, soups are £5.75–£7.35, salads range from £8.95 to £12.95, and hot Pure Bowls cost £10.35–£12.55. Delivery prices on Deliveroo are usually slightly higher than buying directly in-store."
+    },
+    {
+      "question": "What are the highest-protein dishes at Pure?",
+      "answer": "Pure's hot rice bowls lead the menu for protein: Chicken Shawarma delivers 39.8g protein (651 kcal), Protein Power delivers 36.2g protein (615 kcal), Protein Chicken & Mushroom has 34.1g protein (597 kcal), and the 25g Protein Chicken & Hummus snack pot adds 25g protein for 317 kcal."
+    },
+    {
+      "question": "Does Pure have vegan options?",
+      "answer": "Yes. Vegan choices include the Sweet Potato & Coconut Curry Pure Bowl (556 kcal), Falafalo Soldier Wrap (702 kcal), Autumn Minestrone and Thai Green Lentil soups, Rainbow Veg Salad, Oat Milk Pure Porridge (189 kcal), The Very Vegan Breakfast Toastie, and the Pure Protein Smoothie."
+    },
+    {
+      "question": "What gluten-free options are available at Pure?",
+      "answer": "All Hot Pure Bowls (served on wholegrain brown rice), Super Eggs, Protein Egg Muffins, Chicken & Hummus / Harissa protein pots, and several salads (including Celebrity Skin and Rainbow Veg) are made without gluten. However, kitchens handle wheat wraps so cross-contamination cannot be ruled out."
+    },
+    {
+      "question": "Where are Pure shops located?",
+      "answer": "Pure operates around 15–18 sites concentrated in central London—including Moorgate, Cheapside, Philpot Lane, St Bride Street, High Holborn, Baker Street, Victoria Street, Waterloo Station, Liverpool Street Station, Canary Wharf, and Hammersmith—plus a travel outlet at Gatwick Airport."
+    },
+    {
+      "question": "Is Pure chicken halal?",
+      "answer": "Pure uses Red Tractor-certified British chicken and does not advertise its menu as halal-certified. Pork items (bacon and ham hock) are also prepared in the same kitchens; Muslim diners can choose from vegetarian, vegan, or fish dishes."
+    }
+  ],
+  "locations": {
+    "summary": "Pure operates approximately 15–18 retail shops and catering hubs across central London—primarily serving City, Canary Wharf, and West End office districts—plus an airport branch at London Gatwick. Most City shops open weekdays from 6:30 AM–8:00 AM until 3:00 PM–5:00 PM, with selected transport hubs opening at weekends.",
+    "branches": [
+      "Moorgate — 100 Moorgate, London, EC2M 6AB",
+      "Victoria — 131 Victoria Street, London, SW1E 6RD",
+      "Hammersmith — Unit 2, Broadway Centre, Hammersmith Broadway, W6 9YD",
+      "Waterloo — Waterloo Station Concourse, London, SE1 8SW",
+      "Canary Wharf — Canary Wharf, London, E14 5NY",
+      "High Holborn — High Holborn, London, WC1V 6PX"
+    ]
+  },
+  "relatedSlugs": [
+    "pret-a-manger",
+    "leon",
+    "tossed",
+    "itsu"
+  ],
+  "sources": [
+    "https://www.pure.co.uk/menus/hot-lunch/",
+    "https://www.pure.co.uk/menus/wraps/",
+    "https://www.pure.co.uk/menus/hot-breakfast/",
+    "https://www.pure.co.uk/menus/salads-grain-bowls/",
+    "https://www.pure.co.uk/shops/",
+    "https://deliveroo.co.uk/menu/London/hammersmith/pure-hammersmith"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 3.45,
+    "maxPrice": 12.95,
+    "avgMainPrice": 9.18,
+    "avgCalories": 404,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 21,
+    "veganCount": 11,
+    "gfCount": 23
+  }
+}

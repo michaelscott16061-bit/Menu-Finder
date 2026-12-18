@@ -1,0 +1,884 @@
+{
+  "slug": "angus-steakhouse",
+  "legacySlug": null,
+  "name": "Angus Steakhouse",
+  "cuisine": "Steak, Wings & American Style",
+  "cuisineSlug": "steak-wings-and-american-style",
+  "subCuisines": [
+    "Steakhouse",
+    "British",
+    "Grill"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£30–£55",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Angus Steakhouse London Menu & Prices (2026): Steaks, Halal & Lunch | MenuFinder",
+  "metaDescription": "Browse the latest Angus Steakhouse London menu with verified 2026 GBP prices for 28-day aged steaks, Jack's Creek beef, halal options, express lunch & sides.",
+  "summary": "Angus Steakhouse is a long-running central London steakhouse group established in 1963, operating four busy West End and Paddington restaurants. Known for 28-day aged grass-fed steaks (£26.50–£36.00), premium Jack's Creek Australian Black Angus cuts (£29.00–£51.50), certified halal steak and chicken options, and everyday Express Lunch specials from £14.95, it caters to theatregoers, shoppers, and travellers across central London.",
+  "sections": [
+    {
+      "id": "starters",
+      "title": "Starters",
+      "description": "Classic American-British steakhouse appetisers and sharing plates (central London dine-in pricing).",
+      "items": [
+        {
+          "name": "Sourdough & Salted Butter",
+          "description": "Freshly sliced sourdough bread served with whipped salted butter.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Daily Soup",
+          "description": "Freshly prepared seasonal soup of the day.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mozzarella Sticks",
+          "description": "Crispy breaded mozzarella sticks served with marinara dipping sauce.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Corn Riblets",
+          "description": "Seasoned corn ribs finished with Sriracha mayonnaise.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fried Chicken Tenders",
+          "description": "Three crispy fried chicken tenders served with smoky BBQ dipping sauce.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Buffalo Chicken Wings",
+          "description": "Crispy chicken wings tossed in hot Buffalo sauce, garnished with red chillies and coriander cress.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Sweet Chilli Chicken Wings",
+          "description": "Glazed chicken wings finished with sesame seeds and sliced spring onions.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Calamari",
+          "description": "Lightly battered fried calamari served with tartar sauce and fresh lemon.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Popcorn Shrimp",
+          "description": "Buttermilk fried prawns served with American cocktail sauce and lemon.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sharing Nachos",
+          "description": "Corn tortilla crisps topped with chilli beef, cheese sauce, tomato salsa, guacamole, sour cream, jalapeños, and parsley.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "house-steaks",
+      "title": "House Steaks (28-Day Aged)",
+      "description": "Grass-fed New Zealand steaks matured for 28 days and chargrilled to order. Sides and sauces are ordered separately unless stated.",
+      "items": [
+        {
+          "name": "Rump Steak (10oz)",
+          "description": "Hearty 10oz grass-fed rump steak prized for bold beefy flavour and firmer texture.",
+          "priceText": "£26.50",
+          "priceMin": 26.5,
+          "priceMax": 26.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ribeye Steak (10oz)",
+          "description": "Richly marbled 10oz ribeye chargrilled for maximum juiciness and flavour.",
+          "priceText": "£28.50",
+          "priceMin": 28.5,
+          "priceMax": 28.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ribeye Steak (12oz)",
+          "description": "Larger 12oz marbled ribeye steak cooked to your liking.",
+          "priceText": "£30.50",
+          "priceMin": 30.5,
+          "priceMax": 30.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sirloin Steak (10oz)",
+          "description": "Angus Steakhouse's best-selling 10oz sirloin cut — tender with robust flavour.",
+          "priceText": "£29.50",
+          "priceMin": 29.5,
+          "priceMax": 29.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fillet Steak (8oz)",
+          "description": "Lean, buttery 8oz centre-cut beef fillet.",
+          "priceText": "£33.00",
+          "priceMin": 33,
+          "priceMax": 33,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fillet Steak (10oz)",
+          "description": "Generous 10oz centre-cut beef fillet with tender texture.",
+          "priceText": "£36.00",
+          "priceMin": 36,
+          "priceMax": 36,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Entrecôte (8oz)",
+          "description": "Sliced 8oz beef sirloin served with herby green entrecôte sauce and fries.",
+          "priceText": "£31.50",
+          "priceMin": 31.5,
+          "priceMax": 31.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "1kg T-Bone Platter for Two",
+          "description": "30-day dry-aged 1kg British Casterbridge T-bone combining sirloin and fillet, served sliced with green salad, chunky chips, and two steak sauces.",
+          "priceText": "£95.00",
+          "priceMin": 95,
+          "priceMax": 95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jacks-creek-premium",
+      "title": "Jack's Creek Premium Steaks",
+      "description": "180-day grain-fed Australian Black Angus beef with high marbling scores from award-winning producer Jack's Creek.",
+      "items": [
+        {
+          "name": "Jack's Creek Flat Iron (8oz)",
+          "description": "Nicely marbled, lean 8oz flat iron cut with rich beefy flavour.",
+          "priceText": "£29.00",
+          "priceMin": 29,
+          "priceMax": 29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jack's Creek Sirloin (10oz)",
+          "description": "Intricately marbled 10oz Australian Black Angus sirloin steak.",
+          "priceText": "£40.00",
+          "priceMin": 40,
+          "priceMax": 40,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jack's Creek Ribeye (10oz)",
+          "description": "Full-flavoured, highly marbled 10oz Black Angus ribeye.",
+          "priceText": "£43.00",
+          "priceMin": 43,
+          "priceMax": 43,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Jack's Creek T-Bone (17oz)",
+          "description": "Bone-in 17oz prime T-bone combining sirloin and tender fillet.",
+          "priceText": "£51.50",
+          "priceMin": 51.5,
+          "priceMax": 51.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jack's Creek Côte de Boeuf (16oz)",
+          "description": "Bone-in 16oz ribeye steak with a rich cap of marbling for deep flavour.",
+          "priceText": "£51.50",
+          "priceMin": 51.5,
+          "priceMax": 51.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "ribs-burgers-and-mains",
+      "title": "Ribs, Burgers & Mains",
+      "description": "Wide-rack pork ribs, double-patty Angus burgers, British fish and chips, pasta, and plant-based mains.",
+      "items": [
+        {
+          "name": "Sticky BBQ Wide Rack Pork Ribs (800g)",
+          "description": "Generous 800g rack of pork ribs glazed in sticky BBQ sauce, served with coleslaw.",
+          "priceText": "£28.00",
+          "priceMin": 28,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kentucky Bourbon Wide Rack Pork Ribs (800g)",
+          "description": "800g rack of pork ribs glazed in sweet Kentucky Bourbon sauce, served with coleslaw.",
+          "priceText": "£28.00",
+          "priceMin": 28,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mixed Grill",
+          "description": "Merguez spiced lamb sausages, treacle-cured pork ribeye, beef fillet steak, fried egg, and grain mustard jus.",
+          "priceText": "£28.00",
+          "priceMin": 28,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Peri-Peri Half Chicken",
+          "description": "Boneless half grilled chicken marinated in peri-peri spices with fresh lemon.",
+          "priceText": "£20.50",
+          "priceMin": 20.5,
+          "priceMax": 20.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Scottish Salmon",
+          "description": "Chargrilled Scottish salmon served with mashed potato, zingy tomato sauce, and crispy capers.",
+          "priceText": "£24.50",
+          "priceMin": 24.5,
+          "priceMax": 24.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Large Fish & Chips",
+          "description": "Freshly battered sustainable haddock served with chunky chips, mushy peas, and creamy tartar sauce.",
+          "priceText": "£23.50",
+          "priceMin": 23.5,
+          "priceMax": 23.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Angus Cheeseburger",
+          "description": "Double dry-aged beef patties with American sliced cheese, gherkins, pickled red onions, burger sauce, and ketchup.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beyond Burger",
+          "description": "Plant-based Beyond patty topped with vegan cheese, crisp lettuce, gherkins, and tomato.",
+          "priceText": "£20.50",
+          "priceMin": 20.5,
+          "priceMax": 20.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spinach & Ricotta Ravioli",
+          "description": "Pasta parcels filled with spinach and ricotta coated in rich tomato and basil sauce.",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Quinoa & Pomegranate Salad",
+          "description": "Chopped salad of quinoa, sweetcorn, baby spinach, tomatoes, red onion, pomegranate, green beans, and broccoli (optional meat or fish toppers extra).",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "express-lunch",
+      "title": "Express Lunch Specials",
+      "description": "Everyday daytime value plates served with fries, starting from £14.95 across central London branches.",
+      "items": [
+        {
+          "name": "Lunch Burger & Fries",
+          "description": "Double dry-aged beef patties with American cheese, pickled red onions, gherkins, burger sauce, and fries.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Lunch Fish & Chips",
+          "description": "Battered sustainable haddock served with peas, lemon, tartar sauce, and chips.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "6oz Minute Steak & Fries",
+          "description": "Chargrilled 6oz minute steak served with garlic and parsley butter and fries.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Steak Sandwich & Fries",
+          "description": "Sliced fillet steak with caramelised onions, lettuce, tomatoes, mustard, and horseradish mayo on flatbread, served with fries and gherkins.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Lunch Entrecôte & Fries (6oz)",
+          "description": "Sliced 6oz beef sirloin steak served with herby green sauce and fries.",
+          "priceText": "£22.50",
+          "priceMin": 22.5,
+          "priceMax": 22.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-sauces",
+      "title": "Sides & Steak Sauces",
+      "description": "Classic steakhouse sides and freshly made sauces to pair with any steak or main.",
+      "items": [
+        {
+          "name": "Chunky Chips",
+          "description": "Thick-cut crispy chips.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Skinny Fries",
+          "description": "Thin-cut golden fries.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweet Potato Fries",
+          "description": "Crispy sweet potato fries.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings",
+          "description": "Golden crispy battered onion rings.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mac & Cheese",
+          "description": "Creamy baked macaroni cheese side.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Creamed Spinach",
+          "description": "Rich sautéed spinach in cream sauce.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Green Beans & Toasted Almonds",
+          "description": "Steamed green beans topped with toasted flaked almonds.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coleslaw",
+          "description": "Shredded red cabbage and carrots bound in mayonnaise and sour cream.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Steak Sauces (Peppercorn / Béarnaise / Chimichurri / Garlic Butter)",
+          "description": "Choice of Peppercorn, Mushroom, Béarnaise, Red Wine Jus, Entrecôte, Chimichurri, or Melted Garlic Butter.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-hot-drinks",
+      "title": "Desserts & Hot Drinks",
+      "description": "Classic American-British puddings, Jersey Dairy soft serve, and barista coffees.",
+      "items": [
+        {
+          "name": "New York Cheesecake",
+          "description": "Rich, dense vanilla baked cheesecake finished with raspberry coulis.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Moist sponge drizzled in sticky toffee sauce and served with vanilla ice cream.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Apple Crumble",
+          "description": "Warm spiced apple crumble served with vanilla ice cream and custard.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie Sundae",
+          "description": "Vanilla ice cream layered with chocolate brownie pieces, marshmallows, and chocolate sauce.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Black Forest Cherry Brownie",
+          "description": "Rich dark chocolate brownie served with chocolate and cherry ice cream and cherry coulis.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jersey Dairy Soft Serve",
+          "description": "Creamy Jersey Dairy soft serve topped with chocolate, caramel, or strawberry sauce.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano / Flat White / Latte / Cappuccino",
+          "description": "Freshly brewed barista coffee.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "pricing-cover-charge-and-deals",
+      "title": "London Pricing, Cover Charge & Value Tips",
+      "paragraphs": [
+        "All four Angus Steakhouse restaurants sit in prime central London locations (Leicester Square, Bond Street, Oxford Circus, and Paddington), and prices reflect West End dining. House 28-day aged steaks run from £26.50 (10oz Rump) to £36.00 (10oz Fillet), while premium Jack's Creek Australian Black Angus cuts range from £29.00 to £51.50. Sides (£4.50–£6.00) and sauces (£2.50) are priced separately on most steaks.",
+        "Diners should note two standard bill additions stated on Angus Steakhouse's website and menus: a £1.00 cover charge per paying adult and a 12.5% discretionary service charge. For better value, the everyday Express Lunch menu offers Burger & Fries or Fish & Chips for £14.95 and a 6oz Minute Steak & Fries for £16.95, while booking platforms such as TheFork regularly offer up to 30% off food at selected times."
+      ],
+      "bullets": [
+        "Payment note: Angus Steakhouse accepts cash and major debit/credit cards, but does not accept American Express (AMEX).",
+        "Calorie data note: Official web menus direct guests to an in-restaurant QR code for full nutritional and allergen data rather than publishing calories inline."
+      ]
+    },
+    {
+      "id": "halal-and-dietary",
+      "title": "Halal Certification, Vegan & Allergen Information",
+      "paragraphs": [
+        "One of Angus Steakhouse's most notable features in central London is its published Halal menu and certification. According to the brand's official FAQs, halal-certified options cover House Steaks, Minute Steak, Jack's Creek Premium Beef, Grilled Chicken, Chicken Schnitzel, and Fried Chicken Tenders (with certificates published on angussteakhouse.co.uk).",
+        "Vegetarian and vegan diners have clear menu choices including the Beyond Burger (£20.50), Corn Riblets (£10.00), Quinoa & Pomegranate Salad (£16.00), Spinach & Ricotta Ravioli (£20.00), and plant-based sides like Sweet Potato Fries and Green Beans & Toasted Almonds. Plain steaks and grilled salmon contain no gluten ingredients, though kitchens handle gluten and allergens across shared equipment."
+      ],
+      "bullets": [
+        "Halal note: Angus Steakhouse specifies that cattle are stunned via captive bolt with prayer invoked before bleeding; alcohol and pork dishes are also served in the same restaurants.",
+        "Allergens: Full allergen charts are available via angussteakhouse.co.uk/allergens and on request from staff."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Angus Steakhouse London cost?",
+      "answer": "An à la carte steak dinner with a side and sauce typically costs £35–£50 per person before drinks, the £1.00 adult cover charge, and 12.5% discretionary service charge. House steaks are £26.50–£36.00, Jack's Creek steaks £29.00–£51.50, burgers £19.50–£20.50, and sides £4.50–£6.00."
+    },
+    {
+      "question": "Is Angus Steakhouse halal?",
+      "answer": "Yes, Angus Steakhouse offers a dedicated Halal menu and publishes halal certificates on its official website covering its House Steaks, Minute Steak, Jack's Creek Premium steaks, Grilled Chicken, Chicken Schnitzel, and Fried Chicken Tenders. Pork ribs and alcohol are also served on the main menu."
+    },
+    {
+      "question": "Does Angus Steakhouse charge a cover charge or service charge?",
+      "answer": "Yes. Angus Steakhouse applies a £1.00 cover charge per paying adult (disclosed on menus, booking terms, and receipts) plus a 12.5% discretionary service charge."
+    },
+    {
+      "question": "Does Angus Steakhouse serve breakfast and lunch deals?",
+      "answer": "Yes. Branches such as Leicester Square and Paddington open from 8:00 AM or 9:00 AM for breakfast, and all locations serve everyday Express Lunch Specials starting from £14.95 (Burger & Fries or Fish & Chips) and £16.95 (6oz Minute Steak & Fries)."
+    },
+    {
+      "question": "What vegan and gluten-free options are available at Angus Steakhouse?",
+      "answer": "Vegan dishes include the Beyond Burger (£20.50), Corn Riblets (£10.00), Quinoa & Pomegranate Salad (£16.00), Chunky Chips, Skinny Fries, Sweet Potato Fries, and Green Beans & Toasted Almonds. Plain steaks, Peri-Peri Half Chicken, and Grilled Scottish Salmon contain no gluten ingredients, though cross-contamination is possible in shared kitchens."
+    },
+    {
+      "question": "Where are Angus Steakhouse restaurants located in London?",
+      "answer": "Angus Steakhouse operates four central London locations: Leicester Square (20 Cranbourn Street), Bond Street (10 Woodstock Street), Oxford Circus (243 Argyll Street), and Paddington (163 Praed Street)."
+    }
+  ],
+  "locations": {
+    "summary": "Angus Steakhouse is a central London-only chain with four restaurants situated in high-footfall West End and transport-hub locations. Opening hours start from 8:00 AM or 9:00 AM at Paddington and Leicester Square (and 11:00 AM at Bond Street and Oxford Circus), running until 10:30 PM–12:00 AM daily.",
+    "branches": [
+      "20 Cranbourn Street, Leicester Square, London, WC2H 7AD — Busy West End flagship open 9:00 AM–12:00 AM daily, steps from Leicester Square station.",
+      "10 Woodstock Street, Bond Street, London, W1C 2AD — Just off Oxford Street near Bond Street Elizabeth line and Underground station.",
+      "243 Argyll Street, Oxford Circus, London, W1D 2LU — Central shopping district branch moments from Oxford Circus.",
+      "163 Praed Street, Paddington, London, W2 1RH — Opposite Paddington Station, open from 8:00 AM on weekends for breakfast through late dinner."
+    ]
+  },
+  "relatedSlugs": [
+    "hawksmoor",
+    "miller-and-carter",
+    "flat-iron",
+    "hard-rock-cafe"
+  ],
+  "sources": [
+    "https://www.angussteakhouse.co.uk/menus",
+    "https://www.angussteakhouse.co.uk/faqs",
+    "https://www.angussteakhouse.co.uk/restaurant-locations",
+    "https://irp.cdn-website.com/e36b01db/files/uploaded/AS+Main+Menu+Summer25+Web+%281%29.pdf",
+    "https://irp.cdn-website.com/e36b01db/files/uploaded/Angus+Lunch+Specials+Menu+Jul25+Web.pdf",
+    "https://www.thefork.co.uk/restaurant/angus-steakhouse-leicester-square-r816477/menu"
+  ],
+  "stats": {
+    "totalItems": 54,
+    "totalSections": 7,
+    "minPrice": 2.5,
+    "maxPrice": 95,
+    "avgMainPrice": 17.37,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 21,
+    "veganCount": 7,
+    "gfCount": 18
+  }
+}

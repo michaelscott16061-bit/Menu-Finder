@@ -1,0 +1,882 @@
+{
+  "slug": "chatime",
+  "legacySlug": null,
+  "name": "Chatime",
+  "cuisine": "Desserts, Bubble Tea & Sweets",
+  "cuisineSlug": "desserts-bubble-tea-and-sweets",
+  "subCuisines": [
+    "Bubble Tea",
+    "Taiwanese Tea House",
+    "Iced Tea & Slushes"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£7",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Chatime UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Chatime UK bubble tea menu with 46 drinks and toppings, 2026 GBP prices, calorie ranges, dairy-free creamer & vegan options.",
+  "summary": "Chatime is an international Taiwanese teahouse franchise operated by La Kaffa International, with over 30 branches across the UK including London, Bristol, Birmingham, Manchester, and Oxford. Regular milk teas, fruit teas, and mousse drinks typically cost £5.50 to £5.90, while freshly brewed teas start from £3.55 and toppings such as pearls and jellies add £0.50–£0.70.",
+  "sections": [
+    {
+      "id": "special-drinks",
+      "title": "Special & Signature Drinks",
+      "description": "Chatime UK's bestselling brown sugar, fresh milk, and ceremonial matcha creations.",
+      "items": [
+        {
+          "name": "Brown Sugar Pearl Fresh Milk",
+          "description": "Chilled fresh milk swirled with caramelised brown sugar syrup and warm tapioca pearls.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "287–461 kcal",
+          "calories": 287,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Caffeine-free"
+          ]
+        },
+        {
+          "name": "Brown Sugar Roasted Milk Tea",
+          "description": "Rich roasted oolong-style milk tea layered with deep caramelised brown sugar syrup.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "207–327 kcal",
+          "calories": 207,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grass Jelly Fresh Milk",
+          "description": "Chilled fresh milk poured over smooth herbal grass jelly.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ceremonial Grade Matcha Tea",
+          "description": "High-grade Japanese matcha whisked smooth and served over ice or hot.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Juicy Sweet Peach Matcha",
+          "description": "Seasonal layered sweet peach drink topped with whisked green matcha.",
+          "priceText": "£4.95–£5.50",
+          "priceMin": 4.95,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Creamy Strawberry Matcha",
+          "description": "Seasonal creamy strawberry milk layered with Japanese matcha.",
+          "priceText": "£4.95–£5.50",
+          "priceMin": 4.95,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milk-teas",
+      "title": "Milk Teas",
+      "description": "Traditional Taiwanese milk teas brewed to order with non-dairy creamer as standard (except Taro, which contains milk) and plant-based milk alternatives available on request.",
+      "items": [
+        {
+          "name": "Chatime Milk Tea",
+          "description": "Signature black milk tea made with freshly brewed tea and non-dairy creamer.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "155–432 kcal",
+          "calories": 155,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Roasted Milk Tea",
+          "description": "Deep, toasty roasted tea blended with creamy non-dairy milk powder.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Jasmine Green Milk Tea",
+          "description": "Fragrant jasmine green tea balanced with smooth non-dairy creamer.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Oolong Milk Tea",
+          "description": "Aromatic Taiwanese oolong tea shaken with creamy non-dairy milk powder.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Brown Rice Green Milk Tea",
+          "description": "Nutty genmaicha-style roasted brown rice green tea with creamy non-dairy creamer.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Chocolate Milk Tea",
+          "description": "Rich cocoa blended with black tea and non-dairy creamer.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "217–420 kcal",
+          "calories": 217,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Matcha Milk Tea",
+          "description": "Earthy Japanese green matcha blended with creamy milk tea.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "230–543 kcal",
+          "calories": 230,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Taro Milk Tea",
+          "description": "Sweet, creamy purple taro drink; note this recipe contains dairy milk.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "456–823 kcal",
+          "calories": 456,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Honeydew Melon Milk Tea",
+          "description": "Sweet honeydew melon flavour shaken into chilled dairy-free milk tea.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "238–565 kcal",
+          "calories": 238,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango Milk Tea",
+          "description": "Tropical mango-flavoured dairy-free milk tea served over ice.",
+          "priceText": "£5.50–£5.95",
+          "priceMin": 5.5,
+          "priceMax": 5.95,
+          "caloriesText": "246–537 kcal",
+          "calories": 246,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fruit-teas",
+      "title": "Fruit Teas",
+      "description": "Light, naturally dairy-free iced fruit teas brewed with jasmine green or black tea.",
+      "items": [
+        {
+          "name": "Mango Fruit Tea",
+          "description": "Refreshing iced green or black tea shaken with sweet mango.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "116–306 kcal",
+          "calories": 116,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Passion Fruit Tea",
+          "description": "Tangy, fragrant passion fruit shaken with chilled brewed tea.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "115–303 kcal",
+          "calories": 115,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Peach Fruit Tea",
+          "description": "Sweet, mellow peach iced tea served with customisable sweetness.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "72–214 kcal",
+          "calories": 72,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lychee Fruit Tea",
+          "description": "Floral lychee juice blended with chilled jasmine green or black tea.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "82–235 kcal",
+          "calories": 82,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Apple Fruit Tea",
+          "description": "Crisp apple-infused iced tea with adjustable ice and sugar levels.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "80–266 kcal",
+          "calories": 80,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wintermelon Tea",
+          "description": "Traditional Taiwanese caramelised wintermelon iced tea.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kumquat Tea",
+          "description": "Bright, citrusy Taiwanese kumquat iced tea.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lemon Fruit Tea",
+          "description": "Zesty lemon shaken with freshly brewed chilled tea.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "93–367 kcal",
+          "calories": 93,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "mousse-series",
+      "title": "Mousse Series",
+      "description": "Freshly brewed teas and cocoa drinks crowned with Chatime's signature lightly salted whipped cream mousse.",
+      "items": [
+        {
+          "name": "Black Tea Mousse",
+          "description": "Chilled black tea topped with velvety salted cream mousse.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jasmine Green Tea Mousse",
+          "description": "Fragrant jasmine green tea crowned with creamy mousse foam.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Roasted Tea Mousse",
+          "description": "Toasty roasted tea topped with a thick layer of salted cream mousse.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oolong Tea Mousse",
+          "description": "Smooth Taiwanese oolong tea finished with creamy mousse.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Mousse",
+          "description": "Rich iced chocolate drink finished with velvety cream mousse.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Mousse",
+          "description": "Iced Japanese green matcha topped with salted cream mousse.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "ice-blends-and-coolers",
+      "title": "Ice Blends & Coolers",
+      "description": "Frozen slushes, dessert-style frappés, and caffeine-free fruit coolers.",
+      "items": [
+        {
+          "name": "Mango Frappé",
+          "description": "Ice-blended creamy mango smoothie-style drink.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "405–452 kcal",
+          "calories": 405,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Passion Fruit Slush",
+          "description": "Tangy ice-blended passion fruit slush.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "348–367 kcal",
+          "calories": 348,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Honeydew Melon Slush",
+          "description": "Sweet frozen honeydew melon ice blend.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Red Bean Frappé",
+          "description": "Ice-blended Japanese matcha frappé served with sweet adzuki red beans.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "366–509 kcal",
+          "calories": 366,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango Cooler",
+          "description": "Caffeine-free chilled mango juice cooler served over ice.",
+          "priceText": "£4.15–£4.95",
+          "priceMin": 4.15,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Caffeine-free"
+          ]
+        },
+        {
+          "name": "Kumquat Lemon Cooler",
+          "description": "Zesty, caffeine-free Taiwanese kumquat and lemon refresher.",
+          "priceText": "£4.15–£4.95",
+          "priceMin": 4.15,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Caffeine-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fresh-teas-and-coffee",
+      "title": "Fresh Teas & Coffee",
+      "description": "Pure freshly brewed Taiwanese teas and espresso drinks for a lighter, lower-cost order.",
+      "items": [
+        {
+          "name": "Black Tea",
+          "description": "Freshly brewed Assam-style black tea served hot or iced with adjustable sugar.",
+          "priceText": "£3.55–£4.15",
+          "priceMin": 3.55,
+          "priceMax": 4.15,
+          "caloriesText": "3–166 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jasmine Green Tea",
+          "description": "Fragrant loose-leaf jasmine green tea served chilled or hot.",
+          "priceText": "£3.55–£4.15",
+          "priceMin": 3.55,
+          "priceMax": 4.15,
+          "caloriesText": "3–166 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oolong Tea",
+          "description": "Crisp, lightly roasted Taiwanese oolong tea.",
+          "priceText": "£3.55–£4.15",
+          "priceMin": 3.55,
+          "priceMax": 4.15,
+          "caloriesText": "3–166 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sun Moon Lake Black Tea",
+          "description": "Premium single-origin Taiwanese Sun Moon Lake black tea.",
+          "priceText": "£3.55–£4.15",
+          "priceMin": 3.55,
+          "priceMax": 4.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caffè Latte",
+          "description": "Espresso with steamed or chilled milk.",
+          "priceText": "£3.55–£4.25",
+          "priceMin": 3.55,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "toppings",
+      "title": "Toppings & Mix-Ins",
+      "description": "Add chewy pearls, jellies, or popping boba to any drink.",
+      "items": [
+        {
+          "name": "Tapioca Pearls",
+          "description": "Classic chewy cassava pearls cooked in sweet brown sugar syrup.",
+          "priceText": "£0.50–£0.70",
+          "priceMin": 0.5,
+          "priceMax": 0.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Coconut Jelly",
+          "description": "Light, bouncy nata de coco jelly strips.",
+          "priceText": "£0.50–£0.70",
+          "priceMin": 0.5,
+          "priceMax": 0.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grass Jelly",
+          "description": "Silky, mildly herbal Taiwanese grass jelly.",
+          "priceText": "£0.50–£0.70",
+          "priceMin": 0.5,
+          "priceMax": 0.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Custard Pudding",
+          "description": "Soft, sweet egg-custard-style pudding topping for milk teas.",
+          "priceText": "£0.50–£0.70",
+          "priceMin": 0.5,
+          "priceMax": 0.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Popping Boba",
+          "description": "Fruit-juice-filled popping pearls available in rotating flavours such as lychee, mango, and strawberry.",
+          "priceText": "£0.50–£0.70",
+          "priceMin": 0.5,
+          "priceMax": 0.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "loyalty-and-dietary",
+      "title": "Chatime UK Loyalty App, Dietary Notes & Calorie Ranges",
+      "paragraphs": [
+        "Chatime UK operates a dedicated Click & Collect and loyalty app where customers earn 5 loyalty points per £1 spent towards free drinks. Regular drinks are typically 500ml, with large upgrades adding around £0.50–£0.80 depending on branch.",
+        "Most standard Chatime UK milk teas are prepared with a vegetarian, dairy-free non-dairy creamer rather than fresh cow's milk (with Taro Milk Tea and Fresh Milk specials being the main dairy exceptions). Plant-based milk alternatives are available for vegans on request. Calorie ranges listed above reflect Chatime's published international nutrition data across sweetness and size options, as Chatime UK does not publish per-drink calories on all local menus."
+      ],
+      "bullets": [
+        "Adjust sugar from 0% to 100% and ice from no ice to regular on almost every drink.",
+        "Fresh teas and fruit teas are naturally vegan, dairy-free, and gluten-free.",
+        "Coeliac diners should avoid Taro Milk Tea and biscuit-based toppings and confirm cross-contact procedures in-store."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a drink at Chatime UK cost?",
+      "answer": "Fresh brewed teas start from around £3.55, fruit coolers from £4.15, and standard regular milk teas, fruit teas, and mousse drinks typically cost £5.50 to £5.95. Special drinks and ice blends are around £5.90, and toppings add £0.50–£0.70 each."
+    },
+    {
+      "question": "Are Chatime milk teas dairy-free or vegan?",
+      "answer": "Most standard Chatime UK milk teas (such as Chatime Milk Tea, Roasted Milk Tea, and Jasmine Green Milk Tea) are made with non-dairy creamer and listed as vegetarian and dairy-free, with plant-based milk alternatives available for vegan orders. However, Taro Milk Tea, Fresh Milk specials, and Mousse toppings contain dairy."
+    },
+    {
+      "question": "Are Chatime drinks gluten-free?",
+      "answer": "Plain brewed teas, fruit teas, and standard tapioca pearls do not contain gluten ingredients, though Taro powder and certain seasonal biscuit toppings contain gluten. Always check the in-store allergen chart if you have coeliac disease."
+    },
+    {
+      "question": "Does Chatime UK have a loyalty scheme?",
+      "answer": "Yes. The Chatime UK mobile app offers Click & Collect ordering and awards 5 loyalty points for every £1 spent, which can be redeemed against future drinks."
+    },
+    {
+      "question": "Can I customise sugar and ice levels at Chatime?",
+      "answer": "Yes. Almost all Chatime drinks can be customised for sweetness (typically 0%, 30%, 50%, 70%, or 100%) and ice level, as well as hot or iced preparation for selected milk teas and fresh teas."
+    },
+    {
+      "question": "How many Chatime branches are in the UK?",
+      "answer": "Chatime operates over 30 stores across the UK, including central London (Soho and Chinatown), Bristol, Birmingham, Manchester, Oxford, and Liverpool."
+    }
+  ],
+  "locations": {
+    "summary": "Chatime operates over 30 stores across the UK, concentrated in central London and major university cities including Bristol, Birmingham, Manchester, Oxford, and Liverpool. Most city-centre branches trade daily from 10:30 AM or 11:00 AM until 9:00 PM–9:30 PM.",
+    "branches": [
+      "4 Gerrard Street, Chinatown, London, W1D 5PE — Busy central London Chinatown teahouse.",
+      "Old Compton Street, Soho, London, W1D — Long-standing West End flagship store.",
+      "56 Union Street, Broadmead, Bristol, BS1 2DL — Central Bristol branch near the Shopping Quarter.",
+      "Unit K8, Bullring Shopping Centre, Birmingham, B5 4BU — High-footfall Birmingham shopping kiosk.",
+      "Oxford Road / Higher Ardwick, Manchester — Popular city-centre and student-area Manchester locations.",
+      "6 Gloucester Street, Oxford, OX1 2BN — Central Oxford teahouse just off George Street."
+    ]
+  },
+  "relatedSlugs": [
+    "mooboo",
+    "bubbleology",
+    "creams-cafe",
+    "kaspas-desserts"
+  ],
+  "sources": [
+    "https://www.ubereats.com/gb/store/chatime-bristol/4LwXoCh8WOu8cT3XLJUdfw",
+    "https://menuspot.uk/menu/chatime/",
+    "https://simplemacros.com/restaurants/chatime/",
+    "https://apps.apple.com/gb/app/chatime-u-k/id1659644775",
+    "https://chatimefranchise.com/global-presence/"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 0.5,
+    "maxPrice": 5.9,
+    "avgMainPrice": 4.73,
+    "avgCalories": 186,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 46,
+    "veganCount": 19,
+    "gfCount": 45
+  }
+}

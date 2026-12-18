@@ -1,0 +1,807 @@
+{
+  "slug": "zaap-thai",
+  "legacySlug": null,
+  "name": "Zaap Thai",
+  "cuisine": "Kebab, Middle Eastern & Chicken",
+  "cuisineSlug": "kebab-middle-eastern-and-chicken",
+  "subCuisines": [
+    "Thai Street Food",
+    "Noodles & Curries",
+    "South East Asian"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£25",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Zaap Thai UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Zaap Thai UK menu with 48 street food dishes, verified GBP prices, curries, Pad Thai, bao buns, vegan options, and UK locations.",
+  "summary": "Zaap Thai is a vibrant Bangkok-inspired Thai street food chain operating eight UK restaurants across Northern England and the Midlands, styled like an open-air market with tuk-tuk booths and neon signage. Mains such as Pad Thai, Thai green and red curries, stir-fries, and noodle soups typically cost £12.95 to £15.95, while street nibbles, dim sum, and bao buns sit between £4.25 and £8.95.",
+  "sections": [
+    {
+      "id": "nibbles-and-dim-sum",
+      "title": "Nibbles, Dim Sum & Sharing Platters",
+      "description": "Bangkok street food starters, grilled skewers, steamed dumplings, and sharing platters.",
+      "items": [
+        {
+          "name": "Gai Satay (3 Skewers)",
+          "description": "Grilled chicken skewers marinated in Thai herbs, served with Thai-style peanut sauce.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Contains peanuts"
+          ]
+        },
+        {
+          "name": "Poh Pia Tod (4 pcs)",
+          "description": "Crispy homemade Thai-style mixed vegetable spring rolls served with sweet chilli sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tod Mun Pla (4 pcs)",
+          "description": "Traditional Thai fish cakes blended with fragrant red curry paste.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Contains peanuts"
+          ]
+        },
+        {
+          "name": "Tod Mun Khow Phod (4 pcs)",
+          "description": "Traditional homemade Thai fried sweetcorn cakes.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Peek Gai Tod (4 pcs)",
+          "description": "Southern Thai-style deep-fried crispy chicken wings.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Peek Gai Tod Ped",
+          "description": "Crispy Thai chicken wings tossed in a spicy sriracha sauce.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Gung / Plamueg Chup Pang Tod (4 pcs)",
+          "description": "Choice of tiger prawns or squid in seasoned crispy batter.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kor Moo Yang",
+          "description": "Grilled marinated pork neck sliced and served with Thai dipping sauce.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kanom Jeeb (6 pcs)",
+          "description": "Chinese-Thai style steamed pork dumplings topped with crispy garlic.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Gyoza (Chicken or Vegetable, 5 pcs)",
+          "description": "Crispy fried dumplings filled with chicken and vegetables (£6.50) or mixed vegetables (£5.95).",
+          "priceText": "£5.95–£6.50",
+          "priceMin": 5.95,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Bangkok Platter",
+          "description": "Sharing selection of five popular street nibbles: pork dumplings, vegetable spring rolls, chicken satay, chicken gyoza, and Thai fish cakes.",
+          "priceText": "£9.50–£25.00",
+          "priceMin": 9.5,
+          "priceMax": 25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "1pp / 2pp / 3pp"
+          ]
+        },
+        {
+          "name": "Bangkok Veggie Platter",
+          "description": "Five vegetarian street nibbles: sweetcorn cakes, vegetable gyoza, vegetable spring rolls, golden tofu, and salted edamame.",
+          "priceText": "£8.00–£23.00",
+          "priceMin": 8,
+          "priceMax": 23,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "1pp / 2pp / 3pp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bao-buns-and-soups",
+      "title": "Bao Buns & Thai Soups",
+      "description": "Fluffy steamed bao buns (£6.50 each or any 2 for £12.00) alongside fragrant Thai broths and sharing hotpots.",
+      "items": [
+        {
+          "name": "Pork Belly Bao Bun",
+          "description": "Steamed bao filled with crispy pork belly and spicy sriracha sauce (2 for £12.00).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "2 for £12.00"
+          ]
+        },
+        {
+          "name": "Gai Satay Bao Bun",
+          "description": "Steamed bao filled with grilled chicken satay and Thai-style peanut sauce (2 for £12.00).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "2 for £12.00"
+          ]
+        },
+        {
+          "name": "Gung Bao Bun",
+          "description": "Crispy tempura tiger prawn bao with sweet chilli sauce (2 for £12.00).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "2 for £12.00"
+          ]
+        },
+        {
+          "name": "Duck Bao Bun",
+          "description": "Sliced duck breast with hoisin sauce and spring onions in a steamed bao (2 for £12.00).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "2 for £12.00"
+          ]
+        },
+        {
+          "name": "Crispy Tofu Bao Bun",
+          "description": "Deep-fried crispy tofu with a spicy Isaan Larb-style dressing (2 for £12.00).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy",
+            "2 for £12.00"
+          ]
+        },
+        {
+          "name": "Tom Yum Soup",
+          "description": "Hot and sour creamy Thai soup with lemongrass and galangal. Choice of tofu/chicken (£8.95), prawn (£9.95), or mixed seafood (£10.95).",
+          "priceText": "£8.95–£10.95",
+          "priceMin": 8.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Tom Kha Soup",
+          "description": "Rich and fragrant creamy coconut soup with choice of tofu/chicken (£8.95), prawn (£9.95), or mixed seafood (£10.95).",
+          "priceText": "£8.95–£10.95",
+          "priceMin": 8.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Tom Yum Mor Fai (Large Sharing Hotpot)",
+          "description": "Sharing-size spicy Tom Yum hotpot with choice of tofu/chicken (£14.95), prawn (£18.95), or seafood (£19.95).",
+          "priceText": "£14.95–£19.95",
+          "priceMin": 14.95,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thai-curries",
+      "title": "Thai Curries",
+      "description": "Authentic Thai curries served with your choice of chicken, pork, tofu, beef, squid, or prawns (jasmine rice ordered separately or included on set/lunch offers).",
+      "items": [
+        {
+          "name": "Gang Kiew Wan (Thai Green Curry)",
+          "description": "Fragrant green chilli and coconut curry with bamboo shoots and sweet basil. Chicken, pork, or tofu (£14.95); beef, squid, or prawn (£15.95).",
+          "priceText": "£14.95–£15.95",
+          "priceMin": 14.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Gang Ped (Thai Red Curry)",
+          "description": "Classic red chilli and coconut milk curry with Thai herbs and vegetables. Chicken, pork, or tofu (£14.95); beef, squid, or prawn (£15.95).",
+          "priceText": "£14.95–£15.95",
+          "priceMin": 14.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Gang Massaman (Massaman Curry)",
+          "description": "Rich Southern Thai coconut curry with potatoes and peanuts. Chicken, pork, or tofu (£14.95); beef, squid, or prawn (£15.95).",
+          "priceText": "£14.95–£15.95",
+          "priceMin": 14.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Contains peanuts",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Gang Panaeng (Panaeng Curry)",
+          "description": "Creamy, aromatic Thai red curry enriched with kaffir lime leaves and peppers. Chicken, pork, or tofu (£14.95); beef, squid, or prawn (£15.95).",
+          "priceText": "£14.95–£15.95",
+          "priceMin": 14.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Plant-Based Gang Kiew Wan (THIS Isn't Chicken)",
+          "description": "Thai green curry prepared with THIS Isn't Chicken plant-based pieces.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Plant-based",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Plant-Based Gang Massaman (THIS Isn't Chicken)",
+          "description": "Rich Massaman curry with potatoes, peanuts, and THIS Isn't Chicken plant-based pieces.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Plant-based",
+            "Contains peanuts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noodles-and-noodle-soups",
+      "title": "Noodles & Noodle Soups",
+      "description": "Wok-fried street noodles and traditional Bangkok floating-market broths.",
+      "items": [
+        {
+          "name": "Pad Thai Bo Ran",
+          "description": "Stir-fried rice noodles with egg, spring onions, tofu, and crushed peanuts. Chicken or tofu (£14.50); beef, prawn, squid, or belly pork (£15.50).",
+          "priceText": "£14.50–£15.50",
+          "priceMin": 14.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Contains peanuts",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Pad See Aew",
+          "description": "Flat rice noodles stir-fried with egg and greens in dark and sweet soy sauce. Chicken, pork, or tofu (£14.50); beef, prawn, or belly pork (£15.50).",
+          "priceText": "£14.50–£15.50",
+          "priceMin": 14.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Pad Kee Mao (Drunken Noodles)",
+          "description": "Spicy stir-fried rice noodles with holy basil, chilli, and vegetables. Chicken, pork, or tofu (£14.50); beef, prawn, or belly pork (£15.50).",
+          "priceText": "£14.50–£15.50",
+          "priceMin": 14.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Pad Mee",
+          "description": "Stir-fried rice vermicelli with beansprouts, carrot, onion, and spring onion. Chicken, pork, or tofu (£14.50); beef, prawn, or belly pork (£15.50).",
+          "priceText": "£14.50–£15.50",
+          "priceMin": 14.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Guay Tiew Rua (Thai Boat Noodles)",
+          "description": "Savoury herbal brown broth with rice noodles, sliced pork, pork balls, and pork liver.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Guay Tiew ZAAP",
+          "description": "Spicy and tangy rice noodle soup with minced pork, roasted red pork, boiled egg, ground peanuts, chilli powder, and lime.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Contains peanuts"
+          ]
+        },
+        {
+          "name": "Khao Soi Gai",
+          "description": "Northern Thai yellow curry noodle soup with on-the-bone chicken, pickled mustard greens, red onion, lime, and crispy egg noodles.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Plant-Based Pad Thai (THIS Isn't Chicken)",
+          "description": "Classic Pad Thai stir-fried rice noodles with THIS Isn't Chicken plant-based pieces, egg, tofu, and crushed peanuts.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Plant-based",
+            "Contains peanuts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wok-stir-fries-and-rice",
+      "title": "Wok Stir-Fries, One-Dish Rice & Salads",
+      "description": "Tarm Sung cooked-to-order wok classics, Jarn Deaw rice plates, and Isaan spicy salads.",
+      "items": [
+        {
+          "name": "Pad Ga Prao (Thai Basil Stir-Fry)",
+          "description": "Spicy stir-fried minced pork or chicken with garlic, chilli, holy basil, and fine beans (add fried egg +£1.50; crispy pork belly £15.95).",
+          "priceText": "£14.95–£15.95",
+          "priceMin": 14.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Pad Ma Muang Him Ma Parn (Cashew Stir-Fry)",
+          "description": "Wok-fried vegetables, pineapple, and roasted cashew nuts with chicken, pork, or tofu (£14.95) or beef/prawn/belly pork (£15.95).",
+          "priceText": "£14.95–£15.95",
+          "priceMin": 14.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Gai Tod Prik Gang",
+          "description": "Deep-fried crispy chicken stir-fried with peppers in a spicy Thai red curry sauce.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Khow Moo Krob Jae Ban",
+          "description": "Crispy pork belly served over jasmine rice with Zaap's house green chilli sauce.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Khow Ka Moo",
+          "description": "Slow-cooked star anise and cinnamon pulled pork leg served with braised brown egg and jasmine rice.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Khow Pad (Thai Fried Rice)",
+          "description": "Wok-fried egg rice with chicken, pork, or tofu (£12.95), or beef, prawn, or shredded crab meat (£13.95).",
+          "priceText": "£12.95–£13.95",
+          "priceMin": 12.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Som Tum Thai (Green Papaya Salad)",
+          "description": "Spicy green papaya salad with dried shrimp and peanuts (can be prepared vegetarian on request).",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy",
+            "Contains peanuts"
+          ]
+        },
+        {
+          "name": "Pla Neung Ma Now (Steamed Whole Sea Bass)",
+          "description": "Whole steamed sea bass with Chinese leaves, chilli, coriander, and garlic in a zesty lime broth.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Seafood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-desserts-and-kids",
+      "title": "Sides, Desserts & Kids",
+      "description": "Jasmine and sticky rice sides, Thai street desserts, and £5.95 kids' meals.",
+      "items": [
+        {
+          "name": "Khow Suay (Boiled Jasmine Rice)",
+          "description": "Steamed fragrant Thai jasmine rice.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Khow Niew (Sticky Rice)",
+          "description": "Traditional Thai glutinous sticky rice served in a bamboo basket.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salt and Pepper Chips",
+          "description": "Crispy chips wok-tossed with sea salt, black pepper, chillies, and spring onion.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Khow Niew Ma Muang (Mango Sticky Rice)",
+          "description": "Ripe sweet mango served with coconut-sweetened Thai sticky rice.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pandan Pancake",
+          "description": "Warm green pandan pancake filled with sweet Thai custard and served with vanilla ice cream.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kids Pad Thai Dek Noi",
+          "description": "Child-sized stir-fried rice noodles with egg, beansprouts, tofu, peanuts, and choice of chicken or extra tofu.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Vegetarian option"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegetarian, Plant-Based & Allergen Guidance",
+      "paragraphs": [
+        "Zaap Thai has a dedicated Vegetarian menu alongside a Plant-Based Alternatives range made with THIS Isn't Chicken across curries, Pad Thai, Pad See Aew, Pad Kee Mao, and stir-fries. Many vegetarian dishes can also be adapted to be vegan-friendly upon request by omitting egg or oyster sauce."
+      ],
+      "bullets": [
+        "Shared fryers and open wok stations mean Zaap Thai cannot guarantee dishes are 100% allergen- or cross-contamination-free.",
+        "Peanuts, shellfish, fish sauce, and soy are widely used across the kitchen; consult the branch allergen manual before ordering.",
+        "Zaap Thai operates eight UK restaurants (below England's 250-employee calorie labelling threshold), so official kcal counts are not published on its menu."
+      ]
+    },
+    {
+      "id": "value-and-deals",
+      "title": "Zaap Thai App Rewards & Value Tips",
+      "paragraphs": [
+        "Regular diners can download the Zaap Thai App to collect digital stamps towards free food and drinks. For sharing starters, the Bangkok Platter (£18.00 for two or £25.00 for three) and 2-for-£12.00 Bao Buns offer better value than ordering individual nibbles. Selected branches also run weekday lunch menus and weekend bottomless brunch."
+      ],
+      "bullets": [
+        "Bao Buns: £6.50 each or any 2 for £12.00.",
+        "Kids meals (Pad Thai, Gai Satay, Khow Pad, Kai Jeaw, Moo Yang): £5.95 each.",
+        "Click & Collect is available directly via zaapthai.co.uk; third-party delivery apps (Uber Eats, Deliveroo) may carry higher item prices."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Zaap Thai cost in the UK?",
+      "answer": "A typical main dish such as Pad Thai, Thai Green Curry, or Pad Ga Prao costs £14.50 to £15.95 (with jasmine rice at £3.75 or sticky rice at £3.95 if not included). Adding a starter (£6.50–£7.95) and a drink usually brings the total spend to £18–£25 per person."
+    },
+    {
+      "question": "Does Zaap Thai publish calorie counts?",
+      "answer": "No. Because Zaap Thai operates eight UK sites and falls below England's 250-employee mandatory calorie labelling threshold, official kcal figures are not listed on its menus."
+    },
+    {
+      "question": "Is Zaap Thai halal?",
+      "answer": "No. Zaap Thai is not a halal restaurant and serves pork dishes extensively across its menu alongside alcohol. Diners seeking halal options should ask staff about vegetarian or seafood dishes, noting shared cooking equipment."
+    },
+    {
+      "question": "What vegan and vegetarian options does Zaap Thai offer?",
+      "answer": "Zaap Thai offers a full Vegetarian section with tofu curries, stir-fries, Pad Thai, spring rolls, and sweetcorn cakes, plus a Plant-Based Alternatives range using THIS Isn't Chicken. Ask your server for vegan adaptations, as some standard sauces contain egg or oyster sauce."
+    },
+    {
+      "question": "Can I customise the spice level at Zaap Thai?",
+      "answer": "Yes. Dishes are graded from Tingly to Fiery on the menu, and you can ask staff to adjust heat levels—including requesting authentic Thai-style extra spice."
+    },
+    {
+      "question": "Does Zaap Thai have a kids menu?",
+      "answer": "Yes. Children's dishes are £5.95 each and include Kids Pad Thai, Gai Satay with rice, Moo Yang pork skewers with rice, Khow Pad fried rice, Kai Jeaw Thai omelette, and Sweet & Sour Vegetables."
+    }
+  ],
+  "locations": {
+    "summary": "Zaap Thai operates eight UK restaurants across Yorkshire, the North East, the North West, and the East Midlands, starting with its flagship Leeds branch in 2015. Most sites open daily from 12:00 PM until 10:00 PM or 10:30 PM.",
+    "branches": [
+      "Leeds City Centre — 22 Grand Arcade, Leeds, LS1 6PG (Original 2015 branch)",
+      "Headingley — 4 St Annes Road, Headingley, Leeds, LS6 3NX",
+      "Manchester — Unit 3, The Lincoln, 9 Brazennose Street, Manchester, M2 5AD",
+      "Newcastle — 117 Newgate Street, Newcastle upon Tyne, NE1 5RZ",
+      "Nottingham — 6 Bromley Place, Nottingham, NG1 6JG",
+      "Sheffield — 521–523 Ecclesall Road, Sheffield, S11 8PR",
+      "York — 7 Lendal, York, YO1 8AQ",
+      "Durham — The Riverwalk, Millburngate, Durham, DH1 4SL"
+    ]
+  },
+  "relatedSlugs": [
+    "rosas-thai",
+    "thai-express",
+    "banana-tree"
+  ],
+  "sources": [
+    "https://zaapthai.co.uk/food/",
+    "https://zaapthai.co.uk/wp-content/uploads/2026/03/Feb-revised-Zaap-Thai-Rebranded-Menu-1.pdf",
+    "https://zaapthai.co.uk/wp-content/uploads/2026/02/Updated-2025-Allergy-Zaap-Menu.pdf"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 6,
+    "minPrice": 3.75,
+    "maxPrice": 18.95,
+    "avgMainPrice": 11.27,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 13,
+    "veganCount": 2,
+    "gfCount": 0
+  }
+}

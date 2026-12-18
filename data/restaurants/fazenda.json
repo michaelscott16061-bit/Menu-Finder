@@ -1,0 +1,796 @@
+{
+  "slug": "fazenda",
+  "legacySlug": null,
+  "name": "Fazenda",
+  "cuisine": "Kebab, Middle Eastern & Chicken",
+  "cuisineSlug": "kebab-middle-eastern-and-chicken",
+  "subCuisines": [
+    "Brazilian Rodizio",
+    "South American Steakhouse",
+    "Churrasco"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£41–£68",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Fazenda (Fogo de Chão UK) Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Fazenda UK (now Fogo de Chão UK) rodizio prices, calorie counts, grilled cuts, Market Table, seafood enhancements, halal options, and UK locations.",
+  "summary": "Fazenda Rodizio Bar & Grill—which rebranded to Fogo de Chão UK in 2026 across its six UK restaurants in Leeds, Liverpool, Manchester, Edinburgh, Birmingham, and London Bishopsgate—offers upscale Southern Brazilian tableside churrasco dining. The Full Churrasco Experience costs £41.00 for lunch and £56.00 for dinner outside London (£54.00 lunch / £68.00 dinner at London Bishopsgate), including unlimited freshly carved grilled meats, Brazilian hot sides, and the gourmet Market Table.",
+  "sections": [
+    {
+      "id": "churrasco-experiences",
+      "title": "Churrasco & Dining Experiences",
+      "description": "Fixed-price rodizio dining includes continuous tableside carving of grilled meats, unlimited Market Table salads, charcuterie, cheeses, Feijoada, and Brazilian hot sides. Lower prices reflect regional UK cities (Leeds, Manchester, Liverpool, Edinburgh, Birmingham); higher prices reflect London Bishopsgate.",
+      "items": [
+        {
+          "name": "Full Churrasco Experience — Lunch",
+          "description": "Continuous tableside service of freshly grilled Brazilian cuts (including Picanha, Alcatra, Tri-Tip, Cordeiro, pork, and chicken) plus Market Table and Brazilian hot sides.",
+          "priceText": "£41.00–£54.00",
+          "priceMin": 41,
+          "priceMax": 54,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "All-you-can-eat",
+            "Regional £41 / London £54"
+          ]
+        },
+        {
+          "name": "Full Churrasco Experience — Dinner",
+          "description": "Full evening rodizio adding Filé-Mignon, Bife Ancho (ribeye), Contra-Filé (sirloin), Picanha de Cordeiro, Chorizo de Wagyu, and Butcher's Choice alongside Market Table and hot sides.",
+          "priceText": "£56.00–£68.00",
+          "priceMin": 56,
+          "priceMax": 68,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "All-you-can-eat",
+            "Regional £56 / London £68"
+          ]
+        },
+        {
+          "name": "Market Table & Feijoada Experience (Meat-Free / Lighter Option)",
+          "description": "Unlimited visits to the seasonal Market Table (gourmet salads, vegetables, cheeses, antipasto, charcuterie) plus traditional Feijoada, rice, fries, and Brazilian hot sides.",
+          "priceText": "£32.90–£35.90",
+          "priceMin": 32.9,
+          "priceMax": 35.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lunch / Evening"
+          ]
+        },
+        {
+          "name": "Children Aged 8–14 (Full Churrasco)",
+          "description": "Full Churrasco Experience, Market Table, Brazilian hot sides, plus two scoops of ice cream or sorbet.",
+          "priceText": "£15.90",
+          "priceMin": 15.9,
+          "priceMax": 15.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Children Under 8 (Full Churrasco)",
+          "description": "Children under 8 dine free from the Churrasco Experience and Market Table when accompanied by a paying adult.",
+          "priceText": "£0.00",
+          "priceMin": 0,
+          "priceMax": 0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Kids Eat Free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rodizio-beef-and-lamb-cuts",
+      "title": "Rodizio Beef & Lamb Cuts (Included in Churrasco)",
+      "description": "Fire-roasted prime beef and lamb cuts carved tableside; calorie counts reflect official per-serving portion guidance.",
+      "items": [
+        {
+          "name": "Picanha (Cap of Rump)",
+          "description": "Signature Southern Brazilian rump cap lightly seasoned with rock salt and thinly carved tableside.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Alcatra (Rump)",
+          "description": "Lean, juicy Brazilian rump cut roasted over open flame.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "182 kcal",
+          "calories": 182,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fraldinha / Tri-Tip (Bottom Sirloin)",
+          "description": "Distinctive Southern Brazilian bottom sirloin prized for its rich marbling, carved against the grain.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "158 kcal",
+          "calories": 158,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Filé-Mignon (Beef Tenderloin — Evening)",
+          "description": "Exceptionally tender fine-grain beef fillet with minimal fat, served during evening churrasco.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "176 kcal",
+          "calories": 176,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Evening only",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bife Ancho (Ribeye — Evening)",
+          "description": "Well-marbled ribeye steak with balanced fat distribution for intense flavour and juiciness.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "173 kcal",
+          "calories": 173,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Evening only"
+          ]
+        },
+        {
+          "name": "Contra-Filé (Sirloin — Evening)",
+          "description": "Classic marbled sirloin roasted over charcoal with natural rock salt.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "211 kcal",
+          "calories": 211,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Evening only"
+          ]
+        },
+        {
+          "name": "Chorizo de Wagyu (Spicy Wagyu Beef Sausage)",
+          "description": "Rich, spiced Wagyu beef sausage grilled until crisp outside.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "231 kcal",
+          "calories": 231,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Evening only"
+          ]
+        },
+        {
+          "name": "Cordeiro (Mint-Marinated Lamb Leg / Rump)",
+          "description": "Succulent lamb roasted over open fire with traditional mint and herb marinade.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "231 kcal",
+          "calories": 231,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Picanha de Cordeiro (Lamb Cap of Rump — Evening)",
+          "description": "Delicate lamb rump cap seasoned with fresh rosemary and garlic.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "167 kcal",
+          "calories": 167,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Evening only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rodizio-pork-and-poultry",
+      "title": "Rodizio Pork & Poultry (Included in Churrasco)",
+      "description": "Slow-roasted pork and chicken cuts carved tableside alongside beef and lamb.",
+      "items": [
+        {
+          "name": "Porco Doce (Honey-Glazed Pork Collar)",
+          "description": "Tender pork collar glazed with sweet honey and roasted slowly over charcoal.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "214 kcal",
+          "calories": 214,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Linguiça (Criollo Pork Sausage)",
+          "description": "Smoky South American seasoned pork sausage.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "249 kcal",
+          "calories": 249,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Presunto & Abacaxi (Smoked Gammon & Pineapple)",
+          "description": "Smoked gammon paired with sweet flame-grilled pineapple.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "132 kcal",
+          "calories": 132,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sobrecoxa de Frango (Chicken Thighs)",
+          "description": "Juicy marinated boneless chicken thighs flame-grilled over charcoal.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "209 kcal",
+          "calories": 209,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coração de Frango (Chicken Hearts — Evening)",
+          "description": "Traditional Brazilian churrasco skewer of marinated chicken hearts.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "157 kcal",
+          "calories": 157,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Evening only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-sides-and-accompaniments",
+      "title": "Brazilian & Argentinian Hot Sides (Included)",
+      "description": "Served warm directly to the table on request throughout your Churrasco or Market Table experience.",
+      "items": [
+        {
+          "name": "Pão de Queijo (Brazilian Cheese Bread)",
+          "description": "Warm baked cassava cheese breads served with criolla or truffle cheese sauce.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "405 kcal",
+          "calories": 405,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Feijoada (Brazilian Black Bean Stew)",
+          "description": "Traditional slow-simmered black bean and pork stew served with fluffy rice.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "200 kcal",
+          "calories": 200,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Papas con Trufa y Parmesano",
+          "description": "Crispy fries tossed with aromatic truffle oil and grated Parmesan.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "220 kcal",
+          "calories": 220,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Provoleta (Grilled Provolone Cheese)",
+          "description": "Melted Argentinian provolone cheese topped with tomato and herb chimichurri.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "465 kcal",
+          "calories": 465,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Batata Frita (Salted Fries)",
+          "description": "Crisp golden salted fries served warm to the table.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "203 kcal",
+          "calories": 203,
+          "dietary": [
+            "VG",
+            "V",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Banana Frita (Fried Banana)",
+          "description": "Caramelised fried banana served with piri-piri and lemon sauce.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "259 kcal",
+          "calories": 259,
+          "dietary": [
+            "VG",
+            "V",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cogumelos (Creamy Garlic Mushrooms)",
+          "description": "Sautéed mushrooms cooked in a rich garlic cream sauce.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "244 kcal",
+          "calories": 244,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Arroz Biro-Biro",
+          "description": "Brazilian-style fried rice tossed with onion, egg, carrot, and sweetcorn.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "277 kcal",
+          "calories": 277,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Broccolini a la Parrilla",
+          "description": "Chargrilled tenderstem broccoli lightly seasoned on the parrilla.",
+          "priceText": "Included in Rodizio",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "56 kcal",
+          "calories": 56,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "enhancements-starters-and-bar",
+      "title": "Indulgent Enhancements, Starters & Bar Small Plates",
+      "description": "Optional seafood, caviar, and South American small plates available to enhance the Churrasco Experience or order in Bar Fogo (Happy Hour 3:00 PM–7:00 PM daily).",
+      "items": [
+        {
+          "name": "Wagyu Empanadas",
+          "description": "Crisp South American pastry filled with Wagyu beef, egg, onion, and peppers (£8.50 Happy Hour / £12.00–£12.50 standard).",
+          "priceText": "£8.50–£12.50",
+          "priceMin": 8.5,
+          "priceMax": 12.5,
+          "caloriesText": "548 kcal",
+          "calories": 548,
+          "dietary": [],
+          "tags": [
+            "Bar & Starter"
+          ]
+        },
+        {
+          "name": "Bolinho de Bacalhau (Salt Cod Croquettes)",
+          "description": "Traditional Brazilian salt cod, potato, and garlic fritters (£8.50 Happy Hour / £12.70–£13.00 standard).",
+          "priceText": "£8.50–£13.00",
+          "priceMin": 8.5,
+          "priceMax": 13,
+          "caloriesText": "313 kcal",
+          "calories": 313,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Bar & Starter"
+          ]
+        },
+        {
+          "name": "Roasted Bone Marrow",
+          "description": "Two roasted bone marrow canoes served with toasted sourdough bread and herb chimichurri (£8.50 Happy Hour / £12.50 standard).",
+          "priceText": "£8.50–£12.50",
+          "priceMin": 8.5,
+          "priceMax": 12.5,
+          "caloriesText": "290 kcal",
+          "calories": 290,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Bar & Starter"
+          ]
+        },
+        {
+          "name": "Snow Crab Cluster",
+          "description": "Steamed snow crab cluster served with spiced melted butter.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "290 kcal",
+          "calories": 290,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Indulgent Enhancement"
+          ]
+        },
+        {
+          "name": "Butter-Bathed Lobster Tail",
+          "description": "Succulent lobster tail basted in rich garlic butter as a surf-and-turf enhancement.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "250 kcal",
+          "calories": 250,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Indulgent Enhancement"
+          ]
+        },
+        {
+          "name": "Queen Scallops (4 pcs)",
+          "description": "Four queen scallops tossed with Wagyu beef tallow and crisp breadcrumbs.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "230 kcal",
+          "calories": 230,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Indulgent Enhancement"
+          ]
+        },
+        {
+          "name": "Baerii Caviar (10g)",
+          "description": "10g of Baerii caviar served with warm Brazilian pão de queijo.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "190 kcal",
+          "calories": 190,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Indulgent Enhancement"
+          ]
+        },
+        {
+          "name": "Seafood Tower",
+          "description": "Sharing tower of lobster tail, four jumbo king prawns, snow crab cluster, Baerii caviar, and four queen scallops.",
+          "priceText": "£85.00",
+          "priceMin": 85,
+          "priceMax": 85,
+          "caloriesText": "778 kcal",
+          "calories": 778,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Indulgent Enhancement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vegan-vegetarian-and-pescetarian",
+      "title": "Vegan, Vegetarian & Pescetarian Mains",
+      "description": "Dedicated meat-free and fish-based mains available as part of the vegetarian/vegan/pescetarian dining option alongside suitable sides and Market Table.",
+      "items": [
+        {
+          "name": "Moqueca (Vegan Brazilian Stew)",
+          "description": "Fragrant Brazilian tomato and coconut stew with seasonal vegetables and steamed rice.",
+          "priceText": "£32.90–£35.90",
+          "priceMin": 32.9,
+          "priceMax": 35.9,
+          "caloriesText": "386 kcal",
+          "calories": 386,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Includes Market Table & sides"
+          ]
+        },
+        {
+          "name": "Risoto de Trufa e Cogumelo",
+          "description": "Creamy plant-based black truffle and wild mushroom risotto.",
+          "priceText": "£32.90–£35.90",
+          "priceMin": 32.9,
+          "priceMax": 35.9,
+          "caloriesText": "412 kcal",
+          "calories": 412,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Includes Market Table & sides"
+          ]
+        },
+        {
+          "name": "Tortelloni de Beterraba e Requeijão",
+          "description": "Fresh beetroot and goat's cheese filled pasta.",
+          "priceText": "£32.90–£35.90",
+          "priceMin": 32.9,
+          "priceMax": 35.9,
+          "caloriesText": "773 kcal",
+          "calories": 773,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Includes Market Table & sides"
+          ]
+        },
+        {
+          "name": "Salmón Criollo (Pescetarian)",
+          "description": "Chargrilled salmon fillet served with egg and roasted piquillo peppers.",
+          "priceText": "£32.90–£35.90",
+          "priceMin": 32.9,
+          "priceMax": 35.9,
+          "caloriesText": "589 kcal",
+          "calories": 589,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Includes Market Table & sides"
+          ]
+        },
+        {
+          "name": "Bacalhau Baiano (Pescetarian)",
+          "description": "Cod and king prawns tossed with squid ink linguine in a spiced Brazilian sauce.",
+          "priceText": "£32.90–£35.90",
+          "priceMin": 32.9,
+          "priceMax": 35.9,
+          "caloriesText": "376 kcal",
+          "calories": 376,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Includes Market Table & sides"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "rebrand-to-fogo-de-chao",
+      "title": "Fazenda UK Rebrand to Fogo de Chão (2026)",
+      "paragraphs": [
+        "In 2026, Fazenda Rodizio Bar & Grill officially transitioned to Fogo de Chão UK across all six of its British restaurants (Leeds, Liverpool, Manchester, Edinburgh, Birmingham, and London Bishopsgate). The core Brazilian rodizio concept—continuous tableside carving of grilled cuts paired with an abundant Market Table and hot South American sides—remains at the centre of the experience, now complemented by Fogo de Chão's Single Cut Churrasco, Indulgent Cuts (such as dry-aged Tomahawk and Wagyu), and daily 3:00 PM–7:00 PM Happy Hour in Bar Fogo."
+      ],
+      "bullets": [
+        "Regional UK pricing (Leeds, Manchester, Liverpool, Edinburgh, Birmingham): Lunch £41.00, Dinner £56.00.",
+        "London Bishopsgate pricing: Lunch £54.00, Dinner £68.00.",
+        "Daily Happy Hour (3:00 PM–7:00 PM): Beers from £5.80 (£6.50 London), Wines from £8.00 (£8.50 London), Cocktails from £9.50 (£11.00 London), Small Plates £8.00, Sandwiches/Burgers £10.00."
+      ]
+    },
+    {
+      "id": "halal-dress-code-and-calories",
+      "title": "Halal Options, Calorie Labelling & Dress Code",
+      "paragraphs": [
+        "Fogo de Chão UK (formerly Fazenda) publishes calorie guidance per served portion across its rodizio cuts, hot sides, enhancements, and Market Table labels. While the restaurants are not dedicated halal venues and serve pork and alcohol, a broad selection of beef, lamb, and chicken cuts are sourced from halal-certified suppliers (certificates available at reception)."
+      ],
+      "bullets": [
+        "Halal-sourced meats include Picanha, Alcatra, Tri-Tip, Cordeiro, Sobrecoxa de Frango, Filé-Mignon, Bife Ancho, Contra-Filé, Picanha de Cordeiro, Chorizo de Wagyu, and Coração de Frango—inform your server on arrival.",
+        "Dress code is smart-casual; trainers and smart shorts are welcome, while gym wear, tracksuits, beachwear, and fancy dress are not permitted.",
+        "Note on reservations: late cancellations (<24 hours) or no-shows incur a £10.00 per guest charge (£20.00 per guest at London Bishopsgate)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Did Fazenda become Fogo de Chão in the UK?",
+      "answer": "Yes. Fazenda Rodizio Bar & Grill rebranded to Fogo de Chão UK in 2026 across all six of its UK sites (Leeds, Liverpool, Manchester, Edinburgh, Birmingham, and London Bishopsgate), keeping the same rodizio steakhouse format with expanded bar and indulgent cut options."
+    },
+    {
+      "question": "How much is Fazenda / Fogo de Chão UK?",
+      "answer": "Outside London (Leeds, Liverpool, Manchester, Edinburgh, and Birmingham), the Full Churrasco Experience costs £41.00 for lunch and £56.00 for dinner. At London Bishopsgate, lunch is £54.00 and dinner is £68.00. Children under 8 eat free and ages 8–14 cost £15.90."
+    },
+    {
+      "question": "Is Fazenda / Fogo de Chão UK halal?",
+      "answer": "It is not a dedicated halal restaurant because pork and alcohol are served on site, but a wide selection of beef, lamb, and chicken cuts are halal-sourced (certificates available at reception). Speak to your server on arrival so they can guide you to halal-sourced skewers."
+    },
+    {
+      "question": "Can I eat at Fazenda / Fogo de Chão without ordering unlimited meat?",
+      "answer": "Yes. Guests can choose the Market Table & Feijoada option (plus hot Brazilian sides), a Single Cut Churrasco option (one favourite cut carved tableside with Market Table and sides), or dedicated vegetarian, vegan, and pescetarian mains."
+    },
+    {
+      "question": "What is the dress code at Fazenda / Fogo de Chão UK?",
+      "answer": "The dress code is elegant smart-casual. Smart trainers and smart shorts are accepted, whereas sportswear, gym wear, tracksuits, beachwear, and fancy dress are not permitted."
+    },
+    {
+      "question": "Are calories listed on the Fazenda / Fogo de Chão UK menu?",
+      "answer": "Yes. Calorie counts per serving are published for rodizio cuts (typically 132–249 kcal per served portion), Brazilian hot sides (56–465 kcal), starters/enhancements, and vegetarian/vegan mains."
+    }
+  ],
+  "locations": {
+    "summary": "Fazenda (now Fogo de Chão UK) operates six flagship city-centre restaurants across England and Scotland. Lunch is typically served 12:00 PM–3:15 PM (11:45 AM–3:00 PM in London) and dinner from 3:30 PM until 9:00 PM–10:00 PM.",
+    "branches": [
+      "Leeds — Waterman's Place, 3 Wharf Approach, Granary Wharf, Leeds, LS1 4GL",
+      "Liverpool — Unit 2, Horton House, Exchange Flags, Liverpool, L2 3YL",
+      "Manchester — The Avenue, Spinningfields, Manchester, M3 3AP",
+      "Edinburgh — 102 George Street, Edinburgh, EH2 3DF",
+      "Birmingham — 55 Colmore Row, Birmingham, B3 2AA",
+      "London Bishopsgate — 100 Bishopsgate, London, EC2M 1GT"
+    ]
+  },
+  "relatedSlugs": [
+    "miller-and-carter",
+    "hawksmoor",
+    "flat-iron"
+  ],
+  "sources": [
+    "https://fogodechao.uk/location/leeds/",
+    "https://fogodechao.uk/location/london-bishopsgate/",
+    "https://fogodechao.uk/faq/",
+    "https://fogodechao.uk/menu/steaks/",
+    "https://static.designmynight.com/uploads/2023/04/FZEDI_Food_Menu_Mar23_D_feeb71f558.pdf"
+  ],
+  "stats": {
+    "totalItems": 41,
+    "totalSections": 6,
+    "minPrice": 8.5,
+    "maxPrice": 85,
+    "avgMainPrice": 14.74,
+    "avgCalories": 290,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 5,
+    "gfCount": 24
+  }
+}

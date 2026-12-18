@@ -1,0 +1,735 @@
+{
+  "slug": "walkabout",
+  "legacySlug": null,
+  "name": "Walkabout",
+  "cuisine": "Steak, Wings & American Style",
+  "cuisineSlug": "steak-wings-and-american-style",
+  "subCuisines": [
+    "Australian Sports Bar",
+    "Burgers & Wings",
+    "Pub Grub"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£12–£20",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Walkabout UK Menu, Prices & Calories (2026): Burgers, Wings & Brunch | MenuFinder",
+  "metaDescription": "Explore the latest Walkabout UK bar menu with verified GBP prices, official calorie counts, chicken parmis, 1kg wings, burgers, vegan dishes & deals.",
+  "summary": "Walkabout is Stonegate Group's Australian-themed sports bar chain in the UK, known for big-screen live sport, generous burgers, 1kg chicken wing sharers, Aussie chicken parmis, and 90-minute Bottomless Brunch. Most mains, wraps, and burgers with skin-on fries cost £8.99 to £13.49, with weekday lunch deals from £6.99 and Sunday all-you-can-eat wings for £12.95.",
+  "sections": [
+    {
+      "id": "bites-nachos-and-sharers",
+      "title": "Bites, Nachos & Sharers",
+      "description": "Matchday sharing plates, garlic dough balls, and loaded fries designed for groups watching live sport (regional England pricing shown).",
+      "items": [
+        {
+          "name": "Dough Balls — Classic",
+          "description": "Baked dough balls drenched in garlic butter and toasted.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "367 kcal",
+          "calories": 367,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dough Balls — Cheese",
+          "description": "Garlic butter toasted dough balls served with a warm cheese sauce dip.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "415 kcal",
+          "calories": 415,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dough Balls — Pizza",
+          "description": "Baked dough balls topped with pepperoni, melted mozzarella, and tomato sauce.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "472 kcal",
+          "calories": 472,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Classic Nachos (Sharer)",
+          "description": "Tortilla chips topped with cheese sauce, mozzarella, guacamole, fresh salsa, sour cream, jalapeños, and rocket (recommended for two).",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "1122 kcal",
+          "calories": 1122,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Nachos (Sharer)",
+          "description": "Tortilla chips topped with Sheese, vegan mayo, guacamole, fresh salsa, jalapeños, sweet and sour onion, and rocket (recommended for two).",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "1286 kcal",
+          "calories": 1286,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Karaage Loaded Fries (Sharer)",
+          "description": "Skin-on fries loaded with karaage-coated chicken, chipotle mayo, mozzarella, crispy onion, and rocket (serves two).",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "1402 kcal",
+          "calories": 1402,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "BBQ Burnt Ends Loaded Fries (Sharer)",
+          "description": "Skin-on fries topped with slow-cooked beef burnt ends, mozzarella, sticky BBQ sauce, sweet and sour onion, spring onion, and rocket (serves two).",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "1367 kcal",
+          "calories": 1367,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Veggie Chick Loaded Fries (Sharer)",
+          "description": "Skin-on fries topped with THIS™ Isn't Chicken, Sheese, vegan mayo, sweet and sour onion, spring onion, and rocket (serves two).",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "1371 kcal",
+          "calories": 1371,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "The Matchday Platter (Sharer)",
+          "description": "Eight chicken wings, garlic dough balls, onion rings, karaage-coated chicken, halloumi skewers, and cheesy BBQ beef burnt ends nachos with dips (serves two or more).",
+          "priceText": "£21.99",
+          "priceMin": 21.99,
+          "priceMax": 21.99,
+          "caloriesText": "2988 kcal",
+          "calories": 2988,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wings-and-strips",
+      "title": "Wings & Strips",
+      "description": "Chicken wings, plant-based sweetcorn ribs/wings, and crispy chicken strips with your choice of sauce (Easy Livin' BBQ, Frank's RedHot & Sour Cream, Inferno Hot, Korean BBQ, or Chipotle Mayo; calories exclude coating).",
+      "items": [
+        {
+          "name": "7 Chicken Wings",
+          "description": "Seven crispy chicken wings coated in your choice of sauce.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "275 kcal",
+          "calories": 275,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "1kg of Chicken Wings (Sharer)",
+          "description": "One full kilogram of crispy chicken wings tossed in your chosen sauce.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "1021 kcal",
+          "calories": 1021,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Signature"
+          ]
+        },
+        {
+          "name": "7 Sweetcorn Wings",
+          "description": "Seven crispy sweetcorn ribs tossed in your choice of vegan-friendly sauce.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "396 kcal",
+          "calories": 396,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "1kg of Sweetcorn Wings (Sharer)",
+          "description": "Sharing kilo portion of crispy seasoned sweetcorn ribs with sauce of your choice.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "1695 kcal",
+          "calories": 1695,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "4 Chicken Strips",
+          "description": "Four crispy breaded chicken breast strips with your choice of coating.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "325 kcal",
+          "calories": 325,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "6 Chicken Strips",
+          "description": "Six crispy breaded chicken breast strips with your choice of sauce.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "488 kcal",
+          "calories": 488,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "12 Chicken Strips (Sharer)",
+          "description": "Twelve crispy breaded chicken breast strips ideal for sharing.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "976 kcal",
+          "calories": 976,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Sunday All-You-Can-Eat Wings",
+          "description": "Bottomless chicken or sweetcorn wings served every Sunday at participating Walkabout bars.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Burgers",
+      "description": "Stacked beef, crispy chicken, and plant-based burgers served in a toasted bun with skin-on fries (unless otherwise stated).",
+      "items": [
+        {
+          "name": "The Classic Melt Burger",
+          "description": "Beef burger topped with streaky bacon, melted cheese slice, BBQ sauce, lettuce, onion, gherkin, and burger sauce, served with skin-on fries.",
+          "priceText": "£8.99–£10.49",
+          "priceMin": 8.99,
+          "priceMax": 10.49,
+          "caloriesText": "1092 kcal",
+          "calories": 1092,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Little Rebel Burger",
+          "description": "Beef burger stacked with bacon, cheese slice, bacon and onion jam, onion rings, and Easy Livin' BBQ sauce, served with skin-on fries.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "1419 kcal",
+          "calories": 1419,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Smokin' Hash Burger",
+          "description": "Beef burger topped with crispy tater bites, slow-cooked BBQ beef burnt ends, and melted cheese sauce, served with skin-on fries.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "1260 kcal",
+          "calories": 1260,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Buffalo & Blue Chicken Burger",
+          "description": "Crispy coated chicken topped with blue cheese slice, crispy onion, and a breaded chicken strip tossed in Frank's RedHot sauce, served with skin-on fries.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "1327 kcal",
+          "calories": 1327,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Angry Avo Burger",
+          "description": "THIS™ Isn't Beef plant-based burger topped with guacamole and avocado wedges tossed in Frank's RedHot sauce, served with skin-on fries.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "1040 kcal",
+          "calories": 1040,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "THIS™ Isn't Bacon & Maple Pancake Burger",
+          "description": "Two vegan American-style pancakes stacked with a THIS™ Isn't Beef patty, maple THIS™ Isn't Bacon, three crispy nuggets, topped nachos, and maple syrup.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "1133 kcal",
+          "calories": 1133,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "parmis-and-mains",
+      "title": "Parmis & Mains",
+      "description": "Australian pub classic chicken parmigianas alongside hearty bowls, mac 'n' cheese, and all-day breakfasts.",
+      "items": [
+        {
+          "name": "Classic Chicken Parmi",
+          "description": "Crispy chicken schnitzel fillet topped with tomato and basil sauce and melted mozzarella, served with dressed salad and skin-on fries.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "1053 kcal",
+          "calories": 1053,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tikka Chicken Parmi",
+          "description": "Chicken schnitzel fillet topped with chicken tikka masala, melted mozzarella, crispy poppadum pieces, and mango chutney, served with salad and skin-on fries.",
+          "priceText": "£13.49",
+          "priceMin": 13.49,
+          "priceMax": 13.49,
+          "caloriesText": "1335 kcal",
+          "calories": 1335,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Burrito Bowl",
+          "description": "Coriander and lime rice, fresh salsa, roasted peppers, sweet and sour onion, jalapeños, sour cream, guacamole, and cheese sauce in a tortilla bowl.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "642 kcal",
+          "calories": 642,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mac 'n' Cheese",
+          "description": "Creamy baked macaroni cheese served with a dressed side salad and four baked garlic dough balls.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "871 kcal",
+          "calories": 871,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soup-er-Bowl",
+          "description": "Turmeric-flavoured noodles in savoury miso broth with sweetcorn, soya beans, carrot, THIS™ Isn't Chicken pieces, fresh red chilli, and spring onion.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "711 kcal",
+          "calories": 711,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Aussie All Dayer",
+          "description": "Hearty all-day fry-up stacked with sausages, bacon, fried eggs, tater bites, baked beans, and toast.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "1175 kcal",
+          "calories": 1175,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Veggie All Dayer",
+          "description": "Vegetarian all-day breakfast with meat-free sausages, eggs, tater bites, baked beans, and toast.",
+          "priceText": "£11.49",
+          "priceMin": 11.49,
+          "priceMax": 11.49,
+          "caloriesText": "972 kcal",
+          "calories": 972,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wraps-and-sangers",
+      "title": "Wraps & Sangers",
+      "description": "Filled wraps or toasted baguettes served with skin-on fries.",
+      "items": [
+        {
+          "name": "BBQ Crispy Chicken Wrap / Baguette",
+          "description": "Crispy coated chicken smothered in BBQ sauce with crisp lettuce, served with skin-on fries.",
+          "priceText": "£9.29",
+          "priceMin": 9.29,
+          "priceMax": 9.29,
+          "caloriesText": "891 kcal",
+          "calories": 891,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kickin' Chicken Wrap / Baguette",
+          "description": "Karaage-coated chicken with melted mozzarella, Korean BBQ sauce, spinach, and spring onion, served with skin-on fries.",
+          "priceText": "£9.29",
+          "priceMin": 9.29,
+          "priceMax": 9.29,
+          "caloriesText": "867 kcal",
+          "calories": 867,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Joe Wrap / Baguette",
+          "description": "Slow-cooked smoky BBQ beef with melted mozzarella, lettuce, and red onion, served with skin-on fries.",
+          "priceText": "£9.29",
+          "priceMin": 9.29,
+          "priceMax": 9.29,
+          "caloriesText": "882 kcal",
+          "calories": 882,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halloumi & Avocado Wrap / Baguette",
+          "description": "Grilled halloumi, spinach, tomato, red onion, roasted peppers, vegan mayo, and sliced avocado, served with skin-on fries.",
+          "priceText": "£9.29",
+          "priceMin": 9.29,
+          "priceMax": 9.29,
+          "caloriesText": "1038 kcal",
+          "calories": 1038,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Quorn™ Nuggets Wrap / Baguette",
+          "description": "Southern-style coated plant-based nuggets with vegan mayo, crisp lettuce, and Sheese, served with skin-on fries.",
+          "priceText": "£9.29",
+          "priceMin": 9.29,
+          "priceMax": 9.29,
+          "caloriesText": "1006 kcal",
+          "calories": 1006,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Crispy pub sides and add-ons to round out your meal.",
+      "items": [
+        {
+          "name": "Skin-On Fries",
+          "description": "Crisp seasoned skin-on potato fries.",
+          "priceText": "£2.79–£3.50",
+          "priceMin": 2.79,
+          "priceMax": 3.5,
+          "caloriesText": "455 kcal",
+          "calories": 455,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tater Bites",
+          "description": "Golden bite-sized crispy hash potato tots.",
+          "priceText": "£2.79–£3.50",
+          "priceMin": 2.79,
+          "priceMax": 3.5,
+          "caloriesText": "451 kcal",
+          "calories": 451,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "10 Onion Rings",
+          "description": "Ten crispy golden battered onion rings.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "952 kcal",
+          "calories": 952,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gouda-Flavoured Cheeze Sticks",
+          "description": "Crispy breaded plant-based Gouda-style cheeze sticks.",
+          "priceText": "£4.29",
+          "priceMin": 4.29,
+          "priceMax": 4.29,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-deals",
+      "title": "Desserts & Value Deals",
+      "description": "Sweet finishes alongside Walkabout's weekday deals and signature Bottomless Brunch.",
+      "items": [
+        {
+          "name": "Chocolate Galore Cookie Dough",
+          "description": "Warm baked oaty cookie dough served with vanilla-flavour ice cream and Belgian chocolate sauce.",
+          "priceText": "£5.79",
+          "priceMin": 5.79,
+          "priceMax": 5.79,
+          "caloriesText": "872 kcal",
+          "calories": 872,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Weekday Lunch & Drink Deal",
+          "description": "Selected lunchtime wrap, sandwich, or main paired with a soft drink (Monday to Friday).",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Weekday Burger & Drink Deal",
+          "description": "Selected burger with skin-on fries and a soft drink Monday to Friday (upgrade to an alcoholic drink for +£1.50).",
+          "priceText": "£11.49",
+          "priceMin": 11.49,
+          "priceMax": 11.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Bottomless Brunch (90 Minutes)",
+          "description": "One brunch dish (including burgers, 1kg wings, Aussie All Dayer, Classic Parmi, or nachos) plus 90 minutes of unlimited selected drinks (min. 2 guests, £5pp deposit).",
+          "priceText": "£35.00–£36.00",
+          "priceMin": 35,
+          "priceMax": 36,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-brunch-and-student-offers",
+      "title": "Bottomless Brunch, Matchday Deals & MiXR Rewards",
+      "paragraphs": [
+        "Walkabout is built around affordable pub-style sports dining, with most burgers and wraps priced around £8.99 to £10.49 including skin-on fries. Weekday visitors can save further with the Monday–Friday Lunch & Drink Deal (from £6.99) and the Burger & Drink Deal (£11.49 with a soft drink or +£1.50 for an alcoholic drink at venues like Manchester Printworks), while Sundays feature All-You-Can-Eat Wings for £12.95.",
+        "Walkabout's 90-minute Bottomless Brunch (typically £35.00–£36.00 per person, available daily until 7:00 PM) is popular for groups and lets guests pair big plates — including the Aussie All Dayer, Classic Parmi, or a full 1kg of chicken wings — with free-flowing pints, prosecco, cocktails, or mocktails. Downloading Stonegate's MiXR app also unlocks student discounts and loyalty rewards."
+      ],
+      "bullets": [
+        "Venue menu variation: Selected refurbished venues (such as Walkabout Glasgow) run Stonegate's refreshed smash-burger and Detroit-style pizza menu (£11.50–£15.00) alongside wings and sharers, so exact dishes vary slightly by city.",
+        "Calories & fryers: Calorie counts are published across Stonegate menus under England's calorie-labelling rules; note that Stonegate warns of significant cross-contamination risk in shared deep-fat fryers."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegan, Vegetarian & Allergen Guidance",
+      "paragraphs": [
+        "Despite its meat-heavy sports bar reputation, Walkabout offers a broad plant-based line-up using THIS™ and Quorn™ meat alternatives alongside Sheese dairy-free cheese. Standout vegan dishes include the Angry Avo Burger (1,040 kcal), Sweetcorn Wings (396 kcal for 7 or 1,695 kcal for 1kg), Vegan Nachos (1,286 kcal), Veggie Chick Loaded Fries, and the Soup-er-Bowl miso noodles (711 kcal).",
+        "Because Walkabout kitchens do not operate dedicated allergen-free or gluten-free fryers, guests with coeliac disease or severe food allergies should consult Stonegate's live allergen portal or speak with bar staff before ordering. Walkabout does not serve halal-certified meat."
+      ],
+      "bullets": [
+        "Under 700 kcal picks: 7 Chicken Wings (275 kcal base), 4 Chicken Strips (325 kcal base), Classic Dough Balls (367 kcal), 7 Sweetcorn Wings (396 kcal base), and the Burrito Bowl (642 kcal).",
+        "Allergens: Stonegate notes that deep-fat fryers are shared and that no dishes can be guaranteed 100% free from nut or gluten traces."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does food cost at Walkabout UK?",
+      "answer": "Walkabout is one of the UK's more budget-friendly sports bar chains. Burgers with skin-on fries typically cost £8.99–£10.49, wraps and baguettes £9.29, chicken parmis £12.99–£13.49, 7 wings £6.49, and 1kg wing sharers £13.99. Weekday lunch deals start from £6.99."
+    },
+    {
+      "question": "How much is Walkabout Bottomless Brunch?",
+      "answer": "Walkabout's Bottomless Brunch typically costs £35.00–£36.00 per person (subject to venue) and includes one brunch main — such as a burger, Classic Parmi, Aussie All Dayer, or 1kg of chicken wings — plus 90 minutes of unlimited selected drinks. A minimum of two guests and a £5pp deposit are required."
+    },
+    {
+      "question": "Does Walkabout publish calories on its UK menu?",
+      "answer": "Yes. As part of Stonegate Group (more than 250 employees), Walkabout publishes official calorie figures across its UK food menus, ranging from 275 kcal for 7 plain chicken wings up to 2,988 kcal for The Matchday Platter for two."
+    },
+    {
+      "question": "What vegan and vegetarian options does Walkabout serve?",
+      "answer": "Vegan options include the Angry Avo Burger, THIS™ Isn't Bacon & Maple Pancake Burger, Sweetcorn Wings (7 pieces or 1kg), Vegan Nachos, Veggie Chick Loaded Fries, Quorn™ Nuggets Wrap, and Soup-er-Bowl. Vegetarians also have Classic Nachos, Halloumi Wrap, Mac 'n' Cheese, Burrito Bowl, and the Veggie All Dayer."
+    },
+    {
+      "question": "Is Walkabout halal?",
+      "answer": "No. Walkabout does not serve halal-certified meat, though vegetarian, vegan, and seafood options are available on the menu."
+    },
+    {
+      "question": "Which Walkabout bars are still open in the UK?",
+      "answer": "Walkabout has consolidated its UK estate over recent years, with active Stonegate-operated sports bars including Manchester Printworks, Glasgow, Blackpool, Lincoln, and Newquay. Check walkaboutbars.co.uk/bars for live venue listings and opening times."
+    }
+  ],
+  "locations": {
+    "summary": "Operated by Stonegate Group, Walkabout runs a focused UK estate of large city-centre and coastal sports bars across England and Scotland (having closed several former high-street sites in recent years). Most venues open from 11:00 AM or 12:00 PM daily, staying open until 12:00 AM–3:00 AM on weekends.",
+    "branches": [
+      "Dantzic Street, The Printworks, Manchester, M4 2AD — Flagship city-centre sports bar open until 3:00 AM on Fridays and Saturdays.",
+      "128 Renfield Street, Glasgow, G2 3AL — Central Glasgow venue near Buchanan Galleries and the theatre district.",
+      "1–9 Queen Street, Blackpool, FY1 1NL — Spacious seaside sports bar near the North Pier.",
+      "233–237 High Street, Lincoln, LN2 1AT — Central Lincoln bar popular with students and matchday crowds.",
+      "The Crescent, Newquay, Cornwall, TR7 1DT — Coastal Walkabout venue overlooking Towan Beach."
+    ]
+  },
+  "relatedSlugs": [
+    "slug-and-lettuce",
+    "brewdog",
+    "tgi-fridays",
+    "wingstop"
+  ],
+  "sources": [
+    "https://www.walkaboutbars.co.uk/menus",
+    "https://www.walkaboutbars.co.uk/bars",
+    "https://www.walkaboutbars.co.uk/offers/bottomless-brunch",
+    "https://www.thefork.co.uk/restaurant/walkabout-blackpool-r862810/menu",
+    "https://www.thefork.co.uk/restaurant/walkabout-glasgow-r837911/menu",
+    "https://www.menuu.co.uk/restaurants/walkabout"
+  ],
+  "stats": {
+    "totalItems": 43,
+    "totalSections": 7,
+    "minPrice": 2.79,
+    "maxPrice": 35,
+    "avgMainPrice": 10.94,
+    "avgCalories": 972,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 20,
+    "veganCount": 10,
+    "gfCount": 0
+  }
+}

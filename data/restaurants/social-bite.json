@@ -1,0 +1,721 @@
+{
+  "slug": "social-bite",
+  "legacySlug": null,
+  "name": "Social Bite",
+  "cuisine": "Grab & Go, Sandwiches & Quick Bites",
+  "cuisineSlug": "grab-and-go-sandwiches-and-quick-bites",
+  "subCuisines": [
+    "Sandwiches & Toasties",
+    "Coffee Shop",
+    "Social Enterprise",
+    "Scottish Café"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£9",
+  "lastVerified": "2026-12-18",
+  "metaTitle": "Social Bite UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Social Bite UK coffee shop menu with GBP prices for sandwiches, toasties, baguettes, salads, barista coffee, meal deals, and UK locations.",
+  "summary": "Social Bite is a Scottish-born social enterprise and homelessness charity operating independent coffee shops in Edinburgh, Glasgow, Aberdeen, and London (The Strand), directing 100% of profits towards ending homelessness. Freshly prepared sandwiches, baguettes, toasties, and paninis typically cost £3.45–£4.75, barista coffees start at £2.10–£2.80, and customers can add a 'Pay it Forward' contribution at the till to fund free meals and drinks for people experiencing homelessness.",
+  "sections": [
+    {
+      "id": "sandwiches-and-baguettes",
+      "title": "Sandwiches & Baguettes",
+      "description": "Freshly made daily sandwiches on malted grain bread and crusty baguettes; eligible for Social Bite's Lunch Meal Deal at participating shops.",
+      "items": [
+        {
+          "name": "Classic Chicken & Bacon Club Sandwich",
+          "description": "Roast chicken, crispy bacon, lettuce, tomato, and creamy mayonnaise on malted bread.",
+          "priceText": "£3.45–£4.25",
+          "priceMin": 3.45,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Free-Range Egg Mayo on Malted Grain",
+          "description": "Creamy free-range egg mayonnaise with salad cress on malted grain bread.",
+          "priceText": "£3.45–£3.95",
+          "priceMin": 3.45,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tuna Mayo & Cucumber Sandwich",
+          "description": "Flaked tuna in creamy mayonnaise with crisp cucumber slices on malted bread.",
+          "priceText": "£3.45–£4.10",
+          "priceMin": 3.45,
+          "priceMax": 4.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mortadella Ham & Isle of Arran Cheddar Sandwich",
+          "description": "Thinly sliced mortadella ham paired with Isle of Arran Cheddar and a hint of Dijon mustard.",
+          "priceText": "£3.95–£4.50",
+          "priceMin": 3.95,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Scottish"
+          ]
+        },
+        {
+          "name": "Chipotle Crayfish with Tomato & Rocket Sandwich",
+          "description": "Crayfish tails in smoky chipotle dressing with fresh tomato and peppery rocket.",
+          "priceText": "£3.45–£4.25",
+          "priceMin": 3.45,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Smashed Chickpea & Avocado Sandwich",
+          "description": "Creamy smashed avocado and seasoned chickpea filling on malted grain bread.",
+          "priceText": "£3.45–£4.15",
+          "priceMin": 3.45,
+          "priceMax": 4.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Chicken Tikka Baguette",
+          "description": "Tender chicken in an aromatic spiced tikka sauce served in a crusty baguette.",
+          "priceText": "£3.95–£4.75",
+          "priceMin": 3.95,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese Ploughman's Baguette",
+          "description": "Mature Cheddar cheese with chutney and crisp salad in a crusty baguette.",
+          "priceText": "£3.95–£4.50",
+          "priceMin": 3.95,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Goat's Cheese, Sun-Dried Tomato & Olive Baguette",
+          "description": "Creamy goat's cheese, sun-dried tomatoes, and olives served on rustic Barra Gallega bread.",
+          "priceText": "£3.95–£4.75",
+          "priceMin": 3.95,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-toasties-paninis-and-bakes",
+      "title": "Toasties, Paninis & Hot Lunches",
+      "description": "Pressed ciabattas, flatbread melts, toasties, freshly made soups, and baked potatoes served hot from the counter.",
+      "items": [
+        {
+          "name": "Piri Piri Halloumi, Peppers & Yoghurt Flatbread",
+          "description": "Chilli-spiced grilled halloumi, roasted peppers, and cooling yoghurt on red onion flatbread.",
+          "priceText": "£3.50–£4.75",
+          "priceMin": 3.5,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Hot"
+          ]
+        },
+        {
+          "name": "Cheese & Ham Toastie",
+          "description": "Melted mature Cheddar cheese and sliced ham on golden toasted bread.",
+          "priceText": "£3.50–£4.50",
+          "priceMin": 3.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Hot"
+          ]
+        },
+        {
+          "name": "Salami, Emmental & Red Pesto Ciabatta",
+          "description": "Pressed ciabatta filled with savoury salami, melted Emmental cheese, and red pesto.",
+          "priceText": "£3.50–£4.75",
+          "priceMin": 3.5,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Hot"
+          ]
+        },
+        {
+          "name": "Baked Potato with Filling",
+          "description": "Hot oven-baked jacket potato with daily toppings such as Cheddar & baked beans, tuna mayo, or chilli.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Hot",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Fresh Daily Soup with Bread Roll",
+          "description": "Homemade daily rotating soup (frequently vegetarian or vegan, such as lentil or tomato & basil) served with a bread roll.",
+          "priceText": "£3.50–£4.25",
+          "priceMin": 3.5,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Hot",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Lunch Meal Deal",
+          "description": "Choice of sandwich, wrap, or baguette with a packet of crisps and a cold soft drink.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "title": "Salads",
+      "description": "Freshly assembled salad boxes prepared daily for grab-and-go lunches.",
+      "items": [
+        {
+          "name": "Chicken Caesar Salad",
+          "description": "Roast chicken breast, crisp lettuce, crunchy croutons, Parmesan shavings, and Caesar dressing.",
+          "priceText": "£4.75–£5.50",
+          "priceMin": 4.75,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Falafel Salad",
+          "description": "Spiced falafel served on a bed of mixed salad leaves with seasonal vegetables.",
+          "priceText": "£4.55–£5.25",
+          "priceMin": 4.55,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Greek Salad",
+          "description": "Ripe tomatoes, crisp cucumber, feta cheese, olives, and mixed greens with dressing.",
+          "priceText": "£3.90–£4.75",
+          "priceMin": 3.9,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mediterranean Pasta Salad",
+          "description": "Chilled pasta salad tossed with feta, olives, tomatoes, and Mediterranean herbs.",
+          "priceText": "£4.30–£4.95",
+          "priceMin": 4.3,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast-and-pots",
+      "title": "Breakfast, Bagels & Fruit Pots",
+      "description": "Fresh breakfast rolls, filled bagels, yoghurt granola pots, and seasonal fruit pots.",
+      "items": [
+        {
+          "name": "Fresh Fruit Pot",
+          "description": "Chilled grab-and-go pot of freshly cut seasonal fruit.",
+          "priceText": "£2.00–£2.50",
+          "priceMin": 2,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Honey Granola Pot",
+          "description": "Creamy yoghurt topped with crunchy toasted granola and sweet honey.",
+          "priceText": "£2.00–£2.75",
+          "priceMin": 2,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Strawberry Granola Pot",
+          "description": "Yoghurt layered with crunchy granola and fresh strawberries.",
+          "priceText": "£2.00–£2.75",
+          "priceMin": 2,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Hot Breakfast Roll (Bacon, Sausage or Egg)",
+          "description": "Freshly filled morning roll with your choice of bacon, pork sausage, or free-range egg.",
+          "priceText": "£2.95–£3.75",
+          "priceMin": 2.95,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Hot"
+          ]
+        },
+        {
+          "name": "Filled Bagel (Smoked Salmon & Cream Cheese or Cream Cheese)",
+          "description": "Freshly prepared bakery bagel served toasted or cold with savoury breakfast or lunch fillings.",
+          "priceText": "£3.75–£4.75",
+          "priceMin": 3.75,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cakes-pastries-and-crisps",
+      "title": "Pastries, Cakes & Crisps",
+      "description": "Morning pastries, home-baked traybakes and cakes, plus Scottish Mackie's crisps.",
+      "items": [
+        {
+          "name": "All-Butter Croissant",
+          "description": "Golden, flaky French-style croissant baked for the morning coffee rush.",
+          "priceText": "£2.25–£2.75",
+          "priceMin": 2.25,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Flaky pastry filled with dark chocolate.",
+          "priceText": "£2.45–£2.95",
+          "priceMin": 2.45,
+          "priceMax": 2.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie / Traybake Slice",
+          "description": "Selection of daily bakery cakes, brownies, and caramel shortbread slices.",
+          "priceText": "£2.75–£3.45",
+          "priceMin": 2.75,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mackie's Scottish Crisps (Sea Salt, Cheddar & Onion, or Salt & Vinegar)",
+          "description": "Crunchy Scottish potato crisps in classic flavours.",
+          "priceText": "£1.20–£1.50",
+          "priceMin": 1.2,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Scottish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-and-drinks",
+      "title": "Barista Coffee, Tea & Cold Drinks",
+      "description": "Ethically sourced organic espresso roasted in Glasgow by Matthew Algie, alongside teas, smoothies, and Scottish soft drinks.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Freshly pulled shot of Social Bite's ethically sourced organic espresso.",
+          "priceText": "£2.10–£2.60",
+          "priceMin": 2.1,
+          "priceMax": 2.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Black or White Americano",
+          "description": "Rich espresso topped with hot water, served black or with a splash of milk.",
+          "priceText": "£2.30–£3.10",
+          "priceMin": 2.3,
+          "priceMax": 3.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Velvety micro-foamed milk poured over a rich double shot of Matthew Algie espresso.",
+          "priceText": "£2.65–£3.45",
+          "priceMin": 2.65,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth espresso with steamed milk; dairy-free oat and soya milk available.",
+          "priceText": "£2.65–£3.45",
+          "priceMin": 2.65,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso topped with steamed milk and thick foam.",
+          "priceText": "£2.65–£3.45",
+          "priceMin": 2.65,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "Espresso combined with creamy hot chocolate and steamed milk.",
+          "priceText": "£2.80–£3.65",
+          "priceMin": 2.8,
+          "priceMax": 3.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Rich, creamy hot chocolate made to order.",
+          "priceText": "£2.65–£3.45",
+          "priceMin": 2.65,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pot / Cup of Tea",
+          "description": "Freshly brewed breakfast or herbal tea.",
+          "priceText": "£2.05–£2.65",
+          "priceMin": 2.05,
+          "priceMax": 2.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Irn-Bru / Sugar Free Irn-Bru (330ml Can)",
+          "description": "Chilled 330ml can of Scotland's iconic soft drink, original or sugar free.",
+          "priceText": "£1.20–£1.65",
+          "priceMin": 1.2,
+          "priceMax": 1.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Scottish"
+          ]
+        },
+        {
+          "name": "Still or Sparkling Water / Soft Drink Can (330ml)",
+          "description": "Chilled bottled mineral water or 330ml soft drink cans (including 7Up Free and cola).",
+          "priceText": "£1.20–£1.65",
+          "priceMin": 1.2,
+          "priceMax": 1.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pay It Forward (Coffee or Meal Donation)",
+          "description": "Optional donation added to your order to cover a hot drink, snack, or meal for someone experiencing homelessness.",
+          "priceText": "£3.00–£5.00",
+          "priceMin": 3,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Social impact"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "social-enterprise-and-pay-it-forward",
+      "title": "Social Bite's Mission & Pay It Forward Model",
+      "paragraphs": [
+        "Founded on Edinburgh's Rose Street in 2012 by Josh Littlejohn and Alice Thompson, Social Bite operates as a social enterprise and registered homelessness charity (SC045232). 100% of profits from its coffee shops and office catering go directly towards ending homelessness through supported employment (Jobs First), supported housing (Social Bite Villages), and daily free food services.",
+        "Every branch lets paying customers 'Pay it Forward' at the till or online—covering a hot drink or meal for someone in need. In Scotland (Edinburgh, Glasgow, and Aberdeen), shops run daily takeaway free food services and weekly sit-in suppers; in London (The Strand), free meals are redeemed via vouchers distributed by partner homelessness charities."
+      ],
+      "bullets": [
+        "Very competitive everyday pricing in Scotland (sandwiches from £3.45, Lunch Meal Deal from £4.95, coffees from £2.10–£2.80); central London Strand prices sit slightly higher.",
+        "Coffee beans are ethically sourced, organic, and roasted by Glasgow roaster Matthew Algie.",
+        "Office and event platter catering is available with 48 hours' notice in Edinburgh, Glasgow, Aberdeen, and London."
+      ]
+    },
+    {
+      "id": "dietary-and-nutrition-note",
+      "title": "Dietary Options & Calorie Labelling Note",
+      "paragraphs": [
+        "Because Social Bite is a small independent social enterprise chain (well below England's 250-employee mandatory calorie-labelling threshold), it does not publish an item-by-item online calorie chart. Allergen information is held in-store for every freshly made sandwich, soup, and cake.",
+        "Plant-based and vegetarian customers are well served with items like the Smashed Chickpea & Avocado Sandwich, Falafel Salad, Piri Piri Halloumi Flatbread, Cheese Ploughman's Baguette, rotating daily vegetable soups, and dairy-free milks for barista coffee."
+      ],
+      "bullets": [
+        "Vegan options include Smashed Chickpea & Avocado Sandwich, Falafel Salad, Fresh Fruit Pot, and plant-milk coffees.",
+        "Gluten-free options include baked potatoes (depending on filling), Greek Salad, Mackie's crisps, and fruit pots—ask staff about cross-contamination."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does lunch cost at Social Bite?",
+      "answer": "In Social Bite's Scottish shops (Edinburgh, Glasgow, and Aberdeen), sandwiches typically cost £3.45–£3.95, toasties and paninis are around £3.50, salads are £3.90–£4.75, and the Lunch Meal Deal (sandwich/wrap/baguette, crisps, and a drink) starts around £4.95. Prices at the London Strand branch are slightly higher to reflect central London costs."
+    },
+    {
+      "question": "How does Social Bite's Pay It Forward scheme work?",
+      "answer": "When buying your own coffee or lunch in a Social Bite shop (or online), you can add a Pay It Forward item to your bill. That donation funds free hot drinks, breakfasts, and meals distributed to people experiencing homelessness and food poverty."
+    },
+    {
+      "question": "Where are Social Bite coffee shops located in the UK?",
+      "answer": "Social Bite operates four flagship public coffee shops: Edinburgh (131 Rose Street), Glasgow (10 Sauchiehall Street), Aberdeen (516 Union Street), and London (448 Strand, opposite Charing Cross Station), alongside campus and workplace partner sites at Strathclyde University, Royal Holloway University of London, and NatWest Gogarburn."
+    },
+    {
+      "question": "Does Social Bite publish calorie information?",
+      "answer": "As a small charity-owned social enterprise with fewer than 250 employees, Social Bite is exempt from England's mandatory menu calorie-labelling rules and does not publish a comprehensive online calorie PDF. Full allergen lists are available from staff at each café."
+    },
+    {
+      "question": "What vegan and vegetarian options does Social Bite serve?",
+      "answer": "Vegan choices include the Smashed Chickpea & Avocado Sandwich, Falafel Salad, Fresh Fruit Pot, rotating vegan soups, and espresso drinks made with oat or soya milk. Vegetarians can also choose Piri Piri Halloumi Flatbread, Free-Range Egg Mayo, Cheese Ploughman's Baguette, Greek Salad, and cakes."
+    },
+    {
+      "question": "Does Social Bite offer office catering?",
+      "answer": "Yes. Social Bite runs a Home & Office Delivery catering service (orderable via socialbite.flexcateringhq.com with 48 hours' notice) offering sandwich platters, breakfast rolls, fruit pots, and sweet treats in Edinburgh, Glasgow, Aberdeen, and London."
+    }
+  ],
+  "locations": {
+    "summary": "Social Bite operates four flagship high-street coffee shops across Scotland and London (Edinburgh, Glasgow, Aberdeen, and London Strand), plus partner cafés at Strathclyde University, Royal Holloway University of London, and NatWest HQ in Edinburgh. Most flagship cafés open from 7:00 AM–8:00 AM on weekdays.",
+    "branches": [
+      "Edinburgh — 131 Rose Street, Edinburgh, EH2 3DT (original 2012 flagship, refurbished in 2025)",
+      "Glasgow — 10 Sauchiehall Street, Glasgow, G2 3GF (next to Buchanan Galleries)",
+      "Aberdeen — 516 Union Street, Aberdeen, AB10 1TT",
+      "London — 448 Strand, London, WC2R 0QU (directly opposite Charing Cross Station)"
+    ]
+  },
+  "relatedSlugs": [
+    "pret-a-manger",
+    "greggs",
+    "boston-tea-party",
+    "esquires-coffee"
+  ],
+  "sources": [
+    "https://www.social-bite.co.uk/coffee-shops/",
+    "https://www.social-bite.co.uk/coffee-shops/edinburgh/",
+    "https://www.social-bite.co.uk/coffee-shops/glasgow/",
+    "https://www.social-bite.co.uk/coffee-shops/london/",
+    "https://www.ubereats.com/gb/store/social-bite-edinburgh/ke3iaA82S4mw-p2HXo-rXQ",
+    "https://www.ubereats.com/gb/store/social-bite-aberdeen/u0xElJcDQzmkXo4RKjS7cw"
+  ],
+  "stats": {
+    "totalItems": 39,
+    "totalSections": 6,
+    "minPrice": 1.2,
+    "maxPrice": 4.95,
+    "avgMainPrice": 3.1,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 26,
+    "veganCount": 8,
+    "gfCount": 14
+  }
+}

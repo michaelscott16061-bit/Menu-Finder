@@ -93,6 +93,142 @@ const ukAvgMain = avgMains.length ? +(avgMains.reduce((a, b) => a + b, 0) / avgM
 const cheapestChain = [...restaurants].sort((a, b) => (a.stats?.avgMainPrice || 99) - (b.stats?.avgMainPrice || 99))[0];
 const mostVeganChain = [...restaurants].sort((a, b) => (b.stats?.veganCount || 0) - (a.stats?.veganCount || 0))[0];
 
+// Build contextual internal-link rules (cuisines, live chains, and key hubs)
+function escapeRegex(s) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]");
+}
+
+const CUISINE_KEYWORDS = {
+  'mexican-burrito-and-tex-mex': ['Mexican street food', 'Mexican-inspired', 'Tex-Mex', 'Mexican', 'burrito chains', 'burrito chain'],
+  'pizza-and-italian': ['Italian-American', 'Neapolitan pizza', 'sourdough pizza', 'pizza chains', 'pizza chain', 'Italian'],
+  'fast-food-and-burgers': ['fried chicken', 'burger chains', 'burger chain', 'fast-food', 'fast food'],
+  'coffee-shops-and-bakery-cafes': ['artisan bakery', 'bakery cafés', 'bakery café', 'bakery cafes', 'bakery cafe', 'bakery chain', 'coffee shops', 'coffee shop', 'coffee chains', 'coffee chain'],
+  'fast-casual-and-asian-street-food': ['Asian street food', 'Vietnamese', 'Japanese', 'Korean', 'Thai', 'ramen', 'sushi', 'poké'],
+  'casual-dining-and-pub-chains': ['casual dining', 'pub chains', 'pub chain', 'carvery'],
+  'kebab-middle-eastern-and-chicken': ['Indian street food', 'Middle Eastern', 'Lebanese', 'doner kebab', 'PERi-PERi', 'peri-peri', 'piri-piri'],
+  'steak-wings-and-american-style': ['American BBQ', 'smokehouses', 'smokehouse', 'steakhouses', 'steakhouse'],
+  'grab-and-go-sandwiches-and-quick-bites': ['sandwich chains', 'sandwich chain', 'Cornish pasty', 'grab-and-go'],
+  'desserts-bubble-tea-and-sweets': ['dessert parlours', 'dessert parlour', 'bubble tea', 'gelato'],
+};
+
+const SKIP_AUTO_BRAND_SLUGS = new Set(['pure', 'pho', 'tossed', 'bills', 'leon', 'salsa', 'munch', 'tapi']);
+const BRAND_ALIASES = [
+  ['Pizza Express', 'pizza-express'],
+  ["Domino's", 'dominos-pizza'],
+  ['Wetherspoons', 'jd-wetherspoon'],
+  ['Wetherspoon', 'jd-wetherspoon'],
+  ['Honest Burgers', 'honest-burger'],
+  ['Honest Burger', 'honest-burger'],
+  ["Gail's", 'gails-bakery'],
+  ['Pret', 'pret-a-manger'],
+  ['Costa', 'costa-coffee'],
+  ["Benito's Hat", 'benitos'],
+  ["Kaspa's", 'kaspas-desserts'],
+  ["Pepe's", 'pepes-piri-piri'],
+  ['Mowgli', 'mowgli-street-food'],
+  ["Rudy's", 'rudys-pizza'],
+];
+
+const internalLinkRules = [];
+for (const [slug, phrases] of Object.entries(CUISINE_KEYWORDS)) {
+  if (!cuisineMap.has(slug)) continue;
+  for (const phrase of phrases) {
+    internalLinkRules.push({
+      phrase,
+      url: `/cuisines/${slug}/`,
+      regex: new RegExp(`(?<![A-Za-z0-9'’])(${escapeRegex(phrase)})(?![A-Za-z0-9'’])`, 'i'),
+    });
+  }
+}
+for (const r of restaurants) {
+  if (SKIP_AUTO_BRAND_SLUGS.has(r.slug)) continue;
+  internalLinkRules.push({
+    phrase: r.name,
+    url: `/restaurants/${r.slug}/`,
+    regex: new RegExp(`(?<![A-Za-z0-9'’])(${escapeRegex(r.name)})(?![A-Za-z0-9'’])`),
+  });
+}
+for (const [alias, slug] of BRAND_ALIASES) {
+  if (!restaurantBySlug.has(slug)) continue;
+  internalLinkRules.push({
+    phrase: alias,
+    url: `/restaurants/${slug}/`,
+    regex: new RegExp(`(?<![A-Za-z0-9'’])(${escapeRegex(alias)})(?![A-Za-z0-9'’])`),
+  });
+}
+for (const phrase of ['UK Menu Price Index', 'Price Index']) {
+  internalLinkRules.push({
+    phrase,
+    url: '/uk-menu-price-index/',
+    regex: new RegExp(`(?<![A-Za-z0-9'’])(${escapeRegex(phrase)})(?![A-Za-z0-9'’])`, 'i'),
+  });
+}
+internalLinkRules.sort((a, b) => b.phrase.length - a.phrase.length);
+
+const CUISINE_FALLBACK_KEYWORDS = {
+  'mexican-burrito-and-tex-mex': ['burritos', 'tacos', 'fajitas'],
+  'pizza-and-italian': ['pizza delivery', 'pizzas', 'pizza', 'pasta'],
+  'fast-food-and-burgers': ['flame-grilled burgers', 'smash burgers', 'chicken tenders', 'burgers'],
+  'coffee-shops-and-bakery-cafes': ['coffeehouse', 'coffeehouses', 'doughnuts', 'bakery', 'café', 'cafe', 'coffee'],
+  'fast-casual-and-asian-street-food': ['pan-Asian', 'noodle bar', 'noodles', 'katsu'],
+  'casual-dining-and-pub-chains': ['brasserie', 'pub food', 'family dining', 'Caribbean', 'grill', 'pubs', 'pub'],
+  'kebab-middle-eastern-and-chicken': ['Bombay café', 'Bombay cafe', 'Indian', 'peri peri', 'piri piri', 'kebab'],
+  'steak-wings-and-american-style': ['sports bar', 'steaks', 'steak', 'wings', 'BBQ'],
+  'grab-and-go-sandwiches-and-quick-bites': ['lunch bowls', 'baguettes', 'sandwiches', 'pasties', 'pasty'],
+  'desserts-bubble-tea-and-sweets': ['milk tea', 'cookies', 'waffles', 'desserts'],
+};
+
+const ownCuisineFallbackRules = new Map();
+for (const [slug, phrases] of Object.entries(CUISINE_FALLBACK_KEYWORDS)) {
+  if (!cuisineMap.has(slug)) continue;
+  ownCuisineFallbackRules.set(
+    slug,
+    phrases
+      .sort((a, b) => b.length - a.length)
+      .map((phrase) => ({
+        phrase,
+        url: `/cuisines/${slug}/`,
+        regex: new RegExp(`(?<![A-Za-z0-9'’])(${escapeRegex(phrase)})(?![A-Za-z0-9'’])`, 'i'),
+      }))
+  );
+}
+
+function linkText(rawText, usedUrls, ownCuisineSlug = null) {
+  const str = String(rawText ?? '');
+  if (!str) return '';
+  const rules = ownCuisineSlug && ownCuisineFallbackRules.has(ownCuisineSlug)
+    ? [...internalLinkRules, ...ownCuisineFallbackRules.get(ownCuisineSlug)]
+    : internalLinkRules;
+  let segments = [{ linked: false, text: str }];
+  for (const rule of rules) {
+    if (usedUrls.has(rule.url)) continue;
+    let matchedRule = false;
+    const next = [];
+    for (const seg of segments) {
+      if (seg.linked || matchedRule) {
+        next.push(seg);
+        continue;
+      }
+      const m = rule.regex.exec(seg.text);
+      if (!m) {
+        next.push(seg);
+        continue;
+      }
+      const start = m.index;
+      const end = start + m[0].length;
+      if (start > 0) next.push({ linked: false, text: seg.text.slice(0, start) });
+      next.push({ linked: true, text: m[0], url: rule.url });
+      if (end < seg.text.length) next.push({ linked: false, text: seg.text.slice(end) });
+      usedUrls.add(rule.url);
+      matchedRule = true;
+    }
+    segments = next;
+  }
+  return segments
+    .map((seg) => (seg.linked ? `<a class="inline-link" href="${seg.url}">${esc(seg.text)}</a>` : esc(seg.text)))
+    .join('');
+}
+
 // Clean dist & copy static assets
 fs.rmSync(DIST_DIR, { recursive: true, force: true });
 copyDir(PUBLIC_DIR, DIST_DIR);
@@ -567,6 +703,8 @@ function renderRestaurantCard(r) {
 // =========================================================================
 for (const r of restaurants) {
   const s = r.stats || {};
+  const usedUrls = new Set([`/restaurants/${r.slug}/`]);
+  const linkedSummaryHtml = linkText(r.summary, usedUrls, r.cuisineSlug);
   const related = (r.relatedSlugs || [])
     .map((slug) => restaurantBySlug.get(slug))
     .filter(Boolean)
@@ -635,8 +773,8 @@ for (const r of restaurants) {
     .map(
       (ed) => `<section class="editorial-box" id="${esc(ed.id)}">
         <h2>${esc(ed.title)}</h2>
-        ${(ed.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join('')}
-        ${ed.bullets?.length ? `<ul>${ed.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}
+        ${(ed.paragraphs || []).map((p) => `<p>${linkText(p, usedUrls, r.cuisineSlug)}</p>`).join('')}
+        ${ed.bullets?.length ? `<ul>${ed.bullets.map((b) => `<li>${linkText(b, usedUrls, r.cuisineSlug)}</li>`).join('')}</ul>` : ''}
       </section>`
     )
     .join('');
@@ -652,7 +790,7 @@ for (const r of restaurants) {
             .map(
               (f, idx) => `<details class="faq-item"${idx === 0 ? ' open' : ''}>
                 <summary>${esc(f.question)}</summary>
-                <p>${esc(f.answer)}</p>
+                <p>${linkText(f.answer, usedUrls, r.cuisineSlug)}</p>
               </details>`
             )
             .join('')}
@@ -664,7 +802,7 @@ for (const r of restaurants) {
     r.locations?.summary || r.locations?.branches?.length
       ? `<section class="editorial-box" id="locations">
           <h2>${esc(r.name)} UK Locations</h2>
-          ${r.locations.summary ? `<p>${esc(r.locations.summary)}</p>` : ''}
+          ${r.locations.summary ? `<p>${linkText(r.locations.summary, usedUrls, r.cuisineSlug)}</p>` : ''}
           ${
             r.locations.branches?.length
               ? `<ul>${r.locations.branches.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>`
@@ -683,11 +821,11 @@ for (const r of restaurants) {
         <span>${esc(r.name)}</span>
       </nav>
       <div class="badges" style="margin-bottom:12px">
-        <span class="badge badge--tier">${esc(r.cuisine)} · ${esc(r.priceTier)}</span>
+        <a class="badge badge--tier" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)} · ${esc(r.priceTier)}</a>
         <span class="badge badge--kcal">Verified ${formatDate(r.lastVerified)}</span>
       </div>
       <h1 class="page-band__title">${esc(r.name)} Menu, Prices &amp; Calories</h1>
-      <p class="page-band__lead">${esc(r.summary)}</p>
+      <p class="page-band__lead">${linkedSummaryHtml}</p>
 
       <div class="kpi-strip">
         <div class="kpi-card">
@@ -1092,7 +1230,7 @@ for (const r of restaurants) {
                 const pct = Math.round((avg / maxAvg) * 100);
                 return `<tr data-idx-row data-cuisine="${r.cuisineSlug}">
                   <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
-                  <td><span class="badge badge--cuisine">${esc(r.cuisine)}</span></td>
+                  <td><a class="badge badge--cuisine" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a></td>
                   <td class="mono"><span class="bar-track"><span class="bar-fill" style="width:${pct}%"></span></span>£${avg.toFixed(2)}</td>
                   <td class="mono">${r.stats?.totalItems || 0}</td>
                   <td class="mono">${r.stats?.avgCalories ? `${r.stats.avgCalories} kcal` : '—'}</td>
@@ -1162,26 +1300,27 @@ for (const r of restaurants) {
   );
 
   for (const g of guides) {
+    const guideUsedUrls = new Set([`/guides/${g.slug}/`]);
     const gBody = `
     <section class="page-band">
       <div class="container">
         <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><a href="/guides/">Guides</a><span>/</span><span>${esc(g.category)}</span></nav>
         <div class="guide-card__meta" style="margin-bottom:10px">${esc(g.category)} · ${formatDate(g.published)} · ${esc(g.readTime)}</div>
         <h1 class="page-band__title">${esc(g.title)}</h1>
-        <p class="page-band__lead">${esc(g.excerpt)}</p>
+        <p class="page-band__lead">${linkText(g.excerpt, guideUsedUrls)}</p>
       </div>
     </section>
     <div class="container prose-layout">
       <article class="prose">
         <div class="callout">
           <div class="callout__title">Quickfire Summary</div>
-          <ul style="margin:0">${g.quickSummary.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+          <ul style="margin:0">${g.quickSummary.map((s) => `<li>${linkText(s, guideUsedUrls)}</li>`).join('')}</ul>
         </div>
         ${g.sections
           .map(
             (sec, i) => `<h2 id="sec-${i}">${esc(sec.heading)}</h2>
-            ${(sec.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join('')}
-            ${sec.bullets?.length ? `<ul>${sec.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}`
+            ${(sec.paragraphs || []).map((p) => `<p>${linkText(p, guideUsedUrls)}</p>`).join('')}
+            ${sec.bullets?.length ? `<ul>${sec.bullets.map((b) => `<li>${linkText(b, guideUsedUrls)}</li>`).join('')}</ul>` : ''}`
           )
           .join('')}
       </article>
