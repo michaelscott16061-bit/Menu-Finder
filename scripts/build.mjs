@@ -919,6 +919,141 @@ for (const r of restaurants) {
     })
     .join('');
 
+  // --- Upgrade #1: Data-backed Quick Picks (from real non-bulk menu items) ---
+  const PICK_BULK_RE =
+    /\b(box of|boxes|dozen|half dozen|6-pack|12-pack|24-pack|pack of|gift tin|tin of|party|platter|feast|bundle|sharing|share box|for two|for 2|for 3|for 4|family|bucket|by post|whole cake|celebration cake|giant cookie|hamper|catering|flask|tower|afternoon tea|selection box|multipack)\b/i;
+  const PICK_DRINK_EXTRA_RE =
+    /\b(drinks?|beverages?|cocktails?|wines?|beers?|ciders?|spirits?|soft drinks?|dips?|sauces?|extras?|toppings?|add-?ons?|condiments?|modifiers?)\b/i;
+  const PICK_NON_MAIN_RE =
+    /\b(drinks?|beverages?|cocktails?|wines?|beers?|ciders?|spirits?|soft drinks?|dips?|sauces?|extras?|toppings?|add-?ons?|condiments?|sides?|starters?|nibbles?|kids?|children|desserts?|puddings?|sweets?)\b/i;
+
+  const isCafeChain = NON_MEAL_CUISINES.has(r.cuisineSlug);
+  const flatItems = [];
+  for (const sec of r.sections || []) {
+    const secTitle = sec.title || '';
+    for (const it of sec.items || []) {
+      flatItems.push({
+        secTitle,
+        it,
+        bulk: PICK_BULK_RE.test(`${secTitle} ${it.name || ''}`),
+        drinkOrExtra: PICK_DRINK_EXTRA_RE.test(secTitle),
+        nonMain: PICK_NON_MAIN_RE.test(secTitle),
+      });
+    }
+  }
+
+  const corePool = flatItems.filter((x) => !x.bulk && (isCafeChain ? !x.drinkOrExtra || r.cuisineSlug === 'bubble-tea' || r.cuisineSlug === 'coffee-shops-and-cafes' : !x.nonMain));
+  const foodPool = flatItems.filter((x) => !x.bulk && (isCafeChain || !x.drinkOrExtra));
+  const pickPool = corePool.length >= 3 ? corePool : foodPool;
+
+  const minFloor = isCafeChain ? 1.75 : 5.0;
+  const bestValuePick =
+    [...pickPool]
+      .filter((x) => typeof x.it.priceMin === 'number' && x.it.priceMin >= minFloor)
+      .sort((a, b) => a.it.priceMin - b.it.priceMin)[0]?.it || null;
+
+  const lightestPick =
+    [...pickPool]
+      .filter((x) => typeof x.it.calories === 'number' && x.it.calories >= 150 && x.it.calories <= 600)
+      .sort((a, b) => a.it.calories - b.it.calories)[0]?.it || null;
+
+  const veganPick =
+    pickPool.find((x) => (x.it.dietary || []).includes('VG'))?.it ||
+    foodPool.find((x) => (x.it.dietary || []).includes('VG'))?.it ||
+    null;
+
+  const gfPick =
+    pickPool.find((x) => (x.it.dietary || []).includes('GF'))?.it ||
+    foodPool.find((x) => (x.it.dietary || []).includes('GF'))?.it ||
+    null;
+
+  const quickPickCards = [
+    bestValuePick && {
+      label: isCafeChain ? 'Best-Value Item' : 'Best-Value Main',
+      item: bestValuePick,
+      badge: bestValuePick.priceText || (bestValuePick.priceMin ? `£${bestValuePick.priceMin.toFixed(2)}` : ''),
+    },
+    lightestPick && {
+      label: 'Lightest Pick (≤ 600 kcal)',
+      item: lightestPick,
+      badge: `${lightestPick.calories} kcal`,
+    },
+    veganPick && {
+      label: 'Vegan Pick',
+      item: veganPick,
+      badge: veganPick.priceText || 'VG',
+    },
+    gfPick && {
+      label: 'Gluten-Free Pick',
+      item: gfPick,
+      badge: gfPick.priceText || 'GF',
+    },
+  ].filter(Boolean);
+
+  const quickPicksHtml = quickPickCards.length >= 2
+    ? `<section class="quick-picks" id="quick-picks" aria-label="Quick picks on the ${esc(r.name)} menu">
+        <div class="quick-picks__head">
+          <h2 class="quick-picks__title">Quick Picks at ${esc(r.name)}</h2>
+          <span class="quick-picks__sub">Auto-picked from verified menu data</span>
+        </div>
+        <div class="quick-picks__grid">
+          ${quickPickCards
+            .map(
+              (c) => `<div class="quick-pick-card">
+              <div class="quick-pick-card__label">${esc(c.label)}</div>
+              <div class="quick-pick-card__name">${esc(c.item.name)}</div>
+              <div class="quick-pick-card__meta">
+                ${c.item.priceText ? `<span>${esc(c.item.priceText)}</span>` : ''}
+                ${c.item.caloriesText ? `<span>· ${esc(c.item.caloriesText)}</span>` : ''}
+              </div>
+            </div>`
+            )
+            .join('')}
+        </div>
+      </section>`
+    : '';
+
+  // --- Upgrade #2: Dietary & Allergen At-a-Glance Table ---
+  const vegExamples = foodPool.filter((x) => (x.it.dietary || []).includes('V') || (x.it.dietary || []).includes('VG')).slice(0, 2).map((x) => x.it.name);
+  const vgExamples = foodPool.filter((x) => (x.it.dietary || []).includes('VG')).slice(0, 2).map((x) => x.it.name);
+  const gfExamples = foodPool.filter((x) => (x.it.dietary || []).includes('GF')).slice(0, 2).map((x) => x.it.name);
+  const halalItems = flatItems.filter((x) => (x.it.dietary || []).includes('Halal'));
+  const halalExamples = halalItems.slice(0, 2).map((x) => x.it.name);
+
+  const dietaryTableHtml = `<section class="editorial-box" id="dietary-summary">
+    <h2>Is ${esc(r.name)} Vegetarian, Vegan, Gluten-Free or Halal Friendly?</h2>
+    <p>At-a-glance dietary breakdown compiled from ${s.totalItems || 0} listed ${esc(r.name)} UK menu items. Always double-check allergens and cross-contamination controls with staff before ordering.</p>
+    <div class="data-table-wrap" style="margin-top:14px">
+      <table class="data-table">
+        <thead>
+          <tr><th>Dietary Option</th><th>MenuFinder Count</th><th>Examples &amp; Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Vegetarian (V)</strong></td>
+            <td class="mono">${s.vegetarianCount > 0 ? `${s.vegetarianCount} items` : 'Limited / check in-store'}</td>
+            <td>${vegExamples.length ? esc(vegExamples.join(', ')) : 'Check official allergen matrix before ordering'}</td>
+          </tr>
+          <tr>
+            <td><strong>Vegan (VG)</strong></td>
+            <td class="mono">${s.veganCount > 0 ? `${s.veganCount} items` : 'Not tagged'}</td>
+            <td>${vgExamples.length ? esc(vgExamples.join(', ')) : 'Limited or no dedicated vegan mains listed — verify in-store'}</td>
+          </tr>
+          <tr>
+            <td><strong>Gluten-Free (GF)</strong></td>
+            <td class="mono">${s.gfCount > 0 ? `${s.gfCount} items` : 'Not tagged'}</td>
+            <td>${gfExamples.length ? `${esc(gfExamples.join(', '))} (shared kitchens may carry trace gluten)` : 'No dedicated GF items tagged — check official allergen guide for coeliac safety'}</td>
+          </tr>
+          <tr>
+            <td><strong>Halal</strong></td>
+            <td class="mono">${halalItems.length > 0 ? `${halalItems.length} tagged items` : 'Varies / not certified'}</td>
+            <td>${halalExamples.length ? `${esc(halalExamples.join(', '))} — confirm halal certification at your local UK branch` : 'Not tagged chain-wide — confirm halal sourcing directly with your local branch'}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>`;
+
   const editorialHtml = (r.editorialSections || [])
     .map(
       (ed) => `<section class="editorial-box" id="${esc(ed.id)}">
@@ -929,14 +1064,50 @@ for (const r of restaurants) {
     )
     .join('');
 
-  const faqsHtml = r.faqs?.length
+  // --- Upgrade #4: Auto-generated Data-Backed Pricing & Calorie FAQs ---
+  const baseFaqs = Array.isArray(r.faqs) ? [...r.faqs] : [];
+  const existingQText = baseFaqs.map((f) => (f.question || '').toLowerCase()).join(' | ');
+  const under10Count = foodPool.filter((x) => typeof x.it.priceMin === 'number' && x.it.priceMin > 0 && x.it.priceMin <= 10).length;
+  const under600FoodCount = foodPool.filter((x) => typeof x.it.calories === 'number' && x.it.calories > 0 && x.it.calories <= 600).length;
+  const cheapestFood = [...foodPool]
+    .filter((x) => typeof x.it.priceMin === 'number' && x.it.priceMin > 0)
+    .sort((a, b) => a.it.priceMin - b.it.priceMin)
+    .slice(0, 3);
+
+  const autoFaqs = [];
+  if (!/how much|typical meal|average.*cost|price range/.test(existingQText) && typeof s.avgMainPrice === 'number') {
+    autoFaqs.push({
+      question: `How much does a typical meal cost at ${r.name} in the UK?`,
+      answer: `Typical spend at ${r.name} is ${r.typicalSpend} per person. Across the ${s.totalItems || 0} items listed on MenuFinder, individual prices range from £${(s.minPrice ?? 0).toFixed(2)} to £${(s.maxPrice ?? 0).toFixed(2)}, with an ${priceStatLabel(r).toLowerCase()} of £${s.avgMainPrice.toFixed(2)}. Regional high-street branches are generally cheaper than central London, airport, or delivery-app prices.`,
+    });
+  }
+  if (!/cheapest|under £10|budget/.test(existingQText) && cheapestFood.length >= 2) {
+    const cheapList = cheapestFood.map((x) => `${x.it.name} (${x.it.priceText || `£${x.it.priceMin.toFixed(2)}`})`).join(', ');
+    autoFaqs.push({
+      question: `What are the cheapest options on the ${r.name} UK menu?`,
+      answer: `Entry-level items on the ${r.name} menu include ${cheapList}. In total, MenuFinder lists ${under10Count} food items priced at £10 or under — use the '≤ £12' filter above to browse budget-friendly picks.`,
+    });
+  }
+  if (!/under 600|lowest calorie|how many.*vegan/.test(existingQText)) {
+    const kcalPart = under600FoodCount > 0
+      ? `${r.name} has ${under600FoodCount} listed food items at 600 kcal or under${s.avgCalories ? ` (average dish: ${s.avgCalories} kcal)` : ''}. `
+      : `${r.name} does not publish full dish-by-dish calorie counts across all items online, so check in-venue nutrition guides for exact kcal. `;
+    autoFaqs.push({
+      question: `How many lighter (≤ 600 kcal), vegan, and gluten-free options does ${r.name} have?`,
+      answer: `${kcalPart}For dietary requirements, MenuFinder currently tags ${s.vegetarianCount || 0} vegetarian, ${s.veganCount || 0} vegan, and ${s.gfCount || 0} gluten-free items — always confirm allergens directly with ${r.name} staff before ordering.`,
+    });
+  }
+
+  const allFaqs = [...baseFaqs, ...autoFaqs];
+
+  const faqsHtml = allFaqs.length
     ? `<section class="menu-section" id="faqs">
         <div class="menu-section__head">
-          <h2 class="menu-section__title">${esc(r.name)} FAQs</h2>
-          <span class="menu-section__count">${r.faqs.length} questions</span>
+          <h2 class="menu-section__title">${esc(r.name)} Menu &amp; Pricing FAQs</h2>
+          <span class="menu-section__count">${allFaqs.length} questions</span>
         </div>
         <div class="faq-list">
-          ${r.faqs
+          ${allFaqs
             .map(
               (f, idx) => `<details class="faq-item"${idx === 0 ? ' open' : ''}>
                 <summary>${esc(f.question)}</summary>
@@ -1033,8 +1204,10 @@ for (const r of restaurants) {
 
     <div class="container menu-layout">
       <div>
+        ${quickPicksHtml}
         ${sectionsHtml}
         ${editorialHtml}
+        ${dietaryTableHtml}
         ${faqsHtml}
         ${locationsHtml}
       </div>
@@ -1060,8 +1233,10 @@ for (const r of restaurants) {
         <div class="sidebar-card">
           <div class="sidebar-card__title">Jump to Section</div>
           <ul class="toc-list">
+            ${quickPicksHtml ? `<li><a href="#quick-picks">Quick Picks<span>${quickPickCards.length}</span></a></li>` : ''}
             ${r.sections.map((sec) => `<li><a href="#${esc(sec.id)}">${esc(sec.title)}<span>${sec.items.length}</span></a></li>`).join('')}
-            ${r.faqs?.length ? `<li><a href="#faqs">FAQs<span>${r.faqs.length}</span></a></li>` : ''}
+            <li><a href="#dietary-summary">Dietary Summary<span>4</span></a></li>
+            ${allFaqs.length ? `<li><a href="#faqs">FAQs<span>${allFaqs.length}</span></a></li>` : ''}
             ${r.locations?.summary ? `<li><a href="#locations">UK Locations<span>→</span></a></li>` : ''}
           </ul>
         </div>
@@ -1086,7 +1261,19 @@ for (const r of restaurants) {
       : ''
   }`;
 
+  const uniformTitle = (() => {
+    const full = `${r.name} Menu, Prices & Calories (2026) | MenuFinder`;
+    return full.length <= 68 ? full : `${r.name} Menu, Prices & Calories (2026)`;
+  })();
+
   const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: uniformTitle,
+      url: `${SITE_URL}/restaurants/${r.slug}/`,
+      dateModified: r.lastVerified,
+    },
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
@@ -1128,22 +1315,17 @@ for (const r of restaurants) {
     },
   ];
 
-  if (r.faqs?.length) {
+  if (allFaqs.length) {
     jsonLd.push({
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      mainEntity: r.faqs.map((f) => ({
+      mainEntity: allFaqs.map((f) => ({
         '@type': 'Question',
         name: f.question,
         acceptedAnswer: { '@type': 'Answer', text: f.answer },
       })),
     });
   }
-
-  const uniformTitle = (() => {
-    const full = `${r.name} Menu, Prices & Calories (2026) | MenuFinder`;
-    return full.length <= 68 ? full : `${r.name} Menu, Prices & Calories (2026)`;
-  })();
 
   const uniformDesc = (() => {
     const itemWord = NON_MEAL_CUISINES.has(r.cuisineSlug) ? 'items' : 'dishes';

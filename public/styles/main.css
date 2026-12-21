@@ -1353,6 +1353,77 @@ h1, h2, h3, h4 {
   color: var(--brand-sage);
 }
 
+/* Quick Picks Strip */
+.quick-picks {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  margin-bottom: 32px;
+  box-shadow: var(--shadow-card);
+}
+
+.quick-picks__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.quick-picks__title {
+  font-size: 19px;
+  margin: 0;
+}
+
+.quick-picks__sub {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-muted);
+}
+
+.quick-picks__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+}
+
+.quick-pick-card {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  min-width: 0;
+}
+
+.quick-pick-card__label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand-emerald);
+  margin-bottom: 4px;
+}
+
+.quick-pick-card__name {
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--ink-primary);
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
+.quick-pick-card__meta {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
 /* Editorial / FAQs / Disclaimer */
 .editorial-box {
   background: var(--bg-card);
