@@ -1140,11 +1140,37 @@ for (const r of restaurants) {
     });
   }
 
+  const uniformTitle = (() => {
+    const full = `${r.name} Menu, Prices & Calories (2026) | MenuFinder`;
+    return full.length <= 68 ? full : `${r.name} Menu, Prices & Calories (2026)`;
+  })();
+
+  const uniformDesc = (() => {
+    const itemWord = NON_MEAL_CUISINES.has(r.cuisineSlug) ? 'items' : 'dishes';
+    const pLabel = priceStatLabel(r).toLowerCase();
+    const rangePart =
+      typeof s.minPrice === 'number' && typeof s.maxPrice === 'number' && s.minPrice !== s.maxPrice
+        ? ` from £${s.minPrice.toFixed(2)}–£${s.maxPrice.toFixed(2)}`
+        : typeof s.avgMainPrice === 'number'
+          ? ` around £${s.avgMainPrice.toFixed(2)}`
+          : '';
+    const avgPart = typeof s.avgMainPrice === 'number' ? ` (${pLabel} £${s.avgMainPrice.toFixed(2)})` : '';
+    const dietBits = [];
+    if (s.veganCount > 0) dietBits.push('vegan');
+    if (s.gfCount > 0) dietBits.push('GF');
+    const dietTail = dietBits.length ? `${dietBits.join(', ')} & allergen filters` : 'dietary & allergen info';
+
+    if (s.avgCalories) {
+      return `Full ${r.name} menu with calories & UK menu prices (2026): ${s.totalItems || 0} ${itemWord}${rangePart}${avgPart}, plus ${dietTail}.`;
+    }
+    return `Full ${r.name} menu & UK menu prices (2026): ${s.totalItems || 0} ${itemWord}${rangePart}${avgPart}, plus ${dietTail} & calorie info.`;
+  })();
+
   writePage(
     `restaurants/${r.slug}/index.html`,
     renderLayout({
-      title: r.metaTitle,
-      description: r.metaDescription,
+      title: uniformTitle,
+      description: uniformDesc,
       canonicalPath: `/restaurants/${r.slug}/`,
       activeNav: 'restaurants',
       jsonLd,
