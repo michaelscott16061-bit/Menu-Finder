@@ -61,7 +61,7 @@ const restaurants = fs
   .sort((a, b) => a.name.localeCompare(b.name));
 
 const restaurantBySlug = new Map(restaurants.map((r) => [r.slug, r]));
-const guides = JSON.parse(fs.readFileSync(GUIDES_PATH, 'utf8'));
+const rawGuides = JSON.parse(fs.readFileSync(GUIDES_PATH, 'utf8'));
 
 // Group cuisines
 const cuisineMap = new Map();
@@ -92,6 +92,95 @@ const avgMains = restaurants.map((r) => r.stats?.avgMainPrice).filter(Boolean);
 const ukAvgMain = avgMains.length ? +(avgMains.reduce((a, b) => a + b, 0) / avgMains.length).toFixed(2) : 11.95;
 const cheapestChain = [...restaurants].sort((a, b) => (a.stats?.avgMainPrice || 99) - (b.stats?.avgMainPrice || 99))[0];
 const mostVeganChain = [...restaurants].sort((a, b) => (b.stats?.veganCount || 0) - (a.stats?.veganCount || 0))[0];
+
+// Live stats for auto-updating editorial guides
+const NON_MEAL_CUISINES = new Set([
+  'coffee-shops-and-cafes',
+  'bakeries-pastries-and-doughnuts',
+  'desserts-gelato-and-shakes',
+  'bubble-tea',
+]);
+const topValueDiningChains = restaurants
+  .filter((r) => !NON_MEAL_CUISINES.has(r.cuisineSlug) && r.stats?.avgMainPrice > 0)
+  .sort((a, b) => a.stats.avgMainPrice - b.stats.avgMainPrice);
+const topVeganChains = [...restaurants]
+  .filter((r) => (r.stats?.veganCount || 0) > 0)
+  .sort((a, b) => b.stats.veganCount - a.stats.veganCount);
+const topGfChains = [...restaurants]
+  .filter((r) => (r.stats?.gfCount || 0) > 0)
+  .sort((a, b) => b.stats.gfCount - a.stats.gfCount);
+
+let kcalDishCount = 0;
+let under600Count = 0;
+const chainLightStats = [];
+for (const r of restaurants) {
+  let rKcal = 0;
+  let rUnder600 = 0;
+  for (const sec of r.sections || []) {
+    for (const it of sec.items || []) {
+      if (typeof it.calories === 'number' && it.calories > 0) {
+        kcalDishCount++;
+        rKcal++;
+        if (it.calories <= 600) {
+          under600Count++;
+          rUnder600++;
+        }
+      }
+    }
+  }
+  if (rUnder600 > 0) chainLightStats.push({ r, rKcal, rUnder600 });
+}
+chainLightStats.sort((a, b) => b.rUnder600 - a.rUnder600);
+
+const totalVeganDishes = restaurants.reduce((acc, r) => acc + (r.stats?.veganCount || 0), 0);
+const totalGfDishes = restaurants.reduce((acc, r) => acc + (r.stats?.gfCount || 0), 0);
+const latestVerified =
+  restaurants
+    .map((r) => r.lastVerified)
+    .filter(Boolean)
+    .sort()
+    .at(-1) || '2026-12-21';
+
+function formatListWithAnd(items) {
+  if (items.length <= 1) return items[0] || '';
+  return `${items.slice(0, -1).join(', ')}, and ${items[items.length - 1]}`;
+}
+
+const guideTokens = {
+  CHAIN_COUNT: String(restaurants.length),
+  DISH_COUNT: totalDishes.toLocaleString('en-GB'),
+  CUISINE_COUNT: String(cuisines.length),
+  UK_AVG_MAIN: `£${ukAvgMain.toFixed(2)}`,
+  LATEST_VERIFIED: latestVerified,
+  KCAL_DISH_COUNT: kcalDishCount.toLocaleString('en-GB'),
+  UNDER_600_COUNT: under600Count.toLocaleString('en-GB'),
+  TOTAL_VEGAN_DISHES: totalVeganDishes.toLocaleString('en-GB'),
+  TOTAL_GF_DISHES: totalGfDishes.toLocaleString('en-GB'),
+  TOP_VALUE_DINING: formatListWithAnd(
+    topValueDiningChains.slice(0, 6).map((r) => `${r.name} (£${r.stats.avgMainPrice.toFixed(2)} avg main)`)
+  ),
+  TOP_VEGAN_LIST: formatListWithAnd(
+    topVeganChains.slice(0, 6).map((r) => `${r.name} (${r.stats.veganCount} vegan items)`)
+  ),
+  TOP_GF_LIST: formatListWithAnd(
+    topGfChains.slice(0, 6).map((r) => `${r.name} (${r.stats.gfCount} GF items)`)
+  ),
+};
+
+function interpolateGuideValue(val) {
+  if (typeof val === 'string') {
+    return val.replace(/\{\{([A-Z0-9_]+)\}\}/g, (_, key) => guideTokens[key] ?? `{{${key}}}`);
+  }
+  if (Array.isArray(val)) return val.map(interpolateGuideValue);
+  if (val && typeof val === 'object') {
+    const out = {};
+    for (const [k, v] of Object.entries(val)) out[k] = interpolateGuideValue(v);
+    return out;
+  }
+  return val;
+}
+
+const guides = rawGuides.map(interpolateGuideValue);
 
 // Build contextual internal-link rules (cuisines, live chains, and key hubs)
 function escapeRegex(s) {
@@ -1309,13 +1398,120 @@ for (const r of restaurants) {
     })
   );
 
+  function renderGuideLeaderboard(kind) {
+    if (kind === 'value') {
+      const top10 = topValueDiningChains.slice(0, 10);
+      return `<h2 id="live-rankings">Top 10 Best-Value UK Dining Chains (Live Data)</h2>
+        <p>Ranked automatically by lowest average main price across our ${restaurants.length} tracked UK chains (excluding coffee-only, bakery, bubble tea, and dessert chains).</p>
+        <div class="data-table-wrap" style="margin:18px 0 28px">
+          <table class="data-table">
+            <thead>
+              <tr><th>#</th><th>Chain</th><th>Cuisine</th><th>Avg Main</th><th>Typical Spend</th><th>Dishes</th></tr>
+            </thead>
+            <tbody>
+              ${top10
+                .map(
+                  (r, i) => `<tr>
+                    <td class="mono">${i + 1}</td>
+                    <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
+                    <td><a class="badge badge--cuisine" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a></td>
+                    <td class="mono">£${r.stats.avgMainPrice.toFixed(2)}</td>
+                    <td class="mono">${esc(r.typicalSpend)}</td>
+                    <td class="mono">${r.stats.totalItems}</td>
+                  </tr>`
+                )
+                .join('')}
+            </tbody>
+          </table>
+        </div>`;
+    }
+    if (kind === 'calories') {
+      const top10 = chainLightStats.slice(0, 10);
+      return `<h2 id="live-rankings">Top 10 UK Chains for Lighter Options (≤ 600 kcal)</h2>
+        <p>Automatically ranked from ${kcalDishCount.toLocaleString('en-GB')} calorie-labelled dishes across ${restaurants.length} chains.</p>
+        <div class="data-table-wrap" style="margin:18px 0 28px">
+          <table class="data-table">
+            <thead>
+              <tr><th>#</th><th>Chain</th><th>Cuisine</th><th>≤ 600 kcal</th><th>Labelled Items</th><th>Avg kcal</th></tr>
+            </thead>
+            <tbody>
+              ${top10
+                .map(
+                  ({ r, rKcal, rUnder600 }, i) => `<tr>
+                    <td class="mono">${i + 1}</td>
+                    <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
+                    <td><a class="badge badge--cuisine" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a></td>
+                    <td class="mono"><strong>${rUnder600}</strong></td>
+                    <td class="mono">${rKcal}</td>
+                    <td class="mono">${r.stats.avgCalories ? `${r.stats.avgCalories} kcal` : '—'}</td>
+                  </tr>`
+                )
+                .join('')}
+            </tbody>
+          </table>
+        </div>`;
+    }
+    if (kind === 'dietary') {
+      const topVegan = topVeganChains.slice(0, 10);
+      const topGf = topGfChains.slice(0, 10);
+      return `<h2 id="live-rankings">Live Top 10 Vegan &amp; Gluten-Free UK Chains</h2>
+        <p>Automatically ranked from ${totalVeganDishes.toLocaleString('en-GB')} vegan-tagged dishes and ${totalGfDishes.toLocaleString('en-GB')} gluten-free-tagged dishes across ${restaurants.length} UK chains.</p>
+        <h3>Top 10 Chains for Vegan Dishes</h3>
+        <div class="data-table-wrap" style="margin:14px 0 28px">
+          <table class="data-table">
+            <thead>
+              <tr><th>#</th><th>Chain</th><th>Cuisine</th><th>Vegan Dishes</th><th>Total Dishes</th><th>Avg Main</th></tr>
+            </thead>
+            <tbody>
+              ${topVegan
+                .map(
+                  (r, i) => `<tr>
+                    <td class="mono">${i + 1}</td>
+                    <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
+                    <td><a class="badge badge--cuisine" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a></td>
+                    <td class="mono"><strong>${r.stats.veganCount}</strong></td>
+                    <td class="mono">${r.stats.totalItems}</td>
+                    <td class="mono">${r.stats.avgMainPrice ? `£${r.stats.avgMainPrice.toFixed(2)}` : '—'}</td>
+                  </tr>`
+                )
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+        <h3>Top 10 Chains for Gluten-Free Dishes</h3>
+        <div class="data-table-wrap" style="margin:14px 0 28px">
+          <table class="data-table">
+            <thead>
+              <tr><th>#</th><th>Chain</th><th>Cuisine</th><th>GF Dishes</th><th>Total Dishes</th><th>Avg Main</th></tr>
+            </thead>
+            <tbody>
+              ${topGf
+                .map(
+                  (r, i) => `<tr>
+                    <td class="mono">${i + 1}</td>
+                    <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
+                    <td><a class="badge badge--cuisine" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a></td>
+                    <td class="mono"><strong>${r.stats.gfCount}</strong></td>
+                    <td class="mono">${r.stats.totalItems}</td>
+                    <td class="mono">${r.stats.avgMainPrice ? `£${r.stats.avgMainPrice.toFixed(2)}` : '—'}</td>
+                  </tr>`
+                )
+                .join('')}
+            </tbody>
+          </table>
+        </div>`;
+    }
+    return '';
+  }
+
   for (const g of guides) {
     const guideUsedUrls = new Set([`/guides/${g.slug}/`]);
+    const leaderboardHtml = renderGuideLeaderboard(g.leaderboard);
     const gBody = `
     <section class="page-band">
       <div class="container">
         <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><a href="/guides/">Guides</a><span>/</span><span>${esc(g.category)}</span></nav>
-        <div class="guide-card__meta" style="margin-bottom:10px">${esc(g.category)} · ${formatDate(g.published)} · ${esc(g.readTime)}</div>
+        <div class="guide-card__meta" style="margin-bottom:10px">${esc(g.category)} · Updated ${formatDate(g.published)} · ${esc(g.readTime)}</div>
         <h1 class="page-band__title">${esc(g.title)}</h1>
         <p class="page-band__lead">${linkText(g.excerpt, guideUsedUrls)}</p>
       </div>
@@ -1333,12 +1529,14 @@ for (const r of restaurants) {
             ${sec.bullets?.length ? `<ul>${sec.bullets.map((b) => `<li>${linkText(b, guideUsedUrls)}</li>`).join('')}</ul>` : ''}`
           )
           .join('')}
+        ${leaderboardHtml}
       </article>
       <aside class="sidebar">
         <div class="sidebar-card">
           <div class="sidebar-card__title">In This Guide</div>
           <ul class="toc-list">
             ${g.sections.map((sec, i) => `<li><a href="#sec-${i}">${esc(sec.heading)}</a></li>`).join('')}
+            ${leaderboardHtml ? `<li><a href="#live-rankings">Live Top 10 Rankings</a></li>` : ''}
           </ul>
         </div>
         <div class="sidebar-card sidebar-card--dark">

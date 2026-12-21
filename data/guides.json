@@ -3,20 +3,21 @@
     "slug": "best-value-uk-restaurant-chains",
     "category": "Value & Pricing",
     "readTime": "4 min read",
-    "published": "2026-12-10",
+    "published": "{{LATEST_VERIFIED}}",
+    "leaderboard": "value",
     "title": "Best-Value UK Restaurant Chains in 2026: Menu Price Comparison",
-    "excerpt": "We analysed 1,133 dishes across 20 major UK casual dining chains to see where your £15 goes furthest for lunch and dinner.",
+    "excerpt": "We analysed {{DISH_COUNT}} dishes across {{CHAIN_COUNT}} UK restaurant chains and {{CUISINE_COUNT}} cuisines to see where your £15 goes furthest for lunch and dinner.",
     "quickSummary": [
-      "Fast-casual Mexican & Korean chains (Bunsik, Archie's, Five Guys, Wahaca, Tortilla) sit at £8–£10.50 average main.",
-      "Sourdough pizza chains like Franco Manca and Pizza Pilgrims deliver strong value at £11.70–£12.35 average main.",
-      "High-street Italian sit-down chains (Prezzo, ASK Italian, Zizzi) average £13.00–£15.80 per main, though weekday set menus cut bills by 25–35%."
+      "Across {{CHAIN_COUNT}} tracked UK chains and {{DISH_COUNT}} verified dishes, the overall UK average main price is {{UK_AVG_MAIN}}.",
+      "The best-value full meal chains in our live index include {{TOP_VALUE_DINING}}.",
+      "High-street sit-down chains average noticeably more per main, though weekday set menus, lunch bundles, and loyalty apps regularly cut bills by 25–35%."
     ],
     "sections": [
       {
-        "heading": "How UK Chain Prices Break Down by Cuisine",
+        "heading": "How UK Chain Prices Break Down Across {{CHAIN_COUNT}} Chains",
         "paragraphs": [
-          "Eating out across the UK has become noticeably pricier over the last two years, with regional London pricing often adding £0.50 to £1.50 per dish compared with outside-London branches.",
-          "Using MenuFinder's verified UK menu database of 20 major chains and over 1,100 dishes, clear tiers emerge: street-food and fast-casual brands keep average mains under £10.50, artisanal pizza sits around £12, and full-service Italian chains average £13 to £15.80."
+          "Eating out across the UK has become noticeably pricier over the last two years, with central London and travel-hub pricing often adding £0.50 to £2.00 per dish compared with regional high-street branches.",
+          "Using MenuFinder's live database of {{CHAIN_COUNT}} UK chains and {{DISH_COUNT}} dishes across {{CUISINE_COUNT}} cuisine categories, clear pricing tiers emerge. Right now, our most affordable full-meal chains are {{TOP_VALUE_DINING}}, while the overall average main across the entire UK index sits at {{UK_AVG_MAIN}}."
         ]
       },
       {
@@ -25,8 +26,8 @@
           "Even at mid-range sit-down chains, you rarely need to pay full à la carte prices if you plan around weekday deals and loyalty apps."
         ],
         "bullets": [
-          "Weekday lunch bundles: Honest Burgers offers weekday lunch deals from £8.95–£9.95 including chips and a soft drink.",
-          "Loyalty clubs: PizzaExpress Club, Zizzi Zillionaires' Club, and Tortilla Club regularly unlock free starters, dough balls, or birthday mains.",
+          "Weekday lunch bundles: chains like Honest Burgers, Wagamama, and PizzaExpress frequently run fixed-price weekday lunch sets that save £4–£7 per person.",
+          "Loyalty clubs: PizzaExpress Club, Zizzi Zillionaires' Club, Nando's Rewards, and Tortilla Club regularly unlock free starters, sides, or birthday mains.",
           "Dine-in vs delivery markup: Delivery apps typically add 15%–25% onto individual item prices before service and delivery fees — ordering click-and-collect direct saves significantly."
         ]
       }
@@ -36,20 +37,21 @@
     "slug": "uk-restaurant-calorie-labelling-guide",
     "category": "Nutrition & Calories",
     "readTime": "5 min read",
-    "published": "2026-12-08",
+    "published": "{{LATEST_VERIFIED}}",
+    "leaderboard": "calories",
     "title": "UK Restaurant Calorie Labelling Explained: How to Read Chain Menus",
-    "excerpt": "Why UK chains with 250+ staff publish calorie counts on every dish, how accurate they are, and how to spot lighter options under 600 kcal.",
+    "excerpt": "Why UK chains with 250+ staff publish calorie counts on every dish, how accurate they are, and how to spot lighter options across {{KCAL_DISH_COUNT}} calorie-labelled dishes.",
     "quickSummary": [
       "Under England's Calorie Labelling Regulations, food businesses with 250+ employees must display kcal counts on menus and delivery platforms.",
-      "Average single dishes on MenuFinder sit around 450–650 kcal, while sharing platters and loaded burgers can exceed 1,200 kcal.",
-      "Use MenuFinder's built-in 'Under 600 kcal' filter and Meal Builder on any restaurant page to check your full order before you go."
+      "MenuFinder currently tracks {{KCAL_DISH_COUNT}} calorie-labelled dishes across {{CHAIN_COUNT}} UK chains — including {{UNDER_600_COUNT}} options at 600 kcal or under.",
+      "Use MenuFinder's built-in '≤ 600 kcal' filter and Meal Builder on any restaurant page to check your full order before you go."
     ],
     "sections": [
       {
         "heading": "Where Official UK Menu Calorie Numbers Come From",
         "paragraphs": [
           "Since April 2022, large UK restaurant groups, cafés, and takeaways with 250 or more employees in England are legally required to publish calorie information for non-prepacked food and soft drinks.",
-          "Most national chains publish full PDF nutritional matrices on their official UK websites covering every core dish, customisation, and dip. Smaller regional chains under 250 staff often publish calories voluntarily."
+          "Across our {{CHAIN_COUNT}} tracked chains ({{DISH_COUNT}} total dishes), {{KCAL_DISH_COUNT}} items carry verified calorie counts drawn from official UK nutritional PDFs and menus. Smaller independent groups under 250 staff are legally exempt, so we leave their calories blank rather than guessing."
         ]
       },
       {
@@ -69,25 +71,26 @@
     "slug": "vegan-gluten-free-uk-chain-menus",
     "category": "Dietary Guides",
     "readTime": "4 min read",
-    "published": "2026-12-05",
+    "published": "{{LATEST_VERIFIED}}",
+    "leaderboard": "dietary",
     "title": "Best UK Chain Menus for Vegan & Gluten-Free Diners (2026)",
-    "excerpt": "Which high-street chains actually have deep plant-based and non-gluten menus — backed by exact dish counts across 20 UK restaurants.",
+    "excerpt": "Which high-street chains actually have deep plant-based and non-gluten menus — backed by exact dish counts across {{CHAIN_COUNT}} UK restaurants and {{DISH_COUNT}} dishes.",
     "quickSummary": [
-      "ASK Italian, Tortilla, Barburrito, Pasta Evangelists, Prezzo, and Honest Burgers lead our index for dedicated vegan and gluten-free choices.",
-      "Mexican chains naturally shine for gluten-free diners thanks to 100% corn tortillas, rice bowls, and beans.",
-      "Always inform restaurant staff of coeliac disease or severe allergies, as commercial kitchens carry cross-contamination risks."
+      "Across {{CHAIN_COUNT}} UK chains, MenuFinder tracks {{TOTAL_VEGAN_DISHES}} vegan-tagged dishes and {{TOTAL_GF_DISHES}} gluten-free-tagged dishes.",
+      "Top chains for vegan choice right now include {{TOP_VEGAN_LIST}}.",
+      "Top chains for gluten-free menus include {{TOP_GF_LIST}} — always confirm cross-contamination protocols with staff if you have coeliac disease."
     ],
     "sections": [
       {
         "heading": "Standout Chains for Vegan Diners",
         "paragraphs": [
-          "Plant-based menus at UK chains have matured far beyond a single token bean burger. Across our 20 tracked restaurants, chains like ASK Italian (42 vegan-tagged items), Barburrito (28), Tortilla (27), Pasta Evangelists (26), Prezzo (25), and Honest Burgers (23) offer full multi-course vegan dining."
+          "Plant-based menus at UK chains have matured far beyond a single token bean burger. Across our {{CHAIN_COUNT}} tracked UK restaurants ({{TOTAL_VEGAN_DISHES}} vegan-tagged dishes in total), the deepest vegan menus in our live database are {{TOP_VEGAN_LIST}}."
         ]
       },
       {
         "heading": "Standout Chains for Gluten-Free Diners",
         "paragraphs": [
-          "For non-gluten diners, Tortilla (36 GF items), Honest Burgers (33 GF-option items including GF buns and rosemary chips cooked in dedicated fryers), ASK Italian (32 dedicated non-gluten items), Wahaca (23), and Barburrito (23) provide the broadest choice."
+          "For non-gluten diners, MenuFinder tracks {{TOTAL_GF_DISHES}} gluten-free-tagged dishes across {{CHAIN_COUNT}} chains. Right now, the broadest gluten-free ranges are at {{TOP_GF_LIST}} — including several Coeliac UK accredited kitchens and dedicated chip fryers."
         ]
       }
     ]
