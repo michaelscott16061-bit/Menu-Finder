@@ -1,0 +1,859 @@
+{
+  "slug": "ember-inns",
+  "legacySlug": null,
+  "name": "Ember Inns",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Local Pubs",
+    "Real Ale",
+    "British Pub Food"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£20",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Ember Inns UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "View the Ember Inns UK pub menu with 54 dishes, verified GBP prices, calorie counts, weekday fixed-price set menus from £8.79, pies, steaks, burgers & puddings.",
+  "summary": "Ember Inns is Mitchells & Butlers' estate of around 150 traditional Cask Marque-accredited local pubs across the UK, pairing real ales and open fires with approachable British pub food. Classic mains like Haddock & Chips, Sausages & Mash, and Steak & Ale Pie typically cost £11.99–£16.79, while weekday fixed-price Set Menus offer 1 course for £8.79, 2 courses for £10.79, or 3 courses for £12.79.",
+  "sections": [
+    {
+      "id": "starters-and-sharers",
+      "title": "Starters & Sharers",
+      "description": "Pub starters, hot-honey halloumi, wings, garlic flatbreads, and sharing nachos.",
+      "items": [
+        {
+          "name": "Halloumi Fries",
+          "description": "Crispy halloumi fries drizzled with Roquito™ hot honey.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "494 kcal",
+          "calories": 494,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salt & Pepper Calamari",
+          "description": "Crisp salt and pepper calamari served with sweet chilli sauce and a lemon wedge.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "223–230 kcal",
+          "calories": 223,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beer Battered Mushrooms",
+          "description": "Crispy beer-battered mushrooms served with garlic or smoky peppercorn mayonnaise.",
+          "priceText": "£5.79",
+          "priceMin": 5.79,
+          "priceMax": 5.79,
+          "caloriesText": "318–452 kcal",
+          "calories": 318,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Panko-Breaded Butterflied Prawns",
+          "description": "Crisp panko-breaded butterflied prawns served with chipotle chilli relish.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "181 kcal",
+          "calories": 181,
+          "dietary": [],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Tomato & Red Pepper Soup",
+          "description": "Warming tomato and red pepper soup served with seeded farmhouse bread and butter (vegan serve available).",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "337 kcal",
+          "calories": 337,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "BBQ Chicken Wings",
+          "description": "Crispy chicken wings coated in classic BBQ sauce (Regular £6.49 / Large to share £12.49).",
+          "priceText": "£6.49–£12.49",
+          "priceMin": 6.49,
+          "priceMax": 12.49,
+          "caloriesText": "366 kcal",
+          "calories": 366,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sticky Salt & Pepper Chicken",
+          "description": "Tender crispy chicken bites glazed in sweet chilli sauce.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "889 kcal",
+          "calories": 889,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sweet Potato, Chickpea & Apricot Falafel",
+          "description": "Plant-based falafel served with pink pickled onions, chilli relish, and crispy onions.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "236 kcal",
+          "calories": 236,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Flatbread with Cheese",
+          "description": "Warm flatbread or focaccia topped with melted Cheddar cheese and garlic and herb dressing.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "654–811 kcal",
+          "calories": 654,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sharing Nachos",
+          "description": "House-fried tortilla chips loaded with cheese sauce, spicy salsa, guacamole, sour cream, jalapeños, and spring onions.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "798 kcal",
+          "calories": 798,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pub-classics",
+      "title": "Ember Pub Classics",
+      "description": "Traditional British pub favourites including pies, battered haddock, schnitzels, curries, and sausages & mash.",
+      "items": [
+        {
+          "name": "Steak, Ale & Barber's® Cheddar Pie",
+          "description": "Tender steak, ale, and Barber's Cheddar pie served with spring onion mash, roasted carrots, mixed greens, and rich gravy.",
+          "priceText": "£14.99–£16.79",
+          "priceMin": 14.99,
+          "priceMax": 16.79,
+          "caloriesText": "1296 kcal",
+          "calories": 1296,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Hunter's Chicken Schnitzel",
+          "description": "Breaded chicken breast topped with BBQ sauce, grilled back bacon, and melted mature Cheddar, with fries and salad.",
+          "priceText": "£13.79–£15.79",
+          "priceMin": 13.79,
+          "priceMax": 15.79,
+          "caloriesText": "1456 kcal",
+          "calories": 1456,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic Chicken Schnitzel",
+          "description": "Crispy chicken schnitzel topped with garlic dressing and finely grated Italian hard cheese, with seasoned fries and salad.",
+          "priceText": "£14.29–£15.79",
+          "priceMin": 14.29,
+          "priceMax": 15.79,
+          "caloriesText": "1506 kcal",
+          "calories": 1506,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Haddock & Chips",
+          "description": "Freshly battered haddock served with seasoned chips, mushy peas, tartare sauce, lemon wedge, and sea salt flakes.",
+          "priceText": "£12.79–£13.99",
+          "priceMin": 12.79,
+          "priceMax": 13.99,
+          "caloriesText": "950 kcal",
+          "calories": 950,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Scampi & Chips",
+          "description": "Whitby™ wholetail scampi served with seasoned chips, garden peas, and tartare sauce.",
+          "priceText": "£11.79–£13.49",
+          "priceMin": 11.79,
+          "priceMax": 13.49,
+          "caloriesText": "901 kcal",
+          "calories": 901,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sausages & Mash",
+          "description": "Three British farm-assured pork sausages served with mashed potato, peas, ale and onion gravy, and crispy onion rings.",
+          "priceText": "£11.99–£12.49",
+          "priceMin": 11.99,
+          "priceMax": 12.49,
+          "caloriesText": "1163 kcal",
+          "calories": 1163,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Tikka Masala",
+          "description": "Marinated chicken in a spiced aromatic tikka masala sauce served with pilau rice and two naan breads.",
+          "priceText": "£12.49–£13.99",
+          "priceMin": 12.49,
+          "priceMax": 13.99,
+          "caloriesText": "995 kcal",
+          "calories": 995,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Katsu Chicken Rice Bowl",
+          "description": "Crisp chicken breast tenders over sticky rice with pickled slaw, coriander, spring onions, red chillies, and katsu curry sauce.",
+          "priceText": "£12.29–£13.79",
+          "priceMin": 12.29,
+          "priceMax": 13.79,
+          "caloriesText": "802 kcal",
+          "calories": 802,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Roasted Cauliflower Dopiaza",
+          "description": "Roasted cauliflower and red pepper in a mildly sweet spiced curry sauce, served with pilau rice and two naan breads.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "grill-and-burgers",
+      "title": "From Our Grill & Burgers",
+      "description": "Aged steaks, BBQ ribs, mixed grills, and stacked brioche burgers served with seasoned fries.",
+      "items": [
+        {
+          "name": "8oz Rump Steak",
+          "description": "Aged 8oz rump steak grilled to order with seasoned chips, grilled tomato, flat mushroom, peas, and crispy onion rings.",
+          "priceText": "£14.49–£16.79",
+          "priceMin": 14.49,
+          "priceMax": 16.79,
+          "caloriesText": "1203 kcal",
+          "calories": 1203,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mixed Grill",
+          "description": "5oz rump steak, chargrilled chicken breast, thick-cut gammon, two pork sausages, and two fried eggs with chips and grill trimmings.",
+          "priceText": "£16.79",
+          "priceMin": 16.79,
+          "priceMax": 16.79,
+          "caloriesText": "1856 kcal",
+          "calories": 1856,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Full Rack of Ribs",
+          "description": "Chargrilled full rack of pork ribs glazed in sticky BBQ sauce, served with seasoned fries and crunchy slaw.",
+          "priceText": "£17.79–£18.49",
+          "priceMin": 17.79,
+          "priceMax": 18.49,
+          "caloriesText": "1543 kcal",
+          "calories": 1543,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Ember Signature Stack",
+          "description": "Two 5oz steak burgers with Monterey Jack cheese, maple-cured bacon, peppercorn mayo, cheese sauce, onion rings, and beef dripping gravy.",
+          "priceText": "£16.79–£17.99",
+          "priceMin": 16.79,
+          "priceMax": 17.99,
+          "caloriesText": "1984 kcal",
+          "calories": 1984,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "BBQ Chicken & Maple Bacon Stack",
+          "description": "Crispy chicken layered with maple-cured streaky bacon, melted Monterey Jack cheese, gem lettuce, and BBQ sauce with fries.",
+          "priceText": "£14.49–£15.79",
+          "priceMin": 14.49,
+          "priceMax": 15.79,
+          "caloriesText": "1575 kcal",
+          "calories": 1575,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Lamb & Tzatziki Burger",
+          "description": "Chargrilled lamb burger in a glazed brioche bun with fiery tzatziki, gem lettuce, cucumber, jalapeños, and seasoned fries.",
+          "priceText": "£13.79–£14.99",
+          "priceMin": 13.79,
+          "priceMax": 14.99,
+          "caloriesText": "1153 kcal",
+          "calories": 1153,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bombay Halloumi Stack",
+          "description": "Grilled halloumi topped with crispy onion bhajis, fiery tzatziki, mango chutney, pickled pink onions, and slaw in a brioche bun with fries.",
+          "priceText": "£12.79–£13.49",
+          "priceMin": 12.79,
+          "priceMax": 13.49,
+          "caloriesText": "1339 kcal",
+          "calories": 1339,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese & Bacon Beef Burger",
+          "description": "Chargrilled beef burger topped with Monterey Jack cheese, grilled back bacon, lettuce, red onion, and burger sauce with fries.",
+          "priceText": "£12.49–£12.99",
+          "priceMin": 12.49,
+          "priceMax": 12.99,
+          "caloriesText": "1061 kcal",
+          "calories": 1061,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "lunch-bites-and-salads",
+      "title": "Lunch Bites & Salads",
+      "description": "Sandwiches and wraps served Monday to Saturday 12:00 PM–5:00 PM with fries or side salad, plus fresh main salads.",
+      "items": [
+        {
+          "name": "Open Steak Sandwich",
+          "description": "Tender slices of 5oz rump steak, sautéed mushrooms, and peppercorn sauce on toasted focaccia with fries.",
+          "priceText": "£10.29",
+          "priceMin": 10.29,
+          "priceMax": 10.29,
+          "caloriesText": "885 kcal",
+          "calories": 885,
+          "dietary": [],
+          "tags": [
+            "Lunch",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Our Fish Finger Sandwich",
+          "description": "Crispy Whitby™ battered cod goujons, mushy peas, tartare sauce, and gem lettuce in toasted focaccia with fries.",
+          "priceText": "£9.29",
+          "priceMin": 9.29,
+          "priceMax": 9.29,
+          "caloriesText": "1049 kcal",
+          "calories": 1049,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Ham & Cheese Melt",
+          "description": "Savoury ham, mature Cheddar cheese, and English mustard sauce in toasted focaccia bread with fries.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "1059 kcal",
+          "calories": 1059,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Chicken, Bacon & Avocado Wrap",
+          "description": "Chargrilled chicken, grilled back bacon, ripe avocado, and gem lettuce in a flatbread with fries.",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "860 kcal",
+          "calories": 860,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Falafel Salad Wrap",
+          "description": "Sweet potato, chickpea, and apricot falafel with salad and chipotle relish in a flatbread (vegan serve available at 486 kcal).",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "796 kcal",
+          "calories": 796,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lunch",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Chicken, Bacon & Avocado Salad",
+          "description": "Chargrilled chicken breast, grilled back bacon, avocado, cucumber, tomatoes, and gem lettuce in a zesty dressing.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "532 kcal",
+          "calories": 532,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Avocado & Mixed Grain Salad",
+          "description": "Bulgur wheat, giant couscous, butternut squash, cranberries, avocado, salad leaves, and houmous in pineapple and ginger dressing.",
+          "priceText": "£11.29",
+          "priceMin": 11.29,
+          "priceMax": 11.29,
+          "caloriesText": "536 kcal",
+          "calories": 536,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fixed-price-set-menus",
+      "title": "Weekday Fixed-Price Set Menus",
+      "description": "Great-value Monday to Friday fixed-price menus covering pub classics such as Sausages & Mash, Mac & Cheese, Scampi & Chips, Lasagne, and Gammon (excludes bank holidays).",
+      "items": [
+        {
+          "name": "Daytime Set Menu — 1 Course",
+          "description": "Monday to Friday 12:00 PM–5:00 PM: choose one selected daytime main such as Sausages & Mash, Ham Egg & Chips, Mac & Cheese, or Battered Seabass.",
+          "priceText": "£8.79",
+          "priceMin": 8.79,
+          "priceMax": 8.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Weekday"
+          ]
+        },
+        {
+          "name": "Daytime Set Menu — 2 Courses",
+          "description": "Monday to Friday 12:00 PM–5:00 PM: daytime main plus your choice of selected starter or dessert.",
+          "priceText": "£10.79",
+          "priceMin": 10.79,
+          "priceMax": 10.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Daytime Set Menu — 3 Courses",
+          "description": "Monday to Friday 12:00 PM–5:00 PM: selected starter, daytime main, and dessert.",
+          "priceText": "£12.79",
+          "priceMin": 12.79,
+          "priceMax": 12.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Evening Set Menu — 2 Courses",
+          "description": "Monday to Friday from 5:00 PM: two courses from the evening fixed-price menu including Beef & Red Wine Lasagne, Rainbow Lasagne, Gammon, or Chicken Tikka Masala.",
+          "priceText": "£13.49",
+          "priceMin": 13.49,
+          "priceMax": 13.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Evening Set Menu — 3 Courses",
+          "description": "Monday to Friday from 5:00 PM: starter, evening set-menu main (add 8oz Rump Steak for +£2.50), and dessert.",
+          "priceText": "£15.99",
+          "priceMin": 15.99,
+          "priceMax": 15.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Classic hot puddings, sundaes, and vegan cheezecake.",
+      "items": [
+        {
+          "name": "Apple & Cinnamon Pie",
+          "description": "Warm spiced apple and cinnamon pie served with cream, custard, or vanilla pod ice cream (vegan serve available).",
+          "priceText": "£6.29",
+          "priceMin": 6.29,
+          "priceMax": 6.29,
+          "caloriesText": "446 kcal",
+          "calories": 446,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Warm date and toffee pudding served with your choice of whipped cream, vanilla pod ice cream, or thick custard.",
+          "priceText": "£6.29",
+          "priceMin": 6.29,
+          "priceMax": 6.29,
+          "caloriesText": "266 kcal",
+          "calories": 266,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Belgian Chocolate Brownie",
+          "description": "Warm chocolate brownie topped with vanilla pod ice cream and Belgian chocolate sauce.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "843 kcal",
+          "calories": 843,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crème Brûlée",
+          "description": "Rich vanilla custard beneath caramelised sugar, served with Biscoff® biscuits.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "403 kcal",
+          "calories": 403,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cookie & Ice Cream",
+          "description": "Warm salted caramel-filled cookie served with chocolate and vanilla pod ice cream.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "810 kcal",
+          "calories": 810,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Biscoff® Sundae",
+          "description": "Vanilla pod ice cream layered with whipped cream, Lotus Biscoff® biscuits, and Biscoff® sauce.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "1025 kcal",
+          "calories": 1025,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry & Raspberry Eton Mess Sundae",
+          "description": "Crisp meringue pieces layered with whipped cream, berries, and vanilla pod ice cream.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "671 kcal",
+          "calories": 671,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Cheezecake",
+          "description": "Creamy coconut-based vegan cheezecake on a cinnamon biscuit base, served with raspberries in sauce.",
+          "priceText": "£6.79",
+          "priceMin": 6.79,
+          "priceMax": 6.79,
+          "caloriesText": "681 kcal",
+          "calories": 681,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-drinks-and-mini-puddings",
+      "title": "Hot Drinks & Mini Puddings",
+      "description": "100% Arabica Rainforest Alliance certified coffees, teas, and mini-pudding pairings served with a Biscoff® biscuit.",
+      "items": [
+        {
+          "name": "Mini Pudding & Tea or Coffee",
+          "description": "Choice of Mini Belgian Chocolate Brownie (533 kcal), Mini Crème Brûlée (205 kcal), or Mini Eton Mess paired with tea or coffee.",
+          "priceText": "£6.29",
+          "priceMin": 6.29,
+          "priceMax": 6.29,
+          "caloriesText": "205–533 kcal",
+          "calories": 205,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Americano",
+          "description": "100% Arabica espresso topped with hot water, served with a wrapped Biscoff® biscuit.",
+          "priceText": "£2.99",
+          "priceMin": 2.99,
+          "priceMax": 2.99,
+          "caloriesText": "11 kcal",
+          "calories": 11,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth Arabica espresso blended with steamed milk (plant-based milk alternatives available).",
+          "priceText": "£2.99",
+          "priceMin": 2.99,
+          "priceMax": 2.99,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso topped with steamed and frothed milk.",
+          "priceText": "£2.99",
+          "priceMin": 2.99,
+          "priceMax": 2.99,
+          "caloriesText": "149 kcal",
+          "calories": 149,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Double-shot espresso finished with velvety microfoam milk.",
+          "priceText": "£3.29",
+          "priceMin": 3.29,
+          "priceMax": 3.29,
+          "caloriesText": "85 kcal",
+          "calories": 85,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Rich steamed hot chocolate (add Baileys® for +£2.00).",
+          "priceText": "£3.29",
+          "priceMin": 3.29,
+          "priceMax": 3.29,
+          "caloriesText": "122 kcal",
+          "calories": 122,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tea",
+          "description": "Choice of Breakfast Tea, Earl Grey, Peppermint, Green Tea, or Fruit Infusion.",
+          "priceText": "£2.49",
+          "priceMin": 2.49,
+          "priceMax": 2.49,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Ember Rewards, Set Menus & Regional Pricing",
+      "body": "Ember Inns is one of the best-value traditional pub chains in the UK thanks to its Monday–Friday fixed-price Set Menus (from £8.79 for 1 course and £10.79 for 2 courses at lunchtime, or £13.49 for 2 courses in the evening). Members of the free Ember Inns app collect stamps on cask ales and receive exclusive food vouchers and seasonal offers. Like other Mitchells & Butlers estates, Ember Inns operates regional price bands, so London and South-East pubs typically sit £0.50–£1.50 higher than northern branches."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Ember Inns cost?",
+      "answer": "Starters cost £5.49–£6.49, pub classics like Haddock & Chips, Scampi & Chips, and Sausages & Mash cost £11.79–£13.99, steaks and signature burgers are £14.49–£17.99, and desserts are £6.29–£6.79. Weekday fixed-price Set Menus start at £8.79 for 1 course or £10.79 for 2 courses."
+    },
+    {
+      "question": "When is the Ember Inns fixed-price Set Menu available?",
+      "answer": "The Daytime Set Menu runs Monday to Friday from 12:00 PM to 5:00 PM (1 course £8.79, 2 courses £10.79, 3 courses £12.79), and the Evening Set Menu runs Monday to Friday from 5:00 PM (2 courses £13.49, 3 courses £15.99), excluding national bank holidays."
+    },
+    {
+      "question": "What vegan options are available at Ember Inns?",
+      "answer": "Vegan options include Sweet Potato, Chickpea & Apricot Falafel, Avocado & Mixed Grain Salad, Roasted Cauliflower Dopiaza, Rainbow Lasagne, Mushroom & Chestnut Suet Pudding, Caramel Cheezecake, and vegan serves of Tomato & Red Pepper Soup, Falafel Salad Wrap, and Apple & Cinnamon Pie."
+    },
+    {
+      "question": "Does Ember Inns serve Sunday roasts and weekend brunch?",
+      "answer": "Yes. Ember Inns pubs serve a dedicated Sunday Roast menu every Sunday from midday, and many branches also serve weekend Brunch on Saturdays and Sundays from 10:00 AM to 12:00 PM."
+    },
+    {
+      "question": "How do I check allergens and calories at Ember Inns?",
+      "answer": "Ember Inns prints calorie counts on all main menus and provides an interactive allergen and live nutrition guide online and via the Glass Onion app, allowing guests to filter out any of the 14 major UK allergens."
+    },
+    {
+      "question": "Can I order Ember Inns takeaway or delivery?",
+      "answer": "Yes. Selected Ember Inns pubs offer click-and-collect takeaway via emberinns.co.uk/takeaway as well as home delivery through Uber Eats, Deliveroo, and Just Eat."
+    }
+  ],
+  "locations": {
+    "summary": "Ember Inns operates around 150 Cask Marque-accredited community pubs across England, Scotland, and Wales, concentrated in suburban and residential neighbourhoods around Greater London, the Midlands, Yorkshire, the North West, and Edinburgh. Most pubs open from 11:00 AM or 12:00 PM until 11:00 PM (midnight on Fridays and Saturdays).",
+    "branches": [
+      "The Alleyn's Head, Park Hall Road, West Dulwich, London, SE21 8BW — Popular South London Ember Inn.",
+      "The Black Horse, Harrow Road, Wembley, London, HA0 2QP — North-West London local pub near Wembley.",
+      "The Bell, Birmingham Road, Walsall, West Midlands, WS5 3JP — Busy West Midlands community pub.",
+      "The Apple Tree, Compton Acres, Nottingham, NG2 7PA — Suburban Nottingham Ember Inn.",
+      "The Stone Trough, Harrogate Road, Rawdon, Leeds, LS19 6LP — West Yorkshire real-ale pub.",
+      "The Hunter's Tryst, 97 Oxgangs Road, Edinburgh, EH13 9NG — South Edinburgh Ember Inn."
+    ]
+  },
+  "relatedSlugs": [
+    "chef-and-brewer",
+    "hungry-horse",
+    "brewers-fayre",
+    "jd-wetherspoon"
+  ],
+  "sources": [
+    "https://www.emberinns.co.uk/menus/mainmenu",
+    "https://www.emberinns.co.uk/content/dam/ember/pdf/2025/ln25/mainmenu/main-menu-pb6.pdf",
+    "https://allergens.mbplc.io/AllergenGuideEmberEstate.html",
+    "https://www.emberinns.co.uk/nationalsearch",
+    "https://www.emberinns.co.uk/faqs"
+  ],
+  "stats": {
+    "totalItems": 54,
+    "totalSections": 7,
+    "minPrice": 2.49,
+    "maxPrice": 17.79,
+    "avgMainPrice": 12.35,
+    "avgCalories": 783,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 25,
+    "veganCount": 6,
+    "gfCount": 1
+  }
+}

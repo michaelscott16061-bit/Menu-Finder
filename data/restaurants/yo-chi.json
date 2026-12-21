@@ -1,0 +1,771 @@
+{
+  "slug": "yo-chi",
+  "legacySlug": null,
+  "name": "Yo-Chi",
+  "cuisine": "Desserts, Gelato & Shakes",
+  "cuisineSlug": "desserts-gelato-and-shakes",
+  "subCuisines": [
+    "Frozen Yoghurt",
+    "Açaí Bowls",
+    "Self-Serve Desserts"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£11",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Yo-Chi UK Menu, Prices & Flavours (2026) | MenuFinder",
+  "metaDescription": "Explore the Yo-Chi UK self-serve frozen yoghurt & açaí menu with 42 flavours, toppings & sauces, £2.70 per 100g pricing, vegan/GF options & London locations.",
+  "summary": "Yo-Chi is the Melbourne-born self-serve frozen yoghurt and organic açaí chain that launched in the UK in August 2026 at Notting Hill Gate before expanding to Clapham in December 2026. Guests swirl their own probiotic frozen yoghurt or açaí, load up from over 30 fresh fruit, bakery, mochi, and warm sauce toppings, and pay by weight at £2.70 per 100g.",
+  "sections": [
+    {
+      "id": "signature-frozen-yogurt",
+      "title": "Signature Frozen Yoghurt (The OG's)",
+      "description": "Year-round probiotic soft-serve frozen yoghurts and organic açaí priced by weight at £2.70 per 100g; most flavours are naturally gluten-free.",
+      "items": [
+        {
+          "name": "Signature Tart",
+          "description": "Yo-Chi's bestselling tangy, 98% fat-free natural frozen yoghurt made fresh with real milk and live probiotics (124 kcal per 100g).",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "124 kcal",
+          "calories": 124,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Salted Butterscotch",
+          "description": "Smooth caramel frozen yoghurt balanced with a subtle hint of sea salt.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Classic Vanilla",
+          "description": "Light, creamy vanilla frozen yoghurt made from fresh milk (114 kcal per 100g).",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "114 kcal",
+          "calories": 114,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate",
+          "description": "Rich, velvety chocolate frozen yoghurt made with real dairy milk (94 kcal per 100g).",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "94 kcal",
+          "calories": 94,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Cream",
+          "description": "Creamy berry frozen yoghurt made with real strawberries.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Organic Açaí",
+          "description": "Lower-sugar soft-serve açaí blend made from 100% sustainably sourced organic açaí berries.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seasonal-and-vegan-flavours",
+      "title": "Seasonal & Plant-Based Flavours",
+      "description": "Rotating seasonal frozen yoghurt taps, coconut-milk vegan soft-serve, and branch exclusives priced at £2.70 per 100g.",
+      "items": [
+        {
+          "name": "Coconut (Vegan)",
+          "description": "Plant-based dairy-free soft-serve crafted with rich coconut cream.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mango",
+          "description": "Sweet, juicy mango frozen yoghurt made with real mangoes (100 kcal per 100g).",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "100 kcal",
+          "calories": 100,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Matcha",
+          "description": "Smooth antioxidant-rich frozen yoghurt made with Japanese green tea matcha.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Earl Grey",
+          "description": "Lightly citrusy bergamot-infused frozen yoghurt inspired by afternoon tea.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Cinnamon Banana",
+          "description": "Sweet banana frozen yoghurt spiced with a warm touch of cinnamon.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Cookies & Cream",
+          "description": "Creamy vanilla frozen yoghurt swirled with dark chocolate biscuit crumbs (Clapham exclusive).",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Branch exclusive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery-and-chocolate-toppings",
+      "title": "Bakery & Chocolate Toppings",
+      "description": "Self-serve baked treats, cookie dough, and chocolate confectionery weighed together with your bowl at £2.70 per 100g.",
+      "items": [
+        {
+          "name": "Chocolate Chunk Cookie Cake",
+          "description": "Warm, gooey baked cookie cake packed with melting chocolate chunks.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Choc Chip Cookie Dough",
+          "description": "Edible soft chocolate chip cookie dough bites.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate Fudge Brownie",
+          "description": "Rich, gooey bite-sized squares of chocolate fudge brownie.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crumble",
+          "description": "Buttery baked oat and cinnamon crumble topping.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oreos",
+          "description": "Crushed chocolate sandwich biscuit pieces.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Maltesers",
+          "description": "Crispy malted honeycomb balls coated in smooth milk chocolate.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mini M&Ms",
+          "description": "Colourful mini milk chocolate candies in crisp sugar shells.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Milk Chocolate Drops",
+          "description": "Mini milk chocolate drops for sprinkling over frozen yoghurt.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dark Chocolate Pretzels",
+          "description": "Crunchy salted pretzels coated in rich dark chocolate.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Soil",
+          "description": "Lightly sweetened dark chocolate cacao nibs for a rich crunch.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fresh-fruit-and-mochi",
+      "title": "Fresh Fruit, Mochi & Popping Pearls",
+      "description": "Freshly cut daily fruit, chewy Japanese mini mochi, and juice-filled fruit pearls included in the £2.70 per 100g weight price.",
+      "items": [
+        {
+          "name": "Fresh Strawberries",
+          "description": "Freshly sliced ripe strawberries prepared daily on site.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kiwi Fruit",
+          "description": "Freshly cut sweet and tangy green kiwi slices.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pineapple",
+          "description": "Juicy fresh-cut tropical pineapple chunks.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lychee",
+          "description": "Sweet chilled whole lychees.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Watermelon & Fresh Mint",
+          "description": "Crisp diced watermelon tossed with fresh garden mint.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bananas in Caramel",
+          "description": "Freshly sliced bananas glazed in sweet caramel drizzle.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango Mochi",
+          "description": "Soft, chewy Japanese-style mini rice cakes infused with mango.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Strawberry Mochi",
+          "description": "Soft, chewy Japanese mini mochi bites infused with strawberry.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mango Fruit Pearls",
+          "description": "Bursting tropical mango-juice popping pearls.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Fruit Pearls",
+          "description": "Sweet strawberry-juice popping pearls.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "crunch-and-nuts",
+      "title": "Crunch, Nuts & Superfoods",
+      "description": "Toasted nuts, cereal crunches, coconut chips, and tangy fruit pearls.",
+      "items": [
+        {
+          "name": "Almonds",
+          "description": "Crunchy roasted almonds.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Honey Roasted Cashews",
+          "description": "Whole cashew nuts roasted and toasted with sweet honey.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cornflake Crunch",
+          "description": "Crunchy caramelised cereal cluster mixed with almonds and sea salt.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Zebra Coconut",
+          "description": "Toasted coconut chips drizzled with organic dark chocolate.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kiwi Fruit Pearls",
+          "description": "Zesty green kiwi popping pearls.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "warm-sauces-and-drizzles",
+      "title": "Warm Sauces & Drizzles",
+      "description": "Self-serve melted chocolate, Biscoff spread, and fruit coulis taps weighed with your finished cup.",
+      "items": [
+        {
+          "name": "Biscoff Spread",
+          "description": "Warm melted Belgian spiced caramelised biscuit spread.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Dark Chocolate Sauce",
+          "description": "Smooth rich dark chocolate drizzle.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Milk Chocolate Sauce",
+          "description": "Classic velvety milk chocolate sauce.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "White Chocolate Sauce",
+          "description": "Sweet creamy white chocolate drizzle.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Raspberry Coulis",
+          "description": "Sharp, fruity raspberry drizzle.",
+          "priceText": "£2.70 / 100g",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "How Pay-by-Weight Works & Chi Club Rewards",
+      "body": "Yo-Chi operates on a 100% self-serve, pay-by-weight model at £2.70 per 100g in the UK. Guests pick up a cup, swirl as many frozen yoghurt or organic açaí flavours as they like, visit the toppings and warm sauce bars, and weigh the finished bowl at the till. A light 200g cup costs around £5.40, while a generously loaded 350g–400g bowl comes to £9.45–£10.80. Regulars can join the free Chi Club loyalty programme to earn points on every UK purchase."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does Yo-Chi cost in the UK?",
+      "answer": "Yo-Chi UK charges by weight at £2.70 per 100g for both frozen yoghurt/açaí and all toppings combined. A modest 200g cup is around £5.40, while an average loaded bowl of 300g–380g typically costs £8.10 to £10.26."
+    },
+    {
+      "question": "How many calories are in Yo-Chi frozen yoghurt?",
+      "answer": "Plain Yo-Chi frozen yoghurt bases are relatively light—around 94–124 kcal per 100g (for example, Signature Tart is about 124 kcal per 100g, Classic Vanilla 114 kcal, Mango 100 kcal, and Chocolate 94 kcal). Final bowl calories depend heavily on portion weight and toppings; full downloadable allergen and nutrition charts are available at yochi.co.uk."
+    },
+    {
+      "question": "What vegan and gluten-free options does Yo-Chi UK serve?",
+      "answer": "Yo-Chi's Organic Açaí and Coconut (made with coconut cream) soft-serve taps are vegan and dairy-free, paired with vegan toppings like fresh fruit, popping pearls, Oreos, Biscoff spread, Zebra Coconut, and Raspberry Coulis. Most frozen yoghurt bases are naturally gluten-free, though self-serve stations carry cross-contamination risks."
+    },
+    {
+      "question": "Where are Yo-Chi stores located in the UK?",
+      "answer": "Yo-Chi has two London venues: its UK flagship at 81–85 Notting Hill Gate (W11 3JS), which opened in August 2026, and its second London site at 40–48 Bromell's Road, Clapham (SW4 0BG), which opened in December 2026."
+    },
+    {
+      "question": "Do I need to book a table at Yo-Chi?",
+      "answer": "No—Yo-Chi is walk-in only with large-format seating designed for lingering with friends. Notting Hill Gate seats around 120 guests across two floors and Clapham seats around 90."
+    },
+    {
+      "question": "Does Yo-Chi UK have a loyalty programme?",
+      "answer": "Yes. Guests can sign up for the free Chi Club at yochi.co.uk to earn loyalty points on every visit and unlock member perks."
+    }
+  ],
+  "locations": {
+    "summary": "Yo-Chi operates two London venues—having debuted in Notting Hill Gate in August 2026 and opened its second UK store in Clapham in December 2026. Both venues are walk-in only and open daily from 10:00 AM–11:00 AM until 10:00 PM Sunday–Wednesday and 11:00 PM Thursday–Saturday.",
+    "branches": [
+      "81–85 Notting Hill Gate, London, W11 3JS — First UK venue (2,000 sq ft across two floors, 120 seats).",
+      "40–48 Bromell's Road, Clapham, London, SW4 0BG — South London venue near Clapham Common station with exclusive Cookies & Cream flavour."
+    ]
+  },
+  "relatedSlugs": [
+    "snowflake-gelato",
+    "amorino",
+    "baskin-robbins",
+    "creams-cafe"
+  ],
+  "sources": [
+    "https://yochi.co.uk/yogurts/",
+    "https://yochi.co.uk/our-toppings/",
+    "https://yochi.co.uk/nutritional-and-allergen-information/",
+    "https://www.express.co.uk/life-style/food/2241726/viral-dessert-brand-opens-first-store",
+    "https://www.londonxlondon.com/yo-chi-clapham-frozen-yoghurt-opens/"
+  ],
+  "stats": {
+    "totalItems": 42,
+    "totalSections": 6,
+    "minPrice": 2.7,
+    "maxPrice": 2.7,
+    "avgMainPrice": 2.7,
+    "avgCalories": 108,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 42,
+    "veganCount": 15,
+    "gfCount": 30
+  }
+}

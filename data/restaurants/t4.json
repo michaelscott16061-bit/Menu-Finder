@@ -1,0 +1,938 @@
+{
+  "slug": "t4",
+  "legacySlug": null,
+  "name": "T4",
+  "cuisine": "Bubble Tea",
+  "cuisineSlug": "bubble-tea",
+  "subCuisines": [
+    "Bubble Tea",
+    "Taiwanese Tea House",
+    "Taiwanese Snacks"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£8",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "T4 Bubble Tea UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest T4 UK bubble tea menu with 54 drinks and Taiwanese snacks, official GBP prices, calorie counts, pearl milk tea, cream crown, fruit tea & egg waffles.",
+  "summary": "T4 ('Tea For You') is one of the largest Taiwanese bubble tea chains in the UK, operating over 45 stores across London and major cities including Manchester, Bristol, Cambridge, Liverpool, Cardiff, York, and Brighton. Freshly brewed Taiwanese teas start from £3.80 in-store, signature milk teas and fruit teas cost £4.70 to £6.30 (with +£0.60 to go large or add toppings), alongside Taiwanese snacks like Fried Chicken Popcorns and Egg Waffles.",
+  "sections": [
+    {
+      "id": "bubble-milk-tea",
+      "title": "Signature Bubble Milk Tea",
+      "description": "T4's bestselling milk teas paired with pearls, jellies, pudding, taro, or Oreo crumble. Ranges show standard in-store menu prices to UK delivery prices (+£0.60 to go large).",
+      "items": [
+        {
+          "name": "Pearl Milk Tea",
+          "description": "Classic Taiwanese milk tea with chewy black tapioca pearls — T4's signature bestseller.",
+          "priceText": "£4.80–£5.40",
+          "priceMin": 4.8,
+          "priceMax": 5.4,
+          "caloriesText": "293 kcal",
+          "calories": 293,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grass Jelly Milk Tea",
+          "description": "Smooth milk tea paired with cooling, fragrant Taiwanese grass jelly.",
+          "priceText": "£4.80–£5.40",
+          "priceMin": 4.8,
+          "priceMax": 5.4,
+          "caloriesText": "196 kcal",
+          "calories": 196,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "French Pudding Milk Tea",
+          "description": "Classic Taiwanese milk tea served with silky custard pudding.",
+          "priceText": "£4.80–£5.40",
+          "priceMin": 4.8,
+          "priceMax": 5.4,
+          "caloriesText": "316 kcal",
+          "calories": 316,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coconut Jelly Milk Tea",
+          "description": "Creamy milk tea with chewy tropical coconut jelly.",
+          "priceText": "£4.80–£5.40",
+          "priceMin": 4.8,
+          "priceMax": 5.4,
+          "caloriesText": "293 kcal",
+          "calories": 293,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oreo Crumble Milk Tea (Oreo Potted)",
+          "description": "Royal milk tea topped with crushed Oreo biscuit crumbs.",
+          "priceText": "£4.80–£5.40",
+          "priceMin": 4.8,
+          "priceMax": 5.4,
+          "caloriesText": "428 kcal",
+          "calories": 428,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Panda Pearl Milk Tea",
+          "description": "Smooth milk tea loaded with both dark tapioca pearls and chewy white crystal pearls.",
+          "priceText": "£4.80–£5.40",
+          "priceMin": 4.8,
+          "priceMax": 5.4,
+          "caloriesText": "315 kcal",
+          "calories": 315,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "White Pearl Milk Tea (Crystal Milk Tea)",
+          "description": "Smooth milk tea served with chewy agar-based crystal white pearls.",
+          "priceText": "£4.80–£5.40",
+          "priceMin": 4.8,
+          "priceMax": 5.4,
+          "caloriesText": "347 kcal",
+          "calories": 347,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Brown Sugar Pearl Milk Tea",
+          "description": "Rich caramelised brown sugar swirled with fresh milk and warm brown sugar tapioca pearls.",
+          "priceText": "£5.30–£6.00",
+          "priceMin": 5.3,
+          "priceMax": 6,
+          "caloriesText": "348 kcal",
+          "calories": 348,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fresh Taro Milk Tea",
+          "description": "Creamy milk tea blended with real mashed taro paste.",
+          "priceText": "£5.80",
+          "priceMin": 5.8,
+          "priceMax": 5.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Taro Bobo Milk Tea",
+          "description": "Real mashed taro milk tea paired with chewy bobo pearls.",
+          "priceText": "£6.00–£6.70",
+          "priceMin": 6,
+          "priceMax": 6.7,
+          "caloriesText": "433 kcal",
+          "calories": 433,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mango Fanatics",
+          "description": "Hong Kong mango pomelo sago-inspired drink with mango, coconut cream, condensed milk, tea jelly, and white pearls.",
+          "priceText": "£6.30–£7.00",
+          "priceMin": 6.3,
+          "priceMax": 7,
+          "caloriesText": "488 kcal",
+          "calories": 488,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-milk-tea",
+      "title": "Special Milk Tea",
+      "description": "Aromatic Taiwanese tea-base milk teas, matcha latte, chocolate, and rose flavours (add toppings for £0.60).",
+      "items": [
+        {
+          "name": "Jadeite Royal Milk Tea",
+          "description": "T4's signature fragrant Jadeite oolong-style royal milk tea.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jasmine Green Milk Tea",
+          "description": "Floral jasmine green tea blended into a smooth milk tea.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Earl Grey Milk Tea",
+          "description": "Bergamot-scented Earl Grey black milk tea.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roasted Oolong Milk Tea",
+          "description": "Deep, smoky charcoal-roasted Taiwanese oolong milk tea.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Taro Milk Tea",
+          "description": "Sweet, creamy purple taro flavoured milk tea.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Rose Milk Tea",
+          "description": "Delicate floral rose-infused milk tea.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ballet Chocolate Milk Tea",
+          "description": "Rich cocoa-flavoured creamy chocolate milk tea.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kyoto Matcha Latte",
+          "description": "Smooth Japanese green matcha whisked with milk.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mango Milk Tea",
+          "description": "Sweet mango blended with creamy milk tea.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cream-crown",
+      "title": "Cream Crown Series",
+      "description": "Freshly brewed teas and chocolate drinks topped with T4's thick salted creamy cold foam (contains dairy).",
+      "items": [
+        {
+          "name": "Crown Green Tea",
+          "description": "Jasmine green tea crowned with creamy salted cold foam.",
+          "priceText": "£5.00–£5.60",
+          "priceMin": 5,
+          "priceMax": 5.6,
+          "caloriesText": "205 kcal",
+          "calories": 205,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crown Earl Grey Tea",
+          "description": "Robust Earl Grey black tea paired with velvety cold foam.",
+          "priceText": "£5.00–£5.60",
+          "priceMin": 5,
+          "priceMax": 5.6,
+          "caloriesText": "205 kcal",
+          "calories": 205,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crown Oolong Tea",
+          "description": "Fragrant roasted oolong tea topped with smooth cold foam.",
+          "priceText": "£5.00–£5.60",
+          "priceMin": 5,
+          "priceMax": 5.6,
+          "caloriesText": "209 kcal",
+          "calories": 209,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crown Jadeite Royal Tea",
+          "description": "Cool Jadeite Royal Tea finished with creamy cold foam.",
+          "priceText": "£5.00–£5.60",
+          "priceMin": 5,
+          "priceMax": 5.6,
+          "caloriesText": "209 kcal",
+          "calories": 209,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crown Chocolate",
+          "description": "Iced cocoa drink topped with thick salted cream foam.",
+          "priceText": "£5.00–£5.60",
+          "priceMin": 5,
+          "priceMax": 5.6,
+          "caloriesText": "332 kcal",
+          "calories": 332,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cream Crown Double Green",
+          "description": "Green tea layered with green tea jelly and creamy cold foam.",
+          "priceText": "£5.20–£5.80",
+          "priceMin": 5.2,
+          "priceMax": 5.8,
+          "caloriesText": "202 kcal",
+          "calories": 202,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fruit-magic",
+      "title": "Fruit Magic & Fruit Teas",
+      "description": "Light, dairy-free iced fruit teas brewed with floral and royal tea bases.",
+      "items": [
+        {
+          "name": "Elegant Lady Rose Tea",
+          "description": "Delicate floral rose-infused iced clear tea.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "207 kcal",
+          "calories": 207,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lychee Black Tea with Aloe",
+          "description": "Fragrant lychee black tea served with refreshing aloe vera jelly.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "252 kcal",
+          "calories": 252,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Strawberry Tea",
+          "description": "Sweet ripe strawberry iced fruit tea.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "264 kcal",
+          "calories": 264,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Honey Peach Royal Tea",
+          "description": "Ripe peach and honey-style clear iced tea.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "143 kcal",
+          "calories": 143,
+          "dietary": [
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Passionfruit Royal Tea",
+          "description": "Tropical tangy passionfruit clear iced tea.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "163 kcal",
+          "calories": 163,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grapefruit Royal Tea",
+          "description": "Zesty refreshing grapefruit clear iced tea.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "228 kcal",
+          "calories": 228,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango Royal Tea",
+          "description": "Sweet tangy mango infused clear iced tea.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "183 kcal",
+          "calories": 183,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lemon Royal Tea",
+          "description": "Zingy fresh lemon clear iced tea.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "211 kcal",
+          "calories": 211,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Peach Double Green",
+          "description": "Sweet peach green tea served with green tea jelly included.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "classic-taiwan",
+      "title": "Classic Taiwan Brewed Teas",
+      "description": "Pure whole-leaf Taiwanese teas, wintermelon infusions, and herbal grass jelly drinks.",
+      "items": [
+        {
+          "name": "Jadeite Royal Tea",
+          "description": "Light, crisp Taiwanese jadeite clear tea.",
+          "priceText": "£3.80–£4.60",
+          "priceMin": 3.8,
+          "priceMax": 4.6,
+          "caloriesText": "65 kcal",
+          "calories": 65,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jasmine Green Tea",
+          "description": "Fragrant freshly brewed jasmine green tea.",
+          "priceText": "£3.80–£4.60",
+          "priceMin": 3.8,
+          "priceMax": 4.6,
+          "caloriesText": "62 kcal",
+          "calories": 62,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Earl Grey Tea",
+          "description": "Aromatic freshly brewed Earl Grey black tea.",
+          "priceText": "£3.80–£4.60",
+          "priceMin": 3.8,
+          "priceMax": 4.6,
+          "caloriesText": "62 kcal",
+          "calories": 62,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roasted Oolong Tea",
+          "description": "Smoky, full-bodied charcoal-roasted oolong tea.",
+          "priceText": "£3.80–£4.60",
+          "priceMin": 3.8,
+          "priceMax": 4.6,
+          "caloriesText": "65 kcal",
+          "calories": 65,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Winter Melon Tea",
+          "description": "Sweet traditional Taiwanese wintermelon iced tea (caffeine-free).",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Caffeine-free"
+          ]
+        },
+        {
+          "name": "Winter Melon Lemon",
+          "description": "Sweet wintermelon tea balanced with zesty lemon juice.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Caffeine-free"
+          ]
+        },
+        {
+          "name": "House Grass Jelly",
+          "description": "Smooth herbal grass jelly in lightly sweetened chilled tea.",
+          "priceText": "£4.50–£5.10",
+          "priceMin": 4.5,
+          "priceMax": 5.1,
+          "caloriesText": "35 kcal",
+          "calories": 35,
+          "dietary": [
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "ice-cooler",
+      "title": "Ice Coolers & Milkshakes",
+      "description": "Blended fruit smoothies and thick Taiwanese-style iced milkshakes, served cold only.",
+      "items": [
+        {
+          "name": "Mango Smoothie",
+          "description": "Ice-blended tropical mango slush smoothie.",
+          "priceText": "£5.30",
+          "priceMin": 5.3,
+          "priceMax": 5.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lemon & Aloe Smoothie",
+          "description": "Zingy ice-blended lemon smoothie topped with aloe vera.",
+          "priceText": "£5.30",
+          "priceMin": 5.3,
+          "priceMax": 5.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lychee & Aloe Smoothie",
+          "description": "Sweet ice-blended lychee smoothie with aloe vera pieces.",
+          "priceText": "£5.30",
+          "priceMin": 5.3,
+          "priceMax": 5.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oreo Potted Milkshake",
+          "description": "Ice-blended creamy milkshake topped with Oreo biscuit crumb.",
+          "priceText": "£5.30",
+          "priceMin": 5.3,
+          "priceMax": 5.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Taro Milkshake",
+          "description": "Thick ice-blended purple taro milkshake.",
+          "priceText": "£5.30",
+          "priceMin": 5.3,
+          "priceMax": 5.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Creamy Mango Milkshake",
+          "description": "Rich blended mango cream milkshake.",
+          "priceText": "£5.70",
+          "priceMin": 5.7,
+          "priceMax": 5.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Taro Milkshake",
+          "description": "Thick ice-blended milkshake made with real mashed taro.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "taiwanese-snacks-and-waffles",
+      "title": "Taiwanese Snacks & Egg Waffles",
+      "description": "Freshly made street-food snacks available at participating T4 UK branches.",
+      "items": [
+        {
+          "name": "Fried Chicken Popcorns",
+          "description": "Crispy Taiwanese bite-sized fried chicken popcorn, available spicy or non-spicy.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Original Egg Waffle",
+          "description": "Freshly baked Hong Kong-style bubble egg waffle, crisp outside and fluffy inside.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Matcha Egg Waffle",
+          "description": "Crisp bubble egg waffle infused with Japanese green matcha.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Teriyaki Chicken Crisps",
+          "description": "Packaged crispy savoury crisps with teriyaki chicken seasoning.",
+          "priceText": "£2.10",
+          "priceMin": 2.1,
+          "priceMax": 2.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Black Pepper Crisps",
+          "description": "Light, crunchy savoury crisps with cracked black pepper seasoning.",
+          "priceText": "£2.10",
+          "priceMin": 2.1,
+          "priceMax": 2.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "t4-customisation-and-pricing",
+      "title": "T4 UK Menu Prices, Sizes & Customisation",
+      "paragraphs": [
+        "T4 uses a simple three-step ordering system: choose your ice level (Warm, No Ice, 30%, 50%, 100%, or 120%), sweetness level (0%, 30%, 50%, 100%, or 120%), and optional add-on toppings (+£0.60 each, or +£1.00 for Cream Crown). Upgrading any standard drink to a Large size adds £0.60 in-store.",
+        "In-store prices on T4's UK menu start at £3.80 for Classic Taiwan brewed teas, £4.70–£4.80 for Special Milk Teas, Fruit Magic, and classic Bubble Milk Teas, and £5.30–£6.30 for Ice Coolers, Brown Sugar Pearl, Fresh Taro, and Mango Fanatics. Ordering via Deliveroo or Uber Eats is typically £0.60–£0.80 higher per drink. Many branches also offer 10% student discount in-store."
+      ],
+      "bullets": [
+        "Classic brewed teas: £3.80 in-store (£4.60 on delivery)",
+        "Bubble & Fruit teas: £4.70–£5.00 in-store (£5.40–£5.60 on delivery)",
+        "Go Large: +£0.60; Extra toppings (pearls, aloe, coconut jelly, grass jelly, pudding, red bean, Oreo): +£0.60 (Cream Crown +£1.00)",
+        "Hot snacks: Fried Chicken Popcorns (£6.00) and fresh Egg Waffles (£4.80–£5.00) at selected stores"
+      ]
+    },
+    {
+      "id": "t4-dietary-and-calories",
+      "title": "Vegan, Dairy-Free & Calorie Options at T4 UK",
+      "paragraphs": [
+        "Fruit Magic fruit teas (such as Passionfruit Royal Tea, Lychee Black Tea with Aloe, Mango Royal Tea, and Lemon Royal Tea), Classic Taiwan brewed teas, and fruit smoothies (Mango, Lemon & Aloe, Lychee & Aloe) are dairy-free and suitable for vegans (note Honey Peach Royal Tea and Honey Aloe contain honey).",
+        "Calorie counts published on UK delivery platforms show brewed teas around 62–65 kcal, fruit teas from 143–264 kcal, Cream Crown teas around 202–209 kcal, and classic Pearl Milk Tea at 293 kcal (rising to 428–488 kcal for Oreo Crumble, Fresh Taro Bobo, and Mango Fanatics). Choosing 30% or 0% sugar significantly lowers calories."
+      ],
+      "bullets": [
+        "Lowest-calorie picks: House Grass Jelly (35 kcal), Jasmine Green / Earl Grey / Oolong Tea (62–65 kcal)",
+        "Dairy-free & vegan-friendly: Classic Taiwan teas, most Fruit Magic teas, and fruit Ice Coolers",
+        "Note: Cream Crown foam, Brown Sugar Fresh Milk, and Egg Waffles contain dairy/egg (marked 'nv' on delivery menus)"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does T4 bubble tea cost in the UK?",
+      "answer": "In-store at T4 UK, classic brewed teas cost £3.80, milk teas and fruit teas cost £4.70 to £5.00, and specialty drinks like Brown Sugar Pearl Milk Tea, Fresh Taro Bobo, and Mango Fanatics range from £5.30 to £6.30. Going large or adding extra toppings adds £0.60 each (£1.00 for Cream Crown)."
+    },
+    {
+      "question": "How many calories are in T4 Pearl Milk Tea?",
+      "answer": "T4's standard Pearl Milk Tea is listed at around 293 kcal on UK delivery menus, while Grass Jelly Milk Tea is 196 kcal, Panda Pearl Milk Tea is 315 kcal, Brown Sugar Pearl Milk Tea is 348 kcal, and Oreo Crumble Milk Tea is 428 kcal. Lowering the sweetness level reduces total calories."
+    },
+    {
+      "question": "What vegan or dairy-free drinks does T4 sell?",
+      "answer": "Dairy-free and vegan-friendly options include Classic Taiwan brewed teas (Jadeite Royal, Jasmine Green, Earl Grey, Roasted Oolong, Winter Melon), Fruit Magic teas (such as Passionfruit, Mango, Strawberry, Grapefruit, and Lychee Aloe — excluding honey drinks), and fruit smoothies (Mango, Lemon & Aloe, Lychee & Aloe). Check milk tea creamer ingredients with staff as recipes vary."
+    },
+    {
+      "question": "Does T4 sell food and snacks?",
+      "answer": "Yes. Many T4 UK branches serve freshly cooked Taiwanese snacks alongside drinks, including Fried Chicken Popcorns (spicy or non-spicy, £6.00), Original and Matcha Egg Waffles (£4.80–£5.00), and packaged flavoured crisps (£2.10)."
+    },
+    {
+      "question": "Does T4 offer student discount in the UK?",
+      "answer": "Selected T4 UK stores (including Canary Wharf and several university-city branches) offer 10% student discount in-store with valid student ID, and T4 also runs a loyalty points scheme via its online ordering platform."
+    },
+    {
+      "question": "Where are T4 bubble tea shops located in the UK?",
+      "answer": "T4 operates over 45 UK branches, with strong coverage across London (Westfield Stratford, Westfield White City, Canary Wharf, Strand, Camden, Shoreditch, Liverpool Street, Paddington, Wembley Boxpark, Ealing, Brixton, Greenwich) plus regional stores in Manchester, Bristol, Cambridge, Liverpool, Cardiff, York, Brighton, Coventry, Reading, Colchester, and Durham."
+    }
+  ],
+  "locations": {
+    "summary": "T4 operates over 45 UK branches, spanning Greater London (including Westfield Stratford, Westfield Shepherd's Bush, Canary Wharf, Strand, Liverpool Street, Camden, Shoreditch, Wembley Boxpark, Paddington, Ealing, Kingston, and Croydon) and regional cities including Manchester, Bristol, Cambridge, Liverpool, Cardiff, York, Brighton, Reading, Coventry, Colchester, and Durham. Most stores open daily from 10:00 AM–11:30 AM until 7:30 PM–10:00 PM.",
+    "branches": [
+      "London Westfield White City — Unit C306, Westfield London, Ariel Way, London, W12 7GF",
+      "London Westfield Stratford — Westfield Stratford City, Montfichet Road, London, E20 1EJ",
+      "London Canary Wharf — 16 Crossrail Walk, Canary Wharf, London, E14 5AB",
+      "London Strand — 137 Strand, London, WC2R 1HH",
+      "Manchester — Unit E2B, Parker Street, Manchester, M1 4AJ",
+      "Cambridge — 50 Sidney Street, Cambridge, CB2 3HX"
+    ]
+  },
+  "relatedSlugs": [
+    "chatime",
+    "bubbleology",
+    "mooboo",
+    "xing-fu-tang"
+  ],
+  "sources": [
+    "https://t4.co.uk/package/ckfinder/userfiles/images/menu/t4menu.pdf",
+    "https://www.t4.co.uk/menu",
+    "https://www.t4.co.uk/store",
+    "https://deliveroo.co.uk/menu/manchester/piccadilly/t4-bubble-tea-manchester",
+    "https://deliveroo.co.uk/menu/London/bromley/t4-bubble-tea-bromley"
+  ],
+  "stats": {
+    "totalItems": 54,
+    "totalSections": 7,
+    "minPrice": 2.1,
+    "maxPrice": 6.3,
+    "avgMainPrice": 4.81,
+    "avgCalories": 244,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 52,
+    "veganCount": 17,
+    "gfCount": 6
+  }
+}

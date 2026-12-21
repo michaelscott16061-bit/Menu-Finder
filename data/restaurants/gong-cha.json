@@ -1,0 +1,840 @@
+{
+  "slug": "gong-cha",
+  "legacySlug": null,
+  "name": "Gong Cha",
+  "cuisine": "Bubble Tea",
+  "cuisineSlug": "bubble-tea",
+  "subCuisines": [
+    "Bubble Tea",
+    "Taiwanese Tea House",
+    "Milk Tea & Smoothies"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£7",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Gong Cha UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Gong Cha UK bubble tea menu with 46 drinks, GBP prices across Regular & Large sizes, brown sugar pearl milk tea, matcha, fruit teas & oat milk options.",
+  "summary": "Gong Cha is an international Taiwanese bubble tea brand founded in Kaohsiung in 2006, operating UK stores across London, Manchester, Bristol, Nottingham, Leicester, Liverpool, and Brighton. Freshly brewed teas start around £4.49, signature milk teas and fruit teas range from £4.95 to £6.79 across Regular and Large sizes, and smoothies sit around £6.67, with customisable ice, sweetness, and toppings.",
+  "sections": [
+    {
+      "id": "milk-tea-series",
+      "title": "Milk Tea Series",
+      "description": "Gong Cha's signature freshly brewed Taiwanese milk teas, brown sugar pearl drinks, taro, and topped specialities. Prices show Regular to Large (delivery-platform UK pricing).",
+      "items": [
+        {
+          "name": "Pearl Milk Tea",
+          "description": "Classic freshly brewed black milk tea served with chewy brown tapioca pearls.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Brown Sugar Milk Tea with Pearls",
+          "description": "Creamy Taiwanese milk tea sweetened with rich caramelised brown sugar syrup and warm tapioca pearls.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "167–660 kcal",
+          "calories": 167,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fresh Milk Brown Sugar Pearl",
+          "description": "Chilled fresh milk swirled with caramelised brown sugar syrup and chewy tapioca pearls (caffeine-free).",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "155–660 kcal",
+          "calories": 155,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Caffeine-free"
+          ]
+        },
+        {
+          "name": "Black Milk Tea",
+          "description": "Smooth brewed black tea blended with creamy milk base, customisable with toppings.",
+          "priceText": "£4.95–£5.64",
+          "priceMin": 4.95,
+          "priceMax": 5.64,
+          "caloriesText": "140–330 kcal",
+          "calories": 140,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Green Milk Tea",
+          "description": "Fragrant jasmine green tea blended into a smooth milk tea.",
+          "priceText": "£4.95–£5.64",
+          "priceMin": 4.95,
+          "priceMax": 5.64,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oolong Milk Tea",
+          "description": "Roasted Taiwanese oolong tea blended with a rich, creamy milk tea base.",
+          "priceText": "£4.95–£5.64",
+          "priceMin": 4.95,
+          "priceMax": 5.64,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Earl Grey Milk Tea",
+          "description": "Aromatic bergamot Earl Grey black tea blended into a creamy milk tea.",
+          "priceText": "£4.95–£5.64",
+          "priceMin": 4.95,
+          "priceMax": 5.64,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wintermelon Milk Tea",
+          "description": "Traditional Taiwanese wintermelon syrup blended with creamy milk tea.",
+          "priceText": "£4.95–£5.64",
+          "priceMin": 4.95,
+          "priceMax": 5.64,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Taro Milk Tea",
+          "description": "Sweet, nutty purple taro blended into a smooth creamy milk drink.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "380–490 kcal",
+          "calories": 380,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Strawberry Taro Milk Tea",
+          "description": "Creamy purple taro milk drink layered with sweet strawberry purée.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Milk Tea",
+          "description": "Bold black tea balanced with creamy milk base and sweet caramel notes.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Green Milk Tea",
+          "description": "Sweet strawberry flavour blended with smooth jasmine green milk tea.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Peach Green Milk Tea",
+          "description": "Fragrant jasmine green milk tea infused with sweet peach.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dirtea (Oreo Milk Tea)",
+          "description": "Gong Cha UK signature creamy milk tea topped with savoury milk foam and crushed Oreo cookie crumb.",
+          "priceText": "£6.10–£6.79",
+          "priceMin": 6.1,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Earl Grey Milk Tea with 3J",
+          "description": "Fragrant Earl Grey milk tea loaded with three toppings: tapioca pearls, pudding jelly, and herbal jelly.",
+          "priceText": "£6.10–£6.79",
+          "priceMin": 6.1,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Biscoff Milk Tea with Pearls & Milk Foam",
+          "description": "Spiced Lotus Biscoff milk tea layered with chewy pearls and signature milk foam.",
+          "priceText": "£6.33–£6.79",
+          "priceMin": 6.33,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crème Brûlée Brown Sugar with Pearls",
+          "description": "Rich brown sugar milk tea with warm pearls topped with caramelised crème brûlée custard foam.",
+          "priceText": "£5.64–£6.33",
+          "priceMin": 5.64,
+          "priceMax": 6.33,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matcha-series",
+      "title": "Matcha Series",
+      "description": "Japanese green matcha milk teas, fruit-layered matcha drinks, and milk-foam matcha creations.",
+      "items": [
+        {
+          "name": "Matcha Milk Tea",
+          "description": "Whisked Japanese matcha blended with creamy milk base.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "230–300 kcal",
+          "calories": 230,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Strawberry Matcha",
+          "description": "Layered sweet strawberry milk topped with earthy whisked green matcha.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "260 kcal",
+          "calories": 260,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Matcha Mango",
+          "description": "Tropical sweet mango layered with smooth whisked matcha.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Matcha with Red Bean",
+          "description": "Creamy Japanese matcha milk tea paired with sweet azuki red beans.",
+          "priceText": "£6.10–£6.79",
+          "priceMin": 6.1,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Pistachio Milk Tea",
+          "description": "Japanese matcha milk tea infused with roasted pistachio flavour.",
+          "priceText": "£6.10–£6.79",
+          "priceMin": 6.1,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Matcha White Chocolate with Milk Foam",
+          "description": "Creamy white chocolate matcha milk tea finished with Gong Cha's savoury-sweet milk foam.",
+          "priceText": "£6.10–£6.79",
+          "priceMin": 6.1,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Matcha Brown Sugar with Milk Foam",
+          "description": "Earthy matcha swirled with brown sugar syrup and topped with signature milk foam.",
+          "priceText": "£6.10–£6.79",
+          "priceMin": 6.1,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "signature-milk-foam",
+      "title": "Signature Milk Foam Series",
+      "description": "Freshly brewed single-origin teas crowned with Gong Cha's signature salted sweet cream milk foam.",
+      "items": [
+        {
+          "name": "Milk Foam Black Tea",
+          "description": "Freshly brewed black tea topped with thick salted-sweet milk foam.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Milk Foam Green Tea",
+          "description": "Fragrant jasmine green tea crowned with creamy milk foam.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Milk Foam Oolong Tea",
+          "description": "Roasted Taiwanese oolong tea topped with signature milk foam.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Milk Foam Earl Grey Tea",
+          "description": "Aromatic Earl Grey tea finished with thick whipped milk foam.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Milk Foam Wintermelon Drink",
+          "description": "Sweet roasted wintermelon tea topped with savoury-sweet milk foam.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Caffeine-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fruit-tea-series",
+      "title": "Fruit Tea Series",
+      "description": "Refreshing dairy-free iced fruit teas brewed with green, oolong, or Earl Grey tea and optional pearls or coconut jelly.",
+      "items": [
+        {
+          "name": "Mango Green Tea",
+          "description": "Iced jasmine green tea shaken with sweet tropical mango.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Peach Green Tea",
+          "description": "Light jasmine green tea infused with juicy peach flavour.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grape Green Tea",
+          "description": "Refreshing iced green tea blended with sweet purple grape.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lychee Oolong Tea",
+          "description": "Roasted oolong tea paired with fragrant sweet lychee.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "QQ Passion Fruit Green Tea",
+          "description": "Zesty passion fruit green tea loaded with chewy tapioca pearls and coconut jelly ('QQ').",
+          "priceText": "£6.10–£6.79",
+          "priceMin": 6.1,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Strawberry Passion Fruit Earl Grey with Coconut Jelly",
+          "description": "Fruity Earl Grey iced tea with strawberry, passion fruit, and chewy coconut jelly.",
+          "priceText": "£6.10–£6.79",
+          "priceMin": 6.1,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Peach Oolong Tea with Coconut Jelly",
+          "description": "Smooth oolong tea infused with sweet peach and topped with coconut jelly.",
+          "priceText": "£6.10–£6.79",
+          "priceMin": 6.1,
+          "priceMax": 6.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "plant-based-oat-series",
+      "title": "Oat Milk & Plant-Based Specials",
+      "description": "Dairy-free oat milk bubble teas and fruit-infused specials.",
+      "items": [
+        {
+          "name": "Pina OAT Colada",
+          "description": "Dairy-free oat milk blended with pineapple and coconut flavours and coconut jelly.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Dairy-free"
+          ]
+        },
+        {
+          "name": "Strawberry OAT Burst",
+          "description": "Creamy oat milk with sweet strawberry and strawberry popping pearls.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Dairy-free"
+          ]
+        },
+        {
+          "name": "Raspberry OAT Matcha",
+          "description": "Layered oat milk with tangy raspberry and whisked Japanese matcha.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Dairy-free"
+          ]
+        },
+        {
+          "name": "Brown Sugar OAT Oolong",
+          "description": "Roasted oolong tea with dairy-free oat milk and caramelised brown sugar.",
+          "priceText": "£5.52–£6.21",
+          "priceMin": 5.52,
+          "priceMax": 6.21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Dairy-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smoothies",
+      "title": "Smoothies",
+      "description": "Ice-blended fruit, taro, and matcha smoothies served chilled.",
+      "items": [
+        {
+          "name": "Mango Smoothie",
+          "description": "Ice-blended sweet tropical mango smoothie.",
+          "priceText": "£6.67",
+          "priceMin": 6.67,
+          "priceMax": 6.67,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Strawberry Smoothie with Milk Foam",
+          "description": "Ice-blended strawberry smoothie crowned with Gong Cha's savoury-sweet milk foam.",
+          "priceText": "£6.67",
+          "priceMin": 6.67,
+          "priceMax": 6.67,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Taro Smoothie",
+          "description": "Thick, ice-blended purple taro smoothie.",
+          "priceText": "£6.67",
+          "priceMin": 6.67,
+          "priceMax": 6.67,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Smoothie",
+          "description": "Ice-blended Japanese green matcha smoothie.",
+          "priceText": "£6.67",
+          "priceMin": 6.67,
+          "priceMax": 6.67,
+          "caloriesText": "230 kcal",
+          "calories": 230,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "brewed-tea-series",
+      "title": "Brewed Tea Series",
+      "description": "Pure freshly brewed whole-leaf teas with customisable ice and sugar levels.",
+      "items": [
+        {
+          "name": "Brewed Black or Earl Grey Tea",
+          "description": "Freshly brewed whole-leaf black tea or aromatic Earl Grey served iced or hot.",
+          "priceText": "£4.49–£5.18",
+          "priceMin": 4.49,
+          "priceMax": 5.18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Brewed Green or Oolong Tea",
+          "description": "Freshly brewed jasmine green tea or roasted Taiwanese oolong served iced or hot.",
+          "priceText": "£4.49–£5.18",
+          "priceMin": 4.49,
+          "priceMax": 5.18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "gong-cha-customisation-and-pricing",
+      "title": "Gong Cha UK Prices & Customisation Guide",
+      "paragraphs": [
+        "Gong Cha brews its whole-leaf teas fresh in-store and lets customers customise every drink by size (Regular or Large), ice level (0% to 100%), sugar level (0%, 30%, 50%, 70%, 100%), and up to two extra toppings such as black pearls, white pearls, coconut jelly, pudding jelly, herbal jelly, aloe vera, or signature salted milk foam.",
+        "Prices listed here reflect UK Uber Eats and Deliveroo menus across London Covent Garden, Manchester, Bristol, Nottingham, and Leicester (typically £4.49–£6.79). Buying directly at the counter in-store is usually around 10–15% cheaper than delivery apps."
+      ],
+      "bullets": [
+        "Brewed teas: £4.49 Regular / £5.18 Large on delivery",
+        "Classic milk teas: £4.95 Regular / £5.64 Large; topped milk teas & fruit teas: £5.52–£6.79",
+        "Smoothies: £6.67; most drinks are also available hot in cooler months"
+      ]
+    },
+    {
+      "id": "gong-cha-dietary-and-allergens",
+      "title": "Vegan, Dairy-Free & Calorie Notes at Gong Cha UK",
+      "paragraphs": [
+        "All brewed teas and fruit teas (such as Mango Green Tea, Peach Green Tea, and QQ Passion Fruit Green Tea with pearls and coconut jelly) are naturally dairy-free and suitable for vegans. Gong Cha UK also offers an Oat Milk range — including Brown Sugar OAT Oolong, Raspberry OAT Matcha, and Strawberry OAT Burst — for dairy-free creamy drinks.",
+        "Note that classic Gong Cha milk teas, taro drinks, and milk foam contain dairy (milk) and sometimes soy; customers with milk, nut, or soy allergies should check the in-store allergen chart before ordering. Gong Cha UK does not publish a comprehensive UK-wide calorie sheet on its website, so calorie figures shown reflect published Gong Cha nutritional guides where available."
+      ],
+      "bullets": [
+        "Vegan & dairy-free choices: Brewed Tea Series, Fruit Tea Series, and Oat Milk specials",
+        "All drinks are suitable for vegetarians; check toppings like pudding jelly for egg/dairy",
+        "Reduce calories and sugar easily by requesting 30% or 50% sweetness"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does Gong Cha bubble tea cost in the UK?",
+      "answer": "On UK delivery apps (Uber Eats and Deliveroo), brewed teas cost £4.49–£5.18, classic milk teas cost £4.95–£5.64, signature pearl milk teas and fruit teas cost £5.52–£6.79, and smoothies are £6.67. In-store counter prices are typically 10–15% lower."
+    },
+    {
+      "question": "What are the most popular Gong Cha drinks in the UK?",
+      "answer": "Best-sellers across Gong Cha UK branches include Pearl Milk Tea, Fresh Milk Brown Sugar Pearl, Dirtea (Oreo milk tea with milk foam), Taro Milk Tea, QQ Passion Fruit Green Tea, Mango Green Tea, and Strawberry Matcha."
+    },
+    {
+      "question": "Does Gong Cha UK have vegan or dairy-free bubble tea?",
+      "answer": "Yes. All Brewed Teas and Fruit Teas (including QQ Passion Fruit Green Tea with tapioca pearls and coconut jelly) are dairy-free and vegan-friendly, and Gong Cha UK also offers oat milk drinks such as Brown Sugar OAT Oolong and Raspberry OAT Matcha."
+    },
+    {
+      "question": "Can you adjust sugar and ice levels at Gong Cha?",
+      "answer": "Yes. Gong Cha allows you to customise sweetness (from 0% unsweetened up to 100% standard) and ice level (no ice, less ice, or regular), and many milk teas and brewed teas can also be ordered hot."
+    },
+    {
+      "question": "Is Gong Cha halal in the UK?",
+      "answer": "Gong Cha serves tea-based drinks, milk, fruit syrups, and tapioca/jelly toppings without meat or alcohol. However, individual UK stores do not hold formal halal certification, so diners with strict requirements should check topping ingredients (such as pudding or milk foam) in-store."
+    },
+    {
+      "question": "Where are Gong Cha stores in the UK?",
+      "answer": "Gong Cha operates UK stores in cities including London (Covent Garden and Colindale), Manchester (Market Street and City Tower), Bristol (Broadmead), Nottingham (Exchange Arcade), Leicester (High Street), Liverpool (Bold Street), and Brighton."
+    }
+  ],
+  "locations": {
+    "summary": "Gong Cha operates branches across major UK cities including London (Covent Garden, Colindale), Manchester (Market Street, City Tower), Bristol, Nottingham, Leicester, Liverpool, and Brighton, with delivery widely available via Uber Eats and Deliveroo. Most UK branches open daily from 11:00 AM–12:00 PM until 7:30 PM–9:00 PM.",
+    "branches": [
+      "London Covent Garden — 3 Garrick Street, London, WC2E 9BF",
+      "Manchester Market Street — 78 Market Street, Manchester, M1 1PD",
+      "Bristol Broadmead — 34 Merchant Street, Bristol, BS1 3EP",
+      "Nottingham — 17 The Exchange, High Street, Nottingham, NG1 2ET",
+      "Leicester — 52–54 High Street, Leicester, LE1 5YN",
+      "Liverpool — Bold Street, Liverpool"
+    ]
+  },
+  "relatedSlugs": [
+    "chatime",
+    "bubbleology",
+    "mooboo",
+    "xing-fu-tang"
+  ],
+  "sources": [
+    "https://www.gong-cha.com/our-products",
+    "https://www.ubereats.com/gb/store/gong-cha-covent-garden/HBOpKsfoUT-tHybK5MLBdQ",
+    "https://www.ubereats.com/gb/store/gong-cha-bristol/4UEkM-pMUnyHnxwTeELpjg",
+    "https://www.ubereats.com/gb/store/gong-cha/fDgQxVShU22zTdrg6jDB2Q",
+    "https://deliveroo.co.uk/menu/nottingham/nottingham-city-centre/gong-cha-exchange-arcade"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 4.49,
+    "maxPrice": 6.67,
+    "avgMainPrice": 6.67,
+    "avgCalories": 223,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 46,
+    "veganCount": 13,
+    "gfCount": 3
+  }
+}

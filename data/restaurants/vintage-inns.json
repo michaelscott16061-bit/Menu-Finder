@@ -1,0 +1,869 @@
+{
+  "slug": "vintage-inns",
+  "legacySlug": null,
+  "name": "Vintage Inns",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Country Pubs",
+    "British",
+    "Sunday Roasts"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£18–£30",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Vintage Inns UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the Vintage Inns UK country pub menu with 55 dishes, verified GBP prices, calorie counts, Sunday roasts, steaks, burgers, vegan & gluten-free menus.",
+  "summary": "Vintage Inns is Mitchells & Butlers' collection of around 186 characterful British country pubs, known for crackling log fires, beer gardens, seasonal pub classics, and traditional Sunday roasts. Most main courses range from £14.95 to £24.95, Sunday roasts cost £17.95–£23.25 with unlimited gravy, and weekday lunches include sandwiches from £9.95.",
+  "sections": [
+    {
+      "id": "starters-and-sharers",
+      "title": "Starters & Sharers",
+      "description": "Seasonal country pub starters and sharing plates to begin your meal.",
+      "items": [
+        {
+          "name": "Chicken Liver, Apple & Cider Brandy Pâté",
+          "description": "Smooth chicken liver pâté served with hedgerow chutney and toasted ciabatta.",
+          "priceText": "£7.95–£8.75",
+          "priceMin": 7.95,
+          "priceMax": 8.75,
+          "caloriesText": "319 kcal",
+          "calories": 319,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Signature King Prawn Cocktail",
+          "description": "Juicy king prawns in a Bloody Mary Marie Rose sauce with lettuce, tomatoes, and farmhouse bread.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "476 kcal",
+          "calories": 476,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Garden Pea Falafel",
+          "description": "Lemon and parsley garden pea falafel served on a bed of hummus and grains.",
+          "priceText": "£7.75–£8.25",
+          "priceMin": 7.75,
+          "priceMax": 8.25,
+          "caloriesText": "403 kcal",
+          "calories": 403,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Creamy Garlic Oven-Baked Mushrooms",
+          "description": "Oven-baked mushrooms in a mature Cheddar cheese and garlic sauce with toasted ciabatta.",
+          "priceText": "£7.25–£7.50",
+          "priceMin": 7.25,
+          "priceMax": 7.5,
+          "caloriesText": "335 kcal",
+          "calories": 335,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sticky Crispy Chicken",
+          "description": "Tender crispy chicken bites glazed in sweet chipotle chilli jam.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "618 kcal",
+          "calories": 618,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Camembert Fritters",
+          "description": "Golden breaded Camembert fritters served with apple and caramelised onion chutney.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "399 kcal",
+          "calories": 399,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Today's Soup",
+          "description": "Chef's soup of the day served with warm rustic bread and butter (vegan option available).",
+          "priceText": "£6.75–£6.95",
+          "priceMin": 6.75,
+          "priceMax": 6.95,
+          "caloriesText": "354 kcal",
+          "calories": 354,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Salt & Pepper Calamari",
+          "description": "Crisp seasoned calamari rings served with saffron aioli.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "295 kcal",
+          "calories": 295,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Scallop, King Prawn & Crab Coquille",
+          "description": "Seafood baked in a Cheddar, mozzarella, and garlic sauce, topped with herb mash and served with toasted ciabatta.",
+          "priceText": "£11.25–£12.25",
+          "priceMin": 11.25,
+          "priceMax": 12.25,
+          "caloriesText": "329 kcal",
+          "calories": 329,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Honey & Truffle Baked Camembert (For Two)",
+          "description": "Whole baked Camembert drizzled with honey and truffle-infused oil, served with red onion chutney and rustic bread.",
+          "priceText": "£14.25–£15.95",
+          "priceMin": 14.25,
+          "priceMax": 15.95,
+          "caloriesText": "1215 kcal",
+          "calories": 1215,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "country-pub-mains",
+      "title": "Country Pub Mains",
+      "description": "Hearty British pub favourites, freshly battered fish, slow-cooked lamb, and plant-based comfort dishes.",
+      "items": [
+        {
+          "name": "Slow-Cooked Lamb Shank",
+          "description": "Tender lamb shank in red wine, mushroom, and pancetta sauce with herb-crumbed spring onion mash, roasted carrots, and greens.",
+          "priceText": "£24.95",
+          "priceMin": 24.95,
+          "priceMax": 24.95,
+          "caloriesText": "1098 kcal",
+          "calories": 1098,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Seared Fillets of Sea Bass",
+          "description": "Pan-seared sea bass fillets with crispy baby potatoes, broad beans, peas, Tenderstem® broccoli, and white wine king prawn sauce.",
+          "priceText": "£20.50–£21.75",
+          "priceMin": 20.5,
+          "priceMax": 21.75,
+          "caloriesText": "757 kcal",
+          "calories": 757,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hunter's Chicken Schnitzel",
+          "description": "Breaded chicken schnitzel topped with BBQ and tomato sauce, crispy bacon, and melted mature Cheddar with triple-cooked chips.",
+          "priceText": "£17.75",
+          "priceMin": 17.75,
+          "priceMax": 17.75,
+          "caloriesText": "1427 kcal",
+          "calories": 1427,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fish & Chips",
+          "description": "Freshly battered haddock fillet served with triple-cooked chunky chips, mushy peas, and tartare sauce.",
+          "priceText": "£17.25–£18.25",
+          "priceMin": 17.25,
+          "priceMax": 18.25,
+          "caloriesText": "1036 kcal",
+          "calories": 1036,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grilled Bacon Chop",
+          "description": "Thick-cut grilled bacon chop served with a free-range fried egg, grilled pineapple, triple-cooked chips, and peas.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "795 kcal",
+          "calories": 795,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Indulgent Beef & Red Wine Lasagne",
+          "description": "Rich slow-cooked beef and red wine lasagne served with garlic ciabatta and a dressed side salad.",
+          "priceText": "£16.25",
+          "priceMin": 16.25,
+          "priceMax": 16.25,
+          "caloriesText": "851 kcal",
+          "calories": 851,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Salmon Fishcakes",
+          "description": "Crispy salmon fishcakes seasoned with pink peppercorns, served on crushed baby potatoes with Tenderstem® broccoli and brown shrimp hollandaise.",
+          "priceText": "£16.75",
+          "priceMin": 16.75,
+          "priceMax": 16.75,
+          "caloriesText": "809 kcal",
+          "calories": 809,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Katsu Chicken Rice Bowl",
+          "description": "Crispy buttermilk chicken with katsu curry sauce, sticky rice, chargrilled Tenderstem® broccoli, and pickled slaw (vegan swap available).",
+          "priceText": "£18.75",
+          "priceMin": 18.75,
+          "priceMax": 18.75,
+          "caloriesText": "672 kcal",
+          "calories": 672,
+          "dietary": [],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Puy Lentil Cottage Pie",
+          "description": "Rich Puy lentil ragu topped with carrot and sweet potato mash, served with seasonal greens and vegan gravy.",
+          "priceText": "£14.95–£18.75",
+          "priceMin": 14.95,
+          "priceMax": 18.75,
+          "caloriesText": "522 kcal",
+          "calories": 522,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Parmigiana",
+          "description": "Breaded chicken breast topped with bacon and a rich tomato and mozzarella sauce, served with skin-on fries and green salad.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "1340 kcal",
+          "calories": 1340,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "steaks-burgers-and-pizzas",
+      "title": "Steaks, Burgers & Stone-Baked Pizzas",
+      "description": "Aged steaks served with triple-cooked chips and steak sauce, stacked pub burgers with fries, and hand-stretched pizzas.",
+      "items": [
+        {
+          "name": "7oz Fillet Steak",
+          "description": "Aged 7oz fillet steak served with triple-cooked chips, roasted plum tomato, and your choice of Béarnaise, Peppercorn, or Beef Dripping sauce.",
+          "priceText": "£30.95",
+          "priceMin": 30.95,
+          "priceMax": 30.95,
+          "caloriesText": "619 kcal",
+          "calories": 619,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "10oz Rib-Eye Steak",
+          "description": "Aged 10oz rib-eye steak served with triple-cooked chips, roasted plum tomato, and choice of steak sauce.",
+          "priceText": "£25.50–£27.95",
+          "priceMin": 25.5,
+          "priceMax": 27.95,
+          "caloriesText": "981 kcal",
+          "calories": 981,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "8oz Sirloin Steak",
+          "description": "Aged 8oz sirloin steak served with triple-cooked chips, roasted plum tomato, and choice of steak sauce.",
+          "priceText": "£22.25",
+          "priceMin": 22.25,
+          "priceMax": 22.25,
+          "caloriesText": "935 kcal",
+          "calories": 935,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Signature Burger",
+          "description": "Prime steak burger loaded with Cornish smoked BBQ beef brisket, streaky bacon, Barber's Cheddar, cheese sauce, beer-battered onion rings, and fries.",
+          "priceText": "£17.95–£18.95",
+          "priceMin": 17.95,
+          "priceMax": 18.95,
+          "caloriesText": "1609 kcal",
+          "calories": 1609,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Crispy Buttermilk Chicken Burger",
+          "description": "Fried buttermilk chicken breast with chipotle chilli jam and mayo in a toasted bun, served with skin-on fries.",
+          "priceText": "£16.95–£17.50",
+          "priceMin": 16.95,
+          "priceMax": 17.5,
+          "caloriesText": "924 kcal",
+          "calories": 924,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Butternut Squash & Chickpea Burger",
+          "description": "Plant-based burger topped with chipotle relish and Applewood® vegan slice, served with Padron peppers and skin-on fries.",
+          "priceText": "£15.50–£15.95",
+          "priceMin": 15.5,
+          "priceMax": 15.95,
+          "caloriesText": "1022 kcal",
+          "calories": 1022,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Charcuterie Pizza",
+          "description": "Hand-stretched stone-baked pizza topped with Italian cured meats, mozzarella, and fresh rocket.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "1053 kcal",
+          "calories": 1053,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sticky Duck & Hoisin Pizza",
+          "description": "Stone-baked pizza with shredded duck, mozzarella, red and spring onions on a hoisin and tomato base.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "1109 kcal",
+          "calories": 1109,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Classic Margherita Pizza",
+          "description": "Hand-stretched stone-baked pizza topped with tomato sauce, melted mozzarella, and fresh basil.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "923 kcal",
+          "calories": 923,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sunday-roasts",
+      "title": "Sunday Roasts",
+      "description": "Served every Sunday with garlic and herb roast potatoes, Yorkshire pudding, thyme-roasted carrots, glazed parsnips, seasonal greens, and unlimited gravy.",
+      "items": [
+        {
+          "name": "Sunday Trio Roast",
+          "description": "Sirloin of beef, slow-cooked pork belly with crackling, and turkey breast with stuffing, plus all traditional trimmings.",
+          "priceText": "£23.25",
+          "priceMin": 23.25,
+          "priceMax": 23.25,
+          "caloriesText": "1793 kcal",
+          "calories": 1793,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "Roast Sirloin of Beef",
+          "description": "21-day aged sirloin of beef served with roast potatoes, Yorkshire pudding, seasonal vegetables, and unlimited gravy.",
+          "priceText": "£20.95",
+          "priceMin": 20.95,
+          "priceMax": 20.95,
+          "caloriesText": "1506 kcal",
+          "calories": 1506,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "Pan-Roasted Lamb Rump",
+          "description": "Thyme and garlic roasted lamb rump served with all traditional Sunday roast trimmings.",
+          "priceText": "£22.95",
+          "priceMin": 22.95,
+          "priceMax": 22.95,
+          "caloriesText": "1359 kcal",
+          "calories": 1359,
+          "dietary": [],
+          "tags": [
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "Slow-Cooked Pork Belly Roast",
+          "description": "Slow-cooked pork belly served with crisp crackling, baked apple, and full Sunday roast trimmings.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "1780 kcal",
+          "calories": 1780,
+          "dietary": [],
+          "tags": [
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "Roast Turkey Breast",
+          "description": "Roast turkey breast served with chestnut and bacon stuffing and all Sunday roast trimmings.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "1373 kcal",
+          "calories": 1373,
+          "dietary": [],
+          "tags": [
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "Root Vegetable Wellington",
+          "description": "Butternut squash, carrot, and sweet potato encased in flaky pastry with Sunday trimmings (vegan option available).",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "1374 kcal",
+          "calories": 1374,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option",
+            "Sunday only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sandwiches-and-salads",
+      "title": "Sandwiches & Salads",
+      "description": "Daytime sandwiches served Monday to Saturday until 5:00 PM with fries or side salad, plus fresh main-course salads.",
+      "items": [
+        {
+          "name": "Beef Brisket Sandwich",
+          "description": "Tender beef brisket with beef dripping sauce and pickled pink onions in toasted farmhouse bread, served with fries.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "1181 kcal",
+          "calories": 1181,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Fish Finger Sandwich",
+          "description": "Battered haddock goujons and tartare sauce in a rustic roll, served with fries or side salad.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "951 kcal",
+          "calories": 951,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Sweet Potato & Quinoa Wrap",
+          "description": "Sweet potato fritters, roasted red peppers, quinoa, and hummus in a beetroot and chia seed wrap.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "689 kcal",
+          "calories": 689,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Chicken, Bacon & Avocado Salad",
+          "description": "Chargrilled chicken breast, smoked streaky bacon, avocado, boiled egg, tomatoes, and little gem with pesto toasted ciabatta.",
+          "priceText": "£16.75",
+          "priceMin": 16.75,
+          "priceMax": 16.75,
+          "caloriesText": "779 kcal",
+          "calories": 779,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Greens & Grains Salad",
+          "description": "Roasted red peppers, lentils, buckwheat, and quinoa tossed in pineapple and ginger dressing with pomegranate and pumpkin seeds.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "251 kcal",
+          "calories": 251,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides & Nibbles",
+      "description": "Pub sides and pre-meal nibbles to accompany mains or Sunday roasts.",
+      "items": [
+        {
+          "name": "Halloumi Fries",
+          "description": "Crispy halloumi fries served with chipotle chilli relish.",
+          "priceText": "£4.25–£4.50",
+          "priceMin": 4.25,
+          "priceMax": 4.5,
+          "caloriesText": "545 kcal",
+          "calories": 545,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beer-Battered Onion Rings",
+          "description": "Crisp golden beer-battered onion rings.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "646 kcal",
+          "calories": 646,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mac & Cheese",
+          "description": "Creamy baked macaroni cheese side dish.",
+          "priceText": "£3.50–£4.25",
+          "priceMin": 3.5,
+          "priceMax": 4.25,
+          "caloriesText": "418 kcal",
+          "calories": 418,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Triple-Cooked Chips",
+          "description": "Fluffy-centred, crisp-edged triple-cooked chunky chips.",
+          "priceText": "£3.50–£4.25",
+          "priceMin": 3.5,
+          "priceMax": 4.25,
+          "caloriesText": "348 kcal",
+          "calories": 348,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Belgian Fries",
+          "description": "Skin-on Belgian fries topped with garlic mayo and Cajun seasoning.",
+          "priceText": "£3.50–£4.25",
+          "priceMin": 3.5,
+          "priceMax": 4.25,
+          "caloriesText": "685 kcal",
+          "calories": 685,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Ciabatta",
+          "description": "Warm toasted ciabatta brushed with garlic butter.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "232 kcal",
+          "calories": 232,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Padron Peppers",
+          "description": "Blistered green Padron peppers seasoned with sea salt.",
+          "priceText": "£3.95–£4.50",
+          "priceMin": 3.95,
+          "priceMax": 4.5,
+          "caloriesText": "63 kcal",
+          "calories": 63,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puddings",
+      "title": "Puddings",
+      "description": "Traditional hot British puddings, cheesecakes, sorbets, and mini pudding with hot drink pairings.",
+      "items": [
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Rich date and toffee sponge topped with caramel sauce and served with creamy custard.",
+          "priceText": "£7.75–£8.95",
+          "priceMin": 7.75,
+          "priceMax": 8.95,
+          "caloriesText": "686 kcal",
+          "calories": 686,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Double Chocolate Brownie",
+          "description": "Warm chocolate brownie served with vanilla ice cream, chocolate pencil, and Belgian chocolate sauce.",
+          "priceText": "£7.50–£8.50",
+          "priceMin": 7.5,
+          "priceMax": 8.5,
+          "caloriesText": "868 kcal",
+          "calories": 868,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baked Vanilla Cheesecake",
+          "description": "Rich baked vanilla cheesecake served with berry compote and fresh cream.",
+          "priceText": "£8.25–£8.95",
+          "priceMin": 8.25,
+          "priceMax": 8.95,
+          "caloriesText": "838 kcal",
+          "calories": 838,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Allotment Fruit Crumble",
+          "description": "Warm seasonal fruit crumble served with creamy custard (vegan option available).",
+          "priceText": "£8.25–£8.75",
+          "priceMin": 8.25,
+          "priceMax": 8.75,
+          "caloriesText": "654 kcal",
+          "calories": 654,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Lemon Tart",
+          "description": "Zesty baked lemon tart served with blueberry and Prosecco compote and fresh cream.",
+          "priceText": "£8.25–£8.50",
+          "priceMin": 8.25,
+          "priceMax": 8.5,
+          "caloriesText": "620 kcal",
+          "calories": 620,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tiramisu",
+          "description": "Coffee-soaked sponge layered with creamy mascarpone syllabub, whipped cream, and Belgian chocolate sauce.",
+          "priceText": "£8.25–£8.75",
+          "priceMin": 8.25,
+          "priceMax": 8.75,
+          "caloriesText": "615 kcal",
+          "calories": 615,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Orange Dome",
+          "description": "Belgian chocolate mousse dome filled with orange sorbet and popping candy, served with OREO® cookie crumb.",
+          "priceText": "£8.95–£9.50",
+          "priceMin": 8.95,
+          "priceMax": 9.5,
+          "caloriesText": "734 kcal",
+          "calories": 734,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Trio of Ice Cream & Sorbet",
+          "description": "Three scoops chosen from honeycomb, vanilla, or double chocolate ice cream, or orange, raspberry, or coconut milk sorbet.",
+          "priceText": "£6.25–£6.50",
+          "priceMin": 6.25,
+          "priceMax": 6.5,
+          "caloriesText": "363–855 kcal",
+          "calories": 363,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Price Bands, Sunday Roasts & Vintage Inns Offers",
+      "body": "Vintage Inns divides its 186 UK country pubs into Classic and Contemporary estates across regional price bands (PB1–PB3), so a dish like Fish & Chips may be £17.25 at a Classic pub and £18.25 at a Contemporary venue. Sunday roasts are a major draw, served with unlimited gravy and a 3-for-£10 Sunday sides bundle (including Cauliflower Cheese, Pigs in Blankets, and Yorkshire Puddings). Registering for a free Vintage Inns online account regularly unlocks promotions such as £10 off a £40 spend, weekday food discounts, or a free Sunday side."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Vintage Inns cost?",
+      "answer": "Starters typically cost £6.75–£8.75, pub mains and burgers range from £14.95 to £24.95, Sunday roasts are £17.95–£23.25, and puddings are £6.25–£9.50. A two-course meal with a drink generally works out to £24–£32 per person."
+    },
+    {
+      "question": "Does Vintage Inns have a gluten-free (NGCI) menu?",
+      "answer": "Yes. Vintage Inns publishes dedicated No Gluten-Containing Ingredients (NGCI) menus for both its Classic and Contemporary pubs, alongside an interactive online allergen filter via the Glass Onion app. Kitchens handle gluten, so diners with coeliac disease should always notify staff."
+    },
+    {
+      "question": "What vegan options are on the Vintage Inns menu?",
+      "answer": "Vegan highlights include Garden Pea Falafel, Puy Lentil Cottage Pie, Butternut Squash & Chickpea Burger, Sweet Potato & Quinoa Wrap, Greens & Grains Salad, Padron Peppers, Triple-Cooked Chips, plus vegan adaptations of Today's Soup, Katsu Rice Bowl, Root Vegetable Wellington, and Allotment Fruit Crumble."
+    },
+    {
+      "question": "Does Vintage Inns serve Sunday roasts?",
+      "answer": "Yes. Every Sunday, Vintage Inns serves traditional roasts—including 21-day aged Sirloin of Beef (£20.95), Pork Belly (£19.50), Turkey Breast (£19.50), Lamb Rump (£22.95), Root Vegetable Wellington (£17.95), and the Sunday Trio (£23.25)—with roast potatoes, Yorkshire pudding, veg, and unlimited gravy."
+    },
+    {
+      "question": "Are Vintage Inns pubs dog-friendly?",
+      "answer": "Many Vintage Inns country pubs welcome dogs in designated bar and garden areas, making them popular stops after countryside walks. Policies vary by individual pub, so check your local venue page before visiting."
+    },
+    {
+      "question": "Is there a service charge at Vintage Inns?",
+      "answer": "For tables of 8 or more guests, Vintage Inns adds a discretionary 10% service charge to the bill. Smaller tables are not automatically charged a service fee."
+    }
+  ],
+  "locations": {
+    "summary": "Vintage Inns operates approximately 186 country pubs across England, Scotland, and Wales as part of Mitchells & Butlers. Pubs are typically located in rural, village, canalside, and suburban settings, opening daily from around 11:30 AM (or 9:00 AM where breakfast is served) until 10:00 PM–11:00 PM.",
+    "branches": [
+      "The Crown, Old Nazeing Road, Broxbourne, Hertfordshire, EN10 6QT — Historic riverside country inn near the Lee Valley.",
+      "The Titchfield Mill, Mill Lane, Titchfield, Fareham, Hampshire, PO15 5RF — Scenic converted watermill pub in Hampshire.",
+      "The Cuckmere Inn, Exceat Bridge, Seaford, East Sussex, BN25 4AB — South Downs pub overlooking Seven Sisters Country Park.",
+      "The Three Crowns, Lichfield Road, Stone, Staffordshire, ST15 8QU — Thatched former coaching inn popular with canal walkers.",
+      "The Balloch House, Balloch Road, Alexandria, West Dunbartonshire, G83 8LQ — Scottish pub gateway to Loch Lomond.",
+      "The Captain's Wife, Beach Road, Swanbridge, Penarth, CF64 5UG — Coastal South Wales country pub."
+    ]
+  },
+  "relatedSlugs": [
+    "chef-and-brewer",
+    "harvester",
+    "toby-carvery",
+    "miller-and-carter"
+  ],
+  "sources": [
+    "https://www.vintageinn.co.uk/mainmenu",
+    "https://www.vintageinn.co.uk/sunday-menu",
+    "https://www.vintageinn.co.uk/content/dam/vintage-inn/pdf/2025/ln25/vin-ln25-mainmenu-classic-pb2.pdf",
+    "https://www.vintageinn.co.uk/content/dam/vintage-inn/pdf/2025/ln25/vin-ln25-sunday-contemporary-pb2.pdf",
+    "https://www.vintageinn.co.uk/restaurants"
+  ],
+  "stats": {
+    "totalItems": 55,
+    "totalSections": 7,
+    "minPrice": 3.5,
+    "maxPrice": 30.95,
+    "avgMainPrice": 14.27,
+    "avgCalories": 810,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 25,
+    "veganCount": 7,
+    "gfCount": 0
+  }
+}

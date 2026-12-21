@@ -1,0 +1,927 @@
+{
+  "slug": "gbk",
+  "legacySlug": null,
+  "name": "GBK (Gourmet Burger Kitchen)",
+  "cuisine": "Burgers & Fast Food",
+  "cuisineSlug": "burgers-and-fast-food",
+  "subCuisines": [
+    "Gourmet Burgers",
+    "Smashed Burgers",
+    "British"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£19",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "GBK (Gourmet Burger Kitchen) Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest GBK UK menu with 54 dishes, verified GBP prices, calorie counts, smashed and 6oz burgers, vegan options, and weekday £10.95 meal deals.",
+  "summary": "GBK (Gourmet Burger Kitchen) is a British burger restaurant chain founded in London in 2001, serving 100% British grass-fed beef in both 6oz chargrilled gourmet patties and stacked smashed burgers, alongside chicken and plant-based burgers. Single and double-patty smashed burgers start at £10.50, gourmet burgers range from £10.50 to £16.50, and weekday lunch deals offer a burger, fries, and refillable drink for £10.95.",
+  "sections": [
+    {
+      "id": "weekday-meal-deals",
+      "title": "Weekday Meal Deals",
+      "description": "Value lunch and afternoon bundles available Monday to Friday until 5:00 PM in participating UK restaurants. Upgrade to loaded fries or add a shake for £3.00.",
+      "items": [
+        {
+          "name": "Smashed Classic Meal Deal",
+          "description": "Double smashed beef patty burger with American cheese, gherkin, onion, and GBK house mayo, served with fries and a selected refillable drink.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "1014 kcal",
+          "calories": 1014,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Weekday Deal"
+          ]
+        },
+        {
+          "name": "The Classic Bean Meal Deal",
+          "description": "Pan-fried bean patty with vegan mayo, lettuce, tomato, red onion, and GBK relish, served with fries and a selected refillable drink.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "671 kcal",
+          "calories": 671,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value",
+            "Weekday Deal",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Any 3 Classic Sides Bundle",
+          "description": "Choose any three classic sides to share on weekdays until 5:00 PM. Upgrade any item to a premium side for +£1.00 each.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Weekday Deal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smashed-burgers",
+      "title": "Smashed Burgers",
+      "description": "Crispy-edged smashed patties made from 100% British grass-fed chuck, brisket, and 30-day dry-aged steak, stacked two, three, or four high. Non-gluten bun option available.",
+      "items": [
+        {
+          "name": "Smashed Classic (2 Patties)",
+          "description": "Two smashed beef patties with American cheese, gherkin, onion, and GBK house mayo.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "773 kcal",
+          "calories": 773,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Smashed Classic (3 Patties)",
+          "description": "Three smashed beef patties with American cheese, gherkin, onion, and GBK house mayo.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "1014 kcal",
+          "calories": 1014,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Smashed Classic (4 Patties)",
+          "description": "Four smashed beef patties with American cheese, gherkin, onion, and GBK house mayo.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "1253 kcal",
+          "calories": 1253,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Smashed Blue (2 Patties)",
+          "description": "Two smashed beef patties with blue cheese crumb, blue cheese sauce, gherkin, onion, and GBK house mayo.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "838 kcal",
+          "calories": 838,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Smashed Blue (3 Patties)",
+          "description": "Three smashed beef patties with blue cheese crumb, blue cheese sauce, gherkin, onion, and GBK house mayo.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "1067 kcal",
+          "calories": 1067,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Smashed Blue (4 Patties)",
+          "description": "Four smashed beef patties with blue cheese crumb, blue cheese sauce, gherkin, onion, and GBK house mayo.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "1295 kcal",
+          "calories": 1295,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gourmet-beef-burgers",
+      "title": "Gourmet Beef Burgers",
+      "description": "Chargrilled 6oz patties made from 100% British grass-fed chuck, brisket, and 30-day dry-aged steak, cooked medium as standard. Prices show Single to Double patty (+£3.50 to double up).",
+      "items": [
+        {
+          "name": "The Classic",
+          "description": "6oz British beef patty with GBK relish, lettuce, onion, tomato, and GBK house mayo.",
+          "priceText": "£10.50–£14.00",
+          "priceMin": 10.5,
+          "priceMax": 14,
+          "caloriesText": "723–1120 kcal",
+          "calories": 723,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Classic Cheese",
+          "description": "6oz British beef patty with American or mature Cheddar cheese, GBK relish, lettuce, onion, tomato, and GBK house mayo. Add bacon for +£1.50.",
+          "priceText": "£11.50–£15.00",
+          "priceMin": 11.5,
+          "priceMax": 15,
+          "caloriesText": "806–1285 kcal",
+          "calories": 806,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Blue Cheese",
+          "description": "6oz British beef patty topped with blue cheese, onion jam, GBK relish, GBK house mayo, lettuce, tomato, and onions.",
+          "priceText": "£11.50–£15.00",
+          "priceMin": 11.5,
+          "priceMax": 15,
+          "caloriesText": "906–1412 kcal",
+          "calories": 906,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Taxi Driver",
+          "description": "6oz British beef patty stacked with American cheese, onion ring, GBK relish, chipotle mayo, gherkin pickle, and salad.",
+          "priceText": "£12.50–£16.00",
+          "priceMin": 12.5,
+          "priceMax": 16,
+          "caloriesText": "873–1353 kcal",
+          "calories": 873,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Gravy Train",
+          "description": "6oz British beef patty with American cheese, barbacoa pulled beef, gherkins, onion, GBK house mayo, and a pot of beef jus for dipping.",
+          "priceText": "£13.00–£16.50",
+          "priceMin": 13,
+          "priceMax": 16.5,
+          "caloriesText": "914–1397 kcal",
+          "calories": 914,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Texan",
+          "description": "6oz British beef patty with smoked bacon, American cheese, paprika crispy onions, chipotle mayo, BBQ sauce, relish, lettuce, tomato, and onions.",
+          "priceText": "£13.00–£16.50",
+          "priceMin": 13,
+          "priceMax": 16.5,
+          "caloriesText": "966–1448 kcal",
+          "calories": 966,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Rocketman",
+          "description": "6oz British beef patty with mature Cheddar cheese, jalapeños, paprika crispy onions, baconnaise, and habanero jam.",
+          "priceText": "£13.00–£16.50",
+          "priceMin": 13,
+          "priceMax": 16.5,
+          "caloriesText": "918–1400 kcal",
+          "calories": 918,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chicken-and-plant-based-burgers",
+      "title": "Chicken & Plant-Based Burgers",
+      "description": "Marinated fresh chicken breast burgers (choice of chargrilled or panko-breaded) alongside vegan Bean or Beyond Meat burgers.",
+      "items": [
+        {
+          "name": "Classic Chicken (Grilled or Panko)",
+          "description": "Fresh chicken breast (grilled or panko fried) with lettuce, onion, tomato, GBK relish, and GBK house mayo.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "623–741 kcal",
+          "calories": 623,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Satay Bomb (Grilled or Panko)",
+          "description": "Fresh chicken breast (grilled or panko fried) with satay sauce, fiery red root relish, sesame seeds, pickled pink onions, spring onion, and GBK house mayo.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "784–902 kcal",
+          "calories": 784,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "K-Town (Grilled or Panko)",
+          "description": "Fresh chicken breast (grilled or panko fried) with kimchi slaw, Korean BBQ sauce, sesame seeds, spring onion, coriander, and red chillies.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "640–758 kcal",
+          "calories": 640,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "The Smokey Clucker (Grilled or Panko)",
+          "description": "Fresh chicken breast (grilled or panko fried) with smokey slaw, Cheddar cheese, avocado, pickled pink onions, and habanero jam.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "879–996 kcal",
+          "calories": 879,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Classic Veggie (Bean or Beyond Meat)",
+          "description": "Choice of handmade pan-fried bean patty or Beyond Meat patty with vegan mayo, lettuce, tomato, red onion, and GBK relish.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "426–607 kcal",
+          "calories": 426,
+          "dietary": [
+            "VG",
+            "V",
+            "DF",
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Californian (Bean or Beyond Meat)",
+          "description": "Choice of handmade pan-fried bean patty or Beyond Meat patty with vegan mayo, lettuce, tomato, red onion, fiery red root relish, avocado, vegan Applewood cheese, and paprika onions.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "654–834 kcal",
+          "calories": 654,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sharers-and-sides",
+      "title": "Sharers & Sides",
+      "description": "Fries, house-recipe onion rings, slaws, crispy wings, chicken tenders, loaded sides, and salads.",
+      "items": [
+        {
+          "name": "Skinny Fries",
+          "description": "Lightly seasoned thin-cut skinny fries.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "272 kcal",
+          "calories": 272,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chunky Fries",
+          "description": "Lightly seasoned thick-cut chunky fries.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "439 kcal",
+          "calories": 439,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings",
+          "description": "House-recipe crispy battered onion rings.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "659 kcal",
+          "calories": 659,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mixed Salad",
+          "description": "Lettuce, tomato, cucumber, onion, and toasted seeds with vinaigrette dressing.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "GBK Homeslaw",
+          "description": "Cabbage, spring onions, carrot, and celeriac tossed in house dressing.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "184 kcal",
+          "calories": 184,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blue Cheese Slaw",
+          "description": "Cabbage, spring onion, carrot, and celeriac with blue cheese dressing and chives.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "256 kcal",
+          "calories": 256,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle Mac",
+          "description": "Creamy truffle macaroni and cheese topped with crispy bacon and chives.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "785 kcal",
+          "calories": 785,
+          "dietary": [],
+          "tags": [
+            "Premium Side"
+          ]
+        },
+        {
+          "name": "Loaded Fries",
+          "description": "Skinny fries topped with crispy bacon, BBQ sauce, cheese sauce, and chives.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [],
+          "tags": [
+            "Premium Side",
+            "Popular"
+          ]
+        },
+        {
+          "name": "3 Chicken Tenders",
+          "description": "Three crispy chicken tenders served with a house sauce of your choice.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "268 kcal",
+          "calories": 268,
+          "dietary": [],
+          "tags": [
+            "Premium Side"
+          ]
+        },
+        {
+          "name": "6 Chicken Tenders",
+          "description": "Six crispy chicken tenders to share, served with a choice of two house sauces.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "536 kcal",
+          "calories": 536,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "4 Crispy Wings",
+          "description": "Four crispy fried chicken wings served with a house sauce of your choice.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "386 kcal",
+          "calories": 386,
+          "dietary": [],
+          "tags": [
+            "Premium Side"
+          ]
+        },
+        {
+          "name": "8 Crispy Wings",
+          "description": "Eight crispy fried chicken wings to share, served with a choice of two house sauces.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "773 kcal",
+          "calories": 773,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Satay Salad",
+          "description": "Grilled chicken coated in satay sauce over lettuce, cabbage, celeriac, carrot, red chillies, spring onion, coriander, sesame seeds, and sriracha.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "545 kcal",
+          "calories": 545,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheese Sauce Pot",
+          "description": "Warm cheese sauce pot for dipping fries and burgers.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "208 kcal",
+          "calories": 208,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beef Jus Pot",
+          "description": "Rich savoury beef jus pot for dipping.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "99 kcal",
+          "calories": 99,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "house-sauces",
+      "title": "House Recipe Sauces",
+      "description": "GBK's signature house-recipe dipping sauces, all priced at £1.50 each.",
+      "items": [
+        {
+          "name": "GBK Relish",
+          "description": "Signature tangy tomato burger relish.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "58 kcal",
+          "calories": 58,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Habanero Jam",
+          "description": "Sweet and fiery habanero chilli jam.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "42 kcal",
+          "calories": 42,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Truffle Mayo",
+          "description": "Creamy mayonnaise infused with black truffle flavour.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "292 kcal",
+          "calories": 292,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Satay Sauce",
+          "description": "Rich peanut satay dipping sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "168 kcal",
+          "calories": 168,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baconnaise",
+          "description": "Smoky bacon-flavoured mayonnaise.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "267 kcal",
+          "calories": 267,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic Mayo",
+          "description": "Creamy house garlic mayonnaise.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "259 kcal",
+          "calories": 259,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chipotle Mayo",
+          "description": "Smoky chipotle chilli mayonnaise.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "206 kcal",
+          "calories": 206,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "BBQ Sauce",
+          "description": "Smoky sweet barbecue dipping sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "55 kcal",
+          "calories": 55,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "shakes-ice-cream-and-drinks",
+      "title": "Shakes, Ice Cream & Drinks",
+      "description": "Thick dairy milkshakes, ice cream, house fizz drinks, and beers.",
+      "items": [
+        {
+          "name": "Vanilla Shake",
+          "description": "Classic thick vanilla ice cream milkshake.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "781 kcal",
+          "calories": 781,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Shake",
+          "description": "Rich chocolate ice cream milkshake.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "939 kcal",
+          "calories": 939,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Shake",
+          "description": "Sweet strawberry ice cream milkshake.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "883 kcal",
+          "calories": 883,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Shake",
+          "description": "Creamy caramel milkshake.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "989 kcal",
+          "calories": 989,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oreo Shake",
+          "description": "Thick milkshake blended with crushed Oreo biscuits.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "921 kcal",
+          "calories": 921,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lotus Biscoff Shake",
+          "description": "Indulgent thick milkshake blended with Lotus Biscoff spread and crumb.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "1073 kcal",
+          "calories": 1073,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Two Scoops of Vanilla Ice Cream",
+          "description": "Two scoops of vanilla ice cream. Add crushed Oreo for +£1.00.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "206 kcal",
+          "calories": 206,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh & Fizzy (Lemonade / Passion Fruit / Strawberry)",
+          "description": "330ml sparkling refresher served with fresh mint, lemon, lime, and ice.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "96–132 kcal",
+          "calories": 96,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cruzcampo Sevilla Draught (Half / Pint)",
+          "description": "4.4% ABV Spanish lager served chilled on draught.",
+          "priceText": "£3.80–£6.25",
+          "priceMin": 3.8,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "gbk-pricing-and-deals",
+      "title": "GBK Menu Prices & Weekday Deals",
+      "paragraphs": [
+        "GBK's main menu is split between stacked Smashed Burgers (starting at £10.50 for two patties up to £16.50 for four) and 6oz chargrilled Gourmet Beef Burgers (£10.50–£13.00 single, or £14.00–£16.50 double). Fries and sides are priced separately rather than included with burgers, with Skinny and Chunky Fries at £4.50 and loaded or wing sides at £6.50.",
+        "The best value is the weekday lunch deal (Monday to Friday until 5:00 PM), which pairs a Smashed Classic or Classic Bean burger with fries and a refillable drink for £10.95. Students can also typically access 20% off food on weekdays via the GBK app."
+      ],
+      "bullets": [
+        "Smashed burgers: £10.50–£16.50 depending on 2, 3, or 4 patties",
+        "6oz gourmet burgers: £10.50–£13.00 single; +£3.50 to double up",
+        "Weekday lunch deal (Mon–Fri until 5pm): £10.95 burger, fries & refillable drink",
+        "Any 3 Classic Sides for £11.00 on weekdays until 5pm"
+      ]
+    },
+    {
+      "id": "gbk-dietary-and-allergens",
+      "title": "Vegan, Vegetarian & Non-Gluten Options at GBK",
+      "paragraphs": [
+        "GBK offers two dedicated plant-based burgers — The Classic Veggie (£12.50) and the Californian (£13.50) — each available with either a handmade pan-fried bean patty or a Beyond Meat patty. Vegan sides include Skinny Fries, Chunky Fries, Onion Rings, Mixed Salad, and several house sauces such as GBK Relish, BBQ Sauce, and Satay Sauce.",
+        "A separate Non-Gluten menu is published for diners avoiding gluten, with non-gluten buns available for selected burgers and a 'Go Naked' option that swaps the bun for GBK Homeslaw and mixed salad at no extra charge. Because fryers and kitchens handle multiple allergens, GBK cannot guarantee completely allergen-free dishes."
+      ],
+      "bullets": [
+        "Vegan burgers: Classic Veggie (426–607 kcal) and Californian (654–834 kcal)",
+        "Go Naked option replaces the burger bun with Homeslaw and mixed salad",
+        "Non-gluten bun options available on Smashed Burgers, The Classic, Classic Cheese, Classic Chicken, and Classic Veggie"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at GBK cost in the UK?",
+      "answer": "Single 6oz burgers and two-patty smashed burgers cost £10.50 to £13.00, while fries add £4.50 and soft drinks start at £2.60–£3.50. Expect to spend around £15 to £19 per person for a burger, side, and drink, or £10.95 with the weekday lunch deal."
+    },
+    {
+      "question": "Does GBK include fries with its burgers?",
+      "answer": "No, burgers on the standard menu are sold on their own. Skinny Fries and Chunky Fries cost £4.50 each, except during the Monday–Friday £10.95 meal deal which includes fries and a refillable drink."
+    },
+    {
+      "question": "What vegan options are on the GBK menu?",
+      "answer": "Vegans can choose The Classic Veggie (£12.50) or the Californian (£13.50) with either a handmade bean patty or a Beyond Meat patty, plus Skinny Fries, Chunky Fries, Onion Rings, Mixed Salad, and vegan house sauces including GBK Relish, Satay Sauce, and BBQ Sauce."
+    },
+    {
+      "question": "Does GBK have a gluten-free menu?",
+      "answer": "Yes, GBK publishes a Non-Gluten menu and offers non-gluten buns on selected burgers (including Smashed Classic, Smashed Blue, The Classic, Classic Cheese, Classic Chicken, and Classic Veggie) as well as bunless 'Go Naked' burgers. Shared fryers are used, so coeliac diners should confirm preparation with staff."
+    },
+    {
+      "question": "Is GBK halal in the UK?",
+      "answer": "GBK is not a fully halal chain, as standard beef patties and pork bacon are served across the kitchen. Some branches have historically sourced halal chicken, but shared cooking surfaces and fryers may be used; diners seeking halal food should check directly with their local branch before ordering."
+    },
+    {
+      "question": "Does GBK offer student discount or a loyalty app?",
+      "answer": "Yes, GBK runs the GBK app ('Join the GBK Gang') for rewards and seasonal promotions, and students have typically been able to claim 20% off food on weekdays via the app."
+    }
+  ],
+  "locations": {
+    "summary": "GBK operates a streamlined UK footprint of around 10 to 12 dine-in restaurants across England, including London (Waterloo, Belsize Park, Brunswick Centre), Birmingham Brindleyplace, Manchester Trafford Centre, Oxford, Norwich, Bluewater, Lakeside, and Bracknell, alongside delivery-only kitchens in Leamington Spa and Swansea. Most sites open from 11:30 AM until 9:00 PM or 10:00 PM.",
+    "branches": [
+      "London Waterloo — 119A Waterloo Road, London, SE1 8UL",
+      "London Brunswick — 44/46 The Brunswick Centre, London, WC1N 1AE",
+      "London Belsize Park — 200-200A Haverstock Hill, London, NW3 2AG",
+      "Birmingham Brindleyplace — Unit 4, The Waters Edge, Brindleyplace, Birmingham, B1 2HL",
+      "Manchester Trafford Centre — 117 The Orient, Trafford Centre, Manchester, M17 8EH",
+      "Oxford — 29-31 George Street, Oxford, OX1 2AY"
+    ]
+  },
+  "relatedSlugs": [
+    "honest-burger",
+    "five-guys",
+    "shake-shack",
+    "meatliquor"
+  ],
+  "sources": [
+    "https://www.gbk.co.uk/menu",
+    "https://gbk.co.uk/assets/_menus/menus2025/gbk-main-menu_a3_low-res-1763456356.pdf",
+    "https://www.gbk.co.uk/find-your-gbk",
+    "https://ukmenufinder.com/gourmet-burger-kitchen-menu/"
+  ],
+  "stats": {
+    "totalItems": 54,
+    "totalSections": 7,
+    "minPrice": 1.5,
+    "maxPrice": 16.5,
+    "avgMainPrice": 11.09,
+    "avgCalories": 601,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 24,
+    "veganCount": 10,
+    "gfCount": 25
+  }
+}

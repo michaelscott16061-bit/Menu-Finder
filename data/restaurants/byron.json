@@ -1,0 +1,859 @@
+{
+  "slug": "byron",
+  "legacySlug": null,
+  "name": "Byron",
+  "cuisine": "Burgers & Fast Food",
+  "cuisineSlug": "burgers-and-fast-food",
+  "subCuisines": [
+    "British Burgers",
+    "Craft Burgers",
+    "Smashed Burgers"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£13–£22",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Byron UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Byron UK menu with 50 dishes, verified GBP prices, burgers with chips included, sides, thick shakes, kids meals, and vegan & gluten-free options.",
+  "summary": "Byron is a British burger restaurant brand founded in London in 2007, known for its 'proper burgers' topped with British cheeses and house sauces, thick milkshakes, and classic sides. Every burger on the current UK menu costs £12.00 to £16.50 and includes a side of skin-on chips, house salad, or house coleslaw, with gluten-free buns available for +£0.30.",
+  "sections": [
+    {
+      "id": "burgers",
+      "title": "The Burgers",
+      "description": "Every burger is served with skin-on chips, house salad, or house coleslaw. Swap to a gluten-free bun for +£0.30 or swap the bun for a salad at no extra cost.",
+      "items": [
+        {
+          "name": "The Byron",
+          "description": "Beef patty, smoked bacon, Byron cheese, Byron sauce, burger relish, lettuce, tomato, gherkins, and red onion, served with a side.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "1190 kcal",
+          "calories": 1190,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "The Soho",
+          "description": "Beef patty, pulled beef, mature cheddar, horseradish cream, beef dripping mayo, onion ring, slow-cooked ale onions, and rocket with gravy on the side, served with a side.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Original",
+          "description": "Beef patty, ketchup, mayo, lettuce, tomato, and red onion, served with a side.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "671 kcal",
+          "calories": 671,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "The Spitfire",
+          "description": "Beef patty, Spitfire cheddar, sautéed mixed chilli, Byron spicy mayo, and lettuce, served with a side.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Spicy",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "The Smash",
+          "description": "Two smash beef patties, classic cheese slices, Byron sauce, lettuce, tomato, and red onion, served with a side.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "The Chicken Ploughman's",
+          "description": "Crispy herb-marinated fried chicken, pulled ham hock, mature cheddar, ale chutney, wholegrain mustard mayo, lettuce, and red onion, served with a side.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Classic Fillet",
+          "description": "Crispy herb-marinated fried chicken, black pepper mayo, lettuce, tomato, and pickled red onion, served with a side.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Bean Goddess",
+          "description": "Bean patty, green goddess sauce, coleslaw, and pickled red onion, served with a side.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "The Plant Byron",
+          "description": "Plant patty, vegan bacon, vegan cheddar, vegan Byron sauce, burger relish, lettuce, tomato, gherkins, and red onion, served with a side.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "not-burgers-and-sides",
+      "title": "Not Burgers, Salads & Sides",
+      "description": "Small plates, chicken wings, goujons, seasoned chips, onion rings, and salads.",
+      "items": [
+        {
+          "name": "Mini Sausage Rolls",
+          "description": "Warm puff-pastry mini sausage rolls served with Byron BBQ ketchup.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "British Three-Cheese Croquettes",
+          "description": "Crispy croquettes filled with mature cheddar, Red Leicester, and Twineham Grange, served with ale chutney.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Goujons (x3)",
+          "description": "Three herb-marinated crispy golden chicken goujons with your choice of dip.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Goujons (x5)",
+          "description": "Five herb-marinated crispy golden chicken goujons with your choice of dip.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegan Chicken Goujons",
+          "description": "Crispy plant-based goujons served with your choice of dip.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Byron Chicken Wings (x6)",
+          "description": "Six chicken wings glazed in Byron BBQ, buffalo, or hot honey, served with your choice of dip.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "478–499 kcal",
+          "calories": 478,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Byron Chicken Wings (x12)",
+          "description": "Twelve sharing chicken wings glazed in Byron BBQ, buffalo, or hot honey, served with your choice of dip.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Skin-On Chips",
+          "description": "Crispy skin-on chips seasoned with Byron salt.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sweet Potato Chips",
+          "description": "Sweet potato fries seasoned with Byron salt.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hash Brown Bites",
+          "description": "Crispy potato hash brown rounds seasoned with Byron salt.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings",
+          "description": "Light, crispy homemade battered onion rings.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Salad",
+          "description": "Mixed leaves, rocket, cucumber, tomato, pickled red onion, radish, and crispy onions.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Coleslaw",
+          "description": "Savoy cabbage, fennel, celeriac, carrot, and red onion in a classic creamy vegan dressing.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kale Caesar with Grilled Chicken",
+          "description": "Kale salad with grilled chicken, garlic croutons, English Caesar dressing, Twineham Grange shavings, and smoked bacon.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "dips-and-sauces",
+      "title": "Dips & Sauces",
+      "description": "House dipping sauces at £1.50 each (or 2 for £2.50), plus warm gravy and mature cheddar dipping pots.",
+      "items": [
+        {
+          "name": "Byron Sauce",
+          "description": "Signature house burger sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "122 kcal",
+          "calories": 122,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Byron Sauce",
+          "description": "Plant-based version of the signature Byron burger sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beef Dripping Mayo",
+          "description": "Rich mayonnaise made with beef dripping.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "185 kcal",
+          "calories": 185,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Truffle Aioli",
+          "description": "Garlic and truffle-flavoured aioli dip.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sriracha Hot Honey",
+          "description": "Sweet honey infused with spicy sriracha chilli.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Gravy Pot",
+          "description": "Warm vegan savoury gravy pot for dipping chips and burgers.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "34 kcal",
+          "calories": 34,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mature Cheddar Sauce Pot",
+          "description": "Warm melted mature cheddar dipping sauce.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "147 kcal",
+          "calories": 147,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sweets",
+      "title": "The Sweets",
+      "description": "Classic British and American-inspired desserts, including a vegan chocolate cheesecake.",
+      "items": [
+        {
+          "name": "Chocolate Trifle",
+          "description": "Layers of chocolate sauce, chocolate sponge, dark chocolate mousse, and whipped cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Eton Mess Sundae",
+          "description": "Strawberry compote, vanilla ice cream, vanilla mousse, and crushed meringue.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salted Caramel Brownie",
+          "description": "Warm chocolate salted caramel brownie served with vanilla ice cream.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Oreo Cheesecake",
+          "description": "Homemade vanilla cheesecake set on a crunchy Oreo biscuit base.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Chocolate Cheesecake",
+          "description": "Rich plant-based chocolate cheesecake on a biscuit base.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "398 kcal",
+          "calories": 398,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "shakes-and-drinks",
+      "title": "Thick Shakes & Drinks",
+      "description": "Properly thick milkshakes at £6.50 (add Horlicks +£0.80 or a 25ml hardshake shot +£3.50), plus Byron Lager and bar drinks.",
+      "items": [
+        {
+          "name": "Vanilla Thick Shake",
+          "description": "Properly thick vanilla milkshake. Can be made vegan on request.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Chocolate Thick Shake",
+          "description": "Properly thick chocolate milkshake.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Thick Shake",
+          "description": "Properly thick strawberry milkshake. Can be made vegan on request.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Oreo Thick Shake",
+          "description": "Properly thick Oreo biscuit milkshake. Can be made vegan on request.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Salted Caramel Thick Shake",
+          "description": "Properly thick salted caramel milkshake.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "White Chocolate & Pistachio Thick Shake",
+          "description": "Properly thick white chocolate and pistachio milkshake.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Byron Lager (330ml)",
+          "description": "Byron's house-brewed 4.4% ABV crisp lager.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-menu",
+      "title": "Kids Menu",
+      "description": "Mini versions of Byron classics for £8.00, each served with skin-on chips, sweet potato chips, or mini salad plus a kids drink.",
+      "items": [
+        {
+          "name": "Kids Cheeseburger Meal",
+          "description": "Well-done mini beef patty, mature cheddar, ketchup, lettuce, and tomato, with a side and drink.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Classic Burger Meal",
+          "description": "Well-done mini beef patty, ketchup, lettuce, and tomato, with a side and drink.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Classic Chicken Meal",
+          "description": "Grilled chicken breast with ketchup, lettuce, and tomato, served with a side and drink.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Chicken Goujons Meal",
+          "description": "Homemade crispy chicken strips with a choice of side and drink.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Macaroni Cheese Meal",
+          "description": "Creamy cheesy macaroni served with a choice of side and drink.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Vegan Burger Meal",
+          "description": "Bean patty with ketchup, lettuce, and tomato, served with a vegan side and drink.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Little Shake",
+          "description": "Child-sized thick milkshake in Vanilla, Chocolate, Strawberry, or Oreo.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Brownie with Ice Cream",
+          "description": "Warm chocolate brownie served with a scoop of vanilla ice cream.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "byron-value-and-menu",
+      "title": "Byron Menu Value & What's Included",
+      "paragraphs": [
+        "Unlike several rival casual burger chains that charge separately for chips, Byron's current dine-in menu includes a choice of skin-on chips, house salad, or house coleslaw with every burger. Mains start at £12.00 for The Original and The Classic Fillet and go up to £16.50 for The Soho.",
+        "Diners can customise burgers by making them a double smash (+£1.00), adding buffalo glaze (+£1.00), or adding extra patties (+£3.80), bacon or cheese (+£2.00), and toppings (+£1.50). Byron also offers a £8.00 Kids Menu that bundles a mini main, side, and drink."
+      ],
+      "bullets": [
+        "Every burger includes skin-on chips, house salad, or house coleslaw",
+        "Burgers range from £12.00 to £16.50 dine-in",
+        "Thick milkshakes are £6.50; optional Horlicks (+£0.80) or hardshake spirit shot (+£3.50)",
+        "Kids meals are £8.00 including main, side, and drink"
+      ]
+    },
+    {
+      "id": "byron-dietary-and-halal",
+      "title": "Vegan, Gluten-Free & Halal Guidance at Byron",
+      "paragraphs": [
+        "Byron caters well to plant-based diners with two vegan burgers (The Bean Goddess and The Plant Byron), Vegan Chicken Goujons, vegan-friendly chips, onion rings, coleslaw, gravy, vegan chocolate cheesecake, and vegan versions of Vanilla, Strawberry, and Oreo shakes.",
+        "Gluten-free buns are available for +£0.30, or diners can swap the bun for a salad at no charge. On halal meat, Byron notes that its smash beef patties and chicken are halal meat products, though complete burgers may contain non-halal ingredients (such as bacon or ham hock) and kitchens do not have dedicated separate cooking areas, so cross-contamination is possible."
+      ],
+      "bullets": [
+        "Vegan burgers: The Bean Goddess (£13.50) and The Plant Byron (£15.00)",
+        "Gluten-free bun upgrade: +£0.30; bunless salad swap: free",
+        "Halal note: smash beef patties and chicken are halal meat products, but shared cooking areas are used"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do Byron burgers come with chips?",
+      "answer": "Yes. Every burger on Byron's current UK dine-in menu is served with your choice of skin-on chips, house salad, or house coleslaw included in the price (£12.00–£16.50)."
+    },
+    {
+      "question": "How much does a meal at Byron cost?",
+      "answer": "Most diners spend between £13 and £22 per person. Burgers with a side cost £12.00 to £16.50, thick shakes are £6.50, Byron Lager is £6.00, and desserts are £6.50 to £7.50."
+    },
+    {
+      "question": "What vegan options does Byron have?",
+      "answer": "Byron serves two vegan burgers (The Bean Goddess and The Plant Byron), Vegan Chicken Goujons, skin-on chips, sweet potato chips, hash brown bites, onion rings, house coleslaw, vegan Byron sauce, vegan gravy, vegan chocolate cheesecake, and vegan-option Vanilla, Strawberry, and Oreo thick shakes."
+    },
+    {
+      "question": "Are Byron burgers halal?",
+      "answer": "Byron states that its smash beef patties and chicken are halal meat products, but burgers made with them may include non-halal ingredients (such as bacon or ham hock) and Byron does not operate dedicated halal cooking areas, meaning cross-contamination with non-halal products is possible."
+    },
+    {
+      "question": "Does Byron offer gluten-free options?",
+      "answer": "Yes, burgers can be ordered with a gluten-free bun for +£0.30 or swapped to a bunless salad at no extra cost. Byron provides an allergen and calorie guide in-restaurant and online, though kitchens handle gluten and cannot guarantee 100% allergen-free dishes."
+    },
+    {
+      "question": "Where are Byron restaurants located in the UK?",
+      "answer": "Byron operates six dine-in UK restaurants — London South Kensington, London Tottenham Court Road, Cambridge, Liverpool ONE, York, and Bury St Edmunds — plus delivery-only kitchens in areas including Croydon, Wimbledon, Kennington, Wood Green, Eltham, Leeds, Burgess Hill, Worcester, and Worthing."
+    }
+  ],
+  "locations": {
+    "summary": "Byron operates 6 dine-in restaurants across England (two in central London plus Cambridge, Liverpool ONE, York, and Bury St Edmunds), alongside 9 delivery-only kitchens serving Greater London, Leeds, Burgess Hill, Worcester, and Worthing via Uber Eats, Deliveroo, and Just Eat. Dine-in branches typically open from 11:30 AM until 9:00 PM–10:00 PM (11:00 PM Thu–Sat at Tottenham Court Road).",
+    "branches": [
+      "London South Kensington — 93–95 Old Brompton Road, London, SW7 3LD",
+      "London Tottenham Court Road — 2 Central St Giles High Street, London, WC2H 8AB",
+      "Cambridge — 12 Bridge Street, Cambridge, CB2 1UF",
+      "Liverpool ONE — 10 Thomas Steers Way, Liverpool, L1 8LW",
+      "York — 11 High Ousegate, York, YO1 8RZ",
+      "Bury St Edmunds — 19 Auction Street, Bury St Edmunds, IP33 3FA"
+    ]
+  },
+  "relatedSlugs": [
+    "honest-burger",
+    "five-guys",
+    "shake-shack",
+    "meatliquor"
+  ],
+  "sources": [
+    "https://www.byron.co.uk/menu",
+    "https://www.byron.co.uk/book",
+    "https://www.byron.co.uk/restaurants",
+    "https://www.menuu.co.uk/restaurants/byron"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 6,
+    "minPrice": 1.5,
+    "maxPrice": 16.5,
+    "avgMainPrice": 9.72,
+    "avgCalories": 403,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 32,
+    "veganCount": 14,
+    "gfCount": 4
+  }
+}

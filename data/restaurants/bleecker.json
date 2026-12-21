@@ -1,0 +1,566 @@
+{
+  "slug": "bleecker",
+  "legacySlug": null,
+  "name": "Bleecker",
+  "cuisine": "Burgers & Fast Food",
+  "cuisineSlug": "burgers-and-fast-food",
+  "subCuisines": [
+    "Craft Burgers",
+    "New York-Style Burgers",
+    "London Street Food"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£23",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Bleecker Burger Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Bleecker Burger London menu with 30 items, verified GBP prices, Cheeseburger, Double Cheeseburger, Angry Fries, shakes, halal sites & allergen policy.",
+  "summary": "Bleecker is an award-winning London burger brand founded in 2012 by former New York lawyer Zan Kaufman and named #1 in the World's 101 Best Burger Places 2026. Serving a deliberately minimalist menu of 40-day dry-aged grass-fed beef burgers, hand-cut Angry Fries, and house soft-serve shakes across nine London sites, single burgers start at £10.50, doubles at £14.95, and fries from £4.75.",
+  "sections": [
+    {
+      "id": "burgers",
+      "title": "Burgers",
+      "description": "40-day dry-aged grass-fed British beef from Aubrey Allen Butchers plus the vegetarian Symplicity Burger. Lettuce wraps are available on request (no gluten-free buns).",
+      "items": [
+        {
+          "name": "Cheeseburger",
+          "description": "40-day dry-aged grass-fed beef patty, American cheese, fresh onions, and Bleecker house sauce in a sesame bun.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal beef at selected sites"
+          ]
+        },
+        {
+          "name": "Double Cheeseburger",
+          "description": "Double dry-aged beef patties, double American cheese, fresh onions, and Bleecker house sauce.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal beef at selected sites"
+          ]
+        },
+        {
+          "name": "Bacon Cheeseburger",
+          "description": "Dry-aged beef patty, American cheese, crispy pork bacon, fresh onions, and Bleecker house sauce.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bacon Double Cheeseburger",
+          "description": "Double dry-aged beef patties, double American cheese, crispy pork bacon, fresh onions, and Bleecker house sauce.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Blue Burger",
+          "description": "Dry-aged beef patty topped with Saint Agur blue cheese, fresh onions, lettuce, and Bleecker house sauce.",
+          "priceText": "£11.60",
+          "priceMin": 11.6,
+          "priceMax": 11.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal beef at selected sites"
+          ]
+        },
+        {
+          "name": "Symplicity Burger",
+          "description": "Ten-day fermented beetroot, mushroom, and onion vegetable patty fried in rapeseed oil, with American cheese, onion, lettuce, and Bleecker house sauce.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fries",
+      "title": "Fries",
+      "description": "Hand-cut fries cooked in rapeseed oil with no meat fried in the same oil.",
+      "items": [
+        {
+          "name": "Fries",
+          "description": "Classic hand-cut seasoned fries.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "House Fries",
+          "description": "Hand-cut fries topped with Bleecker house sauce.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Angry Fries",
+          "description": "Hand-cut fries topped with hot sauce and blue cheese sauce.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Angry House Fries",
+          "description": "Hand-cut fries topped with hot sauce and Bleecker house sauce.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sauces",
+      "title": "Sauces & Condiments",
+      "description": "Signature Bleecker dipping pots and classic burger condiments.",
+      "items": [
+        {
+          "name": "House Sauce",
+          "description": "Bleecker's signature blend of ketchup, mustard, mayo, pickle juice, and secret spices.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Blue Cheese Sauce",
+          "description": "Creamy blue cheese dipping sauce.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Sauce",
+          "description": "Tangy buffalo-style chilli hot sauce pot.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Mayonnaise",
+          "description": "Classic mayonnaise condiment sachet or pot.",
+          "priceText": "£0.00",
+          "priceMin": 0,
+          "priceMax": 0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ketchup",
+          "description": "Classic tomato ketchup condiment.",
+          "priceText": "£0.00",
+          "priceMin": 0,
+          "priceMax": 0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mustard",
+          "description": "Classic American yellow mustard condiment.",
+          "priceText": "£0.00",
+          "priceMin": 0,
+          "priceMax": 0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "shakes",
+      "title": "Shakes",
+      "description": "Thick milkshakes spun with Bleecker's own handmade soft-serve ice cream and whole milk.",
+      "items": [
+        {
+          "name": "Vanilla Shake",
+          "description": "Handmade Bleecker soft-serve ice cream blended with whole milk and vanilla.",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Black & White Shake",
+          "description": "Half chocolate, half vanilla New York-style signature shake.",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Oreo Shake",
+          "description": "Handmade soft serve, whole milk, and crushed Oreo biscuits.",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Double Chocolate Shake",
+          "description": "Rich handmade soft serve blended with whole milk and double chocolate.",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cherry Shake",
+          "description": "Handmade soft serve, whole milk, and Toschi American cherries (£1 per shake donated to Mermaids UK).",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Black Forest Shake",
+          "description": "Handmade soft serve blended with rich chocolate and cherry.",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks",
+      "title": "Soft Drinks",
+      "description": "Chilled cans, craft lemonades, and bottled water.",
+      "items": [
+        {
+          "name": "Bleecker Iced-T Lemonade",
+          "description": "Half iced tea, half lemonade refresher.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Square Root Lemonade",
+          "description": "London-made craft lemonade.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola (330ml)",
+          "description": "Chilled 330ml classic Coca-Cola can.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coke Zero (330ml)",
+          "description": "Chilled 330ml sugar-free Coke Zero can.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fanta Lemon (330ml)",
+          "description": "Chilled 330ml Fanta Lemon can.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smart Still Water (600ml)",
+          "description": "Chilled 600ml bottled still water.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "beer",
+      "title": "Beer",
+      "description": "Craft beers brewed by Lost & Grounded, available at licensed London locations.",
+      "items": [
+        {
+          "name": "Lost & Grounded Extra Nice Lager (440ml)",
+          "description": "Crisp house-pour craft lager brewed by Lost & Grounded in Bristol.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lost & Grounded Wanna Go to the Sun (440ml)",
+          "description": "Hoppy pale ale brewed by Lost & Grounded.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "bleecker-menu-and-pricing",
+      "title": "Bleecker Burger's Minimalist Menu & Prices",
+      "paragraphs": [
+        "Bleecker keeps one of the tightest menus in UK casual dining: just six burgers, four styles of hand-cut fries, six soft-serve milkshakes, and a concise range of sodas and craft beers. Dine-in and click-and-collect prices start at £10.50 for the Cheeseburger or vegetarian Symplicity Burger, rising to £14.95 for the Double Cheeseburger and £15.95 for the Bacon Double Cheeseburger.",
+        "Prices on Deliveroo and Uber Eats are typically around £0.50 to £1.00 higher per item than in-store (for example, £11.50 for a Cheeseburger and £5.25 for Fries on delivery). As a smaller London business under 250 employees, Bleecker does not publish calorie counts for its menu items."
+      ],
+      "bullets": [
+        "Single burgers: £10.50–£11.60 dine-in; Double burgers: £14.95–£15.95",
+        "Hand-cut fries: £4.75 plain, £5.00 House Fries, £5.50 Angry / Angry House Fries",
+        "Shakes made with handmade Bleecker Soft Serve: £6.45–£6.95",
+        "Cashless and walk-in / click & collect only across all London locations"
+      ]
+    },
+    {
+      "id": "bleecker-allergens-and-halal",
+      "title": "Important Allergen Policy & Halal Beef Locations",
+      "paragraphs": [
+        "In late 2026, Bleecker updated its allergen policy due to unavoidable cross-contamination in its compact kitchens. Bleecker states that it is unable to serve customers with an allergy or intolerance to egg, celery, mustard, sesame, milk, soya, or gluten (wheat), applying across the entire menu both in-store and on delivery.",
+        "On halal beef, Bleecker serves stunned halal beef at five London branches: Westfield White City, Soho, Baker Street, Camden, and Victoria (halal certificates are published on its website). However, Bleecker notes that none of its sites are fully halal restaurants because non-halal pork bacon and alcohol are sold alongside the beef. The other branches (Spitalfields, Bloomberg, London Bridge, Seven Dials Market) do not serve halal beef."
+      ],
+      "bullets": [
+        "Halal beef sites: Westfield White City, Soho, Baker Street, Camden, and Victoria (pork bacon and alcohol still sold on site)",
+        "Strict allergen policy: unable to serve diners with egg, celery, mustard, sesame, milk, soya, or gluten (wheat) allergies/intolerances",
+        "No gluten-free buns (lettuce wrap available for preference only, not allergies)"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Bleecker Burger cost?",
+      "answer": "In-store, a Cheeseburger (£10.50), Fries (£4.75), and Soda (£3.00) totals £18.25, while a Double Cheeseburger (£14.95) with Angry Fries (£5.50) and a Shake (£6.45) comes to £26.90. Delivery app prices are roughly £0.50–£1.00 higher per item."
+    },
+    {
+      "question": "Which Bleecker locations serve halal beef?",
+      "answer": "Bleecker serves halal beef (stunned before slaughter) at five London sites: Soho, Victoria, Baker Street, Camden, and Westfield Shepherd's Bush. Spitalfields, Bloomberg, London Bridge, and Seven Dials Market do not serve halal beef. Note that pork bacon and alcohol are still sold at all locations, so none are fully halal restaurants."
+    },
+    {
+      "question": "Does Bleecker publish calorie counts?",
+      "answer": "No. Bleecker's official FAQ states that it does not currently provide calorie information for its menu items, as small businesses under 250 employees are not legally required to publish calorie data in England."
+    },
+    {
+      "question": "Can Bleecker cater for gluten-free or dairy allergies?",
+      "answer": "No. Under Bleecker's updated allergen policy (November 2026), due to unavoidable cross-contamination in its small kitchens, Bleecker cannot serve anyone with an allergy or intolerance to gluten (wheat), milk, egg, soya, sesame, mustard, or celery. Lettuce wraps are offered for dietary preference only."
+    },
+    {
+      "question": "What vegetarian or vegan options does Bleecker have?",
+      "answer": "Vegetarians can order the Symplicity Burger (£10.50), made from a fermented beetroot, mushroom, and onion patty fried in rapeseed oil (separate from meat), alongside all four styles of Fries and six Soft Serve Shakes. Because of dairy/egg ingredients and kitchen cross-contamination, Bleecker does not market a certified vegan menu."
+    },
+    {
+      "question": "Does Bleecker take table bookings or cash?",
+      "answer": "No. Bleecker is walk-in or click & collect only (except shared market seating bookings via Seven Dials Market) and is completely cashless across all locations."
+    }
+  ],
+  "locations": {
+    "summary": "Bleecker operates 9 London locations — Spitalfields, Victoria, Bloomberg Arcade, Westfield Shepherd's Bush, London Bridge, Seven Dials Market, Baker Street, Soho, and Camden — plus a Battersea delivery kitchen. Most sites open daily from 11:00 AM or 11:30 AM until 10:00 PM–12:00 AM (and up to 1:00 AM Fri–Sat in Victoria).",
+    "branches": [
+      "Soho — 33 Old Compton Street, London, W1D 5JU",
+      "Victoria — 205 Victoria Street, London, SW1E 5NE",
+      "Spitalfields — Unit B, SP4 Pavilion Building, Old Spitalfields Market, London, E1 6EA",
+      "London Bridge — 104 Tooley Street, London, SE1 2TH",
+      "Bloomberg Arcade — 16 Bloomberg Arcade, London, EC4N 8AR",
+      "Baker Street — 195 Baker Street, London, NW1 6UY"
+    ]
+  },
+  "relatedSlugs": [
+    "honest-burger",
+    "five-guys",
+    "shake-shack",
+    "meatliquor"
+  ],
+  "sources": [
+    "https://www.bleecker.co.uk/menu/",
+    "https://www.bleecker.co.uk/faq/",
+    "https://www.bleecker.co.uk/allergies/",
+    "https://www.bleecker.co.uk/locations/",
+    "https://order.storekit.com/bleecker-burger-victoria/menu"
+  ],
+  "stats": {
+    "totalItems": 30,
+    "totalSections": 6,
+    "minPrice": 1,
+    "maxPrice": 15.95,
+    "avgMainPrice": 10.55,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": false,
+    "hasGlutenFree": false,
+    "vegetarianCount": 25,
+    "veganCount": 0,
+    "gfCount": 0
+  }
+}

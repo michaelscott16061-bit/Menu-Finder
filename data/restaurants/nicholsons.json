@@ -1,0 +1,823 @@
+{
+  "slug": "nicholsons",
+  "legacySlug": null,
+  "name": "Nicholson's",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Traditional British Pub",
+    "Pies & Ale",
+    "British"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£18–£28",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Nicholson's UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Nicholson's Pubs UK menu with 52 dishes, regional and London GBP prices, official calorie counts, award-winning pies, burgers, and vegan options.",
+  "summary": "Nicholson's is a collection of around 80 historic city-centre British pubs operated by Mitchells & Butlers, founded in 1873 and best known for cask ales, traditional pub classics, and its award-winning pie collection. Main courses and pies typically cost £16.50 to £23.00 depending on whether you dine in regional cities or central London, with weekday lunch sandwiches starting from £9.75 and bar snacks available in 3-for-£20/£21 or 5-for-£30/£31 bundles.",
+  "sections": [
+    {
+      "id": "bar-snacks-and-small-plates",
+      "title": "Bar Snacks & Small Plates",
+      "description": "Pub nibbles, sharers, and starters, with selected bar snacks available as any 3 for £20–£21 or 5 for £30–£31 (excluding large nachos).",
+      "items": [
+        {
+          "name": "Sticky Chicken",
+          "description": "Crispy chicken tossed in a sweet chilli and som tam dressing.",
+          "priceText": "£7.50–£7.75",
+          "priceMin": 7.5,
+          "priceMax": 7.75,
+          "caloriesText": "488 kcal",
+          "calories": 488,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Slow-Cooked Pork Ribs",
+          "description": "Tender pork ribs finished in a sticky som tam BBQ glaze.",
+          "priceText": "£7.25–£7.50",
+          "priceMin": 7.25,
+          "priceMax": 7.5,
+          "caloriesText": "682 kcal",
+          "calories": 682,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Calamari",
+          "description": "Lightly dusted fried calamari served with smoked garlic aioli.",
+          "priceText": "£8.00–£8.50",
+          "priceMin": 8,
+          "priceMax": 8.5,
+          "caloriesText": "275 kcal",
+          "calories": 275,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Fries",
+          "description": "Golden fried halloumi fingers served with sweet chilli mayonnaise.",
+          "priceText": "£7.25–£7.50",
+          "priceMin": 7.25,
+          "priceMax": 7.5,
+          "caloriesText": "503 kcal",
+          "calories": 503,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Padrón Peppers",
+          "description": "Blistered green Padrón peppers seasoned with sea salt.",
+          "priceText": "£5.75–£6.00",
+          "priceMin": 5.75,
+          "priceMax": 6,
+          "caloriesText": "33 kcal",
+          "calories": 33,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hand-Cut Pork Crackling Straws",
+          "description": "Crunchy hand-cut pork crackling straws served with Bramley apple sauce.",
+          "priceText": "£6.25–£6.50",
+          "priceMin": 6.25,
+          "priceMax": 6.5,
+          "caloriesText": "374 kcal",
+          "calories": 374,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mushroom & Black Garlic Arancini",
+          "description": "Crispy mushroom and black garlic risotto balls served with basil pesto mayonnaise (contains alcohol).",
+          "priceText": "£7.50–£7.75",
+          "priceMin": 7.5,
+          "priceMax": 7.75,
+          "caloriesText": "321 kcal",
+          "calories": 321,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hand-Cut Nachos",
+          "description": "Tortilla chips topped with melted Cheddar cheese, guacamole, pico de gallo, salsa, sour cream, and jalapeños.",
+          "priceText": "£8.50–£9.00",
+          "priceMin": 8.5,
+          "priceMax": 9,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "BBQ Pulled Pork Hand-Cut Nachos (Large)",
+          "description": "Sharing portion of hand-cut nachos loaded with BBQ pulled pork, melted Cheddar, guacamole, pico de gallo, salsa, sour cream, and jalapeños.",
+          "priceText": "£15.00–£15.50",
+          "priceMin": 15,
+          "priceMax": 15.5,
+          "caloriesText": "1,453 kcal",
+          "calories": 1453,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Nicholson's Prawn Cocktail",
+          "description": "Prawns in Bloody Marie Rose sauce with little gem lettuce and toasted ciabatta (contains alcohol).",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "306 kcal",
+          "calories": 306,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Creamy Garlic Mushrooms",
+          "description": "Mushrooms in a plant-based garlic and spinach sauce served with toasted rustic ciabatta.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "our-pie-collection",
+      "title": "Our Pie Collection",
+      "description": "Signature British pub pies served with buttery mashed potato, thyme-roasted carrots, and rich gravy unless stated otherwise.",
+      "items": [
+        {
+          "name": "British Steak & Nicholson's Pale Ale Pie",
+          "description": "Gold award-winning blade of beef slow-cooked in Nicholson's Pale Ale gravy inside thyme pastry, served with mash, carrots, and gravy.",
+          "priceText": "£19.00–£20.00",
+          "priceMin": 19,
+          "priceMax": 20,
+          "caloriesText": "1,260 kcal",
+          "calories": 1260,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken, Leek & Tarragon Pie",
+          "description": "Chicken and leek in a creamy white wine and tarragon sauce topped with golden puff pastry, served with mash, carrots, and gravy.",
+          "priceText": "£19.00–£20.00",
+          "priceMin": 19,
+          "priceMax": 20,
+          "caloriesText": "1,183 kcal",
+          "calories": 1183,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Puy Lentil & Vegetable Cottage Pie",
+          "description": "Savoury Puy lentil and vegetable filling topped with carrot and sweet potato mash, served with roasted carrots and long-stem broccoli.",
+          "priceText": "£17.00–£18.00",
+          "priceMin": 17,
+          "priceMax": 18,
+          "caloriesText": "569 kcal",
+          "calories": 569,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Traditional Steak & Kidney Pie",
+          "description": "Tender beef brisket and ox kidney in a traditional steamed suet pastry with mash, carrots, and gravy (London/selected sites).",
+          "priceText": "£21.00",
+          "priceMin": 21,
+          "priceMax": 21,
+          "caloriesText": "1,119 kcal",
+          "calories": 1119,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Duck & Wild Mushroom Pie",
+          "description": "British Pie Awards Best Game Pie winner filled with duck and wild mushrooms in a rich red wine sauce.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "1,163 kcal",
+          "calories": 1163,
+          "dietary": [],
+          "tags": [
+            "Award Winner"
+          ]
+        },
+        {
+          "name": "Fisherman's Pie",
+          "description": "Cod, salmon, and king prawns in a creamy white wine sauce topped with mature Cheddar mash and a crispy battered oyster, with roasted carrots and long-stem broccoli.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "970 kcal",
+          "calories": 970,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "title": "Pub Classics & Mains",
+      "description": "Traditional British pub mains including Nicholson's Pale Ale battered fish and chips, 21-day-aged steaks, and hearty comfort dishes.",
+      "items": [
+        {
+          "name": "Nicholson's Fish & Chips",
+          "description": "Hand-battered haddock in Nicholson's Pale Ale batter served with chunky chips, mushy peas, and tartare sauce.",
+          "priceText": "£20.50–£21.50",
+          "priceMin": 20.5,
+          "priceMax": 21.5,
+          "caloriesText": "911 kcal",
+          "calories": 911,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ocean Fish & Chips",
+          "description": "Hand-battered haddock and breaded wholetail Scottish scampi served with chunky chips, mushy peas, and tartare sauce.",
+          "priceText": "£23.00–£24.00",
+          "priceMin": 23,
+          "priceMax": 24,
+          "caloriesText": "1,115 kcal",
+          "calories": 1115,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "8oz Chargrilled Sirloin Steak",
+          "description": "21-day-aged sirloin steak served with chunky chips, watercress, and peppercorn or bone marrow Béarnaise sauce.",
+          "priceText": "£27.00–£28.50",
+          "priceMin": 27,
+          "priceMax": 28.5,
+          "caloriesText": "1,095 kcal",
+          "calories": 1095,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sausage & Mash",
+          "description": "British pork sausages on buttery mash with caramelised onion gravy (vegetarian option available).",
+          "priceText": "£16.50–£17.50",
+          "priceMin": 16.5,
+          "priceMax": 17.5,
+          "caloriesText": "1,207 kcal",
+          "calories": 1207,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Garlic Chicken Schnitzel",
+          "description": "Crispy breaded chicken schnitzel topped with garlic butter and served with skin-on fries and fresh watercress.",
+          "priceText": "£17.00–£18.00",
+          "priceMin": 17,
+          "priceMax": 18,
+          "caloriesText": "1,253 kcal",
+          "calories": 1253,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mac & Cheese",
+          "description": "Creamy baked macaroni cheese served with garlic ciabatta and house salad.",
+          "priceText": "£16.50–£17.50",
+          "priceMin": 16.5,
+          "priceMax": 17.5,
+          "caloriesText": "1,099 kcal",
+          "calories": 1099,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Caesar Salad",
+          "description": "Crisp lettuce with grilled chicken, cherry tomatoes, smoked bacon, Parmesan, croutons, and Caesar dressing.",
+          "priceText": "£15.50–£16.50",
+          "priceMin": 15.5,
+          "priceMax": 16.5,
+          "caloriesText": "783 kcal",
+          "calories": 783,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pan-Roasted Salmon Fillet",
+          "description": "Pan-roasted salmon fillet with king prawns, caper and samphire butter, creamy Dauphinoise potatoes, and long-stem broccoli.",
+          "priceText": "£23.00",
+          "priceMin": 23,
+          "priceMax": 23,
+          "caloriesText": "952 kcal",
+          "calories": 952,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Burgers",
+      "description": "Served in a brioche bun with lettuce, gherkin, tomato, mayonnaise, and skin-on fries (upgrade to truffle Parmesan fries for +£1.75).",
+      "items": [
+        {
+          "name": "The Nicholson's Burger",
+          "description": "Chargrilled beef patty stacked with BBQ pulled pork, cheese sauce, smoked bacon, crispy onions, hash brown, and pickled gherkin, with skin-on fries.",
+          "priceText": "£20.50–£21.00",
+          "priceMin": 20.5,
+          "priceMax": 21,
+          "caloriesText": "1,499 kcal",
+          "calories": 1499,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Classic Cheese & Bacon Burger",
+          "description": "Chargrilled beef patty topped with smoked back bacon and mature Cheddar cheese, served with skin-on fries.",
+          "priceText": "£18.50–£19.00",
+          "priceMin": 18.5,
+          "priceMax": 19,
+          "caloriesText": "1,290 kcal",
+          "calories": 1290,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Buttermilk Chicken Burger",
+          "description": "Crispy buttermilk chicken breast topped with smoked bacon, Cheddar cheese, and smoked garlic aioli, served with skin-on fries.",
+          "priceText": "£19.00–£19.50",
+          "priceMin": 19,
+          "priceMax": 19.5,
+          "caloriesText": "1,388 kcal",
+          "calories": 1388,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Spinach & Falafel Burger",
+          "description": "Spinach and falafel patty with pink pickled onions, plant-based slice, baked mushroom, and tomato salsa, served with skin-on fries (vegan option available).",
+          "priceText": "£18.00–£18.50",
+          "priceMin": 18,
+          "priceMax": 18.5,
+          "caloriesText": "1,015 kcal",
+          "calories": 1015,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Bourbon-Glazed Gammon Shank",
+          "description": "Slow-cooked gammon shank glazed in bourbon sauce with chunky chips, free-range fried egg, and pineapple ketchup.",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "1,044 kcal",
+          "calories": 1044,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "title": "Weekday Sandwiches",
+      "description": "Served Monday to Friday from 12:00pm to 4:00pm with your choice of skin-on fries, chunky chips, or house salad.",
+      "items": [
+        {
+          "name": "Chargrilled Sirloin Steak Sandwich",
+          "description": "21-day-aged sirloin steak served medium in rustic ciabatta with caramelised red onions, horseradish sauce, and watercress.",
+          "priceText": "£13.00–£14.00",
+          "priceMin": 13,
+          "priceMax": 14,
+          "caloriesText": "660 kcal",
+          "calories": 660,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Fish Finger Sandwich",
+          "description": "Nicholson's Pale Ale battered fish goujons with tartare sauce served in a brioche bun.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "514 kcal",
+          "calories": 514,
+          "dietary": [],
+          "tags": [
+            "Lunch",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Buttermilk Chicken Sandwich",
+          "description": "Buttermilk fried chicken with Gochujang mayo, little gem lettuce, pickled pink onions, and crunchy slaw on rustic ciabatta.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "772 kcal",
+          "calories": 772,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Nicholson's Club Sandwich",
+          "description": "Triple-decker toasted farmhouse sandwich filled with grilled chicken breast, crispy smoked back bacon, lettuce, tomato, and mayonnaise.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "925 kcal",
+          "calories": 925,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Grilled Halloumi Sandwich",
+          "description": "Grilled halloumi with roasted red peppers and basil pesto on rustic ciabatta.",
+          "priceText": "£9.75",
+          "priceMin": 9.75,
+          "priceMax": 9.75,
+          "caloriesText": "673 kcal",
+          "calories": 673,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fries-and-sides",
+      "title": "Fries & Sides",
+      "description": "Pub sides, loaded fries, and vegetables to accompany mains or share over a pint.",
+      "items": [
+        {
+          "name": "Skin-On Fries",
+          "description": "Crispy seasoned skin-on fries.",
+          "priceText": "£5.00–£5.50",
+          "priceMin": 5,
+          "priceMax": 5.5,
+          "caloriesText": "501 kcal",
+          "calories": 501,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chunky Chips",
+          "description": "Thick-cut pub chips.",
+          "priceText": "£5.00–£5.50",
+          "priceMin": 5,
+          "priceMax": 5.5,
+          "caloriesText": "423 kcal",
+          "calories": 423,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle & Parmesan Fries",
+          "description": "Skin-on fries finished with truffle oil and grated Parmesan.",
+          "priceText": "£6.75–£7.25",
+          "priceMin": 6.75,
+          "priceMax": 7.25,
+          "caloriesText": "707 kcal",
+          "calories": 707,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheddar & BBQ Pulled Pork Fries",
+          "description": "Skin-on fries loaded with melted Cheddar and BBQ pulled pork.",
+          "priceText": "£6.75–£7.25",
+          "priceMin": 6.75,
+          "priceMax": 7.25,
+          "caloriesText": "822 kcal",
+          "calories": 822,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mac & Cheese Side",
+          "description": "Side portion of baked macaroni cheese.",
+          "priceText": "£5.50–£6.00",
+          "priceMin": 5.5,
+          "priceMax": 6,
+          "caloriesText": "405 kcal",
+          "calories": 405,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Ciabatta",
+          "description": "Warm rustic ciabatta brushed with garlic butter.",
+          "priceText": "£4.50–£5.00",
+          "priceMin": 4.5,
+          "priceMax": 5,
+          "caloriesText": "422 kcal",
+          "calories": 422,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Long-Stem Broccoli",
+          "description": "Tender steamed long-stem broccoli.",
+          "priceText": "£4.50–£5.00",
+          "priceMin": 4.5,
+          "priceMax": 5,
+          "caloriesText": "114 kcal",
+          "calories": 114,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Salad",
+          "description": "Fresh mixed leaves with a pineapple and lemongrass dressing.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "40 kcal",
+          "calories": 40,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "puddings-and-hot-drinks",
+      "title": "Puddings & Hot Drinks",
+      "description": "Classic British pub puddings alongside barista coffees and teas.",
+      "items": [
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Warm date sponge pudding in rich toffee sauce served with Bourbon vanilla ice cream.",
+          "priceText": "£7.50–£8.00",
+          "priceMin": 7.5,
+          "priceMax": 8,
+          "caloriesText": "725 kcal",
+          "calories": 725,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Triple Chocolate Brownie",
+          "description": "Warm rich chocolate brownie served with Bourbon vanilla ice cream.",
+          "priceText": "£7.50–£8.00",
+          "priceMin": 7.5,
+          "priceMax": 8,
+          "caloriesText": "882 kcal",
+          "calories": 882,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple & Cinnamon Crumble Pie",
+          "description": "Warm vegan apple and cinnamon crumble pie served with mixed berry coulis and plant-based custard.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "544 kcal",
+          "calories": 544,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crème Brûlée",
+          "description": "Silky vanilla custard with a caramelised sugar crust served with buttery shortbread biscuits.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "576 kcal",
+          "calories": 576,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bourbon Vanilla Ice Cream",
+          "description": "Scoops of Bourbon vanilla ice cream finished with chocolate sauce.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "772 kcal",
+          "calories": 772,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso topped with steamed milk and velvety foam.",
+          "priceText": "£3.75–£4.25",
+          "priceMin": 3.75,
+          "priceMax": 4.25,
+          "caloriesText": "119 kcal",
+          "calories": 119,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth espresso with steamed milk.",
+          "priceText": "£3.75–£4.25",
+          "priceMin": 3.75,
+          "priceMax": 4.25,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Rich espresso with micro-foamed milk.",
+          "priceText": "£3.75–£4.25",
+          "priceMin": 3.75,
+          "priceMax": 4.25,
+          "caloriesText": "72 kcal",
+          "calories": 72,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Tea",
+          "description": "Traditional pot of English breakfast tea.",
+          "priceText": "£3.50–£3.95",
+          "priceMin": 3.5,
+          "priceMax": 3.95,
+          "caloriesText": "39 kcal",
+          "calories": 39,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-and-app-rewards",
+      "title": "Nicholson's Pubs App, Loyalty Rewards & Value Deals",
+      "paragraphs": [
+        "Registering on the Nicholson's Pubs app unlocks a welcome voucher for a complimentary drink (such as a pint of cask ale, G&T, or soft drink) along with visit-based loyalty milestones. Guests who log eight visits within a year unlock tiered rewards including a free drink at visit 4, £5 off a £15 spend at visit 6, and a 20% discount pass after visit 8.",
+        "For groups and casual diners, the Bar Snacks bundle (any 3 for £20–£21 or 5 for £30–£31) and the Monday–Friday 12pm–4pm sandwich menu (£9.75–£14.00 with fries, chips, or salad) offer the strongest value outside of main-course dining."
+      ],
+      "bullets": [
+        "Bar Snacks deal: Any 3 for £20 (regional) / £21 (London), or 5 for £30–£31.",
+        "Weekday Lunch Sandwiches: Served Mon–Fri 12pm–4pm from £9.75 with a side.",
+        "Nicholson's Rewards App: Free welcome drink on sign-up plus visit-based rewards and pay-at-table ordering."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegetarian, Vegan & Allergen Information at Nicholson's",
+      "paragraphs": [
+        "Nicholson's publishes full calorie counts and interactive allergen filtering on every individual pub menu page. Vegan options are clearly labelled (VE) and include the Puy Lentil & Vegetable Cottage Pie, Creamy Garlic Mushrooms, Padrón Peppers, Long-Stem Broccoli, House Salad, and Apple & Cinnamon Crumble Pie, alongside vegan swaps for the Spinach & Falafel Burger.",
+        "Because Nicholson's kitchens handle gluten, dairy, and other allergens in shared fryers and preparation areas, diners with coeliac disease or severe allergies should use the online allergen filter and inform staff before ordering."
+      ],
+      "bullets": [
+        "Vegan mains and starters: Puy Lentil & Vegetable Cottage Pie (569 kcal), Creamy Garlic Mushrooms (450 kcal), and Padrón Peppers (33 kcal).",
+        "Vegetarian pub classics: Mac & Cheese, Halloumi Fries, Hand-Cut Nachos, and vegetarian Sausage & Mash on request.",
+        "Alcohol notice: Several signature pies, batters, and sauces use Nicholson's Pale Ale, wine, or spirits; dishes containing alcohol are marked on the pub menu."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal cost at Nicholson's Pubs?",
+      "answer": "Main courses and signature pies typically cost £16.50 to £23.00, with burgers priced between £18.00 and £21.00 and 8oz sirloin steaks at £27.00–£28.50. Central London pubs generally sit £1.00 to £2.00 higher per main than regional cities such as Birmingham or York."
+    },
+    {
+      "question": "Does Nicholson's serve Sunday roasts and breakfast?",
+      "answer": "Yes. Many Nicholson's pubs serve a dedicated Sunday roast menu and selected city-centre sites open from 9:00am or 10:00am with a breakfast menu. Availability varies by individual pub, so check your local pub's page before visiting."
+    },
+    {
+      "question": "What vegan and vegetarian dishes are on the Nicholson's menu?",
+      "answer": "Vegan dishes include the Puy Lentil & Vegetable Cottage Pie, Creamy Garlic Mushrooms, Padrón Peppers, House Salad, Long-Stem Broccoli, and Apple & Cinnamon Crumble Pie, plus a vegan alternative to the Spinach & Falafel Burger. Vegetarians also have Mac & Cheese, Halloumi Fries, Hand-Cut Nachos, and Sticky Toffee Pudding."
+    },
+    {
+      "question": "How does the Nicholson's Pubs app loyalty scheme work?",
+      "answer": "Downloading and registering on the Nicholson's Pubs app provides a complimentary welcome drink voucher and tracks visits. Completing 4, 6, and 8 visits within a year unlocks a free drink, £5 off a £15 spend, and a 20% discount reward respectively."
+    },
+    {
+      "question": "Are Nicholson's menus halal or gluten-free?",
+      "answer": "Nicholson's is a traditional British pub chain and does not serve halal-certified meat, and several signature dishes (including the Steak & Pale Ale Pie and Pale Ale Fish & Chips) contain alcohol. Gluten-free diners can filter dishes using the online allergen tool on each pub's menu page, though shared kitchens mean cross-contamination cannot be ruled out."
+    },
+    {
+      "question": "How many Nicholson's pubs are there in the UK?",
+      "answer": "Nicholson's operates around 80 historic pubs across the UK, with the highest concentration in central London alongside major city-centre pubs in Birmingham, Edinburgh, Glasgow, York, Manchester, Newcastle, and Liverpool."
+    }
+  ],
+  "locations": {
+    "summary": "Nicholson's operates approximately 80 historic city-centre pubs across England and Scotland as part of Mitchells & Butlers, with a large cluster in the City of London and West End plus flagship pubs in Birmingham, York, Edinburgh, Glasgow, and Newcastle. Most pubs open daily from late morning until 11:00pm or midnight, with later hours on Fridays and Saturdays.",
+    "branches": [
+      "The Dog and Duck, 18 Bateman Street, Soho, London, W1D 3AJ — Historic Soho pub with full main menu and cask ales.",
+      "Ye Olde Watling, 29 Watling Street, City of London, EC4M 9BR — Traditional City of London pub near St Paul's.",
+      "The Coal Hole, 91–92 Strand, London, WC2R 0DW — Landmark Strand pub close to Covent Garden.",
+      "The Shakespeare, Lower Temple Street, Birmingham, B2 4JD — Central Birmingham pub steps from New Street station.",
+      "Harkers, 1 St Helen's Square, York, YO1 8QN — City-centre York pub serving pies, cask ales, and pub classics."
+    ]
+  },
+  "relatedSlugs": [
+    "jd-wetherspoon",
+    "chef-and-brewer",
+    "all-bar-one",
+    "browns-brasserie"
+  ],
+  "sources": [
+    "https://www.nicholsonspubs.co.uk/foodmenu",
+    "https://www.nicholsonspubs.co.uk/restaurants/eastandwestmidlands/theshakespearelowertemplestreetbirmingham/foodmenu",
+    "https://www.nicholsonspubs.co.uk/restaurants/london/thedogandducksoholondon/foodmenu",
+    "https://www.nicholsonspubs.co.uk/rewards"
+  ],
+  "stats": {
+    "totalItems": 52,
+    "totalSections": 7,
+    "minPrice": 3.5,
+    "maxPrice": 27,
+    "avgMainPrice": 14.06,
+    "avgCalories": 714,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 24,
+    "veganCount": 6,
+    "gfCount": 0
+  }
+}

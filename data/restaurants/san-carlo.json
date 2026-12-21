@@ -1,0 +1,824 @@
+{
+  "slug": "san-carlo",
+  "legacySlug": null,
+  "name": "San Carlo",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Upscale Italian",
+    "Seafood",
+    "Fresh Pasta & Pizza"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£35–£60",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "San Carlo UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest San Carlo UK menu with 48 dishes, GBP prices across London & Manchester, seasonal specials, pasta, pizza, steaks, seafood & FAQs.",
+  "summary": "San Carlo is a family-owned upscale Italian restaurant group founded in Birmingham in 1992 and now operating flagship dining rooms in London, Manchester, Birmingham, Liverpool, Leeds, Bristol, and Cheshire. Known for vibrant regional Italian dining, hand-rolled pasta, Neapolitan-style pizzas, fresh seafood, and aged steaks, pasta and pizza mains typically cost £15.75–£24.75 while meat and fish mains range from £25.95 to £39.75.",
+  "sections": [
+    {
+      "id": "bruschette-e-pane",
+      "title": "Bruschette e Pane",
+      "description": "Artisan Italian breads, rosemary focaccia, garlic flatbreads, and toasted Altamura bruschetta.",
+      "items": [
+        {
+          "name": "Focaccia",
+          "description": "Wood-fired Italian flatbread dressed with sea salt, extra virgin olive oil, and rosemary.",
+          "priceText": "£6.49–£7.25",
+          "priceMin": 6.49,
+          "priceMax": 7.25,
+          "caloriesText": "732 kcal",
+          "calories": 732,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Bread with Garlic & Sea Salt",
+          "description": "Crisp pizza flatbread brushed with roasted garlic oil and sea salt.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "228 kcal",
+          "calories": 228,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Bread with Tomato",
+          "description": "Flatbread topped with rich San Marzano tomato sauce and garlic.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "790 kcal",
+          "calories": 790,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Bread with Cheese",
+          "description": "Oven-baked garlic flatbread topped with melted mozzarella.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "934 kcal",
+          "calories": 934,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bruschetta Romana",
+          "description": "Toasted Altamura bread topped with chopped Sicilian Pachino tomatoes, garlic, and olive oil.",
+          "priceText": "£7.25–£8.25",
+          "priceMin": 7.25,
+          "priceMax": 8.25,
+          "caloriesText": "379 kcal",
+          "calories": 379,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Focaccia al Tartufo",
+          "description": "Warm focaccia topped with fior di latte mozzarella and black truffle.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "1000 kcal",
+          "calories": 1000,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "antipasti",
+      "title": "Antipasti & Seasonal Starters",
+      "description": "Regional Italian starters featuring Sicilian arancini, Pugliese burrata, fried calamari, and seasonal carpaccio.",
+      "items": [
+        {
+          "name": "Arancini",
+          "description": "Crisp fried Sicilian rice balls flavoured with black truffle and Grana Padano.",
+          "priceText": "£9.75–£10.95",
+          "priceMin": 9.75,
+          "priceMax": 10.95,
+          "caloriesText": "1238 kcal",
+          "calories": 1238,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Carpaccio di Barbabietola",
+          "description": "Beetroot carpaccio with goat's cheese, asparagus, and toasted herb breadcrumbs in a yuzu honey dressing.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "697 kcal",
+          "calories": 697,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Insalata di Zucca",
+          "description": "Roasted pumpkin, chestnut mushrooms, ricotta salata, toasted hazelnuts, and fresh black truffle.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "736 kcal",
+          "calories": 736,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Carpaccio di Vitello",
+          "description": "Slow-cooked thinly sliced veal with celeriac cream, wild mushrooms, Grana Padano, and fresh black truffle.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "764 kcal",
+          "calories": 764,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Calamari Fritti",
+          "description": "Deep-fried squid with fresh red chilli and homemade tartare sauce.",
+          "priceText": "£11.95–£16.75",
+          "priceMin": 11.95,
+          "priceMax": 16.75,
+          "caloriesText": "267 kcal",
+          "calories": 267,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Gamberoni alla Diavola",
+          "description": "Tiger prawns sautéed with garlic, fresh chilli, and white wine, served with toasted Altamura bread.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Gamberoni Luciana",
+          "description": "King prawns in a garlic, chilli, and tomato sauce with a touch of cream and toasted Altamura bread.",
+          "priceText": "£14.95–£18.95",
+          "priceMin": 14.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Burrata e Pomodoro",
+          "description": "Creamy burrata from Corato in Puglia served with marinated beef tomato carpaccio and fresh basil.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "428 kcal",
+          "calories": 428,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Melanzane alla Parmigiana",
+          "description": "Baked Sicilian layers of aubergine, Grana Padano, and rich tomato sauce.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fritto Misto (For 2)",
+          "description": "Sharing platter of deep-fried prawns, scallops, and calamari with garlic aioli and spicy mayo.",
+          "priceText": "£18.75–£21.95",
+          "priceMin": 18.75,
+          "priceMax": 21.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasta-e-risotto",
+      "title": "Pasta e Risotto",
+      "description": "Classic and signature Italian pasta and risotto dishes, including San Carlo's famous lobster tagliolini and truffle ravioli.",
+      "items": [
+        {
+          "name": "Penne Arrabbiata",
+          "description": "Penne pasta tossed in a spicy tomato sauce with garlic and red chilli.",
+          "priceText": "£16.95–£17.75",
+          "priceMin": 16.95,
+          "priceMax": 17.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Lasagne Emiliane",
+          "description": "Layers of fresh egg pasta with slow-cooked beef Bolognese ragù, béchamel, mozzarella, and Grana Padano.",
+          "priceText": "£17.25–£17.95",
+          "priceMin": 17.25,
+          "priceMax": 17.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Spaghetti Carbonara",
+          "description": "Spaghetti tossed with crispy pancetta, egg yolk, Grana Padano cheese, and a touch of cream.",
+          "priceText": "£18.75",
+          "priceMin": 18.75,
+          "priceMax": 18.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tagliatelle Bolognese",
+          "description": "Traditional Bologna recipe with slow-cooked rich beef ragù.",
+          "priceText": "£18.75",
+          "priceMin": 18.75,
+          "priceMax": 18.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Penne Pollo e Gamberetti",
+          "description": "Penne pasta in a creamy sauce with chicken, baby prawns, and fresh parsley.",
+          "priceText": "£18.75",
+          "priceMin": 18.75,
+          "priceMax": 18.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Risotto Zucca & Tartufo",
+          "description": "Creamy pumpkin risotto finished in a Pecorino wheel with fresh black truffle.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "990 kcal",
+          "calories": 990,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Rigatoro Affumicato & Monkfish",
+          "description": "Smoked rigatoni tossed with roasted monkfish, rich shellfish bisque, and fresh chives.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "1290 kcal",
+          "calories": 1290,
+          "dietary": [],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Tagliatelle Castagne",
+          "description": "Chestnut tagliatelle tossed with creamy wild mushrooms and shaved black truffle.",
+          "priceText": "£21.95",
+          "priceMin": 21.95,
+          "priceMax": 21.95,
+          "caloriesText": "1651 kcal",
+          "calories": 1651,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Spaghetti Gamberoni Piccanti",
+          "description": "Spaghetti with king prawns, spicy chilli, anchovies, capers, olives, fresh parsley, and San Marzano tomato.",
+          "priceText": "£21.25–£22.95",
+          "priceMin": 21.25,
+          "priceMax": 22.95,
+          "caloriesText": "608 kcal",
+          "calories": 608,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Our Famous Spaghetti Frutti di Mare",
+          "description": "Spaghetti loaded with clams, mussels, and prawns in garlic and San Marzano tomato sauce.",
+          "priceText": "£23.25–£27.25",
+          "priceMin": 23.25,
+          "priceMax": 27.25,
+          "caloriesText": "1864 kcal",
+          "calories": 1864,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ravioli Tartufo",
+          "description": "Handmade ravioli filled with pecorino cheese and truffle in a Grana Padano and truffle cream sauce.",
+          "priceText": "£24.75–£27.25",
+          "priceMin": 24.75,
+          "priceMax": 27.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tagliolini all'Aragosta",
+          "description": "San Carlo's signature pasta dish with fresh lobster, brandy, tomato, peas, and a touch of cream.",
+          "priceText": "£37.95",
+          "priceMin": 37.95,
+          "priceMax": 37.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "title": "Stone-Baked Pizza",
+      "description": "Hand-stretched Neapolitan-style pizzas topped with Sicilian tomatoes and fior di latte mozzarella.",
+      "items": [
+        {
+          "name": "Pizza Margherita",
+          "description": "Classic Italian pizza topped with San Marzano tomato sauce, fior di latte mozzarella, and oregano.",
+          "priceText": "£15.75–£16.75",
+          "priceMin": 15.75,
+          "priceMax": 16.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Quattro Stagioni",
+          "description": "Tomato sauce and fior di latte topped with mushrooms, artichokes, and sweet peppers.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pizza Pollo e Rosmarino",
+          "description": "Tomato sauce and fior di latte topped with roasted chicken, mushrooms, and fresh rosemary.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Diavola",
+          "description": "Tomato sauce and fior di latte topped with spicy Calabrian sausage, onions, and red chilli.",
+          "priceText": "£17.75–£18.50",
+          "priceMin": 17.75,
+          "priceMax": 18.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Pizza San Carlo",
+          "description": "Tomato sauce and fior di latte finished with Parma ham, wild rocket, and Grana Padano shavings.",
+          "priceText": "£17.75–£18.75",
+          "priceMin": 17.75,
+          "priceMax": 18.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pizza Burrata",
+          "description": "Tomato sauce, fior di latte, vegetarian 'nduja, roasted tomatoes, whole burrata, and basil pesto.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carne-e-pesce",
+      "title": "Carne & Pesce (Meat, Grill & Seafood)",
+      "description": "28-day aged Italian steaks, classic veal and chicken dishes, and market-fresh Mediterranean seafood.",
+      "items": [
+        {
+          "name": "Scaloppa alla Milanese",
+          "description": "Classic flattened veal escalope coated in golden breadcrumbs and pan-fried.",
+          "priceText": "£25.95–£29.95",
+          "priceMin": 25.95,
+          "priceMax": 29.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Suprema di Pollo Principessa",
+          "description": "Pan-fried chicken breast in a white wine, mushroom, and cream sauce, garnished with asparagus.",
+          "priceText": "£26.95",
+          "priceMin": 26.95,
+          "priceMax": 26.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salmone Prosecco e Gamberetti",
+          "description": "Pan-fried salmon fillet cooked with Norwegian prawns in a delicate Prosecco cream sauce.",
+          "priceText": "£28.95",
+          "priceMin": 28.95,
+          "priceMax": 28.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Monkfish in Salsa Verde",
+          "description": "Roasted monkfish served in a creamy green peppercorn and lemon sauce.",
+          "priceText": "£29.95",
+          "priceMin": 29.95,
+          "priceMax": 29.95,
+          "caloriesText": "1377 kcal",
+          "calories": 1377,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Branzino (Whole Grilled Sea Bass)",
+          "description": "Charcoal-grilled whole Mediterranean sea bass.",
+          "priceText": "£29.65–£31.50",
+          "priceMin": 29.65,
+          "priceMax": 31.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ribeye Steak (12oz)",
+          "description": "28-day aged 12oz ribeye steak grilled to order, served with garlic butter or Béarnaise sauce.",
+          "priceText": "£31.05–£34.95",
+          "priceMin": 31.05,
+          "priceMax": 34.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Slow-Braised Beef Cheek",
+          "description": "Tender braised beef cheek served with creamy mashed potatoes, red wine jus, and salsa verde.",
+          "priceText": "£35.95",
+          "priceMin": 35.95,
+          "priceMax": 35.95,
+          "caloriesText": "981 kcal",
+          "calories": 981,
+          "dietary": [],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Fillet Steak (8oz)",
+          "description": "28-day aged 8oz beef fillet grilled to order, served with garlic butter or Béarnaise sauce.",
+          "priceText": "£35.80–£39.50",
+          "priceMin": 35.8,
+          "priceMax": 39.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contorni-dolci-and-drinks",
+      "title": "Contorni (Sides), Dolci & Drinks",
+      "description": "Italian vegetable sides, truffle fries, handmade desserts, and classic soft drinks and beers.",
+      "items": [
+        {
+          "name": "Patate Fritte Tartufo",
+          "description": "Crisp French fries finished with fresh black truffle and grated Grana Padano.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Zucchine Fritte",
+          "description": "Crispy deep-fried courgette sticks.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tenderstem Broccoli",
+          "description": "Sautéed Tenderstem broccoli with garlic and red chilli.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tiramisu",
+          "description": "Classic Italian layered mascarpone cream and espresso-soaked Savoiardi sponge.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "429 kcal",
+          "calories": 429,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Torta Pistachio",
+          "description": "San Carlo's signature layered pistachio cake.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "773 kcal",
+          "calories": 773,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Affogato al Tiramisu",
+          "description": "Espresso poured over tiramisu gelato and crisp Savoiardi biscuits.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "set-menus-and-dining-tips",
+      "title": "San Carlo 1992 Set Menu & Dining Guide",
+      "paragraphs": [
+        "While San Carlo's à la carte dinner menu sits firmly in the upscale Italian tier (£35–£60+ per person with drinks), participating restaurants such as San Carlo Manchester offer the '1992 Menu' — a weekday set menu priced at £19.92 for two courses or £25.92 for three courses, celebrating the group's founding year.",
+        "Note that menu items and pricing vary slightly across the San Carlo portfolio, which includes flagship San Carlo restaurants alongside sister concepts Cicchetti (Venetian small plates), Fumo (cocktail bars and Italian plates), Alto at Selfridges London, Isola in Marylebone, and Signor Sassi in Knightsbridge."
+      ],
+      "bullets": [
+        "A discretionary 12.5% service charge is added to dine-in bills across UK venues.",
+        "A dedicated Children's Menu (Menù per Bambini) is available at family-friendly branches."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegetarian, Vegan & Gluten-Free Dining at San Carlo",
+      "paragraphs": [
+        "San Carlo's interactive online menus include allergen filters for Vegetarian, Vegan, and the 14 major allergens. Vegetarians have an extensive choice across bruschette, burrata, truffle arancini, pizzas, and truffle pastas, while vegans can choose dishes such as Focaccia, Bruschetta Romana, Penne Arrabbiata, and sautéed vegetable contorni.",
+        "Gluten-free pasta and naturally gluten-free grilled steaks, fish, and salads are widely available, though busy Italian kitchens handle wheat flour and cannot guarantee zero cross-contamination."
+      ],
+      "bullets": [
+        "Calorie figures are published on San Carlo's online interactive menus for seasonal and selected dishes, though availability varies by restaurant and delivery platform.",
+        "Halal meat availability varies by venue; confirm directly with your chosen branch before booking."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at San Carlo cost in the UK?",
+      "answer": "Starters typically range from £7.25 to £18.95, pasta and pizza mains cost £15.75 to £27.25 (with lobster tagliolini at £37.95), and steaks or seafood mains cost £25.95 to £39.50. Expect to spend £35–£60 per person for two courses and drinks, plus a discretionary 12.5% service charge."
+    },
+    {
+      "question": "Does San Carlo offer a set lunch menu?",
+      "answer": "Yes. Participating branches such as San Carlo Manchester offer the 1992 Menu at £19.92 for 2 courses or £25.92 for 3 courses, alongside seasonal festive set menus during November and December."
+    },
+    {
+      "question": "What is the dress code at San Carlo?",
+      "answer": "San Carlo restaurants recommend smart casual attire, particularly during evening dining and weekend service."
+    },
+    {
+      "question": "Does San Carlo have vegetarian, vegan, and gluten-free options?",
+      "answer": "Yes. Vegetarian highlights include Burrata e Pomodoro, Arancini, Pizza Burrata, and Ravioli Tartufo; vegan choices include Focaccia, Bruschetta Romana, Penne Arrabbiata, and vegetable sides. Gluten-free pasta and grilled fish or steaks are also available on request."
+    },
+    {
+      "question": "Is San Carlo halal?",
+      "answer": "San Carlo is not a fully halal-certified chain, and pork products such as pancetta and Parma ham are featured across the menu. Halal chicken or meat availability varies by venue, so diners should contact their chosen restaurant in advance."
+    },
+    {
+      "question": "Can you order San Carlo takeaway or delivery?",
+      "answer": "Yes. Selected UK restaurants — including San Carlo Manchester, Regent Street, Hale, Alderley Edge, and Flying Pizza Leeds — offer delivery through Deliveroo, Uber Eats, and Just Eat, though delivery menus may carry slightly different pricing from dine-in."
+    }
+  ],
+  "locations": {
+    "summary": "The San Carlo Group operates 24 venues across the UK (spanning San Carlo, Cicchetti, Fumo, Alto, Isola, Signor Sassi, Flying Pizza, Bottega, Gran Cafe, and Ciccaro) in London, Manchester, Birmingham, Liverpool, Leeds, Bristol, and Cheshire (note: San Carlo Leicester has permanently closed).",
+    "branches": [
+      "2 Regent Street, St James's, London, SW1Y 4PE — Flagship central London dining room near Piccadilly Circus.",
+      "6 Hans Road, Knightsbridge, London, SW3 1RX — Upscale Knightsbridge branch steps from Harrods.",
+      "40–42 King Street West, Manchester, M3 2WY — Iconic Manchester city-centre flagship.",
+      "4 Temple Street, Birmingham, B2 5BN — The original San Carlo restaurant opened in 1992.",
+      "41 Castle Street, Liverpool, L2 9SH — Grand city-centre Italian dining room in Liverpool.",
+      "6–7 South Parade, Leeds, LS1 5QX — Central Leeds branch near Park Row."
+    ]
+  },
+  "relatedSlugs": [
+    "carluccios",
+    "pizza-express",
+    "zizzi",
+    "ask-italian"
+  ],
+  "sources": [
+    "https://sancarlo.co.uk/menus/",
+    "https://sancarlo.co.uk/restaurants/manchester/san-carlo-manchester/",
+    "https://sancarlo.co.uk/restaurants/",
+    "https://www.ubereats.com/gb/store/san-carlo-manchester/tBEdN0_EXlG5wJay_KWHeQ",
+    "https://menuspot.uk/menu/san-carlo/"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 6,
+    "minPrice": 6.49,
+    "maxPrice": 37.95,
+    "avgMainPrice": 16.19,
+    "avgCalories": 847,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 24,
+    "veganCount": 6,
+    "gfCount": 9
+  }
+}

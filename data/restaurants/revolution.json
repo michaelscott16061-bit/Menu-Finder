@@ -1,0 +1,808 @@
+{
+  "slug": "revolution",
+  "legacySlug": null,
+  "name": "Revolution",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Cocktail Bar",
+    "Burgers & Pizza",
+    "Bottomless Brunch"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£24",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Revolution Bars UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Revolution Bars UK food menu with 48 dishes, verified GBP prices across UK venues, smash burgers, stone-baked pizzas, small plates, vegan & GF options.",
+  "summary": "Revolution is a UK cocktail bar and casual dining chain founded in 1996, known for flavoured vodka shots, cocktails, Bottomless Brunch, and an all-day comfort-food menu of double-smash burgers, stone-baked pizzas, wraps, and sharing small plates. Main dishes typically cost £9.50 to £19.50 depending on the city, with dedicated gluten-free and plant-based options across most sections plus student deals via The Party Pass.",
+  "sections": [
+    {
+      "id": "small-plates",
+      "title": "Small Plates",
+      "description": "Bar bites and sharing plates designed to pair with cocktails, including vegan fried chicken and loaded nachos.",
+      "items": [
+        {
+          "name": "Corn Ribs",
+          "description": "Crispy corn ribs tossed in tajín and garlic butter with habanero mayo and cheese.",
+          "priceText": "£6.75–£7.00",
+          "priceMin": 6.75,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheesy Garlic Bread",
+          "description": "Warm dough topped with garlic butter and melted Fior di Latte mozzarella.",
+          "priceText": "£6.25–£6.50",
+          "priceMin": 6.25,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flatbread & Dips",
+          "description": "Warm flatbread served with beetroot tzatziki, hummus, carrot, and cucumber sticks.",
+          "priceText": "£6.75–£7.00",
+          "priceMin": 6.75,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Calamari",
+          "description": "Crispy fried calamari served with garlic mayo.",
+          "priceText": "£7.00–£7.25",
+          "priceMin": 7,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Harissa Chicken Skewers",
+          "description": "Spiced harissa chicken skewers served with garlic mayo.",
+          "priceText": "£7.50–£7.75",
+          "priceMin": 7.5,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Fries",
+          "description": "Golden fried halloumi fries served with a rich tomato dipping sauce.",
+          "priceText": "£7.25–£7.50",
+          "priceMin": 7.25,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cauli Wings",
+          "description": "Crispy fried plant-based cauliflower florets.",
+          "priceText": "£6.50–£6.75",
+          "priceMin": 6.5,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rev's Fried Chicken",
+          "description": "House-made buttermilk fried chicken bites.",
+          "priceText": "£7.75–£8.00",
+          "priceMin": 7.75,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Rev's Fried Chicken (Vegan)",
+          "description": "Arley's plant-based crispy fried chicken pieces.",
+          "priceText": "£7.75–£8.00",
+          "priceMin": 7.75,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sharing Loaded Nachos",
+          "description": "Tortilla chips topped with chipotle cheese sauce, chilli vodka salsa, guacamole, sour cream, jalapeños, and coriander (add beef chilli +£3.00).",
+          "priceText": "£7.25–£7.50",
+          "priceMin": 7.25,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Vegan Sharing Loaded Nachos",
+          "description": "Sharing tortilla chips loaded with vegan cheese sauce, chilli vodka salsa, guacamole, plant-based sour cream, jalapeños, and coriander.",
+          "priceText": "£11.50–£12.00",
+          "priceMin": 11.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breads-and-wraps",
+      "title": "Breads & Wraps",
+      "description": "Toasted focaccia sandwiches, bloomer butties, and wraps, with gluten-free and vegan wrap alternatives.",
+      "items": [
+        {
+          "name": "Fried Chicken Wrap",
+          "description": "Crispy fried chicken with BBQ sauce, sour cream, lettuce, and tomato in a soft wrap (gluten-free tortilla option available).",
+          "priceText": "£11.50–£12.00",
+          "priceMin": 11.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Vegan Fried Chicken Wrap",
+          "description": "Arley's plant-based fried chicken with BBQ sauce, lettuce, and tomato (gluten-free wrap option available).",
+          "priceText": "£11.50–£12.00",
+          "priceMin": 11.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Fish Finger Butty",
+          "description": "Beer-battered fish goujons with tartare sauce, gem lettuce, and rocket in fluffy white bloomer bread.",
+          "priceText": "£11.50–£12.00",
+          "priceMin": 11.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Parm Focaccia",
+          "description": "Crispy chicken with marinara tomato sauce, garlic butter, basil, Fior di Latte mozzarella, rocket, and crispy fried onions in tomato and oregano focaccia.",
+          "priceText": "£12.00–£12.50",
+          "priceMin": 12,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Parm Focaccia",
+          "description": "Grilled halloumi with marinara tomato sauce, garlic butter, basil, Fior di Latte mozzarella, rocket, and crispy fried onions in tomato and oregano focaccia.",
+          "priceText": "£12.00–£12.50",
+          "priceMin": 12,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Steak Focaccia",
+          "description": "Rump steak with caramelised onions, chipotle cheese sauce, mustard, rocket, and crispy onions in tomato and oregano focaccia.",
+          "priceText": "£13.50–£14.00",
+          "priceMin": 13.5,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Burgers",
+      "description": "Double-smash beef burgers, fried chicken burgers, and plant-based burgers served with fries (swap to tater tots for +£1.00); most available on gluten-free buns.",
+      "items": [
+        {
+          "name": "The OG Burger",
+          "description": "Double smashed beef patties with American cheese, lettuce, pickles, and house burger sauce, served with fries (GF bun available).",
+          "priceText": "£14.00–£15.00",
+          "priceMin": 14,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Cheesy Baconator",
+          "description": "Double smashed beef patties with streaky bacon, American cheese, lettuce, pickles, and house burger sauce, served with fries (GF bun available).",
+          "priceText": "£15.50–£16.50",
+          "priceMin": 15.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Truffle Maker",
+          "description": "Double smashed beef patties with caramelised onions, mayo, blue cheese, truffle gravy, and lettuce, served with extra truffle gravy for dipping (GF bun available).",
+          "priceText": "£15.50–£16.50",
+          "priceMin": 15.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "The BBQ Bacon Burger",
+          "description": "Double smashed beef patties with streaky bacon, BBQ sauce, American cheese, and beer-battered onion ring, served with fries.",
+          "priceText": "£16.50–£17.50",
+          "priceMin": 16.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Winner Winner Chicken Burger",
+          "description": "Crispy fried chicken breast with pickles, lettuce, and mayo, served with fries (GF bun available).",
+          "priceText": "£14.00–£15.00",
+          "priceMin": 14,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Winner Winner (Vegan)",
+          "description": "Arley's plant-based fried chicken with pickles, lettuce, and vegan mayo, served with fries (GF bun available).",
+          "priceText": "£14.00–£15.00",
+          "priceMin": 14,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "The K-Pop Burger",
+          "description": "Korean-inspired fried chicken with Gochujang honey, lime slaw, Gochujang mayo, and crispy kale, served with fries.",
+          "priceText": "£15.50–£16.50",
+          "priceMin": 15.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "title": "Mains",
+      "description": "Hearty bar mains including hand-stretched flatbread kebabs, steak frites, fish and chips, and baked mac 'n' cheese.",
+      "items": [
+        {
+          "name": "Rev's Chicken Kebab",
+          "description": "Hand-stretched flatbread loaded with harissa chicken, slaw, lettuce, garlic mayo, and habanero hot sauce.",
+          "priceText": "£14.00–£14.50",
+          "priceMin": 14,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Rev's Cauli Kebab",
+          "description": "Hand-stretched flatbread loaded with crispy fried cauliflower, slaw, lettuce, garlic mayo, and habanero hot sauce.",
+          "priceText": "£14.00–£14.50",
+          "priceMin": 14,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Steak Frites",
+          "description": "8oz chargrilled rump steak served with skin-on fries and rocket (add peppercorn sauce or garlic butter +£1.00).",
+          "priceText": "£19.00–£19.50",
+          "priceMin": 19,
+          "priceMax": 19.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fish & Chips",
+          "description": "Beer-battered fish served with fries, mushy peas, and tartare sauce.",
+          "priceText": "£15.00–£15.50",
+          "priceMin": 15,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mac 'N' Cheese",
+          "description": "Creamy baked macaroni cheese served with garlic bread (add fried chicken & bacon +£3.00 or truffle mushroom +£2.50).",
+          "priceText": "£12.00–£12.50",
+          "priceMin": 12,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bowls",
+      "title": "Nourish & Buddha Bowls",
+      "description": "Lighter grain and wild-rice bowls with optional protein toppers (harissa chicken, rump steak, cauliflower, or halloumi).",
+      "items": [
+        {
+          "name": "Nourish Bowl",
+          "description": "Mixed grains with pickled cucumber and carrot, hummus, beetroot tzatziki, avocado, coriander, and warm flatbread.",
+          "priceText": "£11.00–£11.50",
+          "priceMin": 11,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Nourish Bowl (Vegan)",
+          "description": "Mixed grains with pickled carrot and cucumber, hummus, avocado, coriander, and warm flatbread.",
+          "priceText": "£11.00–£11.50",
+          "priceMin": 11,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Buddha Bowl",
+          "description": "Wild rice, edamame, pickled cucumber and carrot, spring onion, coriander, and crispy kale with soy, ginger, chilli, and sesame dressing and crispy chilli onion crunch.",
+          "priceText": "£11.00–£11.50",
+          "priceMin": 11,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "title": "Stone-Baked Pizzas",
+      "description": "Full-size pizzas (gluten-free bases available at the same price) and lighter half-size Skinny pizzas served with side salad for £1.00 less.",
+      "items": [
+        {
+          "name": "Kick Ass Marg Pizza",
+          "description": "Classic tomato and oregano sauce, Fior di Latte mozzarella, and fresh basil (GF base available).",
+          "priceText": "£9.50–£10.00",
+          "priceMin": 9.5,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kick Ass Marg Pizza (Vegan)",
+          "description": "Tomato sauce, vegan mozzarella, and fresh basil (also available on a gluten-free base).",
+          "priceText": "£9.50–£10.00",
+          "priceMin": 9.5,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Pep Talk Pizza",
+          "description": "Stone-baked pizza loaded with double pepperoni and mozzarella (GF base available).",
+          "priceText": "£12.00–£12.50",
+          "priceMin": 12,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Truff Love Pizza",
+          "description": "Bianca base topped with mushrooms, garlic, caramelised onion, and truffle oil (GF base available).",
+          "priceText": "£12.00–£12.50",
+          "priceMin": 12,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "BBQ Bird Pizza",
+          "description": "BBQ sauce base topped with Rev's fried chicken, smoky bacon, and spring onion (GF base available).",
+          "priceText": "£14.00–£14.50",
+          "priceMin": 14,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Heatwave Pizza",
+          "description": "Spicy pizza topped with double pepperoni, 'nduja, jalapeños, and habanero hot sauce (GF base available).",
+          "priceText": "£14.00–£14.50",
+          "priceMin": 14,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Gluten-free option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Fries, loaded fry upgrades, onion rings, garlic bread, and salads.",
+      "items": [
+        {
+          "name": "Fries",
+          "description": "Crispy seasoned skin-on fries (swap to tater tots +£1.00 or load with truffle, cheese & bacon, or beef chilli).",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings",
+          "description": "Portion of crispy battered onion rings.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mac 'N' Cheese Side",
+          "description": "Side bowl of creamy baked macaroni cheese.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Bread",
+          "description": "Baked dough brushed with garlic butter.",
+          "priceText": "£4.75–£5.00",
+          "priceMin": 4.75,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Salad",
+          "description": "Lettuce, tomato, cucumber, and red onion with extra virgin olive oil and lemon juice dressing.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle Loaded Fries",
+          "description": "Skin-on fries topped with truffle mayo and Italian-style hard cheese.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Sweet finishes including Revolution's signature chocolate brownie with Choc Orange vodka sauce.",
+      "items": [
+        {
+          "name": "Chocolate Brownie",
+          "description": "Warm triple chocolate brownie served with vanilla ice cream and Choc Orange vodka sauce.",
+          "priceText": "£5.50–£6.00",
+          "priceMin": 5.5,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate Brownie (Vegan)",
+          "description": "Warm vegan triple chocolate brownie served with Choc Orange vodka sauce.",
+          "priceText": "£5.50–£6.00",
+          "priceMin": 5.5,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salted Caramel Chouxnut",
+          "description": "Choux pastry doughnut served with salted caramel sauce, Biscoff crumb, and vanilla ice cream.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla Ice Cream",
+          "description": "Three scoops of creamy vanilla ice cream.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "bottomless-brunch-and-student-deals",
+      "title": "Revolution Bottomless Brunch & Student Party Pass",
+      "paragraphs": [
+        "Revolution is one of the UK's most popular venues for Bottomless Brunch, offering two hours of bottomless cocktails, prosecco, and beers alongside a brunch dish on weekends and selected weekdays (pricing and availability vary by city and licensing rules, with Scottish venues following local alcohol regulations).",
+        "University students can also join Revolution's Party Pass scheme for discounted drinks and food offers across England and Wales."
+      ],
+      "bullets": [
+        "Bottomless Brunch: Two hours of bottomless drinks paired with a brunch dish (pre-booking recommended).",
+        "Student Offers: Exclusive food and drink deals via The Party Pass at participating venues.",
+        "Skinny Pizzas: Half-size stone-baked pizzas served with a side salad for £1.00 less than full-size pizzas."
+      ]
+    },
+    {
+      "id": "vegan-gf-and-nutrition",
+      "title": "Vegan, Gluten-Free & Nutritional Information",
+      "paragraphs": [
+        "Revolution offers one of the broader vegan and gluten-free selections among UK late-night bar chains. Almost every pizza can be ordered on a gluten-free base at no extra charge, core burgers and wraps have gluten-free bun or tortilla options, and Arley's plant-based fried chicken features across small plates, wraps, and burgers.",
+        "Calorie figures are not printed inline on Revolution's web food pages, but full allergen and nutritional information is provided via the venue's interactive allergen portal and in-bar menus."
+      ],
+      "bullets": [
+        "Vegan highlights: Winner Winner Vegan Burger, Vegan Fried Chicken Wrap, Kick Ass Marg Vegan Pizza, Buddha Bowl, and Vegan Chocolate Brownie.",
+        "Gluten-free options: Dedicated GF pizza bases, GF burger buns, and GF wraps available across most of the menu (shared kitchen cross-contamination precautions apply)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does food cost at Revolution Bars in the UK?",
+      "answer": "Small plates typically cost £6.25 to £8.00, wraps and focaccias are £11.50 to £14.00, stone-baked pizzas run from £9.50 to £14.50, and double-smash or fried chicken burgers with fries are £14.00 to £17.50 depending on the city."
+    },
+    {
+      "question": "Does Revolution show calories on its online menu?",
+      "answer": "Revolution's standard web food menu pages list dishes, descriptions, prices, and vegetarian/vegan/GF markers without inline calorie counts. Full nutritional and allergen data is available through the allergen and nutritional information portal linked on each bar's menu page and on printed menus in England."
+    },
+    {
+      "question": "Does Revolution have good vegan and gluten-free options?",
+      "answer": "Yes. Vegan options include Arley's plant-based fried chicken bites, wraps, and burgers, Cauli Wings, Vegan Loaded Nachos, Buddha Bowl, vegan Kick Ass Marg pizza, and Vegan Chocolate Brownie. Most pizzas and burgers are also available with gluten-free bases or buns."
+    },
+    {
+      "question": "Does Revolution offer student discounts?",
+      "answer": "Yes. Revolution runs The Party Pass for students, unlocking discounted drinks and food offers at participating venues across England and Wales (note that promotional terms differ in Scotland)."
+    },
+    {
+      "question": "Is Revolution food halal?",
+      "answer": "Revolution does not advertise halal-certified meat across its UK bars, and some items (such as the chilli vodka salsa and Choc Orange vodka brownie sauce) contain alcohol. Vegetarian and vegan dishes are widely available."
+    },
+    {
+      "question": "How many Revolution bars are there in the UK?",
+      "answer": "Revolution operates over 20 city-centre cocktail bars across England, Wales, and Scotland (including Manchester, Liverpool, Leeds, York, Cambridge, Brighton, Cardiff, and Aberdeen)."
+    }
+  ],
+  "locations": {
+    "summary": "Revolution operates over 20 cocktail bars across major UK university cities and nightlife centres in England, Scotland, and Wales. Most venues open around 11:30am or 12:00pm for lunch and stay open until 1:00am–3:00am on weekends.",
+    "branches": [
+      "Revolution Cambridge, Downing Place, Cambridge, CB2 3DS — Multi-bar city-centre venue serving all-day food and brunch.",
+      "Revolution Liverpool Albert Dock, Unit 4M, Atlantic Pavilion, Albert Dock, Liverpool, L3 4AE — Waterfront bar and dining venue.",
+      "Revolution Aberdeen, 25 Belmont Street, Aberdeen, AB10 1JS — Central Aberdeen cocktail bar and kitchen.",
+      "Revolution Manchester Oxford Road, 90–94 Oxford Road, Manchester, M1 5WH — Original brand heartland city venue.",
+      "Revolution York, Coney Street, York, YO1 9NA — Riverside city-centre bar popular for Bottomless Brunch."
+    ]
+  },
+  "relatedSlugs": [
+    "slug-and-lettuce",
+    "all-bar-one",
+    "revolucion-de-cuba",
+    "walkabout"
+  ],
+  "sources": [
+    "https://revolution-bars.co.uk/food/",
+    "https://revolution-bars.co.uk/bar/aberdeen/menus/food-menu/",
+    "https://revolution-bars.co.uk/bar/Cambridge/menus/food-menu/",
+    "https://revolution-bars.co.uk/student-offers/"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 8,
+    "minPrice": 3.5,
+    "maxPrice": 19,
+    "avgMainPrice": 11.65,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 29,
+    "veganCount": 11,
+    "gfCount": 0
+  }
+}

@@ -1,0 +1,895 @@
+{
+  "slug": "oneills",
+  "legacySlug": null,
+  "name": "O'Neill's",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Irish Pub",
+    "Pub Grub",
+    "Sports Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£14–£22",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "O'Neill's UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest O'Neill's Irish Pubs UK menu with 58 dishes, verified GBP prices, official calorie counts, Guinness burgers, pizzas, loaded waffle fries, and deals.",
+  "summary": "O'Neill's is a lively UK Irish-themed pub chain operated by Mitchells & Butlers with over 40 city-centre pubs known for live sport, music, pints of Guinness, and hearty pub food. Main courses, burgers, pizzas, and grills typically cost £11.75 to £18.50 in London (often £1–£2 less in regional venues), alongside small-plate bundles (3 from £15–£18.50 or 5 from £23–£27), weekday lunch deals, and a 20% student discount via the O'Neill's app.",
+  "sections": [
+    {
+      "id": "small-plates-and-sharers",
+      "title": "Small Plates & Sharers",
+      "description": "Pub tapas and sharing platters; selected small plates are available as 3 from £15.00–£18.50 or 5 from £23.00–£27.00 depending on venue.",
+      "items": [
+        {
+          "name": "Crispy King Prawns",
+          "description": "Golden crispy king prawns served with a lemon wedge and Sriracha mayo dip.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "233 kcal",
+          "calories": 233,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "BBQ Pulled Beef Tacos",
+          "description": "Two tacos filled with BBQ-glazed pulled beef rib, crunchy slaw, and Sriracha mayo.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "639 kcal",
+          "calories": 639,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Houmous & Flatbread",
+          "description": "Creamy houmous topped with paprika and served with warm flatbread and cucumber sticks.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "777 kcal",
+          "calories": 777,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Panko-Breaded Calamari Strips",
+          "description": "Crispy panko-coated calamari strips served with lemon mayonnaise.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Drunken Mushrooms",
+          "description": "Beer-battered mushrooms served with a sour cream dip (contains alcohol).",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Fries",
+          "description": "Crispy fried halloumi sticks served with sweet chilli dipping sauce.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "626 kcal",
+          "calories": 626,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Shiitake Mushroom Tacos",
+          "description": "Two vegan tacos filled with seasoned shiitake mushrooms, crunchy slaw, and Ballymaloe relish.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "443 kcal",
+          "calories": 443,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "10oz Salt & Pepper Prime Chicken Wings",
+          "description": "Crispy salt and pepper chicken wings served with your choice of Blue Cheese, Buffalo Hot, BBQ, or Hot Honey dip.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "484 kcal",
+          "calories": 484,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sharing Nachos",
+          "description": "Large bowl of tortilla chips loaded with nacho cheese sauce, guacamole, salsa, sour cream, and jalapeños.",
+          "priceText": "£11.25",
+          "priceMin": 11.25,
+          "priceMax": 11.25,
+          "caloriesText": "989 kcal",
+          "calories": 989,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "30oz Chicken Wing Platter",
+          "description": "Sharing platter of salt and pepper prime chicken wings served with your choice of three dips.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "1,430 kcal",
+          "calories": 1430,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loaded-waffle-fries",
+      "title": "Loaded Waffle Fries",
+      "description": "Crunchy waffle fries topped with nacho cheese sauce, grated cheese, spring onions, Guinness BBQ sauce, crispy onions, fresh chilli, and coriander.",
+      "items": [
+        {
+          "name": "Crispy Chicken Tenders Loaded Waffle Fries",
+          "description": "Loaded Guinness BBQ and cheese waffle fries topped with crispy chicken tenders.",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "1,525 kcal",
+          "calories": 1525,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "BBQ Pulled Pork Loaded Waffle Fries",
+          "description": "Loaded Guinness BBQ and cheese waffle fries topped with slow-cooked BBQ pulled pork.",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "1,377 kcal",
+          "calories": 1377,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "BBQ Pulled Beef Rib Loaded Waffle Fries",
+          "description": "Loaded Guinness BBQ and cheese waffle fries topped with tender BBQ pulled beef rib.",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "1,385 kcal",
+          "calories": 1385,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pulled Jerk Chicken Loaded Waffle Fries",
+          "description": "Loaded Guinness BBQ and cheese waffle fries topped with pulled jerk chicken.",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "1,274 kcal",
+          "calories": 1274,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Shiitake Mushroom Loaded Waffle Fries",
+          "description": "Loaded Guinness BBQ and cheese waffle fries topped with seasoned shiitake mushrooms.",
+          "priceText": "£12.75",
+          "priceMin": 12.75,
+          "priceMax": 12.75,
+          "caloriesText": "1,310 kcal",
+          "calories": 1310,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "title": "Stone-Baked Pizzas",
+      "description": "Hand-stretched stone-baked pizzas freshly baked to order and brushed with garlic.",
+      "items": [
+        {
+          "name": "Margherita Pizza",
+          "description": "Classic tomato sauce and mozzarella base (vegan alternative available).",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "1,027 kcal",
+          "calories": 1027,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "description": "Stone-baked pizza topped with pepperoni and melted mozzarella.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "1,442 kcal",
+          "calories": 1442,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chorizo & Red Pepper Pizza",
+          "description": "Fresh chorizo and sweet red pepper with mozzarella on a tomato base.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "1,251 kcal",
+          "calories": 1251,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "BBQ Chicken Supreme Pizza",
+          "description": "Spicy pulled chicken, mozzarella, red pepper, and red onion on a BBQ sauce base.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "1,250 kcal",
+          "calories": 1250,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Ham & Mushroom Pizza",
+          "description": "Classic combination of ham, mushrooms, and mozzarella.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "1,288 kcal",
+          "calories": 1288,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Meat Feast Pizza",
+          "description": "Loaded with pulled beef rib, pepperoni, fresh chorizo, spicy pulled chicken, and mozzarella.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "1,586 kcal",
+          "calories": 1586,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Double Mushroom Pizza",
+          "description": "Vegan stone-baked pizza topped with shiitake mushrooms, red pepper, and flat mushrooms on a tomato sauce base.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "997 kcal",
+          "calories": 997,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Burgers",
+      "description": "Served in a toasted brioche linseed bun with signature burger sauce, baby gem lettuce, red onion, and seasoned chunky chips.",
+      "items": [
+        {
+          "name": "The Mighty Guinness Burger",
+          "description": "Beef patty stacked with rich Guinness BBQ sauce, melted Monterey Jack cheese, and crispy waffle fries (contains alcohol).",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "1,194 kcal",
+          "calories": 1194,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese & Bacon Burger",
+          "description": "Beef patty topped with streaky bacon and melted Monterey Jack cheese, served with chunky chips.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "1,184 kcal",
+          "calories": 1184,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Notorious P.I.G. Burger",
+          "description": "Beef patty stacked with BBQ pulled pork, melted Monterey Jack cheese, and battered onion rings.",
+          "priceText": "£15.25",
+          "priceMin": 15.25,
+          "priceMax": 15.25,
+          "caloriesText": "1,272 kcal",
+          "calories": 1272,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Blazin' Blue Beef Burger",
+          "description": "Beef patty topped with Monterey Jack cheese, Frank's RedHot Buffalo sauce, grilled flat mushroom, and blue cheese sauce.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "1,098 kcal",
+          "calories": 1098,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Hot Honey Chicken & Bacon Burger",
+          "description": "Two crispy southern-fried chicken fillets drizzled with hot honey sauce and topped with streaky bacon.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "1,191 kcal",
+          "calories": 1191,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Katsu Chicken Burger",
+          "description": "Two crispy southern-fried chicken fillets layered with melted Monterey Jack cheese and smothered in katsu curry sauce.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "1,246 kcal",
+          "calories": 1246,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Southern Chicken Ranch Burger",
+          "description": "Two crispy southern-fried chicken fillets topped with streaky bacon and creamy buttermilk ranch sauce.",
+          "priceText": "£13.75",
+          "priceMin": 13.75,
+          "priceMax": 13.75,
+          "caloriesText": "1,409 kcal",
+          "calories": 1409,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Shiitake Mushroom Vegan Burger",
+          "description": "Seasoned shiitake mushrooms topped with Violife plant-based cheese, flat mushroom, and tomato salsa, served with chunky chips.",
+          "priceText": "£11.75",
+          "priceMin": 11.75,
+          "priceMax": 11.75,
+          "caloriesText": "839 kcal",
+          "calories": 839,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "grills",
+      "title": "Grills",
+      "description": "Chargrilled steaks, mixed grills, and Guinness-glazed ribs served with classic pub accompaniments.",
+      "items": [
+        {
+          "name": "7oz Gammon Steak",
+          "description": "Chargrilled gammon steak served with a fried free-range egg, grilled pineapple, and garden peas.",
+          "priceText": "£11.50–£12.95",
+          "priceMin": 11.5,
+          "priceMax": 12.95,
+          "caloriesText": "825 kcal",
+          "calories": 825,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "8oz Rump Steak",
+          "description": "Chargrilled aged rump steak with grilled tomato, flat mushroom, garden peas, and peppercorn or BBQ sauce.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "910 kcal",
+          "calories": 910,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Guinness Glazed BBQ Ribs",
+          "description": "Full rack of ribs glazed in Guinness BBQ sauce, served with seasoned chunky chips and coleslaw (contains alcohol).",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "1,772 kcal",
+          "calories": 1772,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Classic Mixed Grill",
+          "description": "Small rump steak, half gammon steak, chicken fillet, Irish pork and leek sausage, and a fried free-range egg with grilled tomato, flat mushroom, and peas.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "1,228 kcal",
+          "calories": 1228,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mega Mixed Grill",
+          "description": "8oz rump steak, 7oz gammon steak, chicken fillet, two Irish pork and leek sausages, and a fried egg with grilled tomato, flat mushroom, and garden peas.",
+          "priceText": "£20.50",
+          "priceMin": 20.5,
+          "priceMax": 20.5,
+          "caloriesText": "1,707 kcal",
+          "calories": 1707,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "classics",
+      "title": "Irish & Pub Classics",
+      "description": "Hearty Irish-inspired comfort food and British pub staples served all day.",
+      "items": [
+        {
+          "name": "Fish & Chips",
+          "description": "Fish hand-battered in Irish Magners cider served with seasoned chunky chips, tartare sauce, and mushy peas (contains alcohol).",
+          "priceText": "£12.50–£14.75",
+          "priceMin": 12.5,
+          "priceMax": 14.75,
+          "caloriesText": "847 kcal",
+          "calories": 847,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fisherman's Platter",
+          "description": "Wholetail scampi and Irish Magners cider-battered fish with chunky chips, mushy peas, warm sourdough baguette, tartare sauce, and katsu curry sauce.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "1,495 kcal",
+          "calories": 1495,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Steak & Guinness Pie",
+          "description": "Slow-cooked beef in a rich Guinness and onion gravy in shortcrust pastry, served with mashed potato, garden peas, and gravy (contains alcohol).",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "1,116 kcal",
+          "calories": 1116,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sausage & Mash",
+          "description": "Irish pork and leek sausages on buttery mashed potato with garden peas, gravy, and crispy battered onion rings.",
+          "priceText": "£10.75–£12.25",
+          "priceMin": 10.75,
+          "priceMax": 12.25,
+          "caloriesText": "1,223 kcal",
+          "calories": 1223,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veggie Sausages & Mash",
+          "description": "Vegetarian sausages served on buttery mashed potato with garden peas, vegetarian gravy, and onion rings.",
+          "priceText": "£10.75–£12.25",
+          "priceMin": 10.75,
+          "priceMax": 12.25,
+          "caloriesText": "902 kcal",
+          "calories": 902,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Scampi & Chips",
+          "description": "Nine pieces of wholetail scampi with a lemon wedge, seasoned chunky chips, and garden peas.",
+          "priceText": "£12.50–£14.75",
+          "priceMin": 12.5,
+          "priceMax": 14.75,
+          "caloriesText": "952 kcal",
+          "calories": 952,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Smothered Chicken",
+          "description": "Two crispy southern-fried chicken fillets layered with streaky bacon, melted Monterey Jack cheese, and BBQ sauce with chips, peas, and coleslaw.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "1,647 kcal",
+          "calories": 1647,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Spinach & Mozzarella Pasta Shells",
+          "description": "Conchiglioni pasta shells stuffed with spinach, mozzarella, and Cheddar in a rich cherry tomato sauce with garlic bread.",
+          "priceText": "£13.25",
+          "priceMin": 13.25,
+          "priceMax": 13.25,
+          "caloriesText": "962 kcal",
+          "calories": 962,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sarnies-bowls-and-sides",
+      "title": "Sarnies, Rice Bowls & Sides",
+      "description": "Irish-style chicken fillet rolls, sourdough baguettes, katsu rice bowls, salads, and pub sides.",
+      "items": [
+        {
+          "name": "Chicken Fillet Roll",
+          "description": "Crispy chicken tenders with baby gem lettuce, tomato, and mayonnaise in a warm sourdough baguette.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "663 kcal",
+          "calories": 663,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Philly Steak Sandwich",
+          "description": "Grilled rump steak with red onions and mushrooms smothered in cheese sauce in a warm sourdough baguette.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "630 kcal",
+          "calories": 630,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheese & Ballymaloe Relish Baguette",
+          "description": "Monterey Jack cheese and Irish Ballymaloe relish served in a warm sourdough baguette.",
+          "priceText": "£10.25",
+          "priceMin": 10.25,
+          "priceMax": 10.25,
+          "caloriesText": "581 kcal",
+          "calories": 581,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Shiitake Mushroom Tortilla",
+          "description": "Seasoned shiitake mushrooms in a tortilla pocket with baby gem lettuce, crunchy slaw, and Ballymaloe relish.",
+          "priceText": "£10.25",
+          "priceMin": 10.25,
+          "priceMax": 10.25,
+          "caloriesText": "545 kcal",
+          "calories": 545,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Chicken Balanced Rice Bowl",
+          "description": "Sticky jasmine rice drizzled with katsu sauce, Tenderstem broccoli, spring onions, fresh chilli, coriander, and grilled chicken.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "785 kcal",
+          "calories": 785,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "House Salad",
+          "description": "Baby gem lettuce, cucumber, cherry tomatoes, red onion, adzuki beans, and black rice served on creamy houmous.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "636 kcal",
+          "calories": 636,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Waffle Fries",
+          "description": "Crispy seasoned lattice waffle fries.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "437 kcal",
+          "calories": 437,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Seasoned Chunky Chips",
+          "description": "Portion of seasoned thick-cut pub chips.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "375 kcal",
+          "calories": 375,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Bread",
+          "description": "Warm ciabatta brushed with garlic and baked until golden.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "211 kcal",
+          "calories": 211,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sweet-treats",
+      "title": "Sweet Treats",
+      "description": "Irish-inspired pub desserts featuring Baileys, Guinness, and warm classics.",
+      "items": [
+        {
+          "name": "Guinness Brownie",
+          "description": "Guinness-enriched chocolate brownie served with Irish vanilla ice cream and Belgian chocolate sauce (contains alcohol).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "683 kcal",
+          "calories": 683,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Warm sticky toffee pudding served with Irish vanilla ice cream.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "702 kcal",
+          "calories": 702,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baileys Ice Cream Sundae",
+          "description": "Irish vanilla ice cream topped with Baileys caramel sauce (contains alcohol).",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "862 kcal",
+          "calories": 862,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baileys Caramel Profiteroles",
+          "description": "Choux pastry profiteroles topped with Baileys caramel sauce and whipped cream (contains alcohol).",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "578 kcal",
+          "calories": 578,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Toffee Apple Crumble Tart",
+          "description": "Warm vegan toffee apple crumble tart served with plant-based custard.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "370 kcal",
+          "calories": 370,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tropical Semifreddo",
+          "description": "Light and creamy frozen mango and passionfruit semifreddo served chilled.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "473 kcal",
+          "calories": 473,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-student-and-app",
+      "title": "O'Neill's App, Student Discount & Pub Deals",
+      "paragraphs": [
+        "O'Neill's runs several regular value promotions across its UK estate. Downloading and registering on the O'Neill's app gives guests access to exclusive offers, a complimentary welcome drink promotion, order-and-pay at the table, and a 20% student discount on food and drink once activated with a venue promo code.",
+        "Most pubs also offer weekday lunch and drink combos, Bottomless Brunch sessions on weekends, and small-plate sharing bundles (3 from £15.00–£18.50 or 5 from £23.00–£27.00 depending on location)."
+      ],
+      "bullets": [
+        "Small Plates Bundle: 3 from £15.00 (regional) / £18.50 (central London) or 5 from £23.00–£27.00.",
+        "Student Discount: 20% off food and drink via the O'Neill's app (ask staff for the student promo code).",
+        "Breakfast & Brunch: Many sites open from 9:00am–10:00am serving Irish breakfasts and bookable Bottomless Brunch."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegan, Vegetarian & Allergen Options at O'Neill's",
+      "paragraphs": [
+        "O'Neill's lists calorie counts and an interactive allergen filter on its official UK website for every venue. Vegan (VE) options span starters, mains, sides, and desserts, including the Shiitake Mushroom Vegan Burger, Double Mushroom Pizza, Shiitake Mushroom Tacos and Tortilla, Houmous & Flatbread, House Salad, and Toffee Apple Crumble Tart.",
+        "Several signature Irish dishes—such as the Steak & Guinness Pie, Mighty Guinness Burger, Magners cider-battered Fish & Chips, and Baileys desserts—contain alcohol and are marked accordingly on the menu."
+      ],
+      "bullets": [
+        "Vegan highlights: Shiitake Mushroom Burger (839 kcal), Double Mushroom Pizza (997 kcal), and Toffee Apple Crumble Tart (370 kcal).",
+        "Allergen safety: Kitchens handle gluten, dairy, soya, and other allergens in shared spaces; always confirm allergies with staff before ordering."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does food cost at O'Neill's UK?",
+      "answer": "Most burgers, pizzas, and pub classics cost £11.75 to £15.25 in central London (and roughly £1–£2 less in regional pubs such as Brighton or Birmingham). Small plates are around £6.95–£7.95 individually or 3 from £15–£18.50, and desserts are £6.25–£6.50."
+    },
+    {
+      "question": "Does O'Neill's offer a student discount?",
+      "answer": "Yes. Students can unlock 20% off food and drink by downloading the O'Neill's app, registering an account, and entering the student promo code available from pub staff."
+    },
+    {
+      "question": "Does O'Neill's serve breakfast and bottomless brunch?",
+      "answer": "Yes, most O'Neill's pubs serve a breakfast menu in the morning featuring the Hearty Irish Breakfast, Mega Irish Breakfast, Veggie Breakfast, and Avocado on Toast, as well as bookable Bottomless Brunch packages."
+    },
+    {
+      "question": "What vegan options are on the O'Neill's menu?",
+      "answer": "Vegan options include the Shiitake Mushroom Vegan Burger, Double Mushroom Pizza, vegan Margherita alternative, Shiitake Mushroom Tacos, Shiitake Mushroom Tortilla, Houmous & Flatbread, House Salad, Garlic Bread, and Toffee Apple Crumble Tart."
+    },
+    {
+      "question": "Is O'Neill's halal or gluten-free?",
+      "answer": "O'Neill's does not serve halal-certified meat, and several flagship dishes use Guinness, Magners cider, or Baileys. Diners avoiding gluten can use the official online allergen filter for each pub, though cross-contamination in shared kitchens cannot be eliminated."
+    },
+    {
+      "question": "How many O'Neill's pubs are there in the UK?",
+      "answer": "O'Neill's operates over 40 pubs across the UK (around 45–49 sites), located primarily in major city centres including London, Birmingham, Bristol, Cardiff, Brighton, Liverpool, and Southampton."
+    }
+  ],
+  "locations": {
+    "summary": "O'Neill's operates over 40 Irish-themed pubs across England, Scotland, and Wales as part of Mitchells & Butlers, concentrated in busy city centres and nightlife districts. Food is typically served daily until 10:00pm, with pubs staying open later for live sport and music.",
+    "branches": [
+      "O'Neill's Carnaby Street, 37–38 Great Marlborough Street, London, W1F 7JF — Central Soho flagship near Oxford Circus.",
+      "O'Neill's King's Cross, 73–77 Euston Road, London, NW1 2QS — Large London pub opposite St Pancras International.",
+      "O'Neill's Broad Street, Broad Street, Birmingham, B1 2HG — High-capacity city-centre venue in Birmingham.",
+      "O'Neill's Brighton, Union Street, South Lanes, Brighton, BN1 1HA — Central Brighton pub serving breakfast, main menu, and late-night drinks.",
+      "O'Neill's Southampton, 130–132 Above Bar Street, Southampton, SO14 7DU — Popular city-centre Irish pub and sports bar."
+    ]
+  },
+  "relatedSlugs": [
+    "jd-wetherspoon",
+    "walkabout",
+    "belushis",
+    "nicholsons"
+  ],
+  "sources": [
+    "https://www.oneills.co.uk/mainmenu",
+    "https://www.oneills.co.uk/national-search/london/carnaby-street/mainmenu",
+    "https://www.oneills.co.uk/national-search/south-east/brighton/lunchanddrink",
+    "https://www.oneills.co.uk/app"
+  ],
+  "stats": {
+    "totalItems": 58,
+    "totalSections": 8,
+    "minPrice": 3.5,
+    "maxPrice": 20.5,
+    "avgMainPrice": 12.29,
+    "avgCalories": 960,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 23,
+    "veganCount": 8,
+    "gfCount": 0
+  }
+}

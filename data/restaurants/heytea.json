@@ -1,0 +1,661 @@
+{
+  "slug": "heytea",
+  "legacySlug": null,
+  "name": "HEYTEA",
+  "cuisine": "Bubble Tea",
+  "cuisineSlug": "bubble-tea",
+  "subCuisines": [
+    "Cheese Tea",
+    "Fruit Tea",
+    "Matcha",
+    "Milk Tea"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£7–£10",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "HEYTEA UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the HEYTEA UK menu with 36 drinks and extras, GBP prices, calorie counts, matcha lattes, cheese cloud teas, fruit Booms, and UK store locations.",
+  "summary": "HEYTEA is the Guangdong-founded modern tea chain famous for pioneering salted dairy cheese cloud foam and fresh-fruit tea blends. Since debuting in London's Soho in August 2023, it has expanded across London, Manchester, Birmingham, Leeds, Liverpool, Edinburgh, Glasgow, and Southampton, with pure teas from £3.99–£5.20 and signature fruit, matcha, and bobo drinks typically £6.49–£9.99.",
+  "sections": [
+    {
+      "id": "matcha",
+      "title": "Matcha",
+      "description": "Finely milled 1,000-mesh matcha drinks layered with fresh milk, coconut water, matcha mochi, or signature cloud foam.",
+      "items": [
+        {
+          "name": "Triple Supreme Matcha Latte",
+          "description": "1,000-mesh matcha blended with real milk, matcha mochi, lightly sweetened matcha jelly, and creamy cheese cloud.",
+          "priceText": "£7.90–£7.99",
+          "priceMin": 7.9,
+          "priceMax": 7.99,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Cloud Coconut Blue",
+          "description": "Coconut water and coconut milk tinted naturally with blue spirulina, layered over coconut jelly and topped with matcha cloud.",
+          "priceText": "£7.90–£7.99",
+          "priceMin": 7.9,
+          "priceMax": 7.99,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Supreme Matcha Latte",
+          "description": "Finely ground matcha whisked into fresh milk and finished with a light matcha cloud layer.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cloud Matcha Latte",
+          "description": "1,000-mesh matcha blended with fresh milk and topped with HEYTEA's salted Original Cheese Cloud.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Cloud Jasmine Latte",
+          "description": "Floral jasmine tea latte crowned with an earthy whipped matcha cloud topping.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "260 kcal",
+          "calories": 260,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fruit-tea-and-boom",
+      "title": "Fruit Tea & Boom Series",
+      "description": "Freshly crushed fruit, citrus slices, and pulp blended with brewed jasmine green tea; note that coconut and sago Booms may contain dairy.",
+      "items": [
+        {
+          "name": "Coconut Mango Boom",
+          "description": "Fresh ripe mango blended with coconut milk, jasmine tea, and springy sago pearls (contains dairy).",
+          "priceText": "£6.99–£9.90",
+          "priceMin": 6.99,
+          "priceMax": 9.9,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Mango Grapefruit Boom",
+          "description": "Sweet mango and sharp ruby grapefruit pulp layered with jasmine green tea and sago (contains dairy).",
+          "priceText": "£7.90–£9.20",
+          "priceMin": 7.9,
+          "priceMax": 9.2,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Oat Mango Boom",
+          "description": "Fresh mango fruit tea blended with creamy oat milk and sago pearls.",
+          "priceText": "£9.20",
+          "priceMin": 9.2,
+          "priceMax": 9.2,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Crisp Grape Boom",
+          "description": "Peeled, crushed seedless green grapes shaken with freshly brewed jasmine green tea.",
+          "priceText": "£8.70–£10.70",
+          "priceMin": 8.7,
+          "priceMax": 10.7,
+          "caloriesText": "100 kcal",
+          "calories": 100,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Guava Green Grape",
+          "description": "Fresh red guava and crushed green grapes blended with aromatic jasmine tea.",
+          "priceText": "£8.70",
+          "priceMin": 8.7,
+          "priceMax": 8.7,
+          "caloriesText": "100 kcal",
+          "calories": 100,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Yumberry Boom",
+          "description": "Seed-free yumberries (bayberries) blended daily with fragrance-free jasmine green tea.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "90 kcal",
+          "calories": 90,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mulberry Strawberry Boom",
+          "description": "Fresh mulberries and sweet strawberries crushed with brewed jasmine tea.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "100 kcal",
+          "calories": 100,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mulberry Boom",
+          "description": "Whole mulberry pulp and mulberry juice shaken over chilled jasmine green tea.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "100 kcal",
+          "calories": 100,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Passion Fruit Blast",
+          "description": "Tangy passion fruit pulp and fresh lime slices shaken with jasmine green tea.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "70 kcal",
+          "calories": 70,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grapefruit Boom (Original)",
+          "description": "Real grapefruit slices and citrus pulp infused with green tea, a HEYTEA classic since 2016.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cloud-and-cheese-tea",
+      "title": "Cloud & Cheese Tea",
+      "description": "Fresh fruit teas and brewed jasmine teas crowned with HEYTEA's signature real-dairy salted cheese cloud foam.",
+      "items": [
+        {
+          "name": "Cloud Crisp Grape",
+          "description": "Fresh crushed seedless grapes and jasmine green tea topped with velvety cheese cloud.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "190 kcal",
+          "calories": 190,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cloud Mango",
+          "description": "Fresh mango slush and jasmine green tea finished with light cheese cloud foam.",
+          "priceText": "£7.40–£10.60",
+          "priceMin": 7.4,
+          "priceMax": 10.6,
+          "caloriesText": "180–260 kcal",
+          "calories": 180,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cloud Mulberry Strawberry",
+          "description": "Fresh mulberries and strawberry pulp over jasmine green tea with cheese cloud.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cloud Yumberry",
+          "description": "Seed-free yumberry fruit tea topped with HEYTEA's Original Cheese Cloud.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "170 kcal",
+          "calories": 170,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fluffy Cloud Yumberry",
+          "description": "Generous fruit-packed yumberry jasmine tea crowned with extra-fluffy cheese cloud.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "260 kcal",
+          "calories": 260,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fluffy Cloud Crisp Grape",
+          "description": "Peeled seedless grapes blended with jasmine green tea and topped with whipped cheese cloud.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "300 kcal",
+          "calories": 300,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fluffy Cloud Mango",
+          "description": "Ripe mango pieces blended with jasmine green tea and a generous layer of cheese cloud.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "300 kcal",
+          "calories": 300,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cloud Jasmine Tea",
+          "description": "Fragrance-free jasmine green tea topped with classic salted dairy cheese cloud.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bobo-milk-tea",
+      "title": "Bobo Milk Tea",
+      "description": "Rich real-milk teas and slow-cooked brown sugar tapioca bobo drinks made without artificial creamers.",
+      "items": [
+        {
+          "name": "Supreme Brown Sugar Bobo Milk Tea",
+          "description": "Classic black milk tea served with warm, slow-cooked brown sugar bobo pearls.",
+          "priceText": "£7.40–£7.99",
+          "priceMin": 7.4,
+          "priceMax": 7.99,
+          "caloriesText": "500 kcal",
+          "calories": 500,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Supreme Brown Sugar Bobo Milk (Original)",
+          "description": "Fresh dairy milk swirled with roasted brown sugar syrup and pearls slow-cooked for 65 minutes.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "400 kcal",
+          "calories": 400,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Supreme Brown Sugar Bobo Milk",
+          "description": "Creamy fresh milk with rich brown sugar syrup, chewy tapioca pearls, and cheese cloud.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Yingde Cheese Milk Tea",
+          "description": "Full-bodied Yingde black milk tea topped with salted cheese cloud foam.",
+          "priceText": "£7.90",
+          "priceMin": 7.9,
+          "priceMax": 7.9,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cloud Longjing Milk Tea",
+          "description": "Authentic roasted Longjing green tea blended with fresh milk and light matcha cloud.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "tea-latte-and-pure-tea",
+      "title": "Tea Lattes, Pure Tea & Superfood",
+      "description": "Lighter brewed teas, real-milk tea lattes, and HEYTEA's pressed-kale superfood tea.",
+      "items": [
+        {
+          "name": "Jasmine Tea (Pure)",
+          "description": "HEYTEA's signature pure iced jasmine green tea scented with fresh jasmine blossoms.",
+          "priceText": "£3.99–£5.20",
+          "priceMin": 3.99,
+          "priceMax": 5.2,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Jasmine Latte",
+          "description": "Seven-times scented jasmine tea blended with real dairy milk and no artificial creamers.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "140 kcal",
+          "calories": 140,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Black Tea Latte",
+          "description": "Signature brewed black tea poured over real dairy milk, available hot or iced.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Golden Oolong Yuzu",
+          "description": "Aromatic roasted oolong tea paired with bright citrus yuzu and fluffy cloud topping.",
+          "priceText": "£7.40",
+          "priceMin": 7.4,
+          "priceMax": 7.4,
+          "caloriesText": "380 kcal",
+          "calories": 380,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Kale Boost Tea",
+          "description": "Cold-pressed kale blended with green grapes, apple, chia seeds, and green tea.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Superfood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seasonal-and-extras",
+      "title": "Seasonal Specials & Extras",
+      "description": "Limited-edition UK collaborations and signature add-ons served on top or on the side.",
+      "items": [
+        {
+          "name": "Pistachio Cloud Jasmine Coconut",
+          "description": "Seasonal jasmine and coconut tea finished with creamy pistachio cloud foam (contains nuts and dairy).",
+          "priceText": "£8.70",
+          "priceMin": 8.7,
+          "priceMax": 8.7,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Vanilla Bobo Milk Tea",
+          "description": "Limited-edition vanilla-infused bobo milk tea with slow-cooked chewy pearls.",
+          "priceText": "£9.20",
+          "priceMin": 9.2,
+          "priceMax": 9.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Limited edition"
+          ]
+        },
+        {
+          "name": "Original Cheese Cloud (Add-On)",
+          "description": "Side or topping portion of HEYTEA's salted New Zealand cream-cheese, milk, and cream foam.",
+          "priceText": "£2.25",
+          "priceMin": 2.25,
+          "priceMax": 2.25,
+          "caloriesText": "100 kcal",
+          "calories": 100,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Add-on"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Cheese Cloud, Customisation & Pricing Notes",
+      "body": "HEYTEA's defining feature is its Original Cheese Cloud—whipped from real dairy cheese, milk, cream, and a pinch of salt—designed to be sipped directly through the lid alongside chilled tea. Every drink can be customised for sweetness and ice levels, and large cups typically add £1.30–£2.70 to regular prices. Because HEYTEA rotates seasonal drinks frequently and UK pricing varies between in-store counters, the HEYTEA app, and delivery platforms (Deliveroo and Uber Eats), check your local branch menu before ordering."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a drink at HEYTEA UK cost?",
+      "answer": "Pure Jasmine Tea starts around £3.99–£5.20, while most fruit teas, matcha lattes, cheese cloud teas, and bobo milk teas cost between £6.49 and £9.20 for a regular cup (up to £9.99–£10.70 for large or Fluffy Cloud editions on delivery apps)."
+    },
+    {
+      "question": "What is HEYTEA's cheese cloud made of?",
+      "answer": "HEYTEA's Original Cheese Cloud is made from real dairy cream cheese, milk, cream, and salt with no artificial creamers. It can be added to any tea for around £2.25."
+    },
+    {
+      "question": "Which HEYTEA UK drinks are vegan or dairy-free?",
+      "answer": "Pure Jasmine Tea, Kale Boost Tea, Oat Mango Boom, and fruit teas without cheese cloud or coconut-dairy blends—such as Crisp Grape Boom, Guava Green Grape, Yumberry Boom, Mulberry Boom, Passion Fruit Blast, and Grapefruit Boom—are dairy-free. Note that Coconut Mango Boom and Mango Grapefruit Boom contain dairy ingredients."
+    },
+    {
+      "question": "Is HEYTEA UK halal?",
+      "answer": "HEYTEA UK has not published an official nationwide halal certification statement. Because recipes and ingredient sourcing can vary by seasonal drink, customers with strict halal requirements should check directly with staff at their local store."
+    },
+    {
+      "question": "Where are HEYTEA stores located in the UK?",
+      "answer": "HEYTEA has around 15 UK stores across London (Soho, New Oxford Street, Holborn, Mayfair, Baker Street, Hammersmith, Canary Wharf, plus HEYTEA Lab in Chinatown), Manchester (Piccadilly Gardens and Chinatown), Birmingham, Leeds, Liverpool, Edinburgh, Glasgow, and Southampton."
+    },
+    {
+      "question": "Can I order HEYTEA for delivery in the UK?",
+      "answer": "Yes, most UK HEYTEA stores deliver via Uber Eats and Deliveroo, and you can also order ahead for collection in the HEYTEA app. Note that delivery prices are often higher than counter prices, and a few branches (such as Edinburgh South Bridge) may offer in-store service only."
+    }
+  ],
+  "locations": {
+    "summary": "HEYTEA operates around 15 UK cafés across London, Manchester, Birmingham, Leeds, Liverpool, Edinburgh, Glasgow, and Southampton, including its largest UK flagship on New Oxford Street and a HEYTEA Lab in London's Chinatown. Most branches open daily from 11:00 AM to 10:00 PM (10:00 AM in Manchester).",
+    "branches": [
+      "Unit 2, Wingate House, 93–107 Shaftesbury Avenue, Soho, London, W1D 5DA — First UK store in Chinatown/Soho.",
+      "45 New Oxford Street, Bloomsbury, London, WC1A 1BH — Largest UK flagship with indoor seating.",
+      "15 Cabot Square, Canary Wharf, London, E14 4QT — Docklands branch open daily 11:00 AM–10:00 PM.",
+      "130 Market Street, Piccadilly Gardens, Manchester, M60 1AY — Central Manchester café (plus a second store on Princess Street).",
+      "Unit 9, 23 Corporation Street, Birmingham, B2 4LP — Birmingham city-centre location.",
+      "32–33 South Bridge, Edinburgh, EH1 1LL — Scottish capital café near the Old Town."
+    ]
+  },
+  "relatedSlugs": [
+    "bubbleology",
+    "chatime",
+    "mooboo",
+    "xing-fu-tang"
+  ],
+  "sources": [
+    "https://www.heytea.com/",
+    "https://heytea-menus.com/heytea-uk-menu/",
+    "https://heyteamenuu.com/locations/heytea-menu-uk/",
+    "https://deliveroo.co.uk/menu/london/soho/heytea-soho",
+    "https://www.ubereats.com/gb/store/heytea-soho/epyaRFecVmOK7EEOCJ72QQ"
+  ],
+  "stats": {
+    "totalItems": 36,
+    "totalSections": 6,
+    "minPrice": 2.25,
+    "maxPrice": 9.99,
+    "avgMainPrice": 8.14,
+    "avgCalories": 253,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 36,
+    "veganCount": 10,
+    "gfCount": 1
+  }
+}
