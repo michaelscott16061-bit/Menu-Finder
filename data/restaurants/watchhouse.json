@@ -1,0 +1,808 @@
+{
+  "slug": "watchhouse",
+  "legacySlug": null,
+  "name": "WatchHouse",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "Speciality Coffee",
+    "All-Day Brunch",
+    "Artisan Bakery"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£8–£22",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "WatchHouse Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest WatchHouse UK menu with 44 dishes, verified GBP prices, drink calorie counts, speciality coffee, matcha, and all-day London & Bath brunch plates.",
+  "summary": "WatchHouse is a London-born Modern Coffee roaster and café group operating more than 20 Espresso Houses and sit-down Brunch Houses across London plus Bath. Speciality espresso drinks cost £4.00 to £5.40, matcha and seasonal drinks run £5.00 to £8.00, and brunch plates range from £4.80 for sourdough toast up to £17.00 for the Full House breakfast.",
+  "sections": [
+    {
+      "id": "brunch-classics",
+      "title": "House Brunch Classics",
+      "description": "Signature savoury breakfast and brunch plates served at WatchHouse Brunch Houses (including Tower Bridge, Marylebone, Covent Garden, Fitzrovia, Seven Dials, Somerset House, Hampstead Heath, Belsize Park, Spitalfields, and Bath).",
+      "items": [
+        {
+          "name": "Full House Breakfast",
+          "description": "Bacon, sausage, poached Cacklebean Farm eggs, tomato, mushrooms, sourdough toast, and House relish.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Veg House Breakfast",
+          "description": "Grilled halloumi, poached eggs, avocado, tomato, mushrooms, sourdough toast, and House relish.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salmon, Eggs & Avocado",
+          "description": "Maldon-cured smoked salmon, poached eggs, avocado, sourdough toast, and herb and lemon oil.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Avocado, Chilli & Dukkah on Sourdough",
+          "description": "Smashed avocado on sourdough toast with dukkah, pickled red chilli, and fresh coriander (add poached eggs +£3.80 or smoked salmon +£4.90).",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Eggs Florentine",
+          "description": "Poached eggs on a toasted English muffin with buttered spinach and hollandaise sauce.",
+          "priceText": "£12.80",
+          "priceMin": 12.8,
+          "priceMax": 12.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Eggs Benedict",
+          "description": "Poached eggs on a toasted English muffin with pulled ham and hollandaise sauce.",
+          "priceText": "£14.20",
+          "priceMin": 14.2,
+          "priceMax": 14.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Eggs Royale",
+          "description": "Poached eggs on a toasted English muffin with Maldon-cured smoked salmon and hollandaise sauce.",
+          "priceText": "£15.60",
+          "priceMin": 15.6,
+          "priceMax": 15.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sweetcorn & Polenta Pancakes",
+          "description": "Savoury sweetcorn and polenta pancakes topped with portobello mushrooms, avocado, roast cherry tomatoes, and House relish.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sausage & Bacon Brioche Bun",
+          "description": "Pork sausage, streaky bacon, spicy ketchup, and pickles served in a warm House brioche bun.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sweet-brunch-and-toast",
+      "title": "Sweet Plates, Toast & Bowls",
+      "description": "Sweet French toast, fruit pancakes, sourdough toast with 1829 Espresso butter, porridge, granola, and overnight oats.",
+      "items": [
+        {
+          "name": "Chocolate & Cherry French Toast",
+          "description": "House brioche French toast topped with crème fraîche, chocolate cremeux, cacao nibs, and amarena cherries.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Honey Butter Toast with Bacon",
+          "description": "Thick House brioche toasted with honey butter, crispy bacon, and maple syrup.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pancakes with Fresh Fruit",
+          "description": "Fluffy brunch pancakes topped with fresh seasonal fruit, crème fraîche, and maple syrup.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sourdough Toast & Butter",
+          "description": "Thick-cut sourdough toast with butter and choice of 1829 Espresso butter, honey, or seasonal jam.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Poached Eggs on Sourdough",
+          "description": "Poached Cacklebean Farm eggs served on thick-cut sourdough with salted butter.",
+          "priceText": "£9.60",
+          "priceMin": 9.6,
+          "priceMax": 9.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Banana Bread",
+          "description": "Toasted vegan banana bread slice (add 1829 Espresso butter +£0.50).",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Apple & Pecan Multigrain Porridge",
+          "description": "Multigrain porridge with apple compote, cinnamon, maple syrup, and candied pecans (served until 11:00 AM).",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Quinoa, Cherry & Maple Granola",
+          "description": "House granola topped with blueberry compote, fresh blueberries, and yoghurt (swap to coconut yoghurt +£1.00).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Coconut & Chia Overnight Oats",
+          "description": "Chilled coconut and chia overnight oats finished with raspberries and crunchy peanut butter.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Beans on Toast",
+          "description": "Smoky Bold Bean Co. Queen Butter Beans served warm on thick-cut sourdough toast.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "espresso-and-filter-coffee",
+      "title": "Espresso & Filter Coffee",
+      "description": "WatchHouse's house-roasted 1829 Espresso and seasonal single-origin filter coffees, brewed with Estate Dairy Jersey milk or plant milk alternatives.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Seasonal single-origin or 1829 Espresso pulled to order.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Long Black",
+          "description": "Double shot of seasonal espresso poured over hot water.",
+          "priceText": "£4.10",
+          "priceMin": 4.1,
+          "priceMax": 4.1,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Piccolo",
+          "description": "Ristretto shot topped with warm textured milk in a small glass.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "43 kcal",
+          "calories": 43,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Batch Brew",
+          "description": "Rotating daily selection of seasonal single-origin filter coffees.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Signature 1829 Espresso with silky Estate Dairy Jersey milk or plant milk.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "80 kcal",
+          "calories": 80,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth espresso with steamed milk.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "House espresso finished with velvety foam.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha",
+          "description": "1829 Espresso combined with hot chocolate and steamed milk.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "152 kcal",
+          "calories": 152,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Americano",
+          "description": "Double espresso served chilled over cold water and ice.",
+          "priceText": "£4.40",
+          "priceMin": 4.4,
+          "priceMax": 4.4,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matcha-chai-and-hot-drinks",
+      "title": "Matcha, Chai, Tea & Hot Chocolate",
+      "description": "Ceremonial-grade matcha, Good & Proper loose-leaf teas, soy chai lattes, and rich hot chocolate.",
+      "items": [
+        {
+          "name": "Good & Proper Tea",
+          "description": "Selection of loose-leaf black, green, and herbal teas.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Rich artisan hot chocolate steamed with dairy or plant milk.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "353 kcal",
+          "calories": 353,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chai Latte (Soy)",
+          "description": "Aromatic spiced chai blend steamed with soy milk.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Maple Spice Chai Latte (Soy)",
+          "description": "Warming spiced chai sweetened with maple syrup and steamed soy milk.",
+          "priceText": "£5.60",
+          "priceMin": 5.6,
+          "priceMax": 5.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Whisked ceremonial Japanese matcha with steamed milk.",
+          "priceText": "£5.70",
+          "priceMin": 5.7,
+          "priceMax": 5.7,
+          "caloriesText": "102 kcal",
+          "calories": 102,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Matcha Usucha",
+          "description": "Traditional whisked ceremonial matcha served straight with hot water.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "8 kcal",
+          "calories": 8,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Chocolate",
+          "description": "Chilled artisan chocolate milk served over ice.",
+          "priceText": "£5.20",
+          "priceMin": 5.2,
+          "priceMax": 5.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iced-drinks-and-cold-press",
+      "title": "Iced Coffee, Cold Brew & Juices",
+      "description": "Chilled espresso drinks, WatchHouse cold brew, iced matcha specials, and cold-pressed juices and smoothies.",
+      "items": [
+        {
+          "name": "Cold Brew",
+          "description": "WatchHouse slow-steeped speciality cold brew coffee.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Iced Flat White",
+          "description": "Double espresso served over chilled milk and ice.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "93 kcal",
+          "calories": 93,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Iced Latte",
+          "description": "House espresso poured over cold milk and ice.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "115 kcal",
+          "calories": 115,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Iced"
+          ]
+        },
+        {
+          "name": "Iced Mocha",
+          "description": "Chilled espresso blended with chocolate and cold milk over ice.",
+          "priceText": "£5.40",
+          "priceMin": 5.4,
+          "priceMax": 5.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Iced Matcha Latte",
+          "description": "Ceremonial matcha whisked over chilled dairy or plant milk and ice.",
+          "priceText": "£6.10",
+          "priceMin": 6.1,
+          "priceMax": 6.1,
+          "caloriesText": "133 kcal",
+          "calories": 133,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Iced"
+          ]
+        },
+        {
+          "name": "Cold Shot Soda",
+          "description": "Refreshing sparkling soda layered with a WatchHouse cold coffee shot.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Peach & Coconut Water Matcha",
+          "description": "Ceremonial matcha layered over chilled coconut water and peach.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Orange Juice",
+          "description": "Freshly chilled orange juice.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "144 kcal",
+          "calories": 144,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Press Smoothie",
+          "description": "Cold-pressed fruit and botanical smoothie by Press.",
+          "priceText": "£6.20",
+          "priceMin": 6.2,
+          "priceMax": 6.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "brunch-vs-espresso-houses",
+      "title": "Brunch Houses vs Espresso Houses",
+      "paragraphs": [
+        "WatchHouse splits its UK locations into two distinct formats. Sit-down Brunch Houses — including Tower Bridge, Marylebone, Covent Garden, Fitzrovia, Seven Dials, Somerset House, Hampstead Heath, Belsize Park, Spitalfields, and Bath — serve the full plated brunch menu alongside coffee and counter pastries.",
+        "Smaller Espresso Houses (such as Bermondsey, Borough, Bishopsgate, Canary Wharf, Fetter Lane, Hanover, Marble Arch, Millennium Bridge, Northcote Road, Parsons Green, and St John's Wood) focus on speciality espresso, filter coffee, Rarities pour-overs, pastries, and grab-and-go sandwiches."
+      ]
+    },
+    {
+      "id": "loyalty-and-dietary",
+      "title": "WatchHouse App Loyalty, Service Charge & Dietary Notes",
+      "paragraphs": [
+        "WatchHouse runs a digital loyalty programme through its mobile app where six stamps earn a complimentary drink, plus pre-ordering and allergen filtering directly in the app. All UK Houses are cashless, and sit-down Brunch Houses add a discretionary 12.5% service charge."
+      ],
+      "bullets": [
+        "Strong vegan brunch selection including Avocado, Chilli & Dukkah on Sourdough, Sweetcorn & Polenta Pancakes, House Beans on Toast, Apple & Pecan Porridge, Coconut & Chia Overnight Oats, and House Banana Bread.",
+        "Coffee and matcha calories are published for core drinks; full brunch plate calorie counts are not listed on watchhouse.com.",
+        "Kitchens are compact, so WatchHouse notes it cannot guarantee dishes are completely free from trace allergens."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a coffee or brunch cost at WatchHouse?",
+      "answer": "Espresso drinks range from £4.00 for an Espresso to £4.60 for a Flat White and £4.70 for a Latte or Cappuccino. Matcha lattes cost £5.70 hot or £6.10 iced, while sit-down brunch plates range from £4.80 for sourdough toast up to £17.00 for the Full House breakfast."
+    },
+    {
+      "question": "Which WatchHouse branches serve the full brunch menu?",
+      "answer": "Full plated brunch is served at WatchHouse's designated Brunch Houses: Tower Bridge, Marylebone, Covent Garden, Fitzrovia, Seven Dials, Somerset House, Hampstead Heath, Belsize Park, Spitalfields, and Bath. Espresso Houses serve coffee, pastries, and counter sandwiches."
+    },
+    {
+      "question": "Does WatchHouse have vegan options?",
+      "answer": "Yes. Vegan brunch dishes include Avocado, Chilli & Dukkah on Sourdough, Sweetcorn & Polenta Pancakes, House Beans on Toast, House Banana Bread, Apple & Pecan Multigrain Porridge, and Coconut & Chia Overnight Oats, alongside plant-based milks and soy chai lattes."
+    },
+    {
+      "question": "Does WatchHouse accept cash or charge a service charge?",
+      "answer": "WatchHouse UK cafés are cashless and accept card and mobile payments only. Sit-down Brunch Houses typically add a discretionary 12.5% service charge to the bill."
+    },
+    {
+      "question": "Is WatchHouse halal?",
+      "answer": "WatchHouse is not a halal-certified chain and serves pork bacon, sausage, and pulled ham on its brunch menu. Diners looking for meat-free or fish dishes can choose from clearly labelled vegetarian, vegan, and smoked salmon plates."
+    },
+    {
+      "question": "Does WatchHouse have a loyalty scheme?",
+      "answer": "Yes. Through the WatchHouse app, customers earn a stamp per coffee purchase — six stamps unlock a complimentary drink, and the app also supports click-and-collect pre-ordering."
+    }
+  ],
+  "locations": {
+    "summary": "Born in a historic 19th-century watch house on Bermondsey Street in 2014, WatchHouse operates over 20 UK Houses across London — spanning the City, West End, South Bank, Canary Wharf, and residential neighbourhoods — plus its first regional UK House in Bath. Most sites open from 7:00 AM or 7:30 AM until 6:00 PM.",
+    "branches": [
+      "37 Shad Thames, Tower Bridge, London, SE1 2NJ — Flagship Brunch House in the Cardamom Building.",
+      "199 Bermondsey Street, London, SE1 3UW — The original WatchHouse site in South East London.",
+      "28–29 Southampton Street, Covent Garden, London, WC2E 7JA — Central West End Brunch House near the Strand.",
+      "32–34 New Cavendish Street, Marylebone, London, W1G 8UE — Neighbourhood Brunch House off Marylebone High Street.",
+      "8 Old Bond Street, Bath, BA1 1BW — WatchHouse's first UK Brunch House outside London."
+    ]
+  },
+  "relatedSlugs": [
+    "gails-bakery",
+    "ole-and-steen",
+    "caffe-nero",
+    "boston-tea-party"
+  ],
+  "sources": [
+    "https://watchhouse.com/pages/brunch-menu",
+    "https://watchhouse.com/pages/locations",
+    "https://www.ezmenus.co.uk/menu/watchhouse/",
+    "https://www.menuu.co.uk/restaurants/watchhouse"
+  ],
+  "stats": {
+    "totalItems": 44,
+    "totalSections": 5,
+    "minPrice": 4,
+    "maxPrice": 17,
+    "avgMainPrice": 11.85,
+    "avgCalories": 81,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 38,
+    "veganCount": 19,
+    "gfCount": 25
+  }
+}

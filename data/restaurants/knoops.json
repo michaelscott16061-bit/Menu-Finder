@@ -1,0 +1,792 @@
+{
+  "slug": "knoops",
+  "legacySlug": null,
+  "name": "Knoops",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "Hot Chocolate Bar",
+    "Milkshakes",
+    "Artisan Chocolate Drinks"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£5–£9",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Knoops Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Knoops UK menu with 41 chocolate drinks, verified GBP prices, 28% white to 100% extra dark hot chocolates, iced chocolates, milkshakes, and vegan options.",
+  "summary": "Knoops is a British luxury chocolate café chain founded in Rye in 2013, famous for its customisable 'Knoopology' menu of more than 20 cocoa percentages from 28% White up to 100% Extra Dark, available hot, iced, or blended into milkshakes. Hot chocolates cost £4.00 to £7.90 depending on size and cocoa origin, with 38% oat-milk chocolate and all 54%+ dark chocolates naturally vegan.",
+  "sections": [
+    {
+      "id": "hot-chocolate-blends",
+      "title": "Exclusive Blend Hot Chocolates",
+      "description": "Knoops' core house-blended chocolate flakes melted into your choice of dairy or plant milk. Prices shown cover Small to Regular sizes.",
+      "items": [
+        {
+          "name": "28% White Hot Chocolate (Exclusive Blend)",
+          "description": "Balanced, creamy white chocolate blend steamed with milk of your choice.",
+          "priceText": "£4.00–£5.10",
+          "priceMin": 4,
+          "priceMax": 5.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "34% Milk Hot Chocolate (Exclusive Blend)",
+          "description": "Classic milk chocolate balancing smooth milk, cocoa, and caramel notes.",
+          "priceText": "£4.20–£5.30",
+          "priceMin": 4.2,
+          "priceMax": 5.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "54% Dark Hot Chocolate (Exclusive Blend)",
+          "description": "Well-balanced dark chocolate blend; naturally vegan when made with plant milk.",
+          "priceText": "£4.50–£5.60",
+          "priceMin": 4.5,
+          "priceMax": 5.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "70% Extra Dark Hot Chocolate (Exclusive Blend)",
+          "description": "Rich extra dark chocolate blend with a bolder, bitter cocoa profile.",
+          "priceText": "£4.60–£5.70",
+          "priceMin": 4.6,
+          "priceMax": 5.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "80% Extra Dark Hot Chocolate (Exclusive Blend)",
+          "description": "Deep, intense dark chocolate blend for lovers of bitter cocoa.",
+          "priceText": "£4.70–£5.80",
+          "priceMin": 4.7,
+          "priceMax": 5.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "100% Extra Dark Hot Chocolate (Exclusive Blend)",
+          "description": "Pure 100% cocoa extra dark chocolate with no added sugar.",
+          "priceText": "£5.49–£6.50",
+          "priceMin": 5.49,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "No added sugar",
+            "Vegan with plant milk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-origin-hot-chocolates",
+      "title": "Single Origin Hot Chocolates",
+      "description": "Distinctive single-origin chocolates from Colombia, Venezuela, Peru, Ghana, Madagascar, Uganda, the Philippines, and the Solomon Islands (Small to Regular).",
+      "items": [
+        {
+          "name": "35% Single Origin Colombia (White)",
+          "description": "Colombian white chocolate with subtle floral notes from natural cocoa butter.",
+          "priceText": "£5.30–£6.40",
+          "priceMin": 5.3,
+          "priceMax": 6.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "36% Single Origin Ghana (Milk)",
+          "description": "Ghanaian milk chocolate with intense caramel flavour, biscuity notes, and subtle earthiness.",
+          "priceText": "£6.70–£7.80",
+          "priceMin": 6.7,
+          "priceMax": 7.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "38% Single Origin Solomon Islands (Oat Milk)",
+          "description": "Non-dairy oat milk chocolate with a smooth, buttery richness.",
+          "priceText": "£6.50–£7.60",
+          "priceMin": 6.5,
+          "priceMax": 7.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "43% Single Origin Venezuela (Milk)",
+          "description": "Smooth Venezuelan milk chocolate with notes of hazelnuts and butterscotch.",
+          "priceText": "£5.30–£6.40",
+          "priceMin": 5.3,
+          "priceMax": 6.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "49% Single Origin Venezuela (Dark Milk)",
+          "description": "Rich Venezuelan dark milk chocolate with notes of molasses, pecan, and coffee.",
+          "priceText": "£6.60–£7.70",
+          "priceMin": 6.6,
+          "priceMax": 7.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "60% Single Origin Venezuela (Dark)",
+          "description": "Venezuelan dark chocolate with tasting notes of tropical fruit, walnuts, and spices.",
+          "priceText": "£6.80–£7.90",
+          "priceMin": 6.8,
+          "priceMax": 7.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "65% Single Origin Colombia (Dark)",
+          "description": "Floral Colombian dark chocolate with bright citrus and vanilla notes.",
+          "priceText": "£5.10–£6.20",
+          "priceMin": 5.1,
+          "priceMax": 6.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "68% Single Origin Madagascar (Dark)",
+          "description": "Vibrant Madagascan dark chocolate with notes of raspberry and a hint of grapefruit.",
+          "priceText": "£6.80–£7.90",
+          "priceMin": 6.8,
+          "priceMax": 7.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "72% Single Origin Peru (Extra Dark)",
+          "description": "Peruvian extra dark chocolate balancing fruity and bitter notes with hints of caramel and cashew.",
+          "priceText": "£5.40–£6.50",
+          "priceMin": 5.4,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "73% Single Origin Philippines (Extra Dark)",
+          "description": "Single-origin Philippine dark chocolate with notes of citrus, honey, and caramel.",
+          "priceText": "£5.70–£6.80",
+          "priceMin": 5.7,
+          "priceMax": 6.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "78% Single Origin Uganda (Extra Dark)",
+          "description": "Intense Ugandan cocoa with subtle hints of warm spices and nougat.",
+          "priceText": "£5.70–£7.90",
+          "priceMin": 5.7,
+          "priceMax": 7.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "85% Single Origin Colombia (Extra Dark)",
+          "description": "Floral and fruity Colombian extra dark chocolate with notes of vanilla and pepper.",
+          "priceText": "£5.50–£6.60",
+          "priceMin": 5.5,
+          "priceMax": 6.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "100% Single Origin Philippines (Extra Dark)",
+          "description": "Pure 100% Philippine cocoa with subtle notes of dates and no added sugar.",
+          "priceText": "£6.70–£7.80",
+          "priceMin": 6.7,
+          "priceMax": 7.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "No added sugar",
+            "Vegan with plant milk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iced-chocolates",
+      "title": "Iced Chocolates",
+      "description": "Lighter chilled chocolate drinks crafted from six core cocoa percentages combined with dairy or plant-based milk over ice (Small to Regular).",
+      "items": [
+        {
+          "name": "28% White Iced Chocolate",
+          "description": "Creamy 28% white chocolate blended with chilled milk and poured over ice.",
+          "priceText": "£4.20–£5.30",
+          "priceMin": 4.2,
+          "priceMax": 5.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "34% Milk Iced Chocolate",
+          "description": "Smooth 34% milk chocolate with caramel notes served cold over ice.",
+          "priceText": "£4.40–£5.50",
+          "priceMin": 4.4,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Iced"
+          ]
+        },
+        {
+          "name": "54% Dark Iced Chocolate",
+          "description": "Balanced 54% dark chocolate chilled over ice; vegan with plant milk.",
+          "priceText": "£4.70–£5.80",
+          "priceMin": 4.7,
+          "priceMax": 5.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Iced",
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "70% Extra Dark Iced Chocolate",
+          "description": "Rich 70% dark chocolate served over ice with dairy or plant milk.",
+          "priceText": "£4.80–£5.90",
+          "priceMin": 4.8,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Iced",
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "80% Extra Dark Iced Chocolate",
+          "description": "Intense 80% bitter dark chocolate poured over ice.",
+          "priceText": "£4.90–£6.00",
+          "priceMin": 4.9,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Iced",
+            "Vegan with plant milk"
+          ]
+        },
+        {
+          "name": "100% Extra Dark Iced Chocolate",
+          "description": "Unsweetened 100% extra dark chocolate served cold over ice.",
+          "priceText": "£5.60–£6.70",
+          "priceMin": 5.6,
+          "priceMax": 6.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Iced",
+            "No added sugar",
+            "Vegan with plant milk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chocolate-milkshakes",
+      "title": "Chocolate Milkshakes",
+      "description": "Thick, creamy dairy milkshakes spun with Knoops vanilla soft-serve ice cream and your chosen cocoa percentage (Small to Regular).",
+      "items": [
+        {
+          "name": "28% White Chocolate Milkshake",
+          "description": "Knoops dairy ice cream spun with 28% white chocolate.",
+          "priceText": "£5.50–£7.10",
+          "priceMin": 5.5,
+          "priceMax": 7.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "34% Milk Chocolate Milkshake",
+          "description": "Knoops dairy ice cream blended with 34% milk chocolate.",
+          "priceText": "£5.70–£7.30",
+          "priceMin": 5.7,
+          "priceMax": 7.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "54% Dark Chocolate Milkshake",
+          "description": "Dairy ice cream milkshake spun with balanced 54% dark chocolate.",
+          "priceText": "£6.20–£7.80",
+          "priceMin": 6.2,
+          "priceMax": 7.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "70% Extra Dark Chocolate Milkshake",
+          "description": "Rich dairy milkshake blended with 70% extra dark chocolate.",
+          "priceText": "£6.30–£7.90",
+          "priceMin": 6.3,
+          "priceMax": 7.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "80% Extra Dark Chocolate Milkshake",
+          "description": "Intensely cocoa-forward milkshake made with 80% dark chocolate and dairy ice cream.",
+          "priceText": "£6.40–£8.00",
+          "priceMin": 6.4,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "100% Extra Dark Chocolate Milkshake",
+          "description": "Dairy ice cream milkshake spun with pure 100% no-added-sugar dark chocolate.",
+          "priceText": "£6.90–£8.50",
+          "priceMin": 6.9,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "white-chocolate-matcha-and-kids",
+      "title": "White Chocolate Matcha & Little Knoopers",
+      "description": "Signature white chocolate matcha drinks alongside smaller hot and iced chocolates for children.",
+      "items": [
+        {
+          "name": "28% White Chocolate + Matcha",
+          "description": "Signature 28% white chocolate combined with ceremonial matcha; available hot (£5.20–£6.20), iced (£5.40–£6.40), frozen (£6.40–£7.40), or as a milkshake (£6.70–£7.70).",
+          "priceText": "£5.20–£7.70",
+          "priceMin": 5.2,
+          "priceMax": 7.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "28% White Chocolate + Matcha + Strawberry",
+          "description": "28% white chocolate and matcha topped with strawberry cold foam; available iced (£6.40–£7.40) or as a milkshake (£7.70–£8.70).",
+          "priceText": "£6.40–£8.70",
+          "priceMin": 6.4,
+          "priceMax": 8.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Limited edition"
+          ]
+        },
+        {
+          "name": "Little Knoopers 34% Milk Chocolate",
+          "description": "Child-sized 34% milk hot or iced chocolate.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Little Knoopers 54% Dark Chocolate",
+          "description": "Child-sized 54% dark hot or iced chocolate; vegan with plant milk.",
+          "priceText": "£3.30",
+          "priceMin": 3.3,
+          "priceMax": 3.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Kids",
+            "Vegan with plant milk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ice-cream-and-extras",
+      "title": "Soft-Serve Ice Cream & Knoopology Extras",
+      "description": "Knoops vanilla soft-serve and signature herbs, spices, sea salt, whipped cream, and handmade marshmallows to customise your drink.",
+      "items": [
+        {
+          "name": "Knoops Vanilla Soft-Serve",
+          "description": "Creamy vanilla soft-serve in a cone or tub topped with 28% White, 34% Milk, or 54% Dark chocolate flakes (dipped cone +£0.40).",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Extra Chocolate Flakes / Dipped Cone",
+          "description": "Additional real chocolate flake topper or chocolate-dipped cone upgrade.",
+          "priceText": "£0.40",
+          "priceMin": 0.4,
+          "priceMax": 0.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Whipped Cream (Dairy or Vegan)",
+          "description": "Swirl of freshly whipped dairy or vegan cream.",
+          "priceText": "£0.50",
+          "priceMin": 0.5,
+          "priceMax": 0.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Knoopology Herb, Spice & Fruit Extras",
+          "description": "Add-ins including Maldon sea salt, cinnamon, cardamom, chilli, nutmeg, ginger, rosemary, mint, lavender, orange, or lemon zest.",
+          "priceText": "£0.50",
+          "priceMin": 0.5,
+          "priceMax": 0.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Handmade Marshmallow",
+          "description": "Large handmade vanilla marshmallow served on top of your hot chocolate.",
+          "priceText": "£1.30",
+          "priceMin": 1.3,
+          "priceMax": 1.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Babyccino / Puppuccino",
+          "description": "Complimentary steamed milk foam cup for young children or dogs.",
+          "priceText": "£0.00",
+          "priceMin": 0,
+          "priceMax": 0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Free"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "how-knoopology-works",
+      "title": "How Knoops 'Knoopology' Customisation Works",
+      "paragraphs": [
+        "Ordering at Knoops follows a three-step process called Knoopology: first select your chocolate percentage (from 28% White through 34% and 43% Milk up to 54%–100% Dark and Extra Dark), then choose dairy or plant-based milk, and finally add optional herbs, spices, zest, sea salt, whipped cream, or a handmade marshmallow.",
+        "Knoops stores also pour espresso, flat whites, lattes, mochas, matcha, and teas alongside a rotating bakery counter (croissants, cinnamon buns, brownies, and loaf cakes), though coffee and bakery pricing varies by store and is not published centrally on knoops.com."
+      ]
+    },
+    {
+      "id": "vegan-and-nutrition",
+      "title": "Vegan Options, Allergens & Calorie Information",
+      "paragraphs": [
+        "Knoops is unusually strong for vegan hot chocolate drinkers: its 38% Solomon Islands oat-milk chocolate and every dark chocolate from 54% upwards are vegan, and vegan whipped cream is available for £0.50. Note that Knoops milkshakes are blended with dairy soft-serve ice cream."
+      ],
+      "bullets": [
+        "100% Exclusive Blend and 100% Single Origin Philippines contain no added sugar.",
+        "All drinks are prepared in an environment handling milk, gluten, soya, peanuts, and tree nuts; consult the in-store allergen guide if you have a severe allergy.",
+        "Knoops does not currently publish per-cup calorie counts on its UK drinks menu (nutritional values per 100g are provided on retail flake tubes)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a hot chocolate cost at Knoops UK?",
+      "answer": "Small exclusive-blend hot chocolates start at £4.00 (28% White) and £4.20 (34% Milk) up to £5.49 (100% Extra Dark), with Regular sizes priced £5.10 to £6.50. Single-origin hot chocolates cost £5.10 to £6.80 for Small and £6.20 to £7.90 for Regular."
+    },
+    {
+      "question": "Which Knoops hot chocolates are vegan?",
+      "answer": "According to Knoops' official UK menu, the 38% Solomon Islands oat-milk chocolate and all dark chocolates from 54% upwards (including 54%, 60%, 65%, 68%, 70%, 72%, 73%, 78%, 80%, 85%, and 100%) are vegan when prepared with plant milk. Vegan whipped cream is also available."
+    },
+    {
+      "question": "Does Knoops serve coffee and pastries as well as hot chocolate?",
+      "answer": "Yes. Knoops cafés serve espresso, Americano, latte, cappuccino, flat white, mochas (using your choice of chocolate %), teas, matcha, and a rotating range of pastries and cakes such as almond croissants, cinnamon buns, pastel de nata, and brownies."
+    },
+    {
+      "question": "Does Knoops publish calories for its drinks?",
+      "answer": "Knoops does not currently publish standardised per-cup calorie figures on its UK online café menu because drinks are heavily customised by milk type, cocoa percentage, and add-ins. Per-100g nutrition is listed on Knoops' retail chocolate flake tubes."
+    },
+    {
+      "question": "Does Knoops have a loyalty app?",
+      "answer": "Yes. The Knoops Loyalty App lets customers earn rewards on in-store drinks and access seasonal specials across UK stores."
+    },
+    {
+      "question": "Where are Knoops stores located in the UK?",
+      "answer": "Knoops operates over 25 UK stores including its original Rye flagship, London cafés in Covent Garden, Chelsea, Kensington, Knightsbridge, Notting Hill, and Richmond, plus regional cities such as Oxford, Cambridge, Brighton, Bath, Manchester, Leeds, Edinburgh, York, Chester, Cardiff, Exeter, Newcastle, Nottingham, Norwich, St Albans, Guildford, and Belfast."
+    }
+  ],
+  "locations": {
+    "summary": "Founded by Jens Knoop in Rye, East Sussex in 2013, Knoops now operates more than 25 UK chocolate cafés across London, England, Scotland, Wales, and Northern Ireland — including Covent Garden, Kensington, Oxford, Cambridge, Manchester, Leeds, Edinburgh, Cardiff, and Belfast.",
+    "branches": [
+      "2 New Row, Covent Garden, London, WC2N 4LH — Central London West End flagship.",
+      "80 High Street Kensington, London, W8 4SG — Popular West London store.",
+      "21 Turl Street, Oxford, OX1 3DQ — Historic city-centre café near Oxford colleges.",
+      "68 Cross Street, Manchester, M2 4JQ — Flagship northern café in central Manchester.",
+      "11–15 Victoria Street, Edinburgh, EH1 2HE — Old Town café in central Edinburgh."
+    ]
+  },
+  "relatedSlugs": [
+    "hotel-chocolat-cafes",
+    "gails-bakery",
+    "caffe-nero",
+    "creams-cafe"
+  ],
+  "sources": [
+    "https://knoops.com/pages/our-menu",
+    "https://knoops.com/pages/store-locations",
+    "https://www.ezmenus.co.uk/menu/knoops/"
+  ],
+  "stats": {
+    "totalItems": 41,
+    "totalSections": 6,
+    "minPrice": 0.4,
+    "maxPrice": 6.9,
+    "avgMainPrice": 6.71,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 40,
+    "veganCount": 20,
+    "gfCount": 1
+  }
+}

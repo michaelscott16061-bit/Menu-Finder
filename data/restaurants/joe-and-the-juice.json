@@ -1,0 +1,799 @@
+{
+  "slug": "joe-and-the-juice",
+  "legacySlug": null,
+  "name": "Joe & The Juice",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "Juice Bar",
+    "Sandwiches",
+    "Coffee Shop"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£19",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Joe & The Juice Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Joe & The Juice UK menu with 43 sandwiches, juices, shakes & coffee items, 2026 GBP prices, calorie counts, and vegan & GF options.",
+  "summary": "Joe & The Juice is a Copenhagen-born juice bar and café chain with over 90 UK locations, heavily concentrated in London alongside major regional cities. Best known for its toasted flatbread sandwiches like the Tunacado and JOE's Club (£9.90–£11.90) and freshly pressed 16oz juices and protein shakes (£8.50–£11.05), it also serves speciality coffee, matcha, açai bowls, and bakery snacks. Note that listed GBP prices reflect UK delivery menus (checked November 2026); in-store counter prices may be slightly lower.",
+  "sections": [
+    {
+      "id": "sandwiches",
+      "title": "Signature & Premium Sandwiches",
+      "description": "Toasted flatbread sandwiches made to order on Joe's classic bread with vegan pesto. Gluten-free bread is available on request for an additional charge.",
+      "items": [
+        {
+          "name": "Tunacado Sandwich",
+          "description": "Joe's viral toasted sandwich filled with tuna mousse, avocado, sliced tomato, and vegan pesto.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "506 kcal",
+          "calories": 506,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "JOE's Club Sandwich",
+          "description": "Grilled chicken, sliced avocado, tomato, and vegan pesto on toasted classic bread.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "529 kcal",
+          "calories": 529,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Spicy Tuna Sandwich",
+          "description": "Tuna mousse layered with jalapeños, Tabasco sauce, tomato, and vegan pesto.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "459 kcal",
+          "calories": 459,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Spicy",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Turkey Sandwich",
+          "description": "Sliced turkey breast, melted mozzarella, tomato, and vegan pesto on toasted bread.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "499 kcal",
+          "calories": 499,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Serrano Sandwich",
+          "description": "Cured Serrano ham, avocado, mozzarella, tomato, and vegan pesto.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "535 kcal",
+          "calories": 535,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Avocado Sandwich",
+          "description": "Creamy avocado, mozzarella, fresh tomato, and vegan pesto on toasted flatbread.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "542 kcal",
+          "calories": 542,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Vegan Avocado Sandwich",
+          "description": "Plant-based sandwich with sliced avocado, baby spinach, tomato, and vegan pesto.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "477 kcal",
+          "calories": 477,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "The Steak",
+          "description": "Premium toasted sandwich filled with tender steak, hard Italian-style cheese, and pickles.",
+          "priceText": "£11.90",
+          "priceMin": 11.9,
+          "priceMax": 11.9,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [],
+          "tags": [
+            "Premium",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "JOE's Spicy Caesar",
+          "description": "Chicken, turkey bacon, hard cheese, Caesar dressing, Tabasco, and peppery rocket.",
+          "priceText": "£11.90",
+          "priceMin": 11.9,
+          "priceMax": 11.9,
+          "caloriesText": "602 kcal",
+          "calories": 602,
+          "dietary": [],
+          "tags": [
+            "Premium",
+            "Spicy",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "PHAT JOE",
+          "description": "Loaded toasted sandwich with chicken, turkey, hard cheese, avocado, tomato, and honey mustard.",
+          "priceText": "£11.90",
+          "priceMin": 11.9,
+          "priceMax": 11.9,
+          "caloriesText": "644 kcal",
+          "calories": 644,
+          "dietary": [],
+          "tags": [
+            "Premium",
+            "Gluten-free option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fresh-juices",
+      "title": "Freshly Pressed Juices (16oz)",
+      "description": "Made-to-order fruit and vegetable juices pressed fresh with ice and a touch of olive oil, containing no dairy.",
+      "items": [
+        {
+          "name": "Pick Me Up",
+          "description": "Sweet, energising blend of fresh strawberries, banana, and crisp apple.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "208 kcal",
+          "calories": 208,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Prince of Green",
+          "description": "Light, crisp green juice pressed from pineapple, lemon, and cucumber.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "95 kcal",
+          "calories": 95,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Green Tonic",
+          "description": "Ultra-light savoury green juice made with kale, celery, and cucumber.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "71 kcal",
+          "calories": 71,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Go Away DOC",
+          "description": "Zesty classic juice combining fresh carrot, warming ginger, and apple.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "178 kcal",
+          "calories": 178,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hell Of A Nerve",
+          "description": "Floral, fruity blend of elderflower, strawberries, and banana.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "202 kcal",
+          "calories": 202,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iron Man",
+          "description": "Bright fruit juice blending fresh apple, strawberries, and kiwi.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "208 kcal",
+          "calories": 208,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stress Down",
+          "description": "Refreshing juice pressed with apple, strawberries, and fresh ginger.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "208 kcal",
+          "calories": 208,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sports Juice",
+          "description": "Tropical fruit blend of apple, pineapple, and passion fruit.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "241 kcal",
+          "calories": 241,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "signature-juices",
+      "title": "Signature Juices",
+      "description": "Nutrient-dense botanical and vegetable blends crafted for hydration and wellness.",
+      "items": [
+        {
+          "name": "JOE's Identity",
+          "description": "Crisp green juice pressed from kale, celery, spinach, lemon, and cucumber.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "73 kcal",
+          "calories": 73,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Hydration Station",
+          "description": "Electrolyte-rich blend of coconut water, lemon, spinach, ginger, and apple.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "184 kcal",
+          "calories": 184,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Feel Good",
+          "description": "Golden root juice pressed from carrot, turmeric, ginger, lemon, and apple.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "184 kcal",
+          "calories": 184,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Green Shield",
+          "description": "Immune-focused green blend of kale, ginger, cucumber, spinach, and apple.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "191 kcal",
+          "calories": 191,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "shakes-and-protein-blends",
+      "title": "Classic & Functional Shakes",
+      "description": "Thick 16oz blended shakes and functional protein smoothies made with dairy or plant-based drinks.",
+      "items": [
+        {
+          "name": "Power Shake",
+          "description": "Signature 16oz shake blended with strawberries, banana, and creamy vanilla milk.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "458 kcal",
+          "calories": 458,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Avo Shake",
+          "description": "Rich, velvety 16oz shake made with fresh avocado, banana, and vanilla milk.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "635 kcal",
+          "calories": 635,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Big Brain Energy",
+          "description": "Functional shake combining lion's mane blend, matcha, spinach, banana, dates, and plant drink.",
+          "priceText": "£11.05",
+          "priceMin": 11.05,
+          "priceMax": 11.05,
+          "caloriesText": "227 kcal",
+          "calories": 227,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Functional"
+          ]
+        },
+        {
+          "name": "Muscle Up",
+          "description": "High-protein shake with raw cacao, collagen and whey protein, dates, creatine, and plant drink.",
+          "priceText": "£11.05",
+          "priceMin": 11.05,
+          "priceMax": 11.05,
+          "caloriesText": "327 kcal",
+          "calories": 327,
+          "dietary": [],
+          "tags": [
+            "High protein",
+            "Functional"
+          ]
+        },
+        {
+          "name": "Trust Your Gut",
+          "description": "Gut-health functional shake blended with fruit and plant-based ingredients.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "310 kcal",
+          "calories": 310,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Functional"
+          ]
+        },
+        {
+          "name": "The Nutty",
+          "description": "Creamy, filling nut-butter protein shake blended with plant-based drink.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "527 kcal",
+          "calories": 527,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Functional"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-matcha-and-tea",
+      "title": "Coffee, Matcha & Tea",
+      "description": "Barista-made espresso drinks, oat-milk matchas, organic teas, and chilled drinks.",
+      "items": [
+        {
+          "name": "Espresso Macchiato",
+          "description": "Rich espresso shot marked with textured milk foam.",
+          "priceText": "£4.05",
+          "priceMin": 4.05,
+          "priceMax": 4.05,
+          "caloriesText": "35 kcal",
+          "calories": 35,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Americano",
+          "description": "Espresso lengthened with cold water and poured over ice.",
+          "priceText": "£4.05",
+          "priceMin": 4.05,
+          "priceMax": 4.05,
+          "caloriesText": "3 kcal",
+          "calories": 3,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla Matcha Oat Latte (16oz)",
+          "description": "Ceremonial matcha shaken with oat drink and JOE's vanilla flavouring.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Green Mandarin Tea",
+          "description": "Fragrant citrus-infused green tea served hot.",
+          "priceText": "£4.15",
+          "priceMin": 4.15,
+          "priceMax": 4.15,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sparkling Water (330ml)",
+          "description": "Chilled sparkling mineral water.",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast-bakery-and-snacks",
+      "title": "Breakfast Bowls, Bakery & Snacks",
+      "description": "Morning yoghurt and açai bowls, counter pastries, muffins, and grab-and-go protein snacks.",
+      "items": [
+        {
+          "name": "Yoghurt Bowl",
+          "description": "Greek-style yoghurt topped with berry compote, fresh blueberries, and crunchy granola.",
+          "priceText": "£5.65",
+          "priceMin": 5.65,
+          "priceMax": 5.65,
+          "caloriesText": "285 kcal",
+          "calories": 285,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Acai Bowl",
+          "description": "Organic açai smoothie base topped with sliced banana, crunchy granola, and almond butter.",
+          "priceText": "£10.60",
+          "priceMin": 10.6,
+          "priceMax": 10.6,
+          "caloriesText": "543 kcal",
+          "calories": 543,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Flaky baked butter pastry with a dark chocolate centre.",
+          "priceText": "£3.55",
+          "priceMin": 3.55,
+          "priceMax": 3.55,
+          "caloriesText": "462 kcal",
+          "calories": 462,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "Buttery croissant filled with almond cream and topped with flaked almonds.",
+          "priceText": "£3.55",
+          "priceMin": 3.55,
+          "priceMax": 3.55,
+          "caloriesText": "424 kcal",
+          "calories": 424,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blueberry Muffin",
+          "description": "Soft bakery muffin studded with juicy blueberries.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "306 kcal",
+          "calories": 306,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Muffin",
+          "description": "Rich chocolate sponge muffin with chocolate chunks.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "352 kcal",
+          "calories": 352,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "JOE's Protein Bar",
+          "description": "Grab-and-go high-protein snack bar.",
+          "priceText": "£3.05",
+          "priceMin": 3.05,
+          "priceMax": 3.05,
+          "caloriesText": "178 kcal",
+          "calories": 178,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "JOE's Vanilla Raw Bar",
+          "description": "Plant-based raw fruit-and-nut energy bar with vanilla notes.",
+          "priceText": "£3.05",
+          "priceMin": 3.05,
+          "priceMax": 3.05,
+          "caloriesText": "133 kcal",
+          "calories": 133,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pink Himalayan Salt Protein Chips",
+          "description": "Lightly salted high-protein savoury crisps.",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "94 kcal",
+          "calories": 94,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Mango Chips",
+          "description": "Dried sweet mango slices for a light fruit snack.",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "105 kcal",
+          "calories": 105,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "JOE Loyalty App, Uber One Perks & Lunch Bundles",
+      "body": "Ordering through the JOE & THE JUICE app lets you pre-order for collection and earn points and challenge rewards on every visit, with periodic new-user offers such as a free welcome coffee. In the UK, Uber One members can also claim a weekly free coffee at participating stores via the linked JOE app. For lunch, delivery bundles start around £18.40 for a classic sandwich and 16oz juice (Lunch for 1) or £36.40 for Lunch for 2."
+    },
+    {
+      "title": "Delivery vs In-Store Pricing & Dietary Notes",
+      "body": "Prices listed above are taken from UK delivery menus (checked November 2026) and may be slightly higher than walk-in counter prices. All classic and signature juices are made from fruit, vegetables, ice, and olive oil with no dairy, making them naturally vegan and gluten-free. Every toasted sandwich can be ordered on gluten-free bread on request (usually for a small surcharge), though open café kitchens cannot guarantee zero cross-contamination."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a Tunacado or JOE's Club sandwich cost in the UK?",
+      "answer": "Classic sandwiches including the Tunacado, JOE's Club, Spicy Tuna, Turkey, Serrano, Avocado, and Vegan Avocado are priced around £9.90 on UK delivery menus, while premium sandwiches (The Steak, JOE's Spicy Caesar, and PHAT JOE) cost £11.90. In-store prices can be slightly lower."
+    },
+    {
+      "question": "How many calories are in a Joe & The Juice Tunacado?",
+      "answer": "The Tunacado Sandwich on Joe's classic flatbread contains 506 kcal. The lowest-calorie sandwich on the menu is the Spicy Tuna at 459 kcal, while the Vegan Avocado Sandwich is 477 kcal and JOE's Club is 529 kcal."
+    },
+    {
+      "question": "What vegan options are on the Joe & The Juice UK menu?",
+      "answer": "All freshly pressed classic and signature juices (such as Pick Me Up, Go Away DOC, Prince of Green, and JOE's Identity) are made solely from fruit, vegetables, ice, and olive oil with no dairy. On the food menu, the Vegan Avocado Sandwich (477 kcal) is a named vegan option, and oat milk is available for coffees and matchas."
+    },
+    {
+      "question": "Does Joe & The Juice offer gluten-free bread?",
+      "answer": "Yes. Sandwiches can be prepared on gluten-free bread on request, though an extra charge may apply. Because Joe & The Juice operates open prep counters handling gluten, nuts, and dairy, it cannot guarantee an allergen-free environment for coeliac diners."
+    },
+    {
+      "question": "Is Joe & The Juice UK halal?",
+      "answer": "Joe & The Juice does not publish blanket halal certification for its UK stores, and the menu includes pork (Serrano ham). Diners seeking halal options should ask staff in-store or choose fish, vegan, or vegetarian items such as the Tunacado or Vegan Avocado Sandwich."
+    },
+    {
+      "question": "Does Joe & The Juice have a loyalty programme in the UK?",
+      "answer": "Yes. The JOE & THE JUICE app lets you collect points on in-store and click-and-collect orders, complete challenges for rewards, and redeem promotional perks such as Uber One weekly coffee offers at participating UK branches."
+    }
+  ],
+  "locations": {
+    "summary": "Joe & The Juice operates over 90 stores across the UK, including more than 65 branches in Greater London alongside regional cafés in Manchester (Cross Street, Mosley Street, Trafford Centre, and Manchester Airport), Birmingham, Brighton, Liverpool, Oxford, Cambridge, Bath, Windsor, and Guildford. Most city-centre branches open from 7:00 AM–8:00 AM until 8:00 PM–10:00 PM.",
+    "branches": [
+      "281 Regent Street, London, W1B 2HF — Busy West End flagship near Oxford Circus.",
+      "110 Buckingham Palace Road, Victoria, London, SW1W 9SA — Commuter hub café near Victoria Station.",
+      "27–28 Chalk Farm Road, Camden, London, NW1 8AG — North London store opened in 2026.",
+      "Liverpool ONE, Paradise Street, Liverpool, L1 8JQ — Central Liverpool shopping district branch.",
+      "North Audley Street, Mayfair, London, W1K 6ZJ — Popular Mayfair café."
+    ]
+  },
+  "relatedSlugs": [
+    "pret-a-manger",
+    "pure",
+    "leon",
+    "gails-bakery"
+  ],
+  "sources": [
+    "https://joeandthejuicemenu.com/",
+    "https://content.joejuice.com/signature-product/the-steak---joe-the-juices-new-premium-sandwich-rundown",
+    "https://uber-one-uk.joejuice.com/"
+  ],
+  "stats": {
+    "totalItems": 43,
+    "totalSections": 6,
+    "minPrice": 1.95,
+    "maxPrice": 11.9,
+    "avgMainPrice": 9.92,
+    "avgCalories": 319,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 34,
+    "veganCount": 20,
+    "gfCount": 19
+  }
+}

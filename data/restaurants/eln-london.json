@@ -1,0 +1,920 @@
+{
+  "slug": "eln-london",
+  "legacySlug": null,
+  "name": "EL&N London",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "Speciality Coffee",
+    "All-Day Brunch",
+    "Patisserie & Cakes"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£18–£32",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "EL&N London Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest EL&N London UK menu with 50 dishes, verified GBP prices, 100% halal dining, all-day brunch, patisserie cakes, Spanish lattes, and iced matchas.",
+  "summary": "EL&N London (Eat, Live and Nourish) is a London-born café and patisserie brand known for floral interiors, speciality Spanish lattes, ceremonial matcha drinks, all-day brunch, and display-counter cakes. Its entire UK menu is halal, with speciality coffees from £3.00 to £9.00, brunch plates around £13.00 to £15.95, and cakes typically £9.95 to £11.95.",
+  "sections": [
+    {
+      "id": "all-day-brunch",
+      "title": "All-Day Brunch & Eggs of the World",
+      "description": "Signature egg dishes, sourdough toasts, porridge, and stacked pancakes served across EL&N London's all-day cafés.",
+      "items": [
+        {
+          "name": "Smashed Avocado",
+          "description": "Smashed avocado on sourdough toast with leek oil, seeds, lime, parsley, and a poached egg.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Eggs Royale",
+          "description": "Toasted round croissant topped with smoked salmon, poached Burford Brown eggs, hollandaise sauce, leek oil, pecorino, crispy quinoa, and fresh herbs.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Eggs Florentine",
+          "description": "Toasted round croissant with spinach, poached Burford Brown eggs, hollandaise sauce, leek oil, pecorino, crispy quinoa, and fresh herbs.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Eggs Benedict",
+          "description": "Toasted round croissant with grilled halal beef ham, poached Burford Brown eggs, hollandaise sauce, leek oil, pecorino, crispy quinoa, and fresh herbs.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "EL&N Shakshuka",
+          "description": "Signature spiced tomato shakshuka sauce with grilled Mediterranean vegetables, feta cheese, baked egg, and pickled pink onion.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Turkish Eggs",
+          "description": "Garlic and dill Greek yoghurt topped with poached eggs, spiced butter, crispy quinoa, and fresh dill.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Banoffee Porridge",
+          "description": "Creamy oatmeal topped with caramelised banana, toasted granola, almond butter, and maple syrup.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Cinnamon Roll Pancakes",
+          "description": "Stack of golden cinnamon pancakes layered with whipped cinnamon cream cheese, caramel nut brittle, caramelised banana, and maple syrup.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "The Signature Stack",
+          "description": "Fluffy shaped pancakes layered with Nutella sauce, fresh strawberries, and salted pretzels.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Limited edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mains-and-salads",
+      "title": "Main Dishes & Salads",
+      "description": "All-day café mains including rigatoni pastas, burgers, sandwiches, and seasonal salads prepared with halal-certified ingredients.",
+      "items": [
+        {
+          "name": "Chicken Milanese",
+          "description": "Crispy breaded halal chicken escalope served in EL&N's all-day dining style.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The EL&N London Burger",
+          "description": "Signature halal beef burger served in a toasted bun with house garnishes.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Buttermilk Chicken Burger",
+          "description": "Crispy buttermilk-fried halal chicken fillet served in a soft burger bun.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bolognese Rigatoni",
+          "description": "Rigatoni pasta tossed in a slow-cooked halal beef bolognese sauce.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken & Mushroom Rigatoni",
+          "description": "Rigatoni pasta with sautéed mushrooms and halal chicken in a creamy sauce.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spicy Tomato & Burrata Rigatoni",
+          "description": "Rigatoni pasta in a spicy tomato sauce topped with creamy burrata.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Sticky Beef Ravioli",
+          "description": "Butternut squash ravioli in a buttery sauce topped with slow-braised halal beef, crispy sage, and shaved Parmesan.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Open Steak Sandwich",
+          "description": "Sliced seared halal steak served open-faced on toasted bread with house accompaniments.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fish & Chips",
+          "description": "Classic battered fish fillet served with golden chips.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Winter Salad",
+          "description": "Beetroot, sweet potato, leafy greens, and pickled pink onion on whipped feta with pumpkin seed oil dressing and toasted pistachios.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "starters-and-sides",
+      "title": "Small Plates, Toasties & Sides",
+      "description": "Sharing starters, brioche toasties, and light sides to pair with brunch or coffee.",
+      "items": [
+        {
+          "name": "Wild Mushroom Croquettes",
+          "description": "Crispy croquettes filled with seasonal wild mushrooms, braised halal beef, and fresh herbs, served with truffle aioli.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Baked Honey Camembert",
+          "description": "Oven-baked Camembert drizzled with honey, caramelised pecans, rosemary, braised red onion, and pomegranate, served with toasted sourdough.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Avocado & Tuna Cheese Toastie",
+          "description": "Toasted brioche filled with smashed avocado, tuna, sun-dried tomatoes, and melted mozzarella.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dressed Mixed Leaves",
+          "description": "Mixed salad leaves topped with omega seeds, pomegranate seeds, and balsamic dressing.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "patisserie-and-cakes",
+      "title": "Patisserie, Cakes & Pastries",
+      "description": "Hand-finished display counter cakes, filled cube and round croissants, and cheesecakes.",
+      "items": [
+        {
+          "name": "Pistachio Round Croissant",
+          "description": "Flaky round croissant filled and dipped in pistachio sauce with crushed pistachio toppings.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lotus Cube Croissant",
+          "description": "Cube-shaped laminated croissant filled and dipped in Lotus Biscoff sauce with biscuit crumb.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Cheesecake Cube Croissant",
+          "description": "Cube-shaped croissant filled with strawberry cheesecake jam and sweet toppings.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dubai Chocolate Cake",
+          "description": "Baked cheesecake layered with pistachio kunafa chocolate, biscuit base, and crushed pistachios.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pistachio & Rose Cake",
+          "description": "Pistachio sponge layered with rose white chocolate and pistachio ganache, topped with fresh raspberries.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bogtrotter's Chocolate Cake",
+          "description": "Rich moist chocolate sponge layered with dark chocolate ganache and chocolate frosting.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Classic Dulce de Leche",
+          "description": "Vanilla milk-soaked sponge topped with light vanilla cream and fresh strawberries.",
+          "priceText": "£10.25",
+          "priceMin": 10.25,
+          "priceMax": 10.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Saffron Dulce de Leche",
+          "description": "Rose and saffron infused milk sponge finished with light vanilla cream and rose petals.",
+          "priceText": "£10.25",
+          "priceMin": 10.25,
+          "priceMax": 10.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Sebastian Cheesecake",
+          "description": "Caramelised baked vanilla cheesecake served with fresh berries and chocolate or strawberry sauce.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Victoria Sponge",
+          "description": "Classic vanilla sponge layered with cream and served with strawberry sauce.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mixed Nut Brownie",
+          "description": "Rich chocolate brownie topped with caramelised hazelnuts, macadamias, pecans, and pistachios.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "speciality-coffee-and-hot-drinks",
+      "title": "Speciality Coffee, Tea & Hot Drinks",
+      "description": "House-roasted espresso classics, signature Spanish lattes, ceremonial matcha, loose-leaf teas, and Belgian-style hot chocolates. Plant milks (oat, soya, almond, coconut) are available.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "House-roasted speciality espresso shot.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "House espresso topped with hot water.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Double espresso with velvety micro-foamed milk.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Plant milk available"
+          ]
+        },
+        {
+          "name": "Caffe Latte",
+          "description": "House espresso with steamed textured milk.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Plant milk available"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "House espresso topped with steamed milk and thick foam.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Plant milk available"
+          ]
+        },
+        {
+          "name": "Classic Spanish Latte",
+          "description": "House espresso blended with sweet condensed milk and steamed textured milk, available hot or iced.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pistachio Spanish Latte",
+          "description": "House espresso with condensed milk, steamed milk, and pistachio paste, available hot or iced.",
+          "priceText": "£5.95–£9.00",
+          "priceMin": 5.95,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Japanese matcha whisked with textured milk, available hot or iced.",
+          "priceText": "£5.95–£6.70",
+          "priceMin": 5.95,
+          "priceMax": 6.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Plant milk available"
+          ]
+        },
+        {
+          "name": "Milk Classic Hot Chocolate",
+          "description": "Rich melted milk chocolate steamed with milk.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "iced-drinks-and-smoothies",
+      "title": "Iced Matchas, Frappés & Smoothies",
+      "description": "Chilled signature matcha creations, iced flavoured lattes, blended frappés, and Glow Smoothies.",
+      "items": [
+        {
+          "name": "Salted Maple Coconut Matcha",
+          "description": "Japanese matcha over ice with coconut milk, maple syrup, and a touch of sea salt.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Salted Pistachio & White Chocolate Matcha",
+          "description": "Salted pistachio paste, white chocolate, vanilla bean, Japanese matcha, milk, and ice.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Jammy Dodger Latte",
+          "description": "House espresso over ice with strawberry jam, vanilla bean, shortbread biscuit, milk, and cheesecake frosting foam.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Coffee & Caramel Frappe",
+          "description": "Blended iced coffee frappé with salted caramel, whipped cream, and sweet toppings.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Iced"
+          ]
+        },
+        {
+          "name": "Pistachio Frappe",
+          "description": "Blended vanilla and milk frappé swirled with pistachio sauce, whipped cream, and toppings.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Peach Iced Tea",
+          "description": "Chilled peach iced tea served over ice with fresh fruit, mint, and edible flowers.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Strawberry Dew Glow Smoothie",
+          "description": "Blended strawberries, raspberries, banana, peanut butter, oats, honey, dates, beetroot juice, coconut milk, and blueberry compote.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "halal-and-dietary",
+      "title": "EL&N London Halal, Vegan & Allergen Guide",
+      "paragraphs": [
+        "According to EL&N London's official UK FAQ, the entire menu across its UK cafés is halal, and any bacon listed on the menu is turkey bacon or beef-based macon rather than pork.",
+        "Vegetarians have a broad choice across brunch plates, pastas, salads, and patisserie cakes, while vegan and gluten-free food choices remain more limited. Plant milk alternatives — including oat, soya, almond, and coconut milk — are available for coffees, matchas, and lattes."
+      ],
+      "bullets": [
+        "100% halal menu across UK cafés, with no pork served on site.",
+        "Coeliac diners should note that all food is prepared in kitchens handling gluten, milk, eggs, soya, and nuts, so EL&N cannot guarantee allergen-free dishes.",
+        "Per-dish calorie figures are not currently published across EL&N's online UK café menus; ask staff in-store for the latest allergen matrix."
+      ]
+    },
+    {
+      "id": "pricing-and-formats",
+      "title": "Cafés, Deli & Bakery Formats & Typical Spend",
+      "paragraphs": [
+        "EL&N operates full sit-down cafés (such as Park Lane, Brompton Road, Wardour Street, Hans Crescent, and Birmingham New Street) alongside grab-and-go EL&N Deli & Bakery sites (Covent Garden, Carnaby Street, Hilton Park Lane, and King's Road) and House of EL&N in Belgravia.",
+        "Menu selection and pricing vary by format: commuter and kiosk locations such as St Pancras focus on speciality coffee, pastries, and seasonal drinks (with lower prices on some signature drinks), whereas flagship West End and Knightsbridge sit-down cafés carry the full all-day dining menu."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is EL&N London halal in the UK?",
+      "answer": "Yes. EL&N London states on its official UK website that its entire menu is halal, and any bacon served is turkey bacon or beef macon."
+    },
+    {
+      "question": "How much does brunch or coffee cost at EL&N London?",
+      "answer": "Standard espresso drinks cost £3.00 to £4.50, while signature Spanish lattes, iced matchas, and frappés range from £5.95 to £9.00. All-day brunch dishes typically cost £13.00 to £15.95, patisserie slices are £9.95 to £11.95, and main courses sit around £16.95 to £19.95."
+    },
+    {
+      "question": "Does EL&N London have vegan and gluten-free options?",
+      "answer": "EL&N offers oat, soya, almond, and coconut milk for hot and iced drinks, plus selected plant-based smoothies and salads. However, vegan and gluten-free food options are limited, and EL&N advises coeliacs that kitchens handle gluten and cannot prevent cross-contamination."
+    },
+    {
+      "question": "Can you book a table at EL&N London?",
+      "answer": "Selected UK sites — including EL&N Brompton Road and House of EL&N Belgravia — accept advance table bookings through elnlondon.com, while most other London and Birmingham cafés operate primarily on a walk-in basis."
+    },
+    {
+      "question": "Does EL&N London publish calories on its UK menu?",
+      "answer": "EL&N London does not publish a comprehensive online calorie chart for its current UK menu. Diners looking for specific allergen or nutritional details should request the allergen guide in-store before ordering."
+    },
+    {
+      "question": "Where are EL&N London cafés located in the UK?",
+      "answer": "EL&N operates over a dozen UK sites across London (including Park Lane, Brompton Road, Wardour Street, Hans Crescent, Selfridges Oxford Street, St Pancras Station, Westfield White City, Belgravia, Covent Garden, Carnaby Street, and King's Road) as well as Birmingham New Street and Chester."
+    }
+  ],
+  "locations": {
+    "summary": "Founded in Mayfair in 2017, EL&N London operates more than a dozen UK locations concentrated across central London — spanning full-service cafés, EL&N Deli & Bakery counters, and House of EL&N Belgravia — alongside regional sites in Birmingham and Chester. Most central London cafés open daily from 8:00 AM until 11:00 PM or midnight.",
+    "branches": [
+      "48 Park Lane, Mayfair, London, W1K 1PR — Original flagship café near Hyde Park, open daily 7:30 AM–12:00 AM.",
+      "239 Brompton Road, South Kensington, London, SW3 2EP — Full all-day dining flagship accepting table bookings.",
+      "112 Wardour Street, Soho, London, W1F 0TS — Central West End café open daily 8:00 AM–11:00 PM.",
+      "42 Hans Crescent, Knightsbridge, London, SW1X 0LZ — Popular Knightsbridge branch opposite Harrods.",
+      "146–148 New Street, Bullring, Birmingham, B2 4NY — Regional flagship café in central Birmingham."
+    ]
+  },
+  "relatedSlugs": [
+    "gails-bakery",
+    "paul-uk",
+    "creams-cafe",
+    "heavenly-desserts"
+  ],
+  "sources": [
+    "https://elnlondon.com/pages/brompton-road-menu",
+    "https://elnlondon.com/pages/wardour-menu",
+    "https://elnlondon.com/pages/uk",
+    "https://elnlondon.com/pages/faqs",
+    "https://www.ubereats.com/gb/store/el%26n-london-park-lane/7BN7jAuUSQaV-W8UnUIjGA"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 6,
+    "minPrice": 3,
+    "maxPrice": 19.95,
+    "avgMainPrice": 12.28,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 38,
+    "veganCount": 5,
+    "gfCount": 11
+  }
+}

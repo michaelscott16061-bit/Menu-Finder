@@ -1,0 +1,694 @@
+{
+  "slug": "chick-fil-a",
+  "legacySlug": null,
+  "name": "Chick-fil-A",
+  "cuisine": "Fried & Peri-Peri Chicken",
+  "cuisineSlug": "fried-and-peri-peri-chicken",
+  "subCuisines": [
+    "American Fried Chicken",
+    "Chicken Sandwiches",
+    "Fast Food"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£16",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Chick-fil-A Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Chick-fil-A UK menu with 38 dishes, verified GBP prices, official UK calorie counts, Original & Spicy Chicken Sandwiches, Waffle Fries, Nuggets, and Milkshakes.",
+  "summary": "Chick-fil-A returned to the UK in 2025–2026 with six permanent restaurants across Leeds, Kingston upon Thames, Liverpool, Hamilton (Scotland), and Northern Ireland, serving its signature pressure-cooked boneless chicken breast sandwiches, Nuggets, Waffle Potato Fries, and freshly squeezed Lemonade. Chicken sandwiches start at £7.99 (£12.49 as a meal), and all UK branches are closed on Sundays.",
+  "sections": [
+    {
+      "id": "chicken-sandwiches-and-nuggets",
+      "title": "Mains: Chicken Sandwiches & Nuggets",
+      "description": "Hand-breaded chicken breast fillets pressure-cooked in 100% refined peanut oil, plus marinated grilled chicken options. A Gluten Free Bun is available on request.",
+      "items": [
+        {
+          "name": "Chick-fil-A Chicken Sandwich",
+          "description": "Boneless chicken breast seasoned, hand-breaded, and pressure-cooked in refined peanut oil, served on a toasted buttered bun with dill pickle chips.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "401 kcal",
+          "calories": 401,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free bun option"
+          ]
+        },
+        {
+          "name": "Chick-fil-A Deluxe Sandwich",
+          "description": "Original Chick-fil-A Chicken Sandwich topped with crisp lettuce, tomato, and your choice of Cheddar or Chilli Cheddar cheese.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "408–506 kcal",
+          "calories": 471,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free bun option"
+          ]
+        },
+        {
+          "name": "Spicy Chicken Sandwich",
+          "description": "Boneless chicken breast seasoned with a spicy pepper blend, hand-breaded, and served on a toasted buttered bun with dill pickles.",
+          "priceText": "£8.39",
+          "priceMin": 8.39,
+          "priceMax": 8.39,
+          "caloriesText": "388 kcal",
+          "calories": 388,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy",
+            "Gluten-free bun option"
+          ]
+        },
+        {
+          "name": "Spicy Deluxe Sandwich",
+          "description": "Spicy Chicken Sandwich topped with lettuce, tomato, and Cheddar or Chilli Cheddar cheese.",
+          "priceText": "£9.39",
+          "priceMin": 9.39,
+          "priceMax": 9.39,
+          "caloriesText": "396–493 kcal",
+          "calories": 458,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Gluten-free bun option"
+          ]
+        },
+        {
+          "name": "Grilled Chicken Sandwich",
+          "description": "Lemon-herb marinated grilled chicken breast served on a toasted multigrain bun with green leaf lettuce and tomato.",
+          "priceText": "£9.39",
+          "priceMin": 9.39,
+          "priceMax": 9.39,
+          "caloriesText": "316 kcal",
+          "calories": 316,
+          "dietary": [],
+          "tags": [
+            "Gluten-free bun option"
+          ]
+        },
+        {
+          "name": "Chick-fil-A Grilled Chicken Club Sandwich",
+          "description": "Marinated grilled chicken breast with cheese, smoked bacon, green leaf lettuce, and tomato on a toasted multigrain bun.",
+          "priceText": "£11.09",
+          "priceMin": 11.09,
+          "priceMax": 11.09,
+          "caloriesText": "419 kcal",
+          "calories": 419,
+          "dietary": [],
+          "tags": [
+            "Gluten-free bun option"
+          ]
+        },
+        {
+          "name": "Chick-fil-A Nuggets (8-Count)",
+          "description": "Eight bite-sized pieces of whole boneless chicken breast, hand-breaded and pressure-cooked, served with your choice of dipping sauce.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "248 kcal",
+          "calories": 248,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grilled Nuggets (8-Count)",
+          "description": "Eight bite-sized pieces of tender marinated grilled chicken breast.",
+          "priceText": "£8.39",
+          "priceMin": 8.39,
+          "priceMax": 8.39,
+          "caloriesText": "122 kcal",
+          "calories": 122,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combo-meals",
+      "title": "Combo Meals",
+      "description": "Complete meals pairing a main sandwich or Nuggets with Waffle Potato Fries (or alternative side) and a drink. Listed calorie figures reflect the main item prior to side and drink selection.",
+      "items": [
+        {
+          "name": "Chick-fil-A Chicken Sandwich Meal",
+          "description": "Original Chick-fil-A Chicken Sandwich served with a side and drink.",
+          "priceText": "£12.49",
+          "priceMin": 12.49,
+          "priceMax": 12.49,
+          "caloriesText": "401 kcal (main)",
+          "calories": 401,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chick-fil-A Deluxe Sandwich Meal (Cheddar)",
+          "description": "Chick-fil-A Deluxe Sandwich with Cheddar cheese, served with a side and drink.",
+          "priceText": "£13.39",
+          "priceMin": 13.39,
+          "priceMax": 13.39,
+          "caloriesText": "471 kcal (main)",
+          "calories": 471,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chick-fil-A Deluxe Sandwich Meal (Chilli Cheddar)",
+          "description": "Chick-fil-A Deluxe Sandwich with Chilli Cheddar cheese, served with a side and drink.",
+          "priceText": "£13.39",
+          "priceMin": 13.39,
+          "priceMax": 13.39,
+          "caloriesText": "506 kcal (main)",
+          "calories": 506,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Spicy Chicken Sandwich Meal",
+          "description": "Spicy Chicken Sandwich served with a side and drink.",
+          "priceText": "£12.89",
+          "priceMin": 12.89,
+          "priceMax": 12.89,
+          "caloriesText": "388 kcal (main)",
+          "calories": 388,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Spicy Deluxe Sandwich Meal (Cheddar)",
+          "description": "Spicy Deluxe Sandwich with Cheddar cheese, lettuce, and tomato, served with a side and drink.",
+          "priceText": "£13.69",
+          "priceMin": 13.69,
+          "priceMax": 13.69,
+          "caloriesText": "458 kcal (main)",
+          "calories": 458,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Grilled Chicken Sandwich Meal",
+          "description": "Grilled Chicken Sandwich served with a side and drink.",
+          "priceText": "£13.69",
+          "priceMin": 13.69,
+          "priceMax": 13.69,
+          "caloriesText": "316 kcal (main)",
+          "calories": 316,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chick-fil-A Grilled Chicken Club Sandwich Meal",
+          "description": "Grilled Chicken Club Sandwich with bacon and cheese, served with a side and drink.",
+          "priceText": "£15.49",
+          "priceMin": 15.49,
+          "priceMax": 15.49,
+          "caloriesText": "419 kcal (main)",
+          "calories": 419,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "8-Count Chick-fil-A Nuggets Meal",
+          "description": "Eight classic breaded Chick-fil-A Nuggets served with dipping sauce, side, and drink.",
+          "priceText": "£12.49",
+          "priceMin": 12.49,
+          "priceMax": 12.49,
+          "caloriesText": "248 kcal (main)",
+          "calories": 248,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "12-Count Chick-fil-A Nuggets Meal",
+          "description": "Twelve classic breaded Chick-fil-A Nuggets served with dipping sauces, side, and drink.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "373 kcal (main)",
+          "calories": 373,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "title": "Salads",
+      "description": "Freshly prepared salad bowls served with grilled or spicy chicken (or meat-free on request) and house dressings.",
+      "items": [
+        {
+          "name": "Cobb Salad",
+          "description": "Mixed salad greens topped with grilled nuggets, hard-boiled egg, crumbled bacon, charred corn, tomatoes, and cheese (base + grilled nuggets ~287 kcal before dressing).",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "287 kcal",
+          "calories": 287,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Spicy Fiesta Salad",
+          "description": "Fresh salad greens with sliced spicy chicken breast, tomatoes, roasted corn, black beans, and cheese, paired with Chili Lime Vinaigrette.",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "338 kcal",
+          "calories": 338,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Spicy Fiesta Salad (No Chicken)",
+          "description": "Vegetarian salad base with mixed greens, tomatoes, roasted corn, black beans, and cheese (136 kcal before dressing).",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "136 kcal",
+          "calories": 136,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Signature waffle-cut potato fries, fresh fruit cups, and side salads.",
+      "items": [
+        {
+          "name": "Chick-fil-A Waffle Potato Fries",
+          "description": "Crisp waffle-cut potatoes seasoned with sea salt (regular portion ~318 kcal based on UK nutrition data).",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "318 kcal",
+          "calories": 318,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Shared kitchen"
+          ]
+        },
+        {
+          "name": "Side Salad",
+          "description": "Fresh mixed greens, grape tomatoes, and shredded cheese.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "67 kcal",
+          "calories": 67,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fruit Cup",
+          "description": "Freshly prepared mix of chopped red and green apples, mandarin segments, strawberries, and blueberries.",
+          "priceText": "£4.19",
+          "priceMin": 4.19,
+          "priceMax": 4.19,
+          "caloriesText": "95 kcal",
+          "calories": 95,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-meals",
+      "title": "Kid's Meals",
+      "description": "Smaller portions of breaded or grilled nuggets served with a small side and children's drink.",
+      "items": [
+        {
+          "name": "5-Count Chick-fil-A Nuggets Kid's Meal",
+          "description": "Five hand-breaded Chick-fil-A Nuggets served with small Waffle Potato Fries or Fruit Cup and a kid's drink.",
+          "priceText": "£8.69",
+          "priceMin": 8.69,
+          "priceMax": 8.69,
+          "caloriesText": "155 kcal (nuggets)",
+          "calories": 155,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "5-Count Grilled Nuggets Kid's Meal",
+          "description": "Five tender grilled chicken nuggets served with small Waffle Potato Fries or Fruit Cup and a kid's drink.",
+          "priceText": "£9.09",
+          "priceMin": 9.09,
+          "priceMax": 9.09,
+          "caloriesText": "76 kcal (nuggets)",
+          "calories": 76,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milkshakes-and-treats",
+      "title": "Milkshakes & Treats",
+      "description": "Hand-spun thick milkshakes finished with whipped cream.",
+      "items": [
+        {
+          "name": "Cookies & Cream Milkshake",
+          "description": "Hand-spun milkshake blended with crushed chocolate sandwich cookies and topped with whipped cream.",
+          "priceText": "£6.19",
+          "priceMin": 6.19,
+          "priceMax": 6.19,
+          "caloriesText": "852 kcal",
+          "calories": 852,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate Milkshake",
+          "description": "Hand-spun chocolate milkshake topped with whipped cream.",
+          "priceText": "£6.19",
+          "priceMin": 6.19,
+          "priceMax": 6.19,
+          "caloriesText": "801 kcal",
+          "calories": 801,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla Milkshake",
+          "description": "Classic hand-spun vanilla milkshake topped with whipped cream.",
+          "priceText": "£6.19",
+          "priceMin": 6.19,
+          "priceMax": 6.19,
+          "caloriesText": "769 kcal",
+          "calories": 769,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Milkshake",
+          "description": "Hand-spun strawberry milkshake finished with whipped cream.",
+          "priceText": "£6.19",
+          "priceMin": 6.19,
+          "priceMax": 6.19,
+          "caloriesText": "743 kcal",
+          "calories": 743,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Lemonade, Iced Tea & Soft Drinks",
+      "description": "Chick-fil-A's signature freshly squeezed lemonade, brewed iced teas, Half-Half blends, and Coca-Cola soft drinks.",
+      "items": [
+        {
+          "name": "Chick-fil-A Lemonade",
+          "description": "Signature still lemonade made fresh with real lemon juice, sugar, and water.",
+          "priceText": "£3.59",
+          "priceMin": 3.59,
+          "priceMax": 3.59,
+          "caloriesText": "167 kcal",
+          "calories": 167,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chick-fil-A Diet Lemonade",
+          "description": "Lower-calorie version of Chick-fil-A's freshly prepared lemonade.",
+          "priceText": "£3.59",
+          "priceMin": 3.59,
+          "priceMax": 3.59,
+          "caloriesText": "37 kcal",
+          "calories": 37,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Freshly-Brewed Iced Tea (Sweet)",
+          "description": "Southern-style freshly brewed sweetened iced tea.",
+          "priceText": "£3.19",
+          "priceMin": 3.19,
+          "priceMax": 3.19,
+          "caloriesText": "104 kcal",
+          "calories": 104,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Freshly-Brewed Iced Tea (Unsweet)",
+          "description": "Zero-calorie freshly brewed unsweetened iced tea.",
+          "priceText": "£3.19",
+          "priceMin": 3.19,
+          "priceMax": 3.19,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Half-Half (Iced Tea & Lemonade)",
+          "description": "Equal parts freshly brewed iced tea (sweet or unsweet) and Chick-fil-A Lemonade.",
+          "priceText": "£3.19",
+          "priceMin": 3.19,
+          "priceMax": 3.19,
+          "caloriesText": "91–158 kcal",
+          "calories": 91,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Coca-Cola Classic",
+          "description": "Chilled Coca-Cola Classic soft drink.",
+          "priceText": "£3.19",
+          "priceMin": 3.19,
+          "priceMax": 3.19,
+          "caloriesText": "140 kcal",
+          "calories": 140,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola Zero Sugar",
+          "description": "Zero-sugar Coca-Cola (Diet Coke, Fanta, Sprite Zero, and Dr Pepper Zero also £3.19).",
+          "priceText": "£3.19",
+          "priceMin": 3.19,
+          "priceMax": 3.19,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "GLACÉAU Smartwater (Still or Sparkling)",
+          "description": "Chilled still or sparkling bottled water.",
+          "priceText": "£3.19",
+          "priceMin": 3.19,
+          "priceMax": 3.19,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Innocent Kids Apples & Strawberries Juicy Water",
+          "description": "Children's fruit juice and water pouch.",
+          "priceText": "£2.49",
+          "priceMin": 2.49,
+          "priceMax": 2.49,
+          "caloriesText": "62 kcal",
+          "calories": 62,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "uk-menu-vs-us",
+      "title": "Chick-fil-A UK Menu vs US Menu & Sunday Closures",
+      "paragraphs": [
+        "Chick-fil-A's UK menu is deliberately more focused than its American menu: UK branches centre on the Original and Spicy Chicken Sandwiches, Deluxe sandwiches, Grilled Chicken Sandwiches, breaded and grilled Nuggets, two salads, Waffle Potato Fries, milkshakes, and freshly squeezed Lemonade. US breakfast items such as chicken biscuits and wraps are not part of the standard UK line-up.",
+        "Every UK Chick-fil-A restaurant follows the brand's longstanding policy of closing every Sunday, operating Monday to Saturday only."
+      ]
+    },
+    {
+      "id": "allergens-halal-and-dietary",
+      "title": "Halal Status, Peanut Oil, Gluten-Free & Vegetarian Options",
+      "paragraphs": [
+        "Chick-fil-A does not certify its chicken as halal in the UK, and there are no dedicated plant-based chicken mains on the UK menu — vegetarians and vegans are limited to Waffle Potato Fries, Fruit Cups, Side Salads, or a Spicy Fiesta Salad without chicken.",
+        "Breaded chicken fillets are pressure-cooked in 100% refined peanut oil. While Chick-fil-A UK offers a Gluten Free Bun and Grilled Nuggets, all kitchens handle wheat, dairy, egg, soya, and other allergens, so cross-contamination cannot be ruled out."
+      ],
+      "bullets": [
+        "Signature UK dipping sauces include Chick-fil-A Sauce, Barbeque Sauce, Sweet & Spicy Sriracha, Garden Herb Ranch, Ketchup, and Mayonnaise.",
+        "Published meal calories on delivery listings show the main sandwich or nuggets before adding Waffle Fries (~318 kcal) and a drink.",
+        "Check Chick-fil-A UK's official Allergen and Nutrition PDF before visiting if you have food allergies."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a Chick-fil-A meal cost in the UK?",
+      "answer": "The Original Chick-fil-A Chicken Sandwich costs £7.99 on its own or £12.49 as a meal with a side and drink. The Spicy Chicken Sandwich is £8.39 (£12.89 meal), 8-Count Nuggets are £7.99 (£12.49 meal), Waffle Potato Fries are £3.49, and Milkshakes are £6.19."
+    },
+    {
+      "question": "Where are Chick-fil-A restaurants in the UK?",
+      "answer": "As of December 2026, Chick-fil-A operates six UK restaurants: Leeds (Commercial Street), Kingston upon Thames in Greater London (Eden Street), Liverpool (Lord Street), Hamilton near Glasgow (its first Scottish site and first UK drive-thru), plus two Applegreen motorway service locations in Northern Ireland (Lisburn South and Templepatrick)."
+    },
+    {
+      "question": "Is Chick-fil-A closed on Sundays in the UK?",
+      "answer": "Yes. Every Chick-fil-A restaurant in the UK — including motorway service and drive-thru sites — is closed on Sundays."
+    },
+    {
+      "question": "Is Chick-fil-A halal in the UK?",
+      "answer": "No. Chick-fil-A does not advertise or certify its UK chicken as halal."
+    },
+    {
+      "question": "Does Chick-fil-A UK have gluten-free or vegetarian options?",
+      "answer": "Chick-fil-A UK offers a Gluten Free Bun and Grilled Nuggets (no gluten ingredients), though cross-contact is possible in busy kitchens. Vegetarian and vegan options are minimal — mainly Waffle Potato Fries, Fruit Cup, Side Salad, and a meat-free Spicy Fiesta Salad."
+    },
+    {
+      "question": "Does Chick-fil-A UK serve breakfast?",
+      "answer": "The standard UK menu focuses on all-day chicken sandwiches, nuggets, salads, sides, and shakes rather than the US breakfast biscuit menu."
+    }
+  ],
+  "locations": {
+    "summary": "Following its 2025–2026 UK launch, Chick-fil-A operates six permanent UK restaurants across England, Scotland, and Northern Ireland — spanning city-centre high-street sites, a Scottish drive-thru in Hamilton, and two Northern Ireland motorway service areas. All branches operate Monday to Saturday and are closed on Sundays.",
+    "branches": [
+      "34–35 Commercial Street, Leeds, LS1 6EX — Chick-fil-A's first mainland Great Britain restaurant (opened October 2025).",
+      "90 Eden Street, Kingston upon Thames, London, KT1 1JD — Greater London high-street restaurant (opened March 2026).",
+      "85–89 Lord Street, Liverpool, L2 6PG — City-centre Liverpool restaurant (opened August 2026).",
+      "Palace Grounds Road, Hamilton, South Lanarkshire, ML3 6AD — First Scottish restaurant and first UK drive-thru (opened October 2026).",
+      "Applegreen Lisburn Services (M1 Southbound, BT27 5TL) & Templepatrick Services (M2 Northbound, BT36 4RN), Northern Ireland."
+    ]
+  },
+  "relatedSlugs": [
+    "popeyes",
+    "kfc",
+    "slim-chickens",
+    "wingstop",
+    "nandos"
+  ],
+  "sources": [
+    "https://www.chick-fil-a.co.uk/menu/",
+    "https://www.chick-fil-a.co.uk/locations/",
+    "https://www.chick-fil-a.co.uk/wp-content/uploads/sites/2/2025/09/091025-ALLERGEN-UK_SIGN_website.pdf",
+    "https://themenuhub.co.uk/chick-fil-a-menu-prices/"
+  ],
+  "stats": {
+    "totalItems": 38,
+    "totalSections": 7,
+    "minPrice": 2.49,
+    "maxPrice": 15.49,
+    "avgMainPrice": 10.79,
+    "avgCalories": 333,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 17,
+    "veganCount": 11,
+    "gfCount": 12
+  }
+}

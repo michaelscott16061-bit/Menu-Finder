@@ -1,0 +1,818 @@
+{
+  "slug": "auntie-annes",
+  "legacySlug": null,
+  "name": "Auntie Anne's Pretzels",
+  "cuisine": "Bakeries, Pastries & Doughnuts",
+  "cuisineSlug": "bakeries-pastries-and-doughnuts",
+  "subCuisines": [
+    "Soft Pretzels",
+    "Bakery",
+    "Grab & Go"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£10",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Auntie Anne's UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Auntie Anne's Pretzels UK menu with 46 items, GBP prices, calorie counts, pretzels, stix, nuggets, pretzel dogs, dips & lemonade.",
+  "summary": "Auntie Anne's Pretzels is an American-born soft pretzel bakery chain operating around 38–40 shopping centre and station outlets across the UK and Ireland. Hand-rolled pretzels, bite-sized Nuggets, and Stix are baked fresh on-site throughout the day, typically priced from £4.50 to £6.80, alongside freshly squeezed lemonade, dipping pots, and pretzel combo deals.",
+  "sections": [
+    {
+      "id": "classic-and-sweet-pretzels",
+      "title": "Classic & Sweet Pretzels",
+      "description": "Hand-rolled soft pretzels baked fresh on-site and brushed with butter (ask in-store for vegetable spray to make Original, Cinnamon, or Sesame pretzels vegan).",
+      "items": [
+        {
+          "name": "Original Pretzel",
+          "description": "Classic hand-rolled soft pretzel baked golden brown, brushed with butter, and finished with coarse salt crystals.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "353 kcal",
+          "calories": 353,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cinnamon Sugar Pretzel",
+          "description": "Warm soft pretzel glazed with butter and generously dusted in sweet cinnamon sugar.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "454 kcal",
+          "calories": 454,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Vanilla Pretzel",
+          "description": "Soft hand-twisted pretzel coated in sweet vanilla sugar.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "400 kcal",
+          "calories": 400,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Sesame Pretzel",
+          "description": "Lightly sweet soft pretzel dough covered in toasted sesame seeds.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "364 kcal",
+          "calories": 364,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Sweet Almond Pretzel",
+          "description": "Soft pretzel baked with sweet caramelised almond pieces.",
+          "priceText": "£4.50–£5.80",
+          "priceMin": 4.5,
+          "priceMax": 5.8,
+          "caloriesText": "425 kcal",
+          "calories": 425,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Nutella Pull Apart",
+          "description": "Warm shareable pretzel bake generously drizzled and filled with Nutella chocolate-hazelnut spread.",
+          "priceText": "£6.30",
+          "priceMin": 6.3,
+          "priceMax": 6.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sweet treat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "savoury-and-premium-pretzels",
+      "title": "Savoury & Premium Pretzels",
+      "description": "Freshly baked pretzels topped with melted cheddar cheese, spicy jalapeños, or pepperoni.",
+      "items": [
+        {
+          "name": "Cheese Pretzel",
+          "description": "Soft pretzel topped with cheddar cheese baked until melted and golden with a light sprinkle of salt.",
+          "priceText": "£5.45–£6.10",
+          "priceMin": 5.45,
+          "priceMax": 6.1,
+          "caloriesText": "419 kcal",
+          "calories": 419,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese & Jalapeño Pretzel",
+          "description": "Warm pretzel baked with melted cheddar cheese and sliced fiery jalapeños.",
+          "priceText": "£5.50–£6.10",
+          "priceMin": 5.5,
+          "priceMax": 6.1,
+          "caloriesText": "428 kcal",
+          "calories": 428,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese & Pepperoni Pretzel",
+          "description": "Signature savoury pretzel topped with slices of pepperoni and melted cheese baked until bubbling.",
+          "priceText": "£5.45–£6.10",
+          "priceMin": 5.45,
+          "priceMax": 6.1,
+          "caloriesText": "458 kcal",
+          "calories": 458,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal at selected sites"
+          ]
+        },
+        {
+          "name": "Cheese & Bacon Pretzel",
+          "description": "Hand-rolled pretzel topped with smoky bacon pieces and melted cheddar cheese.",
+          "priceText": "£6.10",
+          "priceMin": 6.1,
+          "priceMax": 6.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Margherita Pizza Bake",
+          "description": "Soft pretzel dough baked with tomato pizza sauce and melted mozzarella cheese.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "228 kcal",
+          "calories": 228,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Selected stores"
+          ]
+        },
+        {
+          "name": "Pepperoni Pizza Bake",
+          "description": "Pretzel-dough pizza bake topped with tomato sauce, melted cheese, and pepperoni.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "279 kcal",
+          "calories": 279,
+          "dietary": [],
+          "tags": [
+            "Selected stores"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pretzel-stix-and-nuggets",
+      "title": "Pretzel Stix & Nuggets",
+      "description": "Portable cups of bite-sized pretzel Nuggets or hand-rolled Stix, ideal for dipping and sharing.",
+      "items": [
+        {
+          "name": "Original Stix (6 Stix)",
+          "description": "Six hand-rolled classic buttery pretzel sticks lightly finished with salt crystals.",
+          "priceText": "£4.20–£6.60",
+          "priceMin": 4.2,
+          "priceMax": 6.6,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cinnamon Stix (6 Stix)",
+          "description": "Six soft pretzel sticks tossed in warm cinnamon sugar.",
+          "priceText": "£4.20–£6.60",
+          "priceMin": 4.2,
+          "priceMax": 6.6,
+          "caloriesText": "437 kcal",
+          "calories": 437,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Vanilla Stix (6 Stix)",
+          "description": "Six warm pretzel sticks coated in sweet vanilla sugar.",
+          "priceText": "£4.20–£6.60",
+          "priceMin": 4.2,
+          "priceMax": 6.6,
+          "caloriesText": "437 kcal",
+          "calories": 437,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Original Nuggets",
+          "description": "Portable cup of bite-sized classic salted soft pretzel pieces.",
+          "priceText": "£4.30–£6.60",
+          "priceMin": 4.3,
+          "priceMax": 6.6,
+          "caloriesText": "409 kcal",
+          "calories": 409,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cinnamon Nuggets",
+          "description": "Bite-sized warm pretzel nuggets generously coated in cinnamon sugar.",
+          "priceText": "£4.30–£6.60",
+          "priceMin": 4.3,
+          "priceMax": 6.6,
+          "caloriesText": "469 kcal",
+          "calories": 469,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Vanilla Nuggets",
+          "description": "Warm bite-sized pretzel nuggets dusted in sweet vanilla sugar.",
+          "priceText": "£4.30–£6.60",
+          "priceMin": 4.3,
+          "priceMax": 6.6,
+          "caloriesText": "468 kcal",
+          "calories": 468,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheese Stuffed Nuggets",
+          "description": "Golden pretzel nuggets filled with a melted three-cheese blend.",
+          "priceText": "£5.95–£6.60",
+          "priceMin": 5.95,
+          "priceMax": 6.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pepperoni Nuggets",
+          "description": "Bite-sized pretzel nuggets baked with melted cheese and pepperoni.",
+          "priceText": "£5.95–£6.60",
+          "priceMin": 5.95,
+          "priceMax": 6.6,
+          "caloriesText": "561 kcal",
+          "calories": 561,
+          "dietary": [],
+          "tags": [
+            "Halal at selected sites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pretzel-dogs-and-breakfast-buns",
+      "title": "Pretzel Dogs & Breakfast Buns",
+      "description": "Hot dogs wrapped in freshly baked pretzel dough, plus warm morning breakfast buns served at participating UK branches.",
+      "items": [
+        {
+          "name": "Original Pretzel Dog",
+          "description": "Jumbo hot dog wrapped in freshly baked golden pretzel dough.",
+          "priceText": "£6.10–£6.80",
+          "priceMin": 6.1,
+          "priceMax": 6.8,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal at selected sites"
+          ]
+        },
+        {
+          "name": "Mini Pretzel Dogs",
+          "description": "Bite-sized cocktail hot dogs wrapped in soft pretzel dough, served in a grab-and-go cup.",
+          "priceText": "£4.90–£6.80",
+          "priceMin": 4.9,
+          "priceMax": 6.8,
+          "caloriesText": "545 kcal",
+          "calories": 545,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal at selected sites"
+          ]
+        },
+        {
+          "name": "Cheese Pretzel Dog",
+          "description": "Original Pretzel Dog topped with melted cheddar cheese.",
+          "priceText": "£4.70–£6.80",
+          "priceMin": 4.7,
+          "priceMax": 6.8,
+          "caloriesText": "483 kcal",
+          "calories": 483,
+          "dietary": [],
+          "tags": [
+            "Halal at selected sites"
+          ]
+        },
+        {
+          "name": "Cheese & Jalapeño Pretzel Dog",
+          "description": "Pretzel-wrapped hot dog topped with melted cheese and sliced jalapeños.",
+          "priceText": "£4.80–£6.80",
+          "priceMin": 4.8,
+          "priceMax": 6.8,
+          "caloriesText": "484 kcal",
+          "calories": 484,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Cheese & Pepperoni Pretzel Dog",
+          "description": "Pretzel dog finished with melted cheese and savoury pepperoni slices.",
+          "priceText": "£6.10–£6.80",
+          "priceMin": 6.1,
+          "priceMax": 6.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Egg & Cheese Breakfast Bun",
+          "description": "Warm freshly baked pretzel bun filled with egg and melted cheese.",
+          "priceText": "£3.60",
+          "priceMin": 3.6,
+          "priceMax": 3.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bacon, Egg & Cheese Breakfast Bun",
+          "description": "Soft pretzel breakfast bun filled with bacon, egg, and melted cheese.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Sausage, Egg & Cheese Breakfast Bun",
+          "description": "Warm pretzel bun filled with breakfast sausage, egg, and melted cheese.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "The Big Bun",
+          "description": "Hearty pretzel breakfast bun loaded with bacon, sausage, egg, and melted cheese.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combos-and-bundles",
+      "title": "Combos & Bundles",
+      "description": "Value meal deals pairing pretzels, stix, nuggets, or pretzel dogs with a dip and drink.",
+      "items": [
+        {
+          "name": "Combo 1 (Classic Pretzel + Drink + Dip)",
+          "description": "Any Classic Pretzel served with your choice of dipping pot and regular lemonade or slushy.",
+          "priceText": "£8.20",
+          "priceMin": 8.2,
+          "priceMax": 8.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Combo 2 (Stix or Nuggets + Drink + Dip)",
+          "description": "Choice of Pretzel Stix or Nuggets paired with a dip and regular drink.",
+          "priceText": "£8.30–£9.30",
+          "priceMin": 8.3,
+          "priceMax": 9.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Combo 3 (Premium Pretzel + Drink + Dip)",
+          "description": "Any Premium savoury pretzel paired with a dipping sauce and regular drink.",
+          "priceText": "£8.80",
+          "priceMin": 8.8,
+          "priceMax": 8.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Combo 4 (Pretzel Dog + Drink + Dip)",
+          "description": "Any Pretzel Dog served with a dipping pot and regular lemonade or slushy.",
+          "priceText": "£8.40–£9.40",
+          "priceMin": 8.4,
+          "priceMax": 9.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Any 2 Classic Pretzels",
+          "description": "Multi-buy sharing deal with any two classic sweet or salted pretzels.",
+          "priceText": "£8.00–£9.00",
+          "priceMin": 8,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Any 3 Classic Pretzels",
+          "description": "Value bundle with any three classic sweet or salted pretzels.",
+          "priceText": "£12.00–£14.00",
+          "priceMin": 12,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dips",
+      "title": "Sweet & Savoury Dips",
+      "description": "Individual dipping pots designed to pair with pretzels, Stix, and Nuggets.",
+      "items": [
+        {
+          "name": "Caramel Dip",
+          "description": "Smooth, rich sweet caramel dipping sauce.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese Dip",
+          "description": "Warm, creamy nacho-style cheddar cheese dip.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Nutella Dip",
+          "description": "Pot of smooth Nutella chocolate-hazelnut spread for dipping sweet pretzels.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Biscoff Dip",
+          "description": "Spiced caramelised Lotus Biscoff spread pot.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Marinara Dip",
+          "description": "Rich herbed tomato marinara dipping sauce, ideal with pepperoni and cheese pretzels.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweet Honey Mustard Dip",
+          "description": "Tangy-sweet honey and mustard dipping pot.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks-lemonade-and-coffee",
+      "title": "Fresh Lemonade, Slushies & Coffee",
+      "description": "Old-fashioned freshly squeezed lemonade, fruit mixers, Dutch Ice slushies, and barista coffee.",
+      "items": [
+        {
+          "name": "Original Freshly Squeezed Lemonade (Regular)",
+          "description": "Signature Auntie Anne's lemonade made with freshly squeezed lemons, sugar, and water.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "200 kcal",
+          "calories": 200,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Flavoured Lemonade Mixer (Regular)",
+          "description": "Freshly squeezed lemonade blended with strawberry, blueberry, or passionfruit syrup.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "190 kcal",
+          "calories": 190,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dutch Ice Slushy (Regular)",
+          "description": "Frozen fruit slushy available in Blue Raspberry, Strawberry, Mango, or Mixed flavours.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano (Regular)",
+          "description": "Freshly brewed espresso topped with hot water.",
+          "priceText": "£3.60",
+          "priceMin": 3.6,
+          "priceMax": 3.6,
+          "caloriesText": "10 kcal",
+          "calories": 10,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte / Cappuccino / Flat White (Regular)",
+          "description": "Espresso with steamed milk, served hot.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dietary-and-allergens",
+      "title": "Auntie Anne's UK Vegan, Halal & Allergen Guide",
+      "paragraphs": [
+        "Auntie Anne's UK pretzel dough is naturally dairy-free and vegetarian-friendly, though freshly baked pretzels are brushed with butter as standard. According to Auntie Anne's UK FAQs, staff can adapt classic items such as Original, Cinnamon Sugar, and Sesame pretzels to be vegan by substituting a vegetable oil spray instead of butter—just ask at the counter before baking.",
+        "Because Auntie Anne's operates via independent UK franchisees, halal status for meat items (such as Pepperoni Pretzels and Pretzel Dogs) varies by branch. Several UK locations use halal-certified beef or chicken hot dogs and pepperoni, so check with your local store before ordering."
+      ],
+      "bullets": [
+        "Vegan customisation: Request 'no butter / vegetable spray' on Original, Cinnamon Sugar, or Sesame pretzels and Stix.",
+        "Gluten: All pretzels, Stix, Nuggets, and Pretzel Dogs contain wheat gluten; no gluten-free pretzels are offered.",
+        "Pretzel Perks: Join the Pretzel Perks app or online loyalty scheme to earn cashback and bonus treats across UK & Ireland stores."
+      ]
+    },
+    {
+      "id": "pricing-and-value",
+      "title": "Pricing Notes & Best Value Deals",
+      "paragraphs": [
+        "Auntie Anne's UK pricing varies modestly between regional shopping centres, central London stores, and railway station kiosks (such as Brighton Station). Delivery platforms including Deliveroo, Uber Eats, and Just Eat can also be 10–20% higher than in-store counter prices.",
+        "For the best value, look for the Any 2 Classic Pretzels (£8.00–£9.00) or Any 3 Classic Pretzels (£12.00–£14.00) multi-buys, or upgrade to a Combo meal (£8.20–£9.40) which bundles a pretzel, dipping pot, and regular lemonade or slushy."
+      ],
+      "bullets": [
+        "Multi-buy savings: Buying 2 or 3 Classic Pretzels together typically saves £1.50–£2.50 compared to single pricing.",
+        "At-Home Baking Kits: Selected stores also sell Auntie Anne's DIY Pretzel Kits to mix, twist, and bake 10 pretzels at home."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is an Auntie Anne's pretzel in the UK?",
+      "answer": "Classic pretzels (Original, Cinnamon Sugar, Vanilla, and Sesame) typically cost £4.50 to £5.50 depending on location and whether you buy in-store or via delivery apps. Premium savoury pretzels (Cheese, Cheese & Jalapeño, Cheese & Pepperoni) are usually £5.45 to £6.10, while Pretzel Stix and Nuggets range from £4.20 to £6.60."
+    },
+    {
+      "question": "Are Auntie Anne's pretzels vegan in the UK?",
+      "answer": "Standard pretzels are brushed with butter after baking, making them vegetarian rather than vegan. However, the core pretzel dough is dairy-free, and UK stores can make Original, Cinnamon Sugar, and Sesame pretzels vegan on request by using vegetable spray instead of butter."
+    },
+    {
+      "question": "Is Auntie Anne's UK halal?",
+      "answer": "Halal availability varies by franchise location. Many UK branches serve halal beef pepperoni or halal chicken hot dogs, while others do not. Auntie Anne's UK advises checking directly with your local store before ordering meat items."
+    },
+    {
+      "question": "How many calories are in an Auntie Anne's Cinnamon Pretzel?",
+      "answer": "An Auntie Anne's UK Cinnamon Sugar Pretzel contains 454 kcal, while an Original salted pretzel has 353 kcal. Cinnamon Stix (6 Stix) contain 437 kcal and Cinnamon Nuggets contain 469 kcal."
+    },
+    {
+      "question": "Does Auntie Anne's UK have a loyalty programme?",
+      "answer": "Yes. Customers can join Pretzel Perks via the Auntie Anne's UK app or website to earn cashback credit and promotional rewards at participating UK and Ireland stores."
+    },
+    {
+      "question": "Can I order Auntie Anne's for delivery in the UK?",
+      "answer": "Yes. Most UK branches offer Click & Collect and local delivery via Deliveroo, Uber Eats, and Just Eat, though delivery platform prices are often slightly higher than counter prices."
+    }
+  ],
+  "locations": {
+    "summary": "Auntie Anne's operates approximately 38–40 bakery kiosks and cafés across the UK and Ireland, primarily in major shopping centres, designer outlets, and railway stations. Most outlets open daily around 9:30 AM or 10:00 AM until 6:00 PM–8:00 PM (shorter hours on Sundays).",
+    "branches": [
+      "Hammersmith Broadway, London, W6 9YE — Busy West London transport hub bakery.",
+      "Brent Cross Shopping Centre, Prince Charles Drive, London, NW4 3FP — North London shopping centre store.",
+      "Manchester Arndale, New Cannon Street Mall, Manchester, M4 3AQ — City-centre shopping mall kiosk.",
+      "Liverpool ONE, 5 Wall Street, Liverpool, L1 8JQ — Central Liverpool retail flagship.",
+      "Highcross Shopping Centre, 5 Shires Lane, Leicester, LE1 4AN — East Midlands shopping centre outlet.",
+      "Brighton Station, Queens Road, Brighton, BN1 3XP — Commuter station grab-and-go kiosk."
+    ]
+  },
+  "relatedSlugs": [
+    "krispy-kreme",
+    "bens-cookies",
+    "millies-cookies",
+    "greggs"
+  ],
+  "sources": [
+    "https://www.auntieannes.co.uk/menu/",
+    "https://www.auntieannes.co.uk/faqs/",
+    "https://www.auntieannes.co.uk/locations/",
+    "https://www.auntieannes.co.uk/menu/original-stix/",
+    "https://www.auntieannes.co.uk/menu/cheese-pepperoni-pretzel/",
+    "https://menuspot.uk/menu/auntie-annes/"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 1,
+    "maxPrice": 12,
+    "avgMainPrice": 8.95,
+    "avgCalories": 369,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 31,
+    "veganCount": 4,
+    "gfCount": 5
+  }
+}

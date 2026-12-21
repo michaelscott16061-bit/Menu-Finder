@@ -1,0 +1,908 @@
+{
+  "slug": "benugo",
+  "legacySlug": null,
+  "name": "Benugo",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "Artisan Sandwiches",
+    "Museum & Park Cafés",
+    "British Café"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£8–£18",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Benugo Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Benugo UK menu with 54 dishes, verified GBP prices, calorie counts, barista coffees, artisan sandwiches, salads, hot mains, and vegan options.",
+  "summary": "Benugo is a British café, deli, and restaurant group operating across major UK museums, Royal Parks, railway stations, and cultural venues including St Pancras International, the Natural History Museum, British Museum, and Hyde Park. Barista coffees typically cost £2.60 to £4.75, freshly made sandwiches and wraps sit around £4.60 to £8.95, and hot kitchen mains range from £10.95 to £17.00.",
+  "sections": [
+    {
+      "id": "breakfast",
+      "title": "Breakfast, Porridge & Yoghurt Pots",
+      "description": "Morning brioche rolls, pastries, porridge pots, and fruit or yoghurt bowls served across Benugo station and park cafés.",
+      "items": [
+        {
+          "name": "Bacon Roll on Brioche",
+          "description": "Smoked back bacon served warm in a soft brioche roll.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "440 kcal",
+          "calories": 440,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Sausage Roll on Brioche",
+          "description": "Seasoned pork sausage served warm in a toasted brioche roll.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "533 kcal",
+          "calories": 533,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Cheese & Tomato Croissant",
+          "description": "Warm butter croissant filled with melted cheese and sliced tomato.",
+          "priceText": "£4.25–£4.95",
+          "priceMin": 4.25,
+          "priceMax": 4.95,
+          "caloriesText": "339 kcal",
+          "calories": 339,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Original Porridge",
+          "description": "Warm whole milk oat porridge made with no added sugar.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "233 kcal",
+          "calories": 233,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Oatly Milk Porridge",
+          "description": "Plant-based warm porridge prepared with Oatly oat drink.",
+          "priceText": "£2.95–£3.50",
+          "priceMin": 2.95,
+          "priceMax": 3.5,
+          "caloriesText": "231 kcal",
+          "calories": 231,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Blueberry & Pistachio Yoghurt Pot",
+          "description": "Lemon and chia yoghurt layered with blueberry compote, pistachios, and fresh blueberries.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "285 kcal",
+          "calories": 285,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Matcha & Mango Yoghurt Pot",
+          "description": "Matcha, lemon, and chia yoghurt with mango and passion fruit coulis, blueberries, and coconut flakes.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "257 kcal",
+          "calories": 257,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Raspberry & Almond Bircher Pot",
+          "description": "Plant-based overnight oats with raspberry compote, almond butter, coconut flakes, and flaxseed.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "348 kcal",
+          "calories": 348,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Benugo Fruit Pot",
+          "description": "Freshly cut blueberries, mixed grapes, melon, and pineapple.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "121 kcal",
+          "calories": 121,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sandwiches-and-flatbreads",
+      "title": "Sandwiches, Baguettes & Flatbreads",
+      "description": "Freshly made bloomer sandwiches, sourdough ciabattas, baguettes, and toasted Romana flatbreads. Museum deli baguettes and ciabattas are often served with two side salads.",
+      "items": [
+        {
+          "name": "New Yorker Ciabatta",
+          "description": "British turkey breast, crispy bacon, Emmental, sliced tomato, spinach, and Dijon mayo on sourdough ciabatta.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "641 kcal",
+          "calories": 641,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Parisian Brie Ciabatta",
+          "description": "Brie, caramelised red onion chutney, wholegrain mustard mayo, and spinach on sourdough ciabatta.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "697 kcal",
+          "calories": 697,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Italian Deli Ciabatta",
+          "description": "Mozzarella, semi-dried tomatoes, Kalamata olives, tomato chutney, mayo, basil, and spinach on sourdough ciabatta.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "595 kcal",
+          "calories": 595,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ham & Emmental Baguette",
+          "description": "Sliced Wiltshire ham, Emmental cheese, and Dijon mayo in a crusty white baguette.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "571 kcal",
+          "calories": 571,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "West Country Cheddar & Chutney Baguette",
+          "description": "Thick-sliced West Country Cheddar, farmhouse chutney, and mixed leaves in a white baguette.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "681 kcal",
+          "calories": 681,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bang Bang Grilled Aubergine Baguette",
+          "description": "Chargrilled aubergine with spiced plant-based dressing served in a fresh baguette.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "252 kcal",
+          "calories": 252,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Free-Range Egg Mayonnaise & Sun-Blushed Tomato Bloomer",
+          "description": "UK free-range egg mayonnaise, sun-blushed tomatoes, and spinach with lemon aioli on multiseed bloomer bread.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "672 kcal",
+          "calories": 672,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "British Chicken & Avocado Bloomer",
+          "description": "Sliced British chicken, avocado, fresh basil, and spinach with lemon aioli on multiseed bloomer bread.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "619 kcal",
+          "calories": 619,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Honey Ham Hock, Cheese & Salad Bloomer",
+          "description": "Honey-glazed ham hock, Cheddar, slaw, and mixed leaves with mustard ketchup on multiseed bloomer bread.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "727 kcal",
+          "calories": 727,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Ham & Cheese Romana Flatbread",
+          "description": "Wiltshire ham, mature Cheddar, and mayonnaise toasted on Romana flatbread.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "519 kcal",
+          "calories": 519,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mozzarella & Pesto Romana Flatbread",
+          "description": "Melted mozzarella, green pesto, tomatoes, and rocket on toasted Romana flatbread.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "488 kcal",
+          "calories": 488,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wraps-and-salads",
+      "title": "Wraps & Salads",
+      "description": "Hot and cold tortilla wraps alongside grain, falafel, chicken, and smoked salmon salad bowls.",
+      "items": [
+        {
+          "name": "Chicken Shawarma Hot Wrap",
+          "description": "Roast chicken shawarma, grilled peppers, tomato, coriander, and spinach with hummus and chilli mayo in a seeded tortilla.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "571 kcal",
+          "calories": 571,
+          "dietary": [],
+          "tags": [
+            "Hot"
+          ]
+        },
+        {
+          "name": "Fish Finger Hot Wrap",
+          "description": "MSC-approved chunky fish fingers with tartare sauce, cos lettuce, gherkins, and coleslaw in a seeded tortilla.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "513 kcal",
+          "calories": 513,
+          "dietary": [],
+          "tags": [
+            "Hot"
+          ]
+        },
+        {
+          "name": "Moroccan Falafel & Hummus Wrap",
+          "description": "Moroccan falafel, hummus, slaw, cucumber, tomato, cherry bell peppers, and spinach with vegan sriracha aioli.",
+          "priceText": "£4.75–£6.50",
+          "priceMin": 4.75,
+          "priceMax": 6.5,
+          "caloriesText": "682 kcal",
+          "calories": 682,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Katsu Chicken Sando Wrap",
+          "description": "Korean BBQ chicken, slaw, cucumber, pickled ginger, crispy onions, coriander, and katsu mayo in a curried tortilla.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "522 kcal",
+          "calories": 522,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bang Bang Cauliflower Wrap",
+          "description": "Spiced bang bang cauliflower, pickled carrot slaw, cucumber, crispy onions, and sriracha sesame sauce in a curried tortilla.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "516 kcal",
+          "calories": 516,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Plant Power Salad",
+          "description": "Grains, Moroccan falafel, hummus, green chickpeas, grilled carrot, and rocket with sesame lemon tahini dressing.",
+          "priceText": "£6.75–£8.25",
+          "priceMin": 6.75,
+          "priceMax": 8.25,
+          "caloriesText": "438–751 kcal",
+          "calories": 438,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Caesar Salad",
+          "description": "Roasted free-range chicken, smoked streaky bacon, crispy onion, shredded lettuce, croutons, Parmesan, and Caesar dressing.",
+          "priceText": "£6.00–£14.00",
+          "priceMin": 6,
+          "priceMax": 14,
+          "caloriesText": "712 kcal",
+          "calories": 712,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Hot Smoked Salmon Salad",
+          "description": "Hot-smoked salmon with grain mix, slaw, edamame beans, cherry bell peppers, omega seeds, and chilli lime dressing.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "435 kcal",
+          "calories": 435,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-kitchen-and-kids",
+      "title": "Hot Kitchen Mains, Sides & Kids' Meals",
+      "description": "Freshly cooked hot plates, burgers, fish and chips, and family-friendly kids' meals available at Benugo Bar & Kitchen, park, and museum venues.",
+      "items": [
+        {
+          "name": "Beef Lasagne",
+          "description": "Rich oven-baked beef ragù lasagne served with two hot sides at museum kitchen counters.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "940 kcal",
+          "calories": 940,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sweet Soy Chilli Marinated Chicken Drumsticks",
+          "description": "Glazed sweet soy and chilli chicken drumsticks served with two hot sides.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "629 kcal",
+          "calories": 629,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pollock Fish Goujons",
+          "description": "Crispy breaded pollock goujons served with two hot sides.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "784 kcal",
+          "calories": 784,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Curried Sweet Potato & Cauliflower Roti",
+          "description": "Spiced sweet potato and cauliflower curry wrapped in soft roti, served with two hot sides.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Boat House Cheeseburger",
+          "description": "Double beef patty with Applewood Cheddar sauce, burger relish, gherkins, and lettuce in a brioche bun with skin-on chips.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "1125 kcal",
+          "calories": 1125,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fish & Chips",
+          "description": "Battered North Atlantic haddock with minted mushy peas, tartare sauce, and seaweed skin-on chips.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "806 kcal",
+          "calories": 806,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Smashed Burger",
+          "description": "Mushroom patty with burger salsa, vegan cheese, crispy onion, and truffle aioli in a vegan bun with skin-on chips.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "569 kcal",
+          "calories": 569,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Skin-On Chips",
+          "description": "Crispy skin-on chips seasoned with rosemary and Maldon sea salt.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "287 kcal",
+          "calories": 287,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kids' Mac & Cheese Meal",
+          "description": "Creamy macaroni cheese served with a side (kids' park bundles include fruit and juice).",
+          "priceText": "£7.00–£9.00",
+          "priceMin": 7,
+          "priceMax": 9,
+          "caloriesText": "687 kcal",
+          "calories": 687,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cakes-and-bakes",
+      "title": "Cakes, Bakes & Snacks",
+      "description": "Freshly baked loaf cakes, brownies, and artisan packaged snacks available at Benugo café counters.",
+      "items": [
+        {
+          "name": "Lemon Drizzle Cake Slice",
+          "description": "Moist lemon sponge topped with velvety lemon icing glaze and zest.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Gingerbread Loaf Cake Slice",
+          "description": "Sticky spiced ginger loaf cake finished with tangy citrus icing and ginger crystals.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "430 kcal",
+          "calories": 430,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Pumpkin & Pecan Fudge Cake Slice",
+          "description": "Moist pumpkin loaf cake topped with brown sugar cinnamon pecan fudge.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "411 kcal",
+          "calories": 411,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Dark Chocolate Brownie",
+          "description": "Rich fudgy dark chocolate brownie square.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "336 kcal",
+          "calories": 336,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pipers Crisps (Lightly Salted)",
+          "description": "Hand-cooked British potato crisps seasoned with sea salt.",
+          "priceText": "£1.90",
+          "priceMin": 1.9,
+          "priceMax": 1.9,
+          "caloriesText": "213 kcal",
+          "calories": 213,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tony's Chocolonely Bar",
+          "description": "Fairtrade milk chocolate or caramel sea salt chocolate bar.",
+          "priceText": "£2.85",
+          "priceMin": 2.85,
+          "priceMax": 2.85,
+          "caloriesText": "252–273 kcal",
+          "calories": 252,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "coffee-and-cold-drinks",
+      "title": "Barista Coffee, Tea & Iced Drinks",
+      "description": "Benugo's signature house-roasted coffee, matcha lattes, hot chocolates, and iced drinks. Plant milk alternatives are offered at no extra charge at Royal Parks cafés.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Single or double shot of Benugo's signature house-roasted espresso.",
+          "priceText": "£2.60–£3.00",
+          "priceMin": 2.6,
+          "priceMax": 3,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Benugo espresso lengthened with hot water.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Double espresso topped with smooth steamed milk microfoam.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "117 kcal",
+          "calories": 117,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Plant milk free"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso with steamed milk and frothy foam.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "135 kcal",
+          "calories": 135,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Plant milk free"
+          ]
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth espresso combined with steamed milk.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "202 kcal",
+          "calories": 202,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Plant milk free"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "Espresso blended with rich hot chocolate and steamed milk.",
+          "priceText": "£4.15",
+          "priceMin": 4.15,
+          "priceMax": 4.15,
+          "caloriesText": "282 kcal",
+          "calories": 282,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Whisked green matcha tea served with steamed dairy or plant milk.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "151 kcal",
+          "calories": 151,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chai Latte",
+          "description": "Spiced black tea infusion with steamed milk.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "204 kcal",
+          "calories": 204,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Velvety Benugo hot chocolate (upgrade to Indulgent Hot Chocolate for £4.75).",
+          "priceText": "£3.95–£4.75",
+          "priceMin": 3.95,
+          "priceMax": 4.75,
+          "caloriesText": "310–432 kcal",
+          "calories": 310,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Latte",
+          "description": "Chilled Benugo espresso poured over ice with milk or plant milk.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "151 kcal",
+          "calories": 151,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        },
+        {
+          "name": "Iced Cherry Matcha",
+          "description": "Chilled matcha served over ice with sweet cherry flavouring.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "218 kcal",
+          "calories": 218,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Iced"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "venues-and-menus",
+      "title": "How Benugo Menus Differ by Venue",
+      "paragraphs": [
+        "Unlike uniform high-street coffee chains, Benugo tailors its menus to each host location. Commuter cafés at St Pancras International, Waterloo, and Paddington focus on barista coffee, brioche breakfast rolls, freshly made bloomer sandwiches, flatbreads, and pastries.",
+        "Museum and Royal Parks venues — such as the Natural History Museum, British Museum, Science Museum, Regent's Park, and Hyde Park — add hot kitchen counters, kids' meal deals, pizzas, fish and chips, and bookable Afternoon Tea experiences. Benugo also operates office catering across London via Benugo Delivers (prices on delivery PDFs are quoted excluding VAT)."
+      ]
+    },
+    {
+      "id": "dietary-and-sustainability",
+      "title": "Vegetarian, Vegan & Allergen Information",
+      "paragraphs": [
+        "Benugo publishes interactive allergen filters on its official venue pages and clearly labels vegetarian (V) and vegan (VG) items alongside calorie counts. All Benugo-manufactured sandwiches and cakes use UK free-range eggs, and many Royal Parks cafés offer plant-based milk alternatives at no extra charge."
+      ],
+      "bullets": [
+        "Strong vegan range including Oatly Milk Porridge, Raspberry & Almond Bircher Pot, Moroccan Falafel & Hummus Wrap, Bang Bang Cauliflower Wrap, Plant Power Salad, and Vegan Smashed Burger.",
+        "Free babyccinos are available at participating Benugo park cafés.",
+        "Because kitchens handle all major UK allergens, diners with severe allergies should inform staff before ordering."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does coffee and lunch cost at Benugo?",
+      "answer": "Barista coffees typically cost £2.60 for an espresso up to £3.75–£4.15 for a flat white, latte, or mocha. Grab-and-go sandwiches and wraps cost around £4.60 to £7.50, museum deli baguettes with side salads are around £8.95, and hot mains range from £10.95 to £17.00."
+    },
+    {
+      "question": "Does Benugo have vegan and vegetarian options?",
+      "answer": "Yes. Benugo stocks clearly labelled vegan and vegetarian items across breakfast, lunch, and cakes, including Oatly porridge, bircher muesli, Moroccan Falafel & Hummus Wrap, Plant Power Salad, Bang Bang Grilled Aubergine Baguette, and vegan burgers at park venues."
+    },
+    {
+      "question": "Is Benugo halal?",
+      "answer": "Benugo does not operate a blanket halal-certified menu across all UK cafés and restaurants, and pork products such as bacon and ham are served on site. Diners seeking halal meals should confirm meat sourcing with the specific venue or choose vegetarian and fish dishes."
+    },
+    {
+      "question": "Are plant-based milks free at Benugo?",
+      "answer": "At Benugo's Royal Parks cafés and many participating sites, milk alternatives such as oat and soya milk are offered free of charge, though policies can vary by host venue."
+    },
+    {
+      "question": "Where can you find Benugo cafés in the UK?",
+      "answer": "Benugo operates dozens of cafés and restaurants across London and wider UK landmarks, including St Pancras International, Waterloo, Paddington, the British Museum, Natural History Museum, V&A, Science Museum, Hyde Park, Regent's Park, John Lewis department stores, Edinburgh Castle, and the Ashmolean Museum in Oxford."
+    },
+    {
+      "question": "Does Benugo have a kids' menu?",
+      "answer": "Yes. Family-focused museum and park locations serve kids' meals such as Pollock Fish Goujons, Mac & Cheese, Beef Burger, or Vegan Burger — typically £7.00 to £9.00 with a side, fruit, and juice."
+    }
+  ],
+  "locations": {
+    "summary": "Benugo operates over 60 public cafés, bars, and restaurants across the UK — centred in London's Royal Parks, museums, galleries, and major rail stations, alongside John Lewis cafés and cultural landmarks in Oxford, Edinburgh, Glasgow, Warwick, Cardiff, Leeds, and Windsor.",
+    "branches": [
+      "St Pancras International, Euston Road, London, N1C 4QP — Station café and espresso bar open daily from 6:00 AM.",
+      "Earth Hall Café, Natural History Museum, Cromwell Road, London, SW7 5BD — Museum kitchen, deli, and coffee counter.",
+      "Regent's Bar & Kitchen, Inner Circle, The Regent's Park, London, NW1 4NU — Park café and all-day terrace.",
+      "Serpentine Bar & Kitchen, Serpentine Road, Hyde Park, London, W2 2UH — Lakeside café and restaurant in Hyde Park.",
+      "Balcony Café, National Museum of Scotland, Chambers Street, Edinburgh, EH1 1JF — Scottish flagship museum café."
+    ]
+  },
+  "relatedSlugs": [
+    "pret-a-manger",
+    "gails-bakery",
+    "caffe-nero",
+    "boston-tea-party"
+  ],
+  "sources": [
+    "https://www.benugo.com/sites/cafes/benugo-st-pancras/",
+    "https://www.benugo.com/sites/cafes/the-red-zone/",
+    "https://www.benugo.com/app/uploads/2025/04/TRP_RP_Waterside_Menu_Mar_25_web-1.pdf",
+    "https://www.benugo.com/app/uploads/2025/12/Benugo_Winter_Delivery_Menu_2026.pdf"
+  ],
+  "stats": {
+    "totalItems": 54,
+    "totalSections": 6,
+    "minPrice": 1.9,
+    "maxPrice": 17,
+    "avgMainPrice": 10.04,
+    "avgCalories": 438,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 37,
+    "veganCount": 13,
+    "gfCount": 12
+  }
+}

@@ -1,0 +1,650 @@
+{
+  "slug": "pumpkin-cafe",
+  "legacySlug": null,
+  "name": "Pumpkin Café",
+  "cuisine": "Sandwiches & Grab-and-Go",
+  "cuisineSlug": "sandwiches-and-grab-and-go",
+  "subCuisines": [
+    "Railway Station Café",
+    "Travel Grab & Go",
+    "Coffee & Pastries"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£12",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Pumpkin Café UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the Pumpkin Café UK railway station menu operated by SSP, with typical GBP prices for coffee, breakfast rolls, pasties, sandwiches, pastries, and UK locations.",
+  "summary": "Pumpkin Café (also known as Pumpkin Café Shop) is a long-running British railway station and hospital grab-and-go café chain operated by SSP UK (Select Service Partners). Found directly on station platforms and concourses across Britain — though SSP has been gradually rebranding selected units to Café Local — Pumpkin Café serves commuter staples including barista coffee and tea (£2.75–£4.45), warm bacon and sausage rolls (£4.50–£5.75), hot pasties and sausage rolls (£3.25–£5.75), chilled sandwiches (£4.25–£5.95), and pastries.",
+  "sections": [
+    {
+      "id": "breakfast-and-morning-rolls",
+      "title": "Breakfast & Morning Rolls",
+      "description": "Early-morning commuter staples served hot from around 5:30 AM–6:00 AM at UK railway station platforms.",
+      "items": [
+        {
+          "name": "Bacon Roll",
+          "description": "Warm soft morning roll filled with grilled back bacon, served with ketchup or brown sauce.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Sausage Roll (Breakfast Bap)",
+          "description": "Warm breakfast bap filled with grilled pork sausages.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bacon & Sausage Roll",
+          "description": "Hearty morning roll combining back bacon and pork sausage.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Ham & Cheese Croissant",
+          "description": "All-butter croissant filled with ham and melted Cheddar, heated to order.",
+          "priceText": "£4.25–£5.25",
+          "priceMin": 4.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Porridge Pot",
+          "description": "Hot instant oat porridge pot served plain or with golden syrup/berry topping.",
+          "priceText": "£2.75–£3.50",
+          "priceMin": 2.75,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-savouries-and-toasties",
+      "title": "Hot Savouries, Pasties & Paninis",
+      "description": "Heated grab-and-go pasties, sausage rolls, toasties, and paninis stocked across UK station counters.",
+      "items": [
+        {
+          "name": "Traditional Cornish Pasty",
+          "description": "Crimped pastry filled with seasoned beef, potato, swede, and onion, baked and served hot.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese & Onion Pasty",
+          "description": "Flaky golden pastry filled with mature Cheddar cheese, potato, and onion.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pork Sausage Roll",
+          "description": "Seasoned pork sausage meat wrapped in flaky puff pastry, served warm.",
+          "priceText": "£3.25–£3.95",
+          "priceMin": 3.25,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ham & Mature Cheddar Toastie",
+          "description": "Classic toasted sandwich filled with sliced ham and melted Cheddar cheese.",
+          "priceText": "£5.25–£6.25",
+          "priceMin": 5.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tuna Melt Panini",
+          "description": "Toasted panini filled with tuna mayonnaise and melted Cheddar cheese.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken & Pesto Panini",
+          "description": "Roast chicken, basil pesto, and mozzarella toasted hot in a panini.",
+          "priceText": "£5.75–£6.75",
+          "priceMin": 5.75,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sandwiches-and-baguettes",
+      "title": "Chilled Sandwiches & Baguettes",
+      "description": "Pre-packed grab-and-go sandwiches and filled baguettes designed for rail journeys.",
+      "items": [
+        {
+          "name": "BLT Sandwich",
+          "description": "Smoked bacon, lettuce, tomato, and mayonnaise on sliced bread.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Egg Mayonnaise & Cress Sandwich",
+          "description": "Free-range egg mayonnaise with fresh cress on soft bread.",
+          "priceText": "£3.95–£4.75",
+          "priceMin": 3.95,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mature Cheddar & Tomato Sandwich",
+          "description": "Sliced mature Cheddar cheese, tomato, and light mayonnaise on soft bread.",
+          "priceText": "£3.95–£4.75",
+          "priceMin": 3.95,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tuna Mayonnaise & Cucumber Sandwich",
+          "description": "Flaked tuna mayonnaise and crisp cucumber on malted or white bread.",
+          "priceText": "£4.25–£5.25",
+          "priceMin": 4.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken & Bacon Sandwich",
+          "description": "Roast chicken breast, smoked bacon, and mayonnaise on sliced bread.",
+          "priceText": "£4.75–£5.75",
+          "priceMin": 4.75,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ham & Cheese Baguette",
+          "description": "Sliced ham, mature Cheddar, and light mayonnaise in a crusty baguette.",
+          "priceText": "£5.25–£6.25",
+          "priceMin": 5.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pastries-cakes-and-snacks",
+      "title": "Pastries, Cakes & Impulse Snacks",
+      "description": "Morning pastries, muffins, traybakes, crisps, and sweet snacks for the train.",
+      "items": [
+        {
+          "name": "Butter Croissant",
+          "description": "Flaky all-butter French-style croissant.",
+          "priceText": "£2.65–£3.25",
+          "priceMin": 2.65,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Flaky laminated pastry filled with dark chocolate.",
+          "priceText": "£2.85–£3.45",
+          "priceMin": 2.85,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blueberry Muffin",
+          "description": "Large baked bakery muffin studded with blueberries.",
+          "priceText": "£3.15–£3.75",
+          "priceMin": 3.15,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie",
+          "description": "Rich baked chocolate brownie square.",
+          "priceText": "£3.15–£3.75",
+          "priceMin": 3.15,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flapjack",
+          "description": "Golden baked chewy oat flapjack bar.",
+          "priceText": "£2.85–£3.45",
+          "priceMin": 2.85,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grab-Bag Crisps",
+          "description": "Individual bag of hand-cooked or classic crisps.",
+          "priceText": "£1.75–£2.25",
+          "priceMin": 1.75,
+          "priceMax": 2.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-drinks",
+      "title": "Hot Coffee, Tea & Hot Chocolate",
+      "description": "Barista-made coffees, hot chocolate, and freshly brewed tea served in takeaway cups for rail commuters.",
+      "items": [
+        {
+          "name": "Americano",
+          "description": "Freshly brewed espresso topped with hot water.",
+          "priceText": "£3.00–£3.70",
+          "priceMin": 3,
+          "priceMax": 3.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Latte",
+          "description": "Espresso combined with steamed milk and light foam.",
+          "priceText": "£3.50–£4.30",
+          "priceMin": 3.5,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso with steamed milk, thick frothy foam, and a cocoa dusting.",
+          "priceText": "£3.50–£4.30",
+          "priceMin": 3.5,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Flat White",
+          "description": "Double espresso finished with velvety textured milk.",
+          "priceText": "£3.40–£4.15",
+          "priceMin": 3.4,
+          "priceMax": 4.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "Espresso blended with hot chocolate and steamed milk.",
+          "priceText": "£3.75–£4.45",
+          "priceMin": 3.75,
+          "priceMax": 4.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Steamed milk whisked with rich cocoa.",
+          "priceText": "£3.60–£4.35",
+          "priceMin": 3.6,
+          "priceMax": 4.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "English Breakfast Tea",
+          "description": "Freshly brewed traditional black tea served with milk or lemon.",
+          "priceText": "£2.75–£3.35",
+          "priceMin": 2.75,
+          "priceMax": 3.35,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks-and-licensed-takeaway",
+      "title": "Cold Drinks & Licensed Station Takeaway",
+      "description": "Chilled soft drinks, water, juices, and (at licensed railway station outlets such as Reading) individual cans of beer, cider, and small bottles of wine.",
+      "items": [
+        {
+          "name": "Still or Sparkling Spring Water (500ml)",
+          "description": "Chilled 500ml bottle of still or sparkling mineral water.",
+          "priceText": "£2.00–£2.50",
+          "priceMin": 2,
+          "priceMax": 2.5,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola / Diet Coke / Coke Zero (500ml)",
+          "description": "Chilled 500ml bottle of Coca-Cola Classic, Diet Coke, or Coca-Cola Zero Sugar.",
+          "priceText": "£2.50–£3.15",
+          "priceMin": 2.5,
+          "priceMax": 3.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bottled Orange Juice",
+          "description": "Chilled grab-and-go bottle of orange juice.",
+          "priceText": "£2.65–£3.25",
+          "priceMin": 2.65,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beer or Cider Can (Licensed Stations)",
+          "description": "Individual chilled can of beer or cider for train journeys (licensed SSP sites only; Challenge 25 applies).",
+          "priceText": "£3.49–£4.99",
+          "priceMin": 3.49,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Licensed sites"
+          ]
+        },
+        {
+          "name": "Small Bottle of Wine (187ml, Licensed Stations)",
+          "description": "Single-serve 187ml bottle of wine sold at licensed SSP railway station outlets.",
+          "priceText": "£4.79",
+          "priceMin": 4.79,
+          "priceMax": 4.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Licensed sites"
+          ]
+        },
+        {
+          "name": "Spirit & Mixer Can (Licensed Stations)",
+          "description": "Individual pre-mixed spirit and mixer can available at licensed station kiosks.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Licensed sites"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "ssp-rebrand-and-pricing",
+      "title": "Pumpkin Café UK: SSP Ownership, Café Local Rebrand & Pricing",
+      "paragraphs": [
+        "Pumpkin Café (also branded Pumpkin Café Shop) is operated by SSP UK (Select Service Partners), the travel food-and-beverage group behind Upper Crust and Caffè Ritazza. Located primarily inside ticket barriers on UK railway station platforms — plus selected NHS hospital concourses such as Royal Berkshire Hospital in Reading — Pumpkin Café serves as a convenient early-morning and late-evening stop for hot drinks, breakfast rolls, pasties, and sandwiches.",
+        "Over recent years, SSP has progressively rebranded several former Pumpkin Café sites (including Crewe, Hereford, Carlisle, and selected Reading units) into its newer Café Local concept or franchised Starbucks/Upper Crust outlets, while Pumpkin Café continues trading at stations such as Leicester, Preston, Bristol Temple Meads, Bristol Parkway, Cardiff Central, Stafford, and Havant. SSP does not publish a central UK online menu or calorie matrix for Pumpkin Café, so prices and exact range vary by station."
+      ],
+      "bullets": [
+        "Stamp cards: commuters with existing Pumpkin Café hot-drink stamp cards can often have them honoured or transferred at newly rebranded Café Local outlets.",
+        "Licensed takeaway: participating rail station sites sell individual cans of beer/cider (£3.49–£4.99), mixer cans (£4.99), and 187ml wine bottles (£4.79).",
+        "Calorie note: Pumpkin Café does not publish an online UK calorie PDF; check on-pack labels and shelf-edge calorie cards in-store."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegetarian, Vegan & Allergen Notes at Pumpkin Café",
+      "paragraphs": [
+        "Vegetarian commuters can choose from Cheese & Tomato and Egg Mayo sandwiches, Cheese & Onion Pasties, Porridge Pots, butter croissants, muffins, and flapjacks. Most Pumpkin Café coffee bars stock at least one plant-based milk (such as oat or soya) for lattes and cappuccinos, though dairy-free food choices in smaller platform kiosks can be limited.",
+        "Because Pumpkin Café units operate in compact station kiosks handling wheat bakery items, dairy, eggs, and meat on shared surfaces, customers with allergies should inspect pre-packed Natasha's Law labels and check directly with staff before ordering."
+      ],
+      "bullets": [
+        "Pre-packed sandwiches display full ingredients and bold allergen highlights on the back of pack.",
+        "Gluten-free food choices are generally limited to packaged crisps, fruit, and drinks."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Who owns Pumpkin Café in UK railway stations?",
+      "answer": "Pumpkin Café is owned and operated by SSP UK (Select Service Partners), the same travel hospitality group that runs Upper Crust, Caffè Ritazza, Café Local, and many station Starbucks and M&S Simply Food units."
+    },
+    {
+      "question": "Are Pumpkin Cafés closing or changing name?",
+      "answer": "SSP has been gradually refurbishing and rebranding many Pumpkin Café outlets into its newer Café Local brand (or franchised coffee shops) at stations such as Crewe, Carlisle, and Hereford. However, Pumpkin Café branches still operate at several UK stations including Leicester, Preston, Bristol Temple Meads, Bristol Parkway, Cardiff Central, Stafford, and Havant, as well as selected NHS hospitals."
+    },
+    {
+      "question": "How much does coffee and food cost at Pumpkin Café?",
+      "answer": "SSP does not publish a fixed nationwide price list for Pumpkin Café, and station-hub prices reflect travel convenience. Typical counter prices are £3.00–£4.30 for barista coffees, £2.75–£3.35 for tea, £3.95–£6.25 for chilled sandwiches and baguettes, and £4.50–£6.75 for hot breakfast rolls, pasties, and toasted paninis."
+    },
+    {
+      "question": "Does Pumpkin Café publish calorie counts online?",
+      "answer": "No. Pumpkin Café does not maintain a public online UK nutrition or calorie PDF. Calorie information is displayed in-store on shelf-edge labels and on the back of pre-packed sandwiches and snacks."
+    },
+    {
+      "question": "Does Pumpkin Café sell alcohol for train journeys?",
+      "answer": "Yes, at licensed UK railway station branches (such as Reading Platform 7), Pumpkin Café sells individual takeaway cans of beer and cider (around £3.49–£4.99), pre-mixed spirit cans (£4.99), and 187ml bottles of wine (£4.79) subject to Challenge 25 checks."
+    },
+    {
+      "question": "What vegetarian and vegan options are at Pumpkin Café?",
+      "answer": "Vegetarian staples include Cheese & Tomato and Egg Mayo sandwiches, Cheese & Onion Pasties, Porridge Pots, croissants, muffins, and flapjacks. Vegan options typically consist of black coffee, tea, plant-milk coffees where stocked, water, soft drinks, and selected packaged snacks, depending on the station."
+    }
+  ],
+  "locations": {
+    "summary": "Operated by SSP UK primarily on railway station platforms and concourses (plus selected NHS hospitals such as Royal Berkshire Hospital in Reading). While some former sites have been rebranded to Café Local, Pumpkin Café outlets remain active across major regional rail interchanges with early-morning commuter hours (often opening 5:30 AM–6:30 AM).",
+    "branches": [
+      "Leicester — Platforms 1/2, Leicester Railway Station, London Road, LE2 0QB",
+      "Bristol Temple Meads — Platforms 5/7, Bristol Temple Meads Station, BS1 6QF",
+      "Preston — Platforms 1/2, Preston Railway Station, Fishergate, PR1 8AP",
+      "Cardiff Central — Cardiff Central Railway Station, Central Square, CF10 1EP",
+      "Stafford — Stafford Railway Station, Station Road, ST16 2AA",
+      "Reading — Royal Berkshire Hospital, London Road, Reading, RG1 5AN"
+    ]
+  },
+  "relatedSlugs": [
+    "upper-crust",
+    "west-cornwall-pasty-co",
+    "greggs",
+    "costa-coffee"
+  ],
+  "sources": [
+    "https://www.readingchronicle.co.uk/news/23454246.reading-station-cafe-bid-drink-sales-rebrand-decided/",
+    "https://www.workingfromcoffeeshops.co.uk/blog/peterborough-station-train-station-coffee-shops",
+    "https://www.workingfromcoffeeshops.co.uk/blog/exeter-st-davids-train-station-coffee-shops",
+    "https://www.reddit.com/r/uktrains/comments/1oq3v8f/pumpkin_cafe/",
+    "https://restaurantguru.com/Pumpkin-Cafe-Shop-Leicester-2"
+  ],
+  "stats": {
+    "totalItems": 36,
+    "totalSections": 6,
+    "minPrice": 1.75,
+    "maxPrice": 5.75,
+    "avgMainPrice": 3.81,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 20,
+    "veganCount": 5,
+    "gfCount": 10
+  }
+}

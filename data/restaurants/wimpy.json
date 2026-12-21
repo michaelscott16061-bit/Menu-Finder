@@ -1,0 +1,840 @@
+{
+  "slug": "wimpy",
+  "legacySlug": null,
+  "name": "Wimpy",
+  "cuisine": "Burgers & Fast Food",
+  "cuisineSlug": "burgers-and-fast-food",
+  "subCuisines": [
+    "British Diner",
+    "Classic Burgers",
+    "All-Day Breakfast"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£18",
+  "lastVerified": "2026-12-21",
+  "metaTitle": "Wimpy Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Wimpy UK menu with 52 dishes, verified GBP prices, calorie counts, classic British beef burgers, Bendy & Cheese, breakfast muffins, thick shakes, and kids' meals.",
+  "summary": "Wimpy is Britain's original table-service burger diner chain, first opening in London in 1954 and still operating around 60 franchised restaurants across the UK. Classic burgers start from £4.50–£5.75 for a Wimpy Hamburger and £8.35 for an Original Quarterpounder Cheese, alongside iconic Bendy & Cheese frankfurters, breakfast muffins, thick shakes, and sit-down combo meals.",
+  "sections": [
+    {
+      "id": "beef-burgers",
+      "title": "British Beef Burgers",
+      "description": "100% British beef burgers cooked to order and served in toasted glazed or oat-topped buns. Prices can vary slightly between franchise branches and delivery apps.",
+      "items": [
+        {
+          "name": "Wimpy Hamburger",
+          "description": "Classic British beef patty with lettuce, tomato, onion, and Wimpy Ketchup in a toasted glazed bun.",
+          "priceText": "£4.50–£5.75",
+          "priceMin": 4.5,
+          "priceMax": 5.75,
+          "caloriesText": "399 kcal",
+          "calories": 399,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wimpy Cheeseburger",
+          "description": "Classic beef patty topped with a melted cheese slice, lettuce, tomato, onion, and Wimpy Ketchup.",
+          "priceText": "£6.55",
+          "priceMin": 6.55,
+          "priceMax": 6.55,
+          "caloriesText": "440 kcal",
+          "calories": 440,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Double Wimpy Cheeseburger",
+          "description": "Two classic beef patties, two cheese slices, lettuce, tomato, onion, and Wimpy Ketchup in a toasted glazed bun.",
+          "priceText": "£10.10",
+          "priceMin": 10.1,
+          "priceMax": 10.1,
+          "caloriesText": "664 kcal",
+          "calories": 664,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Original Quarterpounder Cheese",
+          "description": "114g British beef patty with cheese slice, shredded lettuce, onion, and Wimpy Special Sauce in an oat-topped brown bun.",
+          "priceText": "£8.35",
+          "priceMin": 8.35,
+          "priceMax": 8.35,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Original Halfpounder",
+          "description": "Double 114g British beef patties with cheese, lettuce, onion, and Wimpy Special Sauce in an oat-topped bun.",
+          "priceText": "£12.60",
+          "priceMin": 12.6,
+          "priceMax": 12.6,
+          "caloriesText": "880 kcal",
+          "calories": 880,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Quarterpounder Bacon & Cheese",
+          "description": "114g beef patty topped with griddled back bacon, melted cheese, lettuce, onion, and Wimpy Special Sauce.",
+          "priceText": "£10.20",
+          "priceMin": 10.2,
+          "priceMax": 10.2,
+          "caloriesText": "621 kcal",
+          "calories": 621,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halfpounder Bacon & Cheese",
+          "description": "Double quarterpounder beef patties with griddled back bacon, cheese, salad, and Wimpy Special Sauce.",
+          "priceText": "£14.40",
+          "priceMin": 14.4,
+          "priceMax": 14.4,
+          "caloriesText": "891 kcal",
+          "calories": 891,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Hot N Loaded",
+          "description": "Spiced beef burger layered with cheese, fiery sauce, and crisp salad in a toasted bun.",
+          "priceText": "£11.20",
+          "priceMin": 11.2,
+          "priceMax": 11.2,
+          "caloriesText": "731 kcal",
+          "calories": 731,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Big N Mighty",
+          "description": "Wimpy's biggest stacked beef burger with cheese, bacon, and house garnishes in a toasted bun.",
+          "priceText": "£11.85–£14.20",
+          "priceMin": 11.85,
+          "priceMax": 14.2,
+          "caloriesText": "964 kcal",
+          "calories": 964,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "chicken-pork-fish-and-plant-burgers",
+      "title": "Chicken, Bendy, Fish & Plant-Based Burgers",
+      "description": "Crispy chicken fillets, Wimpy's nostalgic Bendy frankfurter bun, battered fish burger, and vegetarian or vegan burger alternatives.",
+      "items": [
+        {
+          "name": "Crispy Chicken Burger",
+          "description": "Breaded chicken breast fillet with crisp iceberg lettuce and creamy Wimpy Mayo in a toasted bun.",
+          "priceText": "£8.90",
+          "priceMin": 8.9,
+          "priceMax": 8.9,
+          "caloriesText": "491 kcal",
+          "calories": 491,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Chicken Stack",
+          "description": "Breaded chicken fillet stacked with cheese, hash brown, lettuce, and mayo in a glazed bun.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "656 kcal",
+          "calories": 656,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Chicken Bacon Stack",
+          "description": "Breaded chicken fillet with griddled back bacon, cheese, hash brown, lettuce, and red onion in a glazed bun.",
+          "priceText": "£11.55",
+          "priceMin": 11.55,
+          "priceMax": 11.55,
+          "caloriesText": "734 kcal",
+          "calories": 734,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bendy & Cheese",
+          "description": "Wimpy's signature scored pork Bendy frankfurter curled in a toasted glazed bun with cheese, tomato, onion, and Wimpy Ketchup.",
+          "priceText": "£5.95–£6.75",
+          "priceMin": 5.95,
+          "priceMax": 6.75,
+          "caloriesText": "535 kcal",
+          "calories": 535,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spicy Bean & Slaw",
+          "description": "Spiced bean patty with cheese slice, habanero slaw, lettuce, and red onion in an oat-topped brown bun.",
+          "priceText": "£7.20–£8.40",
+          "priceMin": 7.2,
+          "priceMax": 8.4,
+          "caloriesText": "595 kcal",
+          "calories": 595,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "The Beyond Burger",
+          "description": "Plant-based Beyond Meat patty with vegan mayo, lettuce, tomato, and red onion in a toasted glazed bun.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "517 kcal",
+          "calories": 517,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Shared fryer/griddle"
+          ]
+        },
+        {
+          "name": "Fish Burger",
+          "description": "Crispy battered fish fillet with lettuce and tartare-style mayo in a toasted bun.",
+          "priceText": "£8.40",
+          "priceMin": 8.4,
+          "priceMax": 8.4,
+          "caloriesText": "589 kcal",
+          "calories": 589,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burger-meals-wraps-and-plates",
+      "title": "Burger Meals, Wraps & Classic Plates",
+      "description": "Complete burger meals served with regular Wimpy Chips and a sparkling soft drink, plus tortilla wraps and traditional plated fish and chips.",
+      "items": [
+        {
+          "name": "Wimpy Hamburger Meal",
+          "description": "Wimpy Hamburger served with Wimpy Chips and a choice of sparkling soft drink.",
+          "priceText": "£13.35",
+          "priceMin": 13.35,
+          "priceMax": 13.35,
+          "caloriesText": "719–860 kcal",
+          "calories": 719,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Original Quarterpounder Cheese Meal",
+          "description": "Original Quarterpounder Cheese served with Wimpy Chips and a sparkling soft drink.",
+          "priceText": "£15.55",
+          "priceMin": 15.55,
+          "priceMax": 15.55,
+          "caloriesText": "930–1071 kcal",
+          "calories": 930,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halfpounder Bacon & Cheese Meal",
+          "description": "Halfpounder Bacon & Cheese served with Wimpy Chips and a sparkling soft drink.",
+          "priceText": "£22.40",
+          "priceMin": 22.4,
+          "priceMax": 22.4,
+          "caloriesText": "1211–1352 kcal",
+          "calories": 1211,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Chicken Bacon Stack Meal",
+          "description": "Crispy Chicken Bacon Stack served with Wimpy Chips and a sparkling soft drink.",
+          "priceText": "£19.55",
+          "priceMin": 19.55,
+          "priceMax": 19.55,
+          "caloriesText": "1054–1195 kcal",
+          "calories": 1054,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bendy & Cheese Meal",
+          "description": "Bendy & Cheese frankfurter bun served with Wimpy Chips and a sparkling soft drink.",
+          "priceText": "£14.35",
+          "priceMin": 14.35,
+          "priceMax": 14.35,
+          "caloriesText": "855–996 kcal",
+          "calories": 855,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Wrap",
+          "description": "Three breaded chicken fillet strips with slaw, salad, and choice of sauce in a warm tortilla.",
+          "priceText": "£6.00–£7.20",
+          "priceMin": 6,
+          "priceMax": 7.2,
+          "caloriesText": "651 kcal",
+          "calories": 651,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Meat-Free Wrap with Plant-Based Strips",
+          "description": "Three crispy plant-based strips with slaw, salad, and choice of sauce in a warm tortilla.",
+          "priceText": "£6.00–£7.20",
+          "priceMin": 6,
+          "priceMax": 7.2,
+          "caloriesText": "716 kcal",
+          "calories": 716,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Battered Cod & Chips",
+          "description": "Crispy battered cod fillet served on a plate with golden Wimpy Chips.",
+          "priceText": "£13.85",
+          "priceMin": 13.85,
+          "priceMax": 13.85,
+          "caloriesText": "691 kcal",
+          "calories": 691,
+          "dietary": [],
+          "tags": [
+            "Classic plate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "title": "Wimpy Breakfast & Muffins",
+      "description": "Toasted English breakfast muffins and cooked British fry-ups served until approximately 11:30 AM or midday (times vary by branch).",
+      "items": [
+        {
+          "name": "Bacon & Egg Muffin",
+          "description": "Griddled bacon, fried egg, and cheese slice in a toasted English muffin with ketchup or HP Sauce.",
+          "priceText": "£3.60–£4.75",
+          "priceMin": 3.6,
+          "priceMax": 4.75,
+          "caloriesText": "386 kcal",
+          "calories": 386,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Sausage & Egg Muffin",
+          "description": "Seasoned sausage patty, fried egg, and cheese slice in a toasted English muffin.",
+          "priceText": "£3.60–£4.75",
+          "priceMin": 3.6,
+          "priceMax": 4.75,
+          "caloriesText": "431 kcal",
+          "calories": 431,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Hash Brown & Egg Muffin",
+          "description": "Crispy hash brown, fried egg, and cheese slice in a toasted English muffin.",
+          "priceText": "£3.60–£4.75",
+          "priceMin": 3.6,
+          "priceMax": 4.75,
+          "caloriesText": "436 kcal",
+          "calories": 436,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bacon, Egg & Hash Brown Muffin",
+          "description": "Hash brown, bacon, fried egg, and cheese slice in a toasted English muffin.",
+          "priceText": "£4.30–£5.50",
+          "priceMin": 4.3,
+          "priceMax": 5.5,
+          "caloriesText": "514 kcal",
+          "calories": 514,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sausage, Egg & Hash Brown Muffin",
+          "description": "Sausage patty, hash brown, fried egg, and cheese slice in a toasted English muffin.",
+          "priceText": "£4.30–£5.50",
+          "priceMin": 4.3,
+          "priceMax": 5.5,
+          "caloriesText": "559 kcal",
+          "calories": 559,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Breakfast Stack",
+          "description": "Two breakfast sausages, fried egg, griddled back bacon, cheese slice, hash brown, and ketchup in a toasted glazed bun.",
+          "priceText": "£6.70–£8.55",
+          "priceMin": 6.7,
+          "priceMax": 8.55,
+          "caloriesText": "794 kcal",
+          "calories": 794,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sunrise Breakfast",
+          "description": "Breakfast sausage, griddled back bacon, fried egg, hash brown, Heinz Baked Beans, tomato, and toast.",
+          "priceText": "£7.40",
+          "priceMin": 7.4,
+          "priceMax": 7.4,
+          "caloriesText": "665 kcal",
+          "calories": 665,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Big Brekkie",
+          "description": "Two breakfast sausages, two griddled back bacon, two fried eggs, two hash browns, mushrooms, Heinz Baked Beans, tomato, and toast.",
+          "priceText": "£11.85",
+          "priceMin": 11.85,
+          "priceMax": 11.85,
+          "caloriesText": "1185 kcal",
+          "calories": 1185,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-dips",
+      "title": "Sides & Dipping Sauces",
+      "description": "Wimpy Chips, seasoned chips, chicken or plant-based strips, onion rings, mozzarella melts, and signature dipping pots.",
+      "items": [
+        {
+          "name": "Wimpy Chips",
+          "description": "Classic thick-cut golden Wimpy Chips.",
+          "priceText": "£3.65–£4.80",
+          "priceMin": 3.65,
+          "priceMax": 4.8,
+          "caloriesText": "318 kcal",
+          "calories": 318,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Steakhouse Seasoned Chips",
+          "description": "Thick-cut chips tossed in savoury steakhouse seasoning.",
+          "priceText": "£4.10–£4.90",
+          "priceMin": 4.1,
+          "priceMax": 4.9,
+          "caloriesText": "321 kcal",
+          "calories": 321,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Sweet Potato Chips",
+          "description": "Crispy golden sweet potato chips.",
+          "priceText": "£5.05–£5.85",
+          "priceMin": 5.05,
+          "priceMax": 5.85,
+          "caloriesText": "302 kcal",
+          "calories": 302,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "3 Chicken Strips",
+          "description": "Three crispy breaded chicken breast fillet strips (also available in 5 or 10 pieces).",
+          "priceText": "£5.15",
+          "priceMin": 5.15,
+          "priceMax": 5.15,
+          "caloriesText": "282 kcal",
+          "calories": 282,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "3 Plant-Based Strips",
+          "description": "Three crispy meat-free plant-based strips (also available in 5 or 10 pieces).",
+          "priceText": "£5.15",
+          "priceMin": 5.15,
+          "priceMax": 5.15,
+          "caloriesText": "347 kcal",
+          "calories": 347,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "4 Mozzarella Melts",
+          "description": "Four breaded mozzarella cheese bites fried until golden (6 pieces £5.85).",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "348 kcal",
+          "calories": 348,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "6 Onion Rings",
+          "description": "Six crispy battered onion rings (10 pieces £5.75).",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "235 kcal",
+          "calories": 235,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coleslaw",
+          "description": "Creamy shredded cabbage and carrot coleslaw side pot.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wimpy Special Sauce Dip",
+          "description": "Pot of signature tangy Wimpy Special Sauce (also available: Ketchup, HP Sauce, Mayo, BBQ, Habanero, or Vegan Mayo).",
+          "priceText": "£1.40",
+          "priceMin": 1.4,
+          "priceMax": 1.4,
+          "caloriesText": "447 kcal",
+          "calories": 447,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-meals",
+      "title": "Kids' Meals",
+      "description": "Children's meals served with a small side of chips and a kids' drink.",
+      "items": [
+        {
+          "name": "Kids' Hamburger Meal",
+          "description": "Classic small beef hamburger served with chips and a kids' drink.",
+          "priceText": "£6.20",
+          "priceMin": 6.2,
+          "priceMax": 6.2,
+          "caloriesText": "422–438 kcal",
+          "calories": 422,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids' Cheeseburger Meal",
+          "description": "Small beef cheeseburger served with chips and a kids' drink.",
+          "priceText": "£6.20",
+          "priceMin": 6.2,
+          "priceMax": 6.2,
+          "caloriesText": "463–479 kcal",
+          "calories": 463,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids' 2 Crispy Chicken Strips Meal",
+          "description": "Two breaded chicken fillet strips served with chips and a kids' drink.",
+          "priceText": "£6.20",
+          "priceMin": 6.2,
+          "priceMax": 6.2,
+          "caloriesText": "367–383 kcal",
+          "calories": 367,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids' 2 Plant-Based Strips Meal",
+          "description": "Two meat-free crispy plant-based strips served with chips and a kids' drink.",
+          "priceText": "£6.20",
+          "priceMin": 6.2,
+          "priceMax": 6.2,
+          "caloriesText": "410–426 kcal",
+          "calories": 410,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Kids",
+            "Shared fryer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thick-shakes-desserts-and-drinks",
+      "title": "Thick Shakes, Wimpy Whirls & Drinks",
+      "description": "Signature diner thick shakes, soft-serve Wimpy Whirls, and chilled PepsiCo soft drinks.",
+      "items": [
+        {
+          "name": "Chocolate Thick Shake",
+          "description": "Thick, creamy chocolate dairy milkshake.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "342 kcal",
+          "calories": 342,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vanilla Thick Shake",
+          "description": "Classic thick vanilla dairy milkshake.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "307 kcal",
+          "calories": 307,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Thick Shake",
+          "description": "Sweet strawberry-flavoured thick dairy milkshake.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salted Caramel Thick Shake",
+          "description": "Rich salted caramel thick dairy milkshake.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "361 kcal",
+          "calories": 361,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wimpy Whirl",
+          "description": "Classic Wimpy soft-serve vanilla ice cream.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "209 kcal",
+          "calories": 209,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wimpy Whirl with Chocolate or Strawberry Sauce",
+          "description": "Soft-serve vanilla ice cream topped with chocolate (266 kcal) or strawberry (255 kcal) sauce.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "255–266 kcal",
+          "calories": 255,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pepsi / Pepsi Max",
+          "description": "Chilled Pepsi (143 kcal) or sugar-free Pepsi Max (2 kcal); 7UP Zero Sugar and Tango Orange also available.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "2–143 kcal",
+          "calories": 2,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "franchise-pricing-and-diner-format",
+      "title": "Wimpy UK Franchise Pricing & Table-Service Diner Format",
+      "paragraphs": [
+        "Unlike drive-thru fast-food chains, Wimpy UK is primarily operated by independent franchisees as sit-down, cooked-to-order diners serving meals on proper plates with cutlery alongside takeaway and delivery.",
+        "Because branches are franchised, menu prices vary by town and channel: dine-in regional prices (such as Barnstaple) often sit £1 to £2 below Greater London or delivery-app pricing on Just Eat, Uber Eats, and Deliveroo."
+      ]
+    },
+    {
+      "id": "dietary-and-allergen-notes",
+      "title": "Vegetarian, Vegan, Halal & Allergen Information",
+      "paragraphs": [
+        "Wimpy UK publishes a full Ingredients and Allergens Guide alongside calorie counts on wimpy.uk.com. Meat-free choices include The Beyond Burger, Spicy Bean & Slaw, Plant-Based Strips, and the Meat-Free Wrap.",
+        "However, Wimpy explicitly warns that allergens may be transferred via shared cooking oil and griddles, and Wimpy UK does not hold Halal certification across its estate."
+      ],
+      "bullets": [
+        "No Halal certification across Wimpy UK restaurants; pork bacon, sausage, and Bendy frankfurters are cooked on site.",
+        "Shared fryers and griddles mean vegan and allergy-sensitive diners should verify preparation with branch staff before ordering.",
+        "Classic plates such as Battered Cod & Chips and All-Day Breakfasts are dine-in staples at participating branches."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a Wimpy meal cost in the UK?",
+      "answer": "A Wimpy Hamburger costs around £4.50–£5.75 on its own or £13.35 as a meal with chips and a sparkling drink. An Original Quarterpounder Cheese is £8.35 (£15.55 as a meal), while larger double meals such as the Halfpounder Bacon & Cheese Meal reach £22.40."
+    },
+    {
+      "question": "What is a Wimpy Bendy?",
+      "answer": "The Bendy is Wimpy's iconic scored pork frankfurter, curled into a ring and served in a toasted glazed bun with cheese, tomato, onion, and Wimpy Ketchup (Bendy & Cheese, £5.95–£6.75, 535 kcal)."
+    },
+    {
+      "question": "Is Wimpy UK halal?",
+      "answer": "No. Wimpy UK does not hold Halal certification across its restaurants, and pork products are prepared on shared kitchen equipment."
+    },
+    {
+      "question": "Does Wimpy have vegetarian and vegan options?",
+      "answer": "Yes. Wimpy serves The Beyond Burger (with vegan mayo), Spicy Bean & Slaw burger, Plant-Based Strips, a Meat-Free Wrap, and Hash Brown & Egg Muffin. Because fryers and griddles are shared, strict vegans should check preparation locally."
+    },
+    {
+      "question": "What time does Wimpy stop serving breakfast?",
+      "answer": "Most UK Wimpy branches serve breakfast muffins and cooked breakfasts until 11:30 AM or 12:00 PM, though exact cut-off times vary by franchise location."
+    },
+    {
+      "question": "How many Wimpy restaurants are left in the UK?",
+      "answer": "Wimpy operates approximately 60 franchised restaurants across the UK — heavily represented in Essex, Kent, Greater London, coastal resort towns, and regional high streets including Barnstaple, Huddersfield, Borehamwood, King's Lynn, Clacton-on-Sea, and Fraserburgh."
+    }
+  ],
+  "locations": {
+    "summary": "Owned by South African hospitality group Famous Brands since 2007, Wimpy operates around 60 franchised diner restaurants across England, Wales, and Scotland — concentrated in Greater London, the South East, East Anglia, and seaside towns, plus northern and Scottish outposts.",
+    "branches": [
+      "9 Furzehill Road, Shenley Road, Borehamwood, WD6 1EB — Popular Hertfordshire high-street branch.",
+      "Barnstaple High Street, Devon — Long-standing West Country sit-down Wimpy.",
+      "Huddersfield Town Centre, West Yorkshire — Prominent northern England branch.",
+      "Clacton-on-Sea, Essex — Classic seaside Wimpy diner.",
+      "Fraserburgh, Aberdeenshire — Scotland's celebrated north-east Wimpy branch."
+    ]
+  },
+  "relatedSlugs": [
+    "burger-king",
+    "mcdonalds",
+    "five-guys",
+    "honest-burger",
+    "wendys"
+  ],
+  "sources": [
+    "https://wimpy.uk.com/menus",
+    "https://wimpy.uk.com/menus/location/108",
+    "https://wimpy-uk.s3-eu-west-2.amazonaws.com/static/Nutrition%20Guide.pdf",
+    "https://themenuhub.co.uk/wimpy-menu-prices/"
+  ],
+  "stats": {
+    "totalItems": 52,
+    "totalSections": 7,
+    "minPrice": 1.4,
+    "maxPrice": 22.4,
+    "avgMainPrice": 11.66,
+    "avgCalories": 545,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 20,
+    "veganCount": 7,
+    "gfCount": 1
+  }
+}
