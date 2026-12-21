@@ -87,19 +87,28 @@ const cuisines = [...cuisineMap.values()].map((c) => {
 }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 
 // Global computed stats
-const totalDishes = restaurants.reduce((acc, r) => acc + (r.stats?.totalItems || 0), 0);
-const avgMains = restaurants.map((r) => r.stats?.avgMainPrice).filter(Boolean);
-const ukAvgMain = avgMains.length ? +(avgMains.reduce((a, b) => a + b, 0) / avgMains.length).toFixed(2) : 11.95;
-const cheapestChain = [...restaurants].sort((a, b) => (a.stats?.avgMainPrice || 99) - (b.stats?.avgMainPrice || 99))[0];
-const mostVeganChain = [...restaurants].sort((a, b) => (b.stats?.veganCount || 0) - (a.stats?.veganCount || 0))[0];
-
-// Live stats for auto-updating editorial guides
 const NON_MEAL_CUISINES = new Set([
   'coffee-shops-and-cafes',
   'bakeries-pastries-and-doughnuts',
   'desserts-gelato-and-shakes',
   'bubble-tea',
 ]);
+const totalDishes = restaurants.reduce((acc, r) => acc + (r.stats?.totalItems || 0), 0);
+const diningMains = restaurants
+  .filter((r) => !NON_MEAL_CUISINES.has(r.cuisineSlug) && r.stats?.avgMainPrice > 0)
+  .map((r) => r.stats.avgMainPrice);
+const ukAvgMain = diningMains.length ? +(diningMains.reduce((a, b) => a + b, 0) / diningMains.length).toFixed(2) : 11.95;
+const cheapestChain = [...restaurants]
+  .filter((r) => !NON_MEAL_CUISINES.has(r.cuisineSlug) && r.stats?.avgMainPrice > 0)
+  .sort((a, b) => a.stats.avgMainPrice - b.stats.avgMainPrice)[0];
+const mostVeganChain = [...restaurants].sort((a, b) => (b.stats?.veganCount || 0) - (a.stats?.veganCount || 0))[0];
+
+function priceStatLabel(r) {
+  if (!NON_MEAL_CUISINES.has(r.cuisineSlug)) return 'Avg Main';
+  return (r.stats?.avgMainPrice ?? 0) > 25 ? 'Avg Box' : 'Avg Item';
+}
+
+// Live stats for auto-updating editorial guides
 const topValueDiningChains = restaurants
   .filter((r) => !NON_MEAL_CUISINES.has(r.cuisineSlug) && r.stats?.avgMainPrice > 0)
   .sort((a, b) => a.stats.avgMainPrice - b.stats.avgMainPrice);
@@ -500,7 +509,7 @@ function renderRestaurantCard(r) {
           <div class="spec-cell__val">${s.totalItems || 0}</div>
         </div>
         <div>
-          <div class="spec-cell__label">Avg Main</div>
+          <div class="spec-cell__label">${priceStatLabel(r)}</div>
           <div class="spec-cell__val">${s.avgMainPrice ? `£${s.avgMainPrice.toFixed(2)}` : r.typicalSpend}</div>
         </div>
         <div>
@@ -559,6 +568,7 @@ function renderRestaurantCard(r) {
         summary: r.summary,
         totalItems: r.stats?.totalItems || 0,
         avgMainPrice: r.stats?.avgMainPrice ?? null,
+        priceLabel: priceStatLabel(r),
         avgCalories: r.stats?.avgCalories ?? null,
         veganCount: r.stats?.veganCount || 0,
         gfCount: r.stats?.gfCount || 0,
@@ -974,7 +984,7 @@ for (const r of restaurants) {
           <div class="kpi-card__sub">Across ${s.totalSections || 0} menu sections</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-card__label">Avg Main Price</div>
+          <div class="kpi-card__label">${priceStatLabel(r)} Price</div>
           <div class="kpi-card__val">${s.avgMainPrice ? `£${s.avgMainPrice.toFixed(2)}` : esc(r.typicalSpend)}</div>
           <div class="kpi-card__sub">Typical spend ${esc(r.typicalSpend)}</div>
         </div>

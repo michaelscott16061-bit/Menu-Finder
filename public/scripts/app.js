@@ -208,7 +208,7 @@
               <div class="spec-cell__val">${r.totalItems || 0}</div>
             </div>
             <div>
-              <div class="spec-cell__label">Avg Main</div>
+              <div class="spec-cell__label">${escHtml(r.priceLabel || 'Avg Main')}</div>
               <div class="spec-cell__val">${avgText}</div>
             </div>
             <div>
