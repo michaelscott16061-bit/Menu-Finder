@@ -162,26 +162,116 @@
   // Homepage quick-filter grid
   const homeFilterRoot = document.querySelector('[data-home-directory]');
   if (homeFilterRoot) {
+    const MAX_HOME_CARDS = 12;
+    const escHtml = (s) =>
+      String(s ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
     const pills = [...homeFilterRoot.querySelectorAll('[data-filter-cuisine]')];
-    const cards = [...homeFilterRoot.querySelectorAll('[data-restaurant-card]')];
+    const grid = homeFilterRoot.querySelector('[data-home-grid]');
     const countEl = homeFilterRoot.querySelector('[data-filter-count]');
+    const moreEl = homeFilterRoot.querySelector('[data-home-more]');
+    const totalChains = Number(homeFilterRoot.dataset.totalChains || 0);
+    const initialGridHtml = grid ? grid.innerHTML : '';
+    let cardsDataPromise = null;
+
+    const loadHomeCards = () => {
+      if (!cardsDataPromise) {
+        cardsDataPromise = fetch('/home-cards.json')
+          .then((res) => (res.ok ? res.json() : []))
+          .catch(() => []);
+      }
+      return cardsDataPromise;
+    };
+
+    const renderHomeCard = (r) => {
+      const dietBadges = [];
+      if (r.veganCount > 0) dietBadges.push(`<span class="badge badge--vg">VG (${r.veganCount})</span>`);
+      if (r.gfCount > 0) dietBadges.push(`<span class="badge badge--gf">GF (${r.gfCount})</span>`);
+      const avgText = typeof r.avgMainPrice === 'number' ? `£${r.avgMainPrice.toFixed(2)}` : escHtml(r.typicalSpend || '—');
+      const kcalText = r.avgCalories ? `${r.avgCalories}` : '—';
+      return `<a class="restaurant-card" href="/restaurants/${escHtml(r.slug)}/" data-restaurant-card>
+        <div>
+          <div class="restaurant-card__top">
+            <span class="badge badge--cuisine">${escHtml(r.cuisine)}</span>
+            <span class="badge badge--tier">${escHtml(r.priceTier)}</span>
+          </div>
+          <h3 class="restaurant-card__name">${escHtml(r.name)}</h3>
+          <p class="restaurant-card__desc">${escHtml(r.summary)}</p>
+        </div>
+        <div>
+          <div class="restaurant-card__specs">
+            <div>
+              <div class="spec-cell__label">Dishes</div>
+              <div class="spec-cell__val">${r.totalItems || 0}</div>
+            </div>
+            <div>
+              <div class="spec-cell__label">Avg Main</div>
+              <div class="spec-cell__val">${avgText}</div>
+            </div>
+            <div>
+              <div class="spec-cell__label">Avg kcal</div>
+              <div class="spec-cell__val">${kcalText}</div>
+            </div>
+          </div>
+          <div class="restaurant-card__foot">
+            <div class="badges">${dietBadges.join('') || '<span class="badge badge--v">V Options</span>'}</div>
+            <span class="restaurant-card__cta">View Menu →</span>
+          </div>
+        </div>
+      </a>`;
+    };
+
     pills.forEach((pill) => {
-      pill.addEventListener('click', () => {
+      pill.addEventListener('click', async () => {
         pills.forEach((p) => p.classList.remove('is-active'));
         pill.classList.add('is-active');
         const filter = pill.dataset.filterCuisine;
-        let visible = 0;
-        cards.forEach((card) => {
-          const match =
-            filter === 'all' ||
-            card.dataset.cuisine === filter ||
-            (filter === 'vegan' && Number(card.dataset.vegan) >= 10) ||
-            (filter === 'gf' && Number(card.dataset.gf) >= 10) ||
-            (filter === 'value' && Number(card.dataset.avg) <= 11.5);
-          card.style.display = match ? '' : 'none';
-          if (match) visible++;
+        const label = pill.dataset.filterLabel || filter;
+
+        if (filter === 'all') {
+          if (grid) grid.innerHTML = initialGridHtml;
+          if (countEl) countEl.textContent = `Showing ${MAX_HOME_CARDS} featured of ${totalChains} chains`;
+          if (moreEl) moreEl.innerHTML = `<a class="btn btn--outline" href="/restaurants/">Browse all ${totalChains} UK chains →</a>`;
+          return;
+        }
+
+        const allCards = await loadHomeCards();
+        const matches = allCards.filter((r) => {
+          if (filter === 'vegan') return r.veganCount >= 10;
+          if (filter === 'gf') return r.gfCount >= 10;
+          if (filter === 'value') return typeof r.avgMainPrice === 'number' && r.avgMainPrice <= 11.5;
+          return r.cuisineSlug === filter;
         });
-        if (countEl) countEl.textContent = `Showing ${visible} of ${cards.length} chains`;
+
+        const shown = matches.slice(0, MAX_HOME_CARDS);
+        if (grid) grid.innerHTML = shown.map(renderHomeCard).join('');
+        if (countEl) {
+          countEl.textContent =
+            matches.length > MAX_HOME_CARDS
+              ? `Showing ${shown.length} of ${matches.length} ${label} chains`
+              : `Showing ${shown.length} ${label} ${shown.length === 1 ? 'chain' : 'chains'}`;
+        }
+        if (moreEl) {
+          const isSpecial = filter === 'vegan' || filter === 'gf' || filter === 'value';
+          const href = isSpecial
+            ? filter === 'vegan'
+              ? '/restaurants/?diet=vegan'
+              : filter === 'gf'
+              ? '/restaurants/?diet=gf'
+              : '/uk-menu-price-index/'
+            : `/cuisines/${encodeURIComponent(filter)}/`;
+          const ctaText = isSpecial
+            ? matches.length > MAX_HOME_CARDS
+              ? `View all ${matches.length} ${label} chains →`
+              : `Browse full UK directory →`
+            : matches.length > MAX_HOME_CARDS
+            ? `View all ${matches.length} ${label} chains →`
+            : `Compare all ${label} menus side by side →`;
+          moreEl.innerHTML = `<a class="btn btn--outline" href="${href}">${escHtml(ctaText)}</a>`;
+        }
       });
     });
   }

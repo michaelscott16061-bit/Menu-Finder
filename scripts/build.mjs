@@ -521,13 +521,50 @@ function renderRestaurantCard(r) {
 // =========================================================================
 {
   const featuredShortcuts = [
-    { label: 'Honest Burgers', href: '/restaurants/honest-burger/' },
-    { label: 'Five Guys', href: '/restaurants/five-guys/' },
-    { label: "Rudy's Pizza", href: '/restaurants/rudys-pizza/' },
-    { label: 'Wahaca', href: '/restaurants/wahaca/' },
-    { label: 'ASK Italian', href: '/restaurants/ask-italian/' },
-    { label: 'Tortilla', href: '/restaurants/tortilla/' },
+    { label: "McDonald's", href: '/restaurants/mcdonalds/' },
+    { label: "Nando's", href: '/restaurants/nandos/' },
+    { label: 'Greggs', href: '/restaurants/greggs/' },
+    { label: 'Wagamama', href: '/restaurants/wagamama/' },
+    { label: 'PizzaExpress', href: '/restaurants/pizza-express/' },
+    { label: 'Dishoom', href: '/restaurants/dishoom/' },
   ];
+
+  const HOME_FEATURED_SLUGS = [
+    'mcdonalds',
+    'nandos',
+    'greggs',
+    'wagamama',
+    'pizza-express',
+    'kfc',
+    'dishoom',
+    'five-guys',
+    'costa-coffee',
+    'dominos-pizza',
+    'jd-wetherspoon',
+    'subway',
+  ];
+  const homeFeatured = HOME_FEATURED_SLUGS.map((s) => restaurantBySlug.get(s)).filter(Boolean);
+  const initialHomeCards = homeFeatured.length >= 12 ? homeFeatured.slice(0, 12) : restaurants.slice(0, 12);
+
+  writePage(
+    'home-cards.json',
+    JSON.stringify(
+      restaurants.map((r) => ({
+        slug: r.slug,
+        name: r.name,
+        cuisine: r.cuisine,
+        cuisineSlug: r.cuisineSlug,
+        priceTier: r.priceTier,
+        typicalSpend: r.typicalSpend,
+        summary: r.summary,
+        totalItems: r.stats?.totalItems || 0,
+        avgMainPrice: r.stats?.avgMainPrice ?? null,
+        avgCalories: r.stats?.avgCalories ?? null,
+        veganCount: r.stats?.veganCount || 0,
+        gfCount: r.stats?.gfCount || 0,
+      }))
+    )
+  );
 
   const bodyHtml = `
   <section class="hero">
@@ -612,32 +649,36 @@ function renderRestaurantCard(r) {
     </div>
   </section>
 
-  <section class="section" data-home-directory>
+  <section class="section" data-home-directory data-total-chains="${restaurants.length}">
     <div class="container">
       <div class="section__head">
         <div>
           <span class="eyebrow">Verified UK Menus</span>
           <h2 class="section__title">Popular restaurant menus</h2>
-          <p class="section__desc">Every menu includes GBP prices, calorie counts, dietary tags, and an interactive bill &amp; calorie estimator.</p>
+          <p class="section__desc">Showing up to 12 chains per category — every menu includes GBP prices, calorie counts, dietary tags, and an interactive bill &amp; calorie estimator.</p>
         </div>
         <a class="btn btn--outline btn--sm" href="/restaurants/">Open Full Directory →</a>
       </div>
 
       <div class="filter-bar">
         <div class="filter-pills">
-          <button class="filter-pill is-active" type="button" data-filter-cuisine="all">All (${restaurants.length})</button>
+          <button class="filter-pill is-active" type="button" data-filter-cuisine="all" data-filter-label="All UK">Featured (12 of ${restaurants.length})</button>
           ${cuisines
-            .map((c) => `<button class="filter-pill" type="button" data-filter-cuisine="${c.slug}">${esc(c.name)} (${c.count})</button>`)
+            .map((c) => `<button class="filter-pill" type="button" data-filter-cuisine="${c.slug}" data-filter-label="${esc(c.name)}">${esc(c.name)} (${c.count})</button>`)
             .join('')}
-          <button class="filter-pill" type="button" data-filter-cuisine="vegan">10+ Vegan Options</button>
-          <button class="filter-pill" type="button" data-filter-cuisine="gf">10+ Gluten-Free</button>
-          <button class="filter-pill" type="button" data-filter-cuisine="value">Under £11.50 Avg</button>
+          <button class="filter-pill" type="button" data-filter-cuisine="vegan" data-filter-label="10+ Vegan">10+ Vegan Options</button>
+          <button class="filter-pill" type="button" data-filter-cuisine="gf" data-filter-label="10+ Gluten-Free">10+ Gluten-Free</button>
+          <button class="filter-pill" type="button" data-filter-cuisine="value" data-filter-label="Under £11.50 Avg">Under £11.50 Avg</button>
         </div>
-        <div class="filter-count" data-filter-count>Showing ${restaurants.length} of ${restaurants.length} chains</div>
+        <div class="filter-count" data-filter-count>Showing ${initialHomeCards.length} featured of ${restaurants.length} chains</div>
       </div>
 
-      <div class="cards-grid">
-        ${restaurants.map(renderRestaurantCard).join('')}
+      <div class="cards-grid" data-home-grid>
+        ${initialHomeCards.map(renderRestaurantCard).join('')}
+      </div>
+
+      <div style="margin-top:28px;text-align:center" data-home-more>
+        <a class="btn btn--outline" href="/restaurants/">Browse all ${restaurants.length} UK chains →</a>
       </div>
     </div>
   </section>
