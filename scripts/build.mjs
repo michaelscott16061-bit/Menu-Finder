@@ -769,6 +769,7 @@ function renderRestaurantCard(r) {
       '@type': 'Organization',
       name: 'MenuFinder UK',
       url: SITE_URL,
+      email: 'info@menufinder.co.uk',
     },
   ];
 
@@ -1858,6 +1859,92 @@ writePage(
 );
 
 writePage(
+  'contact/index.html',
+  renderLayout({
+    title: 'Contact MenuFinder UK | Email & Menu Enquiries',
+    description: 'Contact MenuFinder UK at info@menufinder.co.uk for UK restaurant menu corrections, new chain requests, brand updates, or press enquiries.',
+    canonicalPath: '/contact/',
+    activeNav: '',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ContactPage',
+        name: 'Contact MenuFinder UK',
+        url: `${SITE_URL}/contact/`,
+        mainEntity: {
+          '@type': 'Organization',
+          name: 'MenuFinder UK',
+          url: SITE_URL,
+          email: 'info@menufinder.co.uk',
+          contactPoint: {
+            '@type': 'ContactPoint',
+            contactType: 'customer support',
+            email: 'info@menufinder.co.uk',
+            areaServed: 'GB',
+            availableLanguage: 'en-GB',
+          },
+        },
+      },
+    ],
+    bodyHtml: `
+    <section class="page-band"><div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>Contact</span></nav>
+      <h1 class="page-band__title">Contact MenuFinder UK</h1>
+      <p class="page-band__lead">Spotted a UK menu price change, want to suggest a restaurant chain, or have a general or press enquiry? Reach our team directly at <strong>info@menufinder.co.uk</strong>.</p>
+    </div></section>
+    <div class="container prose-layout">
+      <div class="prose">
+        <section class="editorial-box">
+          <h2>Email Us Directly</h2>
+          <p>For all menu updates, corrections, restaurant requests, and partnerships, email <a class="inline-link" href="mailto:info@menufinder.co.uk">info@menufinder.co.uk</a>. Choose a quick option below to pre-fill your subject line:</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 8px">
+            <a class="btn btn--primary btn--sm" href="mailto:info@menufinder.co.uk?subject=Menu%20Correction%20%2F%20Price%20Update">Report a Price or Menu Update →</a>
+            <a class="btn btn--outline btn--sm" href="mailto:info@menufinder.co.uk?subject=New%20UK%20Restaurant%20Request">Request a New Chain</a>
+            <a class="btn btn--outline btn--sm" href="mailto:info@menufinder.co.uk?subject=MenuFinder%20UK%20General%20Enquiry">General / Press Enquiry</a>
+          </div>
+        </section>
+
+        <section class="editorial-box">
+          <h2>Helpful Details to Include</h2>
+          <ul>
+            <li><strong>Restaurant or chain name</strong> and the MenuFinder page URL (if reporting an update).</li>
+            <li><strong>UK branch or region</strong> (e.g. regional high street vs central London, airport, or delivery platform).</li>
+            <li><strong>Official source link</strong> such as the brand's current UK menu, nutritional PDF, or allergen matrix if available.</li>
+          </ul>
+        </section>
+
+        <div class="disclaimer-callout" role="note" aria-label="Independent directory notice">
+          <svg class="disclaimer-callout__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+          <div>
+            <span class="disclaimer-callout__label">Please Note</span>
+            <p class="disclaimer-callout__text">
+              MenuFinder UK is an independent menu and pricing directory — we are not affiliated with any restaurant chain listed on this site. For table bookings, delivery complaints, refunds, or urgent allergy questions, please contact the restaurant directly.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="sidebar-card sidebar-card--dark">
+          <div class="sidebar-card__title">Direct Email</div>
+          <p style="font-size:14px;color:var(--ink-on-dark-muted);margin:0 0 14px">Our inbox for menu corrections, brand updates, and press enquiries:</p>
+          <a class="btn btn--sage btn--sm" href="mailto:info@menufinder.co.uk" style="width:100%">info@menufinder.co.uk</a>
+        </div>
+        <div class="sidebar-card">
+          <div class="sidebar-card__title">Useful Links</div>
+          <ul class="toc-list">
+            <li><a href="/submit/">Request a Menu<span>→</span></a></li>
+            <li><a href="/about/">About MenuFinder<span>→</span></a></li>
+            <li><a href="/disclaimer/">Allergen Disclaimer<span>→</span></a></li>
+            <li><a href="/privacy-policy/">Privacy Policy<span>→</span></a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>`,
+  })
+);
+
+writePage(
   'submit/index.html',
   renderLayout({
     title: 'Request a UK Restaurant Menu or Price Update | MenuFinder',
@@ -1873,9 +1960,9 @@ writePage(
     <section class="section"><div class="container" style="max-width:720px">
       <div class="editorial-box">
         <h2>Suggest a UK Chain</h2>
-        <p>We prioritise national and regional UK restaurant chains with published menus and calorie/allergen guides (such as Nando's, Wagamama, Dishoom, Wingstop, Gail's, Bill's, and Cote Brasserie).</p>
-        <p>Email menu requests or corrections to <strong>hello@menufinder.co.uk</strong> with the restaurant name and official UK menu link.</p>
-        <a class="btn btn--primary" href="mailto:hello@menufinder.co.uk?subject=MenuFinder%20Menu%20Request">Email Menu Request →</a>
+        <p>We prioritise national and regional UK restaurant chains with published menus and calorie/allergen guides across our ${restaurants.length}-chain directory.</p>
+        <p>Email menu requests or corrections to <a class="inline-link" href="mailto:info@menufinder.co.uk"><strong>info@menufinder.co.uk</strong></a> with the restaurant name and official UK menu link.</p>
+        <a class="btn btn--primary" href="mailto:info@menufinder.co.uk?subject=MenuFinder%20Menu%20Request">Email Menu Request →</a>
       </div>
     </div></section>`,
   })
@@ -1914,7 +2001,7 @@ writePage(
     <section class="section"><div class="container prose" style="max-width:760px">
       <p>MenuFinder UK is a static informational website. We do not require user accounts, logins, or payment details, and our Meal &amp; Calorie Builder runs entirely inside your browser without sending your selections to any server.</p>
       <p>Standard server security and performance logs may be processed by our hosting provider (Cloudflare) to protect the site from abuse and deliver pages quickly across the UK.</p>
-      <p>For any privacy questions, contact <strong>hello@menufinder.co.uk</strong>.</p>
+      <p>For any privacy questions, contact <a class="inline-link" href="mailto:info@menufinder.co.uk"><strong>info@menufinder.co.uk</strong></a>.</p>
     </div></section>`,
   })
 );
@@ -1969,6 +2056,7 @@ const urls = [
   '/uk-menu-price-index/',
   '/guides/',
   '/about/',
+  '/contact/',
   '/submit/',
   '/disclaimer/',
   '/privacy-policy/',
