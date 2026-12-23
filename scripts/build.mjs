@@ -1297,12 +1297,20 @@ for (const r of restaurants) {
     return full.length <= 68 ? full : `${r.name} Menu, Prices & Calories (2026)`;
   })();
 
+  const DIET_SCHEMA_MAP = {
+    V: 'https://schema.org/VegetarianDiet',
+    VG: 'https://schema.org/VeganDiet',
+    GF: 'https://schema.org/GlutenFreeDiet',
+    Halal: 'https://schema.org/HalalDiet',
+  };
+
   const jsonLd = [
     {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: uniformTitle,
       url: `${SITE_URL}/restaurants/${r.slug}/`,
+      inLanguage: 'en-GB',
       dateModified: r.lastVerified,
     },
     {
@@ -1325,22 +1333,45 @@ for (const r of restaurants) {
       hasMenu: {
         '@type': 'Menu',
         name: `${r.name} UK Menu`,
-        hasMenuSection: r.sections.slice(0, 8).map((sec) => ({
+        url: `${SITE_URL}/restaurants/${r.slug}/`,
+        inLanguage: 'en-GB',
+        hasMenuSection: r.sections.map((sec) => ({
           '@type': 'MenuSection',
           name: sec.title,
-          hasMenuItem: sec.items.slice(0, 12).map((it) => ({
-            '@type': 'MenuItem',
-            name: it.name,
-            description: it.description || undefined,
-            offers:
-              typeof it.priceMin === 'number'
-                ? { '@type': 'Offer', price: it.priceMin, priceCurrency: 'GBP' }
-                : undefined,
-            nutrition:
-              typeof it.calories === 'number'
-                ? { '@type': 'NutritionInformation', calories: `${it.calories} calories` }
-                : undefined,
-          })),
+          description: sec.description || undefined,
+          hasMenuItem: sec.items.map((it) => {
+            const diets = (it.dietary || []).map((d) => DIET_SCHEMA_MAP[d]).filter(Boolean);
+            const hasMin = typeof it.priceMin === 'number' && it.priceMin > 0;
+            const hasRange = hasMin && typeof it.priceMax === 'number' && it.priceMax > it.priceMin;
+            const offer = hasMin
+              ? {
+                  '@type': 'Offer',
+                  price: it.priceMin.toFixed(2),
+                  priceCurrency: 'GBP',
+                  ...(hasRange
+                    ? {
+                        priceSpecification: {
+                          '@type': 'PriceSpecification',
+                          minPrice: it.priceMin.toFixed(2),
+                          maxPrice: it.priceMax.toFixed(2),
+                          priceCurrency: 'GBP',
+                        },
+                      }
+                    : {}),
+                }
+              : undefined;
+            return {
+              '@type': 'MenuItem',
+              name: it.name,
+              description: it.description || undefined,
+              offers: offer,
+              nutrition:
+                typeof it.calories === 'number' && it.calories > 0
+                  ? { '@type': 'NutritionInformation', calories: `${it.calories} kcal` }
+                  : undefined,
+              suitableForDiet: diets.length ? (diets.length === 1 ? diets[0] : diets) : undefined,
+            };
+          }),
         })),
       },
     },
