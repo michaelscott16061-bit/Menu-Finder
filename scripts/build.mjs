@@ -1209,6 +1209,13 @@ for (const r of restaurants) {
       <div>
         ${quickPicksHtml}
         ${sectionsHtml}
+        <div class="editorial-box" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px">
+          <div>
+            <strong style="color:var(--ink-primary)">Spotted a price change at ${esc(r.name)}?</strong>
+            <span style="color:var(--ink-secondary);font-size:14px"> Verified ${formatDate(r.lastVerified)} — flag an update in 5 seconds.</span>
+          </div>
+          <a class="btn btn--outline btn--sm" href="/submit/?chain=${encodeURIComponent(r.slug)}&amp;name=${encodeURIComponent(r.name)}">Flag a Price Change →</a>
+        </div>
         ${editorialHtml}
         ${dietaryTableHtml}
         ${faqsHtml}
@@ -1242,6 +1249,12 @@ for (const r of restaurants) {
             ${allFaqs.length ? `<li><a href="#faqs">FAQs<span>${allFaqs.length}</span></a></li>` : ''}
             ${r.locations?.summary ? `<li><a href="#locations">UK Locations<span>→</span></a></li>` : ''}
           </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card__title">Spotted a Price Change?</div>
+          <p style="font-size:13.5px;color:var(--ink-secondary);margin:0 0 12px">Help keep ${esc(r.name)} UK prices &amp; calories accurate — flag it in 5 seconds.</p>
+          <a class="btn btn--outline btn--sm" href="/submit/?chain=${encodeURIComponent(r.slug)}&amp;name=${encodeURIComponent(r.name)}" style="width:100%">Flag an Update →</a>
         </div>
       </aside>
     </div>
@@ -1662,8 +1675,16 @@ for (const r of restaurants) {
 
   function renderGuideLeaderboard(kind) {
     if (kind === 'value') {
-      const top10 = topValueDiningChains.slice(0, 10);
-      return `<h2 id="live-rankings">Top 10 Best-Value UK Dining Chains (Live Data)</h2>
+      const top15 = topValueDiningChains.slice(0, 15);
+      const bestByCuisine = cuisines
+        .map((c) => {
+          const best = [...c.restaurants]
+            .filter((r) => typeof r.stats?.avgMainPrice === 'number' && r.stats.avgMainPrice > 0)
+            .sort((a, b) => a.stats.avgMainPrice - b.stats.avgMainPrice)[0];
+          return best ? { c, best } : null;
+        })
+        .filter(Boolean);
+      return `<h2 id="live-rankings">Top 15 Best-Value UK Dining Chains (Live Data)</h2>
         <p>Ranked automatically by lowest average main price across our ${restaurants.length} tracked UK chains (excluding coffee-only, bakery, bubble tea, and dessert chains).</p>
         <div class="data-table-wrap" style="margin:18px 0 28px">
           <table class="data-table">
@@ -1671,7 +1692,7 @@ for (const r of restaurants) {
               <tr><th>#</th><th>Chain</th><th>Cuisine</th><th>Avg Main</th><th>Typical Spend</th><th>Dishes</th></tr>
             </thead>
             <tbody>
-              ${top10
+              ${top15
                 .map(
                   (r, i) => `<tr>
                     <td class="mono">${i + 1}</td>
@@ -1685,11 +1706,31 @@ for (const r of restaurants) {
                 .join('')}
             </tbody>
           </table>
+        </div>
+        <h3>Best-Value Chain in Every UK Cuisine Category</h3>
+        <div class="data-table-wrap" style="margin:14px 0 28px">
+          <table class="data-table">
+            <thead>
+              <tr><th>Cuisine</th><th>Best-Value Chain</th><th>Avg Price</th><th>Typical Spend</th></tr>
+            </thead>
+            <tbody>
+              ${bestByCuisine
+                .map(
+                  ({ c, best }) => `<tr>
+                    <td><a class="badge badge--cuisine" href="/cuisines/${c.slug}/">${esc(c.name)}</a></td>
+                    <td><a href="/restaurants/${best.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(best.name)}</a></td>
+                    <td class="mono">£${best.stats.avgMainPrice.toFixed(2)}</td>
+                    <td class="mono">${esc(best.typicalSpend)}</td>
+                  </tr>`
+                )
+                .join('')}
+            </tbody>
+          </table>
         </div>`;
     }
     if (kind === 'calories') {
-      const top10 = chainLightStats.slice(0, 10);
-      return `<h2 id="live-rankings">Top 10 UK Chains for Lighter Options (≤ 600 kcal)</h2>
+      const top15 = chainLightStats.slice(0, 15);
+      return `<h2 id="live-rankings">Top 15 UK Chains for Lighter Options (≤ 600 kcal)</h2>
         <p>Automatically ranked from ${kcalDishCount.toLocaleString('en-GB')} calorie-labelled dishes across ${restaurants.length} chains.</p>
         <div class="data-table-wrap" style="margin:18px 0 28px">
           <table class="data-table">
@@ -1697,7 +1738,7 @@ for (const r of restaurants) {
               <tr><th>#</th><th>Chain</th><th>Cuisine</th><th>≤ 600 kcal</th><th>Labelled Items</th><th>Avg kcal</th></tr>
             </thead>
             <tbody>
-              ${top10
+              ${top15
                 .map(
                   ({ r, rKcal, rUnder600 }, i) => `<tr>
                     <td class="mono">${i + 1}</td>
@@ -1714,11 +1755,11 @@ for (const r of restaurants) {
         </div>`;
     }
     if (kind === 'dietary') {
-      const topVegan = topVeganChains.slice(0, 10);
-      const topGf = topGfChains.slice(0, 10);
-      return `<h2 id="live-rankings">Live Top 10 Vegan &amp; Gluten-Free UK Chains</h2>
+      const topVegan = topVeganChains.slice(0, 15);
+      const topGf = topGfChains.slice(0, 15);
+      return `<h2 id="live-rankings">Live Top 15 Vegan &amp; Gluten-Free UK Chains</h2>
         <p>Automatically ranked from ${totalVeganDishes.toLocaleString('en-GB')} vegan-tagged dishes and ${totalGfDishes.toLocaleString('en-GB')} gluten-free-tagged dishes across ${restaurants.length} UK chains.</p>
-        <h3>Top 10 Chains for Vegan Dishes</h3>
+        <h3>Top 15 Chains for Vegan Dishes</h3>
         <div class="data-table-wrap" style="margin:14px 0 28px">
           <table class="data-table">
             <thead>
@@ -1740,7 +1781,7 @@ for (const r of restaurants) {
             </tbody>
           </table>
         </div>
-        <h3>Top 10 Chains for Gluten-Free Dishes</h3>
+        <h3>Top 15 Chains for Gluten-Free Dishes</h3>
         <div class="data-table-wrap" style="margin:14px 0 28px">
           <table class="data-table">
             <thead>
@@ -1950,22 +1991,42 @@ writePage(
   'submit/index.html',
   renderLayout({
     title: 'Request a UK Restaurant Menu or Price Update | MenuFinder',
-    description: 'Suggest a UK restaurant chain to add to MenuFinder or report a menu price update.',
+    description: 'Flag a UK menu price change in 5 seconds or suggest a new UK restaurant chain to add to MenuFinder.',
     canonicalPath: '/submit/',
     activeNav: '',
     bodyHtml: `
     <section class="page-band"><div class="container">
-      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>Request a Menu</span></nav>
-      <h1 class="page-band__title">Request a Menu or Update</h1>
-      <p class="page-band__lead">Want us to add a UK restaurant chain or refresh prices on an existing menu? Send us the details below.</p>
+      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>Request or Update a Menu</span></nav>
+      <h1 class="page-band__title">Flag a Price Change or Request a Menu</h1>
+      <p class="page-band__lead">Spotted an outdated UK price, new dish, or missing chain? Fill out this 5-second form and send it straight to <strong>info@menufinder.co.uk</strong>.</p>
     </div></section>
-    <section class="section"><div class="container" style="max-width:720px">
-      <div class="editorial-box">
-        <h2>Suggest a UK Chain</h2>
-        <p>We prioritise national and regional UK restaurant chains with published menus and calorie/allergen guides across our ${restaurants.length}-chain directory.</p>
-        <p>Email menu requests or corrections to <a class="inline-link" href="mailto:info@menufinder.co.uk"><strong>info@menufinder.co.uk</strong></a> with the restaurant name and official UK menu link.</p>
-        <a class="btn btn--primary" href="mailto:info@menufinder.co.uk?subject=MenuFinder%20Menu%20Request">Email Menu Request →</a>
-      </div>
+    <section class="section"><div class="container" style="max-width:740px">
+      <form class="editorial-box" data-submit-form style="display:grid;gap:16px">
+        <h2 style="margin:0">5-Second Menu Update</h2>
+        <label style="display:grid;gap:6px;font-weight:600;font-size:14px">
+          Restaurant / Chain Name
+          <input type="text" name="chain" data-submit-chain required placeholder="e.g. Bella Italia, Nando's, Greggs..." style="padding:11px 14px;border-radius:10px;border:1px solid var(--border-strong);font-size:15px">
+        </label>
+        <label style="display:grid;gap:6px;font-weight:600;font-size:14px">
+          What needs updating?
+          <select name="type" data-submit-type style="padding:11px 14px;border-radius:10px;border:1px solid var(--border-strong);font-size:15px;background:var(--bg-card)">
+            <option value="Price change">Price change</option>
+            <option value="New or removed dish">New or removed dish</option>
+            <option value="Calorie or allergen correction">Calorie or allergen correction</option>
+            <option value="Branch closed / rebranded">Branch closed or rebranded</option>
+            <option value="Suggest a new UK chain">Suggest a new UK chain</option>
+          </select>
+        </label>
+        <label style="display:grid;gap:6px;font-weight:600;font-size:14px">
+          Quick details or official menu link (optional)
+          <textarea name="details" data-submit-details rows="3" placeholder="e.g. Carbonara is now £14.95 in Manchester, or paste the official UK menu URL..." style="padding:11px 14px;border-radius:10px;border:1px solid var(--border-strong);font-size:15px;font-family:inherit"></textarea>
+        </label>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+          <button class="btn btn--primary" type="submit">Send via Email (info@menufinder.co.uk) →</button>
+          <button class="btn btn--outline btn--sm" type="button" data-submit-copy>Copy Update Text</button>
+          <span data-submit-status style="font-size:13px;color:var(--brand-emerald);font-weight:600"></span>
+        </div>
+      </form>
     </div></section>`,
   })
 );

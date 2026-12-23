@@ -541,4 +541,53 @@
     });
     updateCalc();
   }
+
+  // 5-second menu update / request form (/submit/)
+  const submitForm = document.querySelector('[data-submit-form]');
+  if (submitForm) {
+    const chainInput = submitForm.querySelector('[data-submit-chain]');
+    const typeSelect = submitForm.querySelector('[data-submit-type]');
+    const detailsInput = submitForm.querySelector('[data-submit-details]');
+    const copyBtn = submitForm.querySelector('[data-submit-copy]');
+    const statusEl = submitForm.querySelector('[data-submit-status]');
+    const params = new URLSearchParams(window.location.search);
+    const paramName = params.get('name');
+    const paramSlug = params.get('chain');
+    if (paramName && chainInput) chainInput.value = paramName;
+
+    const buildReport = () => {
+      const chain = (chainInput?.value || '').trim() || 'UK Restaurant';
+      const type = typeSelect?.value || 'Price change';
+      const details = (detailsInput?.value || '').trim();
+      const pageUrl = paramSlug ? `https://menufinder.co.uk/restaurants/${paramSlug}/` : '';
+      const subject = `MenuFinder Update: ${chain} (${type})`;
+      const lines = [
+        `Restaurant: ${chain}`,
+        `Update type: ${type}`,
+        pageUrl ? `Page: ${pageUrl}` : '',
+        details ? `Details: ${details}` : '',
+      ].filter(Boolean);
+      return { subject, body: lines.join('\n') };
+    };
+
+    submitForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const { subject, body } = buildReport();
+      window.location.href = `mailto:info@menufinder.co.uk?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      if (statusEl) statusEl.textContent = 'Opening your email app...';
+    });
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        const { subject, body } = buildReport();
+        const text = `To: info@menufinder.co.uk\nSubject: ${subject}\n\n${body}`;
+        try {
+          await navigator.clipboard.writeText(text);
+          if (statusEl) statusEl.textContent = 'Copied! Paste into any email to info@menufinder.co.uk';
+        } catch {
+          if (statusEl) statusEl.textContent = 'Email info@menufinder.co.uk with your update.';
+        }
+      });
+    }
+  }
 })();
