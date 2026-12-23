@@ -415,6 +415,7 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
               `<a class="${activeNav === n.key ? 'is-active' : ''}" href="${n.href}">${n.label}</a>`
           )
           .join('')}
+        <a href="/contact/">Contact Us</a>
         <a href="/submit/">Request a Menu Update</a>
       </div>
     </div>
@@ -457,6 +458,7 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
           <div class="footer-col__title">MenuFinder</div>
           <ul>
             <li><a href="/about/">About MenuFinder</a></li>
+            <li><a href="/contact/">Contact Us</a></li>
             <li><a href="/submit/">Request / Update a Menu</a></li>
             <li><a href="/disclaimer/">Allergen &amp; Price Disclaimer</a></li>
             <li><a href="/privacy-policy/">Privacy Policy</a></li>
