@@ -1692,6 +1692,25 @@ a.badge:hover {
   filter: brightness(0.95);
 }
 
+.badge--verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(20, 99, 64, 0.1);
+  color: var(--bg-forest);
+  border: 1px solid rgba(20, 99, 64, 0.25);
+  font-weight: 700;
+}
+
+.badge--verified::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--brand-emerald);
+  flex-shrink: 0;
+}
+
 .prose ul, .prose ol {
   margin: 0 0 18px;
   padding-left: 22px;

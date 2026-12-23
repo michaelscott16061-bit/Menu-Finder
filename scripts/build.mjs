@@ -25,6 +25,20 @@ function formatDate(iso) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 }
 
+function formatMonthYear(iso) {
+  if (!iso) return 'December 2026';
+  const d = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return iso;
+  return d.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+}
+
+function formatShortMonthYear(iso) {
+  if (!iso) return 'Dec 2026';
+  const d = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return iso;
+  return d.toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+}
+
 function copyDir(src, dest) {
   fs.mkdirSync(dest, { recursive: true });
   for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
@@ -346,7 +360,7 @@ const jsV = assetHash(path.join(PUBLIC_DIR, 'scripts/app.js'));
 
 const LOGO_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8"/><path d="M8 11h6"/></svg>`;
 
-function renderLayout({ title, description, canonicalPath, activeNav = '', jsonLd = [], bodyHtml }) {
+function renderLayout({ title, description, canonicalPath, activeNav = '', jsonLd = [], bodyHtml, modifiedTime = latestVerified }) {
   const canonical = `${SITE_URL}${canonicalPath}`;
   const navItems = [
     { href: '/restaurants/', label: 'All Menus', key: 'restaurants' },
@@ -374,6 +388,7 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:url" content="${esc(canonical)}">
   <meta property="og:image" content="${SITE_URL}/images/hero-table.jpg">
+  ${modifiedTime ? `<meta property="article:modified_time" content="${esc(modifiedTime)}">\n  <meta property="og:updated_time" content="${esc(modifiedTime)}">` : ''}
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312231b'/%3E%3Cpath d='M9 23V9a2 2 0 0 1 2-2h12v16H11a2 2 0 0 0 0 4h12' fill='none' stroke='%23b9dc8b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1146,7 +1161,7 @@ for (const r of restaurants) {
       </nav>
       <div class="badges" style="margin-bottom:12px">
         <a class="badge badge--tier" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)} · ${esc(r.priceTier)}</a>
-        <span class="badge badge--kcal">Verified ${formatDate(r.lastVerified)}</span>
+        <time class="badge badge--verified" datetime="${esc(r.lastVerified)}">Prices verified ${formatMonthYear(r.lastVerified)}</time>
       </div>
       <h1 class="page-band__title">${esc(r.name)} Menu, Prices &amp; Calories</h1>
       <p class="page-band__lead">${linkedSummaryHtml}</p>
@@ -1346,6 +1361,8 @@ for (const r of restaurants) {
   const uniformDesc = (() => {
     const itemWord = NON_MEAL_CUISINES.has(r.cuisineSlug) ? 'items' : 'dishes';
     const pLabel = priceStatLabel(r).toLowerCase();
+    const fullMonth = formatMonthYear(r.lastVerified);
+    const shortMonth = formatShortMonthYear(r.lastVerified);
     const rangePart =
       typeof s.minPrice === 'number' && typeof s.maxPrice === 'number' && s.minPrice !== s.maxPrice
         ? ` from £${s.minPrice.toFixed(2)}–£${s.maxPrice.toFixed(2)}`
@@ -1356,12 +1373,20 @@ for (const r of restaurants) {
     const dietBits = [];
     if (s.veganCount > 0) dietBits.push('vegan');
     if (s.gfCount > 0) dietBits.push('GF');
-    const dietTail = dietBits.length ? `${dietBits.join(', ')} & allergen filters` : 'dietary & allergen info';
+    const dietShort = dietBits.length ? `${dietBits.join(' & ')} filters` : 'allergen info';
 
-    if (s.avgCalories) {
-      return `Full ${r.name} menu with calories & UK menu prices (2026): ${s.totalItems || 0} ${itemWord}${rangePart}${avgPart}, plus ${dietTail}.`;
-    }
-    return `Full ${r.name} menu & UK menu prices (2026): ${s.totalItems || 0} ${itemWord}${rangePart}${avgPart}, plus ${dietTail} & calorie info.`;
+    const make = (monthStr, includeAvg) => {
+      const avg = includeAvg ? avgPart : '';
+      if (s.avgCalories) {
+        return `Full ${r.name} menu with calories & UK menu prices. Prices verified ${monthStr}: ${s.totalItems || 0} ${itemWord}${rangePart}${avg}, plus ${dietShort}.`;
+      }
+      return `Full ${r.name} menu & UK menu prices. Prices verified ${monthStr}: ${s.totalItems || 0} ${itemWord}${rangePart}${avg}, plus ${dietShort} & calorie info.`;
+    };
+
+    let desc = make(fullMonth, true);
+    if (desc.length > 160) desc = make(shortMonth, true);
+    if (desc.length > 160) desc = make(shortMonth, false);
+    return desc;
   })();
 
   writePage(
@@ -1373,6 +1398,7 @@ for (const r of restaurants) {
       activeNav: 'restaurants',
       jsonLd,
       bodyHtml,
+      modifiedTime: r.lastVerified,
     })
   );
 }
@@ -2112,25 +2138,26 @@ const searchIndex = {
 writePage('search-index.json', JSON.stringify(searchIndex));
 writePage('scripts/search-index.js', `window.__MF_SEARCH_INDEX__=${JSON.stringify(searchIndex)};\n`);
 
-const urls = [
-  '/',
-  '/restaurants/',
-  '/cuisines/',
-  '/uk-menu-price-index/',
-  '/guides/',
-  '/about/',
-  '/contact/',
-  '/submit/',
-  '/disclaimer/',
-  '/privacy-policy/',
-  ...cuisines.map((c) => `/cuisines/${c.slug}/`),
-  ...restaurants.map((r) => `/restaurants/${r.slug}/`),
-  ...guides.map((g) => `/guides/${g.slug}/`),
+const sitemapEntries = [
+  { url: '/', lastmod: latestVerified },
+  { url: '/restaurants/', lastmod: latestVerified },
+  { url: '/cuisines/', lastmod: latestVerified },
+  { url: '/uk-menu-price-index/', lastmod: latestVerified },
+  { url: '/guides/', lastmod: latestVerified },
+  { url: '/about/', lastmod: latestVerified },
+  { url: '/contact/', lastmod: latestVerified },
+  { url: '/submit/', lastmod: latestVerified },
+  { url: '/disclaimer/', lastmod: latestVerified },
+  { url: '/privacy-policy/', lastmod: latestVerified },
+  ...cuisines.map((c) => ({ url: `/cuisines/${c.slug}/`, lastmod: latestVerified })),
+  ...restaurants.map((r) => ({ url: `/restaurants/${r.slug}/`, lastmod: r.lastVerified || latestVerified })),
+  ...guides.map((g) => ({ url: `/guides/${g.slug}/`, lastmod: g.published || latestVerified })),
 ];
+const urls = sitemapEntries.map((e) => e.url);
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${SITE_URL}${u}</loc></url>`).join('\n')}
+${sitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmod>${e.lastmod}</lastmod></url>`).join('\n')}
 </urlset>
 `;
 writePage('sitemap.xml', sitemapXml);
