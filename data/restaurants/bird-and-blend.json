@@ -1,0 +1,786 @@
+{
+  "slug": "bird-and-blend",
+  "legacySlug": null,
+  "name": "Bird & Blend",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "Speciality Tea Bar",
+    "Matcha",
+    "Loose Leaf Tea"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£4–£12",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Bird & Blend Tea Co. Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Explore the Bird & Blend Tea Co. UK tea bar and retail menu with 36 items, verified GBP prices, ceremonial matcha lattes, iced teas, loose-leaf pouches, and tea chocolate.",
+  "summary": "Bird & Blend Tea Co. is an independent, B Corp-certified British tea mixology brand founded in Brighton with 32 high-street tea shops and takeaway tea bars across the UK. Made-to-order hot tea lattes, matcha lattes, and iced teas typically cost £4.00, while 50g loose-leaf tea pouches and 15-packs of biodegradable tea bags run £4.85 to £7.75 and 30g Japanese ceremonial matcha tins are £22.00.",
+  "sections": [
+    {
+      "id": "hot-tea-lattes-and-matcha",
+      "title": "Hot Tea Lattes & Ceremonial Matcha",
+      "description": "Made-to-order takeaway hot tea lattes and Japanese ceremonial matcha drinks whisked with oat, coconut, or dairy milk at Bird & Blend's in-store Tea Bars.",
+      "items": [
+        {
+          "name": "Pure Ceremonial Matcha Latte (16oz)",
+          "description": "Japanese ceremonial-grade green tea matcha whisked with frothy oat or coconut milk and optional vanilla syrup or honey.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Blueberry Muffin Matcha Latte (16oz)",
+          "description": "Smooth, creamy dairy-free matcha latte made with Bird & Blend's flavoured blueberry matcha and oat or coconut milk.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chai Latte (16oz)",
+          "description": "Naturally caffeine-free spiced chai brewed with whole spices and steamed oat or coconut milk.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Earl Grey Creme Latte (16oz)",
+          "description": "London Fog-style fragrant vanilla Earl Grey tea latte prepared with steamed oat or coconut milk.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Brewed Loose Leaf Tea (Takeaway)",
+          "description": "Any blend from Bird & Blend's 100+ Tea Wall brewed fresh to order in store.",
+          "priceText": "£3.00–£3.75",
+          "priceMin": 3,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Seasonal Matcha Special Latte",
+          "description": "Rotating limited-edition flavoured ceremonial matcha latte (such as Ice Cream Matcha, Strawberry, or Salted Caramel).",
+          "priceText": "£4.50–£5.25",
+          "priceMin": 4.5,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Seasonal",
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iced-teas-and-cold-brews",
+      "title": "Iced Teas & Cold Brews (16oz)",
+      "description": "Shaken iced matcha lattes, sparkling fruit teas, and colour-changing cold brews served over ice.",
+      "items": [
+        {
+          "name": "Iced Vanilla Matcha Latte (16oz)",
+          "description": "Ceremonial matcha with a shot of vanilla shaken over ice with oat milk.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "70 kcal",
+          "calories": 70,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Iced Matcha Lemonade (16oz)",
+          "description": "Fresh homemade lemonade shaken with whisked Japanese matcha over ice.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Chai Latte (16oz)",
+          "description": "Naturally caffeine-free spiced chai shaken over ice with cinnamon and sweetener.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Iced MojiTEA (16oz)",
+          "description": "Refreshing iced green tea shaken with fresh mint leaves and lime.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Iced Strawberry Lemonade (16oz)",
+          "description": "Caffeine-free strawberry fruit tea shaken over ice with fresh lemon, strawberries, and sparkling water.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Unicorn Fizz Iced Tea (16oz)",
+          "description": "Colour-changing blue raspberry iced tea with vanilla, fresh lemon, and fizzy water.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loose-leaf-tea-packs",
+      "title": "Loose Leaf Tea Pouches (50g)",
+      "description": "Hand-blended whole-leaf tea pouches from the Tea Wall (approximately 25 cups per 50g pouch).",
+      "items": [
+        {
+          "name": "Great British Cuppa (50g)",
+          "description": "Award-winning classic English breakfast black tea blend.",
+          "priceText": "£4.85",
+          "priceMin": 4.85,
+          "priceMax": 4.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Builder's Breakfast Brew (50g)",
+          "description": "Full-bodied, robust black breakfast tea made for milk.",
+          "priceText": "£4.85",
+          "priceMin": 4.85,
+          "priceMax": 4.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Earl Grey Creme (50g)",
+          "description": "Great Taste Award-winning fragrant Earl Grey black tea with creamy vanilla notes.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Retail"
+          ]
+        },
+        {
+          "name": "MojiTEA (50g)",
+          "description": "Refreshing blend of green tea, peppermint, and zesty lime.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Morning Kick Yerba Maté (50g)",
+          "description": "Energising yerba maté blend with zesty lemon and warming ginger.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Strawberry Lemonade Fruit Tea (50g)",
+          "description": "Caffeine-free fruit infusion with real strawberry pieces, hibiscus, and lemon peel.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Retail"
+          ]
+        },
+        {
+          "name": "Dozy Girl Chamomile (50g)",
+          "description": "Soothing caffeine-free chamomile blend with lavender and rose petals.",
+          "priceText": "£6.55",
+          "priceMin": 6.55,
+          "priceMax": 6.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Rhubarb & Custard Rooibos (50g)",
+          "description": "Caffeine-free South African rooibos blended with sweet rhubarb pieces.",
+          "priceText": "£6.55",
+          "priceMin": 6.55,
+          "priceMax": 6.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Retail"
+          ]
+        },
+        {
+          "name": "Peppy Mint (50g)",
+          "description": "Naturally caffeine-free whole-leaf peppermint infusion.",
+          "priceText": "£6.55",
+          "priceMin": 6.55,
+          "priceMax": 6.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Smoky Russian (50g)",
+          "description": "Rich, aromatic lapsang souchong smoky black tea blend.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "The Digester (50g)",
+          "description": "Chinese oolong and pu'erh tea blended with ginger and orange peel.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Nearly Nirvana White Tea (50g)",
+          "description": "Award-winning delicate white tea blended with spearmint and jasmine.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biodegradable-tea-bags",
+      "title": "Biodegradable Tea Bags (15-Pack)",
+      "description": "Plastic-free pyramid tea bags filled with Bird & Blend's bestselling whole-leaf blends.",
+      "items": [
+        {
+          "name": "Great British Cuppa (15 Tea Bags)",
+          "description": "Classic English breakfast blend in 15 plastic-free biodegradable tea bags.",
+          "priceText": "£4.85",
+          "priceMin": 4.85,
+          "priceMax": 4.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Earl Grey Creme (15 Tea Bags)",
+          "description": "Vanilla-scented Earl Grey black tea in 15 biodegradable tea bags.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "MojiTEA (15 Tea Bags)",
+          "description": "Peppermint and lime green tea in 15 biodegradable tea bags.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Strawberry Lemonade (15 Tea Bags)",
+          "description": "Caffeine-free strawberry and lemon fruit tea in 15 biodegradable tea bags.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Rhubarb & Custard (15 Tea Bags)",
+          "description": "Sweet caffeine-free rooibos tea in 15 biodegradable tea bags.",
+          "priceText": "£6.55",
+          "priceMin": 6.55,
+          "priceMax": 6.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Dozy Girl (15 Tea Bags)",
+          "description": "Chamomile, lavender, and rose bedtime blend in 15 biodegradable tea bags.",
+          "priceText": "£6.55",
+          "priceMin": 6.55,
+          "priceMax": 6.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matcha-tins-and-tea-chocolate",
+      "title": "Matcha Tins & Tea-Infused Chocolate",
+      "description": "Sugar-free Japanese ceremonial and flavoured matcha tins (30g) alongside artisan tea-infused chocolate bars.",
+      "items": [
+        {
+          "name": "Pure Grade Ceremonial Matcha Tin (30g)",
+          "description": "Great Taste Award-winning shade-grown Japanese ceremonial-grade matcha green tea powder.",
+          "priceText": "£22.00",
+          "priceMin": 22,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Retail"
+          ]
+        },
+        {
+          "name": "Vanilla Ice Cream Matcha Tin (30g)",
+          "description": "Sugar-free ceremonial Japanese matcha blended with natural creamy vanilla notes.",
+          "priceText": "£22.00",
+          "priceMin": 22,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Retail"
+          ]
+        },
+        {
+          "name": "Super Blueberry & Acai Matcha Tin (30g)",
+          "description": "Ceremonial matcha blended with natural blueberry and acai flavouring.",
+          "priceText": "£22.00",
+          "priceMin": 22,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Raspberry Ripple Matcha Tin (30g)",
+          "description": "Sugar-free Japanese matcha green tea with bright raspberry ripple flavour.",
+          "priceText": "£22.00",
+          "priceMin": 22,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Peaches & Cream Matcha White Chocolate Bar (100g)",
+          "description": "Handmade white chocolate infused with Bird & Blend's Peaches & Cream matcha.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Eton Mess Tea Milk Chocolate Bar (100g)",
+          "description": "43% Venezuelan handmade milk chocolate infused with Bird & Blend's Eton Mess tea.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "tea-mixology-and-bar",
+      "title": "The Tea Wall, Takeaway Tea Bars & Matcha Range",
+      "paragraphs": [
+        "Founded in Brighton in 2012–2013 by Krisi Smith and Mike Turner and B Corp-certified since 2022, Bird & Blend Tea Co. operates 32 UK shops combining a 100+ blend loose-leaf Tea Wall with an in-store takeaway Tea Bar serving hot tea lattes, ceremonial matcha lattes, and iced teas.",
+        "Every store offers complimentary tea samples on arrival, city-exclusive store blends (such as Brummy Custard in Birmingham and Welsh Cake Cwtch in Cardiff), and bookable Tea Mixology Workshops."
+      ],
+      "bullets": [
+        "All Bird & Blend matcha powders are sugar-free and sourced from Japan, priced at £22.00 per 30g tin.",
+        "Takeaway 16oz hot and iced tea lattes and matcha lattes are £4.00 on Bird & Blend's Deliveroo menu, with oat and coconut milk offered as standard.",
+        "Students receive a discount through Bird & Blend's student offer, and regular shoppers can earn points via the online Rewards scheme or Subscribe & Save 20%."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegan, Gluten-Free & Allergen Transparency",
+      "paragraphs": [
+        "Almost all Bird & Blend loose-leaf teas, fruit infusions, rooibos blends, and matcha powders are naturally vegan, dairy-free, and gluten-free. A small number of Sticky Chai blends contain wildflower honey, and selected seasonal blends contain almonds or milk-chocolate bars.",
+        "Bird & Blend publishes a comprehensive Allergens in Tea guide on birdandblendtea.com detailing blends with liquorice, candied fruit, sprinkles, or nut traces. Full calorie counts for made-to-order tea bar drinks are not published across the board (except where noted, such as 70 kcal for the Iced Vanilla Matcha Latte with oat milk)."
+      ],
+      "bullets": [
+        "Tea bar lattes default to plant-based oat or coconut milk on delivery menus, making them vegan-friendly unless honey is added.",
+        "Packaging states 'may contain traces of nuts' across tea and matcha blends due to shared blending facilities."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a matcha latte or tea latte at Bird & Blend?",
+      "answer": "Large 16oz takeaway Matcha Lattes, Chai Lattes, Earl Grey Creme Lattes, and Iced Teas (such as Iced Vanilla Matcha Latte, MojiTEA, and Unicorn Fizz) typically cost £4.00 at Bird & Blend Tea Bars, with seasonal specials around £4.50–£5.25."
+    },
+    {
+      "question": "Is Bird & Blend matcha sugar-free and vegan?",
+      "answer": "Yes. Bird & Blend confirms that both its Pure Grade Ceremonial Matcha and its flavoured matcha powders are sugar-free and plant-based. In store, matcha lattes are made with oat or coconut milk unless dairy milk or honey is requested."
+    },
+    {
+      "question": "How many Bird & Blend shops are there in the UK?",
+      "answer": "Bird & Blend Tea Co. operates 32 UK stores spanning London (Covent Garden, Borough, Camden, Angel, Portobello Road, Chiswick), Brighton (North Laine and Brighton Beach), Bath, Birmingham, Bristol, Cambridge, Cardiff, Edinburgh, Glasgow, Leeds, Liverpool, Manchester, Newcastle, Nottingham, Oxford, York, and more."
+    },
+    {
+      "question": "Does Bird & Blend serve coffee or food?",
+      "answer": "Bird & Blend is a dedicated tea and matcha specialist rather than a coffee shop, so it does not serve espresso. Alongside takeaway tea and matcha drinks, stores stock loose-leaf tea, biodegradable tea bags, matcha tins, tea-infused chocolate bars, and teaware."
+    },
+    {
+      "question": "How much are Bird & Blend loose-leaf teas and matcha tins?",
+      "answer": "50g loose-leaf tea pouches and 15-packs of biodegradable tea bags typically cost £4.85 to £7.75 depending on the blend (with city-exclusive blends around £8.50). Both Pure Grade Ceremonial Matcha and flavoured matcha 30g tins cost £22.00."
+    },
+    {
+      "question": "Are Bird & Blend drinks halal and gluten-free?",
+      "answer": "Bird & Blend's loose-leaf teas, fruit infusions, and matcha powders are alcohol-free and naturally free from gluten-containing ingredients, though packaging carries a cross-contamination warning for nut traces and chocolate bars are produced in facilities handling gluten and dairy."
+    }
+  ],
+  "locations": {
+    "summary": "Bird & Blend Tea Co. operates 32 UK high-street shops and takeaway tea bars across England, Scotland, and Wales, from its spiritual home in Brighton to six London neighbourhoods and major regional cities. Most stores open daily from 10:00 AM to 6:00 PM (11:00 AM to 5:00 PM on Sundays).",
+    "branches": [
+      "41 Gardner Street, North Laine, Brighton, BN1 1UN — Original flagship Brighton tea shop and mixology hub.",
+      "11 Monmouth Street, Covent Garden, London, WC2H 9DA — Central West End store and takeaway tea bar.",
+      "7 Park Street, Borough, London, SE1 9AB — South Bank tea shop steps from Borough Market.",
+      "57 Church Street, Northern Quarter, Manchester, M4 1PD — Central Manchester store and workshop venue.",
+      "89 Rose Street, Edinburgh, EH2 3DT — Scottish capital tea shop and matcha bar.",
+      "39 New Street, Birmingham, B2 4EG — City-centre store featuring the exclusive Brummy Custard blend."
+    ]
+  },
+  "relatedSlugs": [
+    "knoops",
+    "hotel-chocolat-cafes",
+    "chaiiwala",
+    "watchhouse"
+  ],
+  "sources": [
+    "https://www.birdandblendtea.com/pages/our-stores",
+    "https://www.birdandblendtea.com/pages/store-locator",
+    "https://www.birdandblendtea.com/pages/allergens-tea",
+    "https://deliveroo.co.uk/menu/brighton/brighton-centre/blend-and-blend-tea-co-tunbridge-wells"
+  ],
+  "stats": {
+    "totalItems": 36,
+    "totalSections": 5,
+    "minPrice": 3,
+    "maxPrice": 22,
+    "avgMainPrice": 5.27,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 36,
+    "veganCount": 32,
+    "gfCount": 34
+  }
+}

@@ -1,0 +1,781 @@
+{
+  "slug": "lina-stores",
+  "legacySlug": null,
+  "name": "Lina Stores",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Fresh Handmade Pasta",
+    "Italian Delicatessen",
+    "Aperitivo Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£25–£40",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Lina Stores UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "View the latest Lina Stores UK menu with 42 dishes and drinks, verified GBP prices for antipasti, fresh handmade pasta, secondi, dolci, Italian aperitivi, wines, and espresso.",
+  "summary": "Lina Stores is an iconic Italian delicatessen and fresh pasta restaurant group founded in Soho in 1944, now operating nine London venues and a flagship restaurant, deli, and bar in Manchester. Served in traditional Italian primi-style sharing plates, fresh handmade pastas cost £10.00 to £18.00, antipasti run £4.00 to £12.00, and secondi mains sit at £20.00 to £26.00, alongside classic dolci, Italian wines, and aperitivi.",
+  "sections": [
+    {
+      "id": "antipasti",
+      "title": "Antipasti",
+      "description": "Small plates and deli-sourced starters designed to share before pasta.",
+      "items": [
+        {
+          "name": "Olive Verdi Bella di Cerignola",
+          "description": "Plump green Bella di Cerignola olives from Puglia.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Focaccia al Rosmarino",
+          "description": "Stone-baked sea salt and rosemary focaccia served with extra virgin olive oil.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salame Toscano Rabissi",
+          "description": "Hand-cut Tuscan cured pork salami.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Insalata Invernale",
+          "description": "Castelfranco, radicchio, and broad-leaf rocket salad with Gorgonzola Piccante, pear, croutons, and Tropea onion dressing.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Polenta e Funghi (Antipasto)",
+          "description": "Crisp parmesan polenta topped with warm garlic and rosemary mushrooms, Grana Padano, and rocket (add black truffle +£3.00).",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carciofi Fritti, Aioli",
+          "description": "Crisp fried Sicilian artichokes with lemon and roast garlic aioli.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Gnudi Fritti",
+          "description": "Crisp fried ricotta and herb gnudi served with Calabrian chilli marmellata.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Burrata con Pesto di Lina",
+          "description": "La Latteria burrata dressed with house basil pesto, toasted pine nuts, and extra virgin olive oil.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crudo di Tonno",
+          "description": "Thinly sliced tuna carpaccio with capers, pink peppercorns, and salsa verde.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fresh-handmade-pasta",
+      "title": "Fresh Handmade Pasta",
+      "description": "Made fresh daily using Italian flour and eggs, served in traditional primi portions so diners can share two or three dishes across the table. Gluten-free and vegan buckwheat pasta options are available on request.",
+      "items": [
+        {
+          "name": "Pici alla Norcina",
+          "description": "Hand-rolled pici pasta with Umbrian pork sausage and porcini mushroom ragù and Grana Padano (add truffle +£3.00).",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ravioli di Zucca",
+          "description": "Italian Delica pumpkin and ricotta ravioli with toasted hazelnuts, butter, sage, and Grana Padano.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ravioli con Burrata e Salsa di Datterini",
+          "description": "Burrata-filled ravioli in a sweet fresh Datterini tomato sauce with pine nuts and basil.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Casarecce con Gamberi e Bisque",
+          "description": "Sicilian twisted casarecce pasta with prawns, rich prawn bisque, Calabrian chilli, and parsley.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Spaghetti alla Carbonara",
+          "description": "Spaghetti alla chitarra tossed with crisp guanciale, egg yolk, black pepper, and Pecorino Romano.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pappardelle, Ragù di Anatra, Marsala e Pepe",
+          "description": "Wide pappardelle ribbons with spiced duck sausage ragù, Marsala, gremolata, and Pecorino Romano.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Tagliolini al Tartufo",
+          "description": "Signature 30-egg yolk tagliolini tossed with black truffle, butter, and Parmigiano Reggiano.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Linguine con Granchio e Limone",
+          "description": "Fresh linguine with Cornish crab, Amalfi lemon, red chilli, and garlic.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "secondi",
+      "title": "Secondi",
+      "description": "Larger main plates of meat, fish, and seasonal vegetarian dishes.",
+      "items": [
+        {
+          "name": "Polenta e Funghi (Secondi)",
+          "description": "Main-course portion of crisp parmesan polenta with warm garlic and rosemary mushrooms, Grana Padano, and rocket.",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pollo alla Milanese",
+          "description": "Crisp breaded chicken Milanese with dressed mixed lettuce salad, Grana Padano, and Amalfi lemon.",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Filetto di Orata in Salsa di Stagione",
+          "description": "Grilled seabream fillet with capers, tomato, lemon, and extra virgin olive oil.",
+          "priceText": "£25.00",
+          "priceMin": 25,
+          "priceMax": 25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Saltimbocca di Tacchino con Salsa Agrodolce",
+          "description": "Turkey escalope wrapped with sage and prosciutto in an agrodolce chicken jus.",
+          "priceText": "£26.00",
+          "priceMin": 26,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "dolci",
+      "title": "Dolci",
+      "description": "Traditional Italian desserts, Sicilian cannoli, and house-churned gelato and sorbetti.",
+      "items": [
+        {
+          "name": "Sorbetti e Gelati (2 Scoops)",
+          "description": "Two scoops from pistachio, fior di latte, lime, or passionfruit sorbetto.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Affogato",
+          "description": "Fior di latte gelato drowned in freshly pulled espresso (add Frangelico +£3.00).",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cannolo Siciliano",
+          "description": "Crisp Sicilian pastry tube filled with sweet sheep's milk ricotta, chopped pistachio, and dark chocolate.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fondente di Mousse al Cioccolato",
+          "description": "Rich dark chocolate mousse topped with salted caramel.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tiramisù",
+          "description": "Classic layered mascarpone cream, espresso-soaked Savoiardi biscuits, and Marsala wine (festive spiced edition in winter).",
+          "priceText": "£7.00–£8.00",
+          "priceMin": 7,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aperitivi-and-birra",
+      "title": "Aperitivi, Cocktails & Italian Beer",
+      "description": "Classic Italian aperitivi, zero-alcohol spritzes, and chilled Italian beers.",
+      "items": [
+        {
+          "name": "Peach Bellini",
+          "description": "White peach purée topped with Lina Stores Prosecco.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Lina Stores Negroni",
+          "description": "House-blended gin, bitter aperitivo, and sweet red vermouth over ice.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Santoni Spritz",
+          "description": "Rhubarb and botanical Santoni aperitivo with Prosecco and soda.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Italia 90",
+          "description": "Lina Stores signature Italian aperitivo cocktail.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Limoncello Spritz",
+          "description": "Amalfi-style limoncello lengthened with Prosecco and sparkling soda.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Lina Aperitivo Spritz (0%)",
+          "description": "Non-alcoholic spritz with orange, grapefruit, and herbal bitter notes.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Non-alcoholic"
+          ]
+        },
+        {
+          "name": "Lina Stores Nogroni (0%)",
+          "description": "Zero-proof Negroni with light bitter botanicals, wormwood, and orange.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Non-alcoholic"
+          ]
+        },
+        {
+          "name": "Menabrea Blonde Bottle",
+          "description": "Crisp Piedmontese pale lager (330ml bottle; 0% version also available at £5.50).",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Birra Lina (Draught)",
+          "description": "Lina Stores house Italian lager served cold on draught.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vini-and-caffe",
+      "title": "Italian Wines by the Glass & Caffè",
+      "description": "Organic and biodynamic Italian wines poured in 125ml measures alongside traditional Italian espresso bar coffees.",
+      "items": [
+        {
+          "name": "Lina Stores Prosecco DOC Extra Dry (125ml)",
+          "description": "Crisp Venetian Prosecco with green apple and acacia notes.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Lina Stores Catarratto (White, 125ml)",
+          "description": "Sicilian white wine with citrus, floral, and fennel notes.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Gavi, Folli & Benato (White, 125ml)",
+          "description": "Fresh, crisp Piedmontese Gavi with green apple character.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Lina Stores Nero d'Avola (Red, 125ml)",
+          "description": "Lush, vibrant Sicilian red wine from the Lina Stores Collection.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Lina Stores Frappato Rosato (125ml)",
+          "description": "Bright, juicy Sicilian rosé.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "Espresso",
+          "description": "Traditional short Italian espresso (double espresso £3.00).",
+          "priceText": "£2.75–£3.00",
+          "priceMin": 2.75,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino / Latte / Flat White",
+          "description": "Italian espresso with steamed milk.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Primi-Sized Fresh Pasta & Sharing Format",
+      "body": "Lina Stores serves its handmade pasta in traditional Italian primi portions rather than oversized single-plate mains, encouraging tables to share two or three antipasti and two pasta plates per person—or pair a pasta with a secondi main. Set sharing menus such as Festa da Lina (£49.00 per person for groups of two or more) and seasonal festive menus are also offered alongside the seasonal à la carte."
+    },
+    {
+      "title": "Vegan, Gluten-Free & Cashless Dining Notes",
+      "body": "Lina Stores offers dedicated vegan and gluten-intolerant friendly pasta options—including buckwheat Mafaldine or Tagliolini with vegan truffle butter or Calabrian chilli arrabbiata sauce—alongside vegan focaccia, Bella di Cerignola olives, and fruit sorbetti. All Lina Stores restaurants are cashless (card payments only) and reserve kitchen counters for walk-in diners. Per-dish calorie figures are not published on Lina Stores menus."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Lina Stores cost?",
+      "answer": "Expect to spend around £25 to £40 per person for antipasti, one or two primi-sized pasta dishes, a dessert, and a drink (excluding the discretionary 12.5% service charge). Pasta dishes cost £10.00–£18.00, antipasti £4.00–£12.00, and secondi £20.00–£26.00."
+    },
+    {
+      "question": "Are Lina Stores pasta portions big enough for a main course?",
+      "answer": "Lina Stores serves pasta in authentic Italian primi portions designed for multi-course dining or sharing. Most diners order an antipasto plus one to two pasta dishes (or a pasta plus a secondi) to feel comfortably full."
+    },
+    {
+      "question": "Where are Lina Stores restaurants located in the UK?",
+      "answer": "Lina Stores operates ten UK venues: nine in London (Brewer Street Deli and Greek Street in Soho, King's Cross, Bloomberg Arcade, Broadgate Circle, Marylebone Lane, Clapham, South Kensington, and Shoreditch) plus a restaurant, deli, and bar on Quay Street in Manchester."
+    },
+    {
+      "question": "Does Lina Stores have vegan and gluten-free pasta?",
+      "answer": "Yes. Across its restaurants, Lina Stores offers gluten-free and vegan buckwheat pasta options (such as Tagliolini al Grano Saraceno with vegan truffle butter or Mafaldine all'Arrabbiata), plus vegan focaccia, olives, salads, and sorbetti."
+    },
+    {
+      "question": "Does Lina Stores accept walk-ins or cash?",
+      "answer": "Online bookings are available for dining room tables, while kitchen counter seats are kept exclusively for walk-ins. All Lina Stores restaurants are cashless and accept major debit and credit cards only."
+    },
+    {
+      "question": "Does Lina Stores publish calorie counts?",
+      "answer": "No. Lina Stores does not publish calorie counts on its restaurant menus, though full allergen menus are available on each location page on linastores.co.uk."
+    }
+  ],
+  "locations": {
+    "summary": "Lina Stores operates 10 UK locations across London and Manchester, spanning its original 1944 Brewer Street delicatessen, eight London pasta restaurants (several with integrated delis and Bar Lina cocktail bars), and a flagship Spinningfields site in Manchester.",
+    "branches": [
+      "51 Greek Street, Soho, London, W1D 4EH — Original Soho pasta restaurant near the 1944 Brewer Street deli.",
+      "20 Stable Street, Coal Drops Yard, King's Cross, London, N1C 4AB — Large restaurant and delicatessen.",
+      "19 Bloomberg Arcade, City of London, EC4N 8AR — Two-floor City restaurant with mezzanine private dining.",
+      "13–15 Marylebone Lane, London, W1U 2NE — All-day restaurant (breakfast, lunch, dinner), deli, and basement bar.",
+      "180 Shoreditch High Street, London, E1 6HY — Restaurant in a Grade II-listed former bank with basement Bar Lina.",
+      "17 Quay Street, Spinningfields, Manchester, M3 3HN — First regional UK site with restaurant, delicatessen, and bar."
+    ]
+  },
+  "relatedSlugs": [
+    "pasta-evangelists",
+    "carluccios",
+    "san-carlo",
+    "coco-di-mama"
+  ],
+  "sources": [
+    "https://www.linastores.co.uk/locations",
+    "https://www.linastores.co.uk/locations/bloomberg-arcade?menu=menu",
+    "https://www.linastores.co.uk/news-events/vegan-options-at-lina-stores",
+    "https://www.thefork.co.uk/restaurant/lina-stores-city-r723640/menu"
+  ],
+  "stats": {
+    "totalItems": 42,
+    "totalSections": 6,
+    "minPrice": 2.75,
+    "maxPrice": 26,
+    "avgMainPrice": 12.78,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 32,
+    "veganCount": 17,
+    "gfCount": 23
+  }
+}

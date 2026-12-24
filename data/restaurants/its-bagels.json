@@ -1,0 +1,703 @@
+{
+  "slug": "its-bagels",
+  "legacySlug": null,
+  "name": "It's Bagels",
+  "cuisine": "Sandwiches & Grab-and-Go",
+  "cuisineSlug": "sandwiches-and-grab-and-go",
+  "subCuisines": [
+    "New York-Style Bagels",
+    "Deli Sandwiches",
+    "Coffee & Breakfast"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£18",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "It's Bagels London Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the official It's Bagels London menu with 40 items, verified GBP prices, hot & cold NYC-style bagel sandwiches, house schmears, lox, coffee & matcha.",
+  "summary": "It's Bagels is a London New York-style bagel group with four neighbourhood shops in Primrose Hill, Notting Hill, Soho, and Hampstead, known for hand-rolled boiled and baked bagels, house-whipped cream cheese schmears, and classic deli fillings. Individual bagels are £1.90 (or £23.00 for a baker's dozen of 13), schmear bagels start at £6.00, hot breakfast bagels run £7.50–£10.00, and signature lox and salt beef sandwiches cost £12.00 to £13.50.",
+  "sections": [
+    {
+      "id": "hot-bagel-sandwiches",
+      "title": "Hot Bagel Sandwiches",
+      "description": "Made-to-order New York breakfast bagels and hot deli classics served on your choice of freshly baked bagel.",
+      "items": [
+        {
+          "name": "Bagel with Fried Egg",
+          "description": "Freshly cooked fried egg served hot on your choice of New York-style bagel.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bagel with Fried Egg & Cheese",
+          "description": "Fried egg and melted cheese on a warm freshly baked bagel.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bagel with Bacon & Egg",
+          "description": "Crispy bacon and fried egg served hot on your choice of bagel.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bagel with Bacon, Egg & Cheese (BEC)",
+          "description": "Classic New York bodega-style bacon, fried egg, and melted cheese bagel.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bagel with Sausage & Egg",
+          "description": "Savoury breakfast sausage and fried egg on a fresh bagel.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bagel with Sausage, Egg & Cheese",
+          "description": "Breakfast sausage, fried egg, and melted cheese on your choice of bagel.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "The Secret Salt Beef",
+          "description": "Hot sliced salt beef with Swiss cheese, pickles, onions, mayonnaise, and mustard.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The New Yorker",
+          "description": "Warm sliced pastrami layered with dill pickles and spicy brown mustard.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-bagel-sandwiches",
+      "title": "Cold Bagel Sandwiches",
+      "description": "Generous house-whipped cream cheese schmears, cold-smoked lox, and classic NYC deli salads. Add £1.00 to make schmear vegan.",
+      "items": [
+        {
+          "name": "Bagel with Butter",
+          "description": "Freshly baked New York-style bagel spread with butter.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Bagel with Plain Schmear",
+          "description": "Generous spread of house-whipped plain cream cheese (vegan schmear +£1.00).",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Bagel with Flavoured Schmear",
+          "description": "Choice of house-whipped Scallion, Dill, or Jalapeño cream cheese schmear.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bagel with Schmear & Lox",
+          "description": "Plain cream cheese schmear topped with cold-smoked salmon lox (flavoured schmear +£1.00).",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bagel with The Works",
+          "description": "Signature NYC centrepiece with cream cheese, cold-smoked lox, red onion, capers, lemon, and sliced tomato.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bagel with Tunafish Salad",
+          "description": "House-made tuna salad with mayonnaise, crisp celery, and onion.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bagel with Egg Salad",
+          "description": "Creamy chopped egg salad mixed with mayonnaise and fresh chives.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bagel with Chicken Salad",
+          "description": "Classic deli chicken salad with mayonnaise, celery, and onion.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bagel BLT",
+          "description": "Crispy bacon, crisp lettuce, and ripe tomato on a fresh bagel.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bagel PB&J",
+          "description": "Smooth peanut butter and sweet jam on your choice of bagel.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bagels-schmears-and-deli-tubs",
+      "title": "Fresh Bagels, Schmears & Deli Tubs",
+      "description": "Take-home bagels (Plain, Sesame, Everything, Garlic, Cinnamon Raisin, Salt, Poppy, Onion; plus Rainbow, Blueberry, Egg & Pumpernickel on weekends), 220g schmear and salad tubs, and sliced lox.",
+      "items": [
+        {
+          "name": "Single Freshly Baked Bagel",
+          "description": "Choice of Plain, Sesame, Everything, Garlic, Cinnamon Raisin, Salt, Poppy, or Onion (weekend specials also available).",
+          "priceText": "£1.90",
+          "priceMin": 1.9,
+          "priceMax": 1.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Baker's Dozen (13 Bagels)",
+          "description": "Box of thirteen freshly baked bagels to take home or share.",
+          "priceText": "£23.00",
+          "priceMin": 23,
+          "priceMax": 23,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Plain Schmear Tub (220g)",
+          "description": "Take-home 220g tub of house-whipped plain cream cheese (vegan plain tub +£1.00).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Flavoured Schmear Tub (220g)",
+          "description": "220g deli tub of Scallion, Dill, or Jalapeño whipped cream cheese.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tunafish Salad Tub (220g)",
+          "description": "220g deli tub of house-made tuna, mayonnaise, celery, and onion salad.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Egg Salad Tub (220g)",
+          "description": "220g deli tub of chopped egg, mayonnaise, and chive salad.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Salad Tub (220g)",
+          "description": "220g deli tub of chicken, mayonnaise, celery, and onion salad.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cold-Smoked Lox Pack (100g / 200g / 400g)",
+          "description": "Sliced cold-smoked salmon lox packaged for home assembly (£12 / £19 / £33).",
+          "priceText": "£12.00–£33.00",
+          "priceMin": 12,
+          "priceMax": 33,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-extras",
+      "title": "Sides & Meal Deal Add-Ons",
+      "description": "Bakery cookies, crisps, pickles, and the £3.50 Meal Deal upgrade for any bagel sandwich.",
+      "items": [
+        {
+          "name": "Chocolate Chip Cookie",
+          "description": "Thick bakery-style chocolate chip cookie.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bag of Crisps",
+          "description": "Individual savoury crisp packet.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Make It a Meal Deal (Crisps & Soda)",
+          "description": "Add a bag of crisps and a soda to any bagel sandwich for £3.50.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Dill Pickle (Extra)",
+          "description": "Classic crunchy New York deli dill pickle side.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Side"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "title": "Coffee, Matcha & Cold Drinks",
+      "description": "Espresso drinks, cold brew, matcha lattes, teas, and fresh juices.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Freshly pulled single or double espresso shot.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Espresso topped with hot water.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino / Latte",
+          "description": "Espresso with steamed milk and microfoam.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Macchiato / Cortado",
+          "description": "Short espresso balanced with textured milk.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Cold Brew",
+          "description": "Slow-steeped chilled cold brew coffee served over ice.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Cappuccino / Latte",
+          "description": "Chilled espresso poured over cold milk and ice.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Ceremonial-style green tea matcha whisked with steamed milk.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Matcha Latte",
+          "description": "Chilled matcha poured over cold milk and ice.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "English Breakfast or Herbal Tea",
+          "description": "Hot cup of English breakfast, green, or herbal tea.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Orange or Apple Juice",
+          "description": "Freshly pressed chilled orange or apple juice.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "bagels-and-ordering",
+      "title": "NYC-Style Bagels, Weekend Specials & Meal Deals",
+      "paragraphs": [
+        "Founded in Primrose Hill in 2023 and expanded to Notting Hill, Soho, and Hampstead, It's Bagels specialises in authentic New York-style bagels that are rolled, boiled, and baked fresh daily. Core daily varieties include Plain, Sesame, Everything, Garlic, Cinnamon Raisin, Salt, Poppy, and Onion, while weekends bring limited-run Rainbow, Blueberry, Egg, and Pumpernickel bagels.",
+        "For takeaway lunches, any bagel sandwich can be upgraded to a Meal Deal with a bag of crisps and a soda for £3.50 extra. If you are ordering via Uber Eats or Deliveroo, expect delivery-app prices to sit roughly £1.50–£2.00 higher per filled bagel than the official in-store menu shown here."
+      ],
+      "bullets": [
+        "Custom add-ons include Fried Egg (+£2.00), Avocado (+£3.00), Bacon (+£2.50), Tomato or Butter (+£1.00), and Onion, Capers, or Lettuce (+75p).",
+        "Take-home hosting is popular: a Baker's Dozen (13 bagels) is £23.00 and pairs with 220g tubs of house-whipped schmear (£6.50–£7.50) and sliced lox (£12–£33)."
+      ]
+    },
+    {
+      "id": "dietary-notes",
+      "title": "Vegetarian, Vegan & Nutrition Notes",
+      "paragraphs": [
+        "It's Bagels offers vegan plain schmear (+£1.00 on any bagel or 220g tub) alongside the Bagel PB&J (£6.00) and customisable avocado, tomato, onion, caper, and lettuce fillings. As an independent four-site London business below the 250-employee UK calorie-labelling threshold, It's Bagels does not publish calorie counts on its menu."
+      ],
+      "bullets": [
+        "It's Bagels is not Halal-certified and serves pork bacon and sausage alongside salt beef and pastrami.",
+        "Gluten-free bagels are not listed on the core menu; customers with wheat or sesame allergies should check with shop staff before ordering."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much are bagels at It's Bagels in London?",
+      "answer": "Single plain or seeded bagels cost £1.90 each or £23.00 for a baker's dozen (13). In store, a Bagel with Plain Schmear is £6.00 (£7.00 for flavoured schmear), hot breakfast bagels are £7.50–£10.00, The Secret Salt Beef and The New Yorker are £12.00, Schmear & Lox is £12.50, and The Works is £13.50."
+    },
+    {
+      "question": "Where are It's Bagels shops located?",
+      "answer": "It's Bagels has four London locations: Primrose Hill (65 Regent's Park Road, NW1 8XD), Notting Hill (120 Kensington Park Road, W11 2PW), Soho (8 D'Arblay Street, W1F 8DP), and Hampstead (60 Hampstead High Street, NW3 1QG)."
+    },
+    {
+      "question": "Does It's Bagels have vegan options?",
+      "answer": "Yes. You can swap to Plain Vegan Schmear for £1.00 extra on any bagel or 220g tub, or order the Bagel PB&J (£6.00) and add toppings such as avocado (+£3.00), tomato, onion, capers, and dill pickle. Most core bagels (excluding Egg bagels) are plant-based — confirm with staff in store."
+    },
+    {
+      "question": "When are Rainbow Bagels available at It's Bagels?",
+      "answer": "Rainbow Bagels — along with Blueberry, Egg, and Pumpernickel bagels — are baked on weekends only across It's Bagels shops, while Plain, Sesame, Everything, Garlic, Cinnamon Raisin, Salt, Poppy, and Onion are available daily."
+    },
+    {
+      "question": "Does It's Bagels deliver in London?",
+      "answer": "Yes. It's Bagels delivers from its London shops via Uber Eats and Deliveroo, and also offers catering platters and direct ordering through itsbagels.com. Delivery-platform prices are typically £1.50–£2.00 higher than walk-in counter prices."
+    },
+    {
+      "question": "Does It's Bagels publish calorie counts?",
+      "answer": "No. As a four-site independent London bakery group, It's Bagels is exempt from England's mandatory calorie-labelling rules for large chains and does not publish nutritional or calorie tables."
+    }
+  ],
+  "locations": {
+    "summary": "It's Bagels operates four busy neighbourhood shops across Central, North, and West London — Primrose Hill, Notting Hill, Soho, and Hampstead — typically open daily from 8:00 AM (7:30 AM weekdays in Hampstead; 8:30 AM in Soho) until 4:00 PM–6:00 PM.",
+    "branches": [
+      "65 Regent's Park Road, Primrose Hill, London, NW1 8XD — Original flagship bagel shop near Primrose Hill park.",
+      "120 Kensington Park Road, Notting Hill, London, W11 2PW — Corner shop off Westbourne Grove.",
+      "8 D'Arblay Street, Soho, London, W1F 8DP — Central West End grab-and-go outpost.",
+      "60 Hampstead High Street, Hampstead, London, NW3 1QG — North West London neighbourhood branch."
+    ]
+  },
+  "relatedSlugs": [
+    "bagel-factory",
+    "birley-sandwiches",
+    "pret-a-manger",
+    "gails-bakery"
+  ],
+  "sources": [
+    "https://www.itsbagels.com/menu/",
+    "https://www.itsbagels.com/locations/",
+    "https://www.ubereats.com/gb/store/its-bagels!-primrose-hill/wmHREDvQVlmJfiNbEGIq0w"
+  ],
+  "stats": {
+    "totalItems": 40,
+    "totalSections": 5,
+    "minPrice": 1,
+    "maxPrice": 23,
+    "avgMainPrice": 9.33,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 26,
+    "veganCount": 7,
+    "gfCount": 12
+  }
+}

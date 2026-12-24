@@ -1,0 +1,615 @@
+{
+  "slug": "bagel-factory",
+  "legacySlug": null,
+  "name": "Bagel Factory",
+  "cuisine": "Sandwiches & Grab-and-Go",
+  "cuisineSlug": "sandwiches-and-grab-and-go",
+  "subCuisines": [
+    "Bagels",
+    "Grab-and-Go",
+    "Coffee & Breakfast"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£12",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Bagel Factory UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Bagel Factory UK menu with 34 items, verified GBP prices, official calorie counts where published, deli bagels, vegan & GF boxes, and coffee.",
+  "summary": "Bagel Factory is a UK grab-and-go bagel chain operating 24 kiosks and stores across major train stations, shopping centres, and high streets in London, Manchester, Leeds, Edinburgh, Birmingham, Southampton, York, and Huddersfield. Freshly filled bagels range from £4.45 for cream cheese and spreads up to £8.00–£9.10 for signature deli and smoked salmon fillings, served on plain, sesame, poppy, multigrain, everything, or jalapeño & cheese bagels alongside Lavazza coffee.",
+  "sections": [
+    {
+      "id": "breakfast-bagels",
+      "title": "Breakfast Bagels",
+      "description": "Hot cooked breakfast bagels made to order on your choice of freshly baked bagel.",
+      "items": [
+        {
+          "name": "Bacon Bagel",
+          "description": "Crispy back bacon served warm with brown sauce on your chosen bagel.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "470 kcal",
+          "calories": 470,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Sausage Bagel",
+          "description": "Warm sausage patty with brown sauce on your choice of bagel.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Bacon & Egg Bagel",
+          "description": "Hot bacon, free-range egg, and brown sauce on a freshly toasted bagel.",
+          "priceText": "£7.60–£7.95",
+          "priceMin": 7.6,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Sausage & Egg Bagel",
+          "description": "Sausage patty, egg, and brown sauce on a toasted bagel.",
+          "priceText": "£7.60–£7.95",
+          "priceMin": 7.6,
+          "priceMax": 7.95,
+          "caloriesText": "537 kcal",
+          "calories": 537,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Veggie Breakfast Bagel",
+          "description": "Fluffy omelette, sliced avocado, melted cheddar cheese, and tomato ketchup.",
+          "priceText": "£7.40",
+          "priceMin": 7.4,
+          "priceMax": 7.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Breakfast Melt Bagel",
+          "description": "Hearty melted cheese and cooked breakfast bagel served hot.",
+          "priceText": "£8.19",
+          "priceMin": 8.19,
+          "priceMax": 8.19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deli-and-seafood-bagels",
+      "title": "Deli & Seafood Bagels",
+      "description": "Signature hot melts and classic cold deli bagels prepared to order.",
+      "items": [
+        {
+          "name": "The Classic (Smoked Salmon & Cream Cheese)",
+          "description": "Smoked salmon, full-fat cream cheese, fresh lemon juice, and cracked black pepper.",
+          "priceText": "£8.00–£8.80",
+          "priceMin": 8,
+          "priceMax": 8.8,
+          "caloriesText": "519 kcal",
+          "calories": 519,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The New Yorker",
+          "description": "Smoked salmon, cream cheese, pickled red onions, sliced tomatoes, and capers.",
+          "priceText": "£8.60–£9.00",
+          "priceMin": 8.6,
+          "priceMax": 9,
+          "caloriesText": "540 kcal",
+          "calories": 540,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salmon & Avocado Bagel",
+          "description": "Smoked salmon, ripe avocado, mayonnaise, lemon juice, and black pepper.",
+          "priceText": "£8.29",
+          "priceMin": 8.29,
+          "priceMax": 8.29,
+          "caloriesText": "506 kcal",
+          "calories": 506,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Salt Beef Melt",
+          "description": "Warm cured salt beef with melted Emmental cheese, gherkins, and mustard.",
+          "priceText": "£8.80–£9.10",
+          "priceMin": 8.8,
+          "priceMax": 9.1,
+          "caloriesText": "562 kcal",
+          "calories": 562,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Club Bagel",
+          "description": "Chicken breast, crispy bacon, cheddar cheese, tomatoes, lettuce, and mayonnaise.",
+          "priceText": "£8.50–£8.90",
+          "priceMin": 8.5,
+          "priceMax": 8.9,
+          "caloriesText": "637 kcal",
+          "calories": 637,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken & Avocado Bagel",
+          "description": "Sliced chicken breast, avocado, creamy mayonnaise, and crisp lettuce.",
+          "priceText": "£8.30–£8.50",
+          "priceMin": 8.3,
+          "priceMax": 8.5,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Firecracker Bagel",
+          "description": "Spiced chicken breast with fiery firecracker sauce and salad.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Tuna Melt Bagel",
+          "description": "Tuna mayonnaise mix toasted with melted cheese and pickled red onion.",
+          "priceText": "£8.30",
+          "priceMin": 8.3,
+          "priceMax": 8.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Smoky Pulled Pork Bagel",
+          "description": "Pulled pork, cheddar cheese, pickled red onion, mustard, crispy fried onion, and BBQ sauce.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Reuben Turkey Bagel",
+          "description": "Deli turkey layered Reuben-style with melted cheese, pickles, and dressing.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "veggie-vegan-and-gf",
+      "title": "Vegetarian, Vegan & Gluten-Free Bagels",
+      "description": "Meat-free melts, plant-based stacks, and pre-packed gluten-free bagel boxes.",
+      "items": [
+        {
+          "name": "Halloumi Melt Bagel",
+          "description": "Grilled halloumi cheese with fresh tomatoes, rocket salad, and mint yoghurt.",
+          "priceText": "£8.30–£8.70",
+          "priceMin": 8.3,
+          "priceMax": 8.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Honey Heat Halloumi Bagel",
+          "description": "Melted halloumi, houmous, pickled red onions, rocket, and spicy honey sauce.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Vegan Cream Cheese Stack",
+          "description": "Plant-based cream cheese, sliced avocado, cucumber, and vegan mayonnaise.",
+          "priceText": "£8.49",
+          "priceMin": 8.49,
+          "priceMax": 8.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Gluten-Free Bagel Box (Salmon & Cream Cheese)",
+          "description": "Individually packaged gluten-free bagel paired with smoked salmon and cream cheese.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gluten-Free Bagel Box (Avocado & Vegan Cream Cheese)",
+          "description": "Individually packaged gluten-free bagel paired with vegan cream cheese, avocado, and lemon juice.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Build Your Own Bagel (Base)",
+          "description": "Plain, poppy seed, sesame, multigrain, everything, or cheese & jalapeño bagel with customisable fillings.",
+          "priceText": "£2.49",
+          "priceMin": 2.49,
+          "priceMax": 2.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cream-cheese-and-spreads",
+      "title": "Cream Cheese & Sweet Spread Bagels",
+      "description": "Classic toasted bagels with generous cream cheese or sweet spreads.",
+      "items": [
+        {
+          "name": "Cream Cheese Bagel",
+          "description": "Toasted bagel of your choice generously spread with full-fat soft cream cheese.",
+          "priceText": "£4.45–£5.00",
+          "priceMin": 4.45,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Garlic & Herbs Cream Cheese Bagel",
+          "description": "Full-fat soft cream cheese seasoned with garlic and mixed herbs.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Cream Cheese Bagel",
+          "description": "Toasted bagel spread with smooth dairy-free vegan cream cheese.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Peanut Butter Bagel",
+          "description": "Warm toasted bagel spread with smooth peanut butter.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "548 kcal",
+          "calories": 548,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Nutella Bagel",
+          "description": "Toasted bagel filled with chocolate hazelnut Nutella spread.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Jam Bagel",
+          "description": "Toasted bagel spread with sweet strawberry jam.",
+          "priceText": "£4.45",
+          "priceMin": 4.45,
+          "priceMax": 4.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "coffee-and-iced-drinks",
+      "title": "Lavazza Coffee & Iced Drinks",
+      "description": "Freshly ground Lavazza Gran Espresso hot and iced coffees; soya and oat milk available and 30p off with a reusable cup.",
+      "items": [
+        {
+          "name": "Americano (Regular)",
+          "description": "Freshly pulled Lavazza espresso topped with hot water.",
+          "priceText": "£3.00–£3.60",
+          "priceMin": 3,
+          "priceMax": 3.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte (Regular 12oz)",
+          "description": "Lavazza espresso combined with silky steamed milk and light foam.",
+          "priceText": "£3.30–£4.10",
+          "priceMin": 3.3,
+          "priceMax": 4.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cappuccino (Regular 12oz)",
+          "description": "Lavazza espresso topped with steamed milk and a thick foam layer.",
+          "priceText": "£3.30–£4.00",
+          "priceMin": 3.3,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Latte (Regular 12oz)",
+          "description": "Smooth earthy green tea matcha whisked with steamed milk.",
+          "priceText": "£4.40–£4.50",
+          "priceMin": 4.4,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Americano",
+          "description": "Chilled Lavazza espresso served over cold water and ice.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Latte",
+          "description": "Chilled Lavazza espresso poured over cold milk and ice.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "bagel-choices-and-loyalty",
+      "title": "Bagel Choices, Reusable Cup Discount & Loyalty App",
+      "paragraphs": [
+        "Every filled bagel at Bagel Factory can be ordered on your choice of Plain, Poppy Seed, Sesame Seed, Multigrain, Everything, or Cheese & Jalapeño bagel. Nutrition figures published on bagelfactory.co.uk are calculated on a standard plain bagel base.",
+        "Through the Bagel Factory App (iOS and Android), new members receive a free spread bagel after their first purchase and earn loyalty points and vouchers on every spend. Bringing a reusable cup also saves 30p on hot drinks."
+      ],
+      "bullets": [
+        "Price ranges reflect differences between official direct online ordering (bagelfactory.co.uk) and delivery apps (Uber Eats / Deliveroo), which typically add 5–15%.",
+        "Office and event platters (such as Halloumi Melt Platters and Mini Bagel Boxes) can be ordered online across London, Manchester, Leeds, Edinburgh, and Newcastle."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegan, Gluten-Free & Allergen Notes",
+      "paragraphs": [
+        "Bagel Factory caters well to plant-based and gluten-free commuters with its Vegan Cream Cheese Stack (£8.49), Vegan Cream Cheese Bagel (£4.45), and pre-packaged Gluten-Free Bagel Boxes (£9.00) in Salmon & Cream Cheese or Avocado & Vegan Cream Cheese."
+      ],
+      "bullets": [
+        "Bagel Factory warns on its official allergen guide that due to high cross-contamination risk in compact kitchens, vegan-friendly products are not suitable for customers with severe dairy or egg allergies.",
+        "Soya milk and oat milk are available in store for Lavazza coffee drinks.",
+        "Bagel Factory is not a fully Halal-certified chain and serves pork bacon, sausage, and pulled pork across its stores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a bagel cost at Bagel Factory UK?",
+      "answer": "Simple spread bagels (Cream Cheese, Vegan Cream Cheese, Peanut Butter, Nutella, or Strawberry Jam) cost £4.45 in store (around £5.00 on delivery apps). Breakfast bagels run £6.90–£8.19, while signature deli and smoked salmon bagels such as The Classic, The New Yorker, Salt Beef Melt, and Halloumi Melt cost £8.00 to £9.10."
+    },
+    {
+      "question": "Does Bagel Factory have gluten-free bagels?",
+      "answer": "Yes. Bagel Factory sells Gluten-Free Bagel Boxes (£9.00) in two varieties: Smoked Salmon & Cream Cheese, and Avocado & Vegan Cream Cheese. However, the company notes a risk of cross-contamination in its kitchens."
+    },
+    {
+      "question": "What vegan options are available at Bagel Factory?",
+      "answer": "Vegan-friendly options include the Vegan Cream Cheese Stack (£8.49), Gluten-Free Avocado & Vegan Cream Cheese Bagel Box (£9.00), Vegan Cream Cheese Bagel (£4.45), Peanut Butter Bagel (£4.45), and Strawberry Jam Bagel (£4.45), plus oat and soya milk for coffee."
+    },
+    {
+      "question": "Does Bagel Factory have a loyalty app or reusable cup discount?",
+      "answer": "Yes. Downloading the Bagel Factory App gives you a free spread bagel after your first purchase and lets you collect points and stamps on future visits. Customers using a reusable cup also receive 30p off hot drinks."
+    },
+    {
+      "question": "Is Bagel Factory halal?",
+      "answer": "Bagel Factory is not a fully Halal-certified chain and serves pork bacon, sausage, and pulled pork. Diners seeking meat-free or fish options can choose from smoked salmon, tuna, halloumi, egg, and vegan fillings."
+    },
+    {
+      "question": "Where are Bagel Factory branches located in the UK?",
+      "answer": "Bagel Factory operates 24 UK sites concentrated in major transport hubs and shopping centres, including London (Covent Garden, London Bridge, Liverpool Street, Canary Wharf, Baker Street, Marylebone, Paddington, Kensington, Clapham Junction, ExCeL), Manchester (Arndale, Spinningfields, Oxford Road), Leeds (Station, St Paul's Street, White Rose), Edinburgh (Waverley Station, Hanover Street), Birmingham (Grand Central, NEC), Southampton (Westquay), York Designer Outlet, Huddersfield, and Luton Airport."
+    }
+  ],
+  "locations": {
+    "summary": "Bagel Factory operates 24 UK stores and station kiosks across London, Manchester, Leeds, Edinburgh, Birmingham, Southampton, York, Huddersfield, and London Luton Airport, making it a staple for railway commuters and shopping-centre diners.",
+    "branches": [
+      "78 Long Acre, Covent Garden, London, WC2E 9NG — Central West End store.",
+      "Unit SU87, London Bridge Station, Tooley Street, London, SE1 2SW — Busy commuter station kiosk.",
+      "Canary Wharf Jubilee Line Station, London, E14 5AJ — Docklands financial district kiosk.",
+      "4 Hardman Street, Spinningfields, Manchester, M3 3EB — City-centre Manchester branch.",
+      "Edinburgh Waverley Station, Edinburgh, EH1 1BB — Central Scotland railway station kiosk.",
+      "MK16, Grand Central, Stephenson Place, Birmingham, B2 4BQ — New Street Station concourse branch."
+    ]
+  },
+  "relatedSlugs": [
+    "pret-a-manger",
+    "upper-crust",
+    "birley-sandwiches",
+    "pure"
+  ],
+  "sources": [
+    "https://bagelfactory.co.uk/menu/",
+    "https://bagelfactory.co.uk/product-category/single-bagels/",
+    "https://bagelfactory.co.uk/locations/",
+    "https://bagelfactory.co.uk/wp-content/uploads/Full-Ingredient-List.pdf",
+    "https://www.ubereats.com/gb/brand-city/london-eng/bagel-factory-uk"
+  ],
+  "stats": {
+    "totalItems": 34,
+    "totalSections": 5,
+    "minPrice": 2.49,
+    "maxPrice": 9,
+    "avgMainPrice": 8.24,
+    "avgCalories": 543,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 18,
+    "veganCount": 7,
+    "gfCount": 8
+  }
+}

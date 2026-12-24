@@ -1,0 +1,759 @@
+{
+  "slug": "pizza-union",
+  "legacySlug": null,
+  "name": "Pizza Union",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Roman-Style Pizza",
+    "Pizza Bar",
+    "Italian"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£7–£14",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Pizza Union Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Pizza Union UK menu with 43 dishes, verified London GBP prices, official calorie counts, vegan options, halal chicken info & locations.",
+  "summary": "Pizza Union is a fast-casual London pizza bar chain serving 12-inch fire-baked Roman-style thin and crispy pizzas cooked to order in minutes. Dine-in prices are uniform across all five London sites, starting at £3.95 for a Marinara and £5.95 for a Margherita, alongside £1.00 dips and cannoli, £3.95 gelato, and £4.95 frozen cocktails.",
+  "sections": [
+    {
+      "id": "superfast-pizzas",
+      "title": "Superfast Roman-Style Pizzas",
+      "description": "12-inch thin and crispy Roman-style pizzas fire-baked to order. Dine-in prices are identical across all five London pizza bars; delivery platform prices are typically £1.00–£1.50 higher.",
+      "items": [
+        {
+          "name": "Marinara",
+          "description": "Tomato sauce, garlic oil, oregano, and fresh basil on a crisp Roman-style base.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "606 kcal",
+          "calories": 606,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Bianca",
+          "description": "Mozzarella, garlic oil, and rosemary on a crisp tomato-free base.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "872 kcal",
+          "calories": 872,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Margherita",
+          "description": "Tomato sauce, mozzarella, and fresh basil.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "792 kcal",
+          "calories": 792,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Funghi",
+          "description": "Tomato sauce, mozzarella, mushrooms, and thyme.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "812 kcal",
+          "calories": 812,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Fiorentina",
+          "description": "Tomato sauce, mozzarella, vegetarian parmesan-style cheese, egg, and fresh spinach.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "915 kcal",
+          "calories": 915,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Giardino",
+          "description": "Tomato sauce, mozzarella, mixed peppers, mushrooms, and onions.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "827 kcal",
+          "calories": 827,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Formaggi",
+          "description": "Tomato sauce, mozzarella, parmesan-style cheese, mascarpone, and gorgonzola.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "1024 kcal",
+          "calories": 1024,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Regina",
+          "description": "Tomato sauce, mozzarella, parmesan-style cheese, pork ham, mushrooms, and black olives.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "921 kcal",
+          "calories": 921,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Tropicali",
+          "description": "Tomato sauce, mozzarella, pork ham, pineapple, and oregano.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "875 kcal",
+          "calories": 875,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vesuvio",
+          "description": "Tomato sauce, mozzarella, pork pepperoni, and jalapeño peppers.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "885 kcal",
+          "calories": 885,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Pepperoni",
+          "description": "Tomato sauce, mozzarella, and double pork pepperoni.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "983 kcal",
+          "calories": 983,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Calabria",
+          "description": "Tomato sauce, mozzarella, mascarpone, spicy 'nduja pork sausage, and fresh rocket.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "1110 kcal",
+          "calories": 1110,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Carne",
+          "description": "Tomato sauce, mozzarella, chicken, pork ham, pepperoni, onions, and rosemary.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "1016 kcal",
+          "calories": 1016,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pollo",
+          "description": "Tomato sauce, mozzarella, halal chicken, mixed peppers, and thyme.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "899 kcal",
+          "calories": 899,
+          "dietary": [],
+          "tags": [
+            "Halal chicken"
+          ]
+        },
+        {
+          "name": "Napoli",
+          "description": "Tomato sauce, mozzarella, anchovies, and black olives.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "894 kcal",
+          "calories": 894,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "title": "Salads",
+      "description": "Fresh Italian-style side and light-meal salads served in metal bowls. Prices shown reflect delivery listings; in-bar prices may be slightly lower.",
+      "items": [
+        {
+          "name": "Rucola Salad",
+          "description": "Peppery wild rocket topped with shaved vegetarian parmesan-style cheese and dressing.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "174 kcal",
+          "calories": 174,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Verdura Salad",
+          "description": "Mixed leaves with mushrooms, black olives, vegetarian parmesan-style cheese, and dressing.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "203 kcal",
+          "calories": 203,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Campagna Salad",
+          "description": "Mixed leaves with halal chicken, onions, oregano, parmesan-style cheese, and dressing.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "246 kcal",
+          "calories": 246,
+          "dietary": [],
+          "tags": [
+            "Halal chicken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "savoury-and-dips",
+      "title": "Savoury Bites & Dips",
+      "description": "Italian bar snacks and £1.00 crust dips to pair with fire-baked pizza.",
+      "items": [
+        {
+          "name": "Mixed Olives",
+          "description": "Marinated green and black Italian olives served in a bar glass.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "122 kcal",
+          "calories": 122,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Taralli",
+          "description": "Traditional Puglian crisp baked dough rings with olive oil and white wine.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "443 kcal",
+          "calories": 443,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic & Herb Dip",
+          "description": "Creamy garlic and herb dip for pizza crusts.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "235 kcal",
+          "calories": 235,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Chilli Dip",
+          "description": "Spicy red chilli dip suitable for vegans.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "16 kcal",
+          "calories": 16,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Hot Honey Dip",
+          "description": "Sweet and spicy chilli-infused honey dip for drizzling over crusts.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "118 kcal",
+          "calories": 118,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolci-and-gelato",
+      "title": "Dolci & Gelato",
+      "description": "Sicilian cannoli at £1.00 each and 100ml Italian gelato and sorbetto pots at £3.95 dine-in.",
+      "items": [
+        {
+          "name": "Chocolate Sicilian Cannoli",
+          "description": "Crisp Sicilian pastry tube filled with sweet chocolate and hazelnut cream.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "131 kcal",
+          "calories": 131,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Pistachio Sicilian Cannoli",
+          "description": "Crisp Sicilian pastry tube filled with sweet pistachio cream.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "127 kcal",
+          "calories": 127,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Bronte Pistachio Gelato",
+          "description": "100ml pot of creamy Italian pistachio gelato.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "183 kcal",
+          "calories": 183,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Madagascan Vanilla Gelato",
+          "description": "100ml pot of smooth Madagascan vanilla gelato.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "178 kcal",
+          "calories": 178,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sea Salted Caramel Gelato",
+          "description": "100ml pot of sea salted caramel Italian gelato.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "208 kcal",
+          "calories": 208,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dark Chocolate Sorbetto",
+          "description": "100ml pot of dairy-free dark chocolate sorbetto.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "170 kcal",
+          "calories": 170,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Raspberry Sorbetto",
+          "description": "100ml pot of refreshing fruit raspberry sorbetto.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "100 kcal",
+          "calories": 100,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "soft-and-hot-drinks",
+      "title": "Soft & Hot Drinks",
+      "description": "Chilled cans, Italian sodas, water, and espresso-bar coffees starting from £1.90 dine-in.",
+      "items": [
+        {
+          "name": "Coca-Cola (330ml)",
+          "description": "Chilled 330ml can of Coca-Cola Classic.",
+          "priceText": "£1.90–£2.30",
+          "priceMin": 1.9,
+          "priceMax": 2.3,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diet Coke (330ml)",
+          "description": "Chilled 330ml can of sugar-free Diet Coke.",
+          "priceText": "£1.90–£2.30",
+          "priceMin": 1.9,
+          "priceMax": 2.3,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Aranciata",
+          "description": "330ml can of sparkling Italian orange drink.",
+          "priceText": "£1.90–£2.30",
+          "priceMin": 1.9,
+          "priceMax": 2.3,
+          "caloriesText": "69 kcal",
+          "calories": 69,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Limonata",
+          "description": "330ml can of sparkling Italian lemon drink.",
+          "priceText": "£1.90–£2.30",
+          "priceMin": 1.9,
+          "priceMax": 2.3,
+          "caloriesText": "73 kcal",
+          "calories": 73,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still or Sparkling Water",
+          "description": "500ml bottle of still or sparkling mineral water.",
+          "priceText": "£1.90–£2.30",
+          "priceMin": 1.9,
+          "priceMax": 2.3,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Freshly brewed Italian espresso lengthened with hot water.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "9 kcal",
+          "calories": 9,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Italian espresso topped with steamed and foamed milk.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "96 kcal",
+          "calories": 96,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "beer-wine-and-cocktails",
+      "title": "Beer, Wine & Frozen Cocktails",
+      "description": "Italian lager, house wines, Prosecco, and signature £4.95 frozen cocktails served at the bar.",
+      "items": [
+        {
+          "name": "Birra Moretti (330ml)",
+          "description": "Chilled bottle of classic Italian pale lager.",
+          "priceText": "£3.50–£4.50",
+          "priceMin": 3.5,
+          "priceMax": 4.5,
+          "caloriesText": "125 kcal",
+          "calories": 125,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Birra Moretti 0%",
+          "description": "Alcohol-free Italian lager (≤0.05% ABV).",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "66 kcal",
+          "calories": 66,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Red or White Wine (Glass)",
+          "description": "Glass of Italian house red or white wine (bottle £16.95).",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "123 kcal",
+          "calories": 123,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Prosecco (Glass)",
+          "description": "Chilled glass of Italian sparkling Prosecco (bottle £21.95).",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "48 kcal",
+          "calories": 48,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Frozen Margarita",
+          "description": "Signature slush-style tequila and lime frozen cocktail.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Dine-in"
+          ]
+        },
+        {
+          "name": "Frozen Raspberry Mojito",
+          "description": "Signature slush-style rum, mint, and raspberry frozen cocktail.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Dine-in"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "How Pizza Union Works & Value Highlights",
+      "body": "Pizza Union operates as a counter-service pizza bar rather than a sit-down restaurant with table service. Guests order at the till, take a buzzer, and collect their 12-inch fire-baked Roman-style pizza within minutes. Dine-in prices are identical across all five London bars from 11:00 AM to 11:00 PM, with no service charge — making a Margherita (£5.95) and a Birra Moretti (£3.50) or frozen cocktail (£4.95) one of the lowest-priced hot meals in central London. Third-party delivery apps (Deliveroo, Uber Eats, Just Eat) carry higher menu prices than ordering in-bar or via Click & Collect."
+    },
+    {
+      "title": "Dietary, Vegan, Gluten-Free & Halal Guidance",
+      "body": "Pizza Union publishes a full item-by-item allergen and calorie table on its website. The dough, tomato sauce, and all vegetable toppings are vegan, and vegan mozzarella (233 kcal) can be added to any pizza. A gluten-free base (506 kcal) is available, though Pizza Union advises that it may contain wheat from semolina and is baked in the same ovens as standard pizzas, so it is not suitable for severe coeliac allergies. Only the chicken is halal; ham, pepperoni, and 'nduja are pork, and all pizzas share the same preparation area and ovens. Note that the Formaggi pizza is listed as non-vegetarian due to its gorgonzola."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a pizza cost at Pizza Union?",
+      "answer": "Dine-in 12-inch pizzas at Pizza Union cost between £3.95 (Marinara) and £8.95 (Carne), with a classic Margherita priced at £5.95. Prices are the same across all five London locations, though delivery apps typically charge £1.00–£1.50 more per pizza."
+    },
+    {
+      "question": "Is Pizza Union halal?",
+      "answer": "Only Pizza Union's chicken is halal. Its ham, pepperoni, and 'nduja toppings are pork, all pizzas are prepared in the same area and baked in the same ovens, and the bars serve alcohol."
+    },
+    {
+      "question": "Does Pizza Union have vegan pizza options?",
+      "answer": "Yes. The Marinara (£3.95, 606 kcal) is vegan as standard, and Pizza Union's dough, tomato sauce, vegan mozzarella, and vegetable toppings are all plant-based. Vegan sides and desserts include Mixed Olives, Taralli, Hot Chilli Dip, Dark Chocolate Sorbetto, and Raspberry Sorbetto."
+    },
+    {
+      "question": "Does Pizza Union offer a gluten-free pizza base?",
+      "answer": "Pizza Union offers a gluten-free base, but states on its allergen guide that the base can contain gluten (wheat from semolina) and is baked in the same ovens as regular pizzas, so it cannot guarantee allergen-free preparation for coeliac diners."
+    },
+    {
+      "question": "Can you book a table at Pizza Union?",
+      "answer": "Everyday dining at Pizza Union is walk-in only. Larger groups can reserve long communal tables in advance through the Book Table page on the Pizza Union website."
+    },
+    {
+      "question": "What are Pizza Union's opening hours?",
+      "answer": "All five London Pizza Union bars (Aldgate, Holborn, Hoxton, King's Cross, and Spitalfields) open daily from 11:00 AM to 11:00 PM, seven days a week."
+    }
+  ],
+  "locations": {
+    "summary": "Pizza Union operates five pizza bars across central and east London — Spitalfields (its original site), King's Cross, Aldgate, Holborn, and Hoxton — all open daily from 11:00 AM to 11:00 PM for dine-in, Click & Collect, and local delivery.",
+    "branches": [
+      "Spitalfields — 25 Sandy's Row, London, E1 7HW (original flagship near Liverpool Street)",
+      "King's Cross — 246–250 Pentonville Road, London, N1 9JY",
+      "Aldgate — 29 Leman Street, London, E1 8PT",
+      "Holborn — 1 New Oxford Street, London, WC1A 1LW",
+      "Hoxton — 145 City Road, London, EC1V 1JB"
+    ]
+  },
+  "relatedSlugs": [
+    "franco-manca",
+    "pizza-pilgrims",
+    "rudys-pizza",
+    "yard-sale-pizza"
+  ],
+  "sources": [
+    "https://www.pizzaunion.com/food_menu/superfast-pizza/",
+    "https://www.pizzaunion.com/food_menu/savoury/",
+    "https://www.pizzaunion.com/food_menu/sweet/",
+    "https://www.pizzaunion.com/food_menu/drinks/",
+    "https://www.pizzaunion.com/nutrition-allergen/"
+  ],
+  "stats": {
+    "totalItems": 43,
+    "totalSections": 6,
+    "minPrice": 1,
+    "maxPrice": 8.95,
+    "avgMainPrice": 7.58,
+    "avgCalories": 606,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 31,
+    "veganCount": 16,
+    "gfCount": 16
+  }
+}

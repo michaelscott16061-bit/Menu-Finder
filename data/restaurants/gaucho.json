@@ -1,0 +1,888 @@
+{
+  "slug": "gaucho",
+  "legacySlug": null,
+  "name": "Gaucho",
+  "cuisine": "Steakhouses & American BBQ",
+  "cuisineSlug": "steakhouses-and-american-bbq",
+  "subCuisines": [
+    "Argentine Steakhouse",
+    "Latin American",
+    "Parrilla Grill"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£45–£75",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Gaucho UK Menu & Prices (2026): Argentine Steaks & Set Menu | MenuFinder",
+  "metaDescription": "Explore the latest Gaucho UK menu with verified GBP prices, Argentine grass-fed steaks by weight, empanadas, sharing platters, weekday set menu & Sunday roast.",
+  "summary": "Gaucho is a well-known Argentine steakhouse group operating 19 UK restaurants across London and major regional cities including Manchester, Birmingham, Edinburgh, Glasgow, Leeds, Liverpool, Cardiff, and Newcastle. Specialising in grass-fed Black Angus beef imported from Argentina and cooked over open flames, à la carte steaks start from £20.00 (225g Rump) up to £68.00 (400g Fillet) and £130.00 for the 1.2kg Gaucho Platter, while weekday set lunch menus offer two courses for £17.95 or three courses for £19.95.",
+  "sections": [
+    {
+      "id": "snacks-and-starters",
+      "title": "Snacks & Starters",
+      "description": "Latin American bar snacks, empanadas, ceviche, tartares, and small plates to start your meal (O2 London à la carte pricing shown; prices may vary slightly by venue).",
+      "items": [
+        {
+          "name": "Pan de Bono",
+          "description": "Traditional South American warm cheese-stuffed breads.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gordal Olives",
+          "description": "Plump marinated Spanish Gordal olives.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sourdough Bread",
+          "description": "Warm sourdough served with cultured butter and house chimichurri.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheese & Truffle Croquettes",
+          "description": "Crispy mozzarella, cheddar, and truffle croquettes with confit tomatoes and piquillo pepper dip.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chunky Minestrone Soup",
+          "description": "Hearty vegetable soup with cannellini beans, carrots, courgettes, and bulgur wheat in vegetable broth.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Empanada (Beef & Olive, Ham & Cheese, or Three Cheese)",
+          "description": "Traditional Argentine savoury pastry served individually with salsa golf.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Beef Tartare Tacos",
+          "description": "Crisp tacos filled with seasoned Argentine beef tartare.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Salmon Tartare Tacos",
+          "description": "Fresh salmon tartare served in crisp taco shells.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sea Bass Ceviche",
+          "description": "Citrus-cured sea bass with vibrant Latin American aromatics and fresh herbs.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tuna Tartare",
+          "description": "Finely diced raw tuna dressed with citrus and Latin seasoning.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffled Burrata",
+          "description": "Creamy burrata served with cherry tomatoes, truffle balsamic dressing, and sweet tomato relish.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Argentine Prawn Cocktail",
+          "description": "Chilled prawns dressed in a Latin-inspired seafood cocktail sauce.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Spiced Scallops",
+          "description": "Seared diver scallops finished with warming Latin spices.",
+          "priceText": "£19.00",
+          "priceMin": 19,
+          "priceMax": 19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "argentine-steaks",
+      "title": "Argentine Steaks",
+      "description": "Grass-fed Argentine Black Angus steaks grilled over open flames, ordered by cut and weight. Sides and sauces are ordered separately.",
+      "items": [
+        {
+          "name": "Cuadril (Rump) — 225g / 300g / 400g",
+          "description": "The leanest Argentine cut with a pure, distinctive beef flavour.",
+          "priceText": "£20.00–£36.00",
+          "priceMin": 20,
+          "priceMax": 36,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chorizo (Sirloin) — 300g / 400g / 500g",
+          "description": "Tender and succulent Argentine sirloin finished with a strip of crisp crackling.",
+          "priceText": "£35.00–£55.00",
+          "priceMin": 35,
+          "priceMax": 55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ancho (Ribeye) — 300g / 400g / 500g",
+          "description": "Delicately marbled throughout for a rich, full-bodied flavour.",
+          "priceText": "£39.50–£59.00",
+          "priceMin": 39.5,
+          "priceMax": 59,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lomo (Fillet) — 200g / 300g / 400g",
+          "description": "Lean, exceptionally tender centre-cut fillet with a delicate flavour.",
+          "priceText": "£38.50–£68.00",
+          "priceMin": 38.5,
+          "priceMax": 68,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Latin-Marinated Sirloin (Churrasco de Chorizo) — 300g / 500g",
+          "description": "Spiral-cut sirloin marinated in garlic, parsley, and olive oil.",
+          "priceText": "£38.00–£52.50",
+          "priceMin": 38,
+          "priceMax": 52.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Latin-Marinated Fillet (Churrasco de Lomo) — 350g",
+          "description": "Spiral-cut Argentine fillet marinated in garlic, parsley, and olive oil.",
+          "priceText": "£63.00",
+          "priceMin": 63,
+          "priceMax": 63,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signature-and-sharing-cuts",
+      "title": "Signature & Sharing Cuts",
+      "description": "House-speciality marinated cuts and large sharing steaks designed for two or more diners.",
+      "items": [
+        {
+          "name": "Spice-Rubbed Fillet Medallions (200g)",
+          "description": "Chargrilled fillet medallions coated in house spice rub and served with salsa Argentina.",
+          "priceText": "£40.00",
+          "priceMin": 40,
+          "priceMax": 40,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mustard Seed & Black Pepper Fillet (300g)",
+          "description": "Argentine fillet crusted with cracked black pepper and toasted mustard seeds.",
+          "priceText": "£50.00",
+          "priceMin": 50,
+          "priceMax": 50,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chimichurri Ribeye (Tira de Ancho) — 400g / 700g",
+          "description": "Spiral-cut ribeye slow-grilled with a generous glaze of house chimichurri.",
+          "priceText": "£52.50–£77.00",
+          "priceMin": 52.5,
+          "priceMax": 77,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chipotle Ribeye (500g)",
+          "description": "Richly marbled 500g ribeye grilled with smoky chipotle seasoning.",
+          "priceText": "£65.50",
+          "priceMin": 65.5,
+          "priceMax": 65.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chateaubriand — 450g / 700g",
+          "description": "Thick centre-cut Argentine tenderloin roasted and sliced to share.",
+          "priceText": "£78.50–£115.00",
+          "priceMin": 78.5,
+          "priceMax": 115,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "The Gaucho Platter (1.2kg)",
+          "description": "Sharing sampler featuring 300g each of sirloin, rump, ribeye, and fillet.",
+          "priceText": "£130.00",
+          "priceMin": 130,
+          "priceMax": 130,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing",
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "title": "Mains",
+      "description": "Non-steak mains including Argentine-style milanesas, burgers, pasta, salads, and fish.",
+      "items": [
+        {
+          "name": "Aubergine Milanese",
+          "description": "Crisp breaded aubergine topped with superstraccia cheese, piquillo peppers, and confit tomato sauce.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pumpkin, Ricotta & Sage Ravioli",
+          "description": "Handmade pasta filled with pumpkin and ricotta, served with pumpkin purée, walnuts, sage, and vegetarian hard cheese.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Chicken Salad",
+          "description": "Chargrilled chicken breast tossed with peas, broad beans, lettuce, and fresh herbs.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Milanese",
+          "description": "Crisp breaded chicken breast served with creamed corn and peppery watercress.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Gaucho Burger",
+          "description": "100% Argentine beef burger with caramelised onions and American cheese in a brioche bun, served with chips.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Gaucho Steak Pie",
+          "description": "Slow-cooked beef in red wine gravy encased in pastry, served with mashed potato and jus.",
+          "priceText": "£21.95",
+          "priceMin": 21.95,
+          "priceMax": 21.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Salmon Steak",
+          "description": "Grilled salmon steak finished with rich tomato, olive, and caper puttanesca sauce.",
+          "priceText": "£25.95",
+          "priceMin": 25.95,
+          "priceMax": 25.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Steakhouse potato sides, salads, and Latin-inspired vegetable accompaniments.",
+      "items": [
+        {
+          "name": "Mashed Potato",
+          "description": "Creamy whipped mashed potato finished with butter and cream.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Green Vegetables",
+          "description": "Seasonal green vegetables lightly seasoned.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chips",
+          "description": "Crisp skin-on chips tossed with thyme salt.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sautéed Spinach",
+          "description": "Fresh spinach sautéed with garlic and lemon.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Green Salad",
+          "description": "Crisp mixed leaves with light house dressing.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tomato Salad",
+          "description": "Ripe tomatoes dressed with vinegar and shallots.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latin Mac & Cheese",
+          "description": "Rich macaroni baked with Taleggio, Gruyère, and yellow Peruvian aji amarillo pepper paste.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic-Roasted Wood Mushrooms",
+          "description": "Shiitake and chestnut mushrooms roasted with garlic, tarragon, chives, and sherry vinegar.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sauces-and-toppings",
+      "title": "Sauces & Toppings",
+      "description": "Classic Argentine chimichurri, steakhouse sauces, flavoured butters, and surf-and-turf upgrades.",
+      "items": [
+        {
+          "name": "'Nduja Butter",
+          "description": "Whipped butter infused with spicy Calabrian 'nduja sausage.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chimichurri",
+          "description": "Traditional Argentine herb, garlic, olive oil, and vinegar steak sauce.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Firecracker Sauce",
+          "description": "Spiced chilli chimichurri sauce for extra heat.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Béarnaise Sauce",
+          "description": "Classic emulsified butter, egg yolk, and tarragon sauce.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle & Black Pepper Butter",
+          "description": "Rich compound butter infused with black truffle and cracked pepper.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Peppercorn Sauce",
+          "description": "Creamy cracked black peppercorn steak sauce.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Malbec & Bone Marrow Jus",
+          "description": "Deep Argentine Malbec red wine reduction enriched with roasted bone marrow.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Grilled King Prawns (Topping)",
+          "description": "Chargrilled king prawns to turn any steak into surf and turf.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-set-menus",
+      "title": "Desserts, Set Lunch & Sunday Roast",
+      "description": "Signature Argentine desserts alongside Gaucho's weekday Set Lunch (Monday–Friday, 12pm–4pm) and Sunday Roast (selected venues, 12pm–5pm).",
+      "items": [
+        {
+          "name": "Dulce de Leche Cheesecake",
+          "description": "Creamy cheesecake topped with dulce de leche Chantilly cream, hazelnuts, buckwheat crumble, and confit cherries.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Weekday Set Menu — Two Courses",
+          "description": "Selected starters and mains available Monday to Friday, 12:00pm–4:00pm.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Set menu",
+            "Value"
+          ]
+        },
+        {
+          "name": "Weekday Set Menu — Three Courses",
+          "description": "Three-course lunch menu available Monday to Friday, 12:00pm–4:00pm.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Set menu",
+            "Value"
+          ]
+        },
+        {
+          "name": "Sunday Roast",
+          "description": "Argentine beef roast served with seasonal trimmings and Yorkshire pudding at selected Gaucho restaurants (Sundays 12:00pm–5:00pm).",
+          "priceText": "£26.95",
+          "priceMin": 26.95,
+          "priceMax": 26.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday only"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "steaks-and-value",
+      "title": "Gaucho Steaks, Set Lunch & Sunday Roast",
+      "paragraphs": [
+        "Gaucho specialises in 100% grass-fed Argentine Black Angus beef reared on hand-selected pampas farms and grilled over open flames. Steaks are sold by weight — from a 225g Cuadril (rump) at £20.00 to 500g sirloin and ribeye cuts or sharing centrepieces like the 1.2kg Gaucho Platter (£130.00). Sides (£5.50–£8.50) and sauces (£2.50–£4.00) are priced separately, and a discretionary 13% service charge is added to bills.",
+        "For daytime value, Gaucho's weekday Set Menu (Monday to Friday, 12pm–4pm) offers two courses for £17.95 or three courses for £19.95, while selected venues also run pre-theatre menus (5pm–6:30pm), weekend bottomless brunch, and a Sunday Roast (£26.95) from 12pm to 5pm."
+      ],
+      "bullets": [
+        "Signature cuts: Tira de Ancho (chimichurri spiral-cut ribeye, £52.50 for 400g) and Churrasco de Lomo (Latin-marinated fillet, £63.00 for 350g).",
+        "Prices can vary slightly between London flagship venues (such as Piccadilly or Canary Wharf) and regional sites."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Dietary, Allergen & Halal Information",
+      "paragraphs": [
+        "While Gaucho is primarily a beef steakhouse, vegetarian guests have dedicated options including Aubergine Milanese (£15.50), Pumpkin, Ricotta & Sage Ravioli (£16.50), Truffled Burrata (£14.95), Cheese & Truffle Croquettes, and Latin Mac & Cheese. Plain grilled steaks, chimichurri, and several vegetable sides contain no gluten ingredients, though Gaucho notes its kitchens handle all 14 major UK allergens and cannot guarantee zero cross-contamination.",
+        "Gaucho's standard Argentine beef menu is not halal-certified across the estate. Diners seeking halal options or detailed dish-by-dish allergen matrices can ask their server or contact allergens@gauchorestaurants.com ahead of visiting."
+      ],
+      "bullets": [
+        "Vegan options: Gordal olives, green salad, tomato salad, chimichurri, plus seasonal plant-based starters and desserts on set menus.",
+        "Dogs are welcome at Gaucho UK restaurants except Gaucho The O2 due to arena rules."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Gaucho UK cost?",
+      "answer": "An à la carte steak dinner with a side and sauce typically costs £45–£75 per person before drinks and the 13% discretionary service charge. Steaks start from £20.00 (225g Rump) and range up to £50.00–£68.00 for larger fillet and ribeye cuts, while the weekday Set Menu offers two courses for £17.95 or three courses for £19.95."
+    },
+    {
+      "question": "Does Gaucho publish calories on its UK menu?",
+      "answer": "Gaucho does not list uniform calorie counts across its current online à la carte menu pages, though calorie-labelled menus and nutritional details are available in-restaurant and on selected set menu PDFs."
+    },
+    {
+      "question": "Is Gaucho UK halal?",
+      "answer": "Gaucho's standard Argentine Black Angus steaks are not halal-certified across all UK restaurants. Diners with halal requirements should check directly with their chosen branch before booking, or choose from seafood and vegetarian dishes."
+    },
+    {
+      "question": "What is on the Gaucho Sunday Roast menu?",
+      "answer": "Selected Gaucho UK restaurants serve a Sunday Roast from 12:00pm to 5:00pm, priced around £26.95, featuring Argentine roast beef accompanied by Yorkshire pudding and traditional roast trimmings."
+    },
+    {
+      "question": "What vegetarian and gluten-free options does Gaucho have?",
+      "answer": "Vegetarian dishes include Aubergine Milanese (£15.50), Pumpkin, Ricotta & Sage Ravioli (£16.50), Truffled Burrata (£14.95), Pan de Bono, and Latin Mac & Cheese. Plain steaks, sea bass ceviche, chimichurri, and selected vegetable sides contain no gluten ingredients, though kitchens handle all 14 major allergens."
+    },
+    {
+      "question": "How many Gaucho restaurants are in the UK?",
+      "answer": "Gaucho operates 19 UK restaurants: 11 across London (including Piccadilly, Covent Garden, Canary Wharf, Tower Bridge, City, Broadgate, Chancery Lane, Hampstead, Richmond, Sloane Avenue, and The O2) and 8 regional sites in Birmingham, Cardiff, Edinburgh, Glasgow, Leeds, Liverpool, Manchester, and Newcastle."
+    }
+  ],
+  "locations": {
+    "summary": "Gaucho operates 19 restaurants across the UK — 11 in London plus 8 regional city-centre venues in England, Scotland, and Wales. Most sites open daily from 12:00 PM until 10:30 PM or 11:00 PM (selected City sites close on Sundays).",
+    "branches": [
+      "25 Swallow Street, Piccadilly, London, W1B 4QR — Flagship West End restaurant just off Regent Street.",
+      "2 More London Place, Tower Bridge, London, SE1 2AP — Riverside dining room overlooking Tower Bridge and the Thames.",
+      "2A St Mary's Street, Manchester, M3 2LB — City-centre venue in a converted church near Deansgate.",
+      "55 Colmore Row, Birmingham, B3 2AA — Central Birmingham steakhouse in the Colmore Business District.",
+      "4A St Andrew Square, Edinburgh, EH2 2BD — Scottish flagship overlooking St Andrew Square.",
+      "7 Water Street, Liverpool, L2 0RD — Grand city-centre venue near the Royal Liver Building."
+    ]
+  },
+  "relatedSlugs": [
+    "hawksmoor",
+    "fazenda",
+    "miller-and-carter",
+    "flat-iron"
+  ],
+  "sources": [
+    "https://gauchorestaurants.com/menu",
+    "https://gauchorestaurants.com/restaurants",
+    "https://gauchorestaurants.com/legal/allergen-information",
+    "https://www.ezmenus.co.uk/menu/gaucho/",
+    "https://menuspot.uk/menu/gaucho/"
+  ],
+  "stats": {
+    "totalItems": 52,
+    "totalSections": 7,
+    "minPrice": 2.5,
+    "maxPrice": 130,
+    "avgMainPrice": 19.54,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 21,
+    "veganCount": 5,
+    "gfCount": 27
+  }
+}

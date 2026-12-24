@@ -1,0 +1,687 @@
+{
+  "slug": "lantica-pizzeria-da-michele",
+  "legacySlug": null,
+  "name": "L'Antica Pizzeria da Michele",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Neapolitan Pizza",
+    "Southern Italian",
+    "Pasta"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£16–£28",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "L'Antica Pizzeria da Michele Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Explore the L'Antica Pizzeria da Michele UK menu with 42 Neapolitan pizzas, fried pizza, pastas, starters & desserts across London (Baker St, Soho) and Manchester.",
+  "summary": "L'Antica Pizzeria da Michele brings Naples' famed 1870 pizzeria to three UK restaurants in London (Baker Street and Soho) and Manchester (King Street). Known for oversized, thin-centred Neapolitan pizzas made with Agerola fior di latte and San Marzano tomatoes, the UK menu expands beyond the original Marinara and Margherita to include calzone, pizza fritta, antipasti, pasta, and traditional Neapolitan desserts.",
+  "sections": [
+    {
+      "id": "starters-and-focaccia",
+      "title": "Starters & Focaccia",
+      "description": "Neapolitan street-food starters, wood-fired focaccias, and classic Italian antipasti.",
+      "items": [
+        {
+          "name": "French Fries",
+          "description": "Thinly cut crispy potato fries.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bruschetta",
+          "description": "Toasted bread topped with cherry tomatoes, garlic, extra virgin olive oil, oregano, and basil.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Zucchini Fritti",
+          "description": "Crisp deep-fried courgette strips.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Focaccia",
+          "description": "Wood-fired pizza dough baked with oregano and seed oil.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Focaccia",
+          "description": "Wood-fired focaccia brushed with fresh garlic and garlic extra virgin olive oil.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fritto Misto",
+          "description": "Neapolitan fried street-food selection including potato crocchè, pasta frittatina, and rice arancino.",
+          "priceText": "£11.99–£13.50",
+          "priceMin": 11.99,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Burrata",
+          "description": "Seasoned datterino tomatoes topped with creamy Italian burrata.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Parmigiana",
+          "description": "Baked layered aubergine with Agerola fior di latte cheese, Parmigiano Reggiano, and fresh basil.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Calamari",
+          "description": "Crispy deep-fried squid served with lemon mayonnaise.",
+          "priceText": "£13.99",
+          "priceMin": 13.99,
+          "priceMax": 13.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "classic-neapolitan-pizzas",
+      "title": "Classic Neapolitan Pizzas",
+      "description": "Oversized 'wagon-wheel' Neapolitan pizzas baked in a blazing wood-fired oven. Price ranges reflect lower dine-in/direct prices through to delivery app rates.",
+      "items": [
+        {
+          "name": "Marinara",
+          "description": "Tomato sauce, oregano, garlic, and seed oil — one of the two original 1870 Naples recipes.",
+          "priceText": "£11.00–£13.99",
+          "priceMin": 11,
+          "priceMax": 13.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Margherita",
+          "description": "Tomato sauce, Agerola fior di latte cheese, Pecorino Romano DOP, and fresh basil.",
+          "priceText": "£12.70–£14.99",
+          "priceMin": 12.7,
+          "priceMax": 14.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Marita",
+          "description": "Half Margherita and half Marinara on one oversized Neapolitan base.",
+          "priceText": "£14.70–£14.99",
+          "priceMin": 14.7,
+          "priceMax": 14.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Margherita Double Mozzarella",
+          "description": "Classic Margherita topped with a double portion of Agerola fior di latte mozzarella.",
+          "priceText": "£14.70–£16.99",
+          "priceMin": 14.7,
+          "priceMax": 16.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Margherita",
+          "description": "Tomato sauce, fresh basil, vegan mozzarella-style cheese, and seed oil.",
+          "priceText": "£16.99",
+          "priceMin": 16.99,
+          "priceMax": 16.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Napoletana",
+          "description": "Tomato sauce, Agerola fior di latte, Cetara anchovies, black olives, capers, oregano, and basil.",
+          "priceText": "£16.00–£17.99",
+          "priceMin": 16,
+          "priceMax": 17.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Diavola",
+          "description": "Tomato sauce, Agerola fior di latte, Pecorino Romano DOP, Salami Napoli, fresh chilli, and chilli olive oil.",
+          "priceText": "£17.99",
+          "priceMin": 17.99,
+          "priceMax": 17.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Siciliana",
+          "description": "Tomato sauce, Agerola fior di latte, Pecorino Romano DOP, aubergine parmigiana, and 36-month aged Parmigiano Reggiano.",
+          "priceText": "£17.99",
+          "priceMin": 17.99,
+          "priceMax": 17.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "speciality-pizzas-and-calzone",
+      "title": "Speciality Pizzas, Calzone & Pizza Fritta",
+      "description": "Rich regional toppings, folded calzone, traditional Neapolitan fried pizza, and the signature Truffle Mushroom.",
+      "items": [
+        {
+          "name": "Ortolana",
+          "description": "Tomato sauce, Agerola fior di latte, black olives, bell peppers, mushrooms, fresh chilli, and basil.",
+          "priceText": "£17.99",
+          "priceMin": 17.99,
+          "priceMax": 17.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Salsiccia & Friarielli",
+          "description": "White base with Neapolitan broccoli rabe (friarielli), Agerola provola cheese, and Italian sausage.",
+          "priceText": "£16.00–£18.99",
+          "priceMin": 16,
+          "priceMax": 18.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Calzone",
+          "description": "Folded pizza stuffed with ciccioli (pressed pork), Salami Napoli, ricotta, Agerola fior di latte, Pecorino Romano DOP, tomato, and basil.",
+          "priceText": "£18.99–£19.90",
+          "priceMin": 18.99,
+          "priceMax": 19.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pizza Fritta",
+          "description": "Traditional Neapolitan deep-fried stuffed pizza filled with ciccioli, Salami Napoli, ricotta, Agerola fior di latte, Pecorino Romano DOP, and black pepper.",
+          "priceText": "£18.99–£19.90",
+          "priceMin": 18.99,
+          "priceMax": 19.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Calabrese",
+          "description": "Tomato sauce, Agerola fior di latte, spicy Spilinga 'nduja sausage, rolled bacon, and Pecorino Romano DOP.",
+          "priceText": "£19.99",
+          "priceMin": 19.99,
+          "priceMax": 19.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Capricciosa",
+          "description": "Tomato sauce, Agerola fior di latte, Pecorino Romano DOP, cotto ham, artichokes, mushrooms, black olives, and basil.",
+          "priceText": "£19.99",
+          "priceMin": 19.99,
+          "priceMax": 19.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cotto e Funghi",
+          "description": "Agerola fior di latte, mushrooms, Italian cotto ham, and Pecorino Romano DOP.",
+          "priceText": "£19.99",
+          "priceMin": 19.99,
+          "priceMax": 19.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Regina",
+          "description": "Datterino tomatoes, Agerola fior di latte, Parma ham, rocket salad, creamy burrata, and extra virgin olive oil.",
+          "priceText": "£22.99",
+          "priceMin": 22.99,
+          "priceMax": 22.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Truffle Mushroom",
+          "description": "Agerola fior di latte, white truffle cream, mushrooms, Pecorino Romano DOP, basil, and black truffle extra virgin olive oil.",
+          "priceText": "£25.90–£26.99",
+          "priceMin": 25.9,
+          "priceMax": 26.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasta-and-salads",
+      "title": "Pasta & Salads",
+      "description": "Fresh Italian pasta classics and crisp salads served across the UK restaurants.",
+      "items": [
+        {
+          "name": "Rocket Salad",
+          "description": "Fresh wild rocket with cherry tomatoes and shaved Parmesan.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caesar Salad",
+          "description": "Grilled chicken breast, crisp lettuce, croutons, 36-month aged Parmigiano Reggiano, and Caesar dressing.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Penne Arrabbiata",
+          "description": "Penne pasta in tomato sauce with fresh chilli, chilli flakes, garlic, and parsley.",
+          "priceText": "£17.99",
+          "priceMin": 17.99,
+          "priceMax": 17.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Spaghetti Carbonara",
+          "description": "Spaghetti with egg yolk, Pecorino Romano DOP, 36-month aged Parmigiano Reggiano, and aged guanciale.",
+          "priceText": "£18.99",
+          "priceMin": 18.99,
+          "priceMax": 18.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tagliatelle Bolognese",
+          "description": "Fresh tagliatelle pasta with slow-cooked beef ragù and 36-month aged Parmigiano Reggiano.",
+          "priceText": "£18.99",
+          "priceMin": 18.99,
+          "priceMax": 18.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Gnocchi alla Sorrentina",
+          "description": "Homemade potato gnocchi with fresh tomato sauce, basil, Agerola fior di latte, and Pecorino Romano DOP.",
+          "priceText": "£18.99",
+          "priceMin": 18.99,
+          "priceMax": 18.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tagliatelle al Tartufo",
+          "description": "Fresh tagliatelle with mushrooms, black truffle extra virgin olive oil, and 36-month aged Parmigiano Reggiano.",
+          "priceText": "£24.99",
+          "priceMin": 24.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Traditional Neapolitan cakes and fried dough nodini with Nutella or pistachio cream.",
+      "items": [
+        {
+          "name": "Tiramisù",
+          "description": "Coffee-soaked Italian sponge layered with whipped mascarpone cream and cocoa.",
+          "priceText": "£8.90–£8.99",
+          "priceMin": 8.9,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Nutella Fried Nodini",
+          "description": "Warm fried dough knots drizzled with Nutella and chopped hazelnuts.",
+          "priceText": "£8.90–£8.99",
+          "priceMin": 8.9,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lemon Delight",
+          "description": "Italian sponge cake filled with lemon custard and topped with Sorrento lemon cream.",
+          "priceText": "£8.90",
+          "priceMin": 8.9,
+          "priceMax": 8.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Babà",
+          "description": "Traditional Neapolitan rum-soaked yeast cake.",
+          "priceText": "£8.90",
+          "priceMin": 8.9,
+          "priceMax": 8.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio Fried Nodini",
+          "description": "Warm fried dough knots topped with pistachio cream, chopped hazelnuts, and pistachios.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Drinks",
+      "description": "Italian mineral waters, soft drinks, and Peroni beers.",
+      "items": [
+        {
+          "name": "Ferrarelle Sparkling Water (330ml)",
+          "description": "Naturally effervescent Italian mineral water.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola (330ml)",
+          "description": "Chilled 330ml bottle or can of Coca-Cola Classic.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "San Pellegrino Blood Orange",
+          "description": "Sparkling Italian blood orange soft drink.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Peroni Nastro Azzurro (330ml)",
+          "description": "Crisp Italian lager.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Neapolitan Heritage & UK Menu Style",
+      "body": "Founded in Naples in 1870 and famous worldwide from 'Eat Pray Love', L'Antica Pizzeria da Michele is known for its oversized 'a ruota di carro' (wagon-wheel) pizzas that spill over the edge of the plate. While the historic Naples restaurant focuses strictly on Marinara and Margherita, the UK branches in Baker Street, Soho, and Manchester offer an expanded Italian menu featuring pizza fritta, calzone, pastas, antipasti, cocktails, and Neapolitan desserts."
+    },
+    {
+      "title": "Dine-In vs Delivery Pricing & Calories",
+      "body": "Because L'Antica Pizzeria da Michele operates three UK sites (below the 250-employee threshold for mandatory England calorie labelling), official per-item calorie counts are not published. Prices listed reflect current UK delivery platform menus (Uber Eats / Deliveroo) alongside lower dine-in ranges where verified; ordering in-restaurant is typically 10–15% cheaper than third-party delivery apps, though a discretionary 10% service charge applies when dining in."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a pizza at L'Antica Pizzeria da Michele UK?",
+      "answer": "Classic Marinara and Margherita pizzas start around £11.00–£12.70 dine-in (or £13.99–£14.99 on delivery platforms), while speciality toppings, calzone, and pizza fritta cost £16.00–£19.99, and the Truffle Mushroom pizza is £25.90–£26.99."
+    },
+    {
+      "question": "Where are L'Antica Pizzeria da Michele's UK restaurants?",
+      "answer": "L'Antica Pizzeria da Michele has three UK restaurants: Baker Street (Marylebone, London), Old Compton Street (Soho, London), and King Street (Manchester)."
+    },
+    {
+      "question": "Does L'Antica Pizzeria da Michele take bookings?",
+      "answer": "Walk-ins are central to the restaurant's style — particularly at peak times in Soho and Baker Street where queues are common — though availability for table reservations varies by branch and group size."
+    },
+    {
+      "question": "Does L'Antica Pizzeria da Michele have vegan options?",
+      "answer": "Yes. The traditional Marinara pizza (£11.00–£13.99) is naturally vegan, and the UK menu also includes a Vegan Margherita with plant-based mozzarella, Bruschetta, Classic and Garlic Focaccia, and Penne Arrabbiata."
+    },
+    {
+      "question": "Are calories listed on the L'Antica Pizzeria da Michele UK menu?",
+      "answer": "No. As a three-site UK operator below England's 250-employee calorie labelling threshold, L'Antica Pizzeria da Michele does not publish official calorie counts for its UK menu items."
+    }
+  ],
+  "locations": {
+    "summary": "L'Antica Pizzeria da Michele operates three UK restaurants — two in central London (Baker Street and Soho) and one in Manchester city centre — typically open daily from late morning or midday until midnight (12:30 AM on Fridays and Saturdays at Baker Street).",
+    "branches": [
+      "Baker Street, London — 199 Baker Street, Marylebone, London, NW1 6UY",
+      "Soho, London — 44 Old Compton Street, Soho, London, W1D 4TY",
+      "Manchester — 53 King Street, Manchester, M2 4LQ"
+    ]
+  },
+  "relatedSlugs": [
+    "rudys-pizza",
+    "franco-manca",
+    "pizza-pilgrims",
+    "pizza-express"
+  ],
+  "sources": [
+    "https://www.anticapizzeriadamichele.co.uk/menu",
+    "https://www.ubereats.com/gb/store/lantica-pizzeria-da-michele/6Ti8Ed6cRlmAQ8pm3fE8oQ",
+    "https://uk.pricelisto.com/menu-prices/lantica-pizzeria-da-michele-uk",
+    "https://www.hardens.com/az/restaurants/london/nw1/l-antica-pizzeria-da-michele.htm"
+  ],
+  "stats": {
+    "totalItems": 42,
+    "totalSections": 6,
+    "minPrice": 2.5,
+    "maxPrice": 25.9,
+    "avgMainPrice": 17.74,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 22,
+    "veganCount": 11,
+    "gfCount": 5
+  }
+}

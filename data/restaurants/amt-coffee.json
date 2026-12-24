@@ -1,0 +1,714 @@
+{
+  "slug": "amt-coffee",
+  "legacySlug": null,
+  "name": "AMT Coffee",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "Fairtrade Coffee",
+    "Travel Grab & Go",
+    "Bakery & Sandwiches"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£11",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "AMT Coffee UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the AMT Coffee UK station and hospital menu with 39 items, verified coffee prices and calories, £1.99 morning croissants, pastries, ciabattas, and sandwiches.",
+  "summary": "AMT Coffee is a Fairtrade-focused British coffee bar chain founded in 1993 and operated by SSP Group across UK railway stations and NHS hospitals. Known for free plant-based milk upgrades, 25p reusable-cup discounts, and a £1.99 butter croissant with any hot drink before 12:00 PM, regular coffees cost £2.10 to £3.45 while grab-and-go pastries, ciabattas, and sandwiches typically range from £2.75 to £6.95.",
+  "sections": [
+    {
+      "id": "hot-coffee-and-espresso",
+      "title": "Hot Coffee & Espresso",
+      "description": "100% Fairtrade espresso drinks served with organic milk or free oat and soya milk upgrades, decaf roast, or poured over ice at no extra charge.",
+      "items": [
+        {
+          "name": "Espresso (Single)",
+          "description": "Single shot of AMT's signature Fairtrade espresso blend.",
+          "priceText": "£2.10",
+          "priceMin": 2.1,
+          "priceMax": 2.1,
+          "caloriesText": "4 kcal",
+          "calories": 4,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Macchiato",
+          "description": "Freshly extracted Fairtrade espresso topped with a spoonful of steamed milk foam.",
+          "priceText": "£2.50–£2.95",
+          "priceMin": 2.5,
+          "priceMax": 2.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cortado",
+          "description": "Equal parts rich AMT espresso and warm textured milk.",
+          "priceText": "£2.85–£3.25",
+          "priceMin": 2.85,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Americano (Regular)",
+          "description": "Fairtrade espresso lengthened with hot water for a smooth black coffee.",
+          "priceText": "£2.65",
+          "priceMin": 2.65,
+          "priceMax": 2.65,
+          "caloriesText": "7 kcal",
+          "calories": 7,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Flat White (Regular)",
+          "description": "Double-shot Fairtrade espresso poured with velvety microfoam.",
+          "priceText": "£3.05",
+          "priceMin": 3.05,
+          "priceMax": 3.05,
+          "caloriesText": "90 kcal",
+          "calories": 90,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Latte (Regular)",
+          "description": "Smooth Fairtrade espresso topped with steamed organic milk or free soya/oat milk.",
+          "priceText": "£3.15",
+          "priceMin": 3.15,
+          "priceMax": 3.15,
+          "caloriesText": "130 kcal",
+          "calories": 130,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cappuccino (Regular)",
+          "description": "Fairtrade espresso topped with steamed milk and a thick layer of foam.",
+          "priceText": "£3.15",
+          "priceMin": 3.15,
+          "priceMax": 3.15,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Flavoured Latte (Vanilla, Hazelnut or Caramel)",
+          "description": "AMT Latte sweetened with your choice of vanilla, hazelnut, or caramel syrup.",
+          "priceText": "£3.55–£3.95",
+          "priceMin": 3.55,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Mocha (Regular)",
+          "description": "Fairtrade espresso combined with rich hot chocolate and steamed milk.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "195 kcal",
+          "calories": 195,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Iced Latte",
+          "description": "Chilled Fairtrade espresso poured over ice with dairy, oat, or soya milk.",
+          "priceText": "£3.15–£3.65",
+          "priceMin": 3.15,
+          "priceMax": 3.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tea-hot-chocolate-and-seasonal-drinks",
+      "title": "Tea, Hot Chocolate & Seasonal Drinks",
+      "description": "Everyday teas, hot chocolate, chai lattes, and iced seasonal specials.",
+      "items": [
+        {
+          "name": "English Breakfast Tea (Regular)",
+          "description": "Classic Fairtrade English breakfast tea served black or with milk.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "5 kcal",
+          "calories": 5,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Herbal Tea",
+          "description": "Selection of fruit, green, and peppermint herbal infusions.",
+          "priceText": "£2.40–£2.75",
+          "priceMin": 2.4,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate (Regular)",
+          "description": "Creamy hot chocolate made with organic milk or plant-based milk.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chai Latte (Regular)",
+          "description": "Warming spiced chai steamed with organic or plant-based milk.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "175 kcal",
+          "calories": 175,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Iced Aerocano",
+          "description": "Barista-steamed espresso aerated and poured over ice for a chilled, velvety finish.",
+          "priceText": "£3.15–£3.65",
+          "priceMin": 3.15,
+          "priceMax": 3.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Coffee Caramel Frappe",
+          "description": "Ice-blended caramel coffee drink served chilled.",
+          "priceText": "£3.95–£4.50",
+          "priceMin": 3.95,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Strawberry Basil Cucumber Cooler",
+          "description": "Refreshing iced fruit and herb cooler.",
+          "priceText": "£3.65–£4.25",
+          "priceMin": 3.65,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pastries-and-breakfast-bakes",
+      "title": "Pastries & Breakfast Bakes",
+      "description": "Freshly baked viennoiserie stocked at station and hospital kiosks, including the £1.99 morning butter croissant offer with any hot drink before midday.",
+      "items": [
+        {
+          "name": "Butter Croissant",
+          "description": "Flaky all-butter croissant (£1.99 when bought with any hot drink before 12:00 PM).",
+          "priceText": "£1.99–£2.95",
+          "priceMin": 1.99,
+          "priceMax": 2.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Value",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Classic buttery pastry filled with dark chocolate.",
+          "priceText": "£2.75–£3.45",
+          "priceMin": 2.75,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "Croissant filled with sweet almond paste and topped with toasted flaked almonds.",
+          "priceText": "£3.10–£3.75",
+          "priceMin": 3.1,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pain aux Raisins",
+          "description": "Spiral Danish pastry filled with crème pâtissière and juicy raisins.",
+          "priceText": "£2.85–£3.50",
+          "priceMin": 2.85,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cinnamon Swirl",
+          "description": "Glazed laminated pastry swirled with sweet cinnamon.",
+          "priceText": "£2.95–£3.65",
+          "priceMin": 2.95,
+          "priceMax": 3.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Raspberry Vanilla Danish",
+          "description": "Flaky Danish pastry topped with vanilla custard and raspberry compote.",
+          "priceText": "£2.95–£3.65",
+          "priceMin": 2.95,
+          "priceMax": 3.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "muffins-and-cakes",
+      "title": "Muffins & Cakes",
+      "description": "Individually wrapped bakery muffins ideal for grabbing on the go.",
+      "items": [
+        {
+          "name": "Triple Chocolate Belgian Muffin",
+          "description": "Rich cocoa muffin loaded with Belgian chocolate chunks.",
+          "priceText": "£2.95–£3.65",
+          "priceMin": 2.95,
+          "priceMax": 3.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Giant Double Chocolate Muffin",
+          "description": "Oversized double chocolate bakery muffin.",
+          "priceText": "£3.10–£3.75",
+          "priceMin": 3.1,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blueberry Cheesecake Muffin",
+          "description": "Soft blueberry muffin with a sweet cheesecake-style filling.",
+          "priceText": "£2.95–£3.65",
+          "priceMin": 2.95,
+          "priceMax": 3.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple & Cinnamon Muffin",
+          "description": "Spiced apple and cinnamon muffin with a light crumb topping.",
+          "priceText": "£2.95–£3.65",
+          "priceMin": 2.95,
+          "priceMax": 3.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sandwiches-ciabattas-and-salads",
+      "title": "Sandwiches, Ciabattas & Salads",
+      "description": "Grab-and-go breakfast rolls, toasted ciabattas, focaccia, wraps, and gluten-free salads; availability and prices vary by station or hospital site.",
+      "items": [
+        {
+          "name": "Bacon Roll",
+          "description": "Warm morning roll filled with grilled back bacon.",
+          "priceText": "£4.50–£5.75",
+          "priceMin": 4.5,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Ham & Mozzarella Cheddar Croissant",
+          "description": "Savoury butter croissant filled with sliced ham, mozzarella, and Cheddar.",
+          "priceText": "£4.75–£5.95",
+          "priceMin": 4.75,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Cheddar Cheese Ploughman's Sandwich",
+          "description": "Mature Cheddar cheese with tangy pickle and salad on sliced bread.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ham Hock & Smoked Applewood Cheddar Sandwich",
+          "description": "Pulled ham hock paired with smoked Applewood Cheddar on malted bread.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Caesar Sandwich (GF)",
+          "description": "Roast chicken, Caesar dressing, and crisp lettuce on gluten-free bread.",
+          "priceText": "£5.25–£6.25",
+          "priceMin": 5.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Veggie New Yorker Pretzel Bun",
+          "description": "Vegetarian New York deli-style filling served inside a soft pretzel bun.",
+          "priceText": "£5.25–£6.25",
+          "priceMin": 5.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tuna Melt Sourdough Ciabatta",
+          "description": "Flaked tuna mayonnaise and melted cheese toasted in a sourdough ciabatta.",
+          "priceText": "£5.75–£6.95",
+          "priceMin": 5.75,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tomato & Mozzarella Ciabatta",
+          "description": "Vine tomatoes and melted mozzarella toasted on Italian-style ciabatta.",
+          "priceText": "£5.50–£6.75",
+          "priceMin": 5.5,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spiced Chicken & Nduja Focaccia",
+          "description": "Warm focaccia filled with spiced chicken and fiery Calabrian nduja.",
+          "priceText": "£5.95–£6.95",
+          "priceMin": 5.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "BBQ Pork Ciabatta",
+          "description": "Pulled smoky barbecue pork toasted inside a crisp ciabatta roll.",
+          "priceText": "£5.75–£6.95",
+          "priceMin": 5.75,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Shawarma Wrap",
+          "description": "Spiced shawarma-style chicken with crisp salad and dressing in a flatbread wrap.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Shawarma Salad (GF)",
+          "description": "Spiced chicken shawarma served over fresh salad leaves without gluten-containing ingredients.",
+          "priceText": "£5.95–£6.95",
+          "priceMin": 5.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-and-value",
+      "title": "AMT Coffee Deals, Free Plant Milk & Reusable Cup Discount",
+      "paragraphs": [
+        "Founded in Oxford in 1993 and now operated by travel food specialist SSP Group, AMT Coffee trades primarily from compact kiosks inside UK railway stations and NHS hospitals. Because sites operate under travel-hub and hospital concession models, menu prices and food ranges vary slightly between locations.",
+        "AMT stands out for including oat and soya milk upgrades, decaf espresso, and iced coffee customisations at no extra charge, alongside a 25p discount whenever you bring a reusable cup."
+      ],
+      "bullets": [
+        "£1.99 Butter Croissant offer: buy any hot drink before 12:00 PM at participating UK kiosks and add a butter croissant for £1.99.",
+        "25p off any hot drink when bringing a reusable cup.",
+        "Core regular hot drink prices and calories reflect published UK coffee-chain audits; food and seasonal item ranges represent typical SSP UK station and hospital pricing, as AMT Coffee does not publish a fixed national food price list online."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Dietary Options, Gluten-Free Labels & Calorie Coverage",
+      "paragraphs": [
+        "AMT Coffee's official online sample menu highlights gluten-free grab-and-go options such as the Chicken Caesar Sandwich (GF) and Chicken Shawarma Salad (GF), alongside vegetarian ciabattas, pretzel buns, pastries, and free plant-based milk alternatives.",
+        "Verified calories are listed for AMT's core hot drinks (4 kcal for an Espresso up to 210 kcal for a Regular Hot Chocolate); food and seasonal drink calories are not published on amtcoffee.co.uk and are left blank."
+      ],
+      "bullets": [
+        "In-store allergen charts are held at each kiosk — AMT advises customers with allergies to check locally because product ranges vary by site.",
+        "AMT Coffee is not halal-certified and stocks pork bacon rolls, ham sandwiches, and BBQ pork ciabattas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a coffee at AMT Coffee in the UK?",
+      "answer": "Typical regular drink prices at AMT Coffee are £2.10 for a single Espresso, £2.40 for English Breakfast Tea, £2.65 for an Americano, £3.05 for a Flat White, £3.15 for a Latte or Cappuccino, and £3.45 for a Mocha, Chai Latte, or Hot Chocolate, with 25p off if you bring a reusable cup."
+    },
+    {
+      "question": "Does AMT Coffee charge extra for oat or soya milk?",
+      "answer": "No. AMT Coffee's official UK menu confirms that oat milk, soya milk, decaf roast, and having your coffee over ice are all available free of charge."
+    },
+    {
+      "question": "What is the AMT Coffee £1.99 croissant deal?",
+      "answer": "At participating UK AMT Coffee kiosks, customers can buy a freshly baked Butter Croissant for £1.99 when purchasing any hot drink before 12:00 PM, seven days a week."
+    },
+    {
+      "question": "Does AMT Coffee have gluten-free food?",
+      "answer": "Yes. AMT Coffee's UK sample menu includes clearly marked gluten-free items such as the Chicken Caesar Sandwich (GF) and Chicken Shawarma Salad (GF), though stock varies by kiosk."
+    },
+    {
+      "question": "Where are AMT Coffee shops located in the UK?",
+      "answer": "AMT Coffee operates around 15 UK kiosks concentrated in mainline railway stations (including London Marylebone, East Croydon, Edinburgh Haymarket, York, Norwich, Stoke-on-Trent, and Slough) and major NHS hospitals (including Guy's Hospital, Evelina Children's Hospital, Hammersmith Hospital, and Royal Berkshire Hospital)."
+    },
+    {
+      "question": "Why are some AMT Coffee food calories not listed?",
+      "answer": "AMT Coffee's website publishes a sample food menu without nutritional or calorie tables, and in-store ranges vary between hospital and railway station sites. Verified calories are shown only for core hot drinks."
+    }
+  ],
+  "locations": {
+    "summary": "AMT Coffee operates approximately 15 UK kiosks across London, South East England, East England, the Midlands, Northern England, and Scotland — focused on mainline railway stations and NHS hospitals for commuters, patients, and hospital staff.",
+    "branches": [
+      "London Marylebone Station, Melcombe Place, London, NW1 6JR — Busy commuter railway station kiosk.",
+      "East Croydon Station (Platforms 3/4 & 5/6), Station Approach, Croydon, CR20 1LF — Dual platform coffee bars serving South London rail commuters.",
+      "Guy's Hospital Reception, Great Maze Pond, London, SE1 9RT — Hospital coffee kiosk near London Bridge.",
+      "Hammersmith Hospital (Main Entrance, Maternity, Outpatients & Renal Ward), Du Cane Road, London, W12 0HS — Four NHS hospital kiosks across the campus.",
+      "Edinburgh Haymarket Station, Haymarket Terrace, Edinburgh, EH12 5EY — Scottish railway station branch.",
+      "York Railway Station, Station Road, York, YO24 1AY — Northern England mainline rail kiosk."
+    ]
+  },
+  "relatedSlugs": [
+    "caffe-ritazza",
+    "pumpkin-cafe",
+    "costa-coffee",
+    "caffe-nero"
+  ],
+  "sources": [
+    "https://amtcoffee.co.uk/menu/",
+    "https://amtcoffee.co.uk/locations/",
+    "https://amtcoffee.co.uk/1-99-croissant-with-your-coffee/",
+    "https://www.workingfromcoffeeshops.co.uk/blog/amt-coffee-menu-and-prices"
+  ],
+  "stats": {
+    "totalItems": 39,
+    "totalSections": 5,
+    "minPrice": 1.99,
+    "maxPrice": 5.95,
+    "avgMainPrice": 3.7,
+    "avgCalories": 152,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 30,
+    "veganCount": 6,
+    "gfCount": 18
+  }
+}

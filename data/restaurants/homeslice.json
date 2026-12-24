@@ -1,0 +1,720 @@
+{
+  "slug": "homeslice",
+  "legacySlug": null,
+  "name": "Homeslice",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Wood-Fired Pizza",
+    "20-Inch Sharing Pizza",
+    "London Pizzeria"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£24",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Homeslice UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Homeslice London menu with 38 items, verified GBP prices for 20-inch wood-fired sharing pizzas, vegan pizzas, 12-inch bundles, garlic bread, dips, and MOTH cocktails.",
+  "summary": "Homeslice is a central London wood-fired pizzeria known for its hand-stretched 20-inch sharing pizzas—which can be split half-and-half across toppings—alongside individual slices and 12-inch delivery pizzas. Whole 20-inch pizzas cost £29.00 to £39.00 (serving two to three diners), with vegan options made using Julienne Bruno Superstraccia and Symplicity plant-based 'nduja, 10-inch garlic breads from £7.00, and Homesauce dips at £3.00.",
+  "sections": [
+    {
+      "id": "signature-20-inch-pizzas",
+      "title": "Signature 20\" Wood-Fired Pizzas",
+      "description": "Homeslice's flagship 20-inch wood-fired pizzas are built to share between two to three people and can be ordered half-and-half in the restaurant.",
+      "items": [
+        {
+          "name": "Margherita (20\")",
+          "description": "Signature wood-fired dough topped with house tomato sauce, Fior di Latte mozzarella, oregano, and fresh basil.",
+          "priceText": "£29.00",
+          "priceMin": 29,
+          "priceMax": 29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Mushroom (20\")",
+          "description": "Garlic oil base topped with wood-roasted mushrooms, ricotta, Fior di Latte mozzarella, chilli flakes, pumpkin seeds, chives, and soy truffle glaze.",
+          "priceText": "£34.00",
+          "priceMin": 34,
+          "priceMax": 34,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Salami (20\")",
+          "description": "Tomato sauce base with Fior di Latte mozzarella, cured salami, peppery rocket, and shaved parmesan.",
+          "priceText": "£34.00",
+          "priceMin": 34,
+          "priceMax": 34,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "'Nduja (20\")",
+          "description": "Cobble Lane Cured 'nduja, tenderstem broccoli, Fior di Latte mozzarella, and a chilli oil drizzle.",
+          "priceText": "£34.00",
+          "priceMin": 34,
+          "priceMax": 34,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Four Cheese (20\")",
+          "description": "Garlic oil base with Fior di Latte mozzarella, Spenwood, Ticklemore, and Sparkenhoe Blue cheeses from Neal's Yard Dairy, finished with nahm chim-style jalapeño salsa and fried rye breadcrumbs.",
+          "priceText": "£34.00",
+          "priceMin": 34,
+          "priceMax": 34,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Chorizo (20\")",
+          "description": "Creamed corn base topped with chorizo, Fior di Latte mozzarella, wood-roasted sweetcorn, coriander, and spring onions.",
+          "priceText": "£34.00",
+          "priceMin": 34,
+          "priceMax": 34,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Curried Mince Lamb (20\")",
+          "description": "Tomato base with curried minced lamb, smoked burrata, parmesan tarragon pesto, wilted spinach, pickled chillies, and crispy broad beans.",
+          "priceText": "£38.00",
+          "priceMin": 38,
+          "priceMax": 38,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Slow Roasted Lamb (20\")",
+          "description": "Garlic oil base topped with slow-roasted lamb shoulder, savoy cabbage, sumac yoghurt, and guindilla chillies.",
+          "priceText": "£38.00",
+          "priceMin": 38,
+          "priceMax": 38,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "BBQ Brisket (20\")",
+          "description": "BBQ sauce base topped with slow-cooked BBQ beef brisket, pickled carrots, Alabama white sauce, and pickles.",
+          "priceText": "£38.00",
+          "priceMin": 38,
+          "priceMax": 38,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Air-Dried Wagyu Beef (20\")",
+          "description": "Garlic oil base with air-dried Wagyu beef, truffle crème fraîche, cipollini onions, and salsa verde (seasonal availability).",
+          "priceText": "£39.00",
+          "priceMin": 39,
+          "priceMax": 39,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Seasonal",
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vegan-20-inch-pizzas",
+      "title": "Vegan 20\" Pizzas",
+      "description": "Plant-based 20-inch wood-fired pizzas crafted with Julienne Bruno Superstraccia vegan cheese and Symplicity plant-based meats.",
+      "items": [
+        {
+          "name": "Vegan Margherita (20\")",
+          "description": "Signature wood-fired dough with tomato sauce, Julienne Bruno Superstraccia vegan mozzarella, and fresh basil.",
+          "priceText": "£29.00",
+          "priceMin": 29,
+          "priceMax": 29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Vegan Mushroom (20\")",
+          "description": "Garlic oil base topped with Julienne Bruno Superstraccia, mushrooms, chilli flakes, pumpkin seeds, chives, and soy truffle glaze.",
+          "priceText": "£34.00",
+          "priceMin": 34,
+          "priceMax": 34,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Vegan 'Nduja (20\")",
+          "description": "Symplicity vegan 'nduja, tenderstem broccoli, Julienne Bruno Superstraccia vegan mozzarella, and a chilli oil drizzle.",
+          "priceText": "£34.00",
+          "priceMin": 34,
+          "priceMax": 34,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Spicy",
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solo-12-inch-pizzas-and-bundles",
+      "title": "12\" Delivery Pizzas & Homebundles",
+      "description": "Individual 12-inch pizzas and multi-person Homebundles offered on delivery platforms from Homeslice's central London kitchens.",
+      "items": [
+        {
+          "name": "Margherita 12\" Pizza",
+          "description": "Individual 12-inch wood-fired Margherita with tomato sauce, Fior di Latte mozzarella, and basil.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Delivery"
+          ]
+        },
+        {
+          "name": "Vegan Margherita 12\" Pizza",
+          "description": "Individual 12-inch wood-fired dough with tomato sauce, vegan mozzarella, and fresh basil.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Delivery"
+          ]
+        },
+        {
+          "name": "Mushroom, Ricotta & Pumpkin Seeds 12\" Pizza",
+          "description": "Individual 12-inch pizza on a garlic oil base with mushrooms, ricotta, chilli flakes, pumpkin seeds, chives, and soy truffle glaze.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Delivery",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Salami, Rocket & Parmesan 12\" Pizza",
+          "description": "Individual 12-inch wood-fired pizza with tomato sauce, Fior di Latte mozzarella, cured salami, rocket, and parmesan.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Delivery"
+          ]
+        },
+        {
+          "name": "Homebundle for 1",
+          "description": "One 12-inch pizza, one garlic bread, and one soft drink.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Delivery"
+          ]
+        },
+        {
+          "name": "Homebundle for 2",
+          "description": "Two 12-inch pizzas, one garlic bread, two soft drinks, and one Homesauce dip pot (also available as a Vegan Bundle for 2).",
+          "priceText": "£30.00",
+          "priceMin": 30,
+          "priceMax": 30,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Sharing",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Homebundle for 4",
+          "description": "Four 12-inch pizzas, two garlic breads, four soft drinks, and two Homesauce dip pots.",
+          "priceText": "£50.00",
+          "priceMin": 50,
+          "priceMax": 50,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garlic-bread-and-homesauce",
+      "title": "Garlic Bread & Homesauce Dips",
+      "description": "Wood-fired 10-inch garlic breads and house-made crust dipping pots.",
+      "items": [
+        {
+          "name": "Garlic Bread (10\")",
+          "description": "Wood-fired 10-inch signature dough topped with garlic oil and fresh rosemary.",
+          "priceText": "£5.00–£7.00",
+          "priceMin": 5,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Bread with Cheese (10\")",
+          "description": "Wood-fired 10-inch signature dough topped with garlic, Fior di Latte mozzarella, and fresh rosemary.",
+          "priceText": "£6.00–£7.50",
+          "priceMin": 6,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic & Chive Homesauce",
+          "description": "Signature creamy garlic and chive crust dip pot.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Jalapeño Salsa Homesauce",
+          "description": "Zingy, spicy nahm chim-style jalapeño salsa dip pot.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Truffle Crème Fraîche Homesauce",
+          "description": "Rich truffle-infused crème fraîche dip pot.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soy Truffle Glaze Homesauce",
+          "description": "Savoury umami soy and truffle glaze dip pot.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Fudgy Belgian chocolate brownies available in classic and plant-based versions.",
+      "items": [
+        {
+          "name": "Belgian Chocolate Brownie",
+          "description": "Rich, fudgy Belgian dark chocolate brownie studded with white chocolate chunks.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Brownie",
+          "description": "Homeslice's signature rich and fudgy chocolate brownie made completely plant-based.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks-and-moth-cocktails",
+      "title": "Soft Drinks & MOTH Cocktails",
+      "description": "330ml canned soft drinks and bar-strength ready-to-drink MOTH cocktails.",
+      "items": [
+        {
+          "name": "Coca-Cola (330ml)",
+          "description": "Chilled 330ml can of Coca-Cola.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coke Zero (330ml)",
+          "description": "Chilled 330ml can of sugar-free Coca-Cola Zero.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dalston's Cherryade (330ml)",
+          "description": "East London craft soda made with real cherry juice.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dalston's Elderflower (330ml)",
+          "description": "Lightly sparkling British elderflower craft soda.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "MOTH Margarita (125ml)",
+          "description": "Ready-to-drink tequila, triple sec, lime, and salt cocktail.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "MOTH Negroni (125ml)",
+          "description": "Classic Italian gin, sweet vermouth, and bitter aperitivo cocktail.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "MOTH Espresso Martini (125ml)",
+          "description": "Cold-brew coffee, vodka, and coffee liqueur cocktail.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "MOTH Mojito (200ml)",
+          "description": "Rum, fresh mint, lime, and soda cocktail.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "MOTH Piña Colada (200ml)",
+          "description": "Rum, pineapple, and coconut cream cocktail.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        },
+        {
+          "name": "MOTH Paloma (200ml)",
+          "description": "Tequila, pink grapefruit, lime, and sparkling soda cocktail.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "How Homeslice's 20-Inch Sharing Format Works",
+      "body": "Homeslice built its reputation in Covent Garden on giant 20-inch wood-fired pizzas designed for two to three diners. When dining in, you can order a whole 20-inch pizza half-and-half across two toppings, or buy individual giant slices of selected flavours at the counter. For solo diners ordering delivery, Homeslice also offers 12-inch pizzas (£9.95–£17.95) and value Homebundles on Uber Eats and via its Storekit click-and-collect portals."
+    },
+    {
+      "title": "Vegan Options, Allergens & Calorie Labelling",
+      "body": "Homeslice offers dedicated vegan 20-inch and 12-inch pizzas—including Vegan Margherita, Vegan Mushroom, and Vegan 'Nduja—using Julienne Bruno Superstraccia vegan cheese and Symplicity plant-based 'nduja, alongside vegan garlic bread and a vegan chocolate brownie. Gluten-free pizza bases are not currently offered due to airborne flour and cross-contamination risk in the wood-fired oven. Because Homeslice operates fewer than 250 UK staff, it is exempt from England's mandatory calorie labelling rules and does not publish per-item kcal counts."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a whole 20-inch pizza at Homeslice?",
+      "answer": "Whole 20-inch wood-fired pizzas cost £29.00 for a Margherita or Vegan Margherita, £34.00 for signatures such as Mushroom, Salami, 'Nduja, Four Cheese, and Chorizo, and £38.00–£39.00 for premium toppings like Slow Roasted Lamb, Curried Mince Lamb, BBQ Brisket, or Wagyu Beef. Split between two people, that works out at £14.50 to £19.50 per person before drinks."
+    },
+    {
+      "question": "Can you order half-and-half pizzas or single slices at Homeslice?",
+      "answer": "Yes. When dining in at Homeslice, whole 20-inch pizzas can be split half-and-half across two different toppings, and selected classic flavours are also sold by the individual slice for quick lunches."
+    },
+    {
+      "question": "Which Homeslice London restaurants are currently open?",
+      "answer": "Following its 2025 restructuring and the permanent closure of its Marylebone site, Homeslice operates two central London restaurants: its original Covent Garden branch at 13 Neal's Yard (walk-in only) and Homeslice City at 69–71 Queen Street (bookings and walk-ins)."
+    },
+    {
+      "question": "Does Homeslice have vegan and gluten-free options?",
+      "answer": "Homeslice has a strong vegan range including Vegan Margherita (£29.00), Vegan Mushroom (£34.00), Vegan 'Nduja (£34.00), plain garlic bread, Soy Truffle Glaze dip, and a Vegan Brownie (£7.00). However, Homeslice does not offer gluten-free pizza bases due to cross-contamination risk in its wood-fired ovens."
+    },
+    {
+      "question": "Does Homeslice publish calorie counts on its menu?",
+      "answer": "No. As an independent London group with fewer than 250 employees, Homeslice is not required to publish calorie counts under England's Out of Home calorie labelling regulations."
+    },
+    {
+      "question": "Are Homeslice newsletter or group deals available?",
+      "answer": "Homeslice runs a newsletter sign-up offer for a complimentary slice on a future visit, and periodically partners with London voucher platforms such as Time Out Offers on two-person and four-person pizza-and-drink bundles."
+    }
+  ],
+  "locations": {
+    "summary": "Homeslice operates two central London wood-fired pizzerias following its 2025 CVA and the closure of its former Marylebone branch. Neal's Yard operates strictly on a walk-in basis, while Homeslice City accepts advance table bookings as well as takeaway and catering pre-orders.",
+    "branches": [
+      "13 Neal's Yard, Covent Garden, London, WC2H 9DP — Original Seven Dials pizzeria (walk-in only; open daily 12:00 PM–10:00 PM).",
+      "69–71 Queen Street, City of London, EC4R 1EE — Bookings-friendly City branch near Mansion House and Cannon Street (open Mon–Sat 12:00 PM–11:00 PM; closed Sunday)."
+    ]
+  },
+  "relatedSlugs": [
+    "yard-sale-pizza",
+    "pizza-pilgrims",
+    "franco-manca",
+    "rudys-pizza"
+  ],
+  "sources": [
+    "https://www.homeslicepizza.co.uk/menu",
+    "https://order.storekit.com/homeslice-neal-s-yard-catering/menu",
+    "https://order.storekit.com/homeslice-city-catering/menu",
+    "https://www.ubereats.com/gb/store/homeslice-pizza-neals-yard/LvG-aUsIRQe-usohkj5W7Q"
+  ],
+  "stats": {
+    "totalItems": 38,
+    "totalSections": 6,
+    "minPrice": 3,
+    "maxPrice": 50,
+    "avgMainPrice": 17.26,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 27,
+    "veganCount": 17,
+    "gfCount": 10
+  }
+}

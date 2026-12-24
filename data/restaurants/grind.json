@@ -1,0 +1,739 @@
+{
+  "slug": "grind",
+  "legacySlug": null,
+  "name": "Grind",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "Speciality Coffee",
+    "All-Day Brunch",
+    "Espresso & Cocktail Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£24",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Grind UK Menu & Prices — Brunch, Coffee & Cocktails (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Grind UK menu with 42 items, verified GBP prices from Grind's all-day brunch, burgers, salads, speciality coffee, matcha & Friday cocktails.",
+  "summary": "Grind is a B Corp-certified London coffee roaster, café, and cocktail bar group founded on Old Street in Shoreditch in 2011, now operating 14 UK venues across London and Manchester (spanning full-service all-day restaurants, coffee shops, and coffee trucks). Speciality coffees run £3.25 to £4.70, all-day brunch plates and burgers cost £8.50 to £17.50, and sit-down restaurants also host weekend Bottomless Brunch (from £23 for 90 minutes) and £5 Friday Espresso Martinis.",
+  "sections": [
+    {
+      "id": "house-favourites-brunch",
+      "title": "House Favourites & Cooked Breakfasts",
+      "description": "Signature plated brunches served at Grind's full-service restaurants (Shoreditch, London Bridge, Liverpool Street, Greenwich, Waterloo Station, and Manchester).",
+      "items": [
+        {
+          "name": "Sweet Potato Cakes",
+          "description": "Spiced sweet potato cakes served with poached eggs and harissa dressing.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wild Mushrooms on Hash Browns",
+          "description": "Sautéed wild mushrooms served over crisp hash browns with poached eggs and parmesan.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Eggs Benedict",
+          "description": "Poached eggs with cured ham and hollandaise sauce on a toasted English muffin.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Eggs Royale",
+          "description": "Poached eggs with smoked salmon and hollandaise sauce on a toasted English muffin.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grind Vegetarian Breakfast",
+          "description": "Full vegetarian cooked breakfast with eggs, hash browns, beans, and sourdough toast.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grind Breakfast",
+          "description": "Full English breakfast with eggs, crispy bacon, Cumberland sausages, hash browns, beans, and toast.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "all-day-brunch-and-sweet",
+      "title": "All-Day Brunch & Sweet Plates",
+      "description": "Savoury breakfast staples, bowls, and sweet brunch dishes served throughout the day.",
+      "items": [
+        {
+          "name": "Grind Breakfast Burger",
+          "description": "Cumberland sausage patty, sweet bacon jam, and melted burger cheese in a soft bun.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Turkish Eggs",
+          "description": "Poached eggs over whipped garlic yoghurt topped with fresh herbs and chilli crunch.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Avocado on Toast",
+          "description": "Smashed avocado on toasted sourdough topped with sprouts and fresh chilli.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Breakfast Burrito",
+          "description": "Warm flour tortilla stuffed with eggs, bacon, sausage, refried beans, and hash browns.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "One Pan Baked Eggs",
+          "description": "Baked eggs in a spiced skillet of tomato, peppers, aubergine, and spinach.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Acai Bowl",
+          "description": "Chilled blended acai berry bowl topped with fruit and crunchy granola.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Thick-Cut French Toast",
+          "description": "Golden thick-cut brioche French toast topped with vanilla ricotta, lemon curd, and blueberries.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Buttermilk Pancakes",
+          "description": "Fluffy buttermilk pancakes served with whipped mascarpone, berry compote, and maple syrup.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgers-sandwiches-and-salads",
+      "title": "Burgers, Club Sandwiches & Salads",
+      "description": "Lunch and all-day mains served with skin-on fries on all burgers and sandwiches.",
+      "items": [
+        {
+          "name": "Chicken Caesar Salad",
+          "description": "Grilled chicken breast on crisp romaine lettuce with Caesar dressing, croutons, and parmesan.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Miso-Glazed Salmon Salad",
+          "description": "Miso-glazed roasted salmon fillet served over a fresh seasonal salad.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Club Sandwich",
+          "description": "Triple-decker chicken club sandwich served with skin-on fries.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Grind Cheeseburger",
+          "description": "Beef patty with melted cheese and house sauce in a toasted bun, served with skin-on fries.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Buttermilk Fried Chicken Burger",
+          "description": "Crispy buttermilk-fried chicken burger served with skin-on fries.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegan Cheeseburger",
+          "description": "Plant-based patty with vegan cheese in a toasted bun, served with skin-on fries.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "coffee-tea-and-matcha",
+      "title": "Speciality Coffee, Matcha & Frappés",
+      "description": "Ethically sourced Grind House Blend espresso, filter coffee, ceremonial matcha, iced drinks, and blended frappés.",
+      "items": [
+        {
+          "name": "Tea",
+          "description": "English breakfast or herbal loose-leaf tea.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Espresso",
+          "description": "Double shot of Grind's London-roasted House Blend espresso.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Macchiato",
+          "description": "Espresso marked with a dash of steamed milk foam.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Filter Coffee",
+          "description": "Freshly brewed batch filter coffee.",
+          "priceText": "£3.60",
+          "priceMin": 3.6,
+          "priceMax": 3.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Long Black",
+          "description": "Double espresso pulled over hot water.",
+          "priceText": "£3.65",
+          "priceMin": 3.65,
+          "priceMax": 3.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cortado",
+          "description": "Equal parts espresso and silky steamed milk.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Signature double espresso topped with velvety microfoam milk.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Latte or Cappuccino",
+          "description": "House Blend espresso with steamed milk or thick frothy foam.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Rich steamed hot chocolate.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chai Latte",
+          "description": "Spiced black tea chai blend steamed with milk.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spanish Latte",
+          "description": "Espresso with steamed milk and sweet condensed milk.",
+          "priceText": "£4.40",
+          "priceMin": 4.4,
+          "priceMax": 4.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Whisked green tea matcha with steamed milk.",
+          "priceText": "£4.40",
+          "priceMin": 4.4,
+          "priceMax": 4.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Iced Latte",
+          "description": "Double espresso poured over cold milk and ice.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Iced Matcha",
+          "description": "Chilled matcha green tea poured over cold milk and ice.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salted Caramel Frappé",
+          "description": "Blended iced coffee frappé swirled with salted caramel.",
+          "priceText": "£5.80",
+          "priceMin": 5.8,
+          "priceMax": 5.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio Matcha Frappé",
+          "description": "Blended iced matcha frappé infused with pistachio.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "juices-smoothies-and-brunch-offers",
+      "title": "Juices, Smoothies & Bar Specials",
+      "description": "Cold-pressed juices, smoothies, Friday £5 Espresso Martinis, and weekend Bottomless Brunch.",
+      "items": [
+        {
+          "name": "Ginger Shot",
+          "description": "Fiery cold-pressed ginger wellness shot.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Orange or Apple Juice",
+          "description": "Fresh chilled orange or apple juice.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cold-Pressed Juice",
+          "description": "House cold-pressed fruit and vegetable juice blend.",
+          "priceText": "£5.75",
+          "priceMin": 5.75,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smoothie",
+          "description": "Freshly blended fruit smoothie.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Friday Espresso Martini (Until 7pm)",
+          "description": "Grind's signature freshly pulled espresso and vodka cocktail, £5 every Friday until 7:00 PM at Grind bars.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Dine-in"
+          ]
+        },
+        {
+          "name": "Bottomless Brunch Drinks (90 Mins)",
+          "description": "90 minutes of bottomless Prosecco, mimosas, wine, or beer added to a weekend brunch dish (Sat–Sun, 12pm–4:30pm).",
+          "priceText": "£23.00",
+          "priceMin": 23,
+          "priceMax": 23,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Dine-in"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "venues-and-deals",
+      "title": "Grind Restaurants vs Coffee Shops & Trucks",
+      "paragraphs": [
+        "Grind operates three venue formats in the UK: full-service all-day restaurants and cocktail bars (London Bridge, Shoreditch, Liverpool Street, Greenwich, Waterloo Station, and Manchester), grab-and-go coffee shops serving coffee, pastries, and selected cocktails (Soho, Royal Exchange, Canary Wharf Market Halls, Cabot Place, and National Theatre), and takeaway coffee trucks (Spitalfields Market, Battersea Power Station, and Paul Street).",
+        "Full plated brunch, dinner, weekend Bottomless Brunch (from £23 for 90 minutes), and £5 Friday Espresso Martinis (until 7:00 PM) are served at the sit-down restaurants. Note that sit-down Grind restaurants add a 13% discretionary service charge to dine-in bills."
+      ],
+      "bullets": [
+        "Join Grind Rewards via the Grind app to skip the queue with mobile pre-ordering and earn 1 point per £1 spent towards free drinks.",
+        "Grind is a certified B Corporation and also sells compostable coffee pods, whole beans, and ready-to-drink iced coffee cans online and in UK supermarkets."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegetarian, Vegan & Nutrition Notes",
+      "paragraphs": [
+        "Grind's all-day menu includes clearly labelled vegetarian and vegan dishes such as Avocado on Toast (£12.00), Acai Bowl (£14.00), Vegan Cheeseburger with skin-on fries (£17.50), Turkish Eggs (£10.50), Sweet Potato Cakes (£11.50), and Thick-Cut French Toast (£14.00). Plant-based milks are available across all cafés and trucks."
+      ],
+      "bullets": [
+        "Grind does not publish per-item calorie counts on its standard café and restaurant PDFs.",
+        "Grind is not a Halal-certified chain and serves pork bacon and Cumberland sausages alongside cocktails."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does coffee and brunch cost at Grind?",
+      "answer": "At Grind, an Espresso is £3.25, a Filter Coffee is £3.60, a Flat White is £4.25, and a Latte, Cappuccino, or Matcha Latte is £4.30–£4.40. All-day brunch dishes range from £8.50 for the Grind Breakfast Burger and £12.00 for Avocado on Toast up to £17.00 for the Grind Breakfast and £17.50 for burgers and club sandwiches with fries."
+    },
+    {
+      "question": "How much is Bottomless Brunch at Grind?",
+      "answer": "Weekend Bottomless Brunch starts from £23 for 90 minutes of bottomless Prosecco, mimosas, wine, or beer alongside a brunch dish. It runs every Saturday and Sunday until 4:30 PM at Grind's restaurants in London Bridge, Shoreditch, Liverpool Street, Greenwich, Waterloo Station, and Manchester."
+    },
+    {
+      "question": "Does Grind still do £5 Espresso Martinis?",
+      "answer": "Yes. Grind runs £5 Espresso Martinis every Friday until 7:00 PM at its participating London and Manchester bars and restaurants."
+    },
+    {
+      "question": "Does Grind add a service charge?",
+      "answer": "Yes. Sit-down Grind restaurants typically add a discretionary 13% service charge to dine-in bills."
+    },
+    {
+      "question": "What vegan options are on the Grind menu?",
+      "answer": "Vegan dishes on the all-day menu include Avocado on Toast (£12.00), Acai Bowl (£14.00), and the Vegan Cheeseburger with skin-on fries (£17.50), plus cold-pressed juices, ginger shots, and plant-based milk alternatives for all coffees and matcha drinks."
+    },
+    {
+      "question": "Where are Grind's UK locations?",
+      "answer": "Grind has 14 UK sites: six full restaurants (London Bridge, Shoreditch Old Street, Liverpool Street Broadgate Circle, Greenwich, Waterloo Station, and Manchester St Michael's), five coffee shops (Soho Beak Street, Royal Exchange, Canary Wharf Market Halls, Cabot Place, and National Theatre), and three coffee trucks (Spitalfields Market, Battersea Power Station, and Paul Street)."
+    }
+  ],
+  "locations": {
+    "summary": "Grind operates 14 UK venues across Central, East, and South London plus Manchester — split between six all-day restaurants and cocktail bars, five coffee shops, and three takeaway coffee trucks — alongside an international outpost at Dubai Airport.",
+    "branches": [
+      "213 Old Street, Shoreditch, London, EC1V 9NR — Original 2011 flagship restaurant, coffee, and cocktail bar.",
+      "2 London Bridge, London, SE1 9RA — Riverside restaurant and bar directly above Borough Market.",
+      "38 Broadgate Circle, Liverpool Street, London, EC2M 2QS — City all-day restaurant and cocktail bar.",
+      "17–19 Nelson Road, Greenwich, London, SE10 9JB — Neighbourhood restaurant and cocktail bar in Greenwich.",
+      "19 Beak Street, Soho, London, W1F 9RP — West End coffee shop and cocktail bar.",
+      "No. 1 St Michael's, 36 Jackson's Row, Manchester, M2 5WD — Grind's first regional UK restaurant and bar."
+    ]
+  },
+  "relatedSlugs": [
+    "watchhouse",
+    "black-sheep-coffee",
+    "gails-bakery",
+    "the-breakfast-club"
+  ],
+  "sources": [
+    "https://grind.co.uk/pages/locations",
+    "https://grind.co.uk/pages/london-grind",
+    "https://grind.co.uk/pages/bottomless-brunch",
+    "https://www.ezmenus.co.uk/menu/grind/"
+  ],
+  "stats": {
+    "totalItems": 42,
+    "totalSections": 5,
+    "minPrice": 3.2,
+    "maxPrice": 23,
+    "avgMainPrice": 7.4,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 31,
+    "veganCount": 11,
+    "gfCount": 18
+  }
+}

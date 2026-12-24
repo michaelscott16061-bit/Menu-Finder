@@ -1,0 +1,921 @@
+{
+  "slug": "notes-coffee",
+  "legacySlug": null,
+  "name": "Notes Coffee",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "Speciality Coffee",
+    "All-Day Brunch",
+    "Wine Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£6–£16",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Notes Coffee Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Notes Coffee UK menu with 49 items, verified GBP prices, East London-roasted speciality coffee, all-day sourdough brunch, pastries, and loose-leaf teas.",
+  "summary": "Notes Coffee Roasters & Bars is a London-born speciality coffee roaster, all-day brunch café, and evening wine bar with more than a dozen sites across central London plus Reading. Roasted in small batches at its East London roastery, coffees typically cost £2.60 to £3.70, pastries run £2.10 to £3.20, and all-day sourdough brunch dishes range from £6.50 to £12.00.",
+  "sections": [
+    {
+      "id": "all-day-brunch",
+      "title": "All-Day Brunch",
+      "description": "Sourdough brunch plates, poached and scrambled eggs, avocado dishes, and sweet or savoury pancakes served until 3:00 PM at full Notes Coffee & Bar sites.",
+      "items": [
+        {
+          "name": "Notes Super Breakfast",
+          "description": "Avocado on sourdough toast topped with two poached eggs and cured salmon, served with butter and red pesto.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Brunch"
+          ]
+        },
+        {
+          "name": "Smashed Avocado & Beetroot Hummus",
+          "description": "Smashed avocado layered with beetroot hummus on a thick slice of wholemeal sourdough.",
+          "priceText": "£7.80",
+          "priceMin": 7.8,
+          "priceMax": 7.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Brunch"
+          ]
+        },
+        {
+          "name": "Sliced Avocado on Sourdough Toast",
+          "description": "Fresh sliced avocado served with red pesto across two slices of toasted sourdough.",
+          "priceText": "£7.80",
+          "priceMin": 7.8,
+          "priceMax": 7.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Brunch"
+          ]
+        },
+        {
+          "name": "Poached Eggs on Sourdough Toast",
+          "description": "Free-range poached eggs on toasted sourdough served with butter and red pesto.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Brunch"
+          ]
+        },
+        {
+          "name": "Scrambled Eggs on Sourdough",
+          "description": "Creamy free-range scrambled eggs served on a slice of wholemeal sourdough toast.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Brunch"
+          ]
+        },
+        {
+          "name": "Bacon & Egg Ciabatta",
+          "description": "Warm ciabatta roll filled with crispy bacon, egg, rocket, and cherry tomatoes.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Wild Mushrooms & Parmesan on Sourdough",
+          "description": "Sautéed wild mushrooms finished with shaved Parmesan on toasted sourdough.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Brunch"
+          ]
+        },
+        {
+          "name": "Fresh Fruit, Yoghurt & Granola Bowl",
+          "description": "Kiwi and seasonal berries layered with creamy yoghurt, crunchy granola, and honey.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Pancakes & Bacon",
+          "description": "Stack of warm buttermilk-style pancakes served with crispy bacon and maple syrup.",
+          "priceText": "£7.80",
+          "priceMin": 7.8,
+          "priceMax": 7.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Brunch"
+          ]
+        },
+        {
+          "name": "Pancakes & Vanilla Ice Cream",
+          "description": "Warm pancakes topped with vanilla ice cream and fruit compote.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Brunch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pastries-and-bakery",
+      "title": "Pastries & Bakery",
+      "description": "Morning viennoiserie, cakes, muffins, and vegan or gluten-free counter bakes served across all Notes Coffee cafés and kiosks.",
+      "items": [
+        {
+          "name": "Butter Croissant",
+          "description": "Light, flaky all-butter croissant baked fresh each morning.",
+          "priceText": "£2.10",
+          "priceMin": 2.1,
+          "priceMax": 2.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Flaky laminated pastry filled with dark chocolate batons.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Pain aux Raisins",
+          "description": "Swirled butter pastry filled with custard cream and plump raisins.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "Twice-baked croissant filled with sweet almond frangipane and topped with flaked almonds.",
+          "priceText": "£2.70",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cinnamon Bun",
+          "description": "Soft spiced sweet roll swirled with rich cinnamon sugar.",
+          "priceText": "£2.70",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pastel de Nata",
+          "description": "Traditional Portuguese custard tart in crisp flaky pastry.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Banana Bread",
+          "description": "Moist plant-based banana loaf lightly spiced with cinnamon.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gluten-Free Chocolate Brownie",
+          "description": "Rich, fudgy chocolate brownie baked without gluten-containing ingredients.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carrot Cake",
+          "description": "Spiced carrot cake slice topped with smooth cream cheese icing.",
+          "priceText": "£3.10",
+          "priceMin": 3.1,
+          "priceMax": 3.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Filled Croissant",
+          "description": "Savoury or sweet filled butter croissant prepared fresh for breakfast or lunch.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speciality-coffee-and-hot-drinks",
+      "title": "Speciality Coffee & Hot Drinks",
+      "description": "House-roasted single-origin espresso drinks, chai, and matcha lattes brewed with coffee from Notes' East London roastery.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Double shot of Notes' seasonal single-origin house espresso.",
+          "priceText": "£2.60",
+          "priceMin": 2.6,
+          "priceMax": 2.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Macchiato",
+          "description": "Notes house espresso marked with a dash of textured steamed milk.",
+          "priceText": "£3.10",
+          "priceMin": 3.1,
+          "priceMax": 3.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cortado",
+          "description": "Equal parts house espresso and silky steamed milk.",
+          "priceText": "£3.10",
+          "priceMin": 3.1,
+          "priceMax": 3.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Piccolo",
+          "description": "Short, intense ristretto-style latte served in a small glass.",
+          "priceText": "£3.10",
+          "priceMin": 3.1,
+          "priceMax": 3.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Long Black",
+          "description": "Double house espresso poured over hot water for a clean, aromatic black coffee.",
+          "priceText": "£3.10",
+          "priceMin": 3.1,
+          "priceMax": 3.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Traditional Cappuccino",
+          "description": "Classic 6oz cappuccino with rich espresso and velvety microfoam.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Flat White",
+          "description": "Velvety steamed milk poured over a double shot of Notes house espresso.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth double espresso topped with steamed milk and a light layer of foam.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Double house espresso topped with steamed milk and frothy microfoam.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "Notes house espresso blended with hot chocolate and steamed milk.",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Chai Tea Latte",
+          "description": "Spiced black tea infusion steamed with your choice of dairy or plant milk.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Whisked Japanese matcha green tea served with steamed milk.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loose-leaf-tea",
+      "title": "Loose Leaf Tea",
+      "description": "Whole-leaf black, green, and herbal infusions brewed fresh to order.",
+      "items": [
+        {
+          "name": "Assam Loose Leaf Tea",
+          "description": "Malted, full-bodied Indian Assam black tea.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Darjeeling Loose Leaf Tea",
+          "description": "Fragrant, light-bodied Darjeeling black tea with floral notes.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Earl Grey Loose Leaf Tea",
+          "description": "Classic black tea scented with bergamot oil.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Premium Green Tea",
+          "description": "Clean, grassy whole-leaf green tea.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Genmai Cha",
+          "description": "Japanese green tea blended with toasted puffed brown rice.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Mint Tea",
+          "description": "Caffeine-free infusion of fresh garden mint leaves.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks-and-juices",
+      "title": "Cold Drinks & Press London Juices",
+      "description": "Cold-pressed juices, smoothies from Press London, craft sodas, and fermented kombucha.",
+      "items": [
+        {
+          "name": "Press London Easy Green Juice",
+          "description": "Cold-pressed apple, cucumber, celery, spinach, romaine lettuce, kale, and lemon.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Press London Berry Boost Juice",
+          "description": "Cold-pressed apple, strawberry, lemon, and fresh mint.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Press London Sweet Citrus Juice",
+          "description": "Cold-pressed orange, lemon, grapefruit, turmeric, cayenne, and black pepper.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Press London Super Glow Smoothie",
+          "description": "Smoothie blended with apple, banana, orange, avocado, ginger, black pepper, and cayenne.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Real Kombucha Royal Flush (275ml)",
+          "description": "Sparkling fermented Darjeeling tea kombucha with notes of white peach and rhubarb.",
+          "priceText": "£3.60",
+          "priceMin": 3.6,
+          "priceMax": 3.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Karma Gingerella (300ml)",
+          "description": "Organic Fairtrade ginger ale made with Sri Lankan ginger, lemon, and cane sugar.",
+          "priceText": "£2.80",
+          "priceMin": 2.8,
+          "priceMax": 2.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "evening-bites-and-coffee-at-home",
+      "title": "Evening Bites & Coffee At Home",
+      "description": "Bar snacks alongside Notes' evening wine list, plus retail coffee beans and biodegradable pods roasted in East London.",
+      "items": [
+        {
+          "name": "Spanish Olives",
+          "description": "Marinated Spanish olives served as a bar snack alongside wine and craft beer.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Evening"
+          ]
+        },
+        {
+          "name": "Catalan Almonds",
+          "description": "Roasted and salted Catalan almonds for evening bar grazing.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Evening"
+          ]
+        },
+        {
+          "name": "Espresso Coffee Pods (10-Pack)",
+          "description": "Biodegradable and compostable Nespresso-compatible speciality coffee capsules.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        },
+        {
+          "name": "Black Label Coffee Beans (250g)",
+          "description": "Small-batch blend of surplus single-origin beans from Notes' East London roastery.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail",
+            "Value"
+          ]
+        },
+        {
+          "name": "Single Origin Espresso Beans (250g)",
+          "description": "Colombian single-origin speciality espresso beans roasted in Blackwall, East London.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Retail"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "day-to-night-format",
+      "title": "From Morning Roastery Espresso to Evening Wine Bar",
+      "paragraphs": [
+        "Founded in central London in 2010, Notes Coffee Roasters & Bars operates a dual day-to-night format across most of its larger sites, pairing small-batch coffee roasted at its Blackwall roastery with an all-day brunch menu until 3:00 PM and a curated European wine, craft beer, and cocktail list in the evening.",
+        "Smaller commuter kiosks such as Canary Wharf Jubilee, Canada Walk, and Moorgate Kiosk focus on espresso drinks, loose-leaf teas, pastries, and grab-and-go cakes, while flagship bars including King's Cross, Trafalgar Square, Moorgate, St Paul's, Victoria, and Crossrail Place serve plated brunch and evening small plates."
+      ],
+      "bullets": [
+        "All-day brunch plates (served until 3:00 PM) range from £6.50 for eggs or mushrooms on sourdough up to £12.00 for the Notes Super Breakfast with cured salmon.",
+        "Evening menus at licensed sites add wine by the glass and bottle, espresso martinis, charcuterie and mezze boards, and bar snacks.",
+        "Prices shown reflect the Notes Coffee Pancras Square Deliveroo menu; in-café counter prices may be slightly lower than delivery platform rates."
+      ]
+    },
+    {
+      "id": "dietary-and-nutrition",
+      "title": "Notes Coffee Dietary Options & Calorie Availability",
+      "paragraphs": [
+        "Notes Coffee offers a strong range of vegetarian and plant-based café options, including Smashed Avocado & Beetroot Hummus on wholemeal sourdough, vegan banana bread, oat chocolate chip cookies, Press London cold-pressed juices, and plant-based milks for espresso drinks.",
+        "As an independent London roaster group below the 250-employee threshold for England's mandatory calorie labelling rules, Notes Coffee does not publish official dish-by-dish calorie counts online. Allergen details are available directly from baristas and kitchen staff in each branch."
+      ],
+      "bullets": [
+        "Gluten-free diners can order the Gluten-Free Chocolate Brownie alongside naturally gluten-free black coffees, teas, and juices, though sourdough is prepared in shared kitchens.",
+        "Notes Coffee is not halal-certified and serves pork bacon and cured charcuterie on its brunch and evening menus."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a coffee and brunch cost at Notes Coffee?",
+      "answer": "Speciality espresso drinks typically cost £2.60 for an Espresso, £3.10 for a Cortado or Long Black, and £3.40 for a Flat White, Latte, or Cappuccino. All-day brunch plates range from £6.50 for eggs or wild mushrooms on sourdough up to £12.00 for the Notes Super Breakfast."
+    },
+    {
+      "question": "What time is brunch served at Notes Coffee?",
+      "answer": "All-day brunch plates are generally served until 3:00 PM daily at full Notes Coffee & Bar venues, after which licensed branches transition to their evening wine, cocktail, and small-plates menu."
+    },
+    {
+      "question": "Does Notes Coffee publish calorie counts?",
+      "answer": "No. Notes Coffee does not publish official calorie counts on its website or delivery menus, so calorie values are left unlisted here rather than estimated."
+    },
+    {
+      "question": "What vegan and gluten-free options are on the Notes Coffee menu?",
+      "answer": "Vegan options include Smashed Avocado & Beetroot Hummus on wholemeal sourdough, Vegan Banana Bread, Press London cold-pressed juices, Real Kombucha, and plant-based milk coffees. For gluten-free treats, Notes stocks a Gluten-Free Chocolate Brownie alongside black coffees and teas."
+    },
+    {
+      "question": "Where are Notes Coffee branches located in the UK?",
+      "answer": "Notes Coffee operates around 12 London locations — including Trafalgar Square, King's Cross, Moorgate, Bank, St Paul's, the Gherkin, Victoria, Selfridges Foodhall, and three Canary Wharf sites — plus a regional branch at Station Hill in Reading."
+    },
+    {
+      "question": "Does Notes Coffee serve alcohol in the evening?",
+      "answer": "Yes. Full Notes Coffee Roasters & Bar sites (such as King's Cross, Trafalgar Square, Moorgate, Crossrail Place, St Paul's, Bank, and Victoria) serve wine, craft beer, cocktails including espresso martinis, and evening sharing boards."
+    }
+  ],
+  "locations": {
+    "summary": "Notes Coffee operates 13 UK cafés and kiosks — 12 across central London and Canary Wharf plus a branch in Reading — supplied by its own roastery at Blackwall Trading Estate in East London. Opening hours typically start at 7:00 AM or 7:30 AM on weekdays, with licensed bars open until 9:00 PM or 10:00 PM.",
+    "branches": [
+      "31 St Martin's Lane, Trafalgar Square, London, WC2N 4ER — Original West End coffee shop and evening wine bar.",
+      "One Pancras Square, King's Cross, London, N1C 4AG — Busy all-day brunch café and late-evening bar near King's Cross station.",
+      "CityPoint, 1 Ropemaker Street, Moorgate, London, EC2Y 9AW — City of London coffee bar and kiosk open until 10:00 PM midweek.",
+      "Unit CR24, Crossrail Place, Canary Wharf, London, E14 5AR — Spacious Docklands café and wine bar above the Elizabeth line station.",
+      "1 Paternoster Square, St Paul's, London, EC4M 7DX — Central City branch overlooking St Paul's Cathedral.",
+      "1 Station Hill, Reading, RG1 1LN — Notes Coffee's first UK branch outside London, opposite Reading railway station."
+    ]
+  },
+  "relatedSlugs": [
+    "watchhouse",
+    "black-sheep-coffee",
+    "gails-bakery",
+    "ole-and-steen"
+  ],
+  "sources": [
+    "https://notescoffee.com/menus",
+    "https://notescoffee.com/locations",
+    "https://deliveroo.co.uk/menu/london/king's-cross/notes-coffee-pancras-square",
+    "https://www.menuu.co.uk/restaurants/notes-coffee-roasters"
+  ],
+  "stats": {
+    "totalItems": 49,
+    "totalSections": 6,
+    "minPrice": 2.1,
+    "maxPrice": 12,
+    "avgMainPrice": 4.36,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 45,
+    "veganCount": 21,
+    "gfCount": 30
+  }
+}

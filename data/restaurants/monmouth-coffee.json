@@ -1,0 +1,430 @@
+{
+  "slug": "monmouth-coffee",
+  "legacySlug": null,
+  "name": "Monmouth Coffee",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "Single-Origin Roaster",
+    "Pour-Over Filter Coffee",
+    "Speciality Espresso"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£4–£10",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Monmouth Coffee London Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the Monmouth Coffee Company London menu with 20 items, verified GBP prices for espresso, single-origin ceramic cone filter coffee, pastries & 250g beans.",
+  "summary": "Monmouth Coffee Company is a pioneering independent London coffee roaster founded in Covent Garden in 1978, now operating three London sites in Covent Garden, Borough Market, and its Bermondsey roastery at Spa Terminus. Its purist counter menu focuses strictly on espresso drinks (£3.10–£4.20), hand-poured single-origin ceramic cone filter coffees (£3.60–£4.20), a small selection of artisan London pastries (£3.20–£4.00), and whole or custom-ground 250g retail bean bags (£9.95–£11.50).",
+  "sections": [
+    {
+      "id": "espresso-based-coffee",
+      "title": "Espresso-Based Coffee",
+      "description": "Pulled using Monmouth's signature London-roasted Espresso Blend or rotating single-origin espresso, served with organic Jersey cow's milk or oat milk.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Concentrated shot of Monmouth's balanced Espresso Blend or daily single-origin roast.",
+          "priceText": "£3.10",
+          "priceMin": 3.1,
+          "priceMax": 3.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Macchiato",
+          "description": "Espresso marked with a small dollop of steamed Jersey or oat milk foam.",
+          "priceText": "£3.10–£3.40",
+          "priceMin": 3.1,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Piccolo / Cortado",
+          "description": "Short espresso balanced with textured warm milk in a small glass.",
+          "priceText": "£3.40–£3.60",
+          "priceMin": 3.4,
+          "priceMax": 3.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Signature velvety microfoam poured over rich Monmouth espresso — a perennial Covent Garden and Borough Market favourite.",
+          "priceText": "£3.80–£4.20",
+          "priceMin": 3.8,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Double espresso topped with steamed milk and dense microfoam.",
+          "priceText": "£3.80–£4.20",
+          "priceMin": 3.8,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth Monmouth espresso combined with creamy steamed milk.",
+          "priceText": "£3.80–£4.20",
+          "priceMin": 3.8,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-origin-filter-and-iced",
+      "title": "Single-Origin Filter & Iced Coffee",
+      "description": "Individual pour-over filter coffees brewed to order through ceramic drip cones from Monmouth's rotating single-farm origins.",
+      "items": [
+        {
+          "name": "Single-Origin Filter Coffee (Ceramic Cone)",
+          "description": "Hand-poured single-cup filter coffee brewed from your choice of daily rotating single-farm beans (e.g. Ethiopia, Colombia, Peru, Costa Rica, or Brazil).",
+          "priceText": "£3.60–£4.20",
+          "priceMin": 3.6,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Iced Filter Coffee",
+          "description": "Single-origin pour-over filter coffee chilled and served over ice.",
+          "priceText": "£3.80–£4.50",
+          "priceMin": 3.8,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Latte",
+          "description": "Monmouth espresso poured over cold Jersey or oat milk and ice.",
+          "priceText": "£4.00–£4.50",
+          "priceMin": 4,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Espresso",
+          "description": "Freshly extracted Monmouth espresso poured over ice.",
+          "priceText": "£3.10–£3.50",
+          "priceMin": 3.1,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bakery-and-pastries",
+      "title": "Artisan Pastries & Counter Bakes",
+      "description": "A focused daily counter selection of pastries and sweet bakes sourced from independent London bakeries (availability varies by shop and time of day).",
+      "items": [
+        {
+          "name": "Butter Croissant",
+          "description": "Flaky golden sourdough butter croissant delivered fresh from local London bakers.",
+          "priceText": "£3.20–£3.80",
+          "priceMin": 3.2,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Laminated butter pastry wrapped around dark chocolate batons.",
+          "priceText": "£3.50–£4.00",
+          "priceMin": 3.5,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Canelé",
+          "description": "Traditional French rum-and-vanilla baked pastry with a dark caramelised crust and custardy centre.",
+          "priceText": "£3.20–£3.80",
+          "priceMin": 3.2,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Dark Chocolate Brownie",
+          "description": "Rich dark chocolate brownie square to pair with filter coffee or espresso.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "retail-coffee-beans",
+      "title": "Retail Coffee Beans (250g Bags)",
+      "description": "Roasted in small batches at Monmouth's Bermondsey roastery and weighed or ground to order for espresso, filter, cafetière, or AeroPress.",
+      "items": [
+        {
+          "name": "Monmouth Espresso Blend (250g)",
+          "description": "Signature full-bodied, chocolatey house espresso blend roasted in Bermondsey.",
+          "priceText": "£9.95–£9.99",
+          "priceMin": 9.95,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Organic Espresso Wholebeans (250g)",
+          "description": "Certified organic blend roasted for rich espresso and milk-based drinks.",
+          "priceText": "£9.95–£10.50",
+          "priceMin": 9.95,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Single-Origin Colombia Beans (250g)",
+          "description": "Rotating washed Colombian single-farm coffee with balanced sweetness and bright acidity.",
+          "priceText": "£9.99–£11.00",
+          "priceMin": 9.99,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Single-Origin Brazil Beans (250g)",
+          "description": "Low-acidity, full-bodied Brazilian single-estate coffee with chocolate and nutty notes.",
+          "priceText": "£9.99–£10.50",
+          "priceMin": 9.99,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Single-Origin Guatemala Beans (250g)",
+          "description": "High-elevation Guatemalan single-estate coffee roasted for filter or espresso.",
+          "priceText": "£10.99–£11.50",
+          "priceMin": 10.99,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Monmouth Decaffeinated Coffee (250g)",
+          "description": "Water-processed decaffeinated single-origin coffee roasted for filter or espresso.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "cup-policy-and-brewing",
+      "title": "No Disposable Cups, Ceramic Cone Filters & Single-Origin Ethos",
+      "paragraphs": [
+        "Founded in 1978 in the basement of 27 Monmouth Street, Monmouth Coffee Company is widely regarded as a cornerstone of London's speciality coffee movement. Rather than offering flavoured syrups or blended iced drinks, its menu is deliberately minimalist: espresso drinks pulled with Monmouth's house blend, single-origin pour-over filters brewed individually through ceramic cones, a curated tray of London artisan pastries, and fresh retail beans.",
+        "Notably, Monmouth Coffee has eliminated single-use disposable paper takeaway cups across all three London shops. For takeaway drinks, customers either bring their own reusable cup or borrow a returnable deposit cup through Monmouth's loan-cup scheme."
+      ],
+      "bullets": [
+        "All three London shops are closed on Sundays — plan Covent Garden, Borough Market, or Bermondsey visits for Monday to Saturday.",
+        "Retail beans (250g, 500g, or 1kg) are ground to order for your exact home brewer (espresso, V60/filter, AeroPress, or cafetière).",
+        "Because Monmouth is a small independent roaster below the 250-employee UK calorie-labelling threshold, it does not publish calorie tables."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a coffee at Monmouth Coffee in London?",
+      "answer": "An Espresso costs around £3.10, single-origin ceramic cone Filter Coffee is £3.60–£4.20, and milk-based espresso drinks (Flat White, Cappuccino, Latte) typically cost £3.80–£4.20. Retail 250g bags of whole or freshly ground beans cost around £9.95–£11.50 depending on the origin."
+    },
+    {
+      "question": "Does Monmouth Coffee use disposable takeaway cups?",
+      "answer": "No. Monmouth Coffee stopped using single-use paper takeaway cups across all three London shops. You can drink in using ceramics, bring your own reusable cup, or use Monmouth's returnable loan-cup deposit scheme."
+    },
+    {
+      "question": "Where are Monmouth Coffee's London shops located?",
+      "answer": "Monmouth Coffee operates three London locations: its original 1978 shop at 27 Monmouth Street in Covent Garden (WC2H 9EU), its Borough Market shop at 2 Park Street (SE1 9AB), and its Bermondsey roastery and coffee bar at 3 & 4 Dockley Road, Spa Terminus (SE16 3AF)."
+    },
+    {
+      "question": "Is Monmouth Coffee open on Sundays?",
+      "answer": "No. All three Monmouth Coffee shops in Covent Garden, Borough Market, and Bermondsey are closed on Sundays and trade Monday to Saturday."
+    },
+    {
+      "question": "Does Monmouth Coffee serve food or plant-based milk?",
+      "answer": "Monmouth Coffee does not run a full kitchen, but its Covent Garden and Borough Market counters serve a small daily selection of artisan pastries and bakes (such as croissants, pain au chocolat, canelés, and brownies) sourced from local London bakeries. Oat milk is available as a dairy-free alternative to organic Jersey cow's milk."
+    }
+  ],
+  "locations": {
+    "summary": "Monmouth Coffee operates three iconic London sites — Covent Garden, Borough Market, and its working Loring roastery at Spa Terminus in Bermondsey — all trading Monday to Saturday and closed on Sundays.",
+    "branches": [
+      "27 Monmouth Street, Covent Garden, London, WC2H 9EU — Original 1978 shop in Seven Dials (Mon–Sat, 8:00 AM–7:00 PM).",
+      "2 Park Street, Borough Market, London, SE1 9AB — Bustling market-edge coffee bar and bean counter (Mon–Sat, 7:30 AM–6:00 PM).",
+      "3 & 4 Dockley Road, Spa Terminus, Bermondsey, London, SE16 3AF — Bermondsey roastery retail shop and espresso bar."
+    ]
+  },
+  "relatedSlugs": [
+    "watchhouse",
+    "black-sheep-coffee",
+    "blank-street-coffee",
+    "200-degrees-coffee"
+  ],
+  "sources": [
+    "https://indiecoffeelondon.co.uk/groups/monmouth-coffee/",
+    "https://roasterlist.co.uk/roaster/monmouth-coffee/",
+    "https://seasoncookshop.co.uk/collections/monmouth-coffee",
+    "https://www.nourishedcommunities.com/collections/monmouth-coffee",
+    "https://boroughmarket.org.uk/traders/monmouth-coffee-company/"
+  ],
+  "stats": {
+    "totalItems": 20,
+    "totalSections": 4,
+    "minPrice": 3.1,
+    "maxPrice": 10.99,
+    "avgMainPrice": 5.5,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 20,
+    "veganCount": 10,
+    "gfCount": 16
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "slug": "pasture",
+  "legacySlug": null,
+  "name": "Pasture",
+  "cuisine": "Steakhouses & American BBQ",
+  "cuisineSlug": "steakhouses-and-american-bbq",
+  "subCuisines": [
+    "British Steakhouse",
+    "Live-Fire Cooking",
+    "Sunday Roast"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£45–£70",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Pasture UK Menu & Prices (2026): Bristol, Cardiff & Birmingham | MenuFinder",
+  "metaDescription": "Explore the latest Pasture restaurant UK menu with verified GBP prices across Bristol, Cardiff & Birmingham: dry-aged steaks, house cuts, burgers & Sunday roasts.",
+  "summary": "Pasture is an acclaimed British live-fire steakhouse group founded by chef-owner Sam Elliott in Bristol in 2018, with three flagship restaurants in Bristol, Cardiff, and Birmingham. Featuring an in-house butchery and dry-ageing rooms using pasture-raised farms across Wales and the South West, individual steaks cost £24.00–£48.00 (including a sauce), sharing house cuts start from £12.00 per 100g with two sides and two sauces, and Sunday roasts start from £19.50–£27.00.",
+  "sections": [
+    {
+      "id": "bread-nibbles-and-starters",
+      "title": "Bread, Nibbles & Starters",
+      "description": "Artisan sourdough, croquettes, and fire-led meat, seafood, and vegetable starters (Bristol à la carte pricing shown; seasonal dishes and branch prices may vary).",
+      "items": [
+        {
+          "name": "Coombeshead Farm Sourdough",
+          "description": "Freshly baked sourdough served with smoked butter and sea salt.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Nocellara Olives",
+          "description": "Sicilian green olives marinated with garlic, rosemary, and lemon.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fire-Roasted Padron Peppers",
+          "description": "Blistered Padron peppers served with cashew yoghurt and citrus salt.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Short Rib Croquettes",
+          "description": "Crispy braised beef short rib croquettes served with gochujang aioli.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mushroom Croquettes",
+          "description": "Crisp wild mushroom croquettes topped with crispy leeks and mushroom ketchup.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Fried Chicken Wings",
+          "description": "Crisp chicken wings tossed in soy and bourbon glaze with kimchi dressing.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beetroot Tartare",
+          "description": "Coal-roasted and fermented heritage beetroot with cashew yoghurt, muscat jelly, and tapioca cracker.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Duck Liver Parfait",
+          "description": "Smooth duck liver parfait with malt ketchup, toasted sourdough, pickles, and chicken skin crumb.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crispy Squid",
+          "description": "Lightly fried squid served with roasted garlic aioli and fresh lemon.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Char Siu Pork Belly",
+          "description": "Glazed pork belly with puffed crackling, barbecue sauce, and sauerkraut.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Smoked Beef Carpaccio",
+          "description": "Thinly sliced smoked beef with truffle ponzu, cheese, egg yolk emulsion, and cured ox heart.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Crab Toast",
+          "description": "Dressed white crab with tom yum bisque, yuzu lime, crab oil, and coriander.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "steaks-and-house-cuts",
+      "title": "Dry-Aged Steaks & House Cuts",
+      "description": "In-house butchered, pasture-raised beef cooked over live charcoal. Individual steaks include one house sauce; sharing House Cuts are priced per 100g and include two sides and two sauces.",
+      "items": [
+        {
+          "name": "Rump Steak (250g)",
+          "description": "Dry-aged British rump steak grilled over charcoal, served with your choice of house sauce.",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sirloin Steak (250g)",
+          "description": "Dry-aged 250g sirloin seared over live fire with your choice of sauce.",
+          "priceText": "£32.00",
+          "priceMin": 32,
+          "priceMax": 32,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Teriyaki Fillet (200g)",
+          "description": "200g dry-aged beef fillet served with Asian slaw and whiskey teriyaki glaze.",
+          "priceText": "£32.00",
+          "priceMin": 32,
+          "priceMax": 32,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Ribeye Steak (300g)",
+          "description": "Generously marbled 300g dry-aged ribeye grilled over charcoal with a choice of sauce.",
+          "priceText": "£34.00",
+          "priceMin": 34,
+          "priceMax": 34,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fillet Steak (200g)",
+          "description": "Tender 200g centre-cut dry-aged beef fillet served with your choice of sauce.",
+          "priceText": "£35.00",
+          "priceMin": 35,
+          "priceMax": 35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "T-Bone Steak (600g)",
+          "description": "600g bone-in sirloin and fillet cut cooked over open coals with your choice of sauce.",
+          "priceText": "£48.00",
+          "priceMin": 48,
+          "priceMax": 48,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Surf & Turf for Two",
+          "description": "300g fillet steak paired with fire-roasted monkfish, garlic butter, and peppercorn sauce.",
+          "priceText": "£75.00",
+          "priceMin": 75,
+          "priceMax": 75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Tomahawk House Cut (per 100g)",
+          "description": "Large bone-in sharing rib steak sold by weight (includes two sides and two sauces).",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing",
+            "Priced per 100g"
+          ]
+        },
+        {
+          "name": "Porterhouse House Cut (per 100g)",
+          "description": "Sharing bone-in sirloin and fillet cut sold by weight (includes two sides and two sauces).",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing",
+            "Priced per 100g"
+          ]
+        },
+        {
+          "name": "Châteaubriand House Cut (per 100g)",
+          "description": "Tender centre-cut sharing fillet sold by weight (includes two sides and two sauces).",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing",
+            "Priced per 100g"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classics-and-mains",
+      "title": "Pasture Classics & Mains",
+      "description": "Dry-aged burgers, pies, fire-roasted poultry, lamb, pork, and plant-led mains.",
+      "items": [
+        {
+          "name": "Coal-Roasted Aubergine",
+          "description": "Tahini-glazed aubergine with smoked aubergine purée, chickpea dukkah, pomegranate, mint, and dill.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mushroom Stroganoff Pie",
+          "description": "Rich wild mushroom ragù topped with maple-glazed filo pastry and served with pickle salad.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "45 Day Dry-Aged Burger",
+          "description": "Dry-aged beef patty with house cheese, bacon jam, secret sauce, crispy shallots, pickles, and fries.",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Old School Cottage Pie",
+          "description": "Braised beef short rib topped with smoked mash and Sparkenhoe cheese, served with pickle salad.",
+          "priceText": "£21.00",
+          "priceMin": 21,
+          "priceMax": 21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fire-Roasted Chicken",
+          "description": "Charcoal-roasted chicken served with brown butter béarnaise, chips, and roasting juices.",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Dry-Aged Pork Chop",
+          "description": "Chargrilled pork chop with red wine jus, Guinness-pickled onions, black garlic ketchup, crackling, and beer mustard.",
+          "priceText": "£28.50",
+          "priceMin": 28.5,
+          "priceMax": 28.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Lamb Rump",
+          "description": "Kashmiri-spiced lamb rump served with zhoug, red onion, and fresh mint salad.",
+          "priceText": "£29.00",
+          "priceMin": 29,
+          "priceMax": 29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sunday-roast",
+      "title": "Sunday Roast",
+      "description": "Served on Sundays until 5:00pm with roast potatoes, buttered carrots, brassicas and bacon, Yorkshire puddings, and bottomless gravy.",
+      "items": [
+        {
+          "name": "Mushroom Stroganoff Pie (Sunday Roast)",
+          "description": "Wild mushroom ragù in maple-glazed filo served with vegetarian Sunday roast trimmings.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "Fire-Roast Chicken (Sunday Roast)",
+          "description": "Half fire-roasted chicken with bread sauce, pig in a blanket, crispy sage, and full trimmings.",
+          "priceText": "£26.00",
+          "priceMin": 26,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "Dry-Aged Rump of Beef (Sunday Roast)",
+          "description": "Fire-roasted dry-aged beef rump served pink with Yorkshire pudding, roast potatoes, and bottomless gravy.",
+          "priceText": "£27.00",
+          "priceMin": 27,
+          "priceMax": 27,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday only",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Slow-Cooked Lamb Shoulder (Per Person, Min 2)",
+          "description": "Sharing lamb shoulder with chimichurri, spinach gratin, and full Sunday roast trimmings.",
+          "priceText": "£28.00",
+          "priceMin": 28,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday only",
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Steakhouse chips, fries, and fire-cooked seasonal vegetables priced at £5.95 or £6.95.",
+      "items": [
+        {
+          "name": "Beef Fat Chips",
+          "description": "Thick-cut chips cooked in beef dripping with sea salt and malt vinegar.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Skinny Fries",
+          "description": "Crisp skinny fries seasoned with sea salt.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle Fries",
+          "description": "Skinny fries finished with truffle oil and Cornish Gouda cheese.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mac & Cheese",
+          "description": "Baked four-cheese macaroni topped with crispy bacon crumb.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Ember Baked Potato",
+          "description": "Coal-baked potato loaded with sour cream, chives, and Sparkenhoe cheese.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Seasonal Greens",
+          "description": "Seasonal greens dressed with rapeseed oil and smoked sea salt.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fried Tenderstem Broccoli",
+          "description": "Crisp Tenderstem broccoli with cashew yoghurt and mushroom XO sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Mushrooms",
+          "description": "Portobello mushrooms roasted with confit garlic and beef-fat garlic butter.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Coal-Baked Sweet Potato",
+          "description": "Ember-roasted sweet potato topped with Westcombe ricotta and hazelnut gremolata.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spinach Gratin",
+          "description": "Creamy baked spinach gratin with leeks and melted cheese.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-cheese",
+      "title": "Desserts & British Cheese",
+      "description": "House-made puddings (£10.50 each) and an artisan British cheese board.",
+      "items": [
+        {
+          "name": "Chocolate Dome",
+          "description": "Signature chocolate dome with raspberry, marshmallow, biscuit, and milk ice cream.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Lemon Polenta Cake",
+          "description": "Served with crème fraîche, Italian meringue, lemon sherbet, lemon curd, limoncello jelly, and flaked almonds.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baked Cheesecake",
+          "description": "Traditional baked cheesecake with strawberries, black pepper, and elderflower.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rhubarb & Custard",
+          "description": "Vanilla panna cotta paired with rhubarb gel, rhubarb consommé, and shortbread.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Delice",
+          "description": "Rich dark chocolate delice served with dark chocolate crumb and hazelnut ice cream.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Five-Cheese British Selection",
+          "description": "Sparkenhoe Red Leicester, Beauvale Blue, Lincolnshire Poacher, Lord London, and Kidderton Ash with chutney, sourdough, crackers, and frozen grapes.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "sourcing-and-butchery",
+      "title": "Pasture Butchery, House Cuts & Buttercliffe Farm",
+      "paragraphs": [
+        "Founded by chef-owner Sam Elliott in Bristol in 2018, Pasture centres on whole-animal butchery, glass-fronted dry-ageing rooms, and open charcoal grills. Pasture sources pasture-raised cattle from farms across Wales and the South West, alongside vegetables, herbs, and microgreens grown at its own no-dig organic site, Buttercliffe Farm, just outside Bristol.",
+        "Individual steaks (from £24.00 for a 250g Rump up to £48.00 for a 600g T-Bone) include a choice of house sauce (Béarnaise, Blue Cheese, Classic Peppercorn, Beef Fat Garlic Butter, Whiskey Teriyaki, or Chimichurri). Sharing House Cuts (Tomahawk and Porterhouse at £12.00/100g; Châteaubriand at £15.00/100g) are weighed individually from the daily blackboard and include two sides and two sauces."
+      ],
+      "bullets": [
+        "Pasture also operates sister venues including Prime by Pasture (burger bar, deli, and butcher in Bristol) and Parallel (small plates in Cardiff), plus Pasture Butchers online nationwide delivery.",
+        "Reservations are strongly recommended for evenings and Sunday lunch across all three cities."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegetarian, Gluten-Free & Halal Guidance",
+      "paragraphs": [
+        "Pasture offers a thoughtful meat-free selection including Beetroot Tartare (£10.50), Coal-Roasted Aubergine (£18.95), Mushroom Stroganoff Pie (£19.50), Mushroom Croquettes, and fire-cooked vegetable sides. Note that Beef Fat Chips, Mac & Cheese (bacon crumb), and Grilled Mushrooms (beef-fat butter) are not vegetarian.",
+        "Pasture states that its beef is not halal-certified, though other meat options such as lamb or chicken may be available — guests with halal requirements should contact their chosen branch ahead of dining. Calorie counts are not published on Pasture's standard online menus."
+      ],
+      "bullets": [
+        "Plain grilled steaks and selected sides (Seasonal Greens, Ember Baked Potato, Coal-Baked Sweet Potato) contain no gluten ingredients; always alert your server to allergies or coeliac requirements.",
+        "Children's menus and high chairs are available for family dining."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Pasture cost?",
+      "answer": "An à la carte steak meal with a side typically costs £45–£70 per person before drinks. Individual steaks range from £24.00 (250g Rump) to £35.00 (200g Fillet) and include a sauce, sides are £5.95–£6.95, and desserts are £10.50. Sharing House Cuts start from £12.00 per 100g and include two sides and two sauces."
+    },
+    {
+      "question": "Where are Pasture restaurants located in the UK?",
+      "answer": "Pasture operates three flagship steakhouse restaurants in the UK: Bristol (2 Portwall Lane, Redcliffe), Cardiff (8–10 High Street), and Birmingham (15 Colmore Row). The group also runs Prime by Pasture in Bristol and Parallel in Cardiff."
+    },
+    {
+      "question": "Does Pasture serve a Sunday Roast?",
+      "answer": "Yes. Pasture serves Sunday lunch until 5:00pm, featuring Dry-Aged Rump of Beef (£27.00), Fire-Roast Chicken (£26.00), Mushroom Stroganoff Pie (£19.50), and sharing Slow-Cooked Lamb Shoulder (£28.00 per person, min 2), all accompanied by Yorkshire puddings, roast potatoes, seasonal vegetables, and bottomless gravy."
+    },
+    {
+      "question": "Is Pasture beef halal?",
+      "answer": "No. Pasture confirms that its dry-aged beef is not halal-certified. Diners seeking halal options should contact their chosen branch directly to confirm sourcing for poultry, lamb, or fish dishes."
+    },
+    {
+      "question": "Does Pasture have vegetarian and vegan options?",
+      "answer": "Yes. Meat-free choices include Beetroot Tartare (£10.50), Fire-Roasted Padron Peppers (£7.00), Mushroom Croquettes (£8.00), Coal-Roasted Aubergine (£18.95), Mushroom Stroganoff Pie (£19.50), and several vegetable sides. Vegans should confirm dairy-free preparations with staff before ordering."
+    },
+    {
+      "question": "Does Pasture publish calorie counts on its menu?",
+      "answer": "No. As a three-site independent UK steakhouse group, Pasture does not publish calorie counts on its online menus. Full allergen information is available on request in-restaurant."
+    }
+  ],
+  "locations": {
+    "summary": "Pasture operates 3 flagship UK steakhouses in Bristol, Cardiff, and Birmingham. Opening hours vary slightly by branch, typically running 12:00 PM–9:30 PM Monday to Wednesday, 11:45 AM–10:00 PM Thursday to Saturday, and 11:45 AM–8:00 PM on Sundays.",
+    "branches": [
+      "2 Portwall Lane, Redcliffe, Bristol, BS1 6NB — Original 2018 flagship near St Mary Redcliffe Church.",
+      "8–10 High Street (Heol Fawr), Cardiff, CF10 1BB — Central Cardiff restaurant opposite Cardiff Castle.",
+      "15 Colmore Row, Birmingham, B3 2BH — Largest Pasture site, set in a former Barclays Bank building in the Colmore Business District."
+    ]
+  },
+  "relatedSlugs": [
+    "hawksmoor",
+    "blacklock",
+    "miller-and-carter",
+    "flat-iron"
+  ],
+  "sources": [
+    "https://pasturerestaurant.com/",
+    "https://menulookup.uk/pasture-menu/",
+    "https://www.pasturebutchers.com/",
+    "https://www.sevenrooms.com/reservations/pasturebirmingham"
+  ],
+  "stats": {
+    "totalItems": 49,
+    "totalSections": 6,
+    "minPrice": 5,
+    "maxPrice": 75,
+    "avgMainPrice": 21.63,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 20,
+    "veganCount": 3,
+    "gfCount": 13
+  }
+}

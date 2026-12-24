@@ -1,0 +1,809 @@
+{
+  "slug": "blacklock",
+  "legacySlug": null,
+  "name": "Blacklock",
+  "cuisine": "Steakhouses & American BBQ",
+  "cuisineSlug": "steakhouses-and-american-bbq",
+  "subCuisines": [
+    "British Chophouse",
+    "Steakhouse",
+    "Sunday Roast"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£30–£45",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Blacklock UK Menu & Prices (2026): Chops, Steaks & Sunday Roast | MenuFinder",
+  "metaDescription": "Browse the latest Blacklock UK menu with verified GBP prices across London, Manchester & Birmingham: skinny chops, All In platter, dry-aged steaks & Sunday roast.",
+  "summary": "Blacklock is a modern British chophouse and steakhouse group founded in Soho in 2015, now operating seven UK restaurants across London (Soho, City, Shoreditch, Covent Garden, Canary Wharf), Manchester, and Birmingham. Known for charcoal-grilled Cornish meat from butcher Philip Warren, skinny chops cost £8.00 each, dry-aged steaks run from £16.00 to £25.00, the signature 'All In' sharing feast is £28.00 per person, and its famous Sunday roasts start from £25.00.",
+  "sections": [
+    {
+      "id": "pre-chop-bites-and-starters",
+      "title": "Pre-Chop Bites & Starters",
+      "description": "Quick £2.00 table nibbles and hearty British chophouse starters designed to open your meal.",
+      "items": [
+        {
+          "name": "Blacklock Potted Meats & Kimchi",
+          "description": "Pre-chop bite of house potted meats topped with tangy kimchi.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Egg & Anchovy",
+          "description": "Savoury pre-chop bite pairing soft egg and salty anchovy.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cheese & Pickle",
+          "description": "Classic British pre-chop bite of mature cheese and pickle.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mushrooms on Toast",
+          "description": "Creamy garlicky mushrooms piled onto toasted sourdough.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pig's Head on Toast",
+          "description": "Slow-braised crispy pig's head served on toast with pickled chillies and Blacklock Gravy.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Smoked Beef Ribs (Sunday Starter)",
+          "description": "Slow-smoked beef ribs served with a crisp winter slaw.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "Crayfish Cocktail",
+          "description": "Chilled British crayfish cocktail served with buttered toast soldiers for mopping.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "chops-and-all-in",
+      "title": "Skinny Chops & All In",
+      "description": "Blacklock's signature skinny chops pressed under vintage cast-iron Blacklock irons over open charcoal, plus the sharing All In feast.",
+      "items": [
+        {
+          "name": "Pork Loin Chop",
+          "description": "Skinny British pork loin chop grilled blushing pink over charcoal.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pork Rib Chop",
+          "description": "Charcoal-grilled skinny pork rib chop seared under vintage Blacklock irons.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lamb Cutlet",
+          "description": "Tender Cornish lamb cutlet grilled over live coals.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb T-Bone",
+          "description": "Mini lamb T-bone chop chargrilled to order.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "All In (Per Person, 2 or More)",
+          "description": "Pre-chop bites followed by a pile of beef, pork, and lamb skinny chops on charcoal-grilled flatbreads with one side per person.",
+          "priceText": "£28.00",
+          "priceMin": 28,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular",
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steaks-and-big-chops",
+      "title": "Dry-Aged Steaks & Big Chops",
+      "description": "Grass-fed Cornish beef dry-aged for up to 55 days. Big Chops are door-stop thick sharing cuts priced per 100g (sizes listed daily on the restaurant pillars).",
+      "items": [
+        {
+          "name": "Denver Steak",
+          "description": "Richly marbled butcher's cut dry-aged up to 55 days and seared over charcoal.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Bavette Steak",
+          "description": "Full-flavoured flank cut chargrilled and sliced to order.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rump Cap Steak",
+          "description": "Juicy picanha-style rump cap cut from native-breed Cornish cattle.",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sirloin Steak",
+          "description": "55-day dry-aged British sirloin cooked over live charcoal.",
+          "priceText": "£22.00",
+          "priceMin": 22,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sixth Rib-Eye Steak",
+          "description": "Marbled dry-aged rib-eye cut from the sixth rib for deep beef flavour.",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Blacklock Fillet Steak",
+          "description": "Tender dry-aged British beef fillet grilled over open coals.",
+          "priceText": "£25.00",
+          "priceMin": 25,
+          "priceMax": 25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bone-in Sirloin (Big Chop — per 100g)",
+          "description": "Thick-cut sharing bone-in sirloin sold by weight (priced per 100g).",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing",
+            "Priced per 100g"
+          ]
+        },
+        {
+          "name": "Prime Rib (Big Chop — per 100g)",
+          "description": "Thick-cut bone-in prime rib for two or more to share (priced per 100g).",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing",
+            "Priced per 100g"
+          ]
+        },
+        {
+          "name": "Porterhouse (Big Chop — per 100g)",
+          "description": "Sharing bone-in porterhouse combining sirloin and fillet (priced per 100g).",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing",
+            "Priced per 100g"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "title": "Mains",
+      "description": "Chophouse burgers, daily pies, steak sandwiches, salads, and Blacklock's meat-free cauliflower chop.",
+      "items": [
+        {
+          "name": "The Caesar Salad (With Optional Steak)",
+          "description": "Crisp chophouse Caesar salad (£12.00 on its own or £20.00 topped with sliced steak).",
+          "priceText": "£12.00–£20.00",
+          "priceMin": 12,
+          "priceMax": 20,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Blacklock Burger",
+          "description": "Double cheeseburger made with dry-aged beef and onions caramelised in vermouth.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Steak & Stout Pie",
+          "description": "Made daily in limited batches from morning butchery trimmings braised in hearty stout.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Barbecued Cauliflower Chop",
+          "description": "Thick cauliflower steak grilled slowly over open coals with rosemary and garlic butter.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Steak Sarnie",
+          "description": "Blacklock's take on the classic steak-on-white sandwich with a mustard kick.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sunday-roasts",
+      "title": "Blacklock Sunday Roasts",
+      "description": "Whole joints roasted over open coals and English oak every Sunday, served with Yorkshire pudding, duck fat roast potatoes, seasonal vegetables, and Blacklock Gravy.",
+      "items": [
+        {
+          "name": "Barbecued Cauliflower Chop Roast",
+          "description": "Flame-grilled cauliflower chop served with all the meat-free Sunday roast trimmings.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "21 Day Aged Pork Loin Roast",
+          "description": "Oak-roasted Cornish pork loin with Yorkshire pudding, duck fat roast potatoes, vegetables, and gravy.",
+          "priceText": "£25.00",
+          "priceMin": 25,
+          "priceMax": 25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "28 Day Aged Lamb Leg Roast",
+          "description": "Slow-roasted dry-aged lamb leg with full traditional Sunday trimmings and mint sauce.",
+          "priceText": "£26.00",
+          "priceMin": 26,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday only"
+          ]
+        },
+        {
+          "name": "55 Day Aged Beef Rump Roast",
+          "description": "Whole-joint dry-aged beef rump roasted over coals with Yorkshire pudding, roast potatoes, and gravy.",
+          "priceText": "£27.00",
+          "priceMin": 27,
+          "priceMax": 27,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday only",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sunday All In (Per Person, 2 or More)",
+          "description": "Sharing roast feast combining beef, lamb, and pork roasts with all the Sunday trimmings.",
+          "priceText": "£28.00",
+          "priceMin": 28,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday only",
+            "Signature",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Sunday Sirloin Special",
+          "description": "Door-stop thick native-breed sirloin roast served with all traditional Sunday trimmings.",
+          "priceText": "£33.00",
+          "priceMin": 33,
+          "priceMax": 33,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-sauces",
+      "title": "Sides & Sauces",
+      "description": "All regular chophouse sides are £5.00 each, alongside £2.00–£3.00 house sauces and table pleasers.",
+      "items": [
+        {
+          "name": "Chilli Hollandaise / Green Sauce / Béarnaise",
+          "description": "House-made steak and chop sauces (priced per pot).",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Blacklock Gravy / Chop Sauce",
+          "description": "Rich house chophouse gravy or signature chop sauce.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bread & Gravy",
+          "description": "Crusty bread served with a generous jug of Blacklock Gravy for dipping.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Beef Dripping Chips",
+          "description": "Thick-cut chips cooked in savoury beef dripping.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "10 Hour Ash Roasted Sweet Potato",
+          "description": "Whole sweet potato slow-roasted for ten hours in glowing embers.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Creamed Spinach",
+          "description": "Rich, meltingly tender creamed spinach.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Broccoli & Walnut Salad",
+          "description": "Charred broccoli tossed with crunchy toasted walnuts.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chop House Salad / Winter Slaw",
+          "description": "Crisp chophouse green salad or seasonal slaw.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Marrow Spread",
+          "description": "Rich roasted bone marrow whipped with garlic for spreading over chops or bread.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Cauliflower & Four Cheeses (Sunday Side)",
+          "description": "Bubbling four-cheese baked cauliflower gratin served on Sundays.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sunday only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puddings-and-drinks",
+      "title": "Puddings & House Drinks",
+      "description": "Blacklock's famous tableside White Chocolate Cheesecake alongside house beers from Harbour Brew Co. and signature cocktails.",
+      "items": [
+        {
+          "name": "White Chocolate Cheesecake with Seasonal Berries",
+          "description": "Scooped tableside from a giant dish with a 'say when' portion control approach.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bowl of Ice Cream",
+          "description": "Daily changing selection of artisan ice cream flavours.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blacklock Lager (4% ABV)",
+          "description": "Crisp, herbaceous house lager brewed in Cornwall by Harbour Brew Co.",
+          "priceText": "£4.65",
+          "priceMin": 4.65,
+          "priceMax": 4.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Harbour Session IPA (4.3% ABV)",
+          "description": "Refreshing hazy modern IPA brewed in North Cornwall.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soho Negroni",
+          "description": "Coffee-infused Beefeater Gin, Campari, house vermouth blend, and Pedro Ximénez.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Chophouse Martini",
+          "description": "Savoury spin on the classic martini with Beefeater Gin, Cocchi Americano, Manzanilla sherry, and pickle juice.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "all-in-and-butcher-price-monday",
+      "title": "Blacklock 'All In', Butcher Price Monday & Sunday Roast",
+      "paragraphs": [
+        "Founded by former Hawksmoor staff, Blacklock revives the traditional 17th-century London chophouse with approachable pricing and grass-fed meat sourced from Cornish farmer and butcher Philip Warren. The headline order for groups of two or more is the 'All In' (£28.00 per person), which includes pre-chop bites, a heaped platter of beef, lamb, and pork skinny chops over charcoal-grilled flatbreads, and a side each.",
+        "Blacklock is also widely known for two weekly rituals: Butcher Price Monday, where big sharing chops and steaks are sold at butcher-counter prices all day on Mondays, and Blacklock Sundays, where whole joints of 55-day aged beef rump (£27.00), 28-day aged lamb leg (£26.00), and 21-day aged pork loin (£25.00) are roasted over English oak and served with Yorkshire puddings and duck fat roast potatoes."
+      ],
+      "bullets": [
+        "Discretionary 12.5% service and hospitality charge is added to all bills and shared among the restaurant team.",
+        "Group feasting menus are available for parties of 10 or more (£45pp Feasting at Ours; £65pp A Perfect Ticket)."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Dietary, Vegetarian & Halal Information",
+      "paragraphs": [
+        "Although Blacklock is a meat-led chophouse, vegetarian diners are catered for with the Barbecued Cauliflower Chop (£14.00, or £18.00 as a meat-free Sunday roast with vegetarian trimmings), Mushrooms on Toast (£8.00), Cheese & Pickle pre-chop bites, and sides including 10 Hour Ash Roasted Sweet Potato and Creamed Spinach. Note that standard chips are cooked in beef dripping and standard Sunday roast potatoes use duck fat.",
+        "Blacklock does not serve halal-certified meat. Plain grilled chops and steaks contain no gluten ingredients, and Blacklock's draught lager and session IPA are gluten-free. Guests with allergies should check the official allergy and nutrition list linked from theblacklock.com/menus/ or speak to their server."
+      ],
+      "bullets": [
+        "Calories are not printed on Blacklock's standard online web menus; nutritional and allergen details are provided via their allergen portal and in-restaurant.",
+        "Walk-ins are welcomed at all sites, though booking well in advance is strongly advised for Sunday roasts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Blacklock cost?",
+      "answer": "Most diners spend £30–£45 per person before drinks and the 12.5% service charge. The signature All In sharing feast is £28.00 per person (including pre-chop bites, mixed chops, and a side), individual dry-aged steaks cost £16.00–£25.00, sides are £5.00 each, and the White Chocolate Cheesecake is £8.00."
+    },
+    {
+      "question": "What is included in Blacklock's 'All In'?",
+      "answer": "For £28.00 per person (minimum two people), the All In includes a selection of pre-chop bites followed by a generous pile of beef, lamb, and pork skinny chops served on charcoal-grilled flatbreads, plus one £5.00 side dish per person. On Sundays, the Sunday All In (£28.00 per person) serves beef, lamb, and pork roasts with all trimmings."
+    },
+    {
+      "question": "How much is Blacklock's Sunday Roast?",
+      "answer": "Blacklock's Sunday Roasts cost £25.00 for 21-day aged pork loin, £26.00 for 28-day aged lamb leg, £27.00 for 55-day aged beef rump, £18.00 for the vegetarian Barbecued Cauliflower Chop Roast, or £28.00 per person for the Sunday All In sharing roast (minimum two guests). A Sirloin Special roast is £33.00 per person."
+    },
+    {
+      "question": "Is Blacklock halal?",
+      "answer": "No. Blacklock's British beef, lamb, and pork from Philip Warren in Cornwall are not halal-certified, and pork is cooked across the same charcoal grills."
+    },
+    {
+      "question": "Does Blacklock have vegetarian or gluten-free options?",
+      "answer": "Yes. Vegetarian options include the Barbecued Cauliflower Chop (£14.00 weekday / £18.00 Sunday roast), Mushrooms on Toast (£8.00), Ash Roasted Sweet Potato, and Creamed Spinach. Plain grilled steaks and chops contain no gluten ingredients, and Blacklock Lager and Harbour Session IPA are gluten-free, though guests with coeliac disease should confirm cross-contamination protocols with staff."
+    },
+    {
+      "question": "Where are Blacklock's UK restaurants located?",
+      "answer": "Blacklock has seven UK restaurants: five in London (Soho, City, Shoreditch, Covent Garden, and Canary Wharf) plus two regional venues in Manchester (Peter Street) and Birmingham (St Philip's Place / Cathedral Square)."
+    }
+  ],
+  "locations": {
+    "summary": "Blacklock operates 7 chophouses across the UK — 5 in London plus city-centre venues in Manchester and Birmingham. Most branches open daily from 12:00 PM until 10:00 PM–10:30 PM (Sundays 11:45 AM–8:00 PM).",
+    "branches": [
+      "24 Great Windmill Street, Soho, London, W1D 7LG — The original basement chophouse in the heart of Soho.",
+      "13 Philpot Lane, City of London, EC3M 8AA — City venue close to Monument and Fenchurch Street.",
+      "28–30 Rivington Street, Shoreditch, London, EC2A 3DZ — Ground-level East London chophouse in a former furniture warehouse.",
+      "16A Bedford Street, Covent Garden, London, WC2E 9HE — West End site popular for pre- and post-theatre dining.",
+      "37 Peter Street, Manchester, M2 5GB — Blacklock's first venue outside London, set in a Grade II-listed basement.",
+      "4 St Philip's Place, Birmingham, B3 2PP — Cathedral Square chophouse in central Birmingham."
+    ]
+  },
+  "relatedSlugs": [
+    "hawksmoor",
+    "flat-iron",
+    "miller-and-carter",
+    "smokestak"
+  ],
+  "sources": [
+    "https://theblacklock.com/menus/",
+    "https://theblacklock.com/restaurants/",
+    "https://theblacklock.com/sunday-roast/",
+    "https://www.ezmenus.co.uk/menu/blacklock/"
+  ],
+  "stats": {
+    "totalItems": 48,
+    "totalSections": 7,
+    "minPrice": 2,
+    "maxPrice": 33,
+    "avgMainPrice": 17.08,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": false,
+    "hasGlutenFree": true,
+    "vegetarianCount": 11,
+    "veganCount": 0,
+    "gfCount": 16
+  }
+}
