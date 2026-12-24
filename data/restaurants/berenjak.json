@@ -1,0 +1,733 @@
+{
+  "slug": "berenjak",
+  "legacySlug": null,
+  "name": "Berenjak",
+  "cuisine": "Kebabs & Middle Eastern",
+  "cuisineSlug": "kebabs-and-middle-eastern",
+  "subCuisines": [
+    "Persian",
+    "Iranian",
+    "Charcoal Kababs"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£45–£75",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Berenjak London Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Browse the 2026 Berenjak London menu (Soho, Borough & Mayfair) with 37 Persian dishes, verified GBP prices, halal kababs, mazeh, khoresht stews, and feast menus.",
+  "summary": "Berenjak is a Michelin Bib Gourmand-winning Persian kababi founded by Kian Samyani with JKS Restaurants, operating three London restaurants in Soho, Borough Market, and Mayfair. Inspired by Tehran's hole-in-the-wall kabab houses, the menu centres on clay-baked taftoon and sangak breads (£4.50–£5.00), mazeh dips (£8.50–£14.00), charcoal-grilled halal kababs (£19.00–£45.00), and slow-cooked khoresht stews (£21.00–£28.00), alongside a £58 per person dine-in Persian Feast Menu.",
+  "sections": [
+    {
+      "id": "noon-o-mazeh",
+      "title": "Noon o Mazeh (Breads & Small Plates)",
+      "description": "Clay tanoor-baked flatbreads, strained yoghurt dips, smoky coal-cooked aubergine dishes, and sharing starters. Lower prices reflect Soho dine-in; upper prices reflect London delivery/pickup.",
+      "items": [
+        {
+          "name": "Taftoon",
+          "description": "Clay tanoor-baked sourdough seeded Persian flatbread.",
+          "priceText": "£4.50–£5.00",
+          "priceMin": 4.5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sangak",
+          "description": "Traditional whole wheat Persian flatbread baked on hot pebbles.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mast o Musir",
+          "description": "Strained yoghurt and goats' curd blended with Persian shallots and cold-pressed rapeseed oil.",
+          "priceText": "£8.50–£9.50",
+          "priceMin": 8.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mast o Khiar",
+          "description": "Strained yoghurt with diced cucumber, dried mint, and sweet green raisins.",
+          "priceText": "£8.50–£9.50",
+          "priceMin": 8.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Black Chickpea Hummus",
+          "description": "Black chickpeas blended with sunflower seed 'tahini', walnuts, and somagh.",
+          "priceText": "£8.50–£10.00",
+          "priceMin": 8.5,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mirza Ghasemi",
+          "description": "Coal-cooked smoky aubergine mashed with garlic, tomato, and St Ewes Farm eggs.",
+          "priceText": "£9.50–£10.50",
+          "priceMin": 9.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Panir Sabzi",
+          "description": "Bulgarian white cheese served with radish, walnuts, spring onions, and fresh herbs.",
+          "priceText": "£8.50–£9.50",
+          "priceMin": 8.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kashk e Bademjoon",
+          "description": "Coal-cooked aubergine with whey, walnuts, dried mint, and crispy fried onions (whey-free vegan option available on request).",
+          "priceText": "£9.50–£10.50",
+          "priceMin": 9.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Black Truffle Olivieh",
+          "description": "Corn-fed halal chicken mayonnaise salad with potato, egg, salted cucumber, and black truffle.",
+          "priceText": "£10.00–£11.50",
+          "priceMin": 10,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Baal e Morgh",
+          "description": "Charcoal-grilled halal chicken wings glazed with red pepper paste and lemon.",
+          "priceText": "£11.00–£14.00",
+          "priceMin": 11,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kababs",
+      "title": "Charcoal-Grilled Kababs",
+      "description": "Halal meats skewered and grilled over mangal charcoal. Dine-in kababs are served à la carte (order House Rice separately); delivery/pickup prices include buttery saffron rice, grilled tomato, and grilled pepper.",
+      "items": [
+        {
+          "name": "Koobideh Kabab",
+          "description": "Signature minced lamb shoulder kabab seasoned with grated onion and cracked black pepper.",
+          "priceText": "£21.00–£26.00",
+          "priceMin": 21,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Jujeh Kabab",
+          "description": "Boneless chicken breast marinated in saffron, lemon, yoghurt, and tomato, grilled over coals.",
+          "priceText": "£22.00–£28.00",
+          "priceMin": 22,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Jujeh Kabab Tond",
+          "description": "Spicy poussin on the bone marinated in chilli, garlic, somagh, and red pepper paste.",
+          "priceText": "£29.00–£30.00",
+          "priceMin": 29,
+          "priceMax": 30,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Barreh Kabab Tond",
+          "description": "Spicy lamb rump chunks marinated in chilli, tarragon, and yoghurt.",
+          "priceText": "£39.00",
+          "priceMin": 39,
+          "priceMax": 39,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Chenjeh Kabab",
+          "description": "Prime lamb tenderloin marinated with onion, saffron, and cracked black pepper.",
+          "priceText": "£45.00",
+          "priceMin": 45,
+          "priceMax": 45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jigar",
+          "description": "Mangal-grilled lamb liver and sweetbread served with onion salad and lavash bread.",
+          "priceText": "£19.00",
+          "priceMin": 19,
+          "priceMax": 19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "khoresht",
+      "title": "Khoresht (Persian Stews)",
+      "description": "Traditional slow-simmered Iranian stews designed to share alongside saffron rice.",
+      "items": [
+        {
+          "name": "Ghaimeh Bademjoon",
+          "description": "Vegan aubergine, tomato, and yellow split pea stew infused with dried lime (option to add braised lamb shoulder for +£3.00).",
+          "priceText": "£21.00",
+          "priceMin": 21,
+          "priceMax": 21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ghormeh Sabzi",
+          "description": "Slow-cooked halal lamb shoulder stew with fenugreek, mixed herbs, dried lime, and kidney beans.",
+          "priceText": "£26.00–£28.00",
+          "priceMin": 26,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ghalieh Mahi",
+          "description": "Southern Iranian sea bream fillet stew with green chilli, tamarind, tomato, and pickled garlic.",
+          "priceText": "£28.00",
+          "priceMin": 28,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sofreh",
+      "title": "Sofreh (Rice, Salads & Pickles)",
+      "description": "Accompaniments for the table — all sides can be prepared vegan on request.",
+      "items": [
+        {
+          "name": "House Saffron Rice",
+          "description": "Steamed saffron rice finished with salted butter and crispy tahdig rice (add zereshk barberries for +£2.50).",
+          "priceText": "£7.00–£7.50",
+          "priceMin": 7,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Shirazi Salad",
+          "description": "Finely chopped cucumber, tomato, and red onion salad dressed with lemon, dried mint, and somagh.",
+          "priceText": "£7.00–£7.50",
+          "priceMin": 7,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Balal",
+          "description": "Chargrilled corn on the cob seasoned with chilli, lime, and chives.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sibzamini",
+          "description": "Crisp fried potatoes served with sauce kordi and strained yoghurt.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Khiarshoor",
+          "description": "Traditional salt-brined pickled cucumbers with fresh dill.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Torshi Haftebijar",
+          "description": "House-pickled cauliflower, carrot, and cabbage in spiced vinegar.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Torshi Phel Phel",
+          "description": "Chopped pickled green chillies with malt vinegar, mint, and angelica.",
+          "priceText": "£1.00–£4.00",
+          "priceMin": 1,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Zereshk (Sautéed Barberries)",
+          "description": "Tart sautéed Persian barberries with onions and saffron to top saffron rice.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Berenjak Crunchy Rice Snack",
+          "description": "Signature deep-fried golden crunchy rice snack that inspired the restaurant's name.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "feast-and-bundles",
+      "title": "Feast Menus & Meal Bundles",
+      "description": "Group dine-in feast menus and Berenjak London delivery/pickup bundles.",
+      "items": [
+        {
+          "name": "Dine-In Persian Feast Menu (Per Person)",
+          "description": "Sharing feast featuring taftoon bread, mazeh dips, charcoal-grilled kababs, saffron rice, and sides (vegetarian substitution with Ghaimeh Bademjoon available).",
+          "priceText": "£58.00",
+          "priceMin": 58,
+          "priceMax": 58,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Meal for One (Delivery / Pickup)",
+          "description": "One taftoon flatbread, any one mazeh starter or dip, and any one kabab with saffron rice.",
+          "priceText": "£39.00",
+          "priceMin": 39,
+          "priceMax": 39,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Delivery"
+          ]
+        },
+        {
+          "name": "Vegan Meal for One (Delivery / Pickup)",
+          "description": "One taftoon flatbread, black chickpea hummus, Ghaimeh Bademjoon stew with saffron rice, and Shirazi salad.",
+          "priceText": "£36.00–£37.00",
+          "priceMin": 36,
+          "priceMax": 37,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Delivery"
+          ]
+        },
+        {
+          "name": "Meal for Two (Delivery / Pickup)",
+          "description": "One taftoon flatbread, choice of one starter, two main kababs or stews, and one side.",
+          "priceText": "£66.00",
+          "priceMin": 66,
+          "priceMax": 66,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Delivery"
+          ]
+        },
+        {
+          "name": "Family Feast for Four (Delivery / Pickup)",
+          "description": "Four taftoon breads, four starters or dips, four main dishes, and four sides.",
+          "priceText": "£150.00",
+          "priceMin": 150,
+          "priceMax": 150,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Delivery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aperitifs-and-cocktails",
+      "title": "Aperitifs & Persian Cocktails",
+      "description": "House cocktails inspired by Persian sharbats, pomegranates, and botanicals (non-alcoholic sharbats and traditional doogh yoghurt drinks are also served in-restaurant).",
+      "items": [
+        {
+          "name": "Watermelon Shumpine",
+          "description": "Vodka, red verjus, and sparkling watermelon fizz.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bergamot Negroni",
+          "description": "Gin, Campari, sweet vermouth, and fragrant bergamot.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jewelled Negroni",
+          "description": "Berenjak's signature pomegranate gin stirred with sweet vermouth and Campari.",
+          "priceText": "£11.00–£12.00",
+          "priceMin": 11,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spiked Sharbat",
+          "description": "Gin, fresh lemon, traditional elderflower sharbat cordial, and soda.",
+          "priceText": "£11.00–£12.00",
+          "priceMin": 11,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "booking-and-dining-tips",
+      "title": "Booking Policies, Walk-Ins & London Locations",
+      "paragraphs": [
+        "Berenjak now operates three London sites — Soho (the original Michelin Bib Gourmand kababi on Romilly Street), Borough (a larger townhouse-inspired restaurant beside Borough Market), and Mayfair (80 Duke Street). Reservations open four weeks in advance exclusively online, and all London restaurants are cashless with a discretionary 15% service charge.",
+        "Walk-in seats are held at the counter on a first-come, first-served basis with a virtual queue at peak times. Note that dinner reservations at Berenjak Mayfair require a £60 per person redeemable deposit, and Mayfair welcomes guests aged 16+ only (Soho and Borough welcome children until 7:00pm)."
+      ],
+      "bullets": [
+        "Dine-in desserts (not listed on delivery portals) include the signature Baklava Ice Cream Sandwich, Persian Tea Ice Cream Sundae, and traditional Faloodeh.",
+        "Order House Saffron Rice (£7.00) separately when dining in, as à la carte kababs do not automatically include rice.",
+        "All three London sites are closed on Sundays."
+      ]
+    },
+    {
+      "id": "halal-vegan-and-gf",
+      "title": "Halal Certification, Gluten-Free & Vegan Dining",
+      "paragraphs": [
+        "Berenjak confirms in its official London FAQs that all three UK restaurants (Soho, Borough, and Mayfair) serve halal meat. The menu is also notably gluten-free friendly: almost every mazeh dip, kabab, stew, and rice dish is naturally free of gluten ingredients, with the exception of tanoor breads (though flour is used in the kitchens so zero trace cannot be guaranteed).",
+        "Vegan diners can enjoy Taftoon and Sangak breads, Black Chickpea Hummus, whey-free Kashk e Bademjoon, Ghaimeh Bademjoon stew (£21.00), and all sofreh sides prepared vegan. Berenjak does not publish calorie counts on its UK menus."
+      ],
+      "bullets": [
+        "100% halal meat across Soho, Borough, and Mayfair.",
+        "Sesame, garlic, and onion are widely used across the kitchen; inform your server of any allergies on arrival."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Berenjak London halal?",
+      "answer": "Yes. Berenjak serves halal meat at all three of its London restaurants (Soho, Borough, and Mayfair). Guests should still flag any dietary requirements with their server when ordering, and note that alcohol is served on the premises."
+    },
+    {
+      "question": "How much does dinner at Berenjak cost?",
+      "answer": "Expect to spend £45–£75 per person when dining in, including breads (£4.50), sharing mazeh (£8.50–£11.00), a charcoal-grilled kabab (£21–£45) with saffron rice (£7.00), drinks, and the discretionary 15% service charge. The dine-in Persian Feast Menu costs around £58 per person."
+    },
+    {
+      "question": "How many Berenjak restaurants are in London in 2026?",
+      "answer": "Berenjak operates three London locations: Berenjak Soho (27 Romilly Street, W1D 5AL), Berenjak Borough (1 Bedale Street, SE1 9AL), and Berenjak Mayfair (80 Duke Street, W1K 6JQ). All three are closed on Sundays."
+    },
+    {
+      "question": "Does Berenjak accept walk-ins or require a deposit?",
+      "answer": "Berenjak holds walk-in counter seats at all London locations using a virtual waitlist during busy periods. Online bookings open one month ahead; dinner bookings at Berenjak Mayfair require a £60 per person redeemable deposit, and arriving with fewer guests than booked can incur a £50 per absent guest fee."
+    },
+    {
+      "question": "What vegan and gluten-free dishes are on the Berenjak menu?",
+      "answer": "Vegan options include Taftoon and Sangak breads, Black Chickpea Hummus, whey-free Kashk e Bademjoon, Ghaimeh Bademjoon aubergine and split pea stew (£21), Shirazi Salad, and all sofreh sides. Most dishes other than bread are gluten-free, though flour is used in the kitchen."
+    },
+    {
+      "question": "Can you order Berenjak for delivery in London?",
+      "answer": "Yes. Berenjak offers London delivery and pickup via its official Slerp store and Deliveroo (Monday–Friday evenings and Saturdays), with individual kababs from £26–£45 (including saffron rice) and set bundles such as Meal for One (£39) and Meal for Two (£66)."
+    }
+  ],
+  "locations": {
+    "summary": "Berenjak operates three restaurants in central London — Soho, Borough Market, and Mayfair — as part of the JKS Restaurants group. All London sites are closed on Sundays and operate cashless card-only service.",
+    "branches": [
+      "Berenjak Soho (27 Romilly Street, Soho, London, W1D 5AL) — Original Michelin Bib Gourmand Tehran-style kababi; Mon 5:30pm–11pm, Tue–Thu 12–3pm & 5:30–11pm, Fri–Sat 12–11pm.",
+      "Berenjak Borough (1 Bedale Street, Borough Market, London, SE1 9AL) — Two-floor townhouse-style restaurant near London Bridge; Mon–Sat.",
+      "Berenjak Mayfair (80 Duke Street, Mayfair, London, W1K 6JQ) — Third London site with wheelchair-accessible main dining room and terrace (16+ only); Mon–Sat 12–11pm."
+    ]
+  },
+  "relatedSlugs": [
+    "maroush",
+    "comptoir-libanais",
+    "dishoom",
+    "german-doner-kebab"
+  ],
+  "sources": [
+    "https://berenjak.com/locations/soho/menus/",
+    "https://berenjak.com/locations/soho/faqs/",
+    "https://berenjak.com/locations/mayfair/",
+    "https://berenjaklondon.slerp.com/order/store/berenjak-london-berenjak-pre-orders",
+    "https://manuals.plus/m/2a9b31e3f0e00cf88a00575b3bcccc5104e052cc94c90d708aeae90d7f3e0bf6"
+  ],
+  "stats": {
+    "totalItems": 37,
+    "totalSections": 6,
+    "minPrice": 1,
+    "maxPrice": 150,
+    "avgMainPrice": 17.82,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 23,
+    "veganCount": 16,
+    "gfCount": 28
+  }
+}

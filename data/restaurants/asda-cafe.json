@@ -1,0 +1,743 @@
+{
+  "slug": "asda-cafe",
+  "legacySlug": null,
+  "name": "Asda Café",
+  "cuisine": "Supermarket Cafés",
+  "cuisineSlug": "supermarket-cafes",
+  "subCuisines": [
+    "British Café",
+    "All-Day Breakfast",
+    "Family Dining"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£10",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Asda Café UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "View the 2026 Asda Café UK menu with 44 dishes, GBP prices, verified calories, Kids Eat for £1 (no adult spend required), breakfasts, mains, and £1.75 refills.",
+  "summary": "Asda Café operates across over 200 larger Asda superstores in the UK — managed in partnership with Compass Group's One Retail following a £10 million refresh across 180+ sites — and is widely known for offering the lowest-cost family dining among UK supermarkets. Children under 16 eat for £1 all day every day with no adult purchase required, while adult breakfasts start from £3.75–£5.50 in-store (£7.00–£8.50 on Just Eat), hot mains cost £4.50–£6.50, and unlimited hot drinks are available from £1.75.",
+  "sections": [
+    {
+      "id": "breakfast",
+      "title": "Breakfast",
+      "description": "Cooked breakfasts, breakfast baps, wraps, and lighter morning dishes. Price ranges reflect in-store café boards at the lower end and Just Eat UK delivery listings at the upper end.",
+      "items": [
+        {
+          "name": "Full Breakfast",
+          "description": "Two sausages, two bacon rashers, fried egg, plum tomato, hash brown bites, baked beans, and toast.",
+          "priceText": "£5.50–£8.50",
+          "priceMin": 5.5,
+          "priceMax": 8.5,
+          "caloriesText": "741 kcal",
+          "calories": 741,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Small Breakfast",
+          "description": "British sausage and bacon rasher, fried free-range egg, plum tomato, hash brown bites, and baked beans.",
+          "priceText": "£3.75–£7.00",
+          "priceMin": 3.75,
+          "priceMax": 7,
+          "caloriesText": "413 kcal",
+          "calories": 413,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegetarian Breakfast",
+          "description": "Two vegetarian sausages, fried free-range egg, plum tomato, hash brown bites, and baked beans.",
+          "priceText": "£5.25–£7.50",
+          "priceMin": 5.25,
+          "priceMax": 7.5,
+          "caloriesText": "375 kcal",
+          "calories": 375,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Breakfast",
+          "description": "Two plant-based sausages, smashed avocado, plum tomato, hash brown bites, and baked beans.",
+          "priceText": "£5.25–£7.50",
+          "priceMin": 5.25,
+          "priceMax": 7.5,
+          "caloriesText": "387 kcal",
+          "calories": 387,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Wrap",
+          "description": "Soft tortilla wrap filled with British sausage, bacon, cheese, hash brown bites, and baked beans.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "562 kcal",
+          "calories": 562,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Smashed Avocado Toast with Eggs",
+          "description": "Smashed avocado on sourdough toast topped with two fried free-range eggs.",
+          "priceText": "£6.20",
+          "priceMin": 6.2,
+          "priceMax": 6.2,
+          "caloriesText": "413 kcal",
+          "calories": 413,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smashed Avocado on Toast",
+          "description": "Smashed avocado served on toasted sourdough bread.",
+          "priceText": "£4.74",
+          "priceMin": 4.74,
+          "priceMax": 4.74,
+          "caloriesText": "329 kcal",
+          "calories": 329,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bacon Bap",
+          "description": "Cooked British bacon rashers in a buttered soft morning roll.",
+          "priceText": "£2.75–£4.80",
+          "priceMin": 2.75,
+          "priceMax": 4.8,
+          "caloriesText": "325 kcal",
+          "calories": 325,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sausage Bap",
+          "description": "British pork sausages in a buttered soft morning roll.",
+          "priceText": "£2.75–£4.80",
+          "priceMin": 2.75,
+          "priceMax": 4.8,
+          "caloriesText": "403 kcal",
+          "calories": 403,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veggie Sausage Bap",
+          "description": "Vegetarian sausages served in a buttered soft morning roll.",
+          "priceText": "£2.75–£4.80",
+          "priceMin": 2.75,
+          "priceMax": 4.8,
+          "caloriesText": "326 kcal",
+          "calories": 326,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beans on Toast",
+          "description": "Heinz baked beans served on white or wholemeal toast.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "307 kcal",
+          "calories": 307,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pancakes, Berries & Maple",
+          "description": "Three warm pancakes topped with maple drizzle and forest fruits.",
+          "priceText": "£4.85",
+          "priceMin": 4.85,
+          "priceMax": 4.85,
+          "caloriesText": "336 kcal",
+          "calories": 336,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Toast with Butter",
+          "description": "Two slices of white or wholemeal toast served with butter.",
+          "priceText": "£1.00–£1.70",
+          "priceMin": 1,
+          "priceMax": 1.7,
+          "caloriesText": "297 kcal",
+          "calories": 297,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "main-meals",
+      "title": "Main Meals & Pizzas",
+      "description": "Hot British café favourites and freshly baked Asda pizzas served from midday.",
+      "items": [
+        {
+          "name": "Fish & Chips",
+          "description": "Hand-battered fish fillet served with chips and mushy or garden peas.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "886 kcal",
+          "calories": 886,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Tikka Masala & Rice",
+          "description": "Chicken tikka pieces in creamy masala sauce served with rice and naan bread.",
+          "priceText": "£5.50–£6.00",
+          "priceMin": 5.5,
+          "priceMax": 6,
+          "caloriesText": "748 kcal",
+          "calories": 748,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Wholetail Scampi, Chips & Peas",
+          "description": "Breaded wholetail scampi served with chips and garden or mushy peas.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Beef Lasagne, Garlic Bread & Salad",
+          "description": "Rich minced beef lasagne served with garlic bread and a side salad.",
+          "priceText": "£5.00–£6.50",
+          "priceMin": 5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Steak & Ale Pie, Mash & Peas",
+          "description": "Classic steak and ale pie served with mashed potato, peas, and gravy.",
+          "priceText": "£5.00–£6.50",
+          "priceMin": 5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sausage, Mash & Gravy",
+          "description": "Pork or vegetarian sausages served with mashed potato, peas, and gravy.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Macaroni Cheese",
+          "description": "Baked macaroni pasta in a creamy cheddar cheese sauce.",
+          "priceText": "£4.75–£6.25",
+          "priceMin": 4.75,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pizza Slice Meal Deal",
+          "description": "Freshly baked slice of pizza with your choice of chips or fries and a regular soft drink.",
+          "priceText": "£5.00–£7.00",
+          "priceMin": 5,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "2 Pizzas & 2 Sides Sharing Deal",
+          "description": "Two 14-inch freshly baked Margherita or Pepperoni pizzas with two sides (available via Asda Café & Just Eat).",
+          "priceText": "£25.00",
+          "priceMin": 25,
+          "priceMax": 25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-bites",
+      "title": "Light Bites & Jacket Potatoes",
+      "description": "Oven-baked jacket potatoes, soups, wraps, and lighter meals for lunchtime stops.",
+      "items": [
+        {
+          "name": "Jacket Potato with Baked Beans",
+          "description": "Fluffy oven-baked jacket potato topped with warm baked beans and served with side salad.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "486 kcal",
+          "calories": 486,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Jacket Potato with Cheddar Cheese",
+          "description": "Oven-baked jacket potato topped with grated cheddar cheese and side salad.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jacket Potato with Tuna Mayo",
+          "description": "Oven-baked jacket potato filled with tuna mayonnaise and served with side salad.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Soup & Bread Roll",
+          "description": "Warm tomato or chicken soup served with a buttered bread roll (featured in the over-60s £1 Winter Warmer deal from November to February).",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Grilled Chicken or Halloumi Wrap",
+          "description": "Toasted flatbread wrap filled with grilled chicken or halloumi and salad.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Fresh Salad Bowl",
+          "description": "Mixed leaf salad topped with choice of chicken, boiled egg, or plant-based protein.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-meals",
+      "title": "Kids Eat for £1 Menu",
+      "description": "Available all day, seven days a week for children under 16 with no adult meal purchase or minimum spend required (limit one meal per child per day; includes a free piece of fruit).",
+      "items": [
+        {
+          "name": "Kids Penne Pasta with Meatballs",
+          "description": "Penne pasta in tomato sauce with meatballs, served with a free piece of fruit (normal list price £3.00–£3.20; £1.00 under Kids Eat for £1).",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Kids Chicken Nuggets Meal",
+          "description": "Breaded chicken nuggets with side and veg plus a free piece of fruit (£1.00 under Kids Eat for £1).",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Kids Fish Fingers Meal",
+          "description": "Golden fish fingers with side and peas or beans plus a free piece of fruit (£1.00 under Kids Eat for £1).",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Kids Margherita Pizza",
+          "description": "Individual cheese and tomato pizza with a free piece of fruit (£1.00 under Kids Eat for £1).",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Kids Cold Pick & Mix Selection",
+          "description": "Kids' sandwich, drink, piece of fruit, yoghurt, and snack treat (£1.00 under Kids Eat for £1; babies under 18 months receive a free Ella's Kitchen pouch with any purchase).",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-cakes",
+      "title": "Sides, Cakes & Snacks",
+      "description": "Quick café sides and bakery treats to pair with a hot drink.",
+      "items": [
+        {
+          "name": "Chips",
+          "description": "Portion of crispy café chips.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Garlic Bread",
+          "description": "Warm toasted slices of garlic bread.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cake Slice",
+          "description": "Selection of counter sponge and traybake slices (such as Victoria sponge, carrot cake, or chocolate fudge cake).",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "372 kcal",
+          "calories": 372,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Scone with Jam & Clotted Cream",
+          "description": "Fruit or plain scone served with strawberry jam and clotted cream.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Toasted Crumpets with Butter",
+          "description": "Two toasted crumpets served with butter.",
+          "priceText": "£0.70–£1.20",
+          "priceMin": 0.7,
+          "priceMax": 1.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Hot & Cold Drinks",
+      "description": "Budget-friendly teas, coffees, unlimited hot drink refills, and chilled soft drinks. Free water refills are available in all Asda Cafés.",
+      "items": [
+        {
+          "name": "Unlimited Hot Drinks (All-Day Refills)",
+          "description": "Unlimited dine-in refills on regular tea or filter coffee all day without needing to buy a meal.",
+          "priceText": "£1.75",
+          "priceMin": 1.75,
+          "priceMax": 1.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Value",
+            "Free Refills"
+          ]
+        },
+        {
+          "name": "Regular Tea",
+          "description": "Mug or pot of English breakfast tea (bring a reusable cup for 25p off).",
+          "priceText": "£1.20–£1.75",
+          "priceMin": 1.2,
+          "priceMax": 1.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Freshly brewed black or white Americano.",
+          "priceText": "£1.95",
+          "priceMin": 1.95,
+          "priceMax": 1.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cappuccino or Latte",
+          "description": "Espresso with steamed milk and foam.",
+          "priceText": "£2.25",
+          "priceMin": 2.25,
+          "priceMax": 2.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Warm creamy hot chocolate.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bottled Soft Drink",
+          "description": "Selection of chilled soft drinks and fruit juices.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "kids-and-community-deals",
+      "title": "Kids Eat for £1, Over-60s Discounts & £10m Café Refresh",
+      "paragraphs": [
+        "Asda Café stands out among UK supermarket cafés for its year-round Kids Eat for £1 policy: children aged 16 and under can choose a hot meal or cold Pick & Mix selection (with a free piece of fruit) for £1 all day, seven days a week, with no adult meal purchase or minimum spend required. During promotional months such as Asda's 60th birthday campaign, the deal has even dropped to 60p.",
+        "In partnership with Compass Group's One Retail, Asda has invested £10 million refreshing over 180 cafés with digital menu boards, table ordering, and freshly baked pizza meal deals."
+      ],
+      "bullets": [
+        "Kids Eat for £1: valid all day every day for under-16s, maximum one meal per child per day, no adult spend needed.",
+        "Free Ella's Kitchen baby food pouch (70g) for children under 18 months with any purchase.",
+        "Over-60s receive 10% off on Wednesdays, plus the seasonal £1 Winter Warmer (tomato or chicken soup, bread and butter, and tea or coffee) running from November through February.",
+        "Free tap water refills at all Asda Cafés and 25p off hot drinks when using a reusable cup."
+      ]
+    },
+    {
+      "id": "pricing-and-allergens",
+      "title": "In-Store vs Just Eat Pricing & Allergen Advice",
+      "paragraphs": [
+        "Many Asda Cafés and Asda Kitchen counters are listed on Just Eat for local delivery and collection. Delivery-platform prices are noticeably higher than in-store café counter prices (for example, £8.50 vs £5.50 for a Full Breakfast), so dining in-store remains significantly cheaper.",
+        "Asda does not publish a single national online allergen PDF for its refreshed café menu; full allergen and calorie charts are displayed on digital boards and held behind the counter at each branch. Because kitchens handle wheat, dairy, eggs, and fish, diners with coeliac disease or severe allergies should speak to an Asda Café colleague before ordering."
+      ],
+      "bullets": [
+        "Vegan options include the Vegan Breakfast (387 kcal), Smashed Avocado on Toast (329 kcal), and Beans on Toast (307 kcal).",
+        "No supermarket purchase is required to use an Asda Café."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do adults have to buy a meal for Asda Café Kids Eat for £1?",
+      "answer": "No. Unlike most UK supermarket and pub deals, Asda Café's Kids Eat for £1 offer has no minimum spend and does not require an adult meal purchase. It runs all day every day for children aged 16 and under (limit one meal per child per day)."
+    },
+    {
+      "question": "How much is a Full English Breakfast at Asda Café?",
+      "answer": "In-store at Asda Café, a Full Breakfast is typically £5.50 (around 741–812 kcal) and a Small Breakfast is £3.75. On Just Eat delivery listings, the same Full Breakfast is priced at £8.50 and Small Breakfast at £7.00."
+    },
+    {
+      "question": "What is Asda Café's Winter Warmer deal for over-60s?",
+      "answer": "From November until the end of February, customers aged 60 and over can buy a £1 Winter Warmer meal consisting of tomato or chicken soup, buttered bread, and a tea or coffee at participating Asda Cafés. Year-round, over-60s also receive 10% off on Wednesdays."
+    },
+    {
+      "question": "How many Asda Cafés are open in the UK in 2026?",
+      "answer": "Asda operates over 200 in-store cafés across England, Scotland, Wales, and Northern Ireland, with more than 180 sites upgraded through a £10 million refurbishment partnership with Compass Group's One Retail."
+    },
+    {
+      "question": "Does Asda Café offer unlimited hot drink refills?",
+      "answer": "Yes, participating Asda Cafés offer unlimited refills on regular tea or filter coffee for £1.75 all day, without requiring a food purchase, as well as free water refills."
+    },
+    {
+      "question": "Can I order Asda Café food on Just Eat?",
+      "answer": "Yes. Many Asda Cafés and Asda Kitchen sites offer delivery and collection exclusively via Just Eat, including breakfasts, pizza meal deals, and hot mains, though platform prices are higher than in-store café prices."
+    }
+  ],
+  "locations": {
+    "summary": "Asda Café operates inside over 200 larger Asda Superstores and Supercentres across the UK (smaller Asda Express stores do not have cafés). Typical café opening hours are 8:30am–5:00pm Monday to Saturday and 10:00am–4:00pm on Sundays.",
+    "branches": [
+      "Asda Eastlands (Ashton New Road, Manchester, M11 4BD) — Major supercentre café near the Etihad Stadium.",
+      "Asda Isle of Dogs (151 East Ferry Road, London, E14 3BT) — East London superstore café with Just Eat delivery.",
+      "Asda Burnden Park (Manchester Road, Bolton, BL3 2QS) — Busy Greater Manchester store café.",
+      "Asda Tunstall (Scotia Road, Stoke-on-Trent, ST6 6AT) — Staffordshire superstore café.",
+      "Asda Coventry (Brade Drive, Walsgrave, Coventry, CV2 2PN) — West Midlands superstore café."
+    ]
+  },
+  "relatedSlugs": [
+    "morrisons-cafe",
+    "tesco-cafe",
+    "sainsburys-cafe",
+    "jd-wetherspoon",
+    "greggs"
+  ],
+  "sources": [
+    "https://www.asda.com/instore/cafe",
+    "https://www.compass-group.co.uk/media/10-million-makeover-planned-for-asda-caf%C3%A9s-in-partnership-with-one-retail/",
+    "https://menuverse.uk/asda-cafe-menu/",
+    "https://www.just-eat.co.uk/restaurants-asda-cafe---tunstall-stoke-on-trent-st6/menu",
+    "https://www.moneysavingexpert.com/deals/kids-eat-free/"
+  ],
+  "stats": {
+    "totalItems": 44,
+    "totalSections": 6,
+    "minPrice": 0.7,
+    "maxPrice": 25,
+    "avgMainPrice": 5.95,
+    "avgCalories": 453,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 23,
+    "veganCount": 7,
+    "gfCount": 6
+  }
+}

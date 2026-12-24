@@ -1,0 +1,829 @@
+{
+  "slug": "ms-cafe",
+  "legacySlug": null,
+  "name": "M&S Café",
+  "cuisine": "Supermarket Cafés",
+  "cuisineSlug": "supermarket-cafes",
+  "subCuisines": [
+    "British Café",
+    "Coffee Shop",
+    "Breakfast & Lunch"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£8–£14",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "M&S Café UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest M&S Café UK menu with verified GBP prices and calorie counts for all-day breakfast rolls, brunch bowls, jackets, toasties, kids' meals, and Fairtrade coffee.",
+  "summary": "Operating over 200 in-store cafés across the UK and Ireland, M&S Café serves all-day British ciabatta breakfast rolls, brunch bowls, jacket potatoes, toasted flatbreads, seasonal toasties, cakes, and 100% Fairtrade barista coffee. Expect £5.50–£7.50 for breakfast rolls and hot lunches, £4.00 for a regular latte (with free plant milks and 50p off with a reusable cup), and £4.50 for the Kids' Munch Menu.",
+  "sections": [
+    {
+      "id": "all-day-breakfast-rolls",
+      "title": "All-Day Breakfast Ciabatta Rolls & Frittata",
+      "description": "Served all day in flagship M&S Cafés using British bacon, sausages, and free-range eggs.",
+      "items": [
+        {
+          "name": "Smoked Bacon, Sausage & Omelette Ciabatta Roll",
+          "description": "British smoked bacon, pork sausage, and free-range omelette in a warm ciabatta roll.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "581 kcal",
+          "calories": 581,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Smoked Bacon Ciabatta Roll",
+          "description": "British smoked dry-cured bacon served in a warm ciabatta roll.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "439 kcal",
+          "calories": 439,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Triple Sausage Ciabatta Roll",
+          "description": "Three British pork sausages served in a warm ciabatta roll.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "563 kcal",
+          "calories": 563,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Halloumi with Tomato Chutney Ciabatta Roll",
+          "description": "Grilled halloumi cheese with sweet tomato chutney in a warm ciabatta roll.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smoked Bacon in a White Gluten-Free Roll",
+          "description": "British gluten-free smoked bacon served in a soft white gluten-free roll.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roasted Courgette & Feta Frittata",
+          "description": "Lower-carb vegetarian frittata with roasted courgette and feta cheese, served with rocket.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "252 kcal",
+          "calories": 252,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brunch-bowls-and-toast",
+      "title": "All-Day Brunch Bowls & Toast",
+      "description": "Warm brunch bowls topped with free-range British poached eggs alongside classic toasted café staples.",
+      "items": [
+        {
+          "name": "Spanish Chorizo & Butter Bean Egg Bowl",
+          "description": "Spiced Spanish chorizo and butter bean stew topped with free-range British poached eggs.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "421 kcal",
+          "calories": 421,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Greek Feta, Chickpea & Red Pepper Egg Bowl",
+          "description": "Warm chickpea and roasted red pepper bowl finished with Greek feta and free-range poached eggs.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "377 kcal",
+          "calories": 377,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        },
+        {
+          "name": "Toast with Jam & Butter",
+          "description": "Two slices of thick-cut toast served with butter and preserve.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Toasted Teacake",
+          "description": "Traditional fruited teacake toasted and served with butter.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunch-flatbreads-jackets-soup",
+      "title": "Lunch: Flatbreads, Jacket Potatoes & Soup",
+      "description": "Toasted flatbreads, soups, and daily-baked jacket potatoes served with rainbow slaw (jackets and soup served from 12:00 PM).",
+      "items": [
+        {
+          "name": "Chicken & Pesto Toasted Flatbread",
+          "description": "British chicken and basil pesto in a warm toasted flatbread.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "463 kcal",
+          "calories": 463,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mediterranean Style Rainbow Veg Flatbread",
+          "description": "Roasted Mediterranean vegetables in a toasted flatbread.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Three Bean Chilli & Avocado Jacket Potato",
+          "description": "Daily-baked jacket potato topped with spiced three-bean chilli and avocado, served with rainbow slaw.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "588 kcal",
+          "calories": 588,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tuna & Sweetcorn Jacket Potato",
+          "description": "Oven-baked jacket potato filled with creamy tuna mayonnaise and sweetcorn, served with rainbow slaw.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cornish Cove Cheddar Jacket Potato",
+          "description": "Oven-baked jacket potato topped with mature Cornish Cove Cheddar and served with rainbow slaw.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "696 kcal",
+          "calories": 696,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Baked Beans Jacket Potato",
+          "description": "Oven-baked jacket potato with baked beans and rainbow slaw (add Cornish Cove Cheddar for +£1.25).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tomato & Basil Soup",
+          "description": "Classic tomato and basil soup (add a ciabatta or gluten-free roll for +£0.75).",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "99 kcal",
+          "calories": 99,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        },
+        {
+          "name": "British Sausage Roll",
+          "description": "Flaky all-butter puff pastry filled with seasoned British pork.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Bowl of Chips",
+          "description": "Warm sharing or side bowl of café chips.",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seasonal-specials-and-toasties",
+      "title": "Toasties & Seasonal Winter Specials",
+      "description": "M&S Café's viral festive toasties, Yorkshire Pudding Wraps, and winter warming soups (availability varies by season and store format).",
+      "items": [
+        {
+          "name": "Slow-Cooked British Beef Yorkshire Pudding Wrap",
+          "description": "Slow-cooked British beef with roasted carrots, greens, horseradish sauce, gravy, and cheese béchamel wrapped in a crispy Yorkshire pudding.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Seasonal",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pigs Under Blankets Yorkshire Pudding Wrap",
+          "description": "British bacon and sausages with greens, port and onion chutney, gravy, and cheese béchamel in a golden Yorkshire pudding wrap.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "806 kcal",
+          "calories": 806,
+          "dietary": [],
+          "tags": [
+            "Seasonal",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Turkey Feast Toastie (Standard or Gluten-Free)",
+          "description": "British roast turkey breast, pork sage and onion stuffing, pulled ham hock, cranberry chutney, Emmental, cheddar, and béchamel sauce.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Seasonal",
+            "Gluten-free option",
+            "Popular"
+          ]
+        },
+        {
+          "name": "French Brie & Cranberry Toastie",
+          "description": "Creamy French brie, melting Emmental, tangy cheddar, and fruity cranberry chutney on toasted bread.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Sweet Caramel Apple Toastie",
+          "description": "Cinnamon-topped brioche-style bread filled with British Bramley apple compote and vanilla custard, served with a caramel dipping pot.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Turkey & Beechwood Smoked Ham Soup",
+          "description": "British turkey and beechwood-smoked ham hock simmered with vegetables and herbs in chicken stock (served from noon).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Gravy Dipping Pot",
+          "description": "Warm rich gravy pot to dip toasties or Yorkshire pudding wraps.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-and-cakes",
+      "title": "Kids' Munch Menu & Cake Counter",
+      "description": "The £4.50 Kids' Munch meal deal (main, snack, and drink plus free fruit) alongside M&S Café's rotating cake station.",
+      "items": [
+        {
+          "name": "Kids' Munch Menu Deal",
+          "description": "Includes a kids' main (such as Kids' Cheese Toastie, Tomato & Basil Soup, Tuna Mayo, or Cheddar Sandwich), a snack, a drink, and a free piece of fruit.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Vegan Lemon & Blueberry Bakewell Slice",
+          "description": "Plant-based Bakewell slice with lemon and blueberry.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Raspberry Clotted Cream Muffin",
+          "description": "Soft bakery muffin filled with raspberry and clotted cream flavours.",
+          "priceText": "£2.25",
+          "priceMin": 2.25,
+          "priceMax": 2.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio & Lemon Bundt Cake",
+          "description": "Individual pistachio and lemon bundt cake from the M&S Café cake station.",
+          "priceText": "£3.75",
+          "priceMin": 3.75,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "barista-coffee-and-hot-drinks",
+      "title": "Barista Coffee & Hot Drinks",
+      "description": "100% Fairtrade Arabica coffee crafted by M&S Master Baristas. Oat, coconut, and soya milk are free; bring a reusable cup for 50p off.",
+      "items": [
+        {
+          "name": "Latte (Regular / Large)",
+          "description": "Smooth Fairtrade espresso with steamed milk (regular 139 kcal).",
+          "priceText": "£4.00–£4.30",
+          "priceMin": 4,
+          "priceMax": 4.3,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Cappuccino (Regular / Large)",
+          "description": "Fairtrade espresso topped with velvety steamed milk and foam (regular 99 kcal).",
+          "priceText": "£4.00–£4.30",
+          "priceMin": 4,
+          "priceMax": 4.3,
+          "caloriesText": "99 kcal",
+          "calories": 99,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Americano (Regular / Large)",
+          "description": "Double shot of 100% Fairtrade Arabica espresso topped with hot water.",
+          "priceText": "£3.50–£3.80",
+          "priceMin": 3.5,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Rich espresso finished with micro-foamed milk (74 kcal).",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "74 kcal",
+          "calories": 74,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Magic Coffee",
+          "description": "Melbourne-inspired small, strong milky coffee made with double ristretto.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Cortado / Macchiato",
+          "description": "Short espresso drinks cut with a dash of steamed milk.",
+          "priceText": "£3.45",
+          "priceMin": 3.45,
+          "priceMax": 3.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Espresso",
+          "description": "Freshly pulled Fairtrade Arabica espresso.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chai Latte",
+          "description": "Spiced sweet chai blended with steamed milk.",
+          "priceText": "£4.40",
+          "priceMin": 4.4,
+          "priceMax": 4.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha / Luxury Mocha",
+          "description": "Espresso with chocolate (£4.50 standard; £4.70 Luxury Mocha with 55% milk or 65% dark chocolate flakes).",
+          "priceText": "£4.50–£4.70",
+          "priceMin": 4.5,
+          "priceMax": 4.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate / Luxury Hot Chocolate",
+          "description": "Creamy hot chocolate (£4.20 standard; £4.50 Luxury Hot Chocolate made with Fairtrade single-origin flakes).",
+          "priceText": "£4.20–£4.50",
+          "priceMin": 4.2,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic or Speciality Tea",
+          "description": "Pot of Fairtrade M&S Gold Tea or speciality loose-leaf/infusion tea.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "matcha-and-iced-drinks",
+      "title": "Matcha, Iced Drinks & Festive Drinks",
+      "description": "PerfectTed matcha lattes, iced coffees, and seasonal sweet drinks.",
+      "items": [
+        {
+          "name": "PerfectTed Matcha Latte (Hot or Iced)",
+          "description": "Ceremonial-grade PerfectTed matcha served hot (122 kcal) or iced with dairy, oat, coconut, or soya milk.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "122 kcal",
+          "calories": 122,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Iced Latte",
+          "description": "Fairtrade espresso poured over ice and cold milk (dairy or free plant milk).",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Butterscotch Gingerbread Latte (Hot or Iced)",
+          "description": "Seasonal espresso latte with butterscotch gingerbread syrup, whipped cream, and all-butter mini fudge pieces.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Malt Ball Hot Chocolate / Malt Ball Milkshake",
+          "description": "Seasonal chocolate drink infused with Malt Ball flavour syrup, chocolate cream, and M&S Malt Balls.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Caramel Apple Iced Matcha",
+          "description": "PerfectTed matcha over ice and oat milk with caramel apple purée, cold foam, and spiced chai powder.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "sparks-rewards-and-savings",
+      "title": "Sparks Coffee Rewards, Reusable Cup Discount & Parent Perks",
+      "paragraphs": [
+        "M&S Café sits at the premium end of UK supermarket cafés, using M&S Foodhall ingredients, British bacon and sausages, and 100% Fairtrade Arabica coffee. Regular visitors can trim costs using Sparks and reusable cup perks.",
+        "Menu breadth varies by store tier: Flagship cafés carry the full range of brunch bowls, jacket potatoes, and seasonal wraps shown here, while smaller Core, Coffee Shop, and Express cafés offer a shorter selection of coffees, rolls, toasties, and cakes."
+      ],
+      "bullets": [
+        "Sparks Coffee Loyalty: Scan your Sparks card in the M&S app to collect a stamp on every hot drink — buy 6 hot drinks and get your 7th free.",
+        "Reusable Cup Discount: Save 50p on any barista hot drink when you bring your own reusable cup.",
+        "Free Plant Milks: Oat, coconut, and soya milk are included at no extra cost.",
+        "Parent & Baby Mornings: Every Tuesday (9:30 AM – 11:30 AM) in selected cafés, Parent Hood Sparks members receive a free slice of cake, pastry, or fruit pot with any hot drink.",
+        "Free Babyccino: Complimentary babyccinos for little ones."
+      ]
+    },
+    {
+      "id": "dietary-allergens-and-calories",
+      "title": "Vegan, Gluten-Free & Calorie Information",
+      "paragraphs": [
+        "Every item on the in-store M&S Café menu displays calorie counts and clear vegetarian and vegan labels. Lighter lunches under 500 kcal include Tomato & Basil Soup (99 kcal), Roasted Courgette & Feta Frittata (252 kcal), Greek Feta, Chickpea & Red Pepper Egg Bowl (377 kcal), and Chicken & Pesto Flatbread (463 kcal).",
+        "Gluten-free choices include Smoked Bacon in a Gluten-Free Roll (£5.50), Tomato & Basil Soup (£5.50) with a gluten-free roll (+75p), and a Gluten-Free Turkey Feast Toastie (£7.50) during the festive season. Because café kitchens handle gluten and nuts, diners with severe allergies should always check the in-store allergen guide."
+      ],
+      "bullets": [
+        "Vegan highlights: Three Bean Chilli & Avocado Jacket Potato (588 kcal), Baked Beans Jacket Potato, Tomato & Basil Soup (99 kcal), and Vegan Lemon & Blueberry Bakewell Slice.",
+        "Store variation: Check mnscafe.co.uk to confirm whether your local branch is a Flagship, Core, Express, or Coffee Shop café."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does M&S Café serve breakfast all day?",
+      "answer": "Yes. M&S Café serves its British ciabatta breakfast rolls (from £5.50) and poached-egg brunch bowls (from £6.75) all day in flagship cafés. M&S Café no longer serves a traditional plated Full English fry-up."
+    },
+    {
+      "question": "How much is a coffee at M&S Café?",
+      "answer": "A regular Latte or Cappuccino costs £4.00 (£4.30 large), an Americano is £3.50 (£3.80 large), a Flat White is £3.95, and a Magic Coffee is £3.45. Bringing a reusable cup saves 50p, and oat, coconut, and soya milk are free."
+    },
+    {
+      "question": "How much is the M&S Café Kids' Munch Menu?",
+      "answer": "The Kids' Munch Menu costs £4.50 and includes a child's main (such as a Kids' Cheese Toastie, Tomato & Basil Soup, or sandwich), a snack, a drink, and a free piece of fruit. M&S Café also occasionally runs 'Kids Eat Free' promotions during UK school holidays with a qualifying adult spend."
+    },
+    {
+      "question": "How does the M&S Sparks coffee loyalty card work?",
+      "answer": "Scan your Sparks card via the M&S app each time you buy a hot drink in an M&S Café, Coffee Shop, or Foodhall coffee counter. After 6 stamps, your 7th hot drink is free."
+    },
+    {
+      "question": "What vegan and gluten-free options does M&S Café offer?",
+      "answer": "Vegan options include the Three Bean Chilli & Avocado Jacket Potato (£7.25), Baked Beans Jacket Potato (£6.50), Tomato & Basil Soup (£5.50), and free plant milks for all coffees and matcha lattes. Gluten-free options include the Smoked Bacon Gluten-Free Roll (£5.50), Tomato & Basil Soup with a gluten-free roll, and the seasonal Gluten-Free Turkey Feast Toastie (£7.50)."
+    },
+    {
+      "question": "Are M&S Café menus the same in every store?",
+      "answer": "No. M&S operates Flagship, Core, Express, and Coffee Shop café formats. Flagship cafés serve the full menu of jackets, brunch bowls, and seasonal wraps, whereas smaller Express and Coffee Shop sites carry a shorter menu of drinks, rolls, toasties, and cakes."
+    }
+  ],
+  "locations": {
+    "summary": "Marks & Spencer operates over 200 M&S Cafés and Coffee Shops inside department stores, retail parks, and larger Foodhalls across the UK and Ireland. Opening hours follow host store times — typically 8:30 AM or 9:00 AM to 5:00 PM or 6:00 PM Monday–Saturday and 10:30 AM or 11:00 AM to 4:30 PM or 5:00 PM on Sundays.",
+    "branches": [
+      "London Marble Arch — 458 Oxford Street, London, W1C 1AP",
+      "Manchester Market Street — 7 Market Street, Manchester, M1 1WT",
+      "Birmingham Bullring — Bullring & Grand Central, Birmingham, B5 4BU",
+      "Bristol Cabot Circus — Bond Street South, Bristol, BS1 3BD",
+      "Edinburgh Gyle — Gyle Shopping Centre, Edinburgh, EH12 9JR",
+      "Cheshire Oaks — Cheshire Oaks Retail Park, Ellesmere Port, CH65 9LA"
+    ]
+  },
+  "relatedSlugs": [
+    "pret-a-manger",
+    "costa-coffee",
+    "caffe-nero",
+    "gails-bakery",
+    "boston-tea-party"
+  ],
+  "sources": [
+    "https://www.marksandspencer.com/food/content/cafe",
+    "https://www.marksandspencer.com/food/content/kids-munch-menu",
+    "https://www.marksandspencer.com/food/content/cafe-rewards",
+    "https://mnscafe.co.uk/",
+    "https://britishmenus.co.uk/ms-cafe-menu/",
+    "https://bakeryinfo.co.uk/finished-goods/loaded-doughnuts-cookie-cups-and-deep-dish-pizza-mands-unveils-bakery-range-for-summer-2026/719467.article"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 1,
+    "maxPrice": 8.5,
+    "avgMainPrice": 6.73,
+    "avgCalories": 480,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 32,
+    "veganCount": 7,
+    "gfCount": 15
+  }
+}

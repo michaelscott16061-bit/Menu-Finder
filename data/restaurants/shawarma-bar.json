@@ -1,0 +1,788 @@
+{
+  "slug": "shawarma-bar",
+  "legacySlug": null,
+  "name": "Shawarma Bar",
+  "cuisine": "Kebabs & Middle Eastern",
+  "cuisineSlug": "kebabs-and-middle-eastern",
+  "subCuisines": [
+    "Levantine",
+    "Rotisserie",
+    "Middle Eastern"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£25–£40",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Shawarma Bar (Berber & Q) London Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the Shawarma Bar Exmouth Market London menu with 43 dishes, verified GBP prices, rotisserie lamb & beef shawarma, mezze, cauliflower shawarma, and set menus.",
+  "summary": "Shawarma Bar is Berber & Q's Levantine rotisserie and grill restaurant at 46 Exmouth Market in Clerkenwell, London, founded by chef Josh Katz. Cooking over wood and charcoal, the kitchen pairs bold mezze and hummus plates (£7.00–£9.90) with signature rotisserie shawarma, grilled meats, and flame-roasted cauliflower (£14.00–£33.50), plus a weekday and weekend £19.50 lunch tasting menu and £35–£43 group sharing spreads.",
+  "sections": [
+    {
+      "id": "breads-and-nibbles",
+      "title": "Breads & Nibbles",
+      "description": "Warm grilled flatbreads, challah, crudités, and marinated olives to accompany mezze and dips.",
+      "items": [
+        {
+          "name": "Pita Bread",
+          "description": "Soft, fluffy grilled pita bread served warm for dipping.",
+          "priceText": "£3.00–£3.30",
+          "priceMin": 3,
+          "priceMax": 3.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Laffa Bread",
+          "description": "Char-grilled Levantine flatbread ideal for wrapping shawarma and scooping hummus.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Challah Bread",
+          "description": "Thick-sliced grilled Middle Eastern enriched bread, available as a side or delivery extra.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crudités",
+          "description": "Crisp seasonal raw vegetables served chilled for dipping into hummus and labneh.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jaffa Spiced Olives",
+          "description": "Lightly spiced olives marinated with chilli, garlic, and Mediterranean herbs.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Marinated Olives & House Pickles",
+          "description": "Assortment of marinated olives and crisp house-fermented Levantine pickles.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "mezze-and-hummus",
+      "title": "Mezze & Hummus",
+      "description": "Vibrant cold and warm Levantine small plates, whipped dips, and signature hummus bowls designed for sharing.",
+      "items": [
+        {
+          "name": "Mixed Mezze Board",
+          "description": "Sharing selection of tahini with fermented chilli, wild spinach borani, aubergine salad, marinated olives, and labneh with chilli oil, served with grilled laffa.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hummus 'Masabacha'",
+          "description": "Creamy house hummus topped with warm spiced chickpeas, vibrant green zhug, and tahini.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hummus with Lamb Ragu",
+          "description": "Silky hummus topped with slow-braised spiced lamb ragu, toasted pine nuts, tangy amba, and fresh parsley.",
+          "priceText": "£9.00–£9.90",
+          "priceMin": 9,
+          "priceMax": 9.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Iraqi Hummus",
+          "description": "House hummus loaded with fried aubergine, mango amba, spicy zhug, tahini, hard-boiled egg, paprika, and za'atar, served with pita.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Labneh",
+          "description": "Thick strained yoghurt topped with grated tomato salsa and fresh herb salad.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Courgette Tzatziki",
+          "description": "Roasted courgette and yoghurt dip finished with smoked almonds and fresh dill.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blackened Aubergine",
+          "description": "Flame-charred aubergine dressed with tomato, chilli, and creamy tahini.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Romano Peppers",
+          "description": "Sweet charred Romano peppers served with creamy manouri cheese, confit garlic, and oregano.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Braised Chickpeas",
+          "description": "Slow-braised chickpeas cooked with wild spinach, red chilli, and crumbled feta.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Falafel",
+          "description": "Crisp herb-packed falafel served with tahini, tangy amba, sumac, and sliced onions.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beetroot Salatim, Red Cabbage & Chervil",
+          "description": "Spiced roasted beetroot salatim tossed with crisp red cabbage and fresh chervil.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Moroccan-Spiced Carrot Salatim",
+          "description": "Warmly spiced roasted carrots paired with harissa crème fraîche and toasted pine nuts.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "rotisserie-and-shawarma",
+      "title": "Rotisserie & Shawarma",
+      "description": "Slow-turned meats and fish cooked over open flame and served with house sauces and grilled flatbread.",
+      "items": [
+        {
+          "name": "Lamb Shoulder Shawarma (To Share)",
+          "description": "Slow-roasted lamb shoulder carved for two with harissa, cooling yoghurt, mixed herb salad, and grilled laffa flatbread.",
+          "priceText": "£33.50",
+          "priceMin": 33.5,
+          "priceMax": 33.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb Shawarma Plate",
+          "description": "Pulled spiced lamb shoulder shawarma served with rose harissa, yoghurt, green chilli, sumac onion, and warm laffa or pita.",
+          "priceText": "£19.00–£24.50",
+          "priceMin": 19,
+          "priceMax": 24.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beef Shawarma",
+          "description": "Single-plate rotisserie beef shawarma served with garlic yoghurt, baby gem lettuce, pickles, green zhug, and grilled laffa.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cod Shawarma",
+          "description": "Shawarma-spiced cod served with grilled lemon, fresh coriander, red onions, yoghurt, chilli, and warm pita.",
+          "priceText": "£19.90",
+          "priceMin": 19.9,
+          "priceMax": 19.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "House speciality"
+          ]
+        },
+        {
+          "name": "Baharat-Glazed Rotisserie Chicken",
+          "description": "Flame-turned chicken glazed in aromatic baharat spice with grilled red onion, herb salad, and tahini.",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Harissa-Marinated Rotisserie Chicken",
+          "description": "Rotisserie chicken marinated in smoky harissa and served with muhammara, burnt tomato, and shifka chilli.",
+          "priceText": "£22.00",
+          "priceMin": 22,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Whole Rotisserie Chicken (At Home)",
+          "description": "Whole flame-turned rotisserie chicken served with dukkah, garlic toum, and mixed pickles (Deliveroo sharing format).",
+          "priceText": "£34.50",
+          "priceMin": 34.5,
+          "priceMax": 34.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "from-the-grill",
+      "title": "From the Grill",
+      "description": "Charcoal-grilled kebabs, whole fish, and signature flame-roasted vegetable mains.",
+      "items": [
+        {
+          "name": "Flame-Grilled Cauliflower Shawarma",
+          "description": "Berber & Q's signature whole roasted cauliflower glazed with tahini, date and onion jam or pomegranate molasses, pine nuts, chilli, and herbs.",
+          "priceText": "£15.50–£16.50",
+          "priceMin": 15.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Aubergine Schnitzel",
+          "description": "Crisp breaded aubergine schnitzel served with peppery watercress and radish salad and tangy labneh.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Saffron & Lemon Chicken Thigh",
+          "description": "Charcoal-grilled chicken thighs marinated in saffron and lemon, served over smoked aubergine cream.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lamb Kofte Kebab",
+          "description": "Spiced minced lamb kofte grilled over charcoal with charred red chilli, yoghurt, and spicy green zhug.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grilled Sea Bream",
+          "description": "Charcoal-grilled sea bream finished with Turkish biber salçası red pepper glaze, saffron aioli, and grilled lemon.",
+          "priceText": "£29.50",
+          "priceMin": 29.5,
+          "priceMax": 29.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Half Rotisserie Chicken (At Home)",
+          "description": "Half flame-turned rotisserie chicken with dukkah, toum garlic sauce, and mixed pickles.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-salads",
+      "title": "Sides & Salads",
+      "description": "Charred greens, spiced lentil rice, whipped-feta potatoes, and crisp Levantine salads.",
+      "items": [
+        {
+          "name": "Fried Potatoes with Matbucha & Whipped Feta",
+          "description": "Crispy fried potatoes layered with spiced tomato matbucha and creamy whipped feta.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grilled Broccolini",
+          "description": "Charred broccolini dressed with herb tahini, miso lemon dressing, and toasted sesame seeds.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tomato Salad",
+          "description": "Fresh heritage tomatoes tossed with baby cucumber and crisp breakfast radish.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mejadrah",
+          "description": "Fragrant rice and green lentil pilaf lightly spiced with cinnamon, allspice, and turmeric.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chopped Salad with Toasted Almonds",
+          "description": "Finely chopped tomato, cucumber, pomegranate, red onion, radish, red chilli, feta, herbs, and toasted almonds.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Braised Green Beans (Bamya) & Samphire",
+          "description": "Braised green beans cooked with coastal samphire and Levantine aromatics.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "set-menus-and-desserts",
+      "title": "Set Menus & Desserts",
+      "description": "Lunch tasting menu, group sharing spreads, and Middle Eastern-inspired sweets.",
+      "items": [
+        {
+          "name": "Lunch Tasting Menu (Per Person)",
+          "description": "Table sharing menu for 2–7 guests featuring mezze followed by a stuffed lunch pita with rotisserie chicken, beef shawarma, or cauliflower.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Lunch only",
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Full Spread — Lunch (Per Person)",
+          "description": "Group feasting menu for tables of 8 or more guests, covering mezze, rotisserie mains, sides, and dessert.",
+          "priceText": "£35.00",
+          "priceMin": 35,
+          "priceMax": 35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Lunch only"
+          ]
+        },
+        {
+          "name": "The Full Spread — Dinner (Per Person)",
+          "description": "Evening group feasting menu for tables of 8 or more guests with an expanded spread of mezze and dishes from the fire.",
+          "priceText": "£43.00",
+          "priceMin": 43,
+          "priceMax": 43,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Hot Chocolate Chip Cookie",
+          "description": "Warm skillet-baked chocolate chip cookie topped with vanilla crème fraîche and cocoa mahleb crumb.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lemon Malabi",
+          "description": "Chilled Levantine lemon milk pudding finished with hibiscus syrup, grilled grapes, pistachio, and rose.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla Soft Serve",
+          "description": "Creamy vanilla soft serve topped with tart sour cherry compote and crushed pistachios.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dining-format-and-value",
+      "title": "Lunch Pitas, Sharing Spreads & Best Value Tips",
+      "paragraphs": [
+        "Unlike high-street takeaway kebab shops, Shawarma Bar on Exmouth Market is a sit-down Levantine rotisserie and cocktail bar designed around shared mezze and fire-cooked centrepieces. Typical evening spend sits around £30–£40 per person before drinks, though sharing the Lamb Shoulder Shawarma (£33.50 for two) with two or three mezze plates keeps costs reasonable.",
+        "Lunchtime (Tuesday–Sunday from 12:00 PM) is the best-value way to visit: it is the only service offering Shawarma Bar's stuffed lunch pitas alongside the £19.50-per-person Lunch Tasting Menu (for tables of 2–7), which bundles mezze and a filled chicken, beef, or cauliflower shawarma pita. Groups of 8–16 can book the Back Room on The Full Spread (£35 lunch / £43 dinner)."
+      ],
+      "bullets": [
+        "Lunch Tasting Menu (£19.50 pp) is the best entry point for first-time visitors.",
+        "Lamb Shoulder Shawarma (£33.50) is sized to share between two with grilled laffa and condiments.",
+        "Shawarma Bar is closed on Mondays and closes between lunch and dinner services (2:30 PM/2:45 PM to 5:00 PM/5:30 PM)."
+      ]
+    },
+    {
+      "id": "dietary-and-nutrition-notes",
+      "title": "Vegetarian, Vegan & Nutrition Information",
+      "paragraphs": [
+        "Plant-forward cooking is a major draw at Shawarma Bar: the signature Flame-Grilled Cauliflower Shawarma (£15.50–£16.50), Hummus 'Masabacha' (£8.00), Blackened Aubergine (£8.50), Falafel (£9.00), Grilled Broccolini (£8.50), and Mejadrah (£5.50) are all vegan-friendly. Vegetarians also have Aubergine Schnitzel (£16.00), Iraqi Hummus (£9.50), Labneh (£8.00), and Fried Potatoes with Whipped Feta (£8.50).",
+        "As part of the independent Berber & Q Food Group (fewer than 250 employees), Shawarma Bar does not publish calorie counts per dish. Halal certification is not published on the official website, so diners requiring certified halal meat should confirm directly with the Exmouth Market team before booking."
+      ],
+      "bullets": [
+        "Vegan standouts: Flame-Grilled Cauliflower Shawarma, Hummus 'Masabacha', Blackened Aubergine, Falafel, and Mejadrah.",
+        "No published kcal counts: independent restaurant exempt from mandatory UK calorie labelling.",
+        "Menu rotates seasonally, so exact dishes and prices may vary slightly between dine-in and Deliveroo ('Shawarma Bar At Home')."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Shawarma Bar cost?",
+      "answer": "Expect to spend around £25 to £40 per person for dinner before drinks: mezze and hummus plates cost £7.00–£9.90, rotisserie and grill mains range from £14.00 to £29.50 (or £33.50 for the sharing lamb shoulder), and desserts are £7.00–£7.50. At lunchtime, the Lunch Tasting Menu is £19.50 per person."
+    },
+    {
+      "question": "Do you need to book a table at Shawarma Bar Exmouth Market?",
+      "answer": "Shawarma Bar is primarily a walk-in restaurant, though a limited number of tables can be reserved online for both lunch and dinner. Groups of 8–16 can book the semi-private Back Room online using The Full Spread (£35 lunch / £43 dinner)."
+    },
+    {
+      "question": "Does Shawarma Bar serve stuffed pitas at dinner?",
+      "answer": "No — stuffed pitas filled with rotisserie meats or vegetables are served at lunchtime only (Tuesday–Sunday from 12:00 PM). The full à la carte menu of mezze, rotisserie plates, and grilled dishes runs across both lunch and dinner."
+    },
+    {
+      "question": "What are the best vegetarian and vegan dishes at Shawarma Bar?",
+      "answer": "The signature Flame-Grilled Cauliflower Shawarma (£15.50–£16.50) is the standout vegan centrepiece, supported by Hummus 'Masabacha' (£8.00), Blackened Aubergine (£8.50), Falafel (£9.00), Grilled Broccolini (£8.50), and Mejadrah (£5.50). Vegetarian favourites include Aubergine Schnitzel (£16.00) and Iraqi Hummus (£9.50)."
+    },
+    {
+      "question": "Does Shawarma Bar publish calorie counts or halal status?",
+      "answer": "Shawarma Bar is an independent London restaurant group and does not publish calorie counts on its menu. It also does not list blanket halal certification on its website, so guests with halal requirements should check directly with the restaurant on 020 7837 1726."
+    },
+    {
+      "question": "What are Shawarma Bar's opening hours and nearest Tube stations?",
+      "answer": "Shawarma Bar at 46 Exmouth Market, London EC1R 4QE is closed on Mondays and opens Tuesday–Sunday for separate lunch (12:00 PM–2:30 PM/2:45 PM) and dinner (from 5:00 PM/5:30 PM until 9:00 PM–10:30 PM) services. The nearest stations are Farringdon, Angel, and Barbican."
+    }
+  ],
+  "locations": {
+    "summary": "Shawarma Bar operates a single London restaurant on pedestrianised Exmouth Market in Clerkenwell, alongside sister Berber & Q Food Group venues Berber & Q Grill House (Haggerston) and Carmel (Queen's Park and Fitzrovia). Delivery is also offered locally via Deliveroo as 'Shawarma Bar At Home'.",
+    "branches": [
+      "46 Exmouth Market, Clerkenwell, London, EC1R 4QE — Flagship Levantine rotisserie and cocktail bar (closed Mondays; Tue–Sun lunch & dinner)."
+    ]
+  },
+  "relatedSlugs": [
+    "comptoir-libanais",
+    "german-doner-kebab",
+    "dishoom",
+    "smokestak"
+  ],
+  "sources": [
+    "https://www.shawarmabar.co.uk/",
+    "https://www.shawarmabar.co.uk/privatehire",
+    "https://www.thefork.com/restaurant/berber-q-shawarma-bar-r825294/menu",
+    "https://deliveroo.co.uk/menu/london/clerkenwell/berber-and-q-shawarma-bar",
+    "https://karpo.ai/scenarios/london-shawarma-shawarma-bar"
+  ],
+  "stats": {
+    "totalItems": 43,
+    "totalSections": 6,
+    "minPrice": 1.5,
+    "maxPrice": 43,
+    "avgMainPrice": 14.02,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 28,
+    "veganCount": 14,
+    "gfCount": 26
+  }
+}

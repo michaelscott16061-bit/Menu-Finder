@@ -1,0 +1,917 @@
+{
+  "slug": "yalla-yalla",
+  "legacySlug": null,
+  "name": "Yalla Yalla",
+  "cuisine": "Kebabs & Middle Eastern",
+  "cuisineSlug": "kebabs-and-middle-eastern",
+  "subCuisines": [
+    "Lebanese",
+    "Beirut Street Food",
+    "Mezze"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£18–£30",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Yalla Yalla London Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the Yalla Yalla Lebanese Kitchen London menu with 50 dishes, official GBP prices, verified calorie counts, mezze, grills, wrap platters, tagines, vegan & halal options.",
+  "summary": "Yalla Yalla Lebanese Kitchen is a central London Lebanese restaurant on Winsley Street just off Oxford Street (part of the Comptoir Group), serving hot and cold mezze, charcoal-style grills, slow-cooked tagines, wrap platters, and freshly made lemonades. Mezze dishes cost £6.95–£10.25, wrap platters with hommos and salad sit at £14.75–£15.50, and grills range from £19.25 to £23.75, with vegetarian, vegan, and halal options across the menu.",
+  "sections": [
+    {
+      "id": "mezze-to-share",
+      "title": "Mezze to Share",
+      "description": "Traditional hot and cold Lebanese small plates designed for sharing (2–3 dishes recommended per person).",
+      "items": [
+        {
+          "name": "Lentil Soup",
+          "description": "Hearty spiced Lebanese red lentil soup served with warm flatbread.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hommos",
+          "description": "Yalla Yalla's classic chickpea and tahina dip made to a house recipe, served with warm flatbread.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Feta & Pepper Dip",
+          "description": "Whipped red pepper and feta dip topped with rocket and toasted sunflower seeds, served with warm flatbread.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baba Ghanuj",
+          "description": "Smooth smoked aubergine and tahina dip served with warm flatbread.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halloumi Steak",
+          "description": "Grilled halloumi marinated with rose water figs, toasted pistachios, and rose petals.",
+          "priceText": "£10.25",
+          "priceMin": 10.25,
+          "priceMax": 10.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lebanese Wings",
+          "description": "Slow-grilled chicken wings marinated in lemon, garlic, and onion, served with garlic sauce.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Falafel (3 pieces)",
+          "description": "Crisp chickpea patties seasoned with coriander and parsley, finished with tahina sauce.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Batata Harra",
+          "description": "Spiced cubed potatoes tossed with garlic, tomato, peppers, sumac, and fresh coriander.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Tabbouleh",
+          "description": "Traditional Middle Eastern salad of freshly chopped parsley, quinoa, tomato, mint, and onion.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fattoush",
+          "description": "Fresh mixed Lebanese house salad with pomegranate molasses dressing and crispy pitta croutons.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheese Samboussek (3 pieces)",
+          "description": "Handmade crisp pastry parcels filled with melted cheese and served with mint sauce.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mezze Platter (For One)",
+          "description": "Individual platter with hommos, baba ghanuj, tabbouleh, falafel, natural labné, cheese samboussek, warm flatbread, and pickles.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "793 kcal",
+          "calories": 793,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Mezze Platter (For Two)",
+          "description": "Sharing platter of hommos, baba ghanuj, tabbouleh, falafel, natural labné, cheese samboussek, warm flatbread, and pickles (793 kcal per person).",
+          "priceText": "£29.95",
+          "priceMin": 29.95,
+          "priceMax": 29.95,
+          "caloriesText": "1,586 kcal",
+          "calories": 1586,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warm-breads-and-sides",
+      "title": "Warm Breads & Sides",
+      "description": "Oven-baked Lebanese flatbreads and hot sides to accompany dips, grills, and tagines.",
+      "items": [
+        {
+          "name": "Warm Olive Oil Bread",
+          "description": "Freshly baked Lebanese flatbread brushed with olive oil.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Za'atar & Garlic Flatbread",
+          "description": "Warm oven-baked flatbread topped with aromatic za'atar herbs and garlic.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fries & Garlic Dip",
+          "description": "Crisp golden fries served with creamy Lebanese garlic dip.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Batata Harra (Side)",
+          "description": "Side portion of spiced Lebanese potatoes with garlic, coriander, and sumac.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grills-and-house-specialities",
+      "title": "Grills & House Specialities",
+      "description": "Charcoal-style Lebanese grills served with Yalla Yalla salad and vermicelli rice, plus signature rice and fish mains.",
+      "items": [
+        {
+          "name": "Mixed Grill",
+          "description": "Selection of grilled lamb kofta, chicken kofta, and marinated chicken taouk served with Yalla Yalla salad and vermicelli rice.",
+          "priceText": "£23.75",
+          "priceMin": 23.75,
+          "priceMax": 23.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb Kofta",
+          "description": "Grilled ground lamb seasoned with herbs, onion, and spices, served with salad and vermicelli rice.",
+          "priceText": "£20.25",
+          "priceMin": 20.25,
+          "priceMax": 20.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Kofta",
+          "description": "Grilled seasoned ground chicken skewers with herbs and spices, served with salad and vermicelli rice.",
+          "priceText": "£19.25",
+          "priceMin": 19.25,
+          "priceMax": 19.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Taouk",
+          "description": "Marinated grilled chicken breast skewers with garlic and fresh thyme, served with salad and vermicelli rice.",
+          "priceText": "£19.25",
+          "priceMin": 19.25,
+          "priceMax": 19.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Roasted Salmon",
+          "description": "Oven-roasted salmon with slow-cooked spiced chickpea and tomato sauce, fragrant green zhug, citrus tahina, and coriander.",
+          "priceText": "£22.50",
+          "priceMin": 22.5,
+          "priceMax": 22.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Shawarma Rice Bowl",
+          "description": "Shawarma-spiced chicken over tomato, chickpea, and herb-scented rice topped with Yalla Yalla sauce, pickled peppers, and crispy onions.",
+          "priceText": "£16.75",
+          "priceMin": 16.75,
+          "priceMax": 16.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tagines-and-salads",
+      "title": "Tagines & Main Salads",
+      "description": "Slow-cooked North African and Levantine tagines (served with couscous, vermicelli rice, or quinoa) and main salads.",
+      "items": [
+        {
+          "name": "Aubergine Tagine",
+          "description": "Slow-cooked stew of aubergine, tomato, onion, and chickpeas served with couscous, vermicelli rice, or quinoa.",
+          "priceText": "£18.25",
+          "priceMin": 18.25,
+          "priceMax": 18.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Chicken & Green Olive Tagine",
+          "description": "Slow-braised chicken with carrots, lemon confit, and green olives served with couscous, vermicelli rice, or quinoa.",
+          "priceText": "£18.25",
+          "priceMin": 18.25,
+          "priceMax": 18.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Grilled Chicken Taouk Salad",
+          "description": "Marinated grilled chicken breast with feta and Lebanese salad topped with crispy pitta and Mama Zohra sauce.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grilled Halloumi Salad",
+          "description": "Grilled halloumi over quinoa, kale, cherry tomatoes, pomegranate seeds, pickled red cabbage, rose water figs, and toasted sesame.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wrap-platters",
+      "title": "Wrap Platters",
+      "description": "Toasted Lebanese flatbread wraps served as complete platters with house hommos and Yalla Yalla salad.",
+      "items": [
+        {
+          "name": "Lamb Kofta Wrap Platter",
+          "description": "Spiced ground lamb kofta wrapped with hommos, pickled cucumber, onion, and tomato, served with hommos and salad.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "849 kcal",
+          "calories": 849,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Taouk Wrap Platter",
+          "description": "Marinated grilled chicken breast with garlic sauce, pickled cucumber, and tomato, served with hommos and salad.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "843 kcal",
+          "calories": 843,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halloumi Wrap Platter",
+          "description": "Marinated grilled halloumi with extra virgin olive oil, Kalamata olives, tomato, and fresh mint, served with hommos and salad.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "1,120 kcal",
+          "calories": 1120,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Shawarma Wrap Platter",
+          "description": "Citrus and shawarma-spiced chicken with garlic sauce, pickled cucumber, and tomato, served with hommos and salad.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Falafel Wrap Platter",
+          "description": "Crisp chickpea falafel with tahina, tomato, pickled turnips, and parsley, served with hommos and salad.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "1,031 kcal",
+          "calories": 1031,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Traditional Lebanese milk puddings, baklawa pastries, spiced cakes, and Middle Eastern ice creams.",
+      "items": [
+        {
+          "name": "Mango & Vanilla Cheesecake",
+          "description": "Creamy vanilla cheesecake topped with sweet mango layer, pomegranate seeds, and crushed pistachios.",
+          "priceText": "£7.05",
+          "priceMin": 7.05,
+          "priceMax": 7.05,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Orange Blossom Mouhalabia",
+          "description": "Traditional Lebanese orange blossom milk pudding topped with figs, prunes, sultana compote, and toasted sesame seeds.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Orange & Almond Cake",
+          "description": "Fragrant citrus and almond cake served with orange compote and creamy labné.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie",
+          "description": "Warm brownie drizzled with date and tahini molasses, topped with halva, rose petals, pistachios, and vanilla ice cream.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baklawa Selection",
+          "description": "Crisp syrup-glazed filo pastry pieces layered with roasted nuts and honey.",
+          "priceText": "£7.25",
+          "priceMin": 7.25,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Baklawa & Fresh Rose Mint Tea (For One / Two)",
+          "description": "Selection of Lebanese baklawa paired with fresh rose and mint infused sweet tea (560 kcal per person).",
+          "priceText": "£7.00–£11.00",
+          "priceMin": 7,
+          "priceMax": 11,
+          "caloriesText": "560 kcal",
+          "calories": 560,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Ice Cream (Vanilla / Pistachio / Chocolate / Rose)",
+          "description": "Choice of Vanilla (vegan option available), Pistachio, Chocolate, or Rose ice cream.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks-lemonades-and-cocktails",
+      "title": "Homemade Lemonades, Hot Drinks & Cocktails",
+      "description": "Daily freshly made Lebanese lemonades, rose mint tea, spiced hot drinks, mocktails, cocktails, and Beirut beer.",
+      "items": [
+        {
+          "name": "Roza Homemade Lemonade",
+          "description": "Fresh lemon and lime juice blended daily with fragrant rose syrup.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "120 kcal",
+          "calories": 120,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Roomana Homemade Lemonade",
+          "description": "Fresh homemade pomegranate and orange blossom lemonade.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "102 kcal",
+          "calories": 102,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Toufaha Homemade Lemonade",
+          "description": "Refreshing daily blend of apple, fresh mint, and fiery ginger.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "118 kcal",
+          "calories": 118,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Leymona Homemade Lemonade",
+          "description": "Classic freshly pressed lemon and lime lemonade.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "95 kcal",
+          "calories": 95,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Rose Mint Tea",
+          "description": "Gunpowder green tea brewed with fresh mint leaves and fragrant rosewater.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tahina & Date Molasses Latte",
+          "description": "Espresso latte sweetened with date molasses and nutty tahina.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "146 kcal",
+          "calories": 146,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Lebanese Spiced Hot Chocolate",
+          "description": "Steamed milk hot chocolate infused with tahina and topped with crumbled halva.",
+          "priceText": "£4.65",
+          "priceMin": 4.65,
+          "priceMax": 4.65,
+          "caloriesText": "613 kcal",
+          "calories": 613,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Elderflower Spritz (Alcohol-Free)",
+          "description": "Elderflower cordial and fresh lemon topped with Franklin & Sons elderflower and cucumber tonic.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pomegranate & Hibiscus Elixir (Alcohol-Free)",
+          "description": "Chilled hibiscus tea and pomegranate juice finished with lemon and a touch of honey.",
+          "priceText": "£6.35",
+          "priceMin": 6.35,
+          "priceMax": 6.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Yalla Yalla Mojito",
+          "description": "House mojito blended with Middle Eastern flavours of pomegranate and orange blossom.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beirut Pilsner (330ml)",
+          "description": "Light, malty 4.6% ABV Lebanese pilsner brewed in the Bekaa Valley.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "halal-vegan-and-allergens",
+      "title": "Yalla Yalla Halal, Vegan & Allergen Guide",
+      "paragraphs": [
+        "Yalla Yalla Lebanese Kitchen (now operated as part of the Comptoir Group) states on its official site that its menu includes vegetarian, vegan, and halal dishes across its grills, wrap platters, and tagines. Note that the Winsley Street restaurant is fully licensed and serves cocktails, Lebanese Chateau Ksara wines, Arak, and Beirut Pilsner alongside alcohol-free mocktails and homemade lemonades.",
+        "Plant-based diners can choose freely from Lentil Soup (£6.95), Hommos (£7.75), Baba Ghanuj (£8.25), Falafel (£7.95), Batata Harra (£6.95), Tabbouleh (£8.00), Fattoush (£8.00), the Falafel Wrap Platter (£14.75, 1,031 kcal), and Aubergine Tagine (£18.25). Yalla Yalla publishes an official Allergen & Calorie Menu PDF, though kitchens handle wheat flatbreads, sesame, and nuts and cannot guarantee 100% allergen-free dishes."
+      ],
+      "bullets": [
+        "Halal dining: halal chicken and lamb options are served across grills, wraps, and tagines (alcohol is served on-site).",
+        "Strong vegan choice: eight mezze starters, warm breads, Falafel Wrap Platter, Aubergine Tagine, and all homemade lemonades.",
+        "Gluten-free friendly picks include Tabbouleh (made with quinoa), Halloumi Steak, Lebanese Wings, Roasted Salmon, and Orange Blossom Mouhalabia."
+      ]
+    },
+    {
+      "id": "value-and-deals",
+      "title": "Sharing Platters, Happy Hour & Value Tips",
+      "paragraphs": [
+        "For solo diners near Oxford Circus, Wrap Platters (£14.75–£15.50) are the best-value all-in-one plates because every wrap comes with both house hommos and Yalla Yalla salad. Pairs looking to try the widest range of starters should order the Mezze Platter for Two (£29.95), which covers six mezze dishes plus flatbread and pickles for under £15 per person.",
+        "Yalla Yalla also runs seasonal promotions such as daily 2-for-1 cocktail and mocktail hours (typically 3:00 PM–6:00 PM) and Baklawa & Fresh Rose Mint Tea bundles (£7.00 for one / £11.00 for two), which cost less than ordering baklawa (£7.25) and mint tea (£4.50) individually."
+      ],
+      "bullets": [
+        "Baklawa & Fresh Rose Mint Tea for One (£7.00) actually costs less than standalone Baklawa (£7.25).",
+        "Mezze Platter for Two (£29.95) delivers hommos, baba ghanuj, tabbouleh, falafel, labné, cheese samboussek, flatbread, and pickles.",
+        "Click & Collect and delivery (Uber Eats / Deliveroo) are available from the Winsley Street kitchen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Yalla Yalla London cost?",
+      "answer": "A typical meal at Yalla Yalla costs £18 to £30 per person. Individual mezze plates are £6.95–£10.25, wrap platters with hommos and salad cost £14.75–£15.50, tagines are £18.25, and charcoal-style grills range from £19.25 to £23.75."
+    },
+    {
+      "question": "Is Yalla Yalla halal?",
+      "answer": "Yes. Yalla Yalla states on its official website that it serves halal dishes across its Lebanese menu. The restaurant is licensed and serves alcoholic drinks including wine, cocktails, and Beirut Pilsner."
+    },
+    {
+      "question": "What are the best vegan options at Yalla Yalla?",
+      "answer": "Vegan highlights include Hommos (£7.75), Baba Ghanuj (£8.25), Lentil Soup (£6.95), Falafel (£7.95), Batata Harra (£6.95), Tabbouleh (£8.00), Fattoush (£8.00), the Falafel Wrap Platter (£14.75, 1,031 kcal), and Aubergine Tagine (£18.25)."
+    },
+    {
+      "question": "Does Yalla Yalla publish calorie counts and allergen information?",
+      "answer": "Yes. Yalla Yalla publishes an official Allergen & Calorie Menu PDF linked from its main menu page, detailing allergens across 14 categories and calorie counts for key wrap platters, mezze platters, desserts, and drinks."
+    },
+    {
+      "question": "Where is Yalla Yalla located in London?",
+      "answer": "Yalla Yalla's flagship restaurant is located at 12 Winsley Street, London, W1W 8HQ — just off Oxford Street near Oxford Circus station. (The original tiny Green's Court Soho site is permanently closed.)"
+    },
+    {
+      "question": "Does Yalla Yalla accept group bookings and private events?",
+      "answer": "Yes. The Winsley Street venue offers Group Platters, set feasting menus, semi-private dining for up to 70 seated guests, and full venue hire for up to 150 seated guests."
+    }
+  ],
+  "locations": {
+    "summary": "Yalla Yalla Lebanese Kitchen operates its central London flagship on Winsley Street, a two-minute walk north of Oxford Street and Oxford Circus Underground station. It opens daily from 11:30 AM until 9:00 PM–10:30 PM.",
+    "branches": [
+      "12 Winsley Street, Fitzrovia / Oxford Circus, London, W1W 8HQ — Central London Lebanese restaurant, bar, and takeaway kitchen (open daily from 11:30 AM)."
+    ]
+  },
+  "relatedSlugs": [
+    "comptoir-libanais",
+    "german-doner-kebab",
+    "nandos",
+    "dishoom"
+  ],
+  "sources": [
+    "https://yalla-yalla.co.uk/main-menu/",
+    "https://yalla-yalla.co.uk/drinks/",
+    "https://yalla-yalla.co.uk/wp-content/uploads/2024/11/YallaYalla_AllergenMenuA4_Oct2024_v02.pdf",
+    "https://yalla-yalla.co.uk/private-events/"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 7,
+    "minPrice": 3,
+    "maxPrice": 29.95,
+    "avgMainPrice": 13.38,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 38,
+    "veganCount": 20,
+    "gfCount": 13
+  }
+}

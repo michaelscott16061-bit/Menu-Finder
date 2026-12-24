@@ -1,0 +1,847 @@
+{
+  "slug": "the-athenian",
+  "legacySlug": null,
+  "name": "The Athenian",
+  "cuisine": "Kebabs & Middle Eastern",
+  "cuisineSlug": "kebabs-and-middle-eastern",
+  "subCuisines": [
+    "Greek Street Food",
+    "Souvlaki & Gyros",
+    "Mediterranean"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£17",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "The Athenian UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse The Athenian UK menu with 46 dishes, verified GBP prices, official calorie counts, Greek gyros wraps, souvlaki boxes, halloumi fries, vegan & halal chicken options.",
+  "summary": "The Athenian is an award-winning UK Greek street food chain with over 30 physical stores and delivery kitchens across London, Birmingham, Bristol, Manchester, Sheffield, Swindon, Glasgow, Edinburgh, and Cardiff. Regular handmade pita gyros wraps cost £9.95, lighter no-fries wraps are £7.95, and gyros boxes sit at £14.95, with halal-certified chicken gyros and an extensive plant-based range.",
+  "sections": [
+    {
+      "id": "gyros-and-souvlaki-wraps",
+      "title": "Regular Gyros & Souvlaki Wraps",
+      "description": "Handmade Greek pita flatbread wraps filled with marinated gyros, grilled halloumi, or plant-based fillings, crisp salad, oregano fries, and your choice of sauce.",
+      "items": [
+        {
+          "name": "Chicken Gyros Wrap",
+          "description": "Halal chicken shavings marinated in Greek herbs, lemon, and olive oil in handmade pita with lettuce, tomato, red onion, parsley, oregano fries, and sauce.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "881 kcal",
+          "calories": 881,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pork Gyros Wrap",
+          "description": "Traditional pork gyros shavings marinated in Greek herbs, lemon, and olive oil in handmade pita with salad, oregano fries, and sauce.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "953 kcal",
+          "calories": 953,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Grilled Halloumi Souvlaki Wrap",
+          "description": "Golden-grilled Cypriot halloumi wrapped in handmade pita with lettuce, tomatoes, red onion, parsley, oregano fries, and sauce.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mighty Vegan Gyros Wrap",
+          "description": "Plant-based seitan and soya gyros marinated in Greek herbs inside handmade pita with salad, oregano fries, and vegan sauce.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "925 kcal",
+          "calories": 925,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Courgette Fritter Wrap",
+          "description": "Crispy plant-based courgette fritters with Greek herbs in handmade pita with salad, oregano fries, and sauce.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tomato Croquette Wrap",
+          "description": "Santorini-style tomato croquettes (tomatokeftedes) in handmade pita with lettuce, onions, parsley, oregano fries, and sauce.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "light-gyros-wraps",
+      "title": "Value & Light Gyros Wraps (No Fries)",
+      "description": "Lighter-calorie and lower-priced Greek pita wraps made without fries inside.",
+      "items": [
+        {
+          "name": "Light Chicken Gyros Wrap",
+          "description": "Marinated halal chicken gyros in handmade pita with lettuce, tomato, red onion, parsley, and sauce (no fries).",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Light Pork Gyros Wrap",
+          "description": "Herb-marinated pork gyros in handmade pita with lettuce, tomato, red onion, parsley, and sauce (no fries).",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Light Halloumi Wrap",
+          "description": "Grilled halloumi slices wrapped in handmade pita with salad and sauce, served without fries.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Light Mighty Vegan Gyros Wrap",
+          "description": "Plant-based gyros shavings in handmade pita with fresh salad and vegan sauce (no fries).",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyros-boxes-and-bowls",
+      "title": "Souvlaki & Gyros Boxes & Salad Bowls",
+      "description": "Generous open gyros boxes with extra protein, handmade pita, oregano fries, and salad, plus fresh Greek salad bowls.",
+      "items": [
+        {
+          "name": "Chicken Gyros Box",
+          "description": "Extra portion of halal chicken gyros served in a box with handmade pita, lettuce, tomato, red onion, parsley, oregano fries, and sauce.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "1,328 kcal",
+          "calories": 1328,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "High protein"
+          ]
+        },
+        {
+          "name": "Pork Gyros Box",
+          "description": "Extra portion of marinated pork gyros with handmade pita, salad, oregano fries, and dip of your choice.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "1,473 kcal",
+          "calories": 1473,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "High protein"
+          ]
+        },
+        {
+          "name": "Halloumi Box",
+          "description": "Generous portion of grilled halloumi with handmade pita, Greek salad garnish, oregano fries, and choice of sauce.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mighty Vegan Gyros Box",
+          "description": "Plant-based seitan and soya gyros served in a box with handmade pita, fresh salad, oregano fries, and vegan sauce.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "1,417 kcal",
+          "calories": 1417,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Salad Bowl",
+          "description": "Grilled halal chicken gyros over house Greek salad of tomato, cucumber, red onion, olives, and feta with choice of sauce.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Halloumi Salad Bowl",
+          "description": "Golden-grilled halloumi over Greek salad with tomato, cucumber, red onion, olives, feta, and choice of sauce.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Salad Bowl",
+          "description": "Grilled plant-based gyros over crisp Greek salad with tomato, cucumber, red onion, olives, and vegan sauce.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "the-beast-and-home-cooked",
+      "title": "The Beast Specials & Home Cooked Greek",
+      "description": "Loaded halloumi-fries-stuffed Beast wraps and boxes alongside traditional baked Greek dishes.",
+      "items": [
+        {
+          "name": "The Beast Chicken Gyros Wrap",
+          "description": "Oversized handmade pita packed with halal chicken gyros, halloumi fries, oregano fries, salad, and dip.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "1,552 kcal",
+          "calories": 1552,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Beast Pork Gyros Wrap",
+          "description": "Oversized handmade pita loaded with pork gyros, halloumi fries, oregano fries, salad, and dip.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "1,625 kcal",
+          "calories": 1625,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Beast Chicken Gyros Box",
+          "description": "Mega gyros box combining halal chicken gyros, halloumi fries, oregano fries, handmade pita, salad, and dip.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "1,944 kcal",
+          "calories": 1944,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "The Beast Pork Gyros Box",
+          "description": "Mega gyros box combining marinated pork gyros, halloumi fries, oregano fries, handmade pita, salad, and dip.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "2,072 kcal",
+          "calories": 2072,
+          "dietary": [],
+          "tags": [
+            "High protein"
+          ]
+        },
+        {
+          "name": "Moussaka",
+          "description": "Traditional Greek baked casserole of layered aubergine, potato, and spiced beef mince topped with tomato sauce and béchamel.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Dolmadakia",
+          "description": "Tender vine leaves stuffed with seasoned rice and Greek herbs.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "meal-deals-and-bundles",
+      "title": "Meal Deals & Sharing Bundles",
+      "description": "Solo wrap meal deals and multi-person Greek sharing combos for two or four diners.",
+      "items": [
+        {
+          "name": "Super Value Meal for 1",
+          "description": "Choice of any Light Gyros Wrap (no fries inside) paired with a side and soft drink.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Value Meal for 1",
+          "description": "Any regular gyros wrap served with a portion of oregano fries and a soft drink.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Feast Meal for 1",
+          "description": "Complete solo feast bundling a main wrap, side dish, soft drink, and dessert.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "The Athenian Bundle for 2",
+          "description": "Two regular gyros wraps with two sides and a 2oz dipping sauce for sharing.",
+          "priceText": "£27.95",
+          "priceMin": 27.95,
+          "priceMax": 27.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Super Combo for 4",
+          "description": "Four regular gyros wraps with two sides and a 2oz dipping sauce for group dining.",
+          "priceText": "£49.95",
+          "priceMin": 49.95,
+          "priceMax": 49.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meze-sides-and-dips",
+      "title": "Meze Sides & Dips",
+      "description": "Oregano-dusted fries, gluten-free halloumi fries, Greek fritters, raw handmade pitas, and 2oz signature sauces.",
+      "items": [
+        {
+          "name": "Oregano Fries",
+          "description": "Crispy skin-on fries tossed with fragrant Greek oregano and sea salt.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "1,018 kcal",
+          "calories": 1018,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halloumi Fries",
+          "description": "Handmade gluten-free Cypriot halloumi fries served hot with your choice of sauce.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "1,242 kcal",
+          "calories": 1242,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Courgette Fritters",
+          "description": "Plant-based Greek courgette and herb fritters served with choice of dipping sauce.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "713 kcal",
+          "calories": 713,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tomato Croquettes (Tomatokeftedes)",
+          "description": "Handmade Santorini-style crisp tomato and herb croquettes served with dipping sauce.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "667 kcal",
+          "calories": 667,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Set of 5 Raw Handmade Pitas",
+          "description": "Pack of five authentic Greek handmade pita flatbreads ready to warm at home.",
+          "priceText": "£3.15",
+          "priceMin": 3.15,
+          "priceMax": 3.15,
+          "caloriesText": "1,305 kcal",
+          "calories": 1305,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Athenian Sauce (2oz)",
+          "description": "Signature creamy vegan mayo-based Athenian sauce (contains mustard and sulphites).",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "196 kcal",
+          "calories": 196,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Gyros Sauce (2oz)",
+          "description": "Plant-based creamy mustard, tomato, and Greek spice dipping sauce.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "146 kcal",
+          "calories": 146,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tzatziki (2oz)",
+          "description": "Traditional homemade Greek yoghurt, cucumber, and garlic dip.",
+          "priceText": "£1.50",
+          "priceMin": 1.5,
+          "priceMax": 1.5,
+          "caloriesText": "43 kcal",
+          "calories": 43,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chilli Mayo (2oz)",
+          "description": "Creamy spiced chilli mayonnaise dip for wraps and fries.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Duo of 2oz Sauces",
+          "description": "Choice of any two 2oz house dipping sauces.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-drinks",
+      "title": "Sweet Treats & Cold Drinks",
+      "description": "Plant-based brownies alongside chilled soft drinks and bottled waters.",
+      "items": [
+        {
+          "name": "Vegan Salted Caramel Chocolate Brownie",
+          "description": "Rich plant-based chocolate brownie finished with salted caramel.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "255 kcal",
+          "calories": 255,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola (330ml)",
+          "description": "Chilled 330ml can of Coca-Cola Classic.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "139 kcal",
+          "calories": 139,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Diet Coca-Cola (330ml)",
+          "description": "Chilled 330ml can of Diet Coke.",
+          "priceText": "£2.65",
+          "priceMin": 2.65,
+          "priceMax": 2.65,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola Zero (330ml)",
+          "description": "Chilled 330ml can of Coca-Cola Zero Sugar.",
+          "priceText": "£2.65",
+          "priceMin": 2.65,
+          "priceMax": 2.65,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fanta Orange (330ml)",
+          "description": "Chilled 330ml can of Fanta Orange.",
+          "priceText": "£2.65",
+          "priceMin": 2.65,
+          "priceMax": 2.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sprite (330ml)",
+          "description": "Chilled 330ml can of lemon-lime Sprite.",
+          "priceText": "£2.65",
+          "priceMin": 2.65,
+          "priceMax": 2.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still Water",
+          "description": "Chilled bottle of still mineral water.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sparkling Water",
+          "description": "Chilled bottle of sparkling mineral water.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "halal-vegan-and-calories",
+      "title": "The Athenian Halal, Vegan & Calorie Guide",
+      "paragraphs": [
+        "The Athenian confirms in its official UK FAQs that its chicken gyros is halal. However, pork gyros is also cooked and served in the same kitchens across most branches, so strict halal diners should check individual store preparation practices before ordering.",
+        "Plant-based diners have one of the broadest Greek street food menus in the UK, including the Mighty Vegan Gyros Wrap (£9.95, 925 kcal), Courgette Fritter Wrap (£9.95), Tomato Croquette Wrap (£9.95), Vegan Salad Bowl (£14.95), Oregano Fries (£3.95), both Athenian and Gyros sauces, and the Vegan Salted Caramel Chocolate Brownie (255 kcal). Note that standard gyros wraps include fries inside and sit around 881–953 kcal; choosing a Light Wrap (£7.95, without fries) or a Greek Salad Bowl is the easiest way to cut calories."
+      ],
+      "bullets": [
+        "Halal chicken: chicken gyros is certified halal across UK sites (pork is also served on the menu).",
+        "Vegan highlights: Mighty Vegan Gyros Wrap (925 kcal), Courgette Fritters (713 kcal), Tomato Croquettes (667 kcal), and Athenian Sauce (196 kcal).",
+        "Gluten-free picks: Oregano Fries, Halloumi Fries, Dolmadakia, Chicken/Halloumi Salad Bowls, and sauces contain no gluten ingredients (shared kitchen cross-contact applies)."
+      ]
+    },
+    {
+      "id": "value-and-ordering-tips",
+      "title": "Meal Deals, Delivery Pricing & Value Tips",
+      "paragraphs": [
+        "Ordering a bundle saves noticeably compared with buying items separately: the Value Meal for 1 (£13.95) pairs any £9.95 gyros wrap with £3.95 oregano fries and a £2.65–£3.25 soft drink, saving roughly £2.60–£3.20. For groups, the Super Combo for 4 (£49.95) works out at £12.49 per person with four regular wraps, two sides, and a dip.",
+        "Because The Athenian operates both physical walk-in restaurants and nationwide delivery-only kitchens via Deliveroo, Uber Eats, and Just Eat, prices can vary slightly by city and delivery platform."
+      ],
+      "bullets": [
+        "Light Gyros Wraps (£7.95) are £2.00 cheaper than regular wraps (£9.95) if you prefer a wrap without fries inside.",
+        "Value Meal for 1 (£13.95) bundles a regular wrap, oregano fries, and drink.",
+        "Physical sites operate in London (Victoria, White City, Boxpark Wembley), Birmingham, Bristol, Sheffield, and Swindon, alongside delivery kitchens nationwide."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at The Athenian cost in the UK?",
+      "answer": "Regular Gyros and Souvlaki Wraps cost £9.95, Light Wraps (without fries inside) are £7.95, Gyros Boxes and Salad Bowls are £14.95, and Value Meal Deals with fries and a drink start at £12.95–£13.95."
+    },
+    {
+      "question": "Is The Athenian halal?",
+      "answer": "The Athenian states in its official UK FAQs that its chicken gyros is halal. Pork gyros is also served across the menu, so diners with strict cross-contamination requirements should check with their local branch."
+    },
+    {
+      "question": "How many calories are in The Athenian Chicken Gyros Wrap?",
+      "answer": "According to The Athenian's official nutritional menu, a regular Chicken Gyros Wrap (which includes oregano fries inside the pita) contains 881 kcal, while a Pork Gyros Wrap has 953 kcal and a Mighty Vegan Gyros Wrap has 925 kcal. Full Gyros Boxes range from 1,328 to 1,473 kcal."
+    },
+    {
+      "question": "What vegan options does The Athenian serve?",
+      "answer": "The Athenian offers a dedicated plant-based menu featuring the Mighty Vegan Gyros Wrap (£9.95, 925 kcal), Mighty Vegan Gyros Box (£14.95, 1,417 kcal), Courgette Fritter Wrap (£9.95), Tomato Croquette Wrap (£9.95), Oregano Fries (£3.95), vegan Athenian and Gyros sauces, and a Vegan Salted Caramel Chocolate Brownie (£4.95, 255 kcal)."
+    },
+    {
+      "question": "Are The Athenian's halloumi fries gluten-free?",
+      "answer": "Yes — The Athenian's handmade Halloumi Fries (£7.95, 1,242 kcal) and Oregano Fries (£3.95, 1,018 kcal) are made without gluten-containing ingredients, alongside the Chicken and Halloumi Salad Bowls and Dolmadakia. However, pita wraps are prepared in the same kitchens."
+    },
+    {
+      "question": "Where are The Athenian restaurants located in the UK?",
+      "answer": "The Athenian operates over 30 UK locations combining physical stores — including London Victoria, White City, Boxpark Wembley, Birmingham Newhall Street, Bristol Cargo 2, Sheffield Orchard Square, and Swindon Brunel Plaza — with delivery-only kitchens across London, Manchester, Glasgow, Edinburgh, Cardiff, and regional towns."
+    }
+  ],
+  "locations": {
+    "summary": "The Athenian operates 30+ UK locations across physical restaurants, street food containers, and nationwide delivery kitchens serving London, Birmingham, Bristol, Manchester, Sheffield, Swindon, Glasgow, Edinburgh, and Cardiff.",
+    "branches": [
+      "15A Elizabeth Street, Victoria, London, SW1W 9RP — Central London restaurant near Victoria station.",
+      "Unit 5, White City Place, 191 Wood Lane, London, W12 7TU — West London store near Westfield and BBC Television Centre.",
+      "BOXPARK Wembley, Olympic Way, Wembley, HA9 0JT — Street food container branch by Wembley Stadium.",
+      "95 Newhall Street, Birmingham, B3 1BA — City-centre Birmingham physical store.",
+      "Unit 16, Cargo 2, Gaol Ferry Steps, Bristol, BS1 6WD — Wapping Wharf harbourside container restaurant.",
+      "31–33 Orchard Square, Sheffield, S1 2FB — Sheffield city-centre location."
+    ]
+  },
+  "relatedSlugs": [
+    "comptoir-libanais",
+    "german-doner-kebab",
+    "nandos",
+    "wrap-it-up"
+  ],
+  "sources": [
+    "https://www.theathenian.co.uk/food",
+    "https://www.theathenian.co.uk/nutrition",
+    "https://www.theathenian.co.uk/faqs",
+    "https://www.theathenian.co.uk/findus",
+    "https://menuspot.uk/menu/athenian-pita-gyros-wraps/"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 1.5,
+    "maxPrice": 49.95,
+    "avgMainPrice": 11.05,
+    "avgCalories": 1422,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 29,
+    "veganCount": 21,
+    "gfCount": 15
+  }
+}

@@ -1,0 +1,834 @@
+{
+  "slug": "tesco-cafe",
+  "legacySlug": null,
+  "name": "Tesco Café",
+  "cuisine": "Supermarket Cafés",
+  "cuisineSlug": "supermarket-cafes",
+  "subCuisines": [
+    "British Café",
+    "All-Day Breakfast",
+    "Coffee Shop"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£8–£14",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Tesco Café UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the 2026 Tesco Café UK menu with 50 dishes, GBP prices, verified calories, cooked breakfasts, toasties, wraps, kids' meals, and barista drinks.",
+  "summary": "Tesco Café operates inside selected larger Tesco Extra and Superstore branches across the UK, serving all-day cooked breakfasts, toasties, wraps, hot plates, cakes, and barista-made hot and iced coffees. Because Tesco does not publish Great Britain counter prices online, the GBP prices listed below reflect Tesco Café's UK Just Eat listings (December 2026), where cooked breakfasts cost £7.85–£11.95, toasties are £5.95, and kids' meals are £4.80 (in-café counter prices may be slightly lower).",
+  "sections": [
+    {
+      "id": "breakfast",
+      "title": "All-Day Breakfast",
+      "description": "Cooked full breakfasts, vegetarian and vegan plates, breakfast baps, and morning classics served at Tesco Café.",
+      "items": [
+        {
+          "name": "The Big Breakfast",
+          "description": "Two pork sausages, two bacon rashers, two fried eggs, three hash browns, baked beans, and toast.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "1110 kcal",
+          "calories": 1110,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Breakfast",
+          "description": "Pork sausage, bacon rasher, fried egg, two hash browns, baked beans, and toast.",
+          "priceText": "£7.85",
+          "priceMin": 7.85,
+          "priceMax": 7.85,
+          "caloriesText": "750 kcal",
+          "calories": 750,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Veggie Breakfast",
+          "description": "Two plant-protein sausages, fried egg, two hash browns, baked beans, and toast.",
+          "priceText": "£7.85",
+          "priceMin": 7.85,
+          "priceMax": 7.85,
+          "caloriesText": "735 kcal",
+          "calories": 735,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Breakfast",
+          "description": "Two plant-protein sausages, smashed avocado, baked beans, flat mushroom, hash brown, roasted tomato, and multiseed toast.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "490 kcal",
+          "calories": 490,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Wrap",
+          "description": "Pork sausage, bacon rasher, scrambled egg, hash brown, and tomato chutney in a warm wrap.",
+          "priceText": "£7.20",
+          "priceMin": 7.2,
+          "priceMax": 7.2,
+          "caloriesText": "635 kcal",
+          "calories": 635,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sausage Bap",
+          "description": "Pork sausages served in a buttered floured white bap.",
+          "priceText": "£5.05",
+          "priceMin": 5.05,
+          "priceMax": 5.05,
+          "caloriesText": "510 kcal",
+          "calories": 510,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bacon Bap",
+          "description": "Cooked bacon rashers served in a buttered floured white bap.",
+          "priceText": "£5.05",
+          "priceMin": 5.05,
+          "priceMax": 5.05,
+          "caloriesText": "495 kcal",
+          "calories": 495,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Veggie Sausage Bap",
+          "description": "Plant-protein sausages served in a buttered white bap.",
+          "priceText": "£5.05",
+          "priceMin": 5.05,
+          "priceMax": 5.05,
+          "caloriesText": "485 kcal",
+          "calories": 485,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beans & Soldiers",
+          "description": "Warm baked beans served with buttered toast soldiers.",
+          "priceText": "£3.30",
+          "priceMin": 3.3,
+          "priceMax": 3.3,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Warm Scotch Pancakes",
+          "description": "Warm fluffy Scotch pancakes.",
+          "priceText": "£3.55",
+          "priceMin": 3.55,
+          "priceMax": 3.55,
+          "caloriesText": "200 kcal",
+          "calories": 200,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-plates-and-wraps",
+      "title": "Hot Plates & Wraps",
+      "description": "Lunchtime burgers, breaded scampi, and hot filled wraps served with a side salad.",
+      "items": [
+        {
+          "name": "Korean Crispy Chicken Burger",
+          "description": "Crispy chicken fillet with Korean BBQ sauce, lettuce, and cucumber in a brioche bun, served with seasoned fries and slaw.",
+          "priceText": "£11.40",
+          "priceMin": 11.4,
+          "priceMax": 11.4,
+          "caloriesText": "760 kcal",
+          "calories": 760,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Scampi & Chips",
+          "description": "Golden breaded scampi served with chunky chips, garden or mushy peas, and tartare sauce.",
+          "priceText": "£10.20",
+          "priceMin": 10.2,
+          "priceMax": 10.2,
+          "caloriesText": "825 kcal",
+          "calories": 825,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fish Finger Wrap",
+          "description": "Crispy fish fingers with tartare sauce, lettuce, and cucumber in a soft wrap, served with side salad.",
+          "priceText": "£6.30",
+          "priceMin": 6.3,
+          "priceMax": 6.3,
+          "caloriesText": "470 kcal",
+          "calories": 470,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Hot Honey Breaded Chicken Wrap",
+          "description": "Breaded chicken with sriracha mayo, hot honey drizzle, little gem lettuce, and spring onion, served with side salad.",
+          "priceText": "£6.30",
+          "priceMin": 6.3,
+          "priceMax": 6.3,
+          "caloriesText": "450 kcal",
+          "calories": 450,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Southern Fried Chicken Wrap",
+          "description": "Southern fried chicken with BBQ sauce, cheese, and lettuce in a wrap, served with side salad.",
+          "priceText": "£6.30",
+          "priceMin": 6.3,
+          "priceMax": 6.3,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "toasties-and-rolls",
+      "title": "Toasties & Rolls",
+      "description": "Cheese-topped toasties and seasonal rolls; add a Cream of Tomato Soup to any toastie for £3.00 in-café.",
+      "items": [
+        {
+          "name": "Cheddar & Spring Onion Toastie",
+          "description": "Mature cheddar and spring onion toastie topped with melted mozzarella and cheddar.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "575 kcal",
+          "calories": 575,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Honey Roast Ham & Cheddar Toastie",
+          "description": "Honey roast ham and cheddar toastie topped with melted mozzarella and cheddar.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "500 kcal",
+          "calories": 500,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Tuna Mayo, Cheddar & Spring Onion Toastie",
+          "description": "Tuna mayonnaise, cheddar, and spring onion toastie topped with melted mozzarella and cheddar.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "585 kcal",
+          "calories": 585,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Melted Brie & Cranberry Toastie",
+          "description": "Seasonal toasted sandwich filled with melted brie and sweet cranberry sauce.",
+          "priceText": "£6.55",
+          "priceMin": 6.55,
+          "priceMax": 6.55,
+          "caloriesText": "625 kcal",
+          "calories": 625,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Pigs Under Blankets Toastie",
+          "description": "Seasonal toasted sandwich filled with pork sausages, bacon, and festive accompaniments.",
+          "priceText": "£7.15",
+          "priceMin": 7.15,
+          "priceMax": 7.15,
+          "caloriesText": "725 kcal",
+          "calories": 725,
+          "dietary": [],
+          "tags": [
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Ultimate Cheeseboard Roll",
+          "description": "Selection of cheeses with red onion chutney, rocket, and mayonnaise in a crusty roll.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "600 kcal",
+          "calories": 600,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-extras",
+      "title": "Sides & Extras",
+      "description": "Crispy bites, chips, seasoned fries, and light accompaniments.",
+      "items": [
+        {
+          "name": "Camembert Bites & Red Onion Chutney",
+          "description": "Breaded melted camembert bites served with red onion chutney.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mac & Cheese Bites",
+          "description": "Crispy breaded macaroni and cheese bites.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "320 kcal",
+          "calories": 320,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chunky Chips",
+          "description": "Portion of crispy golden chunky chips.",
+          "priceText": "£3.55",
+          "priceMin": 3.55,
+          "priceMax": 3.55,
+          "caloriesText": "295 kcal",
+          "calories": 295,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Seasoned Skin-On Fries",
+          "description": "Crispy seasoned skin-on potato fries.",
+          "priceText": "£3.55",
+          "priceMin": 3.55,
+          "priceMax": 3.55,
+          "caloriesText": "400 kcal",
+          "calories": 400,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mini Hash Browns",
+          "description": "Portion of crisp mini potato hash browns.",
+          "priceText": "£3.55",
+          "priceMin": 3.55,
+          "priceMax": 3.55,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Side Salad",
+          "description": "Fresh mixed green side salad.",
+          "priceText": "£1.80",
+          "priceMin": 1.8,
+          "priceMax": 1.8,
+          "caloriesText": "15 kcal",
+          "calories": 15,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coleslaw",
+          "description": "Small pot of creamy coleslaw.",
+          "priceText": "£0.70",
+          "priceMin": 0.7,
+          "priceMax": 0.7,
+          "caloriesText": "95 kcal",
+          "calories": 95,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-menu",
+      "title": "Kids' Meals",
+      "description": "Children's meal deals; during Tesco's school-holiday Kids Eat Free promotions, these are free with any adult purchase and a Tesco Clubcard.",
+      "items": [
+        {
+          "name": "Kids Mini Pizza Meal",
+          "description": "Mini margherita pizza served with a side and drink.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "325 kcal",
+          "calories": 325,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Baked Chicken Strips Meal",
+          "description": "Oven-baked breaded chicken strips served with a side and drink.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "160 kcal",
+          "calories": 160,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Pork Sausages Meal",
+          "description": "Pork sausages served with a side and drink.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "190 kcal",
+          "calories": 190,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids Omega 3 Fish Fingers Meal",
+          "description": "Omega 3 breaded fish fingers served with a side and drink.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cakes-and-bakes",
+      "title": "Cakes, Muffins & Bakes",
+      "description": "Bakery cakes, cookies, brownies, and gluten-free or vegan sweet treats.",
+      "items": [
+        {
+          "name": "Carrot Cake",
+          "description": "Spiced carrot cake topped with sweet frosting.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "460 kcal",
+          "calories": 460,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chocolate Orange Cake",
+          "description": "Layered chocolate sponge with orange-flavoured cream.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Victoria Sponge Muffin",
+          "description": "Fluffy sponge muffin inspired by classic Victoria sponge.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sicilian Lemon Muffin",
+          "description": "Zesty lemon muffin with citrus curd centre.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ultimate Brownie",
+          "description": "Rich dark chocolate baked brownie square.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "365 kcal",
+          "calories": 365,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caramel Shortbread",
+          "description": "Buttery shortbread topped with caramel and chocolate.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "280 kcal",
+          "calories": 280,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pistachio Crème Cookie",
+          "description": "Soft baked cookie filled with pistachio crème.",
+          "priceText": "£3.55",
+          "priceMin": 3.55,
+          "priceMax": 3.55,
+          "caloriesText": "455 kcal",
+          "calories": 455,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gluten Free Chocolate Orange Tart",
+          "description": "Vegan and gluten-free chocolate orange tart.",
+          "priceText": "£3.40",
+          "priceMin": 3.4,
+          "priceMax": 3.4,
+          "caloriesText": "405 kcal",
+          "calories": 405,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Hot, Iced & Cold Drinks",
+      "description": "Barista-made coffees, matcha lattes, teas, iced drinks, and bottled soft drinks.",
+      "items": [
+        {
+          "name": "Latte",
+          "description": "Espresso with steamed milk and a light layer of foam.",
+          "priceText": "£4.85",
+          "priceMin": 4.85,
+          "priceMax": 4.85,
+          "caloriesText": "160 kcal",
+          "calories": 160,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso topped with steamed milk and thick foam.",
+          "priceText": "£4.85",
+          "priceMin": 4.85,
+          "priceMax": 4.85,
+          "caloriesText": "130 kcal",
+          "calories": 130,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Double espresso with velvety steamed microfoam milk.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Black Americano",
+          "description": "Freshly pulled espresso topped with hot water.",
+          "priceText": "£4.10",
+          "priceMin": 4.1,
+          "priceMax": 4.1,
+          "caloriesText": "10 kcal",
+          "calories": 10,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha",
+          "description": "Espresso blended with hot chocolate and steamed milk.",
+          "priceText": "£5.10",
+          "priceMin": 5.1,
+          "priceMax": 5.1,
+          "caloriesText": "355 kcal",
+          "calories": 355,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Rich steamed hot chocolate.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Whisked green tea matcha with steamed milk (iced version also available at 75 kcal).",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "110 kcal",
+          "calories": 110,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Breakfast Tea",
+          "description": "Pot or mug of English breakfast tea.",
+          "priceText": "£2.70",
+          "priceMin": 2.7,
+          "priceMax": 2.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Iced Latte",
+          "description": "Chilled espresso poured over cold milk and ice.",
+          "priceText": "£4.85",
+          "priceMin": 4.85,
+          "priceMax": 4.85,
+          "caloriesText": "70 kcal",
+          "calories": 70,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola Zero Sugar",
+          "description": "Chilled zero-sugar cola bottle or can.",
+          "priceText": "£2.65",
+          "priceMin": 2.65,
+          "priceMax": 2.65,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "pricing-and-deals",
+      "title": "Tesco Café Pricing, Delivery Markup & Kids Eat Free",
+      "paragraphs": [
+        "Tesco publishes its Great Britain café menus and allergen PDFs online without list prices. The prices shown above are verified from Tesco Café's official Just Eat UK listings (December 2026); in-café counter prices are often 10–20% lower than delivery-platform prices, and in-store menus also feature extra dishes such as Jacket Potatoes, Signature Mac & Cheese, and Smashed Avocado on Sourdough.",
+        "During UK school holidays, Tesco Café runs its popular Kids Eat Free promotion for Tesco Clubcard holders, offering one free kids' meal (hot meal, breakfast, or Pick 'n' Mix lunch box) with any adult café purchase."
+      ],
+      "bullets": [
+        "Toastie & Soup Combo: add a Cream of Tomato Soup to any toastie for £3.00 in-café.",
+        "Kids Eat Free runs during major school holiday windows (Clubcard required; check Tesco's café page for current dates).",
+        "Regional variations apply in Scotland, Wales, and Northern Ireland (Northern Ireland has its own published menu and allergen sheet)."
+      ]
+    },
+    {
+      "id": "dietary-and-format",
+      "title": "Vegan, Gluten-Free Options & The Coffee Shop Format",
+      "paragraphs": [
+        "Tesco Café offers a well-labelled vegetarian range alongside vegan options including the Vegan Breakfast (490 kcal), Seasoned Skin-On Fries, Mini Hash Browns, Side Salad, and the Gluten Free Chocolate Orange Tart (405 kcal). Official GB and NI allergen matrices are linked directly from tesco.com/zones/tesco-cafe.",
+        "Alongside traditional sit-down Tesco Cafés, Tesco has introduced a smaller coffee-and-bakery counter format called The Coffee Shop in selected stores, focusing on barista coffees, iced matcha drinks, toasties, and cakes."
+      ],
+      "bullets": [
+        "Vegan & gluten-free sweet pick: Gluten Free Chocolate Orange Tart (405 kcal).",
+        "Lower-calorie breakfast pick: Vegan Breakfast (490 kcal) or Beans & Soldiers (210 kcal)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is breakfast at Tesco Café in 2026?",
+      "answer": "On Tesco Café's UK Just Eat listings, The Breakfast is £7.85 (750 kcal), The Big Breakfast is £11.95 (1,110 kcal), Veggie Breakfast is £7.85 (735 kcal), Vegan Breakfast is £8.75 (490 kcal), and bacon or sausage baps are £5.05. In-café counter prices can be lower than delivery-app prices."
+    },
+    {
+      "question": "When is Tesco Café Kids Eat Free available?",
+      "answer": "Tesco Café typically runs Kids Eat Free during UK school holidays (February, Easter, May, summer, October half-term, and Christmas breaks). With a Tesco Clubcard and any adult café purchase, children can claim a free kids' hot meal, breakfast, or cold Pick 'n' Mix meal deal."
+    },
+    {
+      "question": "Does Tesco Café serve breakfast all day?",
+      "answer": "Yes, Tesco Café promotes an all-day breakfast menu at participating branches, alongside lunchtime wraps, toasties, burgers, and hot plates."
+    },
+    {
+      "question": "Why are Tesco Café prices sourced from Just Eat?",
+      "answer": "Tesco's official Great Britain website lists dishes and allergen PDFs without prices. Its official Just Eat store listings provide verified nationwide UK pricing and calorie data, though delivery-platform prices may include a markup over dining in at the café counter."
+    },
+    {
+      "question": "What vegan and gluten-free items are on the Tesco Café menu?",
+      "answer": "Vegan items include the Vegan Breakfast (490 kcal), Seasoned Skin-On Fries, Mini Hash Browns, Side Salad, and Smashed Avocado on Sourdough (in-café). The Gluten Free Chocolate Orange Tart (405 kcal) is both vegan and gluten-free, though Tesco's kitchens handle gluten and cannot guarantee zero cross-contamination."
+    },
+    {
+      "question": "Do all Tesco stores still have a Tesco Café?",
+      "answer": "No. Tesco has closed some in-store cafés over recent years and converted selected spaces into smaller 'The Coffee Shop' counters or concessions. Use the Tesco Store Locator before visiting to confirm whether your local Tesco Extra or Superstore has a full café."
+    }
+  ],
+  "locations": {
+    "summary": "Tesco Café operates inside selected Tesco Extra and larger Tesco Superstores across England, Scotland, Wales, and Northern Ireland, alongside a growing number of smaller 'The Coffee Shop' counters. Most cafés open around 8:00am–5:00pm Monday to Saturday and 10:00am–4:00pm on Sundays.",
+    "branches": [
+      "Tesco Café Salford (Pendleton Way, Salford, M6 5JG) — Large Greater Manchester store with dine-in café and Just Eat delivery.",
+      "Tesco Café Coventry Walsgrave (Clifford Bridge Road, Coventry, CV2 2TS) — Tesco Extra café serving all-day breakfast and lunch.",
+      "Tesco Café Addlestone (117 Station Road, Addlestone, KT15 2AS) — Surrey superstore café.",
+      "Tesco Café Liverpool (Park Road / Mather Avenue, Liverpool) — Busy Merseyside superstore café.",
+      "Tesco Café Widnes (Ashley Gateway Retail Park, Widnes, WA8 7YT) — Cheshire retail park café."
+    ]
+  },
+  "relatedSlugs": [
+    "morrisons-cafe",
+    "asda-cafe",
+    "sainsburys-cafe",
+    "costa-coffee",
+    "greggs"
+  ],
+  "sources": [
+    "https://www.tesco.com/zones/tesco-cafe",
+    "https://www.tesco.com/zones/tesco-cafe/brunch-menu",
+    "https://www.tesco.com/zones/tesco-cafe/lunch-menu",
+    "https://www.tesco.com/zones/tesco-cafe/kids-menu",
+    "https://tescocafemenu.com/"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 7,
+    "minPrice": 0.7,
+    "maxPrice": 11.95,
+    "avgMainPrice": 7.66,
+    "avgCalories": 501,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 34,
+    "veganCount": 8,
+    "gfCount": 12
+  }
+}

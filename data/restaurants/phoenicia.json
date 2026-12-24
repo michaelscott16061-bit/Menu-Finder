@@ -1,0 +1,956 @@
+{
+  "slug": "phoenicia",
+  "legacySlug": null,
+  "name": "Phoenicia",
+  "cuisine": "Kebabs & Middle Eastern",
+  "cuisineSlug": "kebabs-and-middle-eastern",
+  "subCuisines": [
+    "Lebanese",
+    "Mediterranean Deli",
+    "Middle Eastern"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£8–£15",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Phoenicia UK Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the Phoenicia Mediterranean Food Hall UK menu with 54 dishes, verified GBP prices, Lebanese wraps, rotisserie chicken, mezze, pastries, vegan & halal options.",
+  "summary": "Phoenicia (Phoenicia Mediterranean Food Hall) is a long-established Lebanese and Mediterranean food hall and delicatessen on Kentish Town Road in North London, serving freshly made shawarma and falafel wraps, five-item deli boxes, rotisserie chicken, hot stews, Lebanese pastries, and baklava. Wraps cost £6.49–£8.49, deli boxes are £12.99, and individual salads, dips, and stews sit around £3.99–£4.99, with halal meats prepared by in-house butchers and chefs.",
+  "sections": [
+    {
+      "id": "lebanese-wraps",
+      "title": "Lebanese Wraps",
+      "description": "Freshly prepared Lebanese flatbread wraps filled with shawarma, kafta, merguez sausage, or crispy falafel alongside hummus and salad.",
+      "items": [
+        {
+          "name": "Falafel Wrap",
+          "description": "Crispy Lebanese-style chickpea falafel with creamy hummus and fresh tabbouleh wrapped in soft Lebanese flatbread.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Shawarma Wrap",
+          "description": "Marinated chicken breast strips with peppers, hummus, cucumber pickles, and garlic toum sauce in soft Lebanese flatbread.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Meat Shawarma Wrap",
+          "description": "Tender lamb and beef strips baked with onions and peppers, topped with hummus, sumac onions, and fresh parsley in Lebanese flatbread.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mixed Shawarma Wrap",
+          "description": "Marinated chicken and lamb-and-beef strips with hummus, tabbouleh salad, and garlic sauce in soft Lebanese flatbread.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kafta Wrap",
+          "description": "Seasoned minced lamb and beef kafta with hummus, sumac onions, and fresh parsley in soft Lebanese flatbread.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spicy Sausage (Merguez) Wrap",
+          "description": "Fried Moroccan-style merguez sausage with hummus dip, garlic paste, and tabbouleh in round Lebanese flatbread.",
+          "priceText": "£7.49–£8.49",
+          "priceMin": 7.49,
+          "priceMax": 8.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deli-boxes-and-rotisserie",
+      "title": "Deli Boxes & Rotisserie",
+      "description": "Build-your-own five-item delicatessen boxes and spit-roasted rotisserie chicken prepared daily in-store.",
+      "items": [
+        {
+          "name": "Whole Rotisserie Chicken (2 Persons)",
+          "description": "Whole halal spit-roasted chicken cooked in-store, suitable for sharing between two people.",
+          "priceText": "£19.99",
+          "priceMin": 19.99,
+          "priceMax": 19.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Meat & Veg Box (5 Items)",
+          "description": "Five-item deli box including one hot meat dish and four vegetarian sides chosen from salads, grains, stews, falafel, and dips (extra meat replacements +£3.49).",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegetarian Box (5 Items)",
+          "description": "Choose five vegetarian items from Phoenicia's fresh salads, grains, vegan stews, falafel, and mezze dips.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value",
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-meat-counter",
+      "title": "Hot Meat & Grill Counter",
+      "description": "Individual hot counter portions of halal Middle Eastern and Mediterranean marinated meats, shawarma, and poultry.",
+      "items": [
+        {
+          "name": "Musakhan Chicken Leg",
+          "description": "Traditional Palestinian-style sumac chicken leg cooked with caramelised red onions and toasted pine nuts.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "House speciality"
+          ]
+        },
+        {
+          "name": "Chicken Shawarma Portion",
+          "description": "Spiced marinated chicken shawarma strips prepared at the hot deli counter, served ready to pair with toum and pickles.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beef Shawarma Portion",
+          "description": "Warmly spiced grilled beef strips suited to pairing with sumac slaw, parsley, and tahini dressing.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Tawouk",
+          "description": "Grilled chicken pieces marinated with garlic, lemon juice, and Middle Eastern spices.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kofta (Minced Meat)",
+          "description": "Spiced minced lamb and beef kofta seasoned with onions and fresh herbs.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sujuk (Spiced Sausage)",
+          "description": "Richly seasoned Middle Eastern halal beef sausage cooked to order.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Jamaican Jerk Wings",
+          "description": "Chicken wings marinated in warm Caribbean jerk spices with sweet and peppery notes.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Argentina Fire Fillet",
+          "description": "Chicken fillet marinated in paprika, garlic, jalapeño, and Argentine-inspired spices.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Lemon Pepper Drumsticks",
+          "description": "Roasted halal chicken drumsticks coated in zesty lemon seasoning and cracked black pepper.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Curry",
+          "description": "Tender halal chicken simmered in a mildly spiced tomato sauce finished with coconut milk.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "vegan-stews-and-hot-mezze",
+      "title": "Vegan Stews & Hot Mezze",
+      "description": "Home-style plant-based Levantine stews, stuffed vine leaves, falafel, and spiced potatoes.",
+      "items": [
+        {
+          "name": "Butter Bean Stew",
+          "description": "Giant butter beans slow-cooked in a tomato, garlic, lemon, and olive oil sauce.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Okra Stew",
+          "description": "Fried okra simmered in a fragrant tomato and fresh herb sauce.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Aubergine & Chickpea Stew",
+          "description": "Fried aubergine and boiled chickpeas slow-simmered in a rich tomato, onion, and garlic sauce.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Makdous (Stuffed Baby Aubergine)",
+          "description": "Bekaa Valley delicacy of baby aubergines stuffed with walnuts, garlic, and red pepper, preserved in olive oil (100g).",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Falafel Portion",
+          "description": "Crispy Lebanese chickpea fritters seasoned with coriander, cumin, garlic, and sesame.",
+          "priceText": "£3.99–£4.49",
+          "priceMin": 3.99,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Batata Harra (Spicy Potato)",
+          "description": "Lebanese spiced cubed potatoes sautéed with garlic, fresh coriander, and red chillies.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Vegan Stuffed Vine Leaves",
+          "description": "Tender vine leaves rolled around seasoned rice, tomato, onion, parsley, mint, dill, and lemon juice.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salads-and-grains",
+      "title": "Salads & Grains",
+      "description": "Freshly dressed Mediterranean and Levantine deli salads alongside vermicelli and turmeric rice.",
+      "items": [
+        {
+          "name": "Tabbouleh",
+          "description": "Classic Lebanese chopped parsley salad with tomato, onion, burghul wheat, mint, lemon juice, and extra virgin olive oil.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fattoush",
+          "description": "Leafy lettuce-based Lebanese salad topped with toasted khobez flatbread croutons and tangy sumac dressing.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chickpeas Salad",
+          "description": "Boiled chickpeas tossed with diced tomato, onion, parsley, lemon juice, and olive oil.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Giant Couscous Salad",
+          "description": "Giant couscous with red onion, white cheese, red pepper, tomato, cucumber, olives, parsley, mint, and lemon dressing.",
+          "priceText": "£4.49–£4.99",
+          "priceMin": 4.49,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Broad Beans Salad",
+          "description": "Broad beans tossed with fresh coriander, garlic, lemon juice, and olive oil.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Greek Salad",
+          "description": "Crisp cucumber, tomato, mint, white cheese, and black olives dressed in lemon juice and olive oil.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Aubergine Salad",
+          "description": "Roasted aubergines tossed with mixed sweet peppers and a bright lemon dressing.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Quinoa Salad",
+          "description": "Refreshing quinoa tossed with diced cucumber, red peppers, and lemon dressing.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lebanese Vermicelli Rice",
+          "description": "Fluffy basmati rice cooked with golden toasted vermicelli noodles.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegetable Rice",
+          "description": "Turmeric-spiced rice cooked with mixed seasonal vegetables.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "lebanese-and-greek-pastries",
+      "title": "Lebanese & Greek Pastries",
+      "description": "Hand-filled fatayer, kibbeh, mini manoushe, and flaky Greek filo pies baked for grab-and-go snacking.",
+      "items": [
+        {
+          "name": "Spinach Fatayer",
+          "description": "Soft baked triangular pastry hand-filled with tangy spinach and red onion.",
+          "priceText": "£2.29",
+          "priceMin": 2.29,
+          "priceMax": 2.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beef Fatayer",
+          "description": "Soft folded Lebanese pastry filled with spiced halal minced beef and onions.",
+          "priceText": "£2.29",
+          "priceMin": 2.29,
+          "priceMax": 2.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cheese Fatayer",
+          "description": "Soft baked parcel filled with feta cheese and topped with sesame seeds.",
+          "priceText": "£2.29",
+          "priceMin": 2.29,
+          "priceMax": 2.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mini Za'atar Manoushe",
+          "description": "Soft mini Lebanese flatbread topped with aromatic za'atar herb blend and olive oil.",
+          "priceText": "£2.29",
+          "priceMin": 2.29,
+          "priceMax": 2.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegetable Kibbeh",
+          "description": "Crispy bulgur and potato shell stuffed with a tangy spinach and red onion filling.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Meat Kibbeh",
+          "description": "Traditional bulgur and halal lamb-and-beef shell stuffed with spiced minced meat and onions.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spinach & Feta Swirl",
+          "description": "Flaky Greek filo pastry swirl generously filled with spinach and feta cheese.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Greek Spinach Parcel",
+          "description": "Crispy filo pastry parcel filled with seasoned spinach and herbs.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lamb Double Roll",
+          "description": "Flaky filo pastry roll generously stuffed with spiced halal minced lamb.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "dips-sweets-and-drinks",
+      "title": "Dips, Baklava & Drinks",
+      "description": "Freshly blended Lebanese dips, flatbreads, vegan pistachio baklava, and cold drinks including Ayran.",
+      "items": [
+        {
+          "name": "Phoenicia Special Hummus Dip",
+          "description": "Smooth house hummus made from blended chickpeas, tahini, lemon juice, and garlic.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Baba Ghanouj (Aubergine Dip)",
+          "description": "Smoky grilled aubergine blended with tahini, lemon juice, and garlic.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tzatziki",
+          "description": "Greek-style yoghurt dip mixed with cucumber, garlic, and dried mint.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lebanese Toum Sauce",
+          "description": "Whipped, boldly garlicky Lebanese emulsion ideal with shawarma and rotisserie chicken.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lebanese Wraps (5pc)",
+          "description": "Pack of five small Lebanese khobez flatbreads for dipping into hummus, baba ghanouj, and stews.",
+          "priceText": "£1.29",
+          "priceMin": 1.29,
+          "priceMax": 1.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lebanese Vegan Pistachio Baklava",
+          "description": "Crisp syrup-glazed filo pastry layered with ground pistachios, made without dairy.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ayran (Yogurt Drink)",
+          "description": "Chilled 250ml lightly salted Turkish-style yoghurt drink that pairs well with shawarma and spiced meats.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola / Diet Cola (330ml)",
+          "description": "Chilled 330ml can of Coca-Cola or Diet Cola.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still Water (500ml)",
+          "description": "500ml bottle of still mineral water.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "halal-vegan-and-deli-guide",
+      "title": "Phoenicia Halal, Vegan & Allergen Overview",
+      "paragraphs": [
+        "Phoenicia Mediterranean Food Hall operates an in-store halal butcher and delicatessen kitchen, with all poultry, lamb, and beef wraps, hot counter meats, and meat pastries clearly labelled as halal across its UK delivery menus. Because it is a combined Mediterranean food hall and takeaway deli rather than a large national restaurant chain, Phoenicia does not publish calorie counts per dish.",
+        "Plant-based diners are unusually well catered for: the deli counter carries vegan stews (Butter Bean, Okra, and Aubergine & Chickpea), classic dips (Hummus, Baba Ghanouj, and Toum), salads (Tabbouleh, Fattoush, and Broad Bean), Spinach Fatayer, Mini Za'atar Manoushe, and vegan pistachio baklava. Sesame (tahini), gluten, walnuts, pine nuts, and dairy are widely used across the counter, so diners with severe allergies should confirm ingredients directly with staff."
+      ],
+      "bullets": [
+        "Halal meats: shawarma, kafta, musakhan chicken, rotisserie chicken, and meat pastries are prepared using halal meat.",
+        "Strong vegan range: Falafel Wrap (£6.49), Vegan Stews (£4.49–£4.99), Spinach Fatayer (£2.29), and Vegan Pistachio Baklava (£3.00).",
+        "No published kcal data: as an independent single-site food hall, Phoenicia is exempt from England's 250+ employee calorie-labelling mandate."
+      ]
+    },
+    {
+      "id": "value-and-ordering-tips",
+      "title": "Best Value Picks & Ordering Tips",
+      "paragraphs": [
+        "For solo lunches, the Lebanese wraps (£6.49–£7.49) and individual fatayer or kibbeh pastries (£1.99–£2.29) make Phoenicia one of North London's more affordable spots for freshly made Levantine food. If you want to sample multiple hot and cold counter dishes, the 5-Item Meat & Veg Box or Vegetarian Box (£12.99) gives far better value than ordering five separate £4.49–£4.99 pots.",
+        "Note that the GBP prices listed here are verified from Phoenicia's Kentish Town Deliveroo and Uber Eats UK menus; in-store deli counter prices can occasionally sit slightly lower than delivery platform rates."
+      ],
+      "bullets": [
+        "5-Item Deli Boxes (£12.99) let you combine one meat (or five veggie items) with salads, grains, stews, and dips.",
+        "Whole Rotisserie Chicken (£19.99) plus a 5-pack of Lebanese khobez wraps (£1.29) and hummus (£4.49) feeds two generously.",
+        "Delivery platforms (Deliveroo, Uber Eats, Just Eat) may carry a small mark-up compared with visiting Kentish Town Road in person."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Phoenicia cost?",
+      "answer": "Most solo takeaway meals at Phoenicia cost between £8 and £15. Lebanese wraps are £6.49 for falafel and £7.49 for chicken, meat, or kafta shawarma, while a 5-item Meat & Veg or Vegetarian Deli Box costs £12.99."
+    },
+    {
+      "question": "Is Phoenicia Food Hall halal?",
+      "answer": "Yes. Phoenicia operates an in-store halal butcher and prepares its shawarma wraps, rotisserie chicken, kafta, musakhan, and meat pastries using halal meat."
+    },
+    {
+      "question": "Does Phoenicia publish calorie counts for its menu?",
+      "answer": "No. Phoenicia Mediterranean Food Hall is an independent single-site food hall and delicatessen in London, so it is not required to publish calorie counts under England's large-business calorie-labelling regulations."
+    },
+    {
+      "question": "What are the best vegan options at Phoenicia?",
+      "answer": "Popular vegan choices include the Falafel Wrap (£6.49), Aubergine & Chickpea Stew (£4.99), Batata Harra (£4.49), Vegan Stuffed Vine Leaves (£4.49), Tabbouleh (£4.49), Spinach Fatayer (£2.29), Hummus Dip (£4.49), and Lebanese Vegan Pistachio Baklava (£3.00)."
+    },
+    {
+      "question": "Where is Phoenicia located in the UK?",
+      "answer": "Phoenicia Mediterranean Food Hall is located at 186–192 Kentish Town Road, London, NW5 2AE, a short walk from Kentish Town Underground and Thameslink station. (An unrelated former Kensington restaurant of the same name is permanently closed.)"
+    },
+    {
+      "question": "Can I order Phoenicia for delivery in London?",
+      "answer": "Yes. Phoenicia's hot deli counter, wraps, pastries, and salads are available for delivery across North and Central London via Deliveroo, Uber Eats, and Just Eat, as well as in-person collection from the Kentish Town Road food hall."
+    }
+  ],
+  "locations": {
+    "summary": "Phoenicia Mediterranean Food Hall operates from its flagship food hall, butcher, bakery, and delicatessen on Kentish Town Road in North London. The food hall is open Monday to Saturday from 9:00 AM to 8:00 PM and Sunday from 10:00 AM to 8:00 PM.",
+    "branches": [
+      "186–192 Kentish Town Road, London, NW5 2AE — Flagship Mediterranean food hall, halal butcher, bakery, and hot & cold Lebanese delicatessen."
+    ]
+  },
+  "relatedSlugs": [
+    "comptoir-libanais",
+    "german-doner-kebab",
+    "nandos",
+    "farmer-j"
+  ],
+  "sources": [
+    "https://phoeniciafoodhall.co.uk/",
+    "https://phoeniciafoodhall.co.uk/delicatessens-nd",
+    "https://deliveroo.co.uk/menu/london/kentish-town/smith-supply-and-trading-ltd",
+    "https://www.ubereats.com/gb/store/phoenicia-mediterranean-food-hall/jp_4jzMwS4Kd6mSAwUh9JA"
+  ],
+  "stats": {
+    "totalItems": 54,
+    "totalSections": 7,
+    "minPrice": 1.29,
+    "maxPrice": 19.99,
+    "avgMainPrice": 7.04,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 34,
+    "veganCount": 26,
+    "gfCount": 2
+  }
+}
