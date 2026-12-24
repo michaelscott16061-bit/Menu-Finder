@@ -1,0 +1,752 @@
+{
+  "slug": "the-breakfast-club",
+  "legacySlug": null,
+  "name": "The Breakfast Club",
+  "cuisine": "French, Brasseries & Brunch",
+  "cuisineSlug": "french-brasseries-and-brunch",
+  "subCuisines": [
+    "All-Day Brunch",
+    "American Pancakes",
+    "Café & Diner"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£16–£26",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "The Breakfast Club UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse The Breakfast Club UK menu with 44 dishes, verified GBP prices, selected calorie counts, All American pancakes, fry-ups, fried chicken waffles, and halal & vegan options.",
+  "summary": "The Breakfast Club is an independent, family-owned all-day brunch café group founded in Soho in 2005, now spanning London, Brighton, Oxford, and Gatwick Airport. Famous for big-portion plates such as The All American (£17.50–£18.50), The Full Monty (£18.50), and fluffy pancake stacks, most brunch mains cost £13.00 to £18.50 alongside £8.50 breakfast sandwiches and £4.00 bottomless filter coffee.",
+  "sections": [
+    {
+      "id": "classics-and-fry-ups",
+      "title": "All-Day Classics & Fry-Ups",
+      "description": "Signature big-plate breakfasts and fry-ups from The Breakfast Club's official menu (turkey bacon and chicken sausage swaps available).",
+      "items": [
+        {
+          "name": "The Greasy Spoon",
+          "description": "Crispy bacon, sausages, hash browns, two fried eggs, baked beans, and toasted sourdough (£13.00 at Soho/London Bridge; £14.75 at St Pancras).",
+          "priceText": "£13.00–£14.75",
+          "priceMin": 13,
+          "priceMax": 14.75,
+          "caloriesText": "965 kcal",
+          "calories": 965,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Avo & Eggs Plate",
+          "description": "Smashed avocado with two poached eggs, crumbled feta, roasted cherry tomatoes, chives, and olive oil on seeded sourdough toast.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bacon, Eggs & Hash Brown Plate",
+          "description": "Crispy bacon (or turkey bacon swap), rich-yolk scrambled eggs, and hash browns on sourdough toast.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Full English",
+          "description": "Crispy bacon, sausage, sunny-side-up eggs, crispy homestyle potatoes, roasted tomato, beans, and a fried slice (turkey bacon & chicken sausage swap available).",
+          "priceText": "£16.90",
+          "priceMin": 16.9,
+          "priceMax": 16.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Veggie Monty",
+          "description": "THIS veggie sausages, homestyle potatoes, avocado, mushrooms, hash brown, BC beans, roasted cherry vine tomatoes, sunny-side-up eggs, and toast (plant-based swap with scrambled tahini tofu available).",
+          "priceText": "£17.90",
+          "priceMin": 17.9,
+          "priceMax": 17.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "The Full Monty",
+          "description": "Crispy bacon, sausage, homestyle potatoes, mushrooms, hash brown, black pudding, BC beans, roasted cherry vine tomatoes, sunny-side-up eggs, and buttered toast.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The All American",
+          "description": "Three fluffy pancakes with bacon, British sausage, homestyle potatoes, sunny-side-up eggs, maple syrup, and choice of sea salt, chicken skin, Marmite, or bacon butter (halal turkey bacon & chicken sausage swap available).",
+          "priceText": "£17.50–£18.50",
+          "priceMin": 17.5,
+          "priceMax": 18.5,
+          "caloriesText": "1,615 kcal",
+          "calories": 1615,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pancakes-and-french-toast",
+      "title": "Pancakes & French Toast",
+      "description": "Thick, fluffy American-style pancakes (plant-based batter available) and thick-cut vanilla French toast.",
+      "items": [
+        {
+          "name": "Pancakes & Marmite Maple Butter Sauce",
+          "description": "Two thick fluffy pancakes drizzled with Marmite maple butter sauce and choice of butter.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "French Toast & Fruit Salad",
+          "description": "Thick-cut vanilla French toast served with fresh fruit salad and chocolate ganache or maple syrup.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pancake Delights (Oreo / Biscoff Banoffee)",
+          "description": "Two thick fluffy pancakes topped with house dessert flavours such as Oreo, Pistachio, Raspberry Ripple, or Biscoff Banoffee (2pm–close stack + hot drink deal £8–£10).",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pancakes or French Toast with Cream & Berries",
+          "description": "Three fluffy pancakes (£15.50) or thick-cut vanilla French toast (£13.50) with vanilla cream, mixed berries, and maple syrup.",
+          "priceText": "£13.50–£15.50",
+          "priceMin": 13.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Short Stack Pancakes (2 or 3 Toppings)",
+          "description": "Three fluffy pancakes (plant-based available) with sea salt butter, maple syrup, and your choice of 2 toppings (£15.75) or 3 toppings (£16.50).",
+          "priceText": "£15.75–£16.50",
+          "priceMin": 15.75,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eggs-and-brunch-plates",
+      "title": "Eggs, Muffins & Brunch Plates",
+      "description": "Brioche breakfast sandwiches, Eggs Benedict variations, Turkish eggs, and burgers.",
+      "items": [
+        {
+          "name": "Half Eggs Benny & Fruit Salad",
+          "description": "Single honey roast ham (or turkey bacon) Eggs Benedict served with fresh fruit salad.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Sausage, Egg & Cheese Sandwich",
+          "description": "Sausage patty (pork, halal chicken, or veggie), sunny-side-up egg, smashed hash brown, and American cheese in a warm brioche bun.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "542 kcal",
+          "calories": 542,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bacon, Egg & Cheese Sandwich",
+          "description": "Bacon patty (or halal turkey bacon), sunny-side-up egg, smashed hash brown, and American cheese in a warm brioche bun.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "522 kcal",
+          "calories": 522,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Croque Madame Muffin",
+          "description": "Honey roast ham in an English muffin smothered in Gruyère cheese sauce, Dijon mustard, chives, crispy onions, fried egg, and potatoes or hash browns.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "TBC Big Breakfast Burger",
+          "description": "Sausage patty, double bacon, double cheese, smashed hash brown, and golden-yolk fried egg in a brioche bun with hash browns or homestyle potatoes.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Anvar's Turkish Eggs",
+          "description": "Poached eggs over garlic Greek yoghurt with spiced aubergine, smoked burnt chilli butter, herbs, and toasted sourdough.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Eggs Benedict",
+          "description": "Honey roast ham (or turkey bacon), poached eggs, and hollandaise on an English muffin with homestyle potatoes, hash browns, or fruit salad.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Eggs Royale",
+          "description": "Smoked salmon, poached eggs, hollandaise, fried capers, chives, and pea shoots on an English muffin with potatoes, hash browns, or fruit salad.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "global-brunch",
+      "title": "Global Brunch & Savoury Plates",
+      "description": "Tex-Mex burritos, huevos rancheros, sweetcorn fritters, and Mediterranean-spiced brunch plates.",
+      "items": [
+        {
+          "name": "Piperade & Chilli Avo Toast",
+          "description": "Avocado, slow-cooked pepper and tomato piperade, fresh chillies, pink pickled onions, crispy chilli oil, and lime on seeded sourdough.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweetcorn Fritters",
+          "description": "Crisp sweetcorn fritters with avocado, tomato and onion chutney, green chilli, lime pickle sour cream, crispy shallots, and sesame oil (plant-based option without sour cream).",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "The Breakfast Burrito",
+          "description": "Pork or house-made veggie chorizo, egg, avocado, crispy potatoes, cheese, hot sauce, jalapeños, pico de gallo, sour cream, and refried beans in a soft tortilla with salsa verde.",
+          "priceText": "£14.50–£14.75",
+          "priceMin": 14.5,
+          "priceMax": 14.75,
+          "caloriesText": "1,116 kcal",
+          "calories": 1116,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Patatas Bravas, Padrón Peppers, Egg & Crispy Parma Ham",
+          "description": "House-fried potatoes with tomato and pepper ragu, Padrón peppers, crispy Parma ham (or veggie swap), sunny-side-up egg, coriander, and spring onions.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Caponata with Goats Cheese & Crispy Parma Ham",
+          "description": "Aubergine and pepper caponata with basil, mint, crispy Parma ham (or veggie swap), goats cheese pearls, herb salad, and grilled salsa verde ciabatta.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Huevos Rancheros",
+          "description": "Sunny-side-up eggs over a grilled Red Leicester quesadilla topped with piperade, black beans, avocado, lime pickle sour cream, pico de gallo, and roasted jalapeños.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Keema Flat Bread, Yoghurt & Fried Egg",
+          "description": "Sourdough flatbread topped with spiced lamb mince, red peppers, shallots, garlic yoghurt, Aleppo peppers, crispy onions, and a sunny-side-up egg.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fried-chicken-and-waffles",
+      "title": "Fried Chicken & Waffles",
+      "description": "Halal-certified crispy fried chicken tenders, jalapeño cornbread waffles, and Mr Big's trays.",
+      "items": [
+        {
+          "name": "Love Me Chicken Tenders (4 or 8)",
+          "description": "4 (£8.50) or 8 (£14.50) golden fried chicken breast tenders with your choice of 2 or 3 house dips.",
+          "priceText": "£8.50–£14.50",
+          "priceMin": 8.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Fried Chicken & Waffle",
+          "description": "Golden fried chicken on a baked jalapeño cornbread waffle with fried egg, chicken skin butter, chicken gravy, apple sauce, crispy onions, and watercress.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Mr Big's Chicken Tender Tray",
+          "description": "Three chicken tenders served with crispy homestyle potatoes, corn ribs, chicken gravy, chicken skin butter, house pickles, rainbow slaw or smacked cucumber salad, and a dip.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal meat (shared kitchen)"
+          ]
+        },
+        {
+          "name": "Mr Big's Fried Chicken Sandwich Tray",
+          "description": "Fried chicken breast sandwich with rainbow slaw, smashed hash brown, and American cheese in a brioche bun, served with homestyle potatoes, corn ribs, chicken gravy, and pickles.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Halal meat (shared kitchen)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lighter-and-sides",
+      "title": "Lighter Plates & Sides",
+      "description": "Porridge, low-carb eggs, crispy homestyle potatoes, and sharing sides.",
+      "items": [
+        {
+          "name": "Crispy Homestyle Potatoes",
+          "description": "Seasoned crispy diced breakfast potatoes.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Corn Ribs",
+          "description": "Seasoned roasted sweetcorn ribs.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rainbow Slaw",
+          "description": "Crunchy house rainbow slaw.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fruit Crumble Porridge",
+          "description": "Slow-cooked porridge oats topped with seasonal fruit compote, seeded crumble, and thick kefir yoghurt.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Scrambled Eggs & Turkey Bacon or Avo",
+          "description": "Rich-yolk scrambled eggs with roast cherry tomatoes, herb salad, olive oil, sea salt, and either halal turkey bacon or smashed avocado.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks-shakes-and-cocktails",
+      "title": "Coffee, Matcha, Shakes & Brunch Cocktails",
+      "description": "Morning Glory house-blend coffee, Perfect Ted matcha, five-scoop milkshakes, and morning cocktails.",
+      "items": [
+        {
+          "name": "Filter Coffee (Free Refills)",
+          "description": "Bottomless Morning Glory filter coffee with dairy or Oatly milk.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Flat White / Latte / Cappuccino",
+          "description": "Barista coffee brewed with Morning Glory beans sourced from women-run Brazilian farms (dairy or Oatly).",
+          "priceText": "£4.35",
+          "priceMin": 4.35,
+          "priceMax": 4.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic or Vanilla Matcha",
+          "description": "Perfect Ted matcha served hot or over ice with Oatly (cow's milk available).",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Cloud Matcha",
+          "description": "Iced Perfect Ted matcha layered with strawberry and strawberry cold foam.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Freshly Squeezed Orange Juice",
+          "description": "Chilled fresh orange juice (regular £5.00; large £6.50; table pitcher £10.00).",
+          "priceText": "£5.00–£6.50",
+          "priceMin": 5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Five-Scoop Milkshakes ('99 Vanilla / Strawberry Ripple / Chocolicious)",
+          "description": "Indulgent five-scoop ice cream shakes topped with whipped cream and toppings (Banana Split also £7.00).",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rise & Shine Mimosa",
+          "description": "Prosecco topped with fresh orange and grapefruit juice.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bloody Mary",
+          "description": "Vodka with The Breakfast Club's spiced Bloody Mary mix, pickles, lemon, and basil (Virgin Mary £7.00).",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-boozy-brunch-and-pricing",
+      "title": "Pancake Delights Deals, Boozy Brunch & Pricing Notes",
+      "paragraphs": [
+        "Prices above reflect The Breakfast Club's official Spitalfields A3 menu PDF, with St Pancras and delivery listings cross-checked where calorie figures are published. From 2pm until close daily, all cafés run a Pancake Delights deal pairing any two-stack Pancake Delights flavour with a matcha, tea, or coffee for £8–£10 depending on location.",
+        "Several venues also house hidden speakeasy bars (such as The Mayor of Scaredy Cat Town in Spitalfields and Call Me Mr Lucky at London Bridge), hosting Saturday two-hour Boozy Brunches (£35–£45 per person including bottomless fizz, beer, or cocktails plus a brunch dish). An optional 12.5% service charge is added to dine-in bills and distributed via TipJar."
+      ],
+      "bullets": [
+        "Filter coffee (£4.00) includes free refills when dining in.",
+        "Printed café menus direct diners to a QR code for full calories; only dishes with verified published kcal (e.g. The All American 1,615 kcal, The Greasy Spoon 965 kcal) list calorie counts above.",
+        "Delivery is available via Just Eat, Uber Eats, and Deliveroo from London, Oxford, and Brighton cafés."
+      ]
+    },
+    {
+      "id": "halal-vegan-and-allergens",
+      "title": "Halal Swaps, Plant-Based Brunch & Gluten-Free Options",
+      "paragraphs": [
+        "The Breakfast Club states on its official menu that its turkey bacon, chicken sausages, and chicken are halal-certified. Pork bacon and sausages on The Full English, The Full Monty, The All American, Eggs Benedict, and breakfast sandwiches can be swapped for halal turkey bacon and chicken sausage on request, though kitchens also cook pork and cannot guarantee zero cross-contamination.",
+        "Plant-based diners are well served with THIS veggie sausages, house-made sun-dried tomato veggie chorizo, scrambled tahini tofu on The Veggie Monty, plant-based pancake batter, Piperade & Chilli Avo Toast, and vegan Sweetcorn Fritters. Gluten-free options are available on request, though cross-contamination cannot be eliminated."
+      ],
+      "bullets": [
+        "Halal-certified chicken, chicken sausage, and turkey bacon swaps available across fry-ups and muffins.",
+        "Plant-based pancakes, tofu scramble, and THIS sausages available all day.",
+        "Dedicated Kids Menu available at all cafés."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does brunch cost at The Breakfast Club?",
+      "answer": "Most signature brunch plates (such as The Greasy Spoon, Eggs Benedict, Huevos Rancheros, and The All American) cost £13.00 to £18.50. Lighter options like breakfast sandwiches (£8.50) and porridge (£7.00) sit lower, while coffee is £4.00–£4.35, putting typical spend around £16–£26 per person plus optional 12.5% service charge."
+    },
+    {
+      "question": "Is The Breakfast Club halal?",
+      "answer": "The Breakfast Club's turkey bacon, chicken sausages, and chicken (including fried chicken tenders and waffles) are halal-certified. Guests can swap pork items for halal turkey bacon and chicken sausage on classics like The All American and Full English, though pork is cooked in the same kitchen."
+    },
+    {
+      "question": "Does The Breakfast Club have vegan options?",
+      "answer": "Yes. Vegan choices include the plant-based Veggie Monty (with THIS sausages and scrambled tahini tofu), plant-based Short Stack Pancakes, Piperade & Chilli Avo Toast, vegan Sweetcorn Fritters, and house-made veggie chorizo."
+    },
+    {
+      "question": "What is The Breakfast Club's afternoon pancake deal?",
+      "answer": "From 2pm until close every day, guests can order any Pancake Delights stack (such as Oreo, Pistachio, or Biscoff Banoffee) with a matcha, tea, or coffee for £8–£10 depending on the branch."
+    },
+    {
+      "question": "Does The Breakfast Club offer bottomless brunch?",
+      "answer": "Yes. Selected bars attached to The Breakfast Club (such as The Mayor of Scaredy Cat Town and Backseat Becky) host Saturday two-hour Boozy Brunches for £35–£45 per person including a brunch dish and bottomless fizz, mimosas, beer, or cocktails."
+    },
+    {
+      "question": "Where are The Breakfast Club cafés located?",
+      "answer": "The Breakfast Club operates over a dozen cafés across London (Soho D'Arblay Street, Berwick Street, Old Compton Street, Seven Dials, Angel, Hoxton, Spitalfields, Hackney Wick, London Bridge, and St Pancras) plus Brighton, Oxford (Westgate), and Gatwick Airport."
+    }
+  ],
+  "locations": {
+    "summary": "The Breakfast Club operates over a dozen cafés across central and east London alongside regional branches in Brighton, Oxford, and Gatwick Airport. Most cafés open at 7:00am or 7:30am on weekdays (7:30am–8:00am weekends), with afternoon closing around 3:00pm–5:00pm and later evening hours on Fridays and Saturdays at selected sites.",
+    "branches": [
+      "33 D'Arblay Street, Soho, London, W1F 8EU — The original bright-yellow Soho café opened in 2005.",
+      "11 Southwark Street, London Bridge, SE1 1RQ — Busy Borough café with Call Me Mr Lucky bar downstairs.",
+      "12–16 Artillery Lane, Spitalfields, London, E1 7LS — East London café home to The Mayor of Scaredy Cat Town bar.",
+      "St Pancras International Station, Euston Road, London, N1C 4QP — All-day travel hub branch open 7:00am–11:00pm daily.",
+      "303 The Westgate, Queen Street, Oxford, OX1 1PG — Central Oxford rooftop/shopping centre café."
+    ]
+  },
+  "relatedSlugs": [
+    "bills",
+    "boston-tea-party",
+    "cozy-club",
+    "loungers"
+  ],
+  "sources": [
+    "https://www.thebreakfastclubcafes.com/menu",
+    "https://static1.squarespace.com/static/68b025163c03825dcdc6fcb7/t/6ac4180852b2eb52b5c9aca4/1791236108153/TBC+Spits+Menu+A3.pdf",
+    "https://deliveroo.co.uk/menu/london/bloomsbury/the-breakfast-club-st-pancras",
+    "https://www.thebreakfastclubcafes.com/whats-on"
+  ],
+  "stats": {
+    "totalItems": 44,
+    "totalSections": 7,
+    "minPrice": 3,
+    "maxPrice": 18.5,
+    "avgMainPrice": 14.17,
+    "avgCalories": 952,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 22,
+    "veganCount": 5,
+    "gfCount": 4
+  }
+}

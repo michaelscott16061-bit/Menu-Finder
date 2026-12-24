@@ -1,0 +1,835 @@
+{
+  "slug": "pitcher-and-piano",
+  "legacySlug": null,
+  "name": "Pitcher & Piano",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Cocktail Bar",
+    "British",
+    "Brunch & Small Plates"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£16–£28",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Pitcher & Piano UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the latest Pitcher & Piano UK menu with 50 dishes, verified GBP prices, calorie counts, small plates (3 for £21), burgers, mains, and weekday lunch deals.",
+  "summary": "Pitcher & Piano is a Marston's-owned bar and casual dining chain operating 11 stylish city-centre and waterside venues across England and Wales, including Nottingham's converted church and Birmingham's Brindley Place. Its all-day menu pairs crowd-pleasing sharing nachos, small plates (£8.50–£8.75, or 3 for £21 / 5 for £33), stacked burgers (£16.00–£18.50), and British pub mains (£17.25–£21.50) with weekday Let's Lunch baguettes and light bites from £10.75.",
+  "sections": [
+    {
+      "id": "to-share",
+      "title": "To Share",
+      "description": "Loaded nachos and triple-cooked fries available in solo portions or larger platters for two to three diners.",
+      "items": [
+        {
+          "name": "Beef Chilli Nachos (For One)",
+          "description": "Tortilla chips topped with beef chilli, guacamole, sour cream, spicy salsa, nacho cheese sauce, mature Cheddar, red chillies, and chives.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "667 kcal",
+          "calories": 667,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Beef Chilli Nachos (Serves 2–3)",
+          "description": "Sharing platter of tortilla chips loaded with beef chilli, guacamole, sour cream, spicy salsa, nacho cheese sauce, mature Cheddar, red chillies, and chives.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "1354 kcal",
+          "calories": 1354,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beef Chilli Fries (For One)",
+          "description": "Skin-on triple-cooked fries topped with nacho cheese sauce, mature Cheddar, beef chilli, guacamole, red chillies, sour cream, spicy salsa, and chives.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "716 kcal",
+          "calories": 716,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Beef Chilli Fries (Serves 2–3)",
+          "description": "Sharing portion of skin-on triple-cooked fries loaded with beef chilli, melted Cheddar, nacho cheese sauce, guacamole, salsa, and sour cream.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "1432 kcal",
+          "calories": 1432,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "BBQ Mac & Cheese Fries (For One)",
+          "description": "Skin-on triple-cooked fries topped with nacho cheese sauce, mature Cheddar, mac and cheese, BBQ sauce, crispy onions, and chives.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "821 kcal",
+          "calories": 821,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "BBQ Mac & Cheese Fries (Serves 2–3)",
+          "description": "Sharing platter of triple-cooked fries loaded with mac and cheese, mature Cheddar, nacho cheese sauce, BBQ sauce, and crispy onions.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "1361 kcal",
+          "calories": 1361,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-plates",
+      "title": "Small Plates",
+      "description": "Tapas-style bar plates available individually or as a bundle: choose 3 for £21.00, 5 for £33.00, or all 10 for £63.00.",
+      "items": [
+        {
+          "name": "Nacho Cheese Bites",
+          "description": "Rich melted cheese filling in a crisp nacho crumb with BBQ sauce and pea shoots.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "555 kcal",
+          "calories": 555,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy BBQ Cauliflower Wings",
+          "description": "Crisp battered cauliflower florets in BBQ glaze with red chillies, chives, and roasted garlic mayo.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "311 kcal",
+          "calories": 311,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "BBQ Mac & Cheese (Small Plate)",
+          "description": "Creamy macaroni cheese topped with melted mature Cheddar, BBQ sauce, crispy onions, and chives.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "364 kcal",
+          "calories": 364,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tomato & Mozzarella Arancini",
+          "description": "Crispy risotto balls with semi-dried tomatoes, truffle mayo, grated Italian hard cheese, chives, and pea shoots.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "660 kcal",
+          "calories": 660,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sticky Chicken",
+          "description": "Karaage-fried chicken thigh tossed in hot honey dressing with chives and truffle mayo.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "656 kcal",
+          "calories": 656,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halloumi Fries (Small Plate)",
+          "description": "Golden halloumi fries topped with red chillies, chilli jam, roasted garlic mayo, and chives.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "746 kcal",
+          "calories": 746,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Garlic, Cheddar & Bacon Baked Mushrooms",
+          "description": "Sautéed button mushrooms in a garlic cheese sauce topped with mature Cheddar, crispy smoked streaky bacon, mozzarella pearls, chives, and toasted focaccia.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "612 kcal",
+          "calories": 612,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Garlic & Cheddar Baked Mushrooms",
+          "description": "Sautéed button mushrooms in a garlic cheese sauce topped with mature Cheddar, mozzarella pearls, chives, and toasted focaccia.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "568 kcal",
+          "calories": 568,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy BBQ Chicken Strips",
+          "description": "Crispy chicken strips glazed in BBQ sauce with red chillies and chives.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "482 kcal",
+          "calories": 482,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Meatball Sliders",
+          "description": "Mini brioche buns filled with pork and beef meatballs, BBQ sauce, mature Cheddar, and crispy onions.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pork Belly Bites",
+          "description": "Crispy pork belly bites with sticky sweet chilli sauce, truffle mayo, chives, and pea shoots.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "872 kcal",
+          "calories": 872,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Burgers",
+      "description": "Served on a seeded bun with shredded iceberg lettuce, burger sauce, coleslaw, and skin-on triple-cooked fries (swap to sweet potato fries for £1.75).",
+      "items": [
+        {
+          "name": "Veggie Burger",
+          "description": "Deep-fried sweetcorn and Cheddar cheese patty topped with cheese sauce, BBQ cauliflower wings, and BBQ sauce, with coleslaw and fries.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "1178 kcal",
+          "calories": 1178,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Cheese & Bacon Burger",
+          "description": "Two charred beef patties with crispy smoked streaky bacon and melted cheese slice, served with coleslaw and skin-on triple-cooked fries.",
+          "priceText": "£16.75",
+          "priceMin": 16.75,
+          "priceMax": 16.75,
+          "caloriesText": "1108 kcal",
+          "calories": 1108,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Fried Chicken Burger",
+          "description": "Southern-fried chicken breast fillet with smoked streaky bacon, cheese slice, hash browns, BBQ sauce, and Southern-fried chicken gravy, with coleslaw and fries.",
+          "priceText": "£17.75",
+          "priceMin": 17.75,
+          "priceMax": 17.75,
+          "caloriesText": "1467 kcal",
+          "calories": 1467,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Our Ultimate Beef Burger",
+          "description": "Two charred beef patties stacked with BBQ pulled pork, hot honey, crispy smoked streaky bacon, cheese slices, red chillies, and crispy onions, with coleslaw and fries.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "1365 kcal",
+          "calories": 1365,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "large-plates",
+      "title": "Large Plates",
+      "description": "British pub favourites, steaks, salads, and comfort mains served all day.",
+      "items": [
+        {
+          "name": "Hunter's Chicken Schnitzel",
+          "description": "Breaded chicken breast with smoked streaky bacon, cheese sauce, mature Cheddar, BBQ sauce, skin-on triple-cooked fries, and salad garnish.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "1102 kcal",
+          "calories": 1102,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mushroom Risotto",
+          "description": "Creamy mushroom risotto finished with Italian hard cheese, garlic and rosemary focaccia, and pea shoots.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "455 kcal",
+          "calories": 455,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lighter option"
+          ]
+        },
+        {
+          "name": "Mushroom Risotto (Vegan Option)",
+          "description": "Plant-based mushroom risotto served with garlic and rosemary focaccia and pea shoots.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "438 kcal",
+          "calories": 438,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Lighter option"
+          ]
+        },
+        {
+          "name": "BBQ Cauliflower Wings Salad",
+          "description": "Sunshine salad of kale, brown rice, soya beans, little gem, rocket, cucumber, cherry tomatoes, red onion, and French dressing topped with crispy BBQ cauliflower wings.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "441 kcal",
+          "calories": 441,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Lighter option",
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Roasted Chicken & Bacon Salad",
+          "description": "Sunshine salad of kale, brown rice, soya beans, little gem, rocket, and cherry tomatoes topped with roasted chicken and bacon.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "706 kcal",
+          "calories": 706,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "BBQ Mac & Cheese (Main)",
+          "description": "Large baked macaroni cheese with melted mature Cheddar, BBQ sauce, crispy onions, garlic and rosemary focaccia, and salad garnish.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "977 kcal",
+          "calories": 977,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fish & Chips",
+          "description": "Hand-battered haddock served with skin-on triple-cooked chunky chips and your choice of mushy peas (1,482 kcal) or garden peas (1,434 kcal).",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "1482 kcal",
+          "calories": 1482,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pan Roasted Chicken",
+          "description": "Pan-roasted chicken with truffle and Italian hard cheese hasselback potatoes, maple-roasted carrots, kale, peas, green beans, mangetout, and beef dripping merlot sauce.",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "886 kcal",
+          "calories": 886,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "8oz Sirloin Steak",
+          "description": "28-day aged 8oz sirloin steak served with skin-on triple-cooked chunky chips, garlic and thyme-roasted plum tomato, flat mushroom, and garden peas.",
+          "priceText": "£21.50",
+          "priceMin": 21.5,
+          "priceMax": 21.5,
+          "caloriesText": "1184 kcal",
+          "calories": 1184,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lets-lunch",
+      "title": "Let's Lunch (Mon–Fri Until 4pm)",
+      "description": "Weekday daytime light bites and freshly baked baguette sandwiches served with salad garnish or triple-cooked fries.",
+      "items": [
+        {
+          "name": "Posh Fish Finger Baguette",
+          "description": "Hand-battered haddock goujons with shredded iceberg lettuce, tartare sauce, and lemon wedge on a baked baguette.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "1117 kcal",
+          "calories": 1117,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "BBQ Chicken Baguette",
+          "description": "Southern-fried chicken fillet strips, BBQ sauce, smoked streaky bacon, mature Cheddar, iceberg lettuce, and roasted garlic mayo on a baked baguette.",
+          "priceText": "£10.75",
+          "priceMin": 10.75,
+          "priceMax": 10.75,
+          "caloriesText": "1220 kcal",
+          "calories": 1220,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Crispy BBQ Chicken Strips & Fries",
+          "description": "Crispy BBQ chicken strips served with skin-on triple-cooked fries, garlic-roasted mayo, red chillies, and chives.",
+          "priceText": "£11.75",
+          "priceMin": 11.75,
+          "priceMax": 11.75,
+          "caloriesText": "989 kcal",
+          "calories": 989,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Fish Goujons & Chunky Chips",
+          "description": "Beer-battered cod or haddock goujons with skin-on triple-cooked chunky chips, tartare sauce, and mushy peas (1,221 kcal) or garden peas (1,173 kcal).",
+          "priceText": "£11.75",
+          "priceMin": 11.75,
+          "priceMax": 11.75,
+          "caloriesText": "1221 kcal",
+          "calories": 1221,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "Spinach & Butternut Squash Tart",
+          "description": "Plant-based spinach and butternut squash tart served with rosemary and garlic-roasted parmentier potatoes and salad garnish.",
+          "priceText": "£11.75",
+          "priceMin": 11.75,
+          "priceMax": 11.75,
+          "caloriesText": "1014 kcal",
+          "calories": 1014,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Lunch"
+          ]
+        },
+        {
+          "name": "5oz Rump Steak Baguette",
+          "description": "Grilled 5oz rump steak with caramelised red onion chutney, truffle mayo, crispy onions, and rocket on a baked baguette.",
+          "priceText": "£12.25",
+          "priceMin": 12.25,
+          "priceMax": 12.25,
+          "caloriesText": "1057 kcal",
+          "calories": 1057,
+          "dietary": [],
+          "tags": [
+            "Lunch",
+            "Popular"
+          ]
+        },
+        {
+          "name": "5oz Rump Steak (Lunch)",
+          "description": "Grilled 5oz rump steak with skin-on triple-cooked chunky chips, garlic and thyme-roasted plum tomato, flat mushroom, and garden peas.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "975 kcal",
+          "calories": 975,
+          "dietary": [],
+          "tags": [
+            "Lunch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "description": "Extra chips, fries, garlic focaccia, halloumi, and onion rings.",
+      "items": [
+        {
+          "name": "Skin-on Triple-Cooked Chunky Chips",
+          "description": "Thick-cut skin-on triple-cooked chunky chips.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "500 kcal",
+          "calories": 500,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Beer-Battered Onion Rings",
+          "description": "Crisp beer-battered onion rings.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "515 kcal",
+          "calories": 515,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Halloumi Fries (Side)",
+          "description": "Crispy halloumi fries served with a hot honey dip.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Garlic Focaccia Bread",
+          "description": "Warm garlic focaccia bread.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "268 kcal",
+          "calories": 268,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Skin-on Triple-Cooked Fries",
+          "description": "Thin-cut skin-on triple-cooked fries.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "368 kcal",
+          "calories": 368,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Sweet Potato Fries",
+          "description": "Crispy sweet potato fries.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "499 kcal",
+          "calories": 499,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Cheesy Garlic Focaccia Bread",
+          "description": "Warm garlic focaccia topped with melted cheese.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "318 kcal",
+          "calories": 318,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Classic British puddings, warm brownies, cheesecake, and a vegan apple and cherry crumble.",
+      "items": [
+        {
+          "name": "Apple & Cherry Crumble",
+          "description": "Warm apple and cherry crumble served with hot vanilla custard.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "463 kcal",
+          "calories": 463,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Apple & Cherry Crumble (Vegan Option)",
+          "description": "Plant-based warm apple and cherry crumble.",
+          "priceText": "£6.75",
+          "priceMin": 6.75,
+          "priceMax": 6.75,
+          "caloriesText": "365 kcal",
+          "calories": 365,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Triple Chocolate Brownie",
+          "description": "Rich gooey brownie served with warm chocolate sauce and Belgian chocolate truffle ice cream.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "750 kcal",
+          "calories": 750,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Warm sticky toffee sponge with toffee sauce and vanilla pod ice cream.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "833 kcal",
+          "calories": 833,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Our Classic Vanilla Cheesecake",
+          "description": "Creamy vanilla cheesecake on a crumbly biscuit base with sour cherry compôte.",
+          "priceText": "£7.75",
+          "priceMin": 7.75,
+          "priceMax": 7.75,
+          "caloriesText": "585 kcal",
+          "calories": 585,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Zesty Lemon Tart",
+          "description": "Tangy lemon tart served with clotted cream and mixed berry compôte.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "611 kcal",
+          "calories": 611,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "deals-and-bottomless-brunch",
+      "title": "Small Plates Bundles, Weekday Lunch & Bottomless Brunch",
+      "paragraphs": [
+        "Pitcher & Piano's best-value daytime option is the Let's Lunch menu (Monday–Friday until 4pm), where freshly baked baguettes start at £10.75 and light mains like Fish Goujons & Chunky Chips or Spinach & Butternut Squash Tart cost £11.75. For groups, the Small Plates bundle lets diners mix and match 3 plates for £21.00, 5 for £33.00, or all 10 for £63.00 — saving £5 to £24 compared with ordering individually.",
+        "Weekend Bottomless Brunch is a core draw across Pitcher & Piano venues, pairing brunch dishes such as the Brunch Burger or Breakfast Flatbread with 90 minutes of bottomless Prosecco, spritzes, and selected cocktails or beers (availability and pricing vary by venue and festive season)."
+      ],
+      "bullets": [
+        "Small Plates Deal: 3 for £21.00, 5 for £33.00, or 10 for £63.00.",
+        "Weekday Lunch: Mon–Fri until 4pm from £10.75 for baguettes and £11.75 for light mains.",
+        "Separate Kids Menu, Buffet Menu, and Festive Set Menu available at participating venues."
+      ]
+    },
+    {
+      "id": "dietary-and-ngci",
+      "title": "Vegan, Vegetarian & Non-Gluten (NGCI) Guidance",
+      "paragraphs": [
+        "Pitcher & Piano publishes full calorie, protein, carbohydrate, fat, and salt figures for every food item online. Vegan choices include the Vegan Mushroom Risotto (438 kcal), Spinach & Butternut Squash Tart (1,014 kcal), Garlic Focaccia Bread, and Vegan Apple & Cherry Crumble (365 kcal). Note that fried vegan/vegetarian items such as Crispy BBQ Cauliflower Wings, Halloumi Fries, and chips are marked with an asterisk because venues cannot guarantee dedicated vegetarian/vegan fryers.",
+        "Marston's publishes a dedicated Non-Gluten Containing Ingredients (NGCI) menu for Pitcher & Piano, though it explicitly notes that because dishes are prepared in shared kitchens where cross-contact may occur, it does not make formal 'gluten-free' claims. Diners with coeliac disease should review the interactive allergen filter and speak with staff before ordering."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal cost at Pitcher & Piano?",
+      "answer": "A typical main and soft drink or cocktail costs £16 to £28 per person. Burgers are £16.00–£18.50, Large Plates run £17.25–£21.50, Small Plates are £8.50–£8.75 (or 3 for £21), and weekday Let's Lunch baguettes start at £10.75. London branches may charge slightly higher prices than regional sites such as Nottingham."
+    },
+    {
+      "question": "Does Pitcher & Piano publish calories on its UK menu?",
+      "answer": "Yes. Pitcher & Piano lists full calorie counts (kcal) and macronutrient breakdowns (protein, carbs, sugar, fat, salt) on its official venue menu pages."
+    },
+    {
+      "question": "What is the Pitcher & Piano small plates deal?",
+      "answer": "You can mix and match from the Small Plates section at 3 for £21.00, 5 for £33.00, or all 10 for £63.00, covering dishes like Sticky Chicken, Halloumi Fries, Pork Belly Bites, Meatball Sliders, and Crispy BBQ Cauliflower Wings."
+    },
+    {
+      "question": "Does Pitcher & Piano have gluten-free options?",
+      "answer": "Pitcher & Piano offers a dedicated Non-Gluten Containing Ingredients (NGCI) menu, but Marston's states that it does not make formal 'gluten-free' claims because food is prepared in shared kitchens where cross-contact can occur."
+    },
+    {
+      "question": "What vegan dishes are on the Pitcher & Piano menu?",
+      "answer": "Vegan options include Mushroom Risotto (Vegan Option, 438 kcal), Spinach & Butternut Squash Tart (1,014 kcal), Garlic Focaccia Bread (268 kcal), and Apple & Cherry Crumble (Vegan Option, 365 kcal), plus Crispy BBQ Cauliflower Wings and fries (cooked in shared fryers)."
+    },
+    {
+      "question": "How many Pitcher & Piano bars are in the UK?",
+      "answer": "Pitcher & Piano operates 11 venues across England and Wales, including flagship sites in Nottingham (High Pavement), Birmingham (Brindley Place), Newcastle (Quayside), Harrogate, York, Bristol, and London."
+    }
+  ],
+  "locations": {
+    "summary": "Owned by Marston's, Pitcher & Piano operates 11 UK bar and dining venues across England and Wales, often in historic or waterside city-centre buildings. Food is typically served from 11:00 AM until 9:00 PM Monday–Saturday and until 8:00 PM on Sundays.",
+    "branches": [
+      "Nottingham — High Pavement, Nottingham, NG1 1HN (converted Grade II-listed Unitarian church)",
+      "Birmingham — The Water's Edge, Brindley Place, Birmingham, B1 2HP",
+      "Newcastle — 108 Quayside, Newcastle upon Tyne, NE1 3DX",
+      "Harrogate — 5 John Street, Harrogate, HG1 1JZ",
+      "London Cornhill — 28–31 Cornhill, City of London, EC3V 3ND"
+    ]
+  },
+  "relatedSlugs": [
+    "all-bar-one",
+    "slug-and-lettuce",
+    "browns-brasserie",
+    "cozy-club"
+  ],
+  "sources": [
+    "https://www.pitcherandpianonottingham.co.uk/menus",
+    "https://www.pitcherandpianobirmingham.co.uk/menus",
+    "https://www.menuu.co.uk/restaurants/pitcher-piano-nottingham"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 7,
+    "minPrice": 3.5,
+    "maxPrice": 21.5,
+    "avgMainPrice": 14.86,
+    "avgCalories": 797,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 27,
+    "veganCount": 10,
+    "gfCount": 0
+  }
+}

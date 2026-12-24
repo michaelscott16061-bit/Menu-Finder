@@ -1,0 +1,815 @@
+{
+  "slug": "brasserie-blanc",
+  "legacySlug": null,
+  "name": "Brasserie Blanc",
+  "cuisine": "French, Brasseries & Brunch",
+  "cuisineSlug": "french-brasseries-and-brunch",
+  "subCuisines": [
+    "French Brasserie",
+    "Seasonal French",
+    "Steak & Seafood"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£30–£48",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Brasserie Blanc UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the Brasserie Blanc UK À la Carte menu with 47 dishes, verified GBP prices, exact calorie counts, Raymond Blanc classics, steaks, and vegan & gluten-free options.",
+  "summary": "Brasserie Blanc is a collection of 13 French brasseries across England founded by Michelin-starred chef Raymond Blanc in Oxford in 1996. Its seasonal À la Carte menu pairs classic French cooking — from Twice-Baked Cheese Soufflé (£8.95) and Escargots (£8.95) to Moules Marinière (£19.95) and 12-hour Beef Short Rib (£25.50) — with full per-dish calorie and allergen transparency.",
+  "sections": [
+    {
+      "id": "pre-entree",
+      "title": "Pré-Entrée & Sharing",
+      "description": "French table nibbles, artisan sourdough baguette, dips, and charcuterie sharing boards.",
+      "items": [
+        {
+          "name": "Olives",
+          "description": "Marinated Rustica olives.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "125 kcal",
+          "calories": 125,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baguette & Salted Butter",
+          "description": "Fresh French baguette served with Netherend Farm salted butter (sans beurre vegan option 80 kcal; gluten-free bread option 281 kcal).",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "193 kcal",
+          "calories": 193,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Trempettes",
+          "description": "Saffron rouille, olive oil and balsamic reduction, and whipped goat curd with lemon, served with baguette (gluten-free bread option 805 kcal).",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "604 kcal",
+          "calories": 604,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Plateau de Charcuterie & Saint-Marcellin pour Deux",
+          "description": "Sharing platter for two with prosciutto, salami Milano, coppa, baked St Marcellin with truffle honey, cornichons, caperberries, and baguette.",
+          "priceText": "£23.95",
+          "priceMin": 23.95,
+          "priceMax": 23.95,
+          "caloriesText": "125 kcal",
+          "calories": 125,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entrees",
+      "title": "Entrées (Starters)",
+      "description": "Raymond Blanc's signature French starters, including twice-baked cheese soufflé, Burgundian snails, and hand-cut steak tartare.",
+      "items": [
+        {
+          "name": "Terrine de Betterave",
+          "description": "Pressed beetroot terrine served with sharp horseradish sorbet.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "192 kcal",
+          "calories": 192,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soufflé au Fromage",
+          "description": "Brasserie Blanc's signature twice-baked cheese soufflé in a rich Coastal Cheddar sauce.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Croquette de Crabe du Devon et Maïs",
+          "description": "Devon crab and sweetcorn croquette with watercress and apple salad, apple vinaigrette, and chilli oil.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "247 kcal",
+          "calories": 247,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fondant de Céleri-Rave",
+          "description": "Slow-cooked celeriac fondant served with celeriac remoulade and walnut dressing.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "452 kcal",
+          "calories": 452,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Escargots",
+          "description": "Burgundian snails baked in garlic and herb butter, served with French baguette (gluten-free bread option 511 kcal).",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "351 kcal",
+          "calories": 351,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Feuilleté Croustillant au Fromage de Chèvre",
+          "description": "Deep-fried goat's cheese and black olive parcel with frisée salad, rosemary oil, balsamic reduction, and tomato chutney.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "301 kcal",
+          "calories": 301,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Parfait de Foies de Volaille",
+          "description": "Smooth chicken liver parfait with red onion marmalade, cornichons, Port and balsamic reduction, and toasted brioche.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "549 kcal",
+          "calories": 549,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Soupe à l'Oignon",
+          "description": "Classic caramelised French onion soup topped with melted Gruyère cheese and crisp croutons.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "295 kcal",
+          "calories": 295,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Steak Tartare",
+          "description": "Hand-cut fillet steak tartare seasoned to order with a free-range egg and toasted sourdough.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "369 kcal",
+          "calories": 369,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "plats",
+      "title": "Plats (French Mains)",
+      "description": "Seasonal French brasserie mains spanning slow-braised meats, sustainable fish, savoury crêpes, and plant-based pithiviers.",
+      "items": [
+        {
+          "name": "Galette de Courgette",
+          "description": "Courgette galette topped with chargrilled baby courgette, piquillo peppers, wild garlic pesto, and balsamic.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "728 kcal",
+          "calories": 728,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crêpes Franc-Comtoise",
+          "description": "Savoury pancakes filled with spinach, mushroom, and Swiss chard, gratinated with Old Winchester cheese and served with mixed leaf salad.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "850 kcal",
+          "calories": 850,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salade d'Endives et de Bleu St Agur",
+          "description": "Crisp chicory and St Agur Blue cheese salad tossed with Braeburn apple, celery, and walnuts.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "587 kcal",
+          "calories": 587,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Le Burger",
+          "description": "Free-range beef burger in a sesame brioche bun with garlic mayonnaise and French fries (gluten-free bun available, 1,105 kcal; optional cheese/bacon garnitures +£1.50–£2.00).",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "1,120 kcal",
+          "calories": 1120,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Pithiviers au Jus Truffé",
+          "description": "Plant-based Jerusalem artichoke, chestnut, and mushroom pithivier served with wild mushrooms, truffle jus, trompettes, and hazelnuts.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "999 kcal",
+          "calories": 999,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Moules Marinière",
+          "description": "Loch Fyne rope-grown mussels steamed in white wine, shallot, and cream sauce, served with French fries.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "1,165 kcal",
+          "calories": 1165,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cuisse de Lapin Confite",
+          "description": "Confit rabbit leg with Dijon mustard sauce, mashed potatoes, smoked bacon, and French beans.",
+          "priceText": "£23.50",
+          "priceMin": 23.5,
+          "priceMax": 23.5,
+          "caloriesText": "1,177 kcal",
+          "calories": 1177,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truite de ChalkStream",
+          "description": "Sustainably farmed ChalkStream trout served with wilted spinach, Champagne sauce, and wild mushrooms.",
+          "priceText": "£23.50",
+          "priceMin": 23.5,
+          "priceMax": 23.5,
+          "caloriesText": "685 kcal",
+          "calories": 685,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ballotine de Poulet, Mousseline Truffée",
+          "description": "Roast chicken ballotine paired with truffled celeriac mousseline, wild mushrooms, French beans, and jus gras.",
+          "priceText": "£23.95",
+          "priceMin": 23.95,
+          "priceMax": 23.95,
+          "caloriesText": "907 kcal",
+          "calories": 907,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cabillaud à la Grenobloise",
+          "description": "Pan-roasted cod Grenobloise with mashed potatoes, brown butter, capers, persillade, and crisp croutons.",
+          "priceText": "£24.95",
+          "priceMin": 24.95,
+          "priceMax": 24.95,
+          "caloriesText": "636 kcal",
+          "calories": 636,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Travers de Boeuf Confits",
+          "description": "12-hour slow-cooked 'Jacob's Ladder' beef short rib with mashed potatoes, Chantenay carrots, braised chestnut, swede, and celery.",
+          "priceText": "£25.50",
+          "priceMin": 25.5,
+          "priceMax": 25.5,
+          "caloriesText": "1,575 kcal",
+          "calories": 1575,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steaks",
+      "title": "Steaks & Grill",
+      "description": "Grass-fed British beef cuts served with French fries, mixed leaf salad, and roasted garlic tomato.",
+      "items": [
+        {
+          "name": "Pavé de Rumsteck (8oz)",
+          "description": "Grass-fed 8oz rump steak served with peppercorn sauce and French fries.",
+          "priceText": "£29.95",
+          "priceMin": 29.95,
+          "priceMax": 29.95,
+          "caloriesText": "1,111 kcal",
+          "calories": 1111,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sirloin Steak (8oz)",
+          "description": "8oz prime sirloin steak with French fries, mixed leaf salad, and roasted garlic tomato.",
+          "priceText": "£29.95",
+          "priceMin": 29.95,
+          "priceMax": 29.95,
+          "caloriesText": "991 kcal",
+          "calories": 991,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Filet de Boeuf (7oz)",
+          "description": "7oz tender fillet steak with French fries, mixed leaf salad, and roasted garlic tomato.",
+          "priceText": "£35.00",
+          "priceMin": 35,
+          "priceMax": 35,
+          "caloriesText": "826 kcal",
+          "calories": 826,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chateaubriand pour Deux (14oz)",
+          "description": "14oz centre-cut Chateaubriand for two to share, served with French fries, mixed leaf salad, and garlic tomato.",
+          "priceText": "£69.95",
+          "priceMin": 69.95,
+          "priceMax": 69.95,
+          "caloriesText": "1,591 kcal",
+          "calories": 1591,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sauces",
+      "title": "Steak Sauces",
+      "description": "Classic French steak sauces made in-house to pair with any grill cut.",
+      "items": [
+        {
+          "name": "Peppercorn Sauce",
+          "description": "Creamy cracked black peppercorn steak sauce.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "104 kcal",
+          "calories": 104,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roquefort Sauce",
+          "description": "Rich French blue cheese sauce.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "129 kcal",
+          "calories": 129,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Café de Paris Butter",
+          "description": "Herb, mustard, and anchovy compound butter.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "140 kcal",
+          "calories": 140,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Béarnaise Sauce",
+          "description": "Classic emulsified tarragon and shallot butter sauce.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "215 kcal",
+          "calories": 215,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Black Garlic Mayonnaise",
+          "description": "Velvety house mayonnaise infused with sweet fermented black garlic.",
+          "priceText": "£2.00",
+          "priceMin": 2,
+          "priceMax": 2,
+          "caloriesText": "313 kcal",
+          "calories": 313,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "accompagnements",
+      "title": "Accompagnements (Sides)",
+      "description": "Classic French side dishes all priced at £4.95.",
+      "items": [
+        {
+          "name": "Frites",
+          "description": "Crisp French fries.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "393 kcal",
+          "calories": 393,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pomme Mousseline",
+          "description": "Silky buttered mashed potatoes.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "278 kcal",
+          "calories": 278,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Épinards (Creamed Spinach)",
+          "description": "Wilted spinach finished in rich cream.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "463 kcal",
+          "calories": 463,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Céleri Rémoulade",
+          "description": "Crisp shredded celeriac dressed in classic mustard remoulade.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "202 kcal",
+          "calories": 202,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Haricots Verts",
+          "description": "Fine French green beans.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "111 kcal",
+          "calories": 111,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Salade Mixte",
+          "description": "Mixed leaf salad (4 kcal undressed; optional French dressing +255 kcal or balsamic with fig leaf oil +134 kcal).",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "4 kcal",
+          "calories": 4,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-fromages",
+      "title": "Desserts & Fromages",
+      "description": "Traditional French patisserie, pistachio soufflé, and a five-cheese French and British selection.",
+      "items": [
+        {
+          "name": "Mousse au Chocolat Noir",
+          "description": "Callebaut dark chocolate mousse topped with crisp chocolate shards.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "251 kcal",
+          "calories": 251,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crème Brûlée",
+          "description": "Creamy vanilla custard finished with a crisp caramelised sugar crust.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "360 kcal",
+          "calories": 360,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sélection de Glaces (Three Scoops)",
+          "description": "Three scoops of Jude's vegan ice creams (vanilla, chocolate, strawberry, salted caramel, honeycomb) or sorbets with biscuit (46 kcal base biscuit; vegan without biscuit available).",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "46 kcal",
+          "calories": 46,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Soufflé à la Pistache",
+          "description": "Warm baked pistachio soufflé paired with Jude's chocolate ice cream.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "357 kcal",
+          "calories": 357,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Tarte Tatin",
+          "description": "Caramelised upside-down apple tart served with vanilla ice cream.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "432 kcal",
+          "calories": 432,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Feuilletine au Chocolat",
+          "description": "Crisp chocolate feuilletine with praline anglaise, warm chocolate sauce, and griottine cherries.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "531 kcal",
+          "calories": 531,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baba au Rhum",
+          "description": "Rum-soaked savarin sponge topped with rum Chantilly cream and marinated mini figs.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "696 kcal",
+          "calories": 696,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sélection de Fromages",
+          "description": "Pont-l'Évêque, Chèvre Cabouin, Camembert Tremblaye, Barber's 1833, and Sparkenhoe Shropshire Blue with crackers and accompaniments (gluten-free bread option 681 kcal).",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "604 kcal",
+          "calories": 604,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "raymond-blanc-and-sustainability",
+      "title": "Raymond Blanc's French Brasserie, Sustainability & Pricing",
+      "paragraphs": [
+        "Founded in Oxford in 1996 as Le Petit Blanc before evolving into Brasserie Blanc in 2006, the 13-site group sits under the Heartwood Collection umbrella and holds a 3-Star 'Food Made Good' rating from the Sustainable Restaurant Association alongside 5-star food hygiene ratings across its estate.",
+        "Prices shown reflect the regional England À la Carte menu (referenced from Brasserie Blanc Leeds). Central London brasseries (Chancery Lane, Southbank, and Threadneedle Street) carry slightly higher pricing on selected steaks and mains. Selected sites also offer a weekday set lunch menu between 12pm and 5pm, Sunday Roasts all day every Sunday, and a dedicated Children's Menu."
+      ],
+      "bullets": [
+        "All Brasserie Blanc restaurants are cashless and accept card payments only.",
+        "Interactive nutrition and allergen filters on brasserieblanc.com publish exact calories, protein, carbs, fat, and salt per dish.",
+        "Le Club (Brasserie Blanc's mailing list and loyalty club) sends seasonal offers and birthday treats."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegan, Vegetarian & Gluten-Free Dining at Brasserie Blanc",
+      "paragraphs": [
+        "Brasserie Blanc's online allergen tool makes it straightforward to filter by all 14 UK allergens (including 'May Contain' exclusions). Plant-based highlights span a full three courses: Terrine de Betterave (192 kcal) or Fondant de Céleri-Rave (452 kcal), the Pithiviers au Jus Truffé (999 kcal), Céleri Rémoulade or Haricots Verts, and Jude's vegan ice creams and sorbets.",
+        "Naturally gluten-free mains include Moules Marinière, Truite de ChalkStream, Ballotine de Poulet, Travers de Boeuf Confits, and all steaks, while Baguette, Trempettes, Escargots, Le Burger, and the cheese board all offer gluten-free bread or bun swaps."
+      ],
+      "bullets": [
+        "Brasserie Blanc is not halal-certified; wine and spirits appear in several traditional French sauces and desserts.",
+        "Non-gluten-containing swaps carry separate verified calorie counts on the official site (e.g. Le Burger with GF bun is 1,105 kcal).",
+        "Private dining rooms are available at multiple sites, and guests are welcome to bring birthday cakes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Brasserie Blanc cost?",
+      "answer": "At regional sites such as Leeds, starters cost £7.95–£14.95, mains are £16.95–£25.50, steaks run £29.95–£35.00 (or £69.95 for Chateaubriand for two), sides are £4.95, and desserts cost £5.95–£9.95. A two-course meal with a drink typically comes to £30–£48 per person."
+    },
+    {
+      "question": "Does Brasserie Blanc offer a set lunch menu or Sunday roast?",
+      "answer": "Yes. Selected Brasserie Blanc restaurants serve a weekday set lunch menu from 12pm to 5pm, and traditional Sunday Roasts are served all day every Sunday alongside the main menu."
+    },
+    {
+      "question": "What vegan options are on the Brasserie Blanc menu?",
+      "answer": "Vegan dishes include Rustica Olives (125 kcal), Baguette sans beurre (80 kcal), Terrine de Betterave (192 kcal), Fondant de Céleri-Rave (452 kcal), Pithiviers au Jus Truffé (999 kcal), Céleri Rémoulade, Haricots Verts, Salade Mixte, and Jude's vegan ice creams and sorbets."
+    },
+    {
+      "question": "Are gluten-free options clearly marked at Brasserie Blanc?",
+      "answer": "Yes. The official website features a live allergen filter excluding gluten and 'may contain' traces. Naturally gluten-free dishes include Moules Marinière, Truite de ChalkStream, Travers de Boeuf Confits, all steaks, Frites, Pomme Mousseline, and Crème Brûlée, with gluten-free bread and burger buns also available."
+    },
+    {
+      "question": "Does Brasserie Blanc accept cash?",
+      "answer": "No. All Brasserie Blanc restaurants across the UK are cashless and accept card and contactless payments only."
+    },
+    {
+      "question": "How many Brasserie Blanc restaurants are in the UK?",
+      "answer": "Brasserie Blanc operates 13 restaurants across England: three in London (Chancery Lane, Southbank, and Threadneedle Street) plus Beaconsfield, Bournemouth, Cheltenham, Chichester, Hale Barns, Leeds, Milton Keynes, Oxford, Portsmouth, and Winchester."
+    }
+  ],
+  "locations": {
+    "summary": "Brasserie Blanc operates 13 French brasseries across England, including three central London venues and ten regional town and city-centre restaurants. Most sites open daily from 11:30am or 12:00pm until 10:00pm–11:00pm (with Beaconsfield opening from 8:30am on weekdays).",
+    "branches": [
+      "4 Victoria Mill, The Embankment, Sovereign Street, Leeds, LS1 4BJ — Converted Victorian mill brasserie used as the regional pricing reference.",
+      "71–72 Walton Street, Oxford, OX2 6AG — The original Jericho site opened by Raymond Blanc in 1996.",
+      "9 Belvedere Road, Southbank, London, SE1 8YP — Contemporary Thameside brasserie near Waterloo.",
+      "119 Chancery Lane, London, WC2A 1PP — Central London brasserie popular for legal and business dining.",
+      "19–20 Jewry Street, Winchester, SO23 8RZ — Historic Hampshire city-centre brasserie."
+    ]
+  },
+  "relatedSlugs": [
+    "browns-brasserie",
+    "the-ivy-collection",
+    "bills",
+    "paul-uk"
+  ],
+  "sources": [
+    "https://brasserieblanc.com/brasseries/leeds/menu/a-la-carte/",
+    "https://brasserieblanc.com/brasseries/",
+    "https://brasserieblanc.com/about/",
+    "https://brasserieblanc.com/30-years-of-blanc/"
+  ],
+  "stats": {
+    "totalItems": 47,
+    "totalSections": 7,
+    "minPrice": 2,
+    "maxPrice": 69.95,
+    "avgMainPrice": 22.23,
+    "avgCalories": 617,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 24,
+    "veganCount": 7,
+    "gfCount": 22
+  }
+}

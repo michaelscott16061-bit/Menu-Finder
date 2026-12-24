@@ -1,0 +1,826 @@
+{
+  "slug": "daves-hot-chicken",
+  "legacySlug": null,
+  "name": "Dave's Hot Chicken",
+  "cuisine": "Fried & Peri-Peri Chicken",
+  "cuisineSlug": "fried-and-peri-peri-chicken",
+  "subCuisines": [
+    "Nashville Hot Chicken",
+    "Fried Chicken",
+    "Sliders & Tenders"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£17",
+  "lastVerified": "2026-12-24",
+  "metaTitle": "Dave's Hot Chicken UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Dave's Hot Chicken UK menu with 46 items, verified GBP prices, calories, 7 spice levels, Halal chicken tenders, sliders, Hot Mozz & shakes.",
+  "summary": "Dave's Hot Chicken is a Los Angeles-born Nashville hot chicken chain expanding rapidly across the UK, serving halal-certified jumbo tenders, sliders, Bites, and spiced Hot Mozz sticks across seven spice levels from No Spice up to Reaper. Solo numbered meal deals run from £7.29 to £13.49 in store (excluding drinks), with shakes and slushers designed to cool down the chilli heat.",
+  "sections": [
+    {
+      "id": "meal-deals",
+      "title": "Meal Deals",
+      "description": "Numbered combos pairing jumbo tenders, sliders, or Hot Mozz with seasoned crinkle-cut fries and your choice of heat level (drinks sold separately).",
+      "items": [
+        {
+          "name": "Dave's #1 (2 Tenders & Fries)",
+          "description": "Two jumbo Nashville hot chicken tenders served on sliced white bread with pickles, Dave's sauce, and seasoned crinkle-cut fries.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "1,506 kcal",
+          "calories": 1506,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Choice of 7 heat levels"
+          ]
+        },
+        {
+          "name": "Dave's #2 (2 Sliders & Fries)",
+          "description": "Two jumbo chicken sliders in potato buns with kale slaw, pickles, and Dave's sauce, served with seasoned fries.",
+          "priceText": "£13.49",
+          "priceMin": 13.49,
+          "priceMax": 13.49,
+          "caloriesText": "1,825 kcal",
+          "calories": 1825,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Choice of 7 heat levels"
+          ]
+        },
+        {
+          "name": "Dave's #3 (1 Tender, 1 Slider & Fries)",
+          "description": "One jumbo tender on sliced bread and one slider with kale slaw, pickles, and Dave's sauce, plus seasoned fries.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "1,666 kcal",
+          "calories": 1666,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Choice of 7 heat levels"
+          ]
+        },
+        {
+          "name": "Dave's #4 (1 Slider & Fries)",
+          "description": "One jumbo Nashville hot chicken slider with kale slaw, pickles, and Dave's sauce, paired with seasoned fries.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "1,334 kcal",
+          "calories": 1334,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Choice of 7 heat levels"
+          ]
+        },
+        {
+          "name": "Dave's #5 (1 Tender & Fries)",
+          "description": "Entry-level solo meal pairing a single Nashville hot chicken tender with seasoned crinkle-cut fries at your chosen spice level.",
+          "priceText": "£7.29",
+          "priceMin": 7.29,
+          "priceMax": 7.29,
+          "caloriesText": "1,178 kcal",
+          "calories": 1178,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value",
+            "Choice of 7 heat levels"
+          ]
+        },
+        {
+          "name": "Hot Mozz n Tender Meal",
+          "description": "Spiced breaded mozzarella sticks paired with a jumbo chicken tender and seasoned crinkle-cut fries.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "1,492 kcal",
+          "calories": 1492,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Choice of 7 heat levels"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sliders-tenders-and-bites",
+      "title": "Sliders, Tenders & Dave's Bites",
+      "description": "Individual Nashville hot chicken sliders, jumbo tenders, crispy bite-sized chicken pieces, and glazed Saucy Bites.",
+      "items": [
+        {
+          "name": "Single Slider",
+          "description": "One jumbo hand-breaded chicken tender in a soft potato bun with kale slaw, pickles, and Dave's sauce.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "587 kcal",
+          "calories": 587,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Single Tender",
+          "description": "One jumbo Nashville-spiced chicken tender served on sliced white bread with pickles.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "475 kcal",
+          "calories": 475,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "6pc Dave's Bites",
+          "description": "Six crispy bite-sized chicken pieces available Not Hot, Medium, or Hot.",
+          "priceText": "£5.29",
+          "priceMin": 5.29,
+          "priceMax": 5.29,
+          "caloriesText": "506 kcal",
+          "calories": 506,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "10pc Dave's Bites",
+          "description": "Ten crispy bite-sized chicken pieces seasoned to your chosen heat level.",
+          "priceText": "£7.69",
+          "priceMin": 7.69,
+          "priceMax": 7.69,
+          "caloriesText": "657 kcal",
+          "calories": 657,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "6pc Dave's Bites with Fries",
+          "description": "Six crispy Dave's Bites served with seasoned crinkle-cut fries.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "1,171 kcal",
+          "calories": 1171,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "10pc Dave's Bites with Fries",
+          "description": "Ten crispy Dave's Bites served with seasoned crinkle-cut fries.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "1,322 kcal",
+          "calories": 1322,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Saucy Bites: Hot Honey",
+          "description": "Crispy chicken bites coated in a sticky sweet-and-spicy hot honey glaze.",
+          "priceText": "£8.69",
+          "priceMin": 8.69,
+          "priceMax": 8.69,
+          "caloriesText": "481 kcal",
+          "calories": 481,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Saucy Bites: Spicy BBQ",
+          "description": "Crispy chicken bites coated in smoky, gently spiced barbecue sauce.",
+          "priceText": "£8.69",
+          "priceMin": 8.69,
+          "priceMax": 8.69,
+          "caloriesText": "426 kcal",
+          "calories": 426,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Saucy Bites: Spicy Buffalo",
+          "description": "Crispy chicken bites tossed in sharp, tangy buffalo hot sauce.",
+          "priceText": "£8.69",
+          "priceMin": 8.69,
+          "priceMax": 8.69,
+          "caloriesText": "362 kcal",
+          "calories": 362,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Saucy Bites with Fries (Hot Honey / Spicy BBQ / Spicy Buffalo)",
+          "description": "Your choice of glazed Saucy Bites served with seasoned crinkle-cut fries.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "1,027–1,146 kcal",
+          "calories": 1027,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-mozz-and-loaded-fries",
+      "title": "Hot Mozz & Top-Loaded Fries",
+      "description": "Thick spiced mozzarella sticks and layered fries topped with cheese sauce, kale slaw, pickles, and Dave's Bites.",
+      "items": [
+        {
+          "name": "1pc Hot Mozz",
+          "description": "One thick mozzarella stick in spiced breading at your chosen heat level.",
+          "priceText": "£3.29",
+          "priceMin": 3.29,
+          "priceMax": 3.29,
+          "caloriesText": "588 kcal",
+          "calories": 588,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "3pc Hot Mozz",
+          "description": "Three spiced breaded mozzarella sticks served hot for dipping.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "1,216 kcal",
+          "calories": 1216,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "3pc Hot Mozz with Fries",
+          "description": "Three spiced mozzarella sticks paired with seasoned crinkle-cut fries.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "1,881 kcal",
+          "calories": 1881,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "5pc Hot Mozz",
+          "description": "Five spiced mozzarella sticks built for sharing across the table.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "1,940 kcal",
+          "calories": 1940,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "5pc Hot Mozz with Fries",
+          "description": "Five spiced mozzarella sticks with seasoned crinkle-cut fries for sharing.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "2,605 kcal",
+          "calories": 2605,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Shared fryer"
+          ]
+        },
+        {
+          "name": "Top-Loaded Fries (Small)",
+          "description": "Seasoned crinkle-cut fries layered with warm cheese sauce, kale slaw, pickles, Dave's Bites, and Dave's sauce.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "967 kcal",
+          "calories": 967,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Top-Loaded Fries (Regular)",
+          "description": "Generous sharing tray of seasoned fries loaded with cheese sauce, kale slaw, pickles, six Dave's Bites, and sauce.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "1,934 kcal",
+          "calories": 1934,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Top-Loaded Fries (Large)",
+          "description": "Large sharing tray of seasoned fries loaded with cheese sauce, kale slaw, pickles, ten Dave's Bites, and sauce.",
+          "priceText": "£15.99",
+          "priceMin": 15.99,
+          "priceMax": 15.99,
+          "caloriesText": "2,991 kcal",
+          "calories": 2991,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feed-a-crowd",
+      "title": "Feed a Crowd (Hot Boxes)",
+      "description": "Group sharing boxes allowing up to two different heat levels in one box.",
+      "items": [
+        {
+          "name": "Hot Box: 10 Sliders",
+          "description": "Ten jumbo Nashville hot chicken sliders with kale slaw, pickles, and Dave's sauce across up to two chosen heat levels.",
+          "priceText": "£59.99",
+          "priceMin": 59.99,
+          "priceMax": 59.99,
+          "caloriesText": "5,763 kcal",
+          "calories": 5763,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Hot Box: 10 Tenders",
+          "description": "Ten jumbo tenders served with sliced white bread, pickles, and Dave's sauce across up to two chosen heat levels.",
+          "priceText": "£36.99",
+          "priceMin": 36.99,
+          "priceMax": 36.99,
+          "caloriesText": "3,700 kcal",
+          "calories": 3700,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Hot Box: Fries",
+          "description": "Large group sharing box of seasoned crinkle-cut fries.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "2,659 kcal",
+          "calories": 2659,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides & Sauces",
+      "description": "Classic American sides and signature Dave's sauce pots designed to balance Nashville chilli heat.",
+      "items": [
+        {
+          "name": "Fries",
+          "description": "Crispy crinkle-cut fries tossed in Dave's signature seasoning.",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "665 kcal",
+          "calories": 665,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese Fries",
+          "description": "Seasoned crinkle-cut fries topped with warm cheese sauce.",
+          "priceText": "£4.49",
+          "priceMin": 4.49,
+          "priceMax": 4.49,
+          "caloriesText": "715 kcal",
+          "calories": 715,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kale Slaw",
+          "description": "Cool, crunchy kale slaw dressed to cut through spicy fried chicken.",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "234 kcal",
+          "calories": 234,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mac & Cheese",
+          "description": "Creamy macaroni in rich cheese sauce.",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "421 kcal",
+          "calories": 421,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pickles",
+          "description": "Extra portion of sliced dill pickles.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "11 kcal",
+          "calories": 11,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Large Dave's Sauce Pot (6oz)",
+          "description": "Sharing 6oz pot of Dave's creamy, tangy signature dipping sauce.",
+          "priceText": "£2.49",
+          "priceMin": 2.49,
+          "priceMax": 2.49,
+          "caloriesText": "819 kcal",
+          "calories": 819,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shakes-and-slushers",
+      "title": "Shakes & Slushers",
+      "description": "Thick classic milkshakes, top-loaded shakes, and icy fruit slushers to cool down Hot, Extra Hot, and Reaper orders.",
+      "items": [
+        {
+          "name": "Vanilla Shake (Regular / Large)",
+          "description": "Thick, creamy classic vanilla milkshake.",
+          "priceText": "£3.99–£4.69",
+          "priceMin": 3.99,
+          "priceMax": 4.69,
+          "caloriesText": "679–828 kcal",
+          "calories": 679,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Shake (Regular / Large)",
+          "description": "Rich, thick classic chocolate milkshake.",
+          "priceText": "£4.29–£4.99",
+          "priceMin": 4.29,
+          "priceMax": 4.99,
+          "caloriesText": "630–818 kcal",
+          "calories": 630,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Shake (Regular / Large)",
+          "description": "Sweet, creamy strawberry milkshake.",
+          "priceText": "£3.99–£4.69",
+          "priceMin": 3.99,
+          "priceMax": 4.69,
+          "caloriesText": "650–793 kcal",
+          "calories": 650,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oreo Top-Loaded Shake",
+          "description": "Large thick shake loaded with crushed Oreo cookie pieces on top.",
+          "priceText": "£5.69",
+          "priceMin": 5.69,
+          "priceMax": 5.69,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "M&M's Top-Loaded Shake",
+          "description": "Large thick shake topped with chocolate M&M's.",
+          "priceText": "£5.69",
+          "priceMin": 5.69,
+          "priceMax": 5.69,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lucky Charms Top-Loaded Shake",
+          "description": "Large thick shake loaded with Lucky Charms cereal topping.",
+          "priceText": "£5.69",
+          "priceMin": 5.69,
+          "priceMax": 5.69,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blue Raspberry Slusher",
+          "description": "Icy frozen blue raspberry slush drink.",
+          "priceText": "£3.29",
+          "priceMin": 3.29,
+          "priceMax": 3.29,
+          "caloriesText": "213 kcal",
+          "calories": 213,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Strawberry Drift Slusher",
+          "description": "Icy frozen strawberry slush drink.",
+          "priceText": "£3.29",
+          "priceMin": 3.29,
+          "priceMax": 3.29,
+          "caloriesText": "218 kcal",
+          "calories": 218,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Blue Raspberry Creme / Strawberries & Creme Slusher",
+          "description": "Frozen fruit slush swirled with sweet dairy creme.",
+          "priceText": "£3.99",
+          "priceMin": 3.99,
+          "priceMax": 3.99,
+          "caloriesText": "432–437 kcal",
+          "calories": 432,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks",
+      "title": "Soft Drinks",
+      "description": "Chilled fizzy drinks, iced teas, bottled water, and energy drinks.",
+      "items": [
+        {
+          "name": "Coca-Cola / Fanta (Regular)",
+          "description": "Chilled regular fizzy soft drink.",
+          "priceText": "£2.99",
+          "priceMin": 2.99,
+          "priceMax": 2.99,
+          "caloriesText": "132–199 kcal",
+          "calories": 132,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola Zero / Diet Coke / Sprite Zero / Dr Pepper Zero",
+          "description": "Chilled zero-sugar fizzy soft drink.",
+          "priceText": "£2.99",
+          "priceMin": 2.99,
+          "priceMax": 2.99,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lipton Iced Tea (Lemon or Peach)",
+          "description": "Chilled lemon or peach iced tea.",
+          "priceText": "£2.49",
+          "priceMin": 2.49,
+          "priceMax": 2.49,
+          "caloriesText": "60 kcal",
+          "calories": 60,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still or Sparkling Water (330ml)",
+          "description": "330ml can of chilled still or sparkling water.",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "heat-levels-and-value",
+      "title": "Dave's Hot Chicken Spice Scale & Value Tips",
+      "paragraphs": [
+        "Dave's Hot Chicken UK offers seven heat levels on tenders, sliders, and Hot Mozz: No Spice, Lite Mild, Mild, Medium, Hot, Extra Hot, and Reaper. Even Mild carries noticeable cayenne warmth compared with standard UK high-street chicken shops, while Reaper is made with Carolina Reaper chillies and requires signing a waiver at the counter before ordering.",
+        "None of the numbered meal deals include a drink, so budgeting £2.49–£3.99 extra for an iced tea, soft drink, or shake is worth factoring in. In-store and Click & Collect prices are typically £1–£2 lower per meal than UK delivery apps (Uber Eats, Deliveroo, and Just Eat)."
+      ],
+      "bullets": [
+        "Best first-time order: Dave's #3 (1 tender, 1 slider & fries, £11.99) at Mild or Medium lets you try both formats.",
+        "Best budget meal: Dave's #5 (£7.29) or 6pc Dave's Bites with Fries (£7.99) both come in under £10 with water.",
+        "Group savings: Hot Boxes (10 tenders for £36.99 or 10 sliders for £59.99) let you split two heat levels in one box."
+      ]
+    },
+    {
+      "id": "halal-and-dietary",
+      "title": "Halal Status, Vegetarian & Allergen Notes",
+      "paragraphs": [
+        "All chicken served at Dave's Hot Chicken UK restaurants is sourced from certified halal suppliers, with certificates available to inspect on request in store. Note that certification applies specifically to the chicken rather than every side or dessert ingredient.",
+        "Vegetarian options include Hot Mozz sticks, seasoned fries, cheese fries, kale slaw, mac & cheese, shakes, and slushers, though fried items share kitchen fryers with chicken. There is no gluten-free chicken breading option in the UK, so coeliac diners should consult the official allergen guide before ordering."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Dave's Hot Chicken UK cost?",
+      "answer": "Numbered meal deals cost £7.29 (Dave's #5) to £13.49 (Dave's #2) in store, including seasoned fries. Because drinks are sold separately (£1.99 for water, £2.99 for soft drinks, £3.99+ for shakes), most solo meals come to £11–£17."
+    },
+    {
+      "question": "Is Dave's Hot Chicken UK halal?",
+      "answer": "Yes. Dave's Hot Chicken UK states that all chicken served across its UK restaurants is halal-certified, with supplier documentation available to view in store on request."
+    },
+    {
+      "question": "Do you have to sign a waiver for Reaper at Dave's Hot Chicken?",
+      "answer": "Yes. The Reaper spice level uses Carolina Reaper chillies and requires customers to sign a waiver before staff will serve it. First-time visitors are advised to start at Mild or Medium."
+    },
+    {
+      "question": "Are drinks included in Dave's Hot Chicken meal deals?",
+      "answer": "No. Dave's #1 through #5 and the Hot Mozz n Tender Meal include seasoned fries only; soft drinks, iced teas, slushers, and shakes are added separately."
+    },
+    {
+      "question": "Does Dave's Hot Chicken UK have a kids menu?",
+      "answer": "There is no dedicated UK kids menu, but families commonly order a No Spice single tender (£3.99), 6pc Not Hot Dave's Bites (£5.29), fries, or mac & cheese (£3.49) for younger diners."
+    },
+    {
+      "question": "Are Dave's Hot Chicken delivery prices higher than in store?",
+      "answer": "Yes. Ordering via Uber Eats, Deliveroo, or Just Eat typically adds £1–£2 per meal deal on top of service and delivery fees compared with dining in or Click & Collect."
+    }
+  ],
+  "locations": {
+    "summary": "Following its December 2024 UK debut on Shaftesbury Avenue in London, Dave's Hot Chicken has expanded to more than 14 UK restaurants across London, the Midlands, the North, Wales, and the South West, with further openings underway. Most sites open from 11:00 AM daily, with city-centre branches staying open late on weekends.",
+    "branches": [
+      "40 Shaftesbury Avenue, London, W1D 7ER — UK flagship restaurant near Piccadilly Circus.",
+      "Unit 3125A, Westfield London, Shepherd's Bush, W12 7GF — West London shopping centre branch.",
+      "56 New Street, Birmingham, B2 4DU — Central Birmingham city-centre site.",
+      "Unit 1, The Printworks, 27 Withy Grove, Manchester, M4 2BS — Manchester city-centre restaurant.",
+      "52–54 St Mary Street, Cardiff, CF10 1FE — Central Cardiff branch.",
+      "Cabot Circus, Glass Walk, Broadmead, Bristol, BS1 3BQ — Bristol city-centre site."
+    ]
+  },
+  "relatedSlugs": [
+    "popeyes",
+    "wingstop",
+    "slim-chickens",
+    "kfc"
+  ],
+  "sources": [
+    "https://daveshotchicken.vmos.io/",
+    "https://store.daveshotchicken.com/menu/",
+    "https://daveshotchicken-menu.co.uk/",
+    "https://friedchickennutrition.co.uk/daves-hot-chicken-nutrition/"
+  ],
+  "stats": {
+    "totalItems": 46,
+    "totalSections": 7,
+    "minPrice": 1.99,
+    "maxPrice": 59.99,
+    "avgMainPrice": 10.33,
+    "avgCalories": 977,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 25,
+    "veganCount": 5,
+    "gfCount": 5
+  }
+}
