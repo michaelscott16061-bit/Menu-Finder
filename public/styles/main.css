@@ -1829,9 +1829,10 @@ a.badge:hover {
   background: var(--brand-emerald-soft);
 }
 
-.subpage-tab.is-active {
-  background: var(--brand-forest);
-  border-color: var(--brand-forest);
+.subpage-tab.is-active,
+.subpage-tab.is-active:hover {
+  background: var(--bg-forest);
+  border-color: var(--bg-forest);
   color: #ffffff;
 }
 
