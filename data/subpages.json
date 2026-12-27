@@ -1,0 +1,2658 @@
+{
+  "mcdonalds": {
+    "tier": 1,
+    "breakfast": {
+      "servingHours": "5:00am – 11:00am daily (from 6:00am at some 24-hour branches)",
+      "cutOffTime": "11:00am",
+      "cheapestHotItem": "Hash Brown (£1.39)",
+      "bundlePrice": "From £3.99 (Breakfast Meal)",
+      "intro": "McDonald's UK serves its dedicated breakfast menu every morning until 11:00am sharp, with no all-day breakfast option once the kitchen switches to burgers and chicken. Ordering through the McDonald's app before 10:55am helps avoid the last-minute changeover cut-off, especially at busy drive-thrus.",
+      "deals": [
+        {
+          "title": "Breakfast Saver Menu",
+          "price": "From £1.39",
+          "details": "Everyday morning value items including Hash Browns (from £1.39), Cheesy Bacon Flatbread (from £2.19), and Egg & Cheese McMuffin (from £2.79)."
+        },
+        {
+          "title": "McMuffin Breakfast Meal",
+          "price": "From £4.49",
+          "details": "Pair a Sausage & Egg or Bacon & Egg McMuffin with a Hash Brown and a regular McCafé hot drink, Tropicana orange juice, or soft drink."
+        },
+        {
+          "title": "Breakfast Wrap Meal",
+          "price": "From £5.49",
+          "details": "Pork sausage patty, free-range egg, streaky bacon, potato rosti, and cheese with ketchup or brown sauce, bundled with a Hash Brown and drink."
+        },
+        {
+          "title": "MyMcDonald's App Morning Offers",
+          "price": "£1.99 – £2.99 (app-only)",
+          "details": "Rotating personalised morning vouchers in the McDonald's UK app, frequently discounting Single McMuffins or Breakfast Meals."
+        }
+      ],
+      "tips": [
+        "Place mobile orders by 10:50am — kiosks and the app lock out breakfast items automatically at 11:00am.",
+        "Order in-store or via Click & Collect rather than McDelivery, where breakfast items typically carry a £1.00–£1.50 markup plus fees.",
+        "Collect 100 MyMcDonald's Rewards points per £1 spent on morning orders to redeem free Hash Browns or McCafé coffees from 1,500 points."
+      ],
+      "faqs": [
+        {
+          "question": "What time does McDonald's UK stop serving breakfast?",
+          "answer": "McDonald's UK stops serving breakfast at 11:00am daily across all branches. The main burger, chicken, and fries menu begins immediately at 11:00am."
+        },
+        {
+          "question": "What time does McDonald's UK start serving breakfast?",
+          "answer": "Most UK branches begin serving breakfast when they open at 5:00am or 6:00am. 24-hour restaurants switch from the main menu to breakfast at 5:00am or 6:00am depending on the branch."
+        },
+        {
+          "question": "Is there a vegan breakfast at McDonald's UK?",
+          "answer": "Choices are limited at breakfast: Hash Browns contain no animal ingredients (though they are not officially listed on the vegan menu), alongside Apple & Grape Fruit Bags and black McCafé coffee or tea without milk."
+        },
+        {
+          "question": "Can I order a McMuffin after 11:00am in the UK?",
+          "answer": "No. Unlike some overseas markets, McDonald's UK does not offer an all-day breakfast menu because kitchen grills and ovens switch temperature and equipment for the main menu at 11:00am."
+        }
+      ]
+    },
+    "deals": {
+      "floorPrice": "£1.19 (Saver Menu)",
+      "recurringDeals": "Wrap of the Day (£1.99) & rotating app-only Mondays/weekly codes",
+      "appRequired": "App for bespoke codes & Rewards; Saver Menu in-store",
+      "loyaltyScheme": "MyMcDonald's Rewards",
+      "intro": "McDonald's UK combines an all-day Saver Menu starting at £1.19 with personalised discounts and points redemptions inside the McDonald's app. Because around 90% of UK branches are franchised, in-store and Click & Collect prices are consistently cheaper than third-party delivery apps.",
+      "offers": [
+        {
+          "name": "Saver Menu",
+          "priceText": "£1.19 – £2.59",
+          "availability": "Daily from 11:00am (in-store & app)",
+          "requiresApp": false,
+          "details": "Includes Hamburger (£1.19), Small Fries (£1.19), Cheeseburger (£1.39), Mayo Chicken (£1.39), and Double Cheeseburger (£2.59) at typical regional branches."
+        },
+        {
+          "name": "Wrap of the Day",
+          "priceText": "£1.99",
+          "availability": "Daily from 11:00am",
+          "requiresApp": false,
+          "details": "A rotating Big Flavour Wrap (such as The Sweet Chilli Chicken One or The BBQ & Bacon Chicken One) discounted to £1.99 each day of the week."
+        },
+        {
+          "name": "MyMcDonald's Rewards Redemptions",
+          "priceText": "Free items from 1,500 pts",
+          "availability": "Ongoing via app",
+          "requiresApp": true,
+          "details": "Earn 100 points per £1 spent (1p per point). Redeem at 1,500 pts (Small Fries, Cheeseburger, Hash Brown), 2,500 pts (Double Cheeseburger, McFlurry), 4,000 pts (6 McNuggets, Big Mac), or 5,500 pts (McCrispy, Quarter Pounder)."
+        },
+        {
+          "name": "Student Free Cheeseburger / Mayo Chicken / McFlurry",
+          "priceText": "Free with Extra Value Meal",
+          "availability": "Ongoing (Student Beans / TOTUM)",
+          "requiresApp": false,
+          "details": "Verified UK students can claim a free Cheeseburger, Mayo Chicken, or Original McFlurry when purchasing any Extra Value or Wrap Meal in-store."
+        },
+        {
+          "name": "McDonald's App Weekly & Monday Deals",
+          "priceText": "20%–50% off selected mains",
+          "availability": "Rotating weekly in-app",
+          "requiresApp": true,
+          "details": "Targeted in-app vouchers such as £1.99 Big Macs, 30% off orders, or £5 off £15 spend, redeemable via app code at kiosks or drive-thru."
+        }
+      ],
+      "savingTips": [
+        "Always scan your MyMcDonald's app code at kiosks or drive-thru speakers before paying — you earn 100 points per £1 even on Saver Menu items.",
+        "Complete the Food for Thoughts receipt survey (printed on paper receipts) to unlock a £2.99 Big Mac (or McPlant/Filet-O-Fish) and Medium Fries voucher.",
+        "Check the Wrap of the Day rotation before ordering a full-price Big Flavour Wrap to save roughly £1.70."
+      ],
+      "faqs": [
+        {
+          "question": "How do MyMcDonald's Rewards points work in the UK?",
+          "answer": "You earn 100 points for every £1 spent when ordering through the McDonald's UK app or scanning your app code in-store. Points can be redeemed for free food starting at 1,500 points (equivalent to £15 spend) or donated to charity."
+        },
+        {
+          "question": "What is the cheapest item on the McDonald's UK menu?",
+          "answer": "An Apple & Grape Fruit Bag starts from £0.99, while the cheapest hot Saver Menu items are the Hamburger and Small Fries from £1.19 at standard regional branches."
+        },
+        {
+          "question": "Does McDonald's UK accept Blue Light Card?",
+          "answer": "McDonald's UK does not offer a standard nationwide Blue Light Card discount, though selected franchise restaurants occasionally run local NHS or emergency-services offers."
+        },
+        {
+          "question": "Why are McDonald's prices higher on Uber Eats and Just Eat?",
+          "answer": "Delivery platforms and McDelivery carry higher menu prices (often 15%–35% above in-store prices) plus delivery and service fees, and most in-app vouchers cannot be used on third-party delivery apps."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "The UK McPlant patty is cooked in a separate oven using dedicated trays and utensils away from meat, and McDonald's UK fries are cooked in dedicated vegetable-oil vats (sunflower and rapeseed oil). However, food is prepared in busy kitchens that handle milk, egg, and meat allergens.",
+      "caveatShort": "Separate McPlant trays & fries vats",
+      "certification": "Vegetarian Society certified vegan (McPlant & Fries)",
+      "intro": "Following the February 2026 removal of Veggie Dippers, the Spicy Veggie Wrap, and the Vegetable Deluxe, the Beyond Meat-developed McPlant (£4.99–£7.09) is McDonald's UK's sole core plant-based main. It is certified vegan by the Vegetarian Society and cooked separately from beef, paired with dedicated-vat vegan fries.",
+      "orderingTips": [
+        "Pair the McPlant with McDonald's Fries, Carrot Sticks, or an Apple & Grape Fruit Bag, and choose vegan-friendly dips such as Ketchup, BBQ, or Sweet Chilli.",
+        "McDonald's UK does not stock oat, soya, or other plant milks for McCafé drinks, so order black Americano, Espresso, black tea, or cold soft drinks.",
+        "Check the current allergen booklet before ordering promotional desserts or sides — the standard Apple Pie is dairy-free, whereas McFlurries and milkshakes contain dairy."
+      ],
+      "faqs": [
+        {
+          "question": "Is the McPlant cooked separately from beef at McDonald's UK?",
+          "answer": "Yes. In the UK and Ireland, the McPlant patty is cooked in an oven on dedicated trays with dedicated utensils rather than on the beef grill, and the burger is certified vegan by the Vegetarian Society."
+        },
+        {
+          "question": "Are McDonald's UK fries vegan?",
+          "answer": "Yes. Unlike in the United States, McDonald's UK fries contain no beef flavouring or dairy and are cooked in dedicated vats using a sunflower and rapeseed vegetable oil blend."
+        },
+        {
+          "question": "Are Veggie Dippers still on the McDonald's UK menu in 2026?",
+          "answer": "No. McDonald's UK discontinued Veggie Dippers, the Veggie Dipper Happy Meal, the Spicy Veggie Wrap, and the Vegetable Deluxe in February 2026, leaving the McPlant as the only core meat-free main."
+        },
+        {
+          "question": "Does McDonald's UK offer oat or soya milk?",
+          "answer": "No. McDonald's UK uses organic semi-skimmed dairy milk in its McCafé coffees and does not currently offer plant-based milk alternatives."
+        }
+      ]
+    }
+  },
+  "greggs": {
+    "tier": 1,
+    "breakfast": {
+      "servingHours": "From shop opening (typically 6:30am – 7:00am) until 11:00am daily",
+      "cutOffTime": "11:00am",
+      "cheapestHotItem": "Hash Browns 2-Pack (£1.50)",
+      "bundlePrice": "From £3.25 (Roll + Drink) / £4.15 (Breakfast Meal Deal)",
+      "intro": "Greggs serves hot breakfast rolls, baguettes, wraps, hash browns, and porridge from shop opening until 11:00am every day. Pairing a bacon, sausage, or omelette roll with a Fairtrade coffee, tea, or orange juice in the Breakfast Deal remains one of the cheapest morning bundles on the UK high street.",
+      "deals": [
+        {
+          "title": "Breakfast Roll + Hot Drink Deal",
+          "price": "From £3.25 – £4.15",
+          "details": "A Bacon, Sausage, or Omelette Breakfast Roll paired with a regular hot drink, orange juice, or water before 11:00am (price varies by high-street vs travel-hub tier)."
+        },
+        {
+          "title": "Breakfast Baguette Meal Deal",
+          "price": "From £4.50 – £5.30",
+          "details": "A warm freshly baked breakfast baguette with your choice of fillings plus a regular hot drink or orange juice until 11:00am."
+        },
+        {
+          "title": "Porridge or Pastry + Hot Drink Deal",
+          "price": "From £2.95 – £3.50",
+          "details": "Pair an Apple & Cinnamon or Golden Syrup Porridge pot, All Butter Croissant (£1.45), or Pain au Chocolat (£1.55) with a regular coffee or tea."
+        },
+        {
+          "title": "Add-On Hash Browns (2-Pack)",
+          "price": "£1.50 – £1.90",
+          "details": "Two seasoned oven-baked potato hash browns — also the main hot Vegan Friendly breakfast side on the Greggs morning menu."
+        }
+      ],
+      "tips": [
+        "Use Click + Collect in the Greggs App during the 8:00am–9:30am commuter rush to skip queues and still earn loyalty stamps.",
+        "Bring your own reusable cup for an instant 25p discount on any hot drink — one of the few chains offering a flat cash discount to everyone.",
+        "Takeaway prices are cheaper than sit-in prices because UK VAT applies to food eaten in-shop."
+      ],
+      "faqs": [
+        {
+          "question": "What time does Greggs stop serving breakfast?",
+          "answer": "Greggs stops serving breakfast rolls, breakfast baguettes, and morning meal deals at 11:00am daily across UK shops."
+        },
+        {
+          "question": "How much is the Greggs Breakfast Deal in 2026?",
+          "answer": "A Breakfast Roll and regular hot drink starts from around £3.25 at regional high-street shops and up to £4.15 in higher-tier London or travel locations, with Breakfast Baguette deals around £4.50–£5.30."
+        },
+        {
+          "question": "Does Greggs have a vegan breakfast roll in 2026?",
+          "answer": "There is no filled vegan breakfast roll on the current Greggs breakfast roster; vegan morning options are the 2-pack Hash Browns, a Vegan Sausage Roll (available all day), or a plain corn-topped roll with vegan spread."
+        },
+        {
+          "question": "Are Greggs porridge pots vegan?",
+          "answer": "No. Although Greggs' Apple & Cinnamon and Golden Syrup porridge pots are made with gluten-free oats, they contain milk and are vegetarian rather than vegan."
+        }
+      ]
+    },
+    "deals": {
+      "floorPrice": "£1.35 (Sausage Roll)",
+      "recurringDeals": "Breakfast Deal (until 11am), Bake & Drink Deal, Sandwich Meal Deal & App 9-stamp freebies",
+      "appRequired": "App for 9-stamp rewards & welcome drink; meal deals in-store",
+      "loyaltyScheme": "Greggs App (9 stamps = 10th item free per category)",
+      "intro": "Greggs keeps everyday prices low with Sausage Rolls from £1.35 and all-day meal bundles, while the free Greggs App rewards regulars with a 10th item free across six separate categories. Students and network-perk users (such as Octopus Energy or O2 Priority when active) can stack even more freebies.",
+      "offers": [
+        {
+          "name": "Greggs App 9-Stamp Category Rewards",
+          "priceText": "10th item free",
+          "availability": "Ongoing (6 categories)",
+          "requiresApp": true,
+          "details": "Buy 9 items in any category (Hot Drinks, Savouries & Bakes, Sandwiches & Salads, Sweet Treats, Breakfast, or Hot Food) and unlock your 10th item in that category free."
+        },
+        {
+          "name": "New App Member Welcome Drink & Birthday Treat",
+          "priceText": "Free",
+          "availability": "On registration & birthday",
+          "requiresApp": true,
+          "details": "Download and register on the Greggs App to receive a free regular hot or iced drink immediately, plus a free sweet treat during your birthday month."
+        },
+        {
+          "name": "Student Beans Free Savoury or Sweet Treat",
+          "priceText": "Free with Sandwich Deal",
+          "availability": "Ongoing in-store (excl. Moto forecourts)",
+          "requiresApp": false,
+          "details": "Show a valid Student Beans ID when buying a Sandwich Meal Deal in-store to claim a free Sausage Roll, Vegan Sausage Roll, Cheese & Onion Bake, or sweet treat."
+        },
+        {
+          "name": "Bake & Hot Drink Deal",
+          "priceText": "From £3.75 – £4.35",
+          "availability": "All day from 11:00am",
+          "requiresApp": false,
+          "details": "Pair any savoury bake (Steak Bake, Chicken Bake, Sausage Bean & Cheese Melt) or roll with a regular hot or cold drink."
+        },
+        {
+          "name": "Sandwich & Drink Lunch Meal Deal",
+          "priceText": "From £4.50 – £5.10",
+          "availability": "All day",
+          "requiresApp": false,
+          "details": "Choose any cold sandwich or baguette with a regular hot or cold drink, saving up to £1.50 compared to buying individually."
+        }
+      ],
+      "savingTips": [
+        "Always scan your Greggs App even when buying a meal deal — each qualifying component stamps its respective loyalty card.",
+        "Buy multipacks (such as 4 Sausage Rolls for the price of 3) if sharing with family or colleagues, rather than single rolls.",
+        "Avoid Moto motorway forecourts and delivery apps where prices sit 15%–25% higher than standard high-street Greggs shops."
+      ],
+      "faqs": [
+        {
+          "question": "How does the Greggs App stamp card work?",
+          "answer": "Scan your Greggs App QR code at the till or order via Click + Collect to earn stamps across six separate menu categories. Every 9 stamps in a category earns a free 10th item in that same category."
+        },
+        {
+          "question": "Does Greggs offer a student discount in 2026?",
+          "answer": "Yes. Verified students using Student Beans get a free Sausage Roll, Vegan Sausage Roll, Cheese & Onion Bake, or sweet treat whenever they purchase a Sandwich Meal Deal in-store (excluding Moto franchise shops and delivery)."
+        },
+        {
+          "question": "Why are Greggs prices higher in London and train stations?",
+          "answer": "Greggs uses tiered store pricing based on rent and operating format: standard regional high-street shops are lowest, while Central London, railway stations, airports, and motorway forecourts charge higher prices."
+        },
+        {
+          "question": "Does Greggs give a reusable cup discount?",
+          "answer": "Yes. Bringing your own clean reusable cup saves 25p on any hot drink at Greggs."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Greggs bakes its Vegan Sausage Roll on separate trays, but all items are prepared and baked in busy open-oven shop environments handling dairy, egg, wheat, and meat. Greggs labels suitable items 'Vegan Friendly' and cannot guarantee zero cross-contamination for severe allergies.",
+      "caveatShort": "Separate trays; shared ovens & bakery",
+      "certification": "Greggs 'Vegan Friendly' labelled (Quorn filling)",
+      "intro": "Greggs' iconic Vegan Sausage Roll (£1.35–£1.70, 308 kcal) uses a seasoned Quorn mycoprotein filling wrapped in vegan puff pastry and is priced identically to the pork original. While the core 2026 Vegan Friendly range is tighter than in earlier years, it still covers the Vegan Sausage Roll, Hash Browns (2-pack), and Glazed Ring Doughnut.",
+      "orderingTips": [
+        "Greggs does not stock oat, soya, or other plant-based milks in UK shops, so stick to black Americano, Espresso, black tea, or bottled juices.",
+        "Note that the Vegan Sausage Roll uses Quorn mycoprotein — if you have a mycoprotein intolerance, opt for the Hash Browns or plain rolls instead.",
+        "Check Greggs' current in-shop allergen guide for seasonal vegan bakes or festive mince pies, which rotate throughout the year."
+      ],
+      "faqs": [
+        {
+          "question": "Are Greggs Vegan Sausage Rolls cooked separately from meat?",
+          "answer": "Greggs bakes Vegan Sausage Rolls on separate trays and handles them with dedicated tongs, though they are baked in the same shop ovens and sold from the same counter area as meat and dairy products."
+        },
+        {
+          "question": "Does Greggs serve oat milk or soya milk?",
+          "answer": "No. Greggs does not currently offer plant-based milk alternatives in UK shops, so vegan hot drink orders are limited to black coffee and black tea."
+        },
+        {
+          "question": "What is vegan at Greggs in 2026?",
+          "answer": "Core Vegan Friendly items include the Vegan Sausage Roll (£1.35–£1.70), Hash Browns 2-Pack (£1.50–£1.90), Glazed Ring Doughnut (£1.15–£1.45), plain corn-topped rolls with vegan spread, and black coffees or teas."
+        },
+        {
+          "question": "Does the Greggs Vegan Sausage Roll cost more than the pork one?",
+          "answer": "No. Greggs prices the Vegan Sausage Roll identically to the classic Sausage Roll at every shop tier (starting from £1.35 on the regional high street)."
+        }
+      ]
+    }
+  },
+  "jd-wetherspoon": {
+    "tier": 1,
+    "breakfast": {
+      "servingHours": "8:00am – 11:30am daily (from 7:00am at airport & hotel pubs)",
+      "cutOffTime": "11:30am",
+      "cheapestHotItem": "Porridge (£1.99)",
+      "bundlePrice": "From £3.49 (Breakfast Muffin + Free-Refill Hot Drink)",
+      "intro": "JD Wetherspoon serves cooked pub breakfasts every morning from 8:00am until 11:30am (some pubs advertise breakfast until noon, though main-menu changeover starts at 11:30am). Unlimited Lavazza coffee, Tetley tea, and hot chocolate refills from £1.50 make it one of the best-value sit-down breakfasts in the UK.",
+      "deals": [
+        {
+          "title": "Free-Refill Hot Drinks All Day",
+          "price": "£1.50 – £1.85",
+          "details": "Unlimited self-serve refills of Lavazza latte, cappuccino, flat white, americano, mocha, hot chocolate, and Tetley tea during one visit."
+        },
+        {
+          "title": "Breakfast Muffin or Roll + Hot Drink",
+          "price": "From £3.49 – £4.49",
+          "details": "Bacon, sausage, egg, and cheese breakfast muffin or roll — often paired with a free-refill hot drink or soft drink at participating pubs."
+        },
+        {
+          "title": "Traditional, Vegetarian or Vegan Breakfast",
+          "price": "£3.70 – £5.99",
+          "details": "Full cooked fry-up with sausages, beans, hash browns, mushroom, tomato, and toast (plus egg and bacon on the Traditional), priced by pub tier."
+        },
+        {
+          "title": "Porridge (Plain, Honey or Banana)",
+          "price": "£1.99 – £3.99",
+          "details": "The cheapest cooked breakfast bowl on the Wetherspoon menu, with optional fruit or honey toppings."
+        }
+      ],
+      "tips": [
+        "Order from your table using the Wetherspoon app to check live pub-specific prices before paying and skip morning bar queues.",
+        "Buy your £1.50–£1.85 free-refill hot drink mug first — refills run all day, not just during breakfast hours.",
+        "Choose the Small Breakfast (£3.55–£4.99) or Freedom Breakfast (£3.55–£5.49, no toast/hash browns) for a lighter or lower-cost fry-up."
+      ],
+      "faqs": [
+        {
+          "question": "What time does Wetherspoon stop serving breakfast?",
+          "answer": "Most JD Wetherspoon pubs serve breakfast from 8:00am until 11:30am daily, when the main lunch and dinner menu takes over (a few venues serve breakfast until 12:00pm)."
+        },
+        {
+          "question": "Are Wetherspoon coffee refills really unlimited?",
+          "answer": "Yes. Once you pay £1.50–£1.85 for a Lavazza hot drink or tea, you can refill your mug as many times as you like during that visit, all day every day."
+        },
+        {
+          "question": "Can I swap items on a Wetherspoon breakfast?",
+          "answer": "Wetherspoon does not allow free like-for-like swaps on set breakfasts, though you can remove items you dislike and add individual extras (hash browns, toast, eggs, beans) via the app."
+        },
+        {
+          "question": "How much is a Wetherspoon Vegan Breakfast?",
+          "answer": "The Vegan Breakfast (two vegan sausages, baked beans, two hash browns, mushroom, tomato, toast, and vegan spread) costs £3.70 to £5.99 depending on the pub's regional price tier."
+        }
+      ]
+    },
+    "deals": {
+      "floorPrice": "£1.50 (Free-Refill Hot Drink)",
+      "recurringDeals": "Monday Small Plates (3 for £10), Tuesday Steak Club, Thursday Curry Club, Daily 3 for £14.99 Small Plates & Weekday Afternoon Deals",
+      "appRequired": "No (all deals available at bar or via Wetherspoon app)",
+      "loyaltyScheme": "None (everyday low tiered pricing & weekly Food Clubs)",
+      "intro": "Rather than running a points-based loyalty card, JD Wetherspoon builds savings directly into its weekly Food Clubs, inclusive meal-and-drink bundles, and £1.50–£1.85 unlimited hot drinks. Regional town pubs sit 15%–35% below central London and airport venues.",
+      "offers": [
+        {
+          "name": "Thursday Curry Club",
+          "priceText": "From £8.54 – £10.78 (incl. drink)",
+          "availability": "Every Thursday, 11:30am – 11:00pm",
+          "requiresApp": false,
+          "details": "Classic curries (Chicken Tikka Masala, Beef Madras, Sweet Potato Chickpea & Spinach Curry) served with pilau rice, naan, poppadums, mango chutney, and a soft or alcoholic drink."
+        },
+        {
+          "name": "Tuesday Steak Club",
+          "priceText": "From £10.50 – £12.50 (incl. drink)",
+          "availability": "Every Tuesday, 11:30am – 11:00pm",
+          "requiresApp": false,
+          "details": "Discounted 8oz sirloin, gammon, and mixed grill plates served with chips or jacket potato, peas, tomato, mushroom, and an inclusive drink."
+        },
+        {
+          "name": "Small Plates 3 for £14.99 (Monday 3 for £10)",
+          "priceText": "£10.00 Mon / £14.99 daily",
+          "availability": "Daily from 11:30am (Mon discount at participating pubs)",
+          "requiresApp": false,
+          "details": "Mix and match three tapas-style plates such as halloumi fries, chicken wings, nachos, or 8-inch pizzas for sharing."
+        },
+        {
+          "name": "Weekday Afternoon Deals",
+          "priceText": "Discounted meal + drink",
+          "availability": "Mon – Fri, 2:00pm – 5:00pm",
+          "requiresApp": false,
+          "details": "Lower mid-afternoon pricing on selected pub classics, burgers, and jacket potatoes with an inclusive soft or alcoholic drink."
+        },
+        {
+          "name": "Main Meal Inclusive Drink Upgrade",
+          "priceText": "~£1.50 extra for alcohol",
+          "availability": "Daily from 11:30am",
+          "requiresApp": false,
+          "details": "Almost every burger, pizza, curry, and pub classic includes a soft drink or Lavazza hot drink, with an alcoholic pint, wine, or spirit upgrade for roughly £1.50."
+        }
+      ],
+      "savingTips": [
+        "Check the Wetherspoon app before visiting — two Wetherspoon pubs in the same city can sit in different pricing tiers, saving £1–£2 per meal.",
+        "Visit on Mondays for 3 for £10 Small Plates or Thursdays for Curry Club if you want maximum food-plus-drink value.",
+        "Always opt for the inclusive drink on main meals rather than ordering food and drinks separately."
+      ],
+      "faqs": [
+        {
+          "question": "Does Wetherspoon have a loyalty card or rewards app?",
+          "answer": "No. The Wetherspoon app is for table ordering, allergen filtering, and checking live pub prices, rather than collecting points — Wetherspoon instead focuses on everyday low prices and weekly Food Clubs."
+        },
+        {
+          "question": "What days are Wetherspoon weekly Food Clubs?",
+          "answer": "Participating pubs run Monday Small Plates (3 for £10), Tuesday Steak Club, Thursday Curry Club, and Friday Fish deals, alongside weekday Afternoon Deals from 2:00pm to 5:00pm."
+        },
+        {
+          "question": "Does Wetherspoon offer student or Blue Light Card discounts?",
+          "answer": "No. Wetherspoon does not offer a standard student or Blue Light Card discount because its pub-tiered prices and club deals are already discounted for all customers."
+        },
+        {
+          "question": "Do Wetherspoon meals always include a drink?",
+          "answer": "Most main meals — including burgers, curries, 11-inch pizzas, pub classics, and jacket potatoes — include a soft drink or hot drink, with an alcoholic upgrade for around £1.50 extra."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Wetherspoon has procedures to segregate vegetarian and vegan food preparation, but its pub kitchens use shared cooking areas and shared fryers, so the chain cannot provide an absolute guarantee against cross-contamination with meat, fish, or dairy.",
+      "caveatShort": "Shared pub kitchen & fryers",
+      "certification": "Menu-labelled Vegan (VE) with app allergen matrix",
+      "intro": "JD Wetherspoon offers one of the most affordable vegan pub menus in the UK, clearly marked with VE symbols across breakfast, burgers, curries, and stone-baked pizzas. Highlights include the Vegan Breakfast (£3.70–£5.99), Beyond Meat Plant-Based Burger (£7.99–£9.49), Sweet Potato Chickpea & Spinach Curry (£8.54–£10.78), and Roasted Vegetable Vegan 11-inch Pizza (£8.49–£9.99).",
+      "orderingTips": [
+        "Use the Dietary & Allergen filter in the Wetherspoon app before ordering — it hides non-vegan items and flags any regional menu variations.",
+        "If ordering chips or hash browns and you are strict about fryer cross-contamination, check with bar staff at your specific pub before ordering.",
+        "Ask for oat or soya milk sachets at the bar if using the Lavazza free-refill coffee machine, as the built-in machine milk is dairy."
+      ],
+      "faqs": [
+        {
+          "question": "Are Wetherspoon chips vegan?",
+          "answer": "Wetherspoon's Bowl of Chips is listed as vegan by ingredients, though because pub kitchens operate shared fryers and preparation areas, Wetherspoon cannot guarantee zero cross-contamination."
+        },
+        {
+          "question": "What are the best vegan main meals at Wetherspoon in 2026?",
+          "answer": "Top vegan mains include the Beyond Meat Plant-Based Burger (£7.99–£9.49), Sweet Potato, Chickpea & Spinach Curry (£8.54–£10.78, included in Thursday Curry Club), Roasted Vegetable Vegan 11-inch Pizza (£8.49–£9.99), and Jacket Potato with baked beans."
+        },
+        {
+          "question": "Can vegans use the Wetherspoon free-refill coffee machine?",
+          "answer": "Yes for black coffee (Americano, Espresso) and Tetley tea; however, the self-serve milk drinks (latte, cappuccino, flat white) use dairy milk, so ask bar staff for plant milk portions if available."
+        },
+        {
+          "question": "Is Wetherspoon's vegan menu certified by the Vegan Society?",
+          "answer": "Wetherspoon labels vegan dishes with its own VE symbol and publishes a full allergen matrix in-app and on customer information screens, noting that shared kitchens prevent an absolute allergen-free guarantee."
+        }
+      ]
+    }
+  },
+  "costa-coffee": {
+    "tier": 1,
+    "breakfast": {
+      "servingHours": "From store opening until 11:00am (Breakfast Deal cut-off)",
+      "cutOffTime": "11:00am (for Breakfast Deals)",
+      "cheapestHotItem": "All Butter Croissant (£2.95)",
+      "bundlePrice": "From £4.99 (Pastry + Drink) / £6.49 (Bap + Drink)",
+      "intro": "Costa Coffee runs tiered Breakfast Deals every morning until 11:00am, letting you bundle a hot drink with a pastry, toast, or freshly heated breakfast bap. Hot items such as the All-Day Breakfast Wrap (£5.50–£5.95) and remaining baps often stay on sale past 11:00am while stocks last, but bundle discounts end promptly at 11:00am.",
+      "deals": [
+        {
+          "title": "Pastry or Toast + Coffee Breakfast Deal",
+          "price": "From £4.99",
+          "details": "Pair a small or medium hot drink with an All Butter Croissant (£2.95 standalone), Almond Croissant, Pain aux Raisins, or toast before 11:00am."
+        },
+        {
+          "title": "Breakfast Bap + Coffee Deal",
+          "price": "From £6.49",
+          "details": "Choose a Smoked Bacon Bap, Pork Sausage Bap, or Egg & Mushroom Bap (£4.70–£5.00 standalone) with a regular handcrafted coffee or tea until 11:00am."
+        },
+        {
+          "title": "Full Breakfast Trio (Bap + Coffee + Innocent Juice)",
+          "price": "From £7.74",
+          "details": "One breakfast bap, one regular coffee, and a 250ml Innocent juice before 11:00am at participating UK stores (upgrade to a large drink for ~35p)."
+        },
+        {
+          "title": "All-Day Breakfast Wrap",
+          "price": "£5.50 – £5.95",
+          "details": "Available through the morning and into lunchtime for customers who miss the 11:00am Breakfast Deal window."
+        }
+      ],
+      "tips": [
+        "Scan your Costa Club app on Breakfast Deals — the handcrafted drink still earns 1 Bean (or 2 Beans with a reusable cup).",
+        "Order before 11:00am sharp; Costa tills automatically drop the bundle discount at 11:00am even if baps are still in the display cabinet.",
+        "If you prefer soya milk in your morning latte, ask for it instead of oat or coconut to avoid the ~45p plant-milk surcharge."
+      ],
+      "faqs": [
+        {
+          "question": "What time does the Costa Coffee Breakfast Deal end?",
+          "answer": "Costa Coffee's Breakfast Deal bundles end at 11:00am daily at participating UK stores. Individual breakfast baps and wraps may remain available after 11:00am while stocks last, at full standalone prices."
+        },
+        {
+          "question": "How much is the Costa breakfast deal in 2026?",
+          "answer": "Morning bundles start from £4.99 for a hot drink and pastry or toast, from £6.49 for a hot drink and breakfast bap, and around £7.74 for a bap, coffee, and 250ml Innocent juice."
+        },
+        {
+          "question": "Does Costa Coffee have a vegan breakfast bap?",
+          "answer": "Following the 2026 menu refresh, Costa removed its Vegan Saus'ge Bap, so vegan morning food is limited to sealed snacks such as the Vegan & Gluten-Free Fruity Flapjack (£2.60–£2.95) or toast without butter, plus plant-milk coffees."
+        },
+        {
+          "question": "Can I earn Costa Club Beans on a Breakfast Deal?",
+          "answer": "Yes. Buying a Breakfast Deal that includes a handcrafted drink earns 1 Costa Club Bean (or 2 Beans if served in your own reusable cup)."
+        }
+      ]
+    },
+    "deals": {
+      "floorPrice": "£1.95 (Single Espresso)",
+      "recurringDeals": "Breakfast Deals (until 11am), Costa Club Double Beans with reusable cup & monthly Treat Drops",
+      "appRequired": "App required for Costa Club Beans, Swaps & Treat Drops",
+      "loyaltyScheme": "Costa Club (10 Beans = free drink; 5 drinks with reusable cup)",
+      "intro": "Costa Club is the core way to save at Costa Coffee in the UK: every barista-made drink (including Costa Express machines) earns 1 Bean, and bringing a reusable cup doubles that to 2 Beans — unlocking a free drink of any size after just five visits. Members also get a free birthday cake slice and periodic app-only Treat Drops.",
+      "offers": [
+        {
+          "name": "Costa Club Free Drink (10 Beans)",
+          "priceText": "Free handcrafted drink (any size)",
+          "availability": "Ongoing via Costa Club app",
+          "requiresApp": true,
+          "details": "Earn 1 Bean per qualifying drink (including Costa Express machines) and 2 Beans when using a reusable cup. 10 Beans automatically convert into a free drink reward valid for 3 months."
+        },
+        {
+          "name": "Costa Club Swaps Rewards",
+          "priceText": "2 Beans = 1 upgrade",
+          "availability": "Ongoing in-app",
+          "requiresApp": true,
+          "details": "Swap 2 Beans for a complimentary drink upgrade such as oat/coconut/almond milk, a syrup shot, whipped cream, or an extra espresso shot."
+        },
+        {
+          "name": "Free Birthday Cake Slice",
+          "priceText": "Free",
+          "availability": "Valid 7 days around birthday",
+          "requiresApp": true,
+          "details": "Costa Club members who add their date of birth and opt into marketing receive a voucher for a free slice of cake on their birthday."
+        },
+        {
+          "name": "Refer-a-Friend Bonus Beans",
+          "priceText": "5 Free Beans",
+          "availability": "Ongoing via app",
+          "requiresApp": true,
+          "details": "New Costa Club sign-ups using a referral code earn 5 bonus Beans after their first purchase — halfway to a free drink immediately."
+        },
+        {
+          "name": "Lunchtime Meal Deals & Treat Drops",
+          "priceText": "Varies (from £1.99 Express promos)",
+          "availability": "Rotating in-app & participating stores",
+          "requiresApp": true,
+          "details": "Check the Costa Club app weekly for targeted Treat Drops (such as £1.99 Costa Express drinks or discounted toastie bundles)."
+        }
+      ],
+      "savingTips": [
+        "Always bring a reusable cup — earning 2 Beans per drink cuts the path to a free drink from 10 visits down to 5 (effectively 20% off every coffee).",
+        "Scan your Costa Club app at supermarket and petrol-station Costa Express machines too; those £2–£3 coffees earn the exact same Beans as £4.50 high-street lattes.",
+        "Redeem your 10-Bean reward on your largest, most expensive iced drink or speciality latte — it covers any size with up to 5 standard extras."
+      ],
+      "faqs": [
+        {
+          "question": "How many Costa Club Beans do you need for a free drink?",
+          "answer": "You need 10 Beans for a free handcrafted drink of any size. Because using a reusable cup earns 2 Beans per drink, reusable-cup users get a free drink after just 5 drinks."
+        },
+        {
+          "question": "Does Costa Coffee offer a student or Blue Light Card discount?",
+          "answer": "Costa does not offer a permanent nationwide percentage discount for students or Blue Light Card holders, though periodic Student Beans or partner codes appear in the Costa Club app."
+        },
+        {
+          "question": "Do Costa Club Beans expire?",
+          "answer": "Beans expire after 12 months of account inactivity, while earned Free Drink Rewards and Swaps Rewards must be redeemed within 3 months of issue."
+        },
+        {
+          "question": "Can I use a reusable cup for a cash discount at Costa?",
+          "answer": "Costa replaced its old 25p cash discount with Double Beans in the Costa Club app — worth roughly 70p–90p per visit once redeemed on a full-size handcrafted drink."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Costa Coffee uses shared steam wands, blenders, and panini/toastie ovens across dairy and non-dairy orders, so trace cross-contamination is possible. Soya milk is offered at no extra charge, whereas oat, almond, and coconut milks typically carry a ~45p surcharge.",
+      "caveatShort": "Soya free; oat/almond extra; shared wands",
+      "certification": "Menu-labelled Vegan; pre-packaged GF/Vegan snacks",
+      "intro": "Costa Coffee stocks four plant-based milks — soya, oat, coconut, and almond — across all UK stores, though unlike Pret and Starbucks, Costa still charges extra (~45p) for oat, almond, and coconut while keeping soya free. Sealed vegan snacks like the Fruity Flapjack (£2.60–£2.95) and rotating BOSH! counter items provide reliable plant-based bites.",
+      "orderingTips": [
+        "Choose soya milk to avoid Costa's plant-milk surcharge, or redeem 2 Costa Club Beans via Swaps Rewards to cover oat, almond, or coconut milk.",
+        "Ask your barista to purge and wipe the steam wand before preparing dairy-free lattes, or opt for iced plant-milk coffees and Mango & Passion Fruit Refreshers.",
+        "Look for sealed, pre-packaged options like the Vegan & Gluten-Free Fruity Flapjack (£2.60–£2.95) if you want minimal counter cross-contact."
+      ],
+      "faqs": [
+        {
+          "question": "Does Costa Coffee charge extra for oat milk in 2026?",
+          "answer": "Yes. While soya milk is free at Costa Coffee UK, oat, coconut, and almond milks carry a surcharge of around 45p unless you use a 2-Bean Costa Club Swaps Reward."
+        },
+        {
+          "question": "What vegan food does Costa Coffee sell?",
+          "answer": "Core options include the sealed Vegan & Gluten-Free Fruity Flapjack (£2.60–£2.95), plus rotating plant-based BOSH! cakes and savoury toasties depending on the seasonal menu."
+        },
+        {
+          "question": "Are Costa Coffee syrups vegan?",
+          "answer": "Most standard sugar and sugar-free syrups (vanilla, caramel, hazelnut) are suitable for vegans, but always check seasonal sauces (such as white chocolate or salted caramel) in the allergen guide as some contain milk."
+        },
+        {
+          "question": "Is Costa Coffee's hot chocolate vegan?",
+          "answer": "Costa's standard hot chocolate powder is made to a vegan-friendly recipe, so ordering it with soya, oat, coconut, or almond milk (and skipping whipped cream and marshmallows) makes a dairy-free hot chocolate, subject to shared steam-wand risk."
+        }
+      ]
+    }
+  },
+  "starbucks": {
+    "tier": 1,
+    "breakfast": {
+      "servingHours": "From store opening until 11:00am (selected items available all day)",
+      "cutOffTime": "11:00am (for morning bundles)",
+      "cheapestHotItem": "Five Grain Porridge (£3.95)",
+      "bundlePrice": "From £5.99 – £6.99 (Breakfast Sandwich + Tall Drink promos)",
+      "intro": "Starbucks UK serves hot breakfast rolls, sandwiches, egg bites, porridge, and pastries from store opening, with popular items like the All Day Breakfast Wrap (£5.85–£6.25) and Egg White Bites (£4.75–£5.05) often available well past 11:00am. All dairy-alternative milks are free in UK stores, keeping oat-milk morning lattes cheaper than at Costa.",
+      "deals": [
+        {
+          "title": "Breakfast Pastry & Filter Coffee Pairing",
+          "price": "From £5.50 combined",
+          "details": "Pair a Tall Filter Coffee (£2.55–£2.95) with a warmed Butter Croissant (£2.95–£3.20) or Pain au Chocolat (£3.05–£3.30) for the lowest-cost Starbucks morning stop."
+        },
+        {
+          "title": "Hot Breakfast Roll or Sandwich",
+          "price": "£5.30 – £5.65",
+          "details": "Smoked Bacon Roll or Traditional Sausage Sandwich served hot from opening; watch the Starbucks UK app for seasonal morning bundle vouchers."
+        },
+        {
+          "title": "Beyond Meat Breakfast Sandwich (Plant-Based)",
+          "price": "£6.50 – £7.05",
+          "details": "One of the few hot plant-based breakfast sandwiches on the UK coffee-chain high street, featuring a Beyond Meat patty on a toasted bun."
+        },
+        {
+          "title": "Five Grain Porridge",
+          "price": "£3.95 – £4.25",
+          "details": "The cheapest hot cooked breakfast bowl at Starbucks UK, customisable with toppings."
+        }
+      ],
+      "tips": [
+        "Order ahead via Mobile Order & Pay in the Starbucks UK app to collect Stars (10 per £1) and skip the morning counter queue.",
+        "Bring a clean reusable cup to save 25p on every handcrafted morning drink and avoid the 5p disposable cup levy (30p total saving).",
+        "Switch to Blonde Roast espresso or add oat, soya, almond, or coconut milk at no extra cost."
+      ],
+      "faqs": [
+        {
+          "question": "What time does Starbucks UK stop serving breakfast?",
+          "answer": "Starbucks UK serves breakfast from store opening; while promotional morning bundles typically end at 11:00am, many heated breakfast items such as the All Day Breakfast Wrap and Egg White Bites remain on sale all day while stocks last."
+        },
+        {
+          "question": "Does Starbucks UK have a vegan breakfast option?",
+          "answer": "Yes. Starbucks UK sells the plant-based Beyond Meat Breakfast Sandwich (£6.50–£7.05) alongside dairy-free coffees using free oat, soya, almond, or coconut milk."
+        },
+        {
+          "question": "What is the cheapest breakfast item at Starbucks UK?",
+          "answer": "A Butter Croissant starts from £2.95 (or Pain au Chocolat from £3.05), while the cheapest hot cooked breakfast bowl is Five Grain Porridge from £3.95."
+        },
+        {
+          "question": "Can I get a reusable cup discount on morning coffees at Starbucks?",
+          "answer": "Yes. Bringing your own reusable cup saves 25p on any handcrafted drink and avoids the 5p paper cup charge."
+        }
+      ]
+    },
+    "deals": {
+      "floorPrice": "£1.95 (Espresso) / £2.55 (Filter Coffee)",
+      "recurringDeals": "25p reusable cup discount (+5p cup levy saved), Free plant milks & Bonus Star Days",
+      "appRequired": "App required for Starbucks Rewards Stars & Gold perks",
+      "loyaltyScheme": "Starbucks Rewards (10 Stars per £1; free drinks from 150 Stars)",
+      "intro": "Starbucks Rewards UK updated its redemption thresholds in September 2026: members earn 10 Stars per £1 spent, redeeming a free Filter Coffee, Americano, or hot tea from 150 Stars, a free bakery item at 350 Stars, and a free handcrafted drink at 600 Stars. Reaching Gold Level (2,500 Stars) unlocks free syrups, extra espresso shots, whipped cream, and a free birthday drink.",
+      "offers": [
+        {
+          "name": "Starbucks Rewards Free Filter Coffee / Americano / Tea",
+          "priceText": "150 Stars (£15 spend)",
+          "availability": "Ongoing via Starbucks UK app",
+          "requiresApp": true,
+          "details": "Earn 10 Stars per £1 spent; redeem 150 Stars for a complimentary Filter Coffee, Americano, or hot tea (updated September 2026 tiers)."
+        },
+        {
+          "name": "Starbucks Rewards Free Bakery Item or Handcrafted Drink",
+          "priceText": "350 / 600 Stars",
+          "availability": "Ongoing via Starbucks UK app",
+          "requiresApp": true,
+          "details": "Redeem 350 Stars for a free bakery item or 600 Stars for any handcrafted hot, iced, or Frappuccino drink."
+        },
+        {
+          "name": "Gold Level Free Customisations & Birthday Drink",
+          "priceText": "Free extras at 2,500 Stars",
+          "availability": "Annual Gold tier",
+          "requiresApp": true,
+          "details": "Gold members get complimentary extra espresso shots, selected syrups, whipped cream, and a free birthday drink every year."
+        },
+        {
+          "name": "Reusable Cup Discount",
+          "priceText": "25p off (+5p cup charge saved)",
+          "availability": "All day, participating UK stores",
+          "requiresApp": false,
+          "details": "Bring any clean reusable cup for a 25p discount on handcrafted drinks and avoid Starbucks UK's 5p single-use cup charge."
+        },
+        {
+          "name": "Free Plant-Based Milk Alternatives",
+          "priceText": "£0.00 (no surcharge)",
+          "availability": "All day, all UK stores",
+          "requiresApp": false,
+          "details": "Oat, soya, almond, coconut, and Original Nut Blend milks are included free in every handcrafted drink."
+        }
+      ],
+      "savingTips": [
+        "Watch for Double Star and Triple Star promotional days in the Starbucks UK app to reach the 2,500-Star Gold Level much faster.",
+        "Always order in-store or via Mobile Order & Pay — Deliveroo and Uber Eats mark up Starbucks prices by 15%–25% and do not earn Stars.",
+        "Use a reusable cup every visit: saving 30p per drink (25p discount + 5p paper cup levy) adds up to £78 a year on a weekday coffee habit."
+      ],
+      "faqs": [
+        {
+          "question": "How many Stars do I need for a free drink at Starbucks UK in 2026?",
+          "answer": "Following the September 2026 changes to Starbucks Rewards UK, a free Filter Coffee, Americano, or hot tea costs 150 Stars, a free bakery item costs 350 Stars, and a free handcrafted drink of your choice costs 600 Stars."
+        },
+        {
+          "question": "How do you earn Starbucks Rewards Stars in the UK?",
+          "answer": "You earn 10 Stars for every £1 spent when scanning the Starbucks UK app at the till or ordering via Mobile Order & Pay (excluding third-party delivery apps)."
+        },
+        {
+          "question": "Does Starbucks UK offer a student or Blue Light Card discount?",
+          "answer": "Starbucks UK does not offer a standard nationwide student discount, though selected franchise stores (such as motorway or campus outlets) and occasional Blue Light Card promotions offer 10% off."
+        },
+        {
+          "question": "How much do you save with a reusable cup at Starbucks UK?",
+          "answer": "You save 25p off your handcrafted drink plus avoid the 5p single-use paper cup charge, for a total saving of 30p per drink."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Starbucks UK includes oat, soya, almond, coconut, and Original Nut Blend milks at no extra cost, but drinks and heated food share steam wands, blenders, and ovens with dairy and meat items, so cross-contamination cannot be ruled out.",
+      "caveatShort": "Free plant milks; shared wands & ovens",
+      "certification": "Menu-labelled Vegan; free UK dairy alternatives",
+      "intro": "Starbucks UK is one of the easiest high-street coffee chains for dairy-free drinkers because every plant-based milk — oat, soya, almond, coconut, and Original Nut Blend — is completely free. Food options include the Beyond Meat Breakfast Sandwich (£6.50–£7.05), Spinach & Pea Falafel Wrap (£5.10–£5.45), and rotating plant-based bakery items.",
+      "orderingTips": [
+        "Order the Iced Brown Sugar Oat Shaken Espresso or any Starbucks Refresha for naturally dairy-free drinks without needing steam-wand contact.",
+        "Skip whipped cream on mochas and Frappuccinos unless the store explicitly stocks vegan whipped topping, and avoid Caramel Drizzle (contains dairy).",
+        "Check the Starbucks UK allergen guide for seasonal syrups — standard vanilla, hazelnut, and classic syrups are vegan, whereas Pumpkin Spice and White Mocha sauces contain milk."
+      ],
+      "faqs": [
+        {
+          "question": "Does Starbucks UK charge extra for oat or soya milk?",
+          "answer": "No. Starbucks UK dropped all surcharges on plant-based milks — oat, soya, almond, coconut, and Original Nut Blend are completely free across all UK stores."
+        },
+        {
+          "question": "Are Starbucks UK Frappuccinos vegan?",
+          "answer": "Coffee-based and crème-based Frappuccinos can be made vegan by choosing plant milk, avoiding dairy sauces (like White Mocha or Caramel Drizzle), and asking for no whipped cream, though blenders are shared."
+        },
+        {
+          "question": "What vegan sandwiches and wraps does Starbucks UK sell?",
+          "answer": "Popular vegan food options include the Beyond Meat Breakfast Sandwich (£6.50–£7.05), Spinach & Pea Falafel Wrap (£5.10–£5.45), and rotating plant-based wraps and overnight oats."
+        },
+        {
+          "question": "Is Starbucks Pumpkin Spice Latte vegan in the UK?",
+          "answer": "No. Even when ordered with oat or soya milk, Starbucks UK's Pumpkin Spice sauce contains condensed skimmed milk."
+        }
+      ]
+    }
+  },
+  "pret-a-manger": {
+    "tier": 1,
+    "breakfast": {
+      "servingHours": "From shop opening until 11:00am daily",
+      "cutOffTime": "11:00am",
+      "cheapestHotItem": "Pret's Proper Porridge (£3.60)",
+      "bundlePrice": "50% off barista drinks with Club Pret (£5/month)",
+      "intro": "Pret A Manger prepares its breakfast baguettes, warm ciabattas, brioches, porridge, and pastries fresh in every shop kitchen each morning until 11:00am. Rather than fixed meal-deal bundles, regular commuters save the most by pairing Pret's breakfast food with Club Pret (50% off up to five barista drinks a day) or a 50p reusable-cup discount.",
+      "deals": [
+        {
+          "title": "Club Pret Half-Price Morning Coffee",
+          "price": "50% off drinks (£5/month)",
+          "details": "Pay £5/month for 50% off up to five hot or iced barista-made drinks daily — cutting a £4.20 morning latte to £2.10 alongside breakfast."
+        },
+        {
+          "title": "Organic Filter Coffee + Butter Croissant",
+          "price": "From £4.40 combined (takeaway)",
+          "details": "Pair Pret's Organic Filter Coffee (£1.95–£2.40) with a freshly baked Butter Croissant (£2.45–£2.75) for the lowest-cost Pret breakfast."
+        },
+        {
+          "title": "Pret's Proper Porridge",
+          "price": "£3.60 – £4.25",
+          "details": "Served hot every morning until 11:00am, with vegan Coconut & Quinoa Porridge also available in participating shops."
+        },
+        {
+          "title": "Hot Breakfast Ciabatta or Brioche",
+          "price": "£4.85 – £5.40",
+          "details": "Freshly assembled Bacon Breakfast Ciabatta (£4.85–£5.25), Sausage & Egg Breakfast Brioche (£4.95–£5.40), or Veggie Breakfast Ciabatta."
+        }
+      ],
+      "tips": [
+        "Take your cold pastries, fruit pots, or Acai bowls away rather than eating in — UK VAT adds roughly 20% to eat-in cold food prices.",
+        "Bring a reusable cup for 50p off any barista-made drink (the largest standard reusable-cup discount of any major UK coffee chain).",
+        "Scan your Pret Perks QR code on every morning food and coffee purchase to earn stars toward free treats."
+      ],
+      "faqs": [
+        {
+          "question": "What time does Pret A Manger stop serving breakfast?",
+          "answer": "Pret A Manger serves its hot breakfast menu (porridge, breakfast baguettes, ciabattas, and brioches) from shop opening until 11:00am daily, when lunch shelves take over."
+        },
+        {
+          "question": "What vegan breakfast options does Pret sell?",
+          "answer": "Vegan morning choices include the Acai & Almond Butter Bowl (£4.65–£4.99), Coconut & Quinoa Porridge, Fresh Banana (£0.95–£1.10), and any barista coffee made with free oat, soya, or coconut milk."
+        },
+        {
+          "question": "Does Pret do a breakfast meal deal?",
+          "answer": "Pret does not run a standard high-street breakfast meal deal; instead, regulars use Club Pret (£5/month for 50% off up to five barista drinks a day) and the 50p reusable-cup discount."
+        },
+        {
+          "question": "Why is Pret breakfast cheaper to takeaway than eat in?",
+          "answer": "Under UK VAT rules, cold takeaway items (such as cold pastries, fruit pots, and Acai bowls) are zero-rated for VAT, whereas eating in adds 20% VAT. Hot porridge, hot ciabattas, and hot coffees are priced the same either way."
+        }
+      ]
+    },
+    "deals": {
+      "floorPrice": "£1.95 (Organic Filter Coffee)",
+      "recurringDeals": "Club Pret (£5/month for 50% off 5 drinks/day), 50p reusable cup discount & Pret Perks",
+      "appRequired": "App required for Club Pret & Pret Perks; 50p cup discount in-store",
+      "loyaltyScheme": "Club Pret (£5/month) & Pret Perks (10 stars = free treat)",
+      "intro": "Club Pret (£5 per month) is the standout value subscription for UK daily coffee drinkers, taking 50% off up to five hot or iced barista-made drinks every day — paying for itself by your third latte of the month. Non-subscribers can still save 50p per drink with a reusable cup, earn Pret Perks stars, and claim 10% off with a Blue Light Card.",
+      "offers": [
+        {
+          "name": "Club Pret Subscription",
+          "priceText": "£5.00/month (50% off drinks)",
+          "availability": "Up to 5 barista drinks/day in UK shops",
+          "requiresApp": true,
+          "details": "50% off up to five hot or iced barista-made drinks daily (coffees, teas, lattes, iced matcha, hot chocolate; excludes frappés/smoothies and delivery)."
+        },
+        {
+          "name": "Reusable Cup Discount",
+          "priceText": "50p off every barista drink",
+          "availability": "All day, all UK Pret shops",
+          "requiresApp": false,
+          "details": "The highest standard reusable-cup saving among major UK coffee chains — brings an Organic Filter Coffee down to around £1.45."
+        },
+        {
+          "name": "Pret Perks Stars",
+          "priceText": "Free treat every 10 stars",
+          "availability": "Ongoing via Pret app",
+          "requiresApp": true,
+          "details": "Earn 1 star per qualifying shop transaction (and bonus stars on Club Pret renewals); every 10 stars unlocks a free selected snack, bakery item, or drink perk."
+        },
+        {
+          "name": "Blue Light Card Discount",
+          "priceText": "10% off",
+          "availability": "Participating UK shops (in-store)",
+          "requiresApp": false,
+          "details": "Blue Light Card holders can claim 10% off freshly made food and drinks in-store (cannot be stacked with Club Pret discounts)."
+        },
+        {
+          "name": "Half Sandwiches & Takeaway VAT Saving",
+          "priceText": "From £3.00 (Half Sandwich)",
+          "availability": "All day (takeaway)",
+          "requiresApp": false,
+          "details": "Half sandwiches (such as Classic Super Club Half Sandwich from £3.00) and takeaway pricing avoid the ~20% eat-in VAT markup on cold food."
+        }
+      ],
+      "savingTips": [
+        "If you buy 3 or more Pret barista coffees per month, Club Pret (£5/month) pays for itself immediately and saves £20–£40+ a month for daily commuters.",
+        "Always choose takeaway for cold sandwiches, baguettes, and salads to avoid paying 20% eat-in VAT.",
+        "Bring a reusable cup if you are not on Club Pret — 50p off a £1.95 filter coffee makes it one of the cheapest organic coffees in the UK."
+      ],
+      "faqs": [
+        {
+          "question": "How much is Club Pret in 2026?",
+          "answer": "Club Pret costs £5 per month and gives subscribers 50% off up to five hot or iced barista-made drinks per day across UK Pret shops (Pret abandoned its earlier plan to raise the fee to £10)."
+        },
+        {
+          "question": "Can I stack the 50p reusable cup discount with Club Pret?",
+          "answer": "Club Pret terms generally do not allow combining the 50% subscription discount with other vouchers or percentage discounts, though reusable cups are always welcomed in-shop."
+        },
+        {
+          "question": "Does Pret A Manger offer a Blue Light Card or student discount?",
+          "answer": "Blue Light Card members receive 10% off at Pret during active promotional periods. Pret does not offer a permanent nationwide student discount."
+        },
+        {
+          "question": "How does Pret Perks work?",
+          "answer": "Scan the Pret app QR code at the till to earn 1 star per visit (plus stars when renewing Club Pret). Collecting 10 stars unlocks a free reward treat in the app."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Pret freshly prepares all food in small shop kitchens using shared surfaces and equipment, and warns explicitly that vegan-recipe items are not suitable for people with milk or egg allergies. Organic plant milks (oat, soya, coconut) are included at no extra charge.",
+      "caveatShort": "Free plant milks; small shared kitchens",
+      "certification": "Clearly labelled Vegan (VG) on packaging",
+      "intro": "Pret A Manger offers one of the strongest grab-and-go vegan ranges on the UK high street, with clear VG labelling across flatbreads, soups, bowls, and bakery items — plus free organic oat, soya, and coconut milk in all barista drinks. Highlights include the Falafel, Avo & Chipotle Flatbread (£5.75–£6.15), Souper Tomato Soup (£5.25–£5.75), and Acai & Almond Butter Bowl (£4.65–£4.99).",
+      "orderingTips": [
+        "Enjoy organic oat, soya, or coconut milk in any Pret coffee, chai, or iced matcha at no extra charge.",
+        "Check the bright green VG label on shelf packaging, and remember that Pret's allergen notice advises vegan items are made in shared kitchens unsuitable for severe dairy or egg allergies.",
+        "Try Pret's Dark Chocolate & Almond Butter Cookie or Coconut & Quinoa Porridge for filling plant-based snacks."
+      ],
+      "faqs": [
+        {
+          "question": "Does Pret A Manger charge extra for oat or soya milk?",
+          "answer": "No. Pret A Manger offers organic oat, soya, and coconut milk alternatives at no extra cost across all UK shops."
+        },
+        {
+          "question": "What are the best vegan lunch options at Pret?",
+          "answer": "Standout vegan choices include the Falafel, Avo & Chipotle Flatbread (£5.75–£6.15), Souper Tomato Soup (£5.25–£5.75), and rotating plant-based baguettes and salads clearly marked VG."
+        },
+        {
+          "question": "Is Pret vegan food safe for people with a dairy allergy?",
+          "answer": "No. Pret explicitly states on its UK menu and allergen guide that while its vegan food is made to a vegan recipe, it is prepared in small shared kitchens and is not suitable for customers with milk or egg allergies."
+        },
+        {
+          "question": "Are Pret's soups vegan?",
+          "answer": "Souper Tomato Soup (£5.25–£5.75) is a permanent vegan staple, alongside rotating seasonal vegetable soups marked VG on the hot counter."
+        }
+      ]
+    }
+  },
+  "caffe-nero": {
+    "tier": 1,
+    "breakfast": {
+      "servingHours": "From store opening until 11:00am (pastries available all day)",
+      "cutOffTime": "11:00am (for morning pastry/breakfast deals)",
+      "cheapestHotItem": "Porridge (£2.85)",
+      "bundlePrice": "From £5.50 – £6.95 (Coffee + Pastry / Ciabatta morning offers)",
+      "intro": "Caffè Nero serves freshly baked Italian-style pastries, porridge (£2.85–£3.15), granola pots, and hot ciabatta rolls from store opening every morning. Every regular barista coffee includes a double shot of Classico dark-roast espresso as standard, and Meerkat Rewards or Student Beans users can take 25% off their morning order.",
+      "deals": [
+        {
+          "title": "Meerkat Rewards 25% Off Coffee & Pastries",
+          "price": "25% off (up to 2x daily)",
+          "details": "Compare the Market Meerkat members get 25% off barista-made drinks and freshly baked pastries up to twice a day, seven days a week."
+        },
+        {
+          "title": "Student 25% Off Breakfast & Drinks",
+          "price": "25% off via Student Beans / UNiDAYS",
+          "details": "Link your Student Beans or UNiDAYS account inside the Caffè Nero app for 25% off barista-prepared drinks and selected pastries and food."
+        },
+        {
+          "title": "Porridge or Pain aux Raisins",
+          "price": "£2.85 – £3.20",
+          "details": "The lowest-cost morning options at Caffè Nero: hot Porridge (£2.85–£3.15) or Pain aux Raisins (£2.95–£3.20) before applying partner discounts."
+        },
+        {
+          "title": "Hot Breakfast Ciabattas & Brioche",
+          "price": "£4.60 – £5.45",
+          "details": "Butcher's Sausage Ciabatta (£4.60–£4.90), Bacon Ciabatta (£4.60–£4.90), or Scrambled Egg & Bacon Brioche (£5.15–£5.45) toasted to order."
+        }
+      ],
+      "tips": [
+        "Link your myWaitrose card, Student Beans/UNiDAYS, or Meerkat Rewards in the Caffè Nero app before ordering breakfast — they deliver far bigger savings than standard menu prices.",
+        "Collect 1 digital stamp on every morning coffee (2 stamps with a reusable cup during double-stamp promos) toward your 10th drink free.",
+        "Ask for your Sausage or Bacon Ciabatta extra toasted — Caffè Nero heats them in panini presses for a crisp crust."
+      ],
+      "faqs": [
+        {
+          "question": "What time does Caffè Nero serve breakfast?",
+          "answer": "Caffè Nero serves its breakfast menu (porridge, hot ciabattas, brioches, and pastries) from store opening, with morning offers typically running until 11:00am and pastries remaining on sale all day while stocks last."
+        },
+        {
+          "question": "What is the cheapest breakfast item at Caffè Nero?",
+          "answer": "Hot Porridge is the cheapest breakfast item at £2.85–£3.15, followed by Pain aux Raisins (£2.95–£3.20) and Almond Croissant (£3.10–£3.35)."
+        },
+        {
+          "question": "Can I use Meerkat Rewards on Caffè Nero breakfast?",
+          "answer": "Yes. Meerkat Rewards gives 25% off barista-made drinks and freshly baked pastries at Caffè Nero up to twice a day, every day of the week."
+        },
+        {
+          "question": "Do Caffè Nero morning coffees come with a double shot?",
+          "answer": "Yes. Regular lattes, cappuccinos, americanos, and flat whites at Caffè Nero include a double shot of dark-roast Classico espresso as standard."
+        }
+      ]
+    },
+    "deals": {
+      "floorPrice": "£2.35 (Wrapped Flapjack) / £2.85 (Porridge)",
+      "recurringDeals": "9 stamps = 10th drink free, Meerkat 25% off (2x daily), Student 25% off & myWaitrose/partner promos",
+      "appRequired": "App for digital stamps, partner links & welcome freebie",
+      "loyaltyScheme": "Caffè Nero App (9 stamps = free drink of any size)",
+      "intro": "Caffè Nero is one of the easiest UK coffee chains to discount heavily: collecting 9 stamps earns a free handcrafted drink of any size (valid for 18 months), while Meerkat Rewards, Student Beans/UNiDAYS, myWaitrose, Three+, and Octopus Energy frequently unlock 25% off or £1–free barista drinks.",
+      "offers": [
+        {
+          "name": "Caffè Nero 9-Stamp Loyalty Card",
+          "priceText": "10th drink free (any size)",
+          "availability": "Ongoing (app or paper card)",
+          "requiresApp": false,
+          "details": "Collect 1 stamp per handcrafted drink; 9 stamps unlock any barista-made hot, iced, or speciality drink free (rewards stay valid for 18 months)."
+        },
+        {
+          "name": "Meerkat Rewards 25% Off",
+          "priceText": "25% off drinks & pastries",
+          "availability": "Up to 2x daily, 7 days a week",
+          "requiresApp": false,
+          "details": "Compare the Market customers can scan their Meerkat code for 25% off barista-made drinks and freshly baked pastries twice a day."
+        },
+        {
+          "name": "Student Beans / UNiDAYS 25% Off",
+          "priceText": "25% off drinks & selected food",
+          "availability": "Ongoing via Caffè Nero app",
+          "requiresApp": true,
+          "details": "Verified UK students link their student ID in the Caffè Nero app to unlock 25% off barista drinks and selected food items."
+        },
+        {
+          "name": "myWaitrose Card Link & Referral Free Drink",
+          "priceText": "Free welcome / linked drink",
+          "availability": "New app users & myWaitrose members",
+          "requiresApp": true,
+          "details": "Sign up via a friend referral and link a free myWaitrose account in app settings to unlock free barista-made drink vouchers after your first purchase."
+        },
+        {
+          "name": "Partner App Perks (Three+ / Octopus Energy)",
+          "priceText": "£1 drinks or free weekly coffee",
+          "availability": "Weekly/rotating partner drops",
+          "requiresApp": true,
+          "details": "Eligible Three+ (£1 coffee weekly) and Octopus Energy Octoplus members regularly receive Caffè Nero drink codes redeemable in-store."
+        }
+      ],
+      "savingTips": [
+        "Link your myWaitrose card in the Caffè Nero app settings — it unlocks periodic exclusive vouchers and bonus drink offers at zero cost.",
+        "Redeem your 9-stamp free drink on a large iced Frappe Latte or seasonal speciality drink (£5.00–£5.55) to maximise value.",
+        "If you hold Meerkat Rewards (even via a cheap £1–£2 one-day UK travel insurance policy), 25% off twice daily beats almost every other coffee-chain discount."
+      ],
+      "faqs": [
+        {
+          "question": "How many stamps do you need for a free coffee at Caffè Nero?",
+          "answer": "You need 9 stamps on the Caffè Nero app or paper card to claim your 10th handcrafted drink free in any size, including iced drinks and hot chocolates."
+        },
+        {
+          "question": "Does Caffè Nero offer a student discount?",
+          "answer": "Yes. Students verified through Student Beans or UNiDAYS can link their account in the Caffè Nero app for 25% off barista-prepared drinks and selected pastries and food."
+        },
+        {
+          "question": "Do Caffè Nero loyalty rewards expire?",
+          "answer": "Caffè Nero free-drink vouchers remain valid for 18 months from issue — far longer than Costa's 3-month expiry window."
+        },
+        {
+          "question": "How do you get £1 or free Caffè Nero coffees?",
+          "answer": "Check partner apps such as Three+ (£1 weekly drink codes), Octopus Energy Octoplus (free weekly hot drink drops), and myWaitrose linked promotions inside the Caffè Nero app."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Caffè Nero stocks oat, soya, coconut, and almond milks (with a typical 35p–40p surcharge on dairy alternatives in many branches), and prepares hot paninis and drinks using shared panini presses and steam wands, so it cannot guarantee an allergen-free environment.",
+      "caveatShort": "Shared panini presses & steam wands",
+      "certification": "Menu-labelled Vegan; sealed GF/Vegan flapjack",
+      "intro": "Caffè Nero has built a strong savoury and sweet vegan line-up alongside its Italian espresso menu, including the Plant-Based Chicken & Arrabbiata Panini (£5.55–£5.85), Tomato & Basil Soup, Plant-Based Chocolate & Caramelised Biscuit Cheesecake (£3.85–£4.10), and a sealed Gluten-Free & Vegan Chocolate Flapjack (£2.35–£2.60).",
+      "orderingTips": [
+        "Ask your barista to wipe and purge the steam wand before frothing oat, soya, or coconut milk, or opt for an Iced Americano or Mango & Passionfruit Booster.",
+        "For minimal cross-contact, choose the Wrapped Gluten-Free & Vegan Chocolate Flapjack (£2.35–£2.60) which stays sealed until you open it.",
+        "Check the current GB Allergen & Nutritional Guide at the counter before ordering seasonal syrups or limited-edition vegan cakes."
+      ],
+      "faqs": [
+        {
+          "question": "Does Caffè Nero charge extra for oat or plant milk in 2026?",
+          "answer": "Oat, almond, soya, and coconut milks are widely available at Caffè Nero, typically carrying a small surcharge of around 35p–40p depending on the milk choice and branch (though loyalty free drinks include plant milk)."
+        },
+        {
+          "question": "What vegan hot food does Caffè Nero serve?",
+          "answer": "Vegan hot options include the Plant-Based Chicken & Arrabbiata Panini (£5.55–£5.85) and Tomato & Basil Soup, alongside porridge made with water or plant milk on request."
+        },
+        {
+          "question": "Are Caffè Nero's vegan cakes suitable for dairy allergies?",
+          "answer": "While items like the Plant-Based Chocolate & Caramelised Biscuit Cheesecake (£3.85–£4.10) are made to a vegan recipe, Caffè Nero notes it cannot guarantee a 100% allergen-free environment due to shared display cabinets and utensils."
+        },
+        {
+          "question": "Does Caffè Nero have a vegan and gluten-free snack?",
+          "answer": "Yes. Most UK branches stock the Wrapped Gluten-Free & Vegan Chocolate Flapjack (£2.35–£2.60, 227 kcal)."
+        }
+      ]
+    }
+  },
+  "subway": {
+    "tier": 1,
+    "breakfast": {
+      "servingHours": "From store opening (typically 7:00am – 8:00am) until 11:00am daily",
+      "cutOffTime": "11:00am",
+      "cheapestHotItem": "Hash Browns 6-Pack (£2.29)",
+      "bundlePrice": "From £4.99 (6-inch Breakfast Sub + Hot Drink)",
+      "intro": "Subway UK serves freshly toasted breakfast subs, flatbreads, wraps, and hash browns from store opening until 11:00am daily (with selected franchised branches keeping breakfast fillings on all day). Because every sub is built to order, you can customise bread, cheese, sauces, and salad toppings at no extra cost.",
+      "deals": [
+        {
+          "title": "Breakfast Meal Deal (6-inch Sub + Hot Drink)",
+          "price": "£4.99 – £5.69",
+          "details": "Pair a 6-inch Bacon, Sausage, or Egg & Cheese Breakfast Sub with a regular hot coffee or tea before 11:00am."
+        },
+        {
+          "title": "Bacon, Egg & Cheese Breakfast Sub (6-inch)",
+          "price": "£3.99 – £4.79",
+          "details": "Customisable on Italian White, Hearty Italian, 9-Grain Wheat, or flatbread with your choice of sauces and veg."
+        },
+        {
+          "title": "Mega Melt Breakfast Sub (6-inch)",
+          "price": "£4.49 – £5.29",
+          "details": "Loaded morning sub combining bacon, sausage, poached egg, and melted cheese — upgradeable to a Footlong."
+        },
+        {
+          "title": "Hash Browns (6 Pieces)",
+          "price": "£2.29 – £2.69",
+          "details": "Oven-baked mini potato hash browns — naturally plant-based by ingredients and the cheapest hot breakfast side."
+        }
+      ],
+      "tips": [
+        "Ask for extra salad toppings (spinach, tomatoes, peppers, red onions, jalapeños) on your breakfast sub — they are completely free.",
+        "Scan your Subway Rewards app on morning orders to earn 10% back in Subway Cash toward future lunches or breakfasts.",
+        "Over 200 UK Subway branches are Halal-certified, substituting pork bacon and sausage with turkey rashers and halal sausage at breakfast."
+      ],
+      "faqs": [
+        {
+          "question": "What time does Subway UK stop serving breakfast?",
+          "answer": "Most UK Subway restaurants serve breakfast from opening (typically 7:00am or 8:00am) until 11:00am daily, though some franchised branches serve breakfast items all day."
+        },
+        {
+          "question": "How much is a Subway Breakfast Meal Deal in 2026?",
+          "answer": "A 6-inch Breakfast Sub paired with a regular hot drink typically costs £4.99 to £5.69 depending on the individual franchise branch."
+        },
+        {
+          "question": "Are Subway UK hash browns vegan?",
+          "answer": "Subway's 6-piece Hash Browns contain no meat or dairy ingredients, though they are baked in shared ovens in a shared kitchen environment."
+        },
+        {
+          "question": "Can I get a Footlong breakfast sub at Subway UK?",
+          "answer": "Yes. Any Subway breakfast sub — including Bacon, Egg & Cheese or the Mega Melt — can be ordered as a 6-inch or a Footlong."
+        }
+      ]
+    },
+    "deals": {
+      "floorPrice": "£2.79 (Saver Subs)",
+      "recurringDeals": "Saver Subs from £2.79, 10% back in Subway Cash & weekly app-only Footlong/meal offers",
+      "appRequired": "App for Subway Cash & exclusive codes; Saver Subs in-store",
+      "loyaltyScheme": "Subway Rewards (10% back in Subway Cash)",
+      "intro": "Subway UK's overhauled Subway Rewards programme gives app members a straightforward 10% back in Subway Cash on every qualifying purchase, redeemable in £1 increments on future orders. For walk-in value without an app, the Saver Subs menu starts from £2.79 for a 6-inch toasted sub.",
+      "offers": [
+        {
+          "name": "Saver Subs Menu (6-inch)",
+          "priceText": "£2.79 – £3.79",
+          "availability": "All day, participating UK stores",
+          "requiresApp": false,
+          "details": "Budget-friendly 6-inch options including the Triple Cheese Toastie (£2.79–£3.29), Ham & Cheese Toastie (£2.99–£3.79), and B.L.T. (£2.99–£3.79)."
+        },
+        {
+          "name": "Subway Rewards 10% Cashback",
+          "priceText": "10% back in Subway Cash",
+          "availability": "Ongoing via Subway UK app",
+          "requiresApp": true,
+          "details": "Earn 10% back as Subway Cash on every qualifying in-store scan or Click & Collect order, redeemable in £1 increments (valid for 6 months, £50 balance cap)."
+        },
+        {
+          "name": "6-inch & Footlong Meal Deals",
+          "priceText": "£6.99–£8.99 (6-in) / £10.49–£13.29 (FL)",
+          "availability": "All day",
+          "requiresApp": false,
+          "details": "Bundle any 6-inch or Footlong sub with a bag of Walkers crisps or freshly baked cookie and a bottled or dispensed drink."
+        },
+        {
+          "name": "App-Exclusive Weekly & Birthday Offers",
+          "priceText": "Free birthday treat & rotating % off",
+          "availability": "Via Subway UK app",
+          "requiresApp": true,
+          "details": "App members receive an annual birthday present plus rotating app-only vouchers such as discounted Footlongs and meal-deal upgrades."
+        },
+        {
+          "name": "3 Freshly Baked Cookies Bundle",
+          "priceText": "£2.79 – £3.29",
+          "availability": "All day",
+          "requiresApp": false,
+          "details": "Save roughly 80p–£1.20 compared to buying three single cookies (£1.19–£1.49 each)."
+        }
+      ],
+      "savingTips": [
+        "Always scan your Subway Rewards QR code at the till or kiosk — 10% back in Subway Cash applies to Saver Subs and Meal Deals too.",
+        "Order a Footlong (£7.99–£9.49) instead of two separate 6-inch subs (£4.99–£5.99 each) to save £2–£3 if splitting lunch or saving half for later.",
+        "Check local franchise prices in the Subway app before ordering — prices vary by £0.30–£1.20 between high-street and travel-hub stores."
+      ],
+      "faqs": [
+        {
+          "question": "How does Subway Rewards work in the UK in 2026?",
+          "answer": "Subway Rewards gives you 10% back in Subway Cash on every qualifying purchase scanned in-store or ordered via Click & Collect. You can spend Subway Cash in £1 increments on future orders within 6 months."
+        },
+        {
+          "question": "What are the cheapest subs at Subway UK?",
+          "answer": "The Saver Subs range is the cheapest, starting at £2.79–£3.29 for a 6-inch Triple Cheese Toastie and £2.99–£3.79 for Ham & Cheese or B.L.T., while a Create Your Own Veggie Delite starts from £4.29."
+        },
+        {
+          "question": "Do Subway Rewards points or Subway Cash expire?",
+          "answer": "Yes. Each allocation of Subway Cash expires 6 months after the date it was earned, and you can hold up to £50 in Subway Cash at one time."
+        },
+        {
+          "question": "Does Subway UK offer a student or Blue Light Card discount?",
+          "answer": "Because UK Subway stores are independently franchised, student and Blue Light Card discounts (typically 10% off) vary by branch — ask at your local store before ordering."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Subway prepares all subs on a shared front counter using shared ovens, toaster trays, and knives, so cross-contamination with meat and dairy is possible. Staff will change gloves and use a clean knife on request.",
+      "caveatShort": "Shared counter, ovens & knives",
+      "certification": "Plant-based labelled; ask for glove change",
+      "intro": "Subway UK makes customising a vegan lunch straightforward, led by the Plant Patty (6-inch/Footlong £5.29–£8.99), Veggie Delite (£4.29–£6.79), Veggie Delite Salad Bowl (£6.49–£7.29), and 6-piece Hash Browns (£2.29–£2.69). Most core breads (Italian White, 9-Grain Wheat, Hearty Italian, and wraps) and several sauces are vegan-friendly.",
+      "orderingTips": [
+        "Politely ask your Sandwich Artist to change gloves and use a clean knife before building your vegan sub, especially during busy lunch rushes.",
+        "Stick to vegan-friendly sauces including Sweet Onion, Marinara, Teriyaki, BBQ, and Garlic & Herb, and skip cheese unless your branch stocks vegan Violife slices.",
+        "Avoid Honey Oat and Italian Herbs & Cheese breads (which contain honey or dairy) — choose Italian White, 9-Grain Wheat, or a Salad Bowl instead."
+      ],
+      "faqs": [
+        {
+          "question": "Which Subway UK breads are vegan?",
+          "answer": "Italian White, 9-Grain Wheat, Hearty Italian, and standard wraps are vegan-friendly, whereas Italian Herbs & Cheese (contains dairy) and Honey Oat (contains honey) are not."
+        },
+        {
+          "question": "What vegan mains are on the Subway UK menu in 2026?",
+          "answer": "Core vegan mains include the Plant Patty sub, wrap, or salad (£5.29–£8.99), Veggie Delite (£4.29–£6.79), Veggie Delite Salad Bowl (£6.49–£7.29), and Hash Browns (£2.29–£2.69), plus rotating options like Smashed Falafel."
+        },
+        {
+          "question": "Does Subway UK use separate toasters for vegan subs?",
+          "answer": "No. Subway uses shared speed ovens and toaster trays for all subs, though staff place subs on fresh greaseproof paper and can change gloves and knives when asked."
+        },
+        {
+          "question": "Are Subway UK cookies vegan?",
+          "answer": "Standard Subway cookies contain milk and egg, though participating UK branches stock the Plant-Based Double Chocolate Cookie (check the display label in-store)."
+        }
+      ]
+    }
+  },
+  "burger-king": {
+    "tier": 2,
+    "deals": {
+      "floorPrice": "£1.99",
+      "recurringDeals": "Whopper Wednesday (£3), Meat-Free Monday, Weekday 'Appy Hour",
+      "appRequired": "Yes for app vouchers & weekly deals; Melts & Savers in-store",
+      "loyaltyScheme": "YourBurgerKing (points per £1 spent + free birthday Whopper)",
+      "intro": "Burger King UK offers some of the deepest fast-food discounts on the high street, provided you order through the official Burger King app. While a standard Whopper Meal costs £9.49–£12.19 at menu price, weekly app promos like £3 Whopper Wednesday and £3 'Appy Hour regularly cut burger costs by more than half.",
+      "offers": [
+        {
+          "name": "Whopper Wednesday",
+          "priceText": "£3.00",
+          "availability": "Every Wednesday (participating UK branches)",
+          "requiresApp": true,
+          "details": "Claim a full-size Whopper (normally £6.19–£8.29) for £3 through the Offers tab in the Burger King UK app, either via Click & Collect or by showing the code at the counter."
+        },
+        {
+          "name": "Meat-Free Monday",
+          "priceText": "£2.99–£3.00",
+          "availability": "Every Monday via the BK App",
+          "requiresApp": true,
+          "details": "Enjoy a discounted Vegan Royale or Plant-Based Whopper (normally £6.19–£7.79) every Monday through the app's weekly Offers section."
+        },
+        {
+          "name": "Weekday 'Appy Hour",
+          "priceText": "£3.00",
+          "availability": "Monday–Friday, 2:00pm–5:00pm",
+          "requiresApp": true,
+          "details": "Grab a Chicken Royale (normally £6.19–£8.19) or Bacon Double Cheeseburger (normally £5.49–£7.39) for £3 during weekday afternoons via the BK App."
+        },
+        {
+          "name": "King Savers & Melts Range",
+          "priceText": "From £1.99",
+          "availability": "Daily at participating UK restaurants",
+          "requiresApp": false,
+          "details": "Everyday budget picks without needing a voucher, including the Classic Chicken Melt (£1.99–£2.99), Double Beef Melt (£2.49–£2.99), Cheeseburger (£2.29–£3.49), and Hash Browns (£1.79–£2.29)."
+        },
+        {
+          "name": "Blue Light Card 20% Off",
+          "priceText": "20% off total bill",
+          "availability": "Sunday–Friday at participating branches",
+          "requiresApp": false,
+          "details": "NHS staff, emergency services personnel, armed forces, and teachers with a valid Blue Light Card receive 20% off their order Sunday to Friday (excludes motorway services and airports)."
+        }
+      ],
+      "savingTips": [
+        "Always check the Burger King app's Offers tab before ordering—two-meal bundles such as 2 Whopper Meals or 2 Chicken/Vegan Royale Meals frequently drop to around £12.",
+        "Register your date of birth in YourBurgerKing to receive a free birthday Whopper or Plant-Based Whopper voucher valid for 14 days around your birthday.",
+        "Order Click & Collect rather than third-party delivery apps, as delivery platforms mark up menu prices and exclude YourBurgerKing points and app-only vouchers."
+      ],
+      "faqs": [
+        {
+          "question": "How does the YourBurgerKing loyalty scheme work in the UK?",
+          "answer": "YourBurgerKing is Burger King UK's free app-based loyalty programme. You earn points on eligible app and in-restaurant scanned orders, which can be redeemed for free items such as King Fries, Onion Rings, Double Cheeseburgers, Whoppers, Plant-Based Whoppers, or Chicken Royales, plus a free birthday Whopper."
+        },
+        {
+          "question": "Do I need the Burger King app for Whopper Wednesday?",
+          "answer": "Yes. Whopper Wednesday (£3 Whopper) is an app-exclusive promotion. You can either order ahead via Click & Collect in the app or scan the offer code at a self-order kiosk or counter in participating UK restaurants."
+        },
+        {
+          "question": "Are Burger King deals valid at motorway service stations and airports?",
+          "answer": "Usually not. Franchise-operated Burger King branches at motorway service areas, train stations, and airports typically charge higher menu prices and are excluded from most national app offers and Blue Light Card discounts."
+        },
+        {
+          "question": "Can I combine YourBurgerKing points with app vouchers?",
+          "answer": "You can earn YourBurgerKing points on paid app orders, but Burger King UK limits redemptions to one offer or reward per transaction, so you cannot stack a free reward item with a discounted app voucher on the same checkout."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "The Vegan Royale is Vegan Society certified and fried in a separate vat, though fryer vats share an oil filtration system. The Plant-Based Whopper is flame-grilled on the same broiler as beef Whoppers so is not certified vegan, and Onion Rings are cooked in shared oil with chicken and fish.",
+      "caveatShort": "Separate Royale vat; shared Whopper broiler",
+      "certification": "Vegan Society certified (Vegan Royale & King Fries; not Plant-Based Whopper)",
+      "intro": "Burger King UK offers two headline meat-free burgers—the Vegan Royale (£6.19–£7.79) and the Plant-Based Whopper (£6.19–£7.79)—but their kitchen preparation differs sharply. Strict vegans should choose the Vegan Society certified Vegan Royale and King Fries, while the flame-grilled Plant-Based Whopper is aimed at flexitarians due to shared broiler cooking.",
+      "orderingTips": [
+        "Order the Vegan Royale (£6.19–£7.79) if you want strict Vegan Society certification; it uses a Vegetarian Butcher patty, vegan mayonnaise, and a separate fryer vat from meat.",
+        "Ask for the Ultimate Bean Burger (£5.99–£7.49) without its slice of dairy cheese if you want a second Vegan Society approved burger option.",
+        "Skip the Onion Rings (£3.49–£4.99) if you avoid shared-oil cross-contact—Burger King UK cooks them in the same oil as chicken and fish—and stick to King Fries (£2.79–£3.99) or breakfast Hash Browns (£1.79–£2.29)."
+      ],
+      "faqs": [
+        {
+          "question": "Why is the Plant-Based Whopper not certified vegan in the UK?",
+          "answer": "Although the Plant-Based Whopper patty, sesame bun, salad, ketchup, and vegan mayonnaise contain no animal ingredients, Burger King UK cooks the patty on the same flame broiler as its beef Whopper. Because of that shared grill, it is not certified by the Vegan Society."
+        },
+        {
+          "question": "Are Burger King UK fries vegan?",
+          "answer": "Yes. Burger King UK King Fries (£2.79–£3.99) contain no animal ingredients and are served as part of the Vegan Society certified Vegan Royale meal. Note that while fries use separate fryer vats from meat, the vats share a common oil filtration system."
+        },
+        {
+          "question": "Does Burger King UK still sell Vegan Nuggets?",
+          "answer": "No. Burger King UK removed Vegan Nuggets from its permanent menu, leaving the Vegan Royale, Plant-Based Whopper, and customisable Ultimate Bean Burger (without dairy cheese) as its core plant-based mains."
+        },
+        {
+          "question": "Which Burger King UK dips and sauces are vegan?",
+          "answer": "Standard ketchup, mustard, and BBQ sauce dips are vegan-friendly, and both the Vegan Royale and Plant-Based Whopper are dressed with egg-free vegan mayonnaise as standard in the UK."
+        }
+      ]
+    }
+  },
+  "kfc": {
+    "tier": 2,
+    "deals": {
+      "floorPrice": "£1.29",
+      "recurringDeals": "Cult Classic Savers, £3.99 Mini Meals, £5.49 Lunch Meal Deal",
+      "appRequired": "Yes for KFC Rewards Arcade & exclusive app vouchers; Savers in-store",
+      "loyaltyScheme": "KFC Rewards Arcade (instant-win games on £3+ app orders)",
+      "intro": "KFC UK keeps everyday prices accessible through its Cult Classic Savers range (starting from £1.29) and Mini Meals from £3.99, alongside regular app-only wrap and bucket discounts. Ordering through the KFC app on spends of £3 or more also unlocks instant-win games in the KFC Rewards Arcade.",
+      "offers": [
+        {
+          "name": "Cult Classic Savers Range",
+          "priceText": "From £1.29",
+          "availability": "Daily, dine-in, drive-thru & takeaway",
+          "requiresApp": false,
+          "details": "KFC UK's permanent value menu covering budget snacks and small sides, including the Mini Fillet Burger (£2.49–£3.29) and Small Popcorn Chicken (£2.49–£5.49 across sizes)."
+        },
+        {
+          "name": "KFC Mini Meals",
+          "priceText": "From £3.99",
+          "availability": "Daily at participating UK restaurants",
+          "requiresApp": false,
+          "details": "Includes a Tenders Burger, BBQ Mini Wrap, or Flamin' Mini Wrap paired with regular Signature Fries and a drink (BBQ Mini Wrap Meal typically £4.00–£5.49 depending on branch)."
+        },
+        {
+          "name": "KFC Lunch Meal Deal",
+          "priceText": "From £5.49",
+          "availability": "Lunchtimes at participating UK branches",
+          "requiresApp": false,
+          "details": "A quick midday bundle featuring a qualifying KFC burger or wrap with regular Signature Fries and a drink, priced well below standard Box Meals (£9.99–£14.89)."
+        },
+        {
+          "name": "KFC Rewards Arcade",
+          "priceText": "Free chicken & sides",
+          "availability": "On every qualifying £3+ order via the KFC App",
+          "requiresApp": true,
+          "details": "Spend £3 or more when scanning the KFC app in-store or ordering Click & Collect to unlock an instant-win Arcade game for free burgers, wings, sides, or drinks."
+        },
+        {
+          "name": "App-Exclusive Wrap & Bucket Vouchers",
+          "priceText": "From £4.99",
+          "availability": "Rotating weekly in the KFC UK App",
+          "requiresApp": true,
+          "details": "Recurring in-app offers such as 2 Original Wraps for £4.99, discounted 20-piece wing bundles, and money off sharing buckets (normally £16.99–£27.99)."
+        }
+      ],
+      "savingTips": [
+        "Always scan your KFC app QR code at the kiosk or counter on any order of £3 or more to trigger a free KFC Rewards Arcade play.",
+        "For groups of two to four, a 6pc Bargain Bucket (£16.99–£19.49) or 10pc Bargain Bucket (£20.99–£23.49) costs considerably less per person than individual Box Meals (£9.99–£13.89).",
+        "Check the KFC app's Offers tab before walking in—branch-specific takeaway deals often undercut third-party delivery app prices by 20–30%."
+      ],
+      "faqs": [
+        {
+          "question": "How does the KFC Rewards Arcade work in the UK?",
+          "answer": "Whenever you spend £3 or more using the KFC UK app (Click & Collect, delivery via KFC, or scanning in-restaurant), you receive a game invite in the Rewards Arcade. Playing gives you a chance to win instant free menu items redeemable on a future visit."
+        },
+        {
+          "question": "What is on the KFC UK Cult Classic Savers menu?",
+          "answer": "The Cult Classic Savers range starts from £1.29 and features smaller everyday favourites such as the Mini Fillet Burger (£2.49–£3.29), mini wraps, small sides, and Mini Meals from £3.99 with regular Signature Fries and a drink."
+        },
+        {
+          "question": "Does KFC UK offer a Blue Light Card or student discount?",
+          "answer": "KFC UK does not run a permanent nationwide Blue Light Card or student percentage discount across all branches, so the KFC app vouchers, Cult Classic Savers, and Rewards Arcade remain the most reliable ways to save."
+        },
+        {
+          "question": "Why are KFC prices higher on Uber Eats and Deliveroo?",
+          "answer": "Third-party delivery platforms typically apply higher menu prices plus delivery and service fees, and they do not support KFC Rewards Arcade plays or most KFC app-only vouchers."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "The Original Recipe Vegan Burger uses a Quorn fillet cooked separately from chicken with dedicated utensils, but KFC UK Signature Fries and hash browns are cooked in the same vegetable oil as Popcorn Chicken and are not certified vegetarian or vegan.",
+      "caveatShort": "Separate vegan burger; fries share chicken oil",
+      "certification": "PETA award-winning Vegan Burger; fries not vegetarian/vegan certified",
+      "intro": "KFC UK's headline plant-based option is the permanent Original Recipe Vegan Burger (£5.99–£7.49), featuring a Quorn fillet coated in the Colonel's 11 herbs and spices with vegan mayonnaise. However, vegans and strict vegetarians must watch the sides carefully because KFC UK fries its Signature Fries in the same oil as Popcorn Chicken.",
+      "orderingTips": [
+        "Pair the Original Recipe Vegan Burger (£5.99–£7.49) with BBQ Baked Beans (£2.29–£3.99) or a Corn Cobette (£2.29–£3.99) rather than Signature Fries to avoid shared chicken fryer oil.",
+        "Note that KFC UK does not sell the Vegan Burger as a standard fries meal specifically because the fries share oil with Popcorn Chicken.",
+        "Avoid the Original Ranch Veggie Rice Bowl (£6.49–£8.49) and Coleslaw (£2.29–£3.99) if you are strictly vegan, as both are vegetarian rather than plant-based."
+      ],
+      "faqs": [
+        {
+          "question": "Is the KFC UK Original Recipe Vegan Burger cooked separately from chicken?",
+          "answer": "Yes. KFC UK states that its Quorn Vegan Burger fillet is never fried in the same oil as its chicken, and staff are trained to use separate utensils and storage units to minimise cross-contamination."
+        },
+        {
+          "question": "Are KFC UK fries vegan or vegetarian?",
+          "answer": "No. Although KFC UK Signature Fries contain no animal ingredients in their recipe, KFC's UK allergen guide confirms that fries and hash browns are cooked in the same fryer oil as Popcorn Chicken, so they are not suitable for strict vegetarians or vegans."
+        },
+        {
+          "question": "What vegan sides and drinks are available at KFC UK?",
+          "answer": "Safe plant-based sides include BBQ Baked Beans (£2.29–£3.99) and Corn Cobette (£2.29–£3.99), alongside soft drinks such as Pepsi Max, 7UP Free, Tango Sugar Free, and Sparkling Raspberry or Cloudy Lemonade. KFC Gravy is not vegan or vegetarian."
+        },
+        {
+          "question": "Is the KFC Veggie Rice Bowl vegan?",
+          "answer": "No. The Original Ranch Veggie Rice Bowl (£6.49–£8.49) is labelled vegetarian rather than vegan due to dairy/egg in the ranch dressing; ask staff or check the current in-store allergen guide if customising."
+        }
+      ]
+    }
+  },
+  "nandos": {
+    "tier": 2,
+    "deals": {
+      "floorPrice": "£5.25",
+      "recurringDeals": "Nando's Rewards Chillies (3/6/10), 20% NHS & Emergency Services",
+      "appRequired": "Yes for Nando's Rewards & NHS verification; photo ID for emergency/military",
+      "loyaltyScheme": "Nando's Rewards (1 Chilli per £7+ day; Green at 3, Orange at 6, Red at 10)",
+      "intro": "Nando's UK rarely runs public voucher codes, so the biggest savings come from Nando's Rewards Chillies, group sharing platters, and the 20% NHS, emergency services, and military discount. New app members also get an instant free starter (normally £3.95–£5.25) when joining Nando's Rewards.",
+      "offers": [
+        {
+          "name": "Nando's Rewards Welcome Starter",
+          "priceText": "Free starter",
+          "availability": "New Nando's Rewards members upon sign-up",
+          "requiresApp": true,
+          "details": "Download the Nando's UK app and register for Nando's Rewards to receive an instant free starter (normally £3.95–£5.25, such as Halloumi Sticks or Houmous with PERi-PERi Drizzle)."
+        },
+        {
+          "name": "Nando's Rewards Chilli Milestones",
+          "priceText": "Free 1/4, 1/2 or Whole Chicken",
+          "availability": "Ongoing (1 Chilli per day on £7+ spend)",
+          "requiresApp": true,
+          "details": "Earn 1 Chilli each day you spend £7+ on eat-in, Click & Collect, or Nando's Delivery: 3 Chillies = Green Reward (1/4 Chicken or starter), 6 Chillies = Orange Reward (1/2 Chicken, burger, pitta, or wrap), and 10 Chillies = Red Reward (Whole Chicken or meal with sides)."
+        },
+        {
+          "name": "20% NHS, Emergency Services & Military Discount",
+          "priceText": "20% off (max £4)",
+          "availability": "Once daily, eat-in & walk-in/Click & Collect",
+          "requiresApp": true,
+          "details": "20% off orders up to £20 (capped at £4 off per day). NHS staff verify their NHS email on their Nando's account (reverified every 6 months); police, fire, ambulance, and military staff show official photo ID in-restaurant. Excludes delivery."
+        },
+        {
+          "name": "Sharing Platters & Dare to Share",
+          "priceText": "£11.75–£49.95",
+          "availability": "Daily, dine-in & takeaway",
+          "requiresApp": false,
+          "details": "Ordering Dare to Share (any 3 starters for £11.75–£13.25) or a Full Platter for two (£28.50–£30.50 with Whole Chicken and large/regular sides) cuts per-person spend compared with individual mains and sides."
+        },
+        {
+          "name": "Nandinos Kids Meal",
+          "priceText": "£6.50–£6.95",
+          "availability": "Daily for children under 10",
+          "requiresApp": false,
+          "details": "Includes a child-sized main, two sides, and a drink or dessert for under-10s."
+        }
+      ],
+      "savingTips": [
+        "Split group bills into individual £7+ transactions on separate Nando's Rewards accounts—each member earns 1 Chilli per day regardless of whether they spend £7 or £70.",
+        "Order directly through the Nando's app for Click & Collect or Nando's Delivery rather than Deliveroo, as Deliveroo orders do not earn Chillies or allow reward redemptions.",
+        "If you hold a Blue Light Card but do not have an NHS email or eligible emergency photo ID, check the Blue Light Card portal for discounted Nando's Shopping Cards rather than presenting the card at the till."
+      ],
+      "faqs": [
+        {
+          "question": "Does Nando's UK accept the Blue Light Card?",
+          "answer": "No—Nando's UK does not accept the Blue Light Card at the till for its 20% discount. Instead, NHS staff verify their NHS email address via their Nando's account (reverified every 6 months), and police, fire, ambulance, and military staff show official photo ID. Blue Light Card members can separately buy discounted Nando's Shopping Cards through the Blue Light Card website."
+        },
+        {
+          "question": "What do you get for 3, 6, and 10 Chillies on Nando's Rewards?",
+          "answer": "You earn 1 Chilli per day when spending £7 or more after discounts. Three Chillies unlock a Green Reward (free 1/4 Chicken, 3 wings, or starter), six unlock an Orange Reward (free 1/2 Chicken or single burger, pitta, or wrap), and ten unlock a Red Reward (free Whole Chicken or single combo meal with regular sides). Claiming a Green or Orange reward does not reset your count."
+        },
+        {
+          "question": "Is there a Nando's student discount in the UK?",
+          "answer": "Nando's UK does not offer an ongoing year-round student discount. However, Nando's regularly runs an annual GCSE and A-Level Results Day promotion in August offering a free 1/4 Chicken or starter to students with exam results."
+        },
+        {
+          "question": "Can I earn a Chilli when using the 20% NHS discount?",
+          "answer": "Yes, as long as your order total after the 20% discount (up to £4 off) is still £7 or more and you scan your Nando's Rewards account."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Nando's UK cooks meat-free mains on a separate section of the grill using separate baste bottles and utensils, and cooks chips in plant-based oil, but all dishes are prepared in a shared kitchen so zero cross-contamination cannot be guaranteed.",
+      "caveatShort": "Separate grill section; shared kitchen",
+      "certification": "In-house plant-based labelling (not Vegan Society certified)",
+      "intro": "Despite being famous for flame-grilled chicken, Nando's UK caters well for plant-based diners with dedicated mains like The Great Imitator Wrap (£8.75–£9.50) and the Spicy Rice Bowl (£9.95–£10.75). Almost all restaurant PERi-PERi bastes and table sauces are vegan, alongside popular sides like PERi-Salted Chips and Macho Peas.",
+      "orderingTips": [
+        "Choose The Great Imitator Wrap (£8.75–£9.50)—made with pea-protein PERi-Plant fillet and Vegan PERinaise—or the gluten-free Spicy Rice Bowl (£9.95–£10.75) for full vegan mains with no swaps needed.",
+        "Build a plant-based feast from vegan sides including PERi-Salted Chips (£4.25–£7.50), Spicy Rice (£4.25–£7.50), Macho Peas (£4.25–£7.50), and Houmous with PERi-PERi Drizzle (£4.95–£5.25).",
+        "Double-check vegetarian dishes like the Beanie Burger (£8.75–£9.50), Garlic Bread (£4.25–£7.50), and Sweet Potato Wedges (£4.95–£5.25), as standard versions may include dairy or egg-based dips unless customised."
+      ],
+      "faqs": [
+        {
+          "question": "Are Nando's UK PERi-Salted Chips vegan?",
+          "answer": "Yes. Both regular Chips and PERi-Salted Chips (£4.25–£7.50) are vegan-friendly in the UK and fried in plant-based oil. Avoid Fully Loaded Chips, which contain chicken and dairy cheese."
+        },
+        {
+          "question": "Does Nando's cook vegan food on the same grill as chicken?",
+          "answer": "Nando's UK uses a separate area of the grill, separate utensils, and separate baste bottles for meat-free items to reduce cross-contact, though because everything is prepared in the same kitchen it cannot guarantee 100% trace-free dishes."
+        },
+        {
+          "question": "Which Nando's PERi-PERi sauces are vegan?",
+          "answer": "All standard Nando's UK restaurant PERi-PERi bastes and bottle sauces (from Plain...ish and Lemon & Herb through to Extra Hot) are vegan-friendly, and restaurants also stock Vegan PERinaise."
+        },
+        {
+          "question": "Is the Nando's Beanie Burger vegan?",
+          "answer": "The Beanie patty itself is plant-based, but the standard Beanie Burger and Beanie Wrap (£8.75–£9.50) are listed as vegetarian because of sauces or toppings—ask your server or check the online allergen filter to order it without dairy or egg."
+        }
+      ]
+    }
+  },
+  "wagamama": {
+    "tier": 2,
+    "deals": {
+      "floorPrice": "£14.00",
+      "recurringDeals": "£14 Weekday Lunch Set, 20% Student Discount (Sun–Thu), 20% Blue Light Card",
+      "appRequired": "Yes for Soul Club stamps, birthday gyoza & student blue-tick verification",
+      "loyaltyScheme": "Wagamama Soul Club (1 stamp per £12+; free side at 3, free main at 6)",
+      "intro": "Wagamama rarely issues public promo codes, making its £14 weekday lunch set menu, Soul Club loyalty app, and 20% student or Blue Light Card discounts the best ways to cut your bill. With most katsu curries and ramen bowls costing £14.90–£18.30 individually, stacking Soul Club stamps quickly adds up to free sides and mains.",
+      "offers": [
+        {
+          "name": "Weekday Lunch Set Menu",
+          "priceText": "£14.00",
+          "availability": "Monday–Friday, 11:00am–3:00pm (excl. bank holidays)",
+          "requiresApp": false,
+          "details": "Enjoy one of nine selected mains (normally £14.40–£16.30 on their own) plus a soft drink or coffee for £14 at participating UK restaurants. Cannot be combined with other discounts."
+        },
+        {
+          "name": "Wagamama Soul Club Stamps",
+          "priceText": "Free side (3) / Free main (6)",
+          "availability": "Ongoing on £12+ spend",
+          "requiresApp": true,
+          "details": "Earn 1 stamp every time you spend £12 or more dining in, via Click & Collect, or on linked Deliveroo orders. Collect 3 stamps for any free side (up to £9.80) and 6 stamps for any free main (up to £20.90)."
+        },
+        {
+          "name": "Soul Club Birthday Gyoza",
+          "priceText": "Free gyoza",
+          "availability": "Birthday month (requires 1+ stamp in past 6 months)",
+          "requiresApp": true,
+          "details": "Active Soul Club members receive a free portion of gyoza (normally £8.50–£9.35) for their birthday, provided they have earned at least one stamp in the previous six months."
+        },
+        {
+          "name": "20% Off for Students",
+          "priceText": "20% off food & drink",
+          "availability": "Sunday–Thursday, all year",
+          "requiresApp": true,
+          "details": "Verify your student status in the Soul Club app (to unlock the student 'blue tick') or via Student Beans for 20% off food and drink, excluding airports, service stations, and the lunch set menu."
+        },
+        {
+          "name": "20% Off Blue Light Card & Armed Forces",
+          "priceText": "20% off food bill",
+          "availability": "Daily, dine-in for up to 6 guests",
+          "requiresApp": false,
+          "details": "Blue Light Card and Defence Discount Service holders get 20% off the food bill for themselves and up to five guests when dining in (generate a code via Blue Light Card; excludes lunch set menu and airports)."
+        }
+      ],
+      "savingTips": [
+        "Redeem your 6-stamp Soul Club free main on higher-priced dishes like Steak Teriyaki Soba (£19.50–£20.90) or Saku Saku Duck Soba (£19.50–£20.90) to maximise value.",
+        "If dining on a weekday between 11am and 3pm without a student or Blue Light discount, the £14 lunch set menu beats ordering a standard main and drink by £4–£6.",
+        "Blue Light Card holders can still collect and redeem Soul Club rewards via the app alongside their membership, so always scan before paying."
+      ],
+      "faqs": [
+        {
+          "question": "How many Soul Club stamps do I need for free food at Wagamama?",
+          "answer": "You earn 1 stamp per visit when you spend £12 or more. Three stamps unlock a free side dish (such as Gyoza or Bang Bang Cauliflower), and six stamps unlock a free main course, after which your stamp card resets."
+        },
+        {
+          "question": "Can I use a Blue Light Card at Wagamama on weekends?",
+          "answer": "Yes. Wagamama's 20% Blue Light Card and Defence Discount Service discount is valid all day, every day on dine-in food bills for the cardholder and up to five guests, though it excludes the £14 lunch menu, group set menus, and airport sites."
+        },
+        {
+          "question": "How do students claim 20% off at Wagamama?",
+          "answer": "Students can either verify their student status inside the free Wagamama Soul Club app (receiving the Student Society blue tick) or use Student Beans to get 20% off food and drink from Sunday to Thursday."
+        },
+        {
+          "question": "Do Deliveroo orders count towards Wagamama Soul Club stamps?",
+          "answer": "Yes, eligible Wagamama orders placed via Deliveroo can earn Soul Club stamps when your account is linked, alongside dine-in and Click & Collect orders of £12 or more."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Over 50% of Wagamama's UK menu is plant-based with clearly labelled vegan dishes, but meals are cooked to order in busy open kitchens with shared woks, fryers, and prep surfaces, so Wagamama cannot guarantee zero cross-contamination.",
+      "caveatShort": "50%+ plant-based menu; shared open kitchen",
+      "certification": "50% plant-based menu commitment (in-house labelled; not externally certified)",
+      "intro": "Wagamama is one of the most vegan-friendly high-street restaurant chains in the UK, with over 50% of its menu made up of plant-based dishes across sides, curries, ramen, teppanyaki noodles, and desserts. Favourites include Yasai Katsu Curry (£13.95–£15.50), Kare Burosu Ramen (£14.95–£17.30), and Bang Bang Cauliflower (£7.60–£8.40).",
+      "orderingTips": [
+        "Try flagship vegan mains such as Yasai Katsu Curry (£13.95–£15.50), Tofu Raisukaree Curry (£14.95–£16.50), Yasai Yaki Soba (£13.50–£14.50), or Gochujang Tofu Rice Bowl (£15.50–£17.55).",
+        "Pair mains with vegan sharing sides like Edamame (£6.55), Wok-Fried Greens (£6.60), Steamed Vegetable Gyoza (£8.50–£8.75), or Mixed Mushroom & Panko Aubergine Bao Buns (£7.65–£8.20).",
+        "If you have a dairy or egg allergy rather than a dietary preference, tell your server immediately—Wagamama's allergy protocol involves a manager taking your order directly to the kitchen."
+      ],
+      "faqs": [
+        {
+          "question": "Is Wagamama's UK menu really 50% plant-based?",
+          "answer": "Yes. Wagamama maintains a commitment that at least 50% of its UK menu is plant-based, spanning vegan sides, katsu curries, ramen broths, teppanyaki noodles, donburi bowls, fresh juices, and desserts."
+        },
+        {
+          "question": "Are Wagamama's Yasai Katsu Curry and Yasai Pad Thai vegan?",
+          "answer": "Yes. Both the Yasai Katsu Curry (£13.95–£15.50) and Hot Yasai Katsu Curry (£14.95–£16.75), as well as the Yasai Pad Thai (£13.95–£14.95) and Yasai Yaki Soba (£13.50–£14.50), are vegan and dairy-free on Wagamama's UK menu."
+        },
+        {
+          "question": "What vegan desserts does Wagamama UK serve?",
+          "answer": "Vegan desserts include Banana Katsu (£7.90), the Bao Nut (£7.10), and Coconut Reika Ice Cream (£6.50). Note that the Miso Chocolate Brownie and White Chocolate + Ginger Cheesecake are vegetarian only."
+        },
+        {
+          "question": "Does Wagamama use separate fryers and woks for vegan dishes?",
+          "answer": "Wagamama cooks dishes fresh to order in open kitchens where allergens and animal products are handled in shared areas, so while vegan recipes contain no animal ingredients, Wagamama advises that unintentional cross-contamination cannot be ruled out."
+        }
+      ]
+    }
+  },
+  "pizza-express": {
+    "tier": 2,
+    "deals": {
+      "floorPrice": "£8.50",
+      "recurringDeals": "25% Off Tastecard & Meerkat Rewards (Sun–Fri), 30% Students, Club Free Dough Balls",
+      "appRequired": "Yes for PizzaExpress Club rewards & Tastecard/Meerkat QR codes",
+      "loyaltyScheme": "PizzaExpress Club (Bronze at sign-up, Silver at 3 stamps, Gold at 10 stamps)",
+      "intro": "Full-price Classic and Romana pizzas at PizzaExpress typically run £13.95–£20.45, so using a discount or loyalty perk makes a major difference. Joining the free PizzaExpress Club unlocks complimentary Dough Balls (£6.95) or a side straight away at Bronze tier, while Tastecard, Meerkat Rewards, and student discounts take 25–30% off dine-in bills.",
+      "offers": [
+        {
+          "name": "PizzaExpress Club Tier Rewards",
+          "priceText": "Free Dough Balls / drinks / upgrades",
+          "availability": "Ongoing (Bronze at sign-up, Silver at 3 stamps, Gold at 10)",
+          "requiresApp": true,
+          "details": "Start at Bronze for free Dough Balls 'PizzaExpress' (£6.95) or a side, 25% off Piccolo meals, and a birthday treat. Earn 1 Pizza Stamp per £15+ dine-in visit (half a stamp on delivery/collection, quarter on supermarket pizzas) to unlock Silver (50% off Piccolo, weekday Romana upgrades) and Gold (free hot/soft drinks, daily Romana upgrades, and free Piccolo meals)."
+        },
+        {
+          "name": "Tastecard & Meerkat Rewards 25% Off",
+          "priceText": "25% off food & drink",
+          "availability": "Sunday–Friday, dine-in (tables up to 6)",
+          "requiresApp": true,
+          "details": "Enjoy 25% off your total food and drink bill Sunday to Friday via the Tastecard, Gourmet Society, or Meerkat app (excludes Saturdays, bank holidays, and selected December dates; Meerkat dining offers run until 15 January 2027)."
+        },
+        {
+          "name": "30% Off for Students",
+          "priceText": "30% off food & drink",
+          "availability": "Participating UK pizzerias (dine-in)",
+          "requiresApp": true,
+          "details": "Verified students via UNiDAYS or Student Beans can claim 30% off eligible food and drink bills when dining in, making it one of the biggest UK casual-dining student discounts."
+        },
+        {
+          "name": "20% Blue Light Card Discount",
+          "priceText": "20% off food",
+          "availability": "Participating UK pizzerias (dine-in)",
+          "requiresApp": false,
+          "details": "NHS staff, emergency services, armed forces, and teachers with a valid Blue Light Card get 20% off dine-in food bills (cannot be stacked with other offers or set menus)."
+        },
+        {
+          "name": "Kids' Piccolo Meal & Seasonal £1 Mains",
+          "priceText": "£8.50 Piccolo / £1 2nd Main promos",
+          "availability": "Piccolo daily; £1 Mains during seasonal promos",
+          "requiresApp": false,
+          "details": "The 3-course Piccolo kids' meal (Dough Balls, pizza/pasta, dessert, and Bambinoccino) is £8.50 daily, and PizzaExpress regularly runs seasonal 'Buy One Main, Get a Second Main for £1' offers through its website and app."
+        }
+      ],
+      "savingTips": [
+        "Even when paying with Tastecard or Meerkat Rewards (25% off), still check in on the PizzaExpress Club app—you earn a Pizza Stamp whenever your post-discount bill meets the minimum spend.",
+        "Scan chilled PizzaExpress supermarket pizzas in the Club app to collect quarter Pizza Stamps towards Silver (3 stamps) and Gold (10 stamps) rewards.",
+        "Look out for weekday afternoon £5 menu promotions and £10 Power Lunch deals, which can undercut standard £16–£18 mains by over half."
+      ],
+      "faqs": [
+        {
+          "question": "How do the Bronze, Silver, and Gold tiers in PizzaExpress Club work?",
+          "answer": "You start at Bronze as soon as you join the free app, unlocking free Dough Balls or a side, 25% off a Piccolo meal, and a birthday treat. Earning 3 Pizza Stamps unlocks Silver (50% off Piccolo meals and weekday Romana upgrades), and 10 stamps unlock Gold (free hot or soft drinks every visit, daily Romana upgrades, and free Piccolo meals)."
+        },
+        {
+          "question": "Can I use Meerkat Rewards or Tastecard at PizzaExpress on Saturdays?",
+          "answer": "No. Both Tastecard and Meerkat Rewards give 25% off food and drink Sunday to Friday only, and exclude Saturdays, bank holidays, and selected peak dates. Note that Compare the Market's Meerkat dining out offers end after 15 January 2027."
+        },
+        {
+          "question": "Can I stack PizzaExpress Club rewards with Tastecard or student discounts?",
+          "answer": "No. PizzaExpress Club tier rewards cannot be combined with partner discounts such as Tastecard, Meerkat Rewards, UNiDAYS, Blue Light Card, or Tesco Clubcard vouchers—though you can still earn Pizza Stamps on discounted bills meeting the minimum spend."
+        },
+        {
+          "question": "What do you get for your birthday at PizzaExpress?",
+          "answer": "PizzaExpress Club members spending £15+ receive a tier-based birthday treat: Bronze members get a free dessert or side (including Dough Balls), Silver members can claim a free Classic or Leggera pizza, and Gold members can choose a free Classic, Leggera, or Romana pizza."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Vegan pizzas are made fresh to order with vegan mozzarella alternative and baked in the same stone ovens and kitchen areas as dairy and meat pizzas, so PizzaExpress cannot guarantee zero cross-contamination.",
+      "caveatShort": "Vegan mozzarella; shared stone ovens",
+      "certification": "In-house vegan menu labelled (Coeliac UK accredited for GF dine-in; not externally vegan-certified)",
+      "intro": "PizzaExpress has a well-established UK vegan menu spanning starters, Classic and Romana pizzas, and bowls, including Vegan Dough Balls 'PizzaExpress' (£6.95), Vegan Margherita (£15.15), and Vegan Giardiniera (£17.50). Most vegetarian pizzas can also be customised with vegan mozzarella alternative and a gluten-free base on request.",
+      "orderingTips": [
+        "Order Vegan Dough Balls 'PizzaExpress' (£6.95), which swap garlic butter for a plant-based garlic and parsley spread, before mains like Vegan Giardiniera (£17.50) or Vegan Peperonata (£17.25).",
+        "Ask your server to swap dairy mozzarella for vegan mozzarella alternative on vegetarian pizzas such as the Padana or Margherita—all pizzas are stretched and topped fresh to order.",
+        "Dine in or use Click & Collect if you manage severe dairy or gluten allergies, as PizzaExpress advises that third-party delivery partners cannot guarantee allergen separation."
+      ],
+      "faqs": [
+        {
+          "question": "Are PizzaExpress Dough Balls vegan?",
+          "answer": "Standard Dough Balls 'PizzaExpress' (£6.95) are served with dairy garlic butter, but PizzaExpress offers dedicated Vegan Dough Balls 'PizzaExpress' (£6.95) served with a vegan garlic and parsley spread."
+        },
+        {
+          "question": "What vegan pizzas are on the PizzaExpress UK menu?",
+          "answer": "Core plant-based pizzas include the Vegan Margherita (£15.15), Vegan Giardiniera (£17.50), and Vegan Peperonata (£17.25), alongside seasonal vegan Romana options and the Vegan Buddha Bowl (£17.45). Most can also be ordered on a gluten-free base."
+        },
+        {
+          "question": "Does PizzaExpress cook vegan pizzas in a separate oven?",
+          "answer": "No. Vegan pizzas are baked in the same stone ovens as regular pizzas. While staff take care with fresh preparation and use loose gluten-free rice flour across kitchens, PizzaExpress cannot guarantee dishes are completely free from cross-contamination."
+        },
+        {
+          "question": "Does PizzaExpress charge extra for vegan mozzarella or plant milk?",
+          "answer": "PizzaExpress offers vegan mozzarella alternative across its dedicated vegan pizzas and pizza customisations, as well as plant milk for hot drinks, without extra plant-milk surcharges on the standard UK menu."
+        }
+      ]
+    }
+  },
+  "zizzi": {
+    "tier": 2,
+    "deals": {
+      "floorPrice": "£13.50 mains / 25% off Click & Collect",
+      "recurringDeals": "25% off Click & Collect daily, seasonal set menus & Zillionaires' Club perks",
+      "appRequired": "Yes — Zillionaires' Club app for Zs, Perkz & 25% off Click & Collect",
+      "loyaltyScheme": "Zillionaires' Club (earn Zs per visit + Surprise Perk every 4th visit)",
+      "intro": "Zizzi rewards repeat UK diners through its free Zillionaires' Club loyalty app, offering an instant welcome perk, points (Zs) on every visit, and 25% off Click & Collect orders daily. With mains such as Rustica Margherita (£13.75) and Spaghetti Bolognese (£14.95) averaging £14.06, combining seasonal set menus, student or Blue Light discounts, and Tesco Clubcard vouchers can cut a sit-down bill significantly.",
+      "offers": [
+        {
+          "name": "Zillionaires' Club 25% Off Click & Collect",
+          "priceText": "25% off takeaway",
+          "availability": "Daily for lunch and dinner",
+          "requiresApp": true,
+          "details": "Enter your Zillionaire ID at checkout on Zizzi Click & Collect to save 25% on freshly cooked pizzas, pastas, and sides."
+        },
+        {
+          "name": "Seasonal Set Menu (2 or 3 Courses)",
+          "priceText": "From £24.95 (2 courses) / £29.95 (3 courses)",
+          "availability": "Seasonal promotions (check local branch)",
+          "requiresApp": false,
+          "details": "Fixed-price set menus run during key seasonal periods, bundling a starter, main, and dessert for less than ordering à la carte."
+        },
+        {
+          "name": "Zillionaires' Club Birthday Free Main",
+          "priceText": "1 free adult main (worth £13.50–£17.25)",
+          "availability": "28-day window around your birthday (dine-in)",
+          "requiresApp": true,
+          "details": "Members registered at least two weeks before their birthday receive a dine-in voucher for a free adult main when another full-price adult main is purchased."
+        },
+        {
+          "name": "Student Beans & Blue Light Card Discounts",
+          "priceText": "Up to 30% off food (students)",
+          "availability": "Selected days (typically Sun–Thu, exclusions apply)",
+          "requiresApp": false,
+          "details": "Verified students via Student Beans and eligible NHS or emergency workers with a Blue Light Card can claim percentage savings on full-price food."
+        },
+        {
+          "name": "Tesco Clubcard Reward Partner Vouchers",
+          "priceText": "Boosted voucher value towards food",
+          "availability": "Dine-in at participating UK branches",
+          "requiresApp": false,
+          "details": "Convert Tesco Clubcard points into Zizzi partner codes to pay for food bills; vouchers cannot usually be stacked with other promotions or set menus."
+        }
+      ],
+      "savingTips": [
+        "Sign up to the Zillionaires' Club at least two weeks before your birthday so the free adult main meal voucher lands in your app wallet in time.",
+        "Scan the QR code on Click & Collect or delivery partner receipts to claim Zs points even when you are not dining in.",
+        "Order via Click & Collect with your Zillionaire ID for an automatic 25% discount rather than paying full menu prices plus delivery mark-ups on third-party apps."
+      ],
+      "faqs": [
+        {
+          "question": "How does Zizzi's Zillionaires' Club loyalty scheme work?",
+          "answer": "Download the Zillionaires' Club app to earn points called Zs every time you dine in, use Click & Collect, or scan a qualifying takeaway receipt (10 Zs on your first visit, 20 Zs on your second, and 30 Zs on your third, plus a Surprise Perk after every fourth visit). You can swap Zs for free food and drink Perkz."
+        },
+        {
+          "question": "Can I use a Zizzi discount code on the Bambini kids' menu or set menus?",
+          "answer": "Most Zizzi promotions, including Student Beans, Blue Light Card, and birthday vouchers, apply only to full-price à la carte food and cannot be combined with set menus or the Bambini menu."
+        },
+        {
+          "question": "Does Zizzi accept Tesco Clubcard vouchers in 2026?",
+          "answer": "Yes, participating UK Zizzi restaurants accept Tesco Clubcard reward codes towards food bills when dining in, though drinks and third-party delivery orders are excluded."
+        },
+        {
+          "question": "Is there a weekday lunch deal at Zizzi?",
+          "answer": "Zizzi rotates time-limited promotions such as Two Dine for £25 and seasonal set menus throughout the year, while Zillionaires' Club members get 25% off Click & Collect daily for both lunch and dinner."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Zizzi prepares vegan dishes using dedicated plant-based ingredients such as Italian rice-milk MozzaRisella, but pizzas are baked in shared ovens and fried sides use shared fryers where non-vegan items and allergens are cooked.",
+      "caveatShort": "Shared pizza ovens & fryers",
+      "certification": "In-house labelled vegan menu (no third-party Vegan Society certification)",
+      "intro": "Zizzi is one of the strongest UK high-street Italian chains for plant-based diners, offering a clearly marked vegan selection built around Italian MozzaRisella cheese. MenuFinder UK lists 9 vegan options across breakfast, mains, sides, and drinks, including the Vegan Rustica Margherita Pizza (£14.25), Vegan Lentil Ragu (£13.50), Vegan Meatless Meatball Penne (£14.75), and Vegan Chili Jackfruit Rustica Pizza (£15.95).",
+      "orderingTips": [
+        "Look for the green vegan dish marker when your food arrives — Zizzi flags vegan plates at the pass to reduce mix-ups.",
+        "Choose oven-baked sides like Crispy Rosemary Potatoes (£4.95) or Mixed Italian Salad (£5.25) if you prefer to avoid shared deep fryers.",
+        "Always inform your server if you are avoiding dairy due to a milk allergy rather than a dietary preference, as kitchen surfaces and ovens are shared."
+      ],
+      "faqs": [
+        {
+          "question": "What vegan cheese does Zizzi use on its pizzas?",
+          "answer": "Zizzi uses Italian MozzaRisella, a dairy-free mozzarella alternative made with germinated brown rice, across its vegan pizzas such as the Vegan Rustica Margherita (£14.25) and Vegan Chili Jackfruit Rustica Pizza (£15.95)."
+        },
+        {
+          "question": "Are Zizzi's vegan pizzas cooked in a separate oven?",
+          "answer": "No. Vegan pizzas are baked in the same pizza ovens as dairy and meat pizzas, and fried items share fryers with non-vegan ingredients, so Zizzi cannot guarantee dishes are completely free from cross-contamination."
+        },
+        {
+          "question": "Does Zizzi have vegan pasta options?",
+          "answer": "Yes. Zizzi serves dedicated vegan pasta mains including Vegan Lentil Ragu (£13.50) and Vegan Meatless Meatball Penne (£14.75), alongside its vegan Rustica pizzas."
+        },
+        {
+          "question": "Is Zizzi's vegetarian cheese made with vegetarian rennet?",
+          "answer": "Dishes marked vegetarian on Zizzi's UK menu use vegetarian-suitable cheeses and ingredients, though diners should always check the live online allergen guide for seasonal specials."
+        }
+      ]
+    }
+  },
+  "ask-italian": {
+    "tier": 2,
+    "deals": {
+      "floorPrice": "£12.00 Weekday Lunch",
+      "recurringDeals": "Weekday Lunch £12, Made For 2 £29.50 & ASK Perks lemon stamps",
+      "appRequired": "Recommended — ASK Perks app for lemon stamps, £10 vouchers & set menu discounts",
+      "loyaltyScheme": "ASK Perks Rewards App (3 lemon stamps on £15+ visits = £10 voucher)",
+      "intro": "ASK Italian combines everyday set-price bundles with its ASK Perks rewards app, making it straightforward to beat standard à la carte main prices (£13.95–£21.50). Value highlights include Weekday Lunch for 1 at £12.00, Made For 2 at £29.50, and a digital lemon stamp card that awards a £10 voucher after three qualifying £15+ dine-in visits.",
+      "offers": [
+        {
+          "name": "Weekday Lunch for 1",
+          "priceText": "£12.00",
+          "availability": "Monday to Friday lunchtime (dine-in)",
+          "requiresApp": false,
+          "details": "Selected pizza or pasta mains at a flat £12.00 lunch price, saving several pounds compared to evening à la carte rates."
+        },
+        {
+          "name": "ASK Perks Lemon Stamps & Anytime Perks",
+          "priceText": "£10 reward voucher after 3 visits + 10% off set menus",
+          "availability": "Dine-in when checking in via the ASK Perks app",
+          "requiresApp": true,
+          "details": "Spend £15+ after discounts to collect a lemon stamp per visit; 3 stamps unlock a £10 reward voucher, alongside monthly Anytime Perks and 10% off set menu orders."
+        },
+        {
+          "name": "Made For 2 & Group Bundles",
+          "priceText": "£29.50 (Made For 2) / £65.00 (Get-Together For 4)",
+          "availability": "Selected dine-in & takeaway bundles",
+          "requiresApp": false,
+          "details": "Fixed-price sharing bundles such as Made For 2 (£29.50), Treat For 1 (£18.50), Picky Bits For 2+ (£16.00), and Get-Together For 4 (£65.00)."
+        },
+        {
+          "name": "Seasonal 3-Course Set Menu",
+          "priceText": "From £29.95 (3 courses)",
+          "availability": "Seasonal promotions (e.g. festive set menu)",
+          "requiresApp": false,
+          "details": "Three courses covering veggie, vegan, and non-gluten options, with the flexibility to swap dessert for a selected cocktail on festive menus."
+        },
+        {
+          "name": "Student, Blue Light Card & Meerkat Rewards",
+          "priceText": "30% off (students) / 20% off food (Blue Light & AA)",
+          "availability": "Typically Sun–Thu (excludes Fri, Sat & Bank Holidays)",
+          "requiresApp": false,
+          "details": "Eligible students (UNiDAYS/Student Beans), Blue Light Card holders, and AA Smart Benefits or Meerkat Rewards members can claim off-peak dining discounts."
+        }
+      ],
+      "savingTips": [
+        "Always check in to your table on the ASK Perks app before paying so your £15+ spend counts towards a lemon stamp and your £10 reward voucher.",
+        "Use ASK Perks Anytime Perks alongside a Reward Voucher — unlike third-party discounts, ASK allows one Anytime Perk to be combined with a Reward Voucher.",
+        "Watch the ASK Perks app during school holidays for recurring Kids Eat Free promotions, which waive the standard £7.95 kids' meal price."
+      ],
+      "faqs": [
+        {
+          "question": "How do lemon stamps work on the ASK Perks app?",
+          "answer": "Check in to your table via the ASK Perks app when dining in and spend at least £15 after any discounts to earn one lemon stamp. Collecting three lemon stamps unlocks a £10 reward voucher for a future visit."
+        },
+        {
+          "question": "When can I use my Blue Light Card at ASK Italian?",
+          "answer": "Blue Light Card holders get 20% off food at participating UK branches, typically Sunday to Thursday. It is excluded on Fridays, Saturdays, Bank Holidays, key calendar dates, and selected venues such as Bluewater, London Westfield, and event days at Cardiff or the O2."
+        },
+        {
+          "question": "Can I combine ASK Perks with Tastecard or Tesco Clubcard vouchers?",
+          "answer": "No. ASK Perks Anytime Perks cannot be used alongside third-party offers such as Tesco Reward Vouchers, Tastecard, Blue Light Card, or UNiDAYS, though they can be combined with earned ASK Perks Reward Vouchers."
+        },
+        {
+          "question": "Does ASK Italian run Kids Eat Free deals?",
+          "answer": "Yes, ASK Italian runs seasonal Kids Eat Free offers (such as during school holidays and December) exclusively through the ASK Perks rewards app. Outside promotional windows, kids' meals cost £7.95."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "ASK Italian uses dairy-free MozzaRisella cheese and operates strict allergen controls, but all dishes are prepared in shared kitchens with shared stone-baked pizza ovens and fryers, so 100% allergen-free or trace-free preparation cannot be guaranteed.",
+      "caveatShort": "Shared stone ovens & kitchen prep",
+      "certification": "In-house labelled vegan menu (no third-party Vegan Society certification)",
+      "intro": "ASK Italian offers one of the largest plant-based line-ups among UK casual dining chains, with 42 vegan items tracked on MenuFinder UK across starters, stone-baked pizzas, pasta, sides, and drinks. Highlights include Vegan Garlic Bread with Mozzarisella (£8.95–£9.50), Vegan Pesto Dough Bites (£10.75), Vegan Lecca-Lecca (£9.75–£11.25), Vegan Margherita (£14.95–£16.25), and Pomodoro Pesto (£13.95–£14.75).",
+      "orderingTips": [
+        "Use the online allergen filter on the ASK Italian menu page before visiting to verify branch-specific vegan starters, mains, and sorbetti.",
+        "If you need both vegan and gluten-free food, ASK Italian offers dedicated Non-Gluten Vegan Margherita, Non-Gluten Pomodoro Pesto, and Non-Gluten Vegan Primavera options.",
+        "Speak to the restaurant manager before ordering if you have a severe milk or egg allergy, as kitchen equipment, ovens, and fryers handle dairy across the menu."
+      ],
+      "faqs": [
+        {
+          "question": "What vegan cheese does ASK Italian use?",
+          "answer": "Like its sister Azzurri Group chain Zizzi, ASK Italian uses dairy-free MozzaRisella on its vegan pizzas and Vegan Garlic Bread with Mozzarisella (£8.95–£9.50)."
+        },
+        {
+          "question": "Are ASK Italian's vegan pizzas and sides cooked separately?",
+          "answer": "ASK Italian trains staff on allergen controls and cooks non-gluten pasta in separate pouches, but pizzas share stone-baked ovens and fried items share fryers, so the chain cannot guarantee zero cross-contamination."
+        },
+        {
+          "question": "Does ASK Italian have vegan starters and sharing dishes?",
+          "answer": "Yes. Vegan starters include Rosemary & Olive Oil Bread (£7.75), Vegan Garlic Bread with Mozzarisella (£8.95–£9.50), Vegan Pesto Dough Bites (£10.75), Vegan Bruschetta Pizzetta, and 3 or 5 Vegan Lecca-Lecca (£9.75 / £11.25)."
+        },
+        {
+          "question": "Are ASK Italian's chips vegan?",
+          "answer": "Double Chips (£8.25) are listed as vegan on the menu, whereas Chips with Garlic Mayo (£6.25) are vegetarian due to the garlic mayonnaise dip."
+        }
+      ]
+    }
+  },
+  "pizza-hut": {
+    "tier": 2,
+    "deals": {
+      "floorPrice": "£9.99 Weekday Buffet",
+      "recurringDeals": "Unlimited Buffet daily until 3pm, 50% off delivery codes & Two for Tuesday",
+      "appRequired": "Optional — Pizza Hut app/account required for Hut Rewards stamps",
+      "loyaltyScheme": "Hut Rewards (1 stamp per £10+ delivery/collection order; free food at stamps 1, 4, 6 & 9)",
+      "intro": "Pizza Hut operates separate dine-in restaurant and delivery menus in the UK, each with its own value sweet spot. Dine-in huts are best known for the Unlimited Lunch Buffet (from £9.99 weekdays, £14.99 weekends until 3pm) and Duo/Family meal deals, while Pizza Hut Delivery regularly discounts full-price pizzas (£15.99–£29.98) via 50% off codes, Two for Tuesday, and Hut Rewards stamps.",
+      "offers": [
+        {
+          "name": "Unlimited Lunch Buffet (Dine-In)",
+          "priceText": "£9.99–£11.99 (Mon–Fri) / £14.99–£16.99 (Sat–Sun)",
+          "availability": "Daily until 3:00pm at participating Dine-In Restaurants",
+          "requiresApp": false,
+          "details": "All-you-can-eat pizza, pasta, and Unlimited Salad Bar; Kids Unlimited Buffet costs £6.99–£8.99."
+        },
+        {
+          "name": "50% Off Pizzas Over £25 or £30 (Delivery & Collection)",
+          "priceText": "50% off pizzas",
+          "availability": "Online & app at participating Pizza Hut Delivery stores",
+          "requiresApp": false,
+          "details": "Widely available voucher codes cut 50% off full-price pizzas when spending £25–£30+, bringing large pizzas down from £19.99–£29.98."
+        },
+        {
+          "name": "Hut Rewards Stamp Card (Delivery & Collection)",
+          "priceText": "Free food rewards at stamps 1, 4, 6 & 9",
+          "availability": "Delivery & collection orders of £10+ via app or website",
+          "requiresApp": true,
+          "details": "Earn 1 stamp per qualifying £10+ transaction to unlock free sides and pizzas; valid on Pizza Hut Delivery & Collection only (not dine-in buffet)."
+        },
+        {
+          "name": "Dine-In & Delivery Meal Bundles",
+          "priceText": "Solo £15.99–£17.99 / Night In £26.99 / Big Bundle £35.99",
+          "availability": "Daily (Dine-In or Delivery respectively)",
+          "requiresApp": false,
+          "details": "Set bundles including The Duo Dine-In Deal (£29.99–£32.99), Family Feast for 4 (£58.99–£61.99), Night In Delivery (£26.99), and Big Bundle Delivery (£35.99)."
+        },
+        {
+          "name": "Student Discount & Tastecard (Dine-In)",
+          "priceText": "20% off dine-in food / 2-for-1 with Tastecard",
+          "availability": "Typically Sun–Thu at participating Dine-In Restaurants",
+          "requiresApp": false,
+          "details": "Students get 20% off dine-in food via UNiDAYS or Student Beans, and Tastecard members can claim 2-for-1 meals at participating huts."
+        }
+      ],
+      "savingTips": [
+        "Always check whether your code is for Pizza Hut Delivery or Pizza Hut Restaurants — the two UK businesses run separate deals, and Hut Rewards stamps do not apply to the dine-in buffet.",
+        "Never pay full list price (£19.99–£29.98) for delivery pizzas; apply a 50% off pizzas code, Two for Tuesday, or a Night In / Big Bundle deal instead.",
+        "Visit before 3pm Monday to Friday for the cheapest Unlimited Buffet rate (£9.99–£11.99), which includes the Salad Bar at no extra cost."
+      ],
+      "faqs": [
+        {
+          "question": "How much is the Pizza Hut Unlimited Buffet in 2026?",
+          "answer": "At participating UK Pizza Hut Restaurants, the Unlimited Lunch Buffet runs daily until 3:00pm from £9.99–£11.99 Monday to Friday and £14.99–£16.99 on weekends, with Kids Unlimited Buffet priced at £6.99–£8.99."
+        },
+        {
+          "question": "How does Pizza Hut UK's Hut Rewards scheme work?",
+          "answer": "Sign up via the Pizza Hut UK app or website to earn 1 stamp for every delivery or collection order over £10, unlocking free food rewards at stamps 1, 4, 6, and 9. It is not valid on dine-in buffet visits."
+        },
+        {
+          "question": "Does Pizza Hut UK do Two for Tuesday?",
+          "answer": "Yes, participating Pizza Hut Delivery stores run Two for Tuesday offers online and in the app without needing a separate voucher code, though minimum spend and crust surcharges may apply."
+        },
+        {
+          "question": "Can I use a student discount on the Pizza Hut Lunch Buffet?",
+          "answer": "Standard UNiDAYS and Student Beans 20% off codes apply to dine-in food Sunday to Thursday at participating restaurants, though exclusions can apply to set bundles and peak periods — check the voucher terms before ordering."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Pizza Hut UK prepares vegan pizzas with Violife cheeze in shared kitchens and conveyor ovens alongside dairy and meat pizzas, and the Unlimited Buffet counter does not include vegan pizzas.",
+      "caveatShort": "Shared ovens; excluded from buffet",
+      "certification": "In-house vegan menu using Violife dairy-free cheeze (not third-party certified)",
+      "intro": "Every UK Pizza Hut restaurant and delivery branch serves plant-based pizzas made with Violife dairy-free cheeze, alongside vegan flatbreads and potato sides. MenuFinder UK lists 7 vegan items including Vegan Margherita (£15.99–£26.98), Vegan Veggie Supreme (£18.99–£29.98), the dine-in Vegan Virtuous Veg Lite Flatbread (£13.99–£15.49), Potato Wedges (£5.99–£6.59), and Seasoned Fries (£5.49–£6.59).",
+      "orderingTips": [
+        "If dining in at lunchtime, remember that the Unlimited Buffet counter does not stock vegan pizzas — order a Vegan Margherita, Vegan Veggie Supreme, or Virtuous Veg Lite Flatbread directly from the main menu instead.",
+        "Check whether your local branch is a Dine-In Restaurant or Delivery store before browsing, as items like the Vegan Virtuous Veg Lite Flatbread and Unlimited Salad Bar are dine-in exclusives.",
+        "Alert staff to severe dairy allergies before ordering, as vegan pizzas travel through shared conveyor ovens and share preparation kitchens with dairy mozzarella."
+      ],
+      "faqs": [
+        {
+          "question": "What vegan cheese does Pizza Hut UK use?",
+          "answer": "Pizza Hut UK uses Violife dairy-free cheeze on its Vegan Margherita (£15.99–£26.98), Vegan Veggie Supreme (£18.99–£29.98), and customisable vegan pizzas."
+        },
+        {
+          "question": "Are vegan pizzas included in the Pizza Hut Unlimited Buffet?",
+          "answer": "No. The Unlimited Buffet counter does not serve vegan or gluten-free pizzas, so vegan diners should order directly from the main menu or pair a vegan pizza with the Unlimited Salad Bar."
+        },
+        {
+          "question": "Are Pizza Hut UK's Potato Wedges and Seasoned Fries vegan?",
+          "answer": "Yes. Both Potato Wedges (£5.99–£6.59) and Seasoned Fries (£5.49–£6.59) are listed as vegan and dairy-free on Pizza Hut UK's menu, though shared kitchen equipment means trace cross-contact cannot be completely excluded."
+        },
+        {
+          "question": "Does Pizza Hut UK have vegan pasta?",
+          "answer": "Pizza Hut Dine-In Restaurants focus their vegan mains on Violife pizzas and the Vegan Virtuous Veg Lite Flatbread (£13.99–£15.49); oven-baked pasta dishes such as Mac 'n' Cheese contain dairy."
+        }
+      ]
+    }
+  },
+  "dominos-pizza": {
+    "tier": 2,
+    "deals": {
+      "floorPrice": "£4.00 Cheeky Little Pizza",
+      "recurringDeals": "Two for Tuesday, Price Slice (£10/£12/£14), £4 Cheeky Little Pizza & Collection deals",
+      "appRequired": "Recommended — app/website required for Two for Tuesday & store voucher codes",
+      "loyaltyScheme": "No permanent UK-wide loyalty scheme (email & app sign-up for exclusive codes)",
+      "intro": "Domino's UK standard list prices for Medium and Large speciality pizzas sit at £23.99–£25.99, so using a deal is essential on every order. National offers include the £4 Cheeky Little Pizza lunch range, Price Slice (£10 Small, £12 Medium, £14 Large), Two for Tuesday on the app or website, and deeply discounted Collection Perfection deals at participating franchise stores.",
+      "offers": [
+        {
+          "name": "Cheeky Little Pizza Lunch Deal",
+          "priceText": "£4.00",
+          "availability": "Lunchtime / selected hours at participating stores",
+          "requiresApp": false,
+          "details": "Personal 7-inch pizzas under 600 kcal for £4, making it the lowest entry price on the Domino's UK menu."
+        },
+        {
+          "name": "Price Slice National Deal",
+          "priceText": "£10 Small / £12 Medium / £14 Large",
+          "availability": "Daily at participating UK stores (online & app)",
+          "requiresApp": false,
+          "details": "Flat-rate pricing on any Small, Medium, or Large pizza, cutting up to £11.99 off full speciality list prices."
+        },
+        {
+          "name": "Two for Tuesday",
+          "priceText": "Buy 1 get 1 free (Medium or Large)",
+          "availability": "Every Tuesday via the Domino's UK app or website",
+          "requiresApp": true,
+          "details": "Buy any Medium or Large pizza and get a second of equal or lesser value free; a dedicated Small Gluten-Free Two for Tuesday deal is also available."
+        },
+        {
+          "name": "Collection Perfection & Bundle Deals",
+          "priceText": "From £3.99 Personal / £8.99 Medium / £10.99 Large (Collection)",
+          "availability": "Daily for store collection at participating franchises",
+          "requiresApp": false,
+          "details": "Collecting in-store avoids delivery fees and unlocks low 2-topping collection rates, alongside delivery bundles like 2 Medium Pizzas (£22.00) and 2 Large Pizzas (£26.00)."
+        },
+        {
+          "name": "50% Off Pizza (Students, NHS & Tastecard)",
+          "priceText": "Up to 50% off pizzas",
+          "availability": "Online (min. spend) or in-store collection (NHS ID)",
+          "requiresApp": false,
+          "details": "Students via Student Beans, UNiDAYS, or TOTUM and Tastecard members (orders over £30) can save 50% on full-priced pizzas, while NHS staff get up to 50% off collection in-store."
+        }
+      ],
+      "savingTips": [
+        "Never check out at full menu prices — compare Price Slice (£10/£12/£14), a 50% off voucher code, and bundle deals like 2 Large Pizzas (£26) in your basket before paying.",
+        "Switch to collection if you live near a branch: you skip the delivery fee and unlock Collection Perfection pricing (often £8.99 Medium or £10.99 Large).",
+        "Order through the Domino's app or website rather than by phone, as flagship offers like Two for Tuesday and local store voucher codes are digital-only."
+      ],
+      "faqs": [
+        {
+          "question": "Does Domino's UK have a loyalty rewards scheme?",
+          "answer": "Not nationwide. While Domino's has trialled loyalty features, there is no permanent UK-wide points scheme; instead, registering your email and using the Domino's app unlocks store-specific voucher codes and exclusive deals."
+        },
+        {
+          "question": "How does Domino's Two for Tuesday work?",
+          "answer": "Every Tuesday on the Domino's UK app and website, buying a Medium or Large pizza gets you a second pizza of equal or lesser value free. Personal pizzas and half-and-half vegan or gluten-free pizzas are excluded."
+        },
+        {
+          "question": "What is the cheapest meal at Domino's UK?",
+          "answer": "The Cheeky Little Pizza (a 7-inch personal pizza under 600 kcal) costs £4.00, while participating branches also run Personal 2-topping Collection Perfection deals from £3.99."
+        },
+        {
+          "question": "Do Domino's UK 50% off codes work at every branch?",
+          "answer": "Because Domino's UK stores are operated by local franchisees, percentage-off codes and minimum spends vary by postcode. Nationwide options include Student Beans/UNiDAYS codes, Tastecard (50% off over £30), and NHS 50% off collection in-store."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Domino's UK prepares food in small, busy kitchens with shared conveyor ovens, preparation areas, and utensils, and explicitly advises that its plant-based range is not suitable for customers with a milk allergy or lactose intolerance.",
+      "caveatShort": "Shared ovens & prep; not milk-allergy safe",
+      "certification": "In-house Plant-Based range (not Vegan Society certified; GF range is Coeliac UK accredited)",
+      "intro": "Domino's UK offers a streamlined plant-based menu featuring two dedicated vegan pizzas topped with dairy-free cheese alternative — Plant-Based Margheri-tastic (£18.99–£24.99) and Plant-Based Vegi Supreme (£22.99–£24.99) — alongside Potato Wedges (£5.99), Domino's Fries (£4.99–£5.49), and a Plant-Based Garlic & Herb Dip (£0.89). All dairy mozzarella used on vegetarian pizzas is made with vegetarian rennet.",
+      "orderingTips": [
+        "Apply a Price Slice (£10/£12/£14), Two for Tuesday, or 50% off voucher code to Plant-Based pizzas rather than paying the £18.99–£24.99 list price.",
+        "Always add the dedicated Plant-Based Garlic & Herb Dip (£0.89) or BBQ / Frank's RedHot Big Dip (£2.29) — the standard Garlic & Herb Dip contains egg and dairy.",
+        "Do not order the plant-based range if you have a severe milk allergy or lactose intolerance, as Domino's UK explicitly warns it cannot prevent dairy cross-contact in its kitchens."
+      ],
+      "faqs": [
+        {
+          "question": "Which Domino's UK pizzas are vegan?",
+          "answer": "Domino's UK serves two dedicated vegan pizzas made with vegan cheese alternative: Plant-Based Margheri-tastic (£18.99–£24.99) and Plant-Based Vegi Supreme (£22.99–£24.99)."
+        },
+        {
+          "question": "Are Domino's UK plant-based pizzas safe for a milk allergy?",
+          "answer": "No. Domino's UK states in its official FAQs that because stores operate small, busy preparation areas with shared ovens and utensils, its plant-based pizzas are not suitable for anyone with a milk allergy or lactose intolerance."
+        },
+        {
+          "question": "Is Domino's Garlic & Herb Dip vegan?",
+          "answer": "No, the standard Garlic & Herb Dip (£0.89) is vegetarian only. Vegans should order the dedicated Plant-Based Garlic & Herb Dip (£0.89) or the BBQ / Frank's RedHot Big Dip (£2.29)."
+        },
+        {
+          "question": "Are Domino's UK Potato Wedges and Fries vegan?",
+          "answer": "Yes. Both Potato Wedges (£5.99) and Domino's Fries (£4.99–£5.49) are listed as vegan and dairy-free on the UK menu, though they are baked in shared ovens."
+        }
+      ]
+    }
+  },
+  "papa-johns": {
+    "tier": 2,
+    "deals": {
+      "floorPrice": "50% off pizzas / £19.99 Go Solo",
+      "recurringDeals": "50% off pizzas over £25, Take Two Tuesday, Papa Rewards & collection deals",
+      "appRequired": "Recommended — app or online account required to earn Papa Dough",
+      "loyaltyScheme": "Papa Rewards (1 point per £1 spent; every 10 points = £1 Papa Dough)",
+      "intro": "Papa John's UK pairs regular 50% off pizza codes and bundle deals with its revamped Papa Rewards loyalty scheme, which converts every 10 points (£10 spent online or in-app) into £1 of Papa Dough. With standard large pizzas priced at £19.99–£22.99 before discounts, using a 50% off code, Pizza Pals bundle (£24.99–£26.99), or student discount is the easiest way to save.",
+      "offers": [
+        {
+          "name": "50% Off Pizza Orders Over £25",
+          "priceText": "50% off pizzas",
+          "availability": "Nationwide online & app at participating UK stores",
+          "requiresApp": false,
+          "details": "Standard online promo codes cut 50% off full-priced pizzas when spending £25 or more before discount, halving large pizzas to around £10–£11.50."
+        },
+        {
+          "name": "Papa Rewards (Papa Dough)",
+          "priceText": "£1 Papa Dough per £10 spent (10% back)",
+          "availability": "All eligible UK website & app orders",
+          "requiresApp": true,
+          "details": "Updated in September 2026: earn 1 point per £1 spent online or in-app, automatically converting every 10 points into £1 of Papa Dough towards future orders."
+        },
+        {
+          "name": "Meal Bundles (Go Solo, Pizza Pals & Big Match)",
+          "priceText": "Go Solo £19.99–£22.99 / Pizza Pals £24.99–£26.99",
+          "availability": "Daily online & in-app",
+          "requiresApp": false,
+          "details": "Fixed-price bundles including Go Solo (medium pizza, side & drink), Pizza Pals (two medium pizzas), Meal for Two (£29.99–£34.99), and Big Match Bundle (£35.99–£39.99)."
+        },
+        {
+          "name": "Take Two Tuesday & Collection Specials",
+          "priceText": "Up to 50% off / Large pizzas from under £15",
+          "availability": "Tuesdays & daily collection at participating stores",
+          "requiresApp": false,
+          "details": "Midweek Tuesday multi-buy savings plus lower local collection prices that also skip delivery fees (typically £1.99–£2.99) and minimum delivery spends (~£13.49)."
+        },
+        {
+          "name": "Student Beans & NHS Tastecard 50% Off",
+          "priceText": "50% off pizzas over £15",
+          "availability": "Online (students via Student Beans; NHS via Tastecard)",
+          "requiresApp": false,
+          "details": "Verified students unlock 50% off pizzas with a lower £15 minimum spend via Student Beans, while NHS Tastecard members get 50% off seven days a week."
+        }
+      ],
+      "savingTips": [
+        "Always sign in to your Papa Rewards account before checking out — eligible promo orders still accrue points towards £1 Papa Dough discounts.",
+        "Students should use Student Beans rather than standard public codes, as it lowers the 50% off minimum spend threshold from £25 down to £15.",
+        "Opt for store collection on smaller orders to avoid both the local delivery fee and the typical ~£13.49 minimum delivery spend."
+      ],
+      "faqs": [
+        {
+          "question": "How does Papa John's UK Papa Rewards (Papa Dough) work in 2026?",
+          "answer": "Following Papa John's UK's September 2026 update, registered online and app customers earn 1 point for every £1 spent on eligible orders. Every 10 points automatically converts to £1 in Papa Dough to spend on future orders."
+        },
+        {
+          "question": "What is the minimum spend for Papa John's UK delivery?",
+          "answer": "Delivery terms are set locally by each franchise store, but most UK Papa John's branches require a minimum delivery spend of around £13.49 and charge a small delivery fee."
+        },
+        {
+          "question": "Can I use a 50% off code on Papa John's meal bundles?",
+          "answer": "No. Percentage-off voucher codes apply to full-priced pizzas and cannot be combined with existing meal bundles such as Pizza Pals (£24.99–£26.99) or Big Match Bundle (£35.99–£39.99)."
+        },
+        {
+          "question": "Does Papa John's UK offer a student or Blue Light discount?",
+          "answer": "Yes. Students can claim 50% off pizzas when spending £15+ through Student Beans, and NHS/emergency workers can access 50% off pizza deals through eligible Tastecard NHS or Blue Light Card promotions."
+        }
+      ]
+    },
+    "vegan": {
+      "cookingCaveats": "Papa John's UK prepares vegan pizzas with 100% plant-based Vegan Sheese and La Vie toppings in shared stores using shared ovens and assembly areas, so it cannot guarantee products are free from allergens or animal products due to cross-contact risk.",
+      "caveatShort": "Shared ovens & in-store assembly",
+      "certification": "In-house vegan menu using Vegan Sheese & La Vie (not third-party certified)",
+      "intro": "Papa John's UK has the broadest plant-based takeaway range of the big three UK pizza delivery chains, pairing dairy-free Vegan Sheese with La Vie vegan ham across pizzas, sides, dips, and desserts. MenuFinder UK lists 14 vegan items including Vegan Cheese & Tomato (£16.99–£19.99), Vegan Garden Party (£18.99–£21.99), La Vie Vegan Ham & Pineapple (£18.99–£21.99), La Vie Vegan Works (£19.99–£22.99), Cauliflower Wings (£6.49–£7.39), and Ben & Jerry's Non-Dairy Cookie Dough (£6.49–£7.19).",
+      "orderingTips": [
+        "Enjoy the signature Special Garlic Dip (£0.75) and BBQ Dip (£0.75) worry-free — both are vegan, whereas the creamy Garlic & Herb Dip is vegetarian only.",
+        "Build a full plant-based feast by pairing a La Vie Vegan Works pizza with Garlic Pizza Sticks (£5.99–£6.79), La Vie Vegan Cheese & Ham Sticks (£7.29–£8.19), Potato Tots (£5.99–£6.89), or Cauliflower Wings (£6.49–£7.39).",
+        "Avoid the Wheat-Free/Gluten-Free crust if you are strictly vegan, and check the official UK allergen PDF before ordering if you have a severe milk allergy, as assembly areas and ovens are shared."
+      ],
+      "faqs": [
+        {
+          "question": "What vegan cheese and meat alternatives does Papa John's UK use?",
+          "answer": "Papa John's UK uses 100% plant-based Vegan Sheese alongside La Vie vegan ham and vegan sausage on pizzas such as La Vie Vegan Ham & Pineapple (£18.99–£21.99) and La Vie Vegan Works (£19.99–£22.99)."
+        },
+        {
+          "question": "Is Papa John's Special Garlic Dip vegan?",
+          "answer": "Yes. Papa John's signature Special Garlic Dip (£0.75) and BBQ Dip (£0.75) are both vegan and dairy-free in the UK, while the creamy Garlic & Herb Dip is vegetarian."
+        },
+        {
+          "question": "Are Papa John's vegan pizzas cooked in a separate oven?",
+          "answer": "No. All pizzas and oven-baked sides are assembled and baked in the same store kitchens and ovens as dairy and meat items, so Papa John's UK states it cannot guarantee zero cross-contact."
+        },
+        {
+          "question": "What vegan sides and desserts does Papa John's UK serve?",
+          "answer": "Vegan sides include Garlic Pizza Sticks (£5.99–£6.79), La Vie Vegan Cheese & Ham Sticks (£7.29–£8.19), Potato Tots (£5.99–£6.89), and Cauliflower Wings (£6.49–£7.39). For dessert, Ben & Jerry's Non-Dairy Cookie Dough (465ml, £6.49–£7.19) is vegan."
+        }
+      ]
+    }
+  },
+  "five-guys": {
+    "tier": 3,
+    "deals": {
+      "floorPrice": "£5.65 (Veggie Sandwich or Grilled Cheese)",
+      "recurringDeals": "Free Fries on Rewards sign-up; 15 free burger toppings & shake mix-ins",
+      "appRequired": "No (digital wallet pass for Five Guys Rewards)",
+      "loyaltyScheme": "Five Guys Rewards (wallet pass — no points system)",
+      "intro": "Five Guys does not run traditional points-per-pound loyalty apps or permanent student discounts in the UK, focusing instead on built-in customisation value and generous portions. In 2026, diners can still unlock a free Little or Regular Fries welcome treat via Five Guys Rewards in their phone wallet, load any burger with 15 complimentary toppings, and cut the bill significantly by choosing Little single-patty burgers and sharing one portion of fries.",
+      "offers": [
+        {
+          "name": "Five Guys Rewards Welcome Free Fries",
+          "priceText": "Free (worth £4.35–£6.35)",
+          "availability": "New UK sign-ups via phone wallet pass",
+          "requiresApp": false,
+          "details": "Register online for Five Guys Rewards and add the pass to Apple Wallet or Google Wallet — no standalone app needed — to receive a free Little or Regular Fries voucher, plus occasional member-only drops such as National Burger Day buy-one-get-one-free burgers."
+        },
+        {
+          "name": "15 Free Unlimited Burger Toppings & Free Shake Mix-Ins",
+          "priceText": "£0 extra",
+          "availability": "Daily, all UK branches",
+          "requiresApp": false,
+          "details": "Every burger and hot dog includes up to 15 complimentary toppings — including grilled onions, grilled mushrooms, jalapeños, pickles, and sauces — while Five Guys Shakes (£4.25–£6.95) include unlimited mix-ins such as Oreo, Biscoff, peanut butter, and salted caramel at no extra charge."
+        },
+        {
+          "name": "Kids Meal Bundle",
+          "priceText": "£8.00–£8.60 (£10.00–£11.00 with Shake)",
+          "availability": "Daily, all UK branches",
+          "requiresApp": false,
+          "details": "The only permanent combo meal on the Five Guys UK menu pairs a child-sized Little Hamburger, Hot Dog, or Grilled Cheese with mini fries and a soft drink or juice, or upgrades to a Little Shake for £10.00–£11.00."
+        },
+        {
+          "name": "Little Burger & Shared Large Fries Strategy",
+          "priceText": "From £7.45 + £7.15–£7.35 fries",
+          "availability": "Daily, all UK branches",
+          "requiresApp": false,
+          "details": "Ordering a single-patty Little Hamburger (£7.45–£9.45) instead of a double-patty Hamburger (£9.95–£12.25) saves around £2.50, and one Large Five Guys Style or Cajun Fries (£7.15–£7.35, topped up with an extra scoop in the bag) easily serves two to three diners."
+        }
+      ],
+      "savingTips": [
+        "Order a single-patty Little burger (from £7.45) rather than a double-patty regular burger (from £9.95), then pile on free grilled mushrooms, grilled onions, and sauces to make it just as filling for £2.50–£3.00 less.",
+        "Never buy individual fries for each person: a single Regular or Large Fries (£5.65–£7.35) comes with a generous extra scoop tipped straight into the paper bag and comfortably feeds two or three people.",
+        "Sign up to Five Guys Rewards in your phone wallet before visiting to claim free Little or Regular Fries, and order in-store or via click-and-collect rather than delivery apps to avoid 15%–20% menu mark-ups."
+      ],
+      "faqs": [
+        {
+          "question": "Does Five Guys UK have a loyalty app or rewards scheme?",
+          "answer": "Five Guys UK operates Five Guys Rewards directly through your phone's digital wallet rather than a traditional points-collecting app. Signing up unlocks a free Little or Regular Fries welcome voucher and occasional seasonal member promotions, such as National Burger Day offers."
+        },
+        {
+          "question": "Does Five Guys offer a student discount in the UK?",
+          "answer": "No. Five Guys UK does not offer a permanent student discount via UNiDAYS, Student Beans, or TOTUM. The best consistent ways to save are joining Five Guys Rewards for free fries, ordering Little single-patty burgers, and sharing fries."
+        },
+        {
+          "question": "Are extra toppings really free at Five Guys?",
+          "answer": "Yes. All 15 standard burger toppings (including grilled onions, mushrooms, jalapeños, lettuce, tomatoes, and sauces) and all milkshake mix-ins are completely free. Only cheese and bacon carry an upgrade charge on base hamburgers, though extra cheese or bacon on an already paid cheeseburger or bacon burger is typically included."
+        },
+        {
+          "question": "What is the cheapest meal you can buy at Five Guys UK?",
+          "answer": "The cheapest hot mains are the Veggie Sandwich (£5.65–£6.35) and Grilled Cheese (£5.65–£7.35), followed by the All Beef Hot Dog (£6.95–£8.95) and Little Hamburger (£7.45–£9.45). Adding shared Little Fries (£4.35) keeps a solo spend around £10–£12."
+        }
+      ]
+    }
+  },
+  "wingstop": {
+    "tier": 3,
+    "deals": {
+      "floorPrice": "£9.50 (Lunch Fix Bundle for 1)",
+      "recurringDeals": "Weekday Lunch Fix £9.50; Wing Wednesday 15% student discount; 15% Blue Light Card",
+      "appRequired": "Optional (Flavour Club digital wallet pass for stamps)",
+      "loyaltyScheme": "Wingstop Flavour Club (free side at 4 stamps, free main at 8 stamps)",
+      "intro": "Wingstop UK offers strong everyday value through its £9.50 weekday Lunch Fix bundle, group sharing platters that drop under £10 per person, and the Wingstop Flavour Club stamp card. Verified students also save 15% all day every Wednesday, while Blue Light Card holders receive 15% off in-store every day of the week.",
+      "offers": [
+        {
+          "name": "Lunch Fix Bundle for 1",
+          "priceText": "£9.50",
+          "availability": "Monday–Friday, 11:00am–3:00pm",
+          "requiresApp": false,
+          "details": "Includes three Crispy Tenders tossed in your choice of Wingstop's 10 signature flavours, Regular Seasoned Fries, and a freshly made house dip (Ranch, Blue Cheese, or Honey Mustard)."
+        },
+        {
+          "name": "Wingstop Flavour Club Loyalty Stamps",
+          "priceText": "Free Side (4 stamps) / Free Main (8 stamps)",
+          "availability": "Daily on £12+ transactions (max 1 stamp/day)",
+          "requiresApp": false,
+          "details": "Earn one stamp per £12+ visit via your Flavour Club digital wallet pass (plus a double Squad Stamp once a month on £50+ orders). Four stamps unlock a free side (Regular Fries, Sweet Potato Fries, 4x Seasoned Corn, or Slaw) and eight stamps unlock a free main (8 Wings, 8 Boneless, 3 Tenders, or Big Flavour Burger)."
+        },
+        {
+          "name": "Wing Wednesday Student Discount (15% Off)",
+          "priceText": "15% off (£12 minimum spend)",
+          "availability": "Every Wednesday, all day (participating UK branches)",
+          "requiresApp": true,
+          "details": "Verified UK students can claim 15% off their bill every Wednesday when spending £12 or more in-store, with additional periodic 20% off £20+ student offers available via Deliveroo Students and TOTUM."
+        },
+        {
+          "name": "Blue Light Card 15% Discount",
+          "priceText": "15% off total bill",
+          "availability": "Daily, dine-in and takeaway only",
+          "requiresApp": true,
+          "details": "NHS staff, emergency services, teachers, and armed forces members save 15% off their total bill all day, every day by showing a unique Wingstop QR code from the Blue Light Card app at the till (excludes Deliveroo and Click & Collect)."
+        },
+        {
+          "name": "Fullhouse & Group Sharing Bundles",
+          "priceText": "£29.50 (for 2) to £39.95 (for 4)",
+          "availability": "Daily, all UK branches",
+          "requiresApp": false,
+          "details": "Sharing feasts deliver the lowest per-person cost: the Fullhouse Bundle for 4 (£39.95, under £10 per head) includes 24 Wings or Boneless, five Tenders, four Regular Seasoned Fries, and four dips, while the Flavour Craver for 2 is £29.50."
+        }
+      ],
+      "savingTips": [
+        "Visit between 11:00am and 3:00pm Monday to Friday for the £9.50 Lunch Fix Bundle — it saves around £1.25 compared with buying 3 Crispy Tenders (£5.95–£6.25), Regular Seasoned Fries (£3.50), and a dip separately.",
+        "If dining in a group of four, choose the Fullhouse Bundle (£39.95, £9.99 per person) instead of individual Flavour Fix meals (£16.95–£17.50 each) and scan your Flavour Club pass on £50+ group orders to trigger a double Squad Stamp.",
+        "Order in-store or dine in rather than via third-party delivery apps to keep menu prices lower and qualify for the 15% Blue Light Card or Wing Wednesday student discounts."
+      ],
+      "faqs": [
+        {
+          "question": "Does Wingstop UK have a loyalty programme?",
+          "answer": "Yes. Wingstop Flavour Club awards one stamp per £12+ visit (maximum one per day, or double stamps once a month on £50+ orders). Collecting four stamps earns a free side, and eight stamps earns a free main such as 8 Wings, 8 Boneless, 3 Tenders, or a Big Flavour Burger."
+        },
+        {
+          "question": "Does Wingstop UK do a student discount?",
+          "answer": "Yes. Wingstop UK runs Wing Wednesday for verified students, giving 15% off all day every Wednesday with a £12 minimum spend at participating UK branches. Students on Deliveroo Students via TOTUM can also access periodic 20% off £20+ delivery promos."
+        },
+        {
+          "question": "Can I use a Blue Light Card at Wingstop UK?",
+          "answer": "Yes. Blue Light Card holders get 15% off their total bill all day, every day for dine-in and takeaway orders. You must generate and show the unique Wingstop QR code inside the Blue Light Card app; it cannot be used on Deliveroo or Click & Collect."
+        },
+        {
+          "question": "What is the best-value meal on the Wingstop UK menu?",
+          "answer": "For solo diners, the weekday Lunch Fix Bundle at £9.50 (Mon–Fri, 11am–3pm) is the cheapest complete combo, followed by the Big Flavour Burger Meal (£10.95–£12.50). For groups, the Fullhouse Bundle for 4 (£39.95) and The Crowd Pleaser for 10 (£100.00) both work out to £10 or less per person."
+        }
+      ]
+    }
+  },
+  "popeyes": {
+    "tier": 3,
+    "deals": {
+      "floorPrice": "£2.99 (Breakfast Muffin) / £5.49 (Chicken Wrap)",
+      "recurringDeals": "Popeyes Rewards (100 pts/£1); 20% student & Blue Light discounts (£5+ spend)",
+      "appRequired": "Recommended (Popeyes UK app for Rewards & mobile codes)",
+      "loyaltyScheme": "Popeyes Rewards (100 points per £1 spent)",
+      "intro": "Popeyes UK combines Louisiana Shatter Crunch fried chicken with one of the most generous discount line-ups in UK fast food. In 2026, diners can earn 100 Popeyes Rewards points per £1 via the app, claim 20% off orders over £5 with a student or Blue Light Card code, and save further with Shatter Crunch Savers, Box Meals, and breakfast rolls from £2.99.",
+      "offers": [
+        {
+          "name": "Popeyes Rewards App Points",
+          "priceText": "100 points per £1 spent",
+          "availability": "Daily via Popeyes UK app & in-store kiosks",
+          "requiresApp": true,
+          "details": "Every £1 spent through the Popeyes UK app earns 100 Popeyes Rewards points redeemable for free Chicken Sandwiches, Tenders, Cajun Fries, and sides, alongside rotating app-only weekly vouchers."
+        },
+        {
+          "name": "20% Off Student Discount (Student Beans & UNiDAYS)",
+          "priceText": "20% off (£5 minimum spend)",
+          "availability": "Daily, 7 days a week (dine-in & collection)",
+          "requiresApp": true,
+          "details": "Verified students receive 20% off their total bill when spending £5 or more at in-store kiosks or via online collection through Student Beans or UNiDAYS. Excludes delivery partners and select travel hubs (such as Birmingham New Street and Birmingham Airport)."
+        },
+        {
+          "name": "20% Off Blue Light Card Discount",
+          "priceText": "20% off (£5 minimum spend)",
+          "availability": "Daily (mobile order & in-store kiosk)",
+          "requiresApp": true,
+          "details": "NHS staff, emergency services, teachers, and armed forces members can apply a Blue Light Card promo code for 20% off their total bill on orders of £5 or more via mobile order or at restaurant kiosks."
+        },
+        {
+          "name": "Shatter Crunch Savers & Breakfast Value Menu",
+          "priceText": "From £2.99 (breakfast) / £5.49 (wraps)",
+          "availability": "Breakfast until 10:30am; Savers & Wraps all day",
+          "requiresApp": false,
+          "details": "Beat full meal prices by grabbing a breakfast Big Breakfast Muffin (£2.99–£3.79) or Halal Chicken Breakfast Patty Roll (£3.49–£4.29) before 10:30am, or choosing a Classic/Spicy Chicken Wrap (£5.49–£6.49) and Shatter Crunch Savers during the day."
+        },
+        {
+          "name": "Box Meals & Sharer Meal for 2",
+          "priceText": "£11.99–£13.79 (Box) / £23.99–£25.99 (Sharer)",
+          "availability": "Daily, all UK branches",
+          "requiresApp": false,
+          "details": "Upgrading a Popeyes Chicken Sandwich Meal (£10.99–£11.49) to a Chicken Sandwich Box Meal (£12.79–£13.79) adds three Hot Wings or two Tenders for around £2 extra, while the Sharer Meal for 2 (£23.99–£25.99) includes two sandwiches, eight Hot Wings, two Regular Fries, and two dips."
+        }
+      ],
+      "savingTips": [
+        "Always order directly via the Popeyes UK app or in-store kiosk rather than Uber Eats or Deliveroo: prices are typically 10%–20% lower and you earn 100 Popeyes Rewards points per £1.",
+        "If you hold a Student Beans, UNiDAYS, or Blue Light Card account, make sure your basket hits the £5 minimum spend to unlock 20% off the entire order — dropping a £12.79 Box Meal to £10.23.",
+        "For a budget-friendly lunch under £7, pair a Classic or Spicy Chicken Wrap (£5.49–£6.49) or an Original Buttermilk Biscuit (£1.50–£2.29) with a side rather than a full Brioche Sandwich Meal."
+      ],
+      "faqs": [
+        {
+          "question": "How does Popeyes Rewards work in the UK?",
+          "answer": "Popeyes Rewards is built into the free Popeyes UK app and awards 100 points for every £1 spent on eligible mobile and kiosk orders. Points can be redeemed directly in the app for free chicken sandwiches, tenders, sides, and drinks."
+        },
+        {
+          "question": "Does Popeyes UK offer a student discount?",
+          "answer": "Yes. Verified students can get 20% off their total bill on orders of £5 or more, seven days a week, using a Student Beans or UNiDAYS code at in-store kiosks or for online collection (not valid on delivery apps)."
+        },
+        {
+          "question": "Can I use a Blue Light Card at Popeyes UK?",
+          "answer": "Yes. Blue Light Card holders can claim 20% off their total bill when spending £5 or more using the dedicated mobile-order or kiosk promo codes inside the Blue Light Card app."
+        },
+        {
+          "question": "What time does Popeyes UK breakfast end?",
+          "answer": "Popeyes UK serves its breakfast menu (including the Big Cajun Roll, Halal Chicken Breakfast Patty Roll, and Cajun Hash Browns) daily until 10:30am at most restaurants, or 11:00am at selected transport hubs."
+        }
+      ]
+    }
+  },
+  "toby-carvery": {
+    "tier": 3,
+    "deals": {
+      "floorPrice": "£3.49 (Too Good To Go) / £6.99 (Unlimited Breakfast)",
+      "recurringDeals": "25% off Carvery Club welcome; Kids Eat for £1 (holidays); 20% Blue Light Card Mon–Fri",
+      "appRequired": "Optional (Carvery Club works via app or website)",
+      "loyaltyScheme": "The Carvery Club (free digital vouchers & seasonal rewards)",
+      "intro": "Toby Carvery is already one of the UK's best-value sit-down dining chains thanks to unlimited roast potatoes, seasonal vegetables, and gravy with every carvery. Smart timing and free digital vouchers push the value even further — from £11.29 midweek roasts and £6.99 all-you-can-eat breakfasts to Kids Eat for £1 during school holidays and £3.49 Too Good To Go surplus roast boxes.",
+      "offers": [
+        {
+          "name": "The Carvery Club 25% Off Welcome Voucher",
+          "priceText": "25% off total food bill",
+          "availability": "New Carvery Club members (dine-in)",
+          "requiresApp": false,
+          "details": "Join The Carvery Club for free on the Toby Carvery website or app to receive a welcome voucher for 25% off your adult food bill on your next visit, plus ongoing seasonal offers in your wallet."
+        },
+        {
+          "name": "Kids Eat for £1 (UK School Holidays)",
+          "priceText": "£1 per child (usually £6.49–£6.99)",
+          "availability": "UK school holidays (incl. half terms, summer & Christmas), weekends included",
+          "requiresApp": false,
+          "details": "Carvery Club members receive a digital voucher letting children aged 12 and under enjoy a kids' carvery, main meal, or breakfast for £1 with each full-price adult main or breakfast (valid for up to six adults and six children per table; excludes drinks and desserts)."
+        },
+        {
+          "name": "Midweek Carvery & All-You-Can-Eat Breakfast Pricing",
+          "priceText": "£11.29 Carvery / £6.99 Breakfast (Mon–Fri)",
+          "availability": "Monday–Friday (Breakfast daily until 11:00am)",
+          "requiresApp": false,
+          "details": "Dining Monday to Friday saves £5 per adult compared with Sunday carvery prices (£16.29) and £2 vs Saturdays (£13.29). The self-serve All-You-Can-Eat Breakfast Buffet costs £6.99 Mon–Fri (£7.49 Sat–Sun), with unlimited tea or Lavazza filter coffee refills for £2.99."
+        },
+        {
+          "name": "Blue Light Card 20% Off Food",
+          "priceText": "20% off adult food bill",
+          "availability": "Monday–Friday (excludes bank holidays & special days)",
+          "requiresApp": true,
+          "details": "NHS staff, emergency services, armed forces, veterans, and social care workers save 20% on adult food Monday to Friday by presenting a voucher code from the Blue Light Card app (physical card alone is not accepted; excludes drinks, kids' meals, and set menus)."
+        },
+        {
+          "name": "Too Good To Go Surplus Carvery Bags",
+          "priceText": "From £3.49–£4.29",
+          "availability": "Daily evening & late-morning collection slots via Too Good To Go app",
+          "requiresApp": true,
+          "details": "Reserve an end-of-service takeaway roast (meat or vegetarian) or surplus breakfast box via the Too Good To Go app for a fraction of the dine-in price, typically packed with carved meats, roasties, mash, veg, and hot gravy."
+        }
+      ],
+      "savingTips": [
+        "Go Monday to Friday instead of Sunday: the Famous Roast Carvery drops from £16.29 on Sundays to £11.29 midweek at typical regional sites — a £5 saving per person for the same unlimited veg and roasties.",
+        "Pair Toby Tasters (2 for £6.99 or 3 for £9.99) or choose a Mon–Sat Yorkie Wrap with roast potatoes (£6.99) when you want a lighter roast lunch without paying for a full carvery.",
+        "Check the Too Good To Go app in the afternoon to reserve a £3.49–£4.29 surplus carvery bag for evening collection — they sell out quickly at popular suburban sites."
+      ],
+      "faqs": [
+        {
+          "question": "How do I get the Toby Carvery Kids Eat for £1 voucher?",
+          "answer": "Sign up for free to The Carvery Club via the Toby Carvery website or app. During UK school holidays (including half terms, summer, and Christmas), the digital Kids Eat for £1 voucher appears automatically in your Offers wallet to show your server."
+        },
+        {
+          "question": "Does Toby Carvery accept Blue Light Card?",
+          "answer": "Yes. Blue Light Card holders get 20% off adult food Monday to Friday. You must show a generated voucher code from the Blue Light Card app when ordering — showing the physical card alone is not accepted, and it cannot be combined with other offers or used on bank holidays."
+        },
+        {
+          "question": "How much is a Toby Carvery Too Good To Go bag?",
+          "answer": "Toby Carvery Too Good To Go roast dinner bags typically cost around £3.49 to £4.29 (with vegetarian bags often slightly cheaper) and contain a generous takeaway box of leftover carved meats, roast potatoes, mash, seasonal vegetables, and gravy."
+        },
+        {
+          "question": "What is the cheapest way to eat at Toby Carvery?",
+          "answer": "Aside from a £3.49 Too Good To Go takeaway bag, the cheapest dine-in options are the Mon–Fri All-You-Can-Eat Breakfast Buffet (£6.99 until 11:00am), a Mon–Sat Yorkie Wrap with roast potatoes (£6.99), or the Vegetarian Meat-Free Carvery (£9.29)."
+        }
+      ]
+    }
+  },
+  "harvester": {
+    "tier": 3,
+    "deals": {
+      "floorPrice": "£7.99 (Kids Meal Deal) / £15.99 (2-Course Lunch Set Menu)",
+      "recurringDeals": "Free unlimited salad bar with all mains; Weekday Set Menu from £15.99; Kids Eat for £1 (holidays)",
+      "appRequired": "Optional (Flavour Fan Club works via app or website)",
+      "loyaltyScheme": "Harvester Flavour Fan Club (stamp card & exclusive digital vouchers)",
+      "intro": "Every adult and children's main meal at Harvester includes complimentary access to its famous unlimited salad bar, making a single main easily stretch to two courses. Diners can cut costs further through the Harvester Flavour Fan Club app, weekday 2- and 3-course Lunch Set Menus from £15.99 until 6:00pm, school-holiday Kids Eat for £1 vouchers, and Blue Light Card weekday discounts.",
+      "offers": [
+        {
+          "name": "Complimentary Unlimited Salad Bar with Every Main",
+          "priceText": "Included free with all mains",
+          "availability": "Daily, lunch & dinner (adult and kids' mains)",
+          "requiresApp": false,
+          "details": "Every adult main (from £14.29 for the Crispy Sweet Potato Rice Bowl or £14.99 for the Beef Classic Burger) and Kids Meal Deal (£7.99) includes unlimited trips to the fresh self-serve salad bar, pasta salads, coleslaw, bread rolls, and dressings."
+        },
+        {
+          "name": "Weekday Lunch / Early Bird Set Menu",
+          "priceText": "From £15.99 (2 or 3 courses)",
+          "availability": "Monday–Friday until 6:00pm (excludes festive December period)",
+          "requiresApp": false,
+          "details": "Enjoy two or three courses — including favourites like burgers, grilled salmon, and classic puddings plus unlimited salad bar — from £15.99 Monday to Friday until 6:00pm, with a Sunday Set Menu also available from £22.99."
+        },
+        {
+          "name": "Harvester Flavour Fan Club Rewards",
+          "priceText": "Stamps & rotating money-off vouchers",
+          "availability": "Daily via Harvester app or website",
+          "requiresApp": false,
+          "details": "Join the free Flavour Fan Club to collect visit stamps towards money-off rewards, unlock app-exclusive meal discounts, and receive seasonal digital vouchers directly in your app wallet."
+        },
+        {
+          "name": "Kids Eat for £1 (UK School Holidays)",
+          "priceText": "£1 per child (usually £7.99)",
+          "availability": "UK school holidays (incl. half terms, summer & Christmas), dine-in only",
+          "requiresApp": false,
+          "details": "Flavour Fan Club members receive a digital voucher giving children aged 12 and under a Classic kids' main with unlimited salad bar for £1 per full-price adult main (up to six adults and six children per table; kids' dessert +£2)."
+        },
+        {
+          "name": "Blue Light Card Discount",
+          "priceText": "15% off dine-in food / 20% off Click & Collect",
+          "availability": "Monday–Friday (excludes bank holidays & set menus)",
+          "requiresApp": true,
+          "details": "NHS staff, emergency services, teachers, and armed forces members save on weekday food bills by generating a Harvester code inside the Blue Light Card app (terms vary between 15% off dine-in food Mon–Fri and 20% off Click & Collect)."
+        }
+      ],
+      "savingTips": [
+        "Skip ordering a £6.49–£8.99 starter and use the complimentary unlimited salad bar as your first course — bread rolls, pasta salad, and coleslaw are all included with every main meal.",
+        "Dine Monday to Friday before 6:00pm to order from the 2- or 3-course Lunch Set Menu (from £15.99), which costs less than ordering a standalone Half Rotisserie Chicken (£16.99) à la carte.",
+        "Register for the free Flavour Fan Club before school holidays so your Kids Eat for £1 voucher is ready in your account, saving £6.99 per child."
+      ],
+      "faqs": [
+        {
+          "question": "Is the Harvester unlimited salad bar still free in 2026?",
+          "answer": "Yes. Complimentary unlimited access to the self-serve salad bar is included with every adult and children's main meal ordered at Harvester."
+        },
+        {
+          "question": "What time does the Harvester Lunch Set Menu end?",
+          "answer": "Harvester's 2- and 3-course weekday Lunch Set Menu (from £15.99) runs Monday to Friday until 6:00pm, making it an easy early-dinner option as well as a lunch deal. It is typically paused during December for the festive menu."
+        },
+        {
+          "question": "Does Harvester do Kids Eat for £1?",
+          "answer": "Yes. Harvester regularly runs Kids Eat for £1 throughout UK school holidays (including half terms, summer, and Christmas) for Flavour Fan Club members. One full-price adult main unlocks one Classic kids' main with unlimited salad bar for £1 (up to six children per table)."
+        },
+        {
+          "question": "How much is the Blue Light Card discount at Harvester?",
+          "answer": "Blue Light Card holders can claim 15% off dine-in food bills Monday to Friday (and up to 20% off Click & Collect orders) by presenting a code generated in the Blue Light Card app. It cannot be stacked with set menus or Kids Eat for £1 vouchers."
+        }
+      ]
+    }
+  },
+  "dishoom": {
+    "tier": 3,
+    "breakfast": {
+      "servingHours": "8:00am – 11:45am (Mon–Fri); 9:00am – 11:45am (Sat–Sun)",
+      "cutOffTime": "11:45am",
+      "cheapestHotItem": "Egg Naan Roll (£10.70–£10.90)",
+      "bundlePrice": "£15.60–£16.60 (Naan Roll + Bottomless House Chai)",
+      "intro": "Dishoom's Bombay breakfast is one of the most celebrated morning menus in the UK, served daily until 11:45am across its 11 flagship cafés and four Permit Room venues. Freshly baked tandoor Naan Rolls start from £10.70, hearty cooked breakfasts like The Big Bombay sit at £17.70–£17.90, and £4.90 House Chai comes with unlimited free refills throughout breakfast service.",
+      "deals": [
+        {
+          "title": "Bottomless House Chai",
+          "price": "£4.90 (unlimited refills)",
+          "details": "Dishoom's spiced Assam masala chai brewed with cardamom, cinnamon, and ginger includes unlimited complimentary top-ups throughout breakfast service until 11:45am."
+        },
+        {
+          "title": "Bacon Naan Roll + Bottomless House Chai Pairing",
+          "price": "£16.60 combined (£11.70 + £4.90)",
+          "details": "The signature Ramsay of Carluke smoked streaky bacon wrapped in fresh tandoor naan with cream cheese, chilli tomato jam, and coriander paired with endless steaming House Chai."
+        },
+        {
+          "title": "The Big Bombay / The Vegan Bombay",
+          "price": "£17.70–£17.90",
+          "details": "Full Bombay cooked breakfast featuring spiced akuri (or tofu akuri), smoked streaky bacon and Shropshire pork sausages (or vegan sausages and black pudding), masala beans, grilled mushroom, tomato, and buttered pau buns."
+        },
+        {
+          "title": "Group Breakfast Feast (Groups of 8+)",
+          "price": "Set group menu (varies by café)",
+          "details": "Available daily until 11:45am for parties of eight or more, bundling a hot drink, freshly squeezed juice, dairy or vegan coconut Fruit & Yoghurt, and each guest's choice of cooked breakfast."
+        }
+      ],
+      "tips": [
+        "Book a table online for breakfast — unlike evening service for small groups (which is walk-in only), Dishoom accepts breakfast reservations for any party size.",
+        "Order the £4.90 House Chai as soon as you sit down: refills are completely free until 11:45am, making it the best-value drink on the menu.",
+        "If you hold a Dishoom Matka keyring, visit for a weekday breakfast (Monday–Friday) and ask to roll the Matka die when paying — rolling a 6 gets the entire table's breakfast for free."
+      ],
+      "faqs": [
+        {
+          "question": "What time does Dishoom stop serving breakfast?",
+          "answer": "Dishoom serves breakfast daily until 11:45am (from 8:00am Monday to Friday and 9:00am Saturday and Sunday at most cafés). The All-Day Menu begins at 12:00pm."
+        },
+        {
+          "question": "How much is the Dishoom Bacon Naan Roll in 2026?",
+          "answer": "The signature Bacon Naan Roll costs £11.70, while the Bacon & Egg Naan Roll is £13.50, the Double Bacon Naan Roll is £13.90, and the loaded Wrestler's Naan Roll (bacon, sausage, and egg) is £15.20."
+        },
+        {
+          "question": "Is Dishoom House Chai really bottomless at breakfast?",
+          "answer": "Yes. During breakfast service (until 11:45am), House Chai (£4.90) comes with unlimited free refills — simply ask your server for a top-up."
+        },
+        {
+          "question": "What vegetarian, vegan, and halal options are on the Dishoom breakfast menu?",
+          "answer": "Vegetarians can order the Egg Naan Roll (£10.70–£10.90), Akuri spiced scrambled eggs (£12.50), or Kejriwal chilli cheese toast with eggs (£12.90). Vegans have The Vegan Bombay (£17.70) and vegan naan roll options, while Keema Per Eedu (£17.90) uses halal-certified chicken."
+        }
+      ]
+    },
+    "deals": {
+      "floorPrice": "£4.90 (Bottomless Breakfast Chai) / £7.50 (Vada Pau)",
+      "recurringDeals": "Dishoom Matka free-meal dice game (weekdays before 6pm); Bottomless breakfast chai; Meal for a Meal charity",
+      "appRequired": "No (Matka uses a physical keyring)",
+      "loyaltyScheme": "Dishoom Matka keyring (roll a 6 on weekdays before 6pm for a free meal)",
+      "intro": "Dishoom does not run discount codes, student apps, or voucher schemes, but it is famous for one of the UK's most memorable dining perks: the Dishoom Matka dice game, where keyring holders dining weekdays before 6:00pm win their entire meal free if they roll a 6. Combined with bottomless £4.90 breakfast chai, affordable Bombay street-food small plates, and its Meal for a Meal charity pledge, daytime visits deliver the strongest value.",
+      "offers": [
+        {
+          "name": "Dishoom Matka Dice Game (Roll a 6, Eat Free)",
+          "priceText": "100% free meal on a 6 (1-in-6 odds)",
+          "availability": "Weekdays before 6:00pm (groups up to 12, Dishoom & Permit Room)",
+          "requiresApp": false,
+          "details": "Diners holding a Dishoom Matka keyring (gifted to regular guests or requested at reception on a prior visit) can ask to play Matka when settling the bill before 6:00pm on weekdays. Shake the die in the brass pot — roll a 6 and the entire table's bill is on the house."
+        },
+        {
+          "name": "Bottomless House Chai at Breakfast",
+          "priceText": "£4.90 (unlimited refills)",
+          "availability": "Daily until 11:45am",
+          "requiresApp": false,
+          "details": "Enjoy unlimited refills of freshly brewed masala House Chai throughout breakfast service. Dishoom staff also famously serve complimentary warm chai to guests waiting in the evening walk-in queue."
+        },
+        {
+          "name": "Bombay Street-Food Lunch & Breakfast Value",
+          "priceText": "£15–£20 per person",
+          "availability": "Breakfast (until 11:45am) & All-Day Menu (from 12:00pm)",
+          "requiresApp": false,
+          "details": "Keep spend roughly half of a typical £30–£42 dinner by visiting for breakfast (Egg Naan Roll £10.70–£10.90 or Bacon Naan Roll £11.70 + £4.90 bottomless chai) or sharing daytime small plates like Vada Pau (£7.50), Okra Fries (£7.90), Pau Bhaji (£8.70), and 24-hour House Black Daal (£9.90–£11.50)."
+        },
+        {
+          "name": "Meal for a Meal Charity Pledge",
+          "priceText": "1 donated school meal per meal served",
+          "availability": "Daily across all Dishoom cafés & Permit Room venues",
+          "requiresApp": false,
+          "details": "For every meal eaten at Dishoom or Permit Room, the group donates a nutritious school meal to a child in need through Magic Breakfast in the UK and The Akshaya Patra Foundation in India, at no extra charge to diners."
+        }
+      ],
+      "savingTips": [
+        "Ask politely at the front desk during a visit if any Matka keyrings are available — once you have one, plan weekday lunches or early dinners (bill settled before 6:00pm) for a 1-in-6 shot at a completely free meal.",
+        "Book lunch or breakfast online to skip the notorious 30–45 minute evening queues, and build a filling daytime meal around House Black Daal (£9.90–£11.50), Plain or Garlic Naan (£4.70–£5.50), and street-food small plates (£7.50–£8.70).",
+        "Remember that Dishoom adds an optional 12.5% service charge to dine-in bills, so factor that in when budgeting around £15–£20 for breakfast or £28–£42 for dinner."
+      ],
+      "faqs": [
+        {
+          "question": "How does the Dishoom Matka dice game work?",
+          "answer": "If you own a Dishoom Matka keyring and dine in a group of up to 12 people on a weekday, settling your bill before 6:00pm, you can present your keyring and roll a die. Rolling a 6 means your entire meal is free — mathematically equivalent to a 16.7% average discount."
+        },
+        {
+          "question": "How do you get a Dishoom Matka keyring?",
+          "answer": "Dishoom Matka keyrings cannot be bought; they are gifted at the team's discretion to regular guests or diners who ask nicely at reception or chat with their host. You can use the keyring on subsequent weekday visits before 6:00pm at Dishoom cafés and Permit Room."
+        },
+        {
+          "question": "Does Dishoom offer student discounts, Blue Light Card, or voucher codes?",
+          "answer": "No. Dishoom does not participate in student discount schemes (UNiDAYS/Student Beans), Blue Light Card, Tastecard, or third-party voucher codes. The Matka dice game and bottomless breakfast chai are its main money-saving perks."
+        },
+        {
+          "question": "What is Dishoom's Meal for a Meal charity initiative?",
+          "answer": "For every meal served across all Dishoom cafés and Permit Room bars, Dishoom donates a free school meal to a child in the UK via Magic Breakfast or in India via The Akshaya Patra Foundation — with tens of millions of meals donated to date."
+        }
+      ]
+    }
+  }
+}

@@ -1800,6 +1800,128 @@ a.badge:hover {
   color: var(--ink-on-dark-muted);
 }
 
+/* Restaurant Sub-Page Tabs, Deal Cards & Kitchen Caveat Callouts */
+.subpage-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 6px;
+}
+
+.subpage-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 15px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  transition: all 0.15s ease;
+}
+
+.subpage-tab:hover {
+  border-color: var(--brand-emerald);
+  color: var(--brand-emerald);
+  background: var(--brand-emerald-soft);
+}
+
+.subpage-tab.is-active {
+  background: var(--brand-forest);
+  border-color: var(--brand-forest);
+  color: #ffffff;
+}
+
+.kpi-card__val--sm {
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.deal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.deal-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.deal-card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.deal-card__title {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--ink-primary);
+  margin: 0;
+  line-height: 1.25;
+}
+
+.deal-card__price {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--brand-emerald);
+  background: var(--brand-emerald-soft);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.deal-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.deal-card__desc {
+  font-size: 14px;
+  color: var(--ink-secondary);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.caveat-callout {
+  background: #fff7ed;
+  border: 1px solid #fdba74;
+  border-left: 4px solid #c2410c;
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  margin-bottom: 24px;
+}
+
+.caveat-callout__title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 800;
+  color: #9a3412;
+  margin: 0 0 6px;
+}
+
+.caveat-callout__text {
+  font-size: 14.5px;
+  color: #7c2d12;
+  margin: 0;
+  line-height: 1.55;
+}
+
 /* Safe wrapping for long dish names, URLs, and addresses */
 .dish-row__name,
 .dish-row__desc,
@@ -1808,7 +1930,9 @@ a.badge:hover {
 .disclaimer-callout__text,
 .toc-list a,
 .page-band__title,
-.page-band__lead {
+.page-band__lead,
+.deal-card__title,
+.deal-card__desc {
   overflow-wrap: break-word;
 }
 
@@ -1892,8 +2016,12 @@ a.badge:hover {
   .cuisine-card {
     padding: 16px;
   }
-  .cards-grid {
+  .cards-grid,
+  .deal-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .kpi-card__val--sm {
+    font-size: 16px;
   }
   .spotlight {
     padding: 24px 18px;

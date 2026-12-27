@@ -6,6 +6,7 @@ import { validateAll } from './validate-restaurant.mjs';
 const SITE_URL = 'https://menufinder.co.uk';
 const DATA_DIR = path.resolve('data/restaurants');
 const GUIDES_PATH = path.resolve('data/guides.json');
+const SUBPAGES_PATH = path.resolve('data/subpages.json');
 const PUBLIC_DIR = path.resolve('public');
 const DIST_DIR = path.resolve('dist');
 
@@ -76,6 +77,8 @@ const restaurants = fs
 
 const restaurantBySlug = new Map(restaurants.map((r) => [r.slug, r]));
 const rawGuides = JSON.parse(fs.readFileSync(GUIDES_PATH, 'utf8'));
+const subpagesData = fs.existsSync(SUBPAGES_PATH) ? JSON.parse(fs.readFileSync(SUBPAGES_PATH, 'utf8')) : {};
+const subpageSitemapEntries = [];
 
 // Group cuisines
 const cuisineMap = new Map();
@@ -882,11 +885,134 @@ function renderRestaurantCard(r) {
   );
 }
 
+// Shared helpers for restaurant pages and nested sub-pages
+const DIET_SCHEMA_MAP = {
+  V: 'https://schema.org/VegetarianDiet',
+  VG: 'https://schema.org/VeganDiet',
+  GF: 'https://schema.org/GlutenFreeDiet',
+  Halal: 'https://schema.org/HalalDiet',
+};
+
+function renderDishRow(it, id) {
+  const dietBadges = (it.dietary || [])
+    .map((d) => {
+      const cls = d === 'VG' ? 'badge--vg' : d === 'V' ? 'badge--v' : d === 'GF' ? 'badge--gf' : 'badge--cuisine';
+      return `<span class="badge ${cls}">${esc(d)}</span>`;
+    })
+    .join('');
+  const calBadge = it.caloriesText ? `<span class="badge badge--kcal">${esc(it.caloriesText)}</span>` : '';
+  const extraBadges = (it.tags || [])
+    .slice(0, 2)
+    .map((t) => `<span class="badge badge--tag">${esc(t)}</span>`)
+    .join('');
+  const searchText = `${it.name} ${it.description || ''} ${(it.tags || []).join(' ')}`;
+
+  return `<div class="dish-row"
+    data-dish-row
+    data-text="${esc(searchText)}"
+    data-diet="${esc((it.dietary || []).join(','))}"
+    data-kcal="${it.calories ?? 0}"
+    data-price="${it.priceMin ?? 0}">
+    <div>
+      <h3 class="dish-row__name">${esc(it.name)}</h3>
+      ${it.description ? `<p class="dish-row__desc">${esc(it.description)}</p>` : ''}
+      <div class="badges">${calBadge}${dietBadges}${extraBadges}</div>
+    </div>
+    <div class="dish-row__right">
+      <div class="dish-row__price">${esc(it.priceText || 'See in-store')}</div>
+      ${
+        typeof it.priceMin === 'number' && it.priceMin > 0
+          ? `<button class="dish-add-btn" type="button" data-add-dish="${id}" data-dish-name="${esc(it.name)}" data-dish-price="${it.priceMin}" data-dish-kcal="${it.calories ?? 0}">+ Meal</button>`
+          : ''
+      }
+    </div>
+  </div>`;
+}
+
+function renderSubpageTabs(r, sub, activeTab) {
+  if (!sub || (!sub.breakfast && !sub.deals && !sub.vegan)) return '';
+  const tabs = [
+    { key: 'full', label: 'Full Menu', href: `/restaurants/${r.slug}/` },
+    sub.breakfast && { key: 'breakfast', label: 'Breakfast Menu', href: `/restaurants/${r.slug}/breakfast-menu/` },
+    sub.deals && { key: 'deals', label: 'Deals & Saver Menu', href: `/restaurants/${r.slug}/deals/` },
+    sub.vegan && { key: 'vegan', label: 'Vegetarian & Vegan', href: `/restaurants/${r.slug}/vegetarian-vegan/` },
+  ].filter(Boolean);
+
+  return `<nav class="subpage-tabs" aria-label="${esc(r.name)} menu guides">
+    ${tabs
+      .map(
+        (t) =>
+          `<a class="subpage-tab${t.key === activeTab ? ' is-active' : ''}" href="${t.href}"${t.key === activeTab ? ' aria-current="page"' : ''}>${esc(t.label)}</a>`
+      )
+      .join('')}
+  </nav>`;
+}
+
+function renderSubpageSidebarCard(r, sub, activeTab) {
+  if (!sub || (!sub.breakfast && !sub.deals && !sub.vegan)) return '';
+  const links = [
+    { key: 'full', label: `Full ${r.name} Menu`, href: `/restaurants/${r.slug}/`, tag: `${r.stats?.totalItems || 0}` },
+    sub.breakfast && { key: 'breakfast', label: 'Breakfast Menu & Hours', href: `/restaurants/${r.slug}/breakfast-menu/`, tag: sub.breakfast.cutOffTime || 'AM' },
+    sub.deals && { key: 'deals', label: 'Deals & Saver Menu', href: `/restaurants/${r.slug}/deals/`, tag: '£' },
+    sub.vegan && { key: 'vegan', label: 'Vegetarian & Vegan Menu', href: `/restaurants/${r.slug}/vegetarian-vegan/`, tag: `${r.stats?.veganCount || 0} VG` },
+  ].filter((l) => l && l.key !== activeTab);
+
+  if (!links.length) return '';
+  return `<div class="sidebar-card">
+    <div class="sidebar-card__title">More ${esc(r.name)} Guides</div>
+    <ul class="toc-list">
+      ${links.map((l) => `<li><a href="${l.href}">${esc(l.label)}<span>${esc(l.tag)}</span></a></li>`).join('')}
+    </ul>
+  </div>`;
+}
+
+function buildMenuSectionSchema(sections) {
+  return sections.map((sec) => ({
+    '@type': 'MenuSection',
+    name: sec.title,
+    description: sec.description || undefined,
+    hasMenuItem: sec.items.map((it) => {
+      const diets = (it.dietary || []).map((d) => DIET_SCHEMA_MAP[d]).filter(Boolean);
+      const hasMin = typeof it.priceMin === 'number' && it.priceMin > 0;
+      const hasRange = hasMin && typeof it.priceMax === 'number' && it.priceMax > it.priceMin;
+      const offer = hasMin
+        ? {
+            '@type': 'Offer',
+            price: it.priceMin.toFixed(2),
+            priceCurrency: 'GBP',
+            ...(hasRange
+              ? {
+                  priceSpecification: {
+                    '@type': 'PriceSpecification',
+                    minPrice: it.priceMin.toFixed(2),
+                    maxPrice: it.priceMax.toFixed(2),
+                    priceCurrency: 'GBP',
+                  },
+                }
+              : {}),
+          }
+        : undefined;
+      return {
+        '@type': 'MenuItem',
+        name: it.name,
+        description: it.description || undefined,
+        offers: offer,
+        nutrition:
+          typeof it.calories === 'number' && it.calories > 0
+            ? { '@type': 'NutritionInformation', calories: `${it.calories} kcal` }
+            : undefined,
+        suitableForDiet: diets.length ? (diets.length === 1 ? diets[0] : diets) : undefined,
+      };
+    }),
+  }));
+}
+
 // =========================================================================
 // 5. INDIVIDUAL RESTAURANT MENU PAGES (/restaurants/<slug>/)
 // =========================================================================
 for (const r of restaurants) {
   const s = r.stats || {};
+  const sub = subpagesData[r.slug] || null;
   const usedUrls = new Set([`/restaurants/${r.slug}/`]);
   const linkedSummaryHtml = linkText(r.summary, usedUrls, r.cuisineSlug);
   const related = (r.relatedSlugs || [])
@@ -1181,6 +1307,7 @@ for (const r of restaurants) {
       </div>
       <h1 class="page-band__title">${esc(r.name)} Menu, Prices &amp; Calories</h1>
       <p class="page-band__lead">${linkedSummaryHtml}</p>
+      ${renderSubpageTabs(r, sub, 'full')}
 
       <div class="kpi-strip">
         <div class="kpi-card">
@@ -1270,6 +1397,8 @@ for (const r of restaurants) {
           </div>
           <button class="btn btn--sage btn--sm" type="button" data-meal-clear style="display:none;width:100%">Clear Meal</button>
         </div>
+
+        ${renderSubpageSidebarCard(r, sub, 'full')}
 
         <div class="sidebar-card">
           <div class="sidebar-card__title">Jump to Section</div>
@@ -1448,6 +1577,744 @@ for (const r of restaurants) {
       modifiedTime: r.lastVerified,
     })
   );
+}
+
+// =========================================================================
+// 5B. NESTED RESTAURANT SUB-PAGES (/breakfast-menu/, /deals/, /vegetarian-vegan/)
+// =========================================================================
+for (const [slug, sub] of Object.entries(subpagesData)) {
+  const r = restaurantBySlug.get(slug);
+  if (!r) continue;
+  const fullMonth = formatMonthYear(r.lastVerified);
+  const shortMonth = formatShortMonthYear(r.lastVerified);
+  const lastmod = r.lastVerified || latestVerified;
+
+  const renderSubDisclaimer = (extraNote = '') => `
+      <div class="disclaimer-callout" role="note" aria-label="Dietary and allergy disclaimer">
+        <svg class="disclaimer-callout__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+        <div>
+          <span class="disclaimer-callout__label">Dietary, Allergy &amp; Price Disclaimer</span>
+          <p class="disclaimer-callout__text">
+            Menu items, GBP prices, calorie figures, and dietary tags (V, VG, GF) are compiled for reference only and may vary by UK branch or delivery app. ${extraNote ? `${esc(extraNote)} ` : ''}Commercial kitchens carry a risk of cross-contamination — if you have severe allergies, intolerances, or coeliac disease, please verify all ingredients, fryers, and allergens directly with ${esc(r.name)} staff or their official allergen guide before ordering.
+          </p>
+        </div>
+      </div>`;
+
+  const renderFlagCta = () => `
+        <div class="editorial-box" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px">
+          <div>
+            <strong style="color:var(--ink-primary)">Spotted a price or deal change at ${esc(r.name)}?</strong>
+            <span style="color:var(--ink-secondary);font-size:14px"> Verified ${formatDate(r.lastVerified)} — flag an update in 5 seconds.</span>
+          </div>
+          <a class="btn btn--outline btn--sm" href="/submit/?chain=${encodeURIComponent(r.slug)}&amp;name=${encodeURIComponent(r.name)}">Flag a Price Change →</a>
+        </div>`;
+
+  const renderFaqBlock = (title, faqs, usedUrls) =>
+    faqs?.length
+      ? `<section class="menu-section" id="faqs">
+          <div class="menu-section__head">
+            <h2 class="menu-section__title">${esc(title)}</h2>
+            <span class="menu-section__count">${faqs.length} questions</span>
+          </div>
+          <div class="faq-list">
+            ${faqs
+              .map(
+                (f, idx) => `<details class="faq-item"${idx === 0 ? ' open' : ''}>
+                  <summary>${esc(f.question)}</summary>
+                  <p>${linkText(f.answer, usedUrls, r.cuisineSlug)}</p>
+                </details>`
+              )
+              .join('')}
+          </div>
+        </section>`
+      : '';
+
+  const renderMealBuilderSidebar = () => `
+        <div class="sidebar-card sidebar-card--dark">
+          <div class="sidebar-card__title">Meal &amp; Calorie Builder</div>
+          <p class="meal-builder__empty" data-meal-empty>Tap <strong>+ Meal</strong> on any dish to calculate your estimated UK bill and total calories.</p>
+          <div class="meal-builder__items" data-meal-items></div>
+          <div class="meal-builder__totals" data-meal-totals style="display:none">
+            <div>
+              <div class="meal-builder__total-label">Est. Total</div>
+              <div class="meal-builder__total-val" data-meal-cost>£0.00</div>
+            </div>
+            <div>
+              <div class="meal-builder__total-label">Calories</div>
+              <div class="meal-builder__total-val" data-meal-kcal>0 kcal</div>
+            </div>
+          </div>
+          <button class="btn btn--sage btn--sm" type="button" data-meal-clear style="display:none;width:100%">Clear Meal</button>
+        </div>`;
+
+  // --- 1. BREAKFAST MENU SUB-PAGE (/restaurants/<slug>/breakfast-menu/) ---
+  if (sub.breakfast) {
+    const bf = sub.breakfast;
+    const canonicalPath = `/restaurants/${r.slug}/breakfast-menu/`;
+    const usedUrls = new Set([canonicalPath, `/restaurants/${r.slug}/`]);
+
+    const bfSections = (r.sections || []).filter((sec) => /breakfast|morning/i.test(`${sec.id} ${sec.title}`));
+    const coffeeSections = (r.sections || []).filter(
+      (sec) => !bfSections.includes(sec) && /hot coffee|hot drinks|chai|espresso/i.test(sec.title)
+    );
+    const displaySections = [...bfSections, ...coffeeSections.slice(0, 1)];
+    const bfItems = bfSections.flatMap((sec) => sec.items || []);
+    const allDisplayedItems = displaySections.flatMap((sec) => sec.items || []);
+    const bfKcalList = bfItems.map((it) => it.calories).filter((c) => typeof c === 'number' && c >= 20);
+    const bfAvgKcal = bfKcalList.length ? Math.round(bfKcalList.reduce((a, b) => a + b, 0) / bfKcalList.length) : null;
+
+    let counter = 0;
+    const sectionsHtml = displaySections
+      .map((sec) => {
+        const itemsHtml = sec.items
+          .map((it) => {
+            counter++;
+            return renderDishRow(it, `${r.slug}-bf-${counter}`);
+          })
+          .join('');
+        return `<section class="menu-section" id="${esc(sec.id)}" data-menu-section>
+          <div class="menu-section__head">
+            <h2 class="menu-section__title">${esc(sec.title)}</h2>
+            <span class="menu-section__count">${sec.items.length} ${sec.items.length === 1 ? 'item' : 'items'}</span>
+          </div>
+          ${sec.description ? `<p class="menu-section__desc">${esc(sec.description)}</p>` : ''}
+          <div class="dish-list">${itemsHtml}</div>
+        </section>`;
+      })
+      .join('');
+
+    const dealsHtml = bf.deals?.length
+      ? `<section class="menu-section" id="breakfast-deals">
+          <div class="menu-section__head">
+            <h2 class="menu-section__title">${esc(r.name)} Breakfast Deals &amp; Bundles</h2>
+            <span class="menu-section__count">${bf.deals.length} morning offers</span>
+          </div>
+          <div class="deal-grid">
+            ${bf.deals
+              .map(
+                (d) => `<article class="deal-card">
+                  <div class="deal-card__head">
+                    <h3 class="deal-card__title">${esc(d.title)}</h3>
+                    <span class="deal-card__price">${esc(d.price)}</span>
+                  </div>
+                  <p class="deal-card__desc">${esc(d.details)}</p>
+                </article>`
+              )
+              .join('')}
+          </div>
+        </section>`
+      : '';
+
+    const tipsHtml = bf.tips?.length
+      ? `<section class="editorial-box" id="breakfast-tips">
+          <h2>Morning Ordering Tips for ${esc(r.name)} UK</h2>
+          <ul>${bf.tips.map((t) => `<li>${linkText(t, usedUrls, r.cuisineSlug)}</li>`).join('')}</ul>
+        </section>`
+      : '';
+
+    const bodyHtml = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">MenuFinder</a><span>/</span>
+          <a href="/restaurants/">Restaurants</a><span>/</span>
+          <a href="/restaurants/${r.slug}/">${esc(r.name)}</a><span>/</span>
+          <span>Breakfast Menu</span>
+        </nav>
+        <div class="badges" style="margin-bottom:12px">
+          <a class="badge badge--tier" href="/restaurants/${r.slug}/">${esc(r.name)} · Breakfast</a>
+          <time class="badge badge--verified" datetime="${esc(r.lastVerified)}">Prices verified ${fullMonth}</time>
+        </div>
+        <h1 class="page-band__title">${esc(r.name)} Breakfast Menu, Hours &amp; Prices</h1>
+        <p class="page-band__lead">${linkText(bf.intro, usedUrls, r.cuisineSlug)}</p>
+        ${renderSubpageTabs(r, sub, 'breakfast')}
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-card__label">Serving Hours</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(bf.servingHours)}</div>
+            <div class="kpi-card__sub">Cut-off: ${esc(bf.cutOffTime)}</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Cheapest Hot Breakfast</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(bf.cheapestHotItem)}</div>
+            <div class="kpi-card__sub">UK branch prices may vary</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Breakfast Bundle</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(bf.bundlePrice)}</div>
+            <div class="kpi-card__sub">Morning meal deal value</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Morning Items Listed</div>
+            <div class="kpi-card__val">${bfItems.length}</div>
+            <div class="kpi-card__sub">${bfAvgKcal ? `Avg ${bfAvgKcal} kcal per item` : `Verified ${shortMonth}`}</div>
+          </div>
+        </div>
+
+        ${renderSubDisclaimer('Breakfast serving times and delivery cut-off windows can vary by UK branch.')}
+      </div>
+    </section>
+
+    <div data-menu-page>
+      <div class="menu-toolbar">
+        <div class="container menu-toolbar__inner">
+          <div class="menu-search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" data-dish-search placeholder="Search ${esc(r.name)} breakfast items..." aria-label="Search breakfast items">
+          </div>
+          <div class="filter-pills">
+            <button class="filter-pill is-active" type="button" data-dish-filter="all">All</button>
+            <button class="filter-pill" type="button" data-dish-filter="V">Vegetarian</button>
+            <button class="filter-pill" type="button" data-dish-filter="VG">Vegan</button>
+            <button class="filter-pill" type="button" data-dish-filter="GF">Gluten-Free</button>
+            <button class="filter-pill" type="button" data-dish-filter="under600">≤ 600 kcal</button>
+            <button class="filter-pill" type="button" data-dish-filter="under12">≤ £12</button>
+          </div>
+          <div class="filter-count" data-dish-count>Showing ${allDisplayedItems.length} of ${allDisplayedItems.length} dishes</div>
+        </div>
+      </div>
+
+      <div class="container menu-layout">
+        <div>
+          ${dealsHtml}
+          ${sectionsHtml}
+          ${renderFlagCta()}
+          ${tipsHtml}
+          ${renderFaqBlock(`${r.name} Breakfast FAQs`, bf.faqs, usedUrls)}
+        </div>
+        <aside class="sidebar" aria-label="Breakfast tools and navigation">
+          ${renderMealBuilderSidebar()}
+          ${renderSubpageSidebarCard(r, sub, 'breakfast')}
+          <div class="sidebar-card">
+            <div class="sidebar-card__title">Jump to Section</div>
+            <ul class="toc-list">
+              ${bf.deals?.length ? `<li><a href="#breakfast-deals">Breakfast Deals<span>${bf.deals.length}</span></a></li>` : ''}
+              ${displaySections.map((sec) => `<li><a href="#${esc(sec.id)}">${esc(sec.title)}<span>${sec.items.length}</span></a></li>`).join('')}
+              ${bf.tips?.length ? `<li><a href="#breakfast-tips">Ordering Tips<span>${bf.tips.length}</span></a></li>` : ''}
+              ${bf.faqs?.length ? `<li><a href="#faqs">Breakfast FAQs<span>${bf.faqs.length}</span></a></li>` : ''}
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>`;
+
+    const bfTitle = (() => {
+      const full = `${r.name} Breakfast Menu, Hours & Prices (2026) | MenuFinder`;
+      return full.length <= 68 ? full : `${r.name} Breakfast Menu, Hours & Prices (2026)`;
+    })();
+    const bfDesc = (() => {
+      const full = `${r.name} UK breakfast menu, serving hours (${bf.servingHours}) & prices. Verified ${fullMonth}: cheapest hot item ${bf.cheapestHotItem}, bundles ${bf.bundlePrice}.`;
+      if (full.length <= 160) return full;
+      const med = `${r.name} UK breakfast menu & prices (cut-off ${bf.cutOffTime}). Verified ${shortMonth}: ${bf.cheapestHotItem}, bundles ${bf.bundlePrice}, plus kcal.`;
+      return med.length <= 160 ? med : `${r.name} UK breakfast menu, cut-off time (${bf.cutOffTime}), prices & calories. Verified ${shortMonth}.`;
+    })();
+
+    const jsonLd = [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: bfTitle,
+        url: `${SITE_URL}${canonicalPath}`,
+        inLanguage: 'en-GB',
+        dateModified: r.lastVerified,
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'Restaurants', item: `${SITE_URL}/restaurants/` },
+          { '@type': 'ListItem', position: 3, name: r.name, item: `${SITE_URL}/restaurants/${r.slug}/` },
+          { '@type': 'ListItem', position: 4, name: 'Breakfast Menu', item: `${SITE_URL}${canonicalPath}` },
+        ],
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Restaurant',
+        name: r.name,
+        servesCuisine: r.cuisine,
+        priceRange: r.priceTier,
+        url: `${SITE_URL}/restaurants/${r.slug}/`,
+        hasMenu: {
+          '@type': 'Menu',
+          name: `${r.name} UK Breakfast Menu`,
+          url: `${SITE_URL}${canonicalPath}`,
+          inLanguage: 'en-GB',
+          hasMenuSection: buildMenuSectionSchema(displaySections),
+        },
+      },
+      ...(bf.faqs?.length
+        ? [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: bf.faqs.map((f) => ({
+                '@type': 'Question',
+                name: f.question,
+                acceptedAnswer: { '@type': 'Answer', text: f.answer },
+              })),
+            },
+          ]
+        : []),
+    ];
+
+    writePage(
+      `restaurants/${r.slug}/breakfast-menu/index.html`,
+      renderLayout({
+        title: bfTitle,
+        description: bfDesc,
+        canonicalPath,
+        activeNav: 'restaurants',
+        jsonLd,
+        bodyHtml,
+        modifiedTime: r.lastVerified,
+      })
+    );
+    subpageSitemapEntries.push({ url: canonicalPath, lastmod });
+  }
+
+  // --- 2. DEALS & SAVER MENU SUB-PAGE (/restaurants/<slug>/deals/) ---
+  if (sub.deals) {
+    const dl = sub.deals;
+    const canonicalPath = `/restaurants/${r.slug}/deals/`;
+    const usedUrls = new Set([canonicalPath, `/restaurants/${r.slug}/`]);
+
+    // Pull cheapest regular food items (≤ £10) from the chain's verified menu
+    const valueItems = (r.sections || [])
+      .flatMap((sec) =>
+        (sec.items || []).map((it) => ({ secTitle: sec.title, it }))
+      )
+      .filter(
+        ({ secTitle, it }) =>
+          typeof it.priceMin === 'number' &&
+          it.priceMin > 0 &&
+          it.priceMin <= 10 &&
+          !/dip|sauce|extra|topping|condiment/i.test(secTitle)
+      )
+      .sort((a, b) => a.it.priceMin - b.it.priceMin)
+      .slice(0, 12);
+
+    let counter = 0;
+    const valueItemsHtml = valueItems.length
+      ? `<section class="menu-section" id="cheapest-items" data-menu-section>
+          <div class="menu-section__head">
+            <h2 class="menu-section__title">Cheapest ${esc(r.name)} Menu Items (Under £10)</h2>
+            <span class="menu-section__count">${valueItems.length} picks</span>
+          </div>
+          <p class="menu-section__desc">Lowest-priced regular items currently listed on MenuFinder's <a class="inline-link" href="/restaurants/${r.slug}/">full ${esc(r.name)} UK menu</a>.</p>
+          <div class="dish-list">
+            ${valueItems
+              .map(({ it }) => {
+                counter++;
+                return renderDishRow(it, `${r.slug}-dl-${counter}`);
+              })
+              .join('')}
+          </div>
+        </section>`
+      : '';
+
+    const offersHtml = dl.offers?.length
+      ? `<section class="menu-section" id="current-offers">
+          <div class="menu-section__head">
+            <h2 class="menu-section__title">Current ${esc(r.name)} UK Deals &amp; Offers</h2>
+            <span class="menu-section__count">${dl.offers.length} active deals</span>
+          </div>
+          <div class="deal-grid">
+            ${dl.offers
+              .map(
+                (o) => `<article class="deal-card">
+                  <div class="deal-card__head">
+                    <h3 class="deal-card__title">${esc(o.name)}</h3>
+                    <span class="deal-card__price">${esc(o.priceText)}</span>
+                  </div>
+                  <div class="deal-card__meta">
+                    <span class="badge badge--tag">${esc(o.availability)}</span>
+                    <span class="badge ${o.requiresApp ? 'badge--cuisine' : 'badge--vg'}">${o.requiresApp ? 'App / Code Required' : 'Available In-Store'}</span>
+                  </div>
+                  <p class="deal-card__desc">${esc(o.details)}</p>
+                </article>`
+              )
+              .join('')}
+          </div>
+        </section>`
+      : '';
+
+    const tipsHtml = dl.savingTips?.length
+      ? `<section class="editorial-box" id="saving-tips">
+          <h2>How to Save Money at ${esc(r.name)} UK</h2>
+          <ul>${dl.savingTips.map((t) => `<li>${linkText(t, usedUrls, r.cuisineSlug)}</li>`).join('')}</ul>
+        </section>`
+      : '';
+
+    const bodyHtml = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">MenuFinder</a><span>/</span>
+          <a href="/restaurants/">Restaurants</a><span>/</span>
+          <a href="/restaurants/${r.slug}/">${esc(r.name)}</a><span>/</span>
+          <span>Deals &amp; Offers</span>
+        </nav>
+        <div class="badges" style="margin-bottom:12px">
+          <a class="badge badge--tier" href="/restaurants/${r.slug}/">${esc(r.name)} · Deals &amp; Savers</a>
+          <time class="badge badge--verified" datetime="${esc(r.lastVerified)}">Deals verified ${fullMonth}</time>
+        </div>
+        <h1 class="page-band__title">${esc(r.name)} Deals, Saver Menu &amp; App Offers</h1>
+        <p class="page-band__lead">${linkText(dl.intro, usedUrls, r.cuisineSlug)}</p>
+        ${renderSubpageTabs(r, sub, 'deals')}
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-card__label">Saver Floor Price</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(dl.floorPrice)}</div>
+            <div class="kpi-card__sub">Entry-level UK menu price</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Recurring Deals</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(dl.recurringDeals)}</div>
+            <div class="kpi-card__sub">Weekly &amp; set-menu offers</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">App Codes Required?</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(dl.appRequired)}</div>
+            <div class="kpi-card__sub">How to redeem in the UK</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Loyalty Scheme</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(dl.loyaltyScheme)}</div>
+            <div class="kpi-card__sub">Rewards &amp; member perks</div>
+          </div>
+        </div>
+
+        ${renderSubDisclaimer('Promotional prices, weekday clubs, and app vouchers vary by participating UK branch and exclude most airports or motorway service stations.')}
+      </div>
+    </section>
+
+    <div data-menu-page>
+      <div class="container menu-layout" style="padding-top:28px">
+        <div>
+          ${offersHtml}
+          ${valueItemsHtml}
+          ${renderFlagCta()}
+          ${tipsHtml}
+          ${renderFaqBlock(`${r.name} Deals &amp; Loyalty FAQs`, dl.faqs, usedUrls)}
+        </div>
+        <aside class="sidebar" aria-label="Deals tools and navigation">
+          ${renderMealBuilderSidebar()}
+          ${renderSubpageSidebarCard(r, sub, 'deals')}
+          <div class="sidebar-card">
+            <div class="sidebar-card__title">Jump to Section</div>
+            <ul class="toc-list">
+              ${dl.offers?.length ? `<li><a href="#current-offers">Current Offers<span>${dl.offers.length}</span></a></li>` : ''}
+              ${valueItems.length ? `<li><a href="#cheapest-items">Cheapest Items<span>${valueItems.length}</span></a></li>` : ''}
+              ${dl.savingTips?.length ? `<li><a href="#saving-tips">Money-Saving Tips<span>${dl.savingTips.length}</span></a></li>` : ''}
+              ${dl.faqs?.length ? `<li><a href="#faqs">Deals FAQs<span>${dl.faqs.length}</span></a></li>` : ''}
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>`;
+
+    const dlTitle = (() => {
+      const full = `${r.name} Deals, Saver Menu & App Offers (2026) | MenuFinder`;
+      return full.length <= 68 ? full : `${r.name} Deals, Saver Menu & Offers (2026)`;
+    })();
+    const dlDesc = (() => {
+      const full = `${r.name} UK deals, saver menu (from ${dl.floorPrice}), app offers & ${dl.loyaltyScheme}. Verified ${fullMonth}: ${dl.recurringDeals}.`;
+      if (full.length <= 160) return full;
+      const med = `${r.name} UK deals & saver menu from ${dl.floorPrice}. Verified ${shortMonth}: recurring weekday offers, app codes & ${dl.loyaltyScheme}.`;
+      return med.length <= 160 ? med : `${r.name} UK deals, saver menu prices, weekday offers & loyalty perks. Verified ${shortMonth}.`;
+    })();
+
+    const jsonLd = [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: dlTitle,
+        url: `${SITE_URL}${canonicalPath}`,
+        inLanguage: 'en-GB',
+        dateModified: r.lastVerified,
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'Restaurants', item: `${SITE_URL}/restaurants/` },
+          { '@type': 'ListItem', position: 3, name: r.name, item: `${SITE_URL}/restaurants/${r.slug}/` },
+          { '@type': 'ListItem', position: 4, name: 'Deals & Offers', item: `${SITE_URL}${canonicalPath}` },
+        ],
+      },
+      ...(dl.faqs?.length
+        ? [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: dl.faqs.map((f) => ({
+                '@type': 'Question',
+                name: f.question,
+                acceptedAnswer: { '@type': 'Answer', text: f.answer },
+              })),
+            },
+          ]
+        : []),
+    ];
+
+    writePage(
+      `restaurants/${r.slug}/deals/index.html`,
+      renderLayout({
+        title: dlTitle,
+        description: dlDesc,
+        canonicalPath,
+        activeNav: 'restaurants',
+        jsonLd,
+        bodyHtml,
+        modifiedTime: r.lastVerified,
+      })
+    );
+    subpageSitemapEntries.push({ url: canonicalPath, lastmod });
+  }
+
+  // --- 3. VEGETARIAN & VEGAN SUB-PAGE (/restaurants/<slug>/vegetarian-vegan/) ---
+  if (sub.vegan) {
+    const vg = sub.vegan;
+    const canonicalPath = `/restaurants/${r.slug}/vegetarian-vegan/`;
+    const usedUrls = new Set([canonicalPath, `/restaurants/${r.slug}/`]);
+
+    const vegSections = (r.sections || [])
+      .map((sec) => ({
+        ...sec,
+        items: (sec.items || []).filter((it) => {
+          const d = it.dietary || [];
+          return d.includes('V') || d.includes('VG');
+        }),
+      }))
+      .filter((sec) => sec.items.length > 0);
+
+    const allVegItems = vegSections.flatMap((sec) => sec.items);
+    const vCount = allVegItems.filter((it) => (it.dietary || []).includes('V')).length;
+    const vgCount = allVegItems.filter((it) => (it.dietary || []).includes('VG')).length;
+    const under600Veggie = allVegItems.filter((it) => typeof it.calories === 'number' && it.calories > 0 && it.calories <= 600).length;
+
+    const NON_MAIN_SEC_RE = /drink|beverage|coffee|tea|iced|cold|dip|sauce|extra|side|dessert|sweet|cake|pastry|cookie|kids/i;
+    const vegMainItems = vegSections
+      .filter((sec) => !NON_MAIN_SEC_RE.test(sec.title))
+      .flatMap((sec) => sec.items);
+    const meatFreeMainsCount = vegMainItems.length || allVegItems.length;
+
+    const cheapestVeganFood =
+      vegSections
+        .filter((sec) => !NON_MAIN_SEC_RE.test(sec.title))
+        .flatMap((sec) => sec.items)
+        .filter((it) => (it.dietary || []).includes('VG') && typeof it.priceMin === 'number' && it.priceMin > 0)
+        .sort((a, b) => a.priceMin - b.priceMin)[0] ||
+      vegSections
+        .filter((sec) => !/drink|beverage|coffee|tea|iced|cold|dip|sauce|extra/i.test(sec.title))
+        .flatMap((sec) => sec.items)
+        .filter((it) => (it.dietary || []).includes('VG') && typeof it.priceMin === 'number' && it.priceMin > 0)
+        .sort((a, b) => a.priceMin - b.priceMin)[0] ||
+      allVegItems
+        .filter((it) => (it.dietary || []).includes('VG') && typeof it.priceMin === 'number' && it.priceMin > 0)
+        .sort((a, b) => a.priceMin - b.priceMin)[0] ||
+      null;
+
+    const cheapestVeganLabel = cheapestVeganFood
+      ? `${cheapestVeganFood.name} (${cheapestVeganFood.priceText || `£${cheapestVeganFood.priceMin.toFixed(2)}`})`
+      : 'Check in-store options';
+
+    let counter = 0;
+    const sectionsHtml = vegSections
+      .map((sec) => {
+        const itemsHtml = sec.items
+          .map((it) => {
+            counter++;
+            return renderDishRow(it, `${r.slug}-vg-${counter}`);
+          })
+          .join('');
+        return `<section class="menu-section" id="${esc(sec.id)}" data-menu-section>
+          <div class="menu-section__head">
+            <h2 class="menu-section__title">${esc(sec.title)}</h2>
+            <span class="menu-section__count">${sec.items.length} ${sec.items.length === 1 ? 'item' : 'items'}</span>
+          </div>
+          <div class="dish-list">${itemsHtml}</div>
+        </section>`;
+      })
+      .join('');
+
+    const tipsHtml = vg.orderingTips?.length
+      ? `<section class="editorial-box" id="vegan-tips">
+          <h2>Vegetarian &amp; Vegan Ordering Tips at ${esc(r.name)}</h2>
+          <ul>${vg.orderingTips.map((t) => `<li>${linkText(t, usedUrls, r.cuisineSlug)}</li>`).join('')}</ul>
+        </section>`
+      : '';
+
+    const bodyHtml = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">MenuFinder</a><span>/</span>
+          <a href="/restaurants/">Restaurants</a><span>/</span>
+          <a href="/restaurants/${r.slug}/">${esc(r.name)}</a><span>/</span>
+          <span>Vegetarian &amp; Vegan Menu</span>
+        </nav>
+        <div class="badges" style="margin-bottom:12px">
+          <a class="badge badge--tier" href="/restaurants/${r.slug}/">${esc(r.name)} · Veggie &amp; Vegan</a>
+          <time class="badge badge--verified" datetime="${esc(r.lastVerified)}">Prices verified ${fullMonth}</time>
+        </div>
+        <h1 class="page-band__title">${esc(r.name)} Vegetarian &amp; Vegan Menu, Prices &amp; Calories</h1>
+        <p class="page-band__lead">${linkText(vg.intro, usedUrls, r.cuisineSlug)}</p>
+        ${renderSubpageTabs(r, sub, 'vegan')}
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-card__label">Meat-Free &amp; Vegan</div>
+            <div class="kpi-card__val">${allVegItems.length} items</div>
+            <div class="kpi-card__sub">${meatFreeMainsCount} mains · ${vgCount} vegan (VG) · ${vCount} veggie (V)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Cheapest Vegan Main</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(cheapestVeganLabel)}</div>
+            <div class="kpi-card__sub">Lowest-priced VG main on menu</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Kitchen &amp; Fryer Note</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(vg.caveatShort)}</div>
+            <div class="kpi-card__sub">${esc(vg.certification)}</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Lighter Veggie Picks</div>
+            <div class="kpi-card__val">${under600Veggie} items</div>
+            <div class="kpi-card__sub">≤ 600 kcal meat-free options</div>
+          </div>
+        </div>
+
+        ${renderSubDisclaimer('Cross-contamination, shared fryers, grills, and ovens vary by UK branch — always check cooking methods in-store before ordering.')}
+      </div>
+    </section>
+
+    <div data-menu-page>
+      <div class="menu-toolbar">
+        <div class="container menu-toolbar__inner">
+          <div class="menu-search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" data-dish-search placeholder="Search ${esc(r.name)} veggie &amp; vegan dishes..." aria-label="Search vegetarian and vegan dishes">
+          </div>
+          <div class="filter-pills">
+            <button class="filter-pill is-active" type="button" data-dish-filter="all">All Meat-Free</button>
+            <button class="filter-pill" type="button" data-dish-filter="VG">Vegan Only (VG)</button>
+            <button class="filter-pill" type="button" data-dish-filter="V">Vegetarian (V)</button>
+            <button class="filter-pill" type="button" data-dish-filter="GF">Gluten-Free</button>
+            <button class="filter-pill" type="button" data-dish-filter="under600">≤ 600 kcal</button>
+            <button class="filter-pill" type="button" data-dish-filter="under12">≤ £12</button>
+          </div>
+          <div class="filter-count" data-dish-count>Showing ${allVegItems.length} of ${allVegItems.length} dishes</div>
+        </div>
+      </div>
+
+      <div class="container menu-layout">
+        <div>
+          <div class="caveat-callout" id="kitchen-caveats" role="note">
+            <h2 class="caveat-callout__title">Cross-Contamination &amp; Kitchen Caveats (${esc(r.name)} UK)</h2>
+            <p class="caveat-callout__text">${esc(vg.cookingCaveats)}</p>
+          </div>
+          ${sectionsHtml}
+          ${renderFlagCta()}
+          ${tipsHtml}
+          ${renderFaqBlock(`${r.name} Vegetarian &amp; Vegan FAQs`, vg.faqs, usedUrls)}
+        </div>
+        <aside class="sidebar" aria-label="Vegetarian and vegan menu tools">
+          ${renderMealBuilderSidebar()}
+          ${renderSubpageSidebarCard(r, sub, 'vegan')}
+          <div class="sidebar-card">
+            <div class="sidebar-card__title">Jump to Section</div>
+            <ul class="toc-list">
+              <li><a href="#kitchen-caveats">Kitchen &amp; Fryer Notes<span>!</span></a></li>
+              ${vegSections.map((sec) => `<li><a href="#${esc(sec.id)}">${esc(sec.title)}<span>${sec.items.length}</span></a></li>`).join('')}
+              ${vg.orderingTips?.length ? `<li><a href="#vegan-tips">Ordering Tips<span>${vg.orderingTips.length}</span></a></li>` : ''}
+              ${vg.faqs?.length ? `<li><a href="#faqs">Veggie &amp; Vegan FAQs<span>${vg.faqs.length}</span></a></li>` : ''}
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>`;
+
+    const vgTitle = (() => {
+      const full = `${r.name} Vegetarian & Vegan Menu, Prices & Calories (2026) | MenuFinder`;
+      if (full.length <= 68) return full;
+      const med = `${r.name} Vegetarian & Vegan Menu & Prices (2026) | MenuFinder`;
+      return med.length <= 68 ? med : `${r.name} Vegetarian & Vegan Menu & Prices (2026)`;
+    })();
+    const vgDesc = (() => {
+      const full = `${r.name} UK vegetarian & vegan menu (${allVegItems.length} meat-free items, ${vgCount} vegan) with prices & calories. Verified ${fullMonth}: ${cheapestVeganLabel} + fryer notes.`;
+      if (esc(full).length <= 160) return full;
+      const med = `${r.name} UK vegan & vegetarian menu (${vgCount} VG, ${allVegItems.length} meat-free) with prices & calories. Verified ${shortMonth}, plus fryer caveats.`;
+      return esc(med).length <= 160 ? med : `${r.name} UK vegetarian & vegan menu with prices, calories & fryer caveats. Verified ${shortMonth}.`;
+    })();
+
+    const jsonLd = [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: vgTitle,
+        url: `${SITE_URL}${canonicalPath}`,
+        inLanguage: 'en-GB',
+        dateModified: r.lastVerified,
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'Restaurants', item: `${SITE_URL}/restaurants/` },
+          { '@type': 'ListItem', position: 3, name: r.name, item: `${SITE_URL}/restaurants/${r.slug}/` },
+          { '@type': 'ListItem', position: 4, name: 'Vegetarian & Vegan Menu', item: `${SITE_URL}${canonicalPath}` },
+        ],
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Restaurant',
+        name: r.name,
+        servesCuisine: r.cuisine,
+        priceRange: r.priceTier,
+        url: `${SITE_URL}/restaurants/${r.slug}/`,
+        hasMenu: {
+          '@type': 'Menu',
+          name: `${r.name} UK Vegetarian & Vegan Menu`,
+          url: `${SITE_URL}${canonicalPath}`,
+          inLanguage: 'en-GB',
+          hasMenuSection: buildMenuSectionSchema(vegSections),
+        },
+      },
+      ...(vg.faqs?.length
+        ? [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: vg.faqs.map((f) => ({
+                '@type': 'Question',
+                name: f.question,
+                acceptedAnswer: { '@type': 'Answer', text: f.answer },
+              })),
+            },
+          ]
+        : []),
+    ];
+
+    writePage(
+      `restaurants/${r.slug}/vegetarian-vegan/index.html`,
+      renderLayout({
+        title: vgTitle,
+        description: vgDesc,
+        canonicalPath,
+        activeNav: 'restaurants',
+        jsonLd,
+        bodyHtml,
+        modifiedTime: r.lastVerified,
+      })
+    );
+    subpageSitemapEntries.push({ url: canonicalPath, lastmod });
+  }
 }
 
 // =========================================================================
@@ -2198,6 +3065,7 @@ const sitemapEntries = [
   { url: '/privacy-policy/', lastmod: latestVerified },
   ...cuisines.map((c) => ({ url: `/cuisines/${c.slug}/`, lastmod: latestVerified })),
   ...restaurants.map((r) => ({ url: `/restaurants/${r.slug}/`, lastmod: r.lastVerified || latestVerified })),
+  ...subpageSitemapEntries,
   ...guides.map((g) => ({ url: `/guides/${g.slug}/`, lastmod: g.published || latestVerified })),
 ];
 const urls = sitemapEntries.map((e) => e.url);
@@ -2265,5 +3133,5 @@ const redirectLines = [
 writePage('_redirects', redirectLines.join('\n') + '\n');
 
 console.log(
-  `✓ Built MenuFinder static site into dist/ — ${urls.length} pages, ${restaurants.length} chains, ${totalDishes} dishes, ${cuisines.length} cuisine hubs, ${guides.length} guides.`
+  `✓ Built MenuFinder static site into dist/ — ${urls.length} pages (${subpageSitemapEntries.length} sub-pages), ${restaurants.length} chains, ${totalDishes} dishes, ${cuisines.length} cuisine hubs, ${guides.length} guides.`
 );
