@@ -1,0 +1,787 @@
+{
+  "slug": "paultons-park",
+  "legacySlug": null,
+  "name": "Paultons Park",
+  "cuisine": "Theme Parks & Attractions",
+  "cuisineSlug": "theme-parks",
+  "subCuisines": [
+    "Theme Park Dining",
+    "Peppa Pig World",
+    "American Diner",
+    "Family Café"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£18",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Paultons Park & Peppa Pig World Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore Paultons Park & Peppa Pig World 2026 dining menus: Wild Forest Restaurant, Route 83 Diner, Daddy Pig's Café, kids' meals, calories & picnic policy.",
+  "summary": "Paultons Park in the New Forest — home to Peppa Pig World, Tornado Springs, Lost Kingdom, and Valgard — offers over a dozen family-friendly eateries including Wild Forest Family Restaurant, Route 83 Diner (succeeding the park's classic Railroad Diner style), Daddy Pig's Café and Miss Rabbit's Ice Cream Parlour in Peppa Pig World, The Hay Barn, Fish & Chips, and Lost Kingdom/Base Camp kiosks. Exact calorie and dietary labels (including Halal, vegetarian, and vegan) are published online; GBP prices below reflect indicative UK theme park ranges confirmed on in-park boards and the Paultons Park app.",
+  "sections": [
+    {
+      "id": "wild-forest-family-restaurant",
+      "title": "Wild Forest Family Restaurant",
+      "description": "Relaxed woodland-themed sit-down restaurant near the main entrance serving breakfast baps, jacket potatoes, flatbreads, wraps, and burgers. Exact kcal verified from Paultons Park's official 2026 nutrition guide.",
+      "items": [
+        {
+          "name": "Toasted Rustic White Bacon Bap",
+          "description": "Breakfast bap filled with smoked back bacon.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "301 kcal",
+          "calories": 301,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Wild Forest"
+          ]
+        },
+        {
+          "name": "Toasted Rustic White Cumberland Sausage Bap",
+          "description": "Warm breakfast bap filled with Cumberland sausages.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "565 kcal",
+          "calories": 565,
+          "dietary": [],
+          "tags": [
+            "Breakfast",
+            "Wild Forest"
+          ]
+        },
+        {
+          "name": "Toasted Rustic White Veggie Sausage Bap",
+          "description": "Warm breakfast bap filled with vegetarian sausages.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "449 kcal",
+          "calories": 449,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Wild Forest"
+          ]
+        },
+        {
+          "name": "Jacket Potato with Cheddar Cheese",
+          "description": "Baked jacket potato with grated cheese and colourful Wild Forest side salad.",
+          "priceText": "£8.50–£9.95",
+          "priceMin": 8.5,
+          "priceMax": 9.95,
+          "caloriesText": "535 kcal",
+          "calories": 535,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Wild Forest"
+          ]
+        },
+        {
+          "name": "Jacket Potato with Baked Beans",
+          "description": "Baked jacket potato with baked beans and Wild Forest side salad.",
+          "priceText": "£8.50–£9.50",
+          "priceMin": 8.5,
+          "priceMax": 9.5,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Wild Forest"
+          ]
+        },
+        {
+          "name": "Jacket Potato with Beef Chilli",
+          "description": "Baked jacket potato topped with beef chilli and served with Wild Forest side salad.",
+          "priceText": "£9.50–£10.95",
+          "priceMin": 9.5,
+          "priceMax": 10.95,
+          "caloriesText": "494 kcal",
+          "calories": 494,
+          "dietary": [],
+          "tags": [
+            "Wild Forest"
+          ]
+        },
+        {
+          "name": "Jacket Potato with Tuna, Sweetcorn & Mayonnaise",
+          "description": "Baked jacket potato filled with tuna sweetcorn mayo and served with Wild Forest side salad.",
+          "priceText": "£9.25–£10.50",
+          "priceMin": 9.25,
+          "priceMax": 10.5,
+          "caloriesText": "555 kcal",
+          "calories": 555,
+          "dietary": [],
+          "tags": [
+            "Wild Forest"
+          ]
+        },
+        {
+          "name": "Fajita Chicken Wrap",
+          "description": "Spiced fajita chicken wrap prepared with halal-certified chicken.",
+          "priceText": "£9.95–£11.50",
+          "priceMin": 9.95,
+          "priceMax": 11.5,
+          "caloriesText": "912 kcal",
+          "calories": 912,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Wild Forest",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Shredded Chicken Flatbread",
+          "description": "Warm flatbread loaded with crispy shredded halal chicken.",
+          "priceText": "£10.50–£12.50",
+          "priceMin": 10.5,
+          "priceMax": 12.5,
+          "caloriesText": "922 kcal",
+          "calories": 922,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Wild Forest"
+          ]
+        },
+        {
+          "name": "Pesto Roasted Vegetable Flatbread",
+          "description": "Roasted Mediterranean vegetables, rocket, cherry tomatoes, pickled red onion, basil pesto, feta, sunflower seeds, and balsamic glaze on a warm flatbread.",
+          "priceText": "£10.50–£11.95",
+          "priceMin": 10.5,
+          "priceMax": 11.95,
+          "caloriesText": "980 kcal",
+          "calories": 980,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Wild Forest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "route-83-and-railroad-diner-classics",
+      "title": "Route 83 Diner (American Burgers, Hot Dogs & Chicken)",
+      "description": "Tornado Springs' flagship 1950s American diner (continuing the fast-food burger, chicken, and fries format of the park's classic Railroad Diner and Base Camp outlets). Meals include tornado fries and a soft drink.",
+      "items": [
+        {
+          "name": "83 Burger Meal",
+          "description": "6oz beef patty with lettuce, onion, and gherkin in a toasted bun, served with tornado fries and a soft drink (Gluten Free 83 Burger also available, 945 kcal).",
+          "priceText": "£11.50–£13.50",
+          "priceMin": 11.5,
+          "priceMax": 13.5,
+          "caloriesText": "973 kcal",
+          "calories": 973,
+          "dietary": [],
+          "tags": [
+            "Route 83 Diner",
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Classic Cheeseburger Meal",
+          "description": "6oz beef patty with American-style cheese, lettuce, onion, gherkin, and secret sauce, served with tornado fries and a soft drink.",
+          "priceText": "£11.95–£13.95",
+          "priceMin": 11.95,
+          "priceMax": 13.95,
+          "caloriesText": "1151 kcal",
+          "calories": 1151,
+          "dietary": [],
+          "tags": [
+            "Route 83 Diner",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bacon Cheeseburger Meal",
+          "description": "6oz beef patty with bacon, American cheese, lettuce, onion, gherkin, and BBQ sauce with tornado fries and a soft drink.",
+          "priceText": "£12.50–£14.50",
+          "priceMin": 12.5,
+          "priceMax": 14.5,
+          "caloriesText": "1113 kcal",
+          "calories": 1113,
+          "dietary": [],
+          "tags": [
+            "Route 83 Diner"
+          ]
+        },
+        {
+          "name": "Buttermilk Chicken Burger Meal",
+          "description": "Crispy buttermilk-fried chicken breast with lettuce and chic sauce, served with tornado fries and a soft drink.",
+          "priceText": "£12.50–£14.50",
+          "priceMin": 12.5,
+          "priceMax": 14.5,
+          "caloriesText": "1295 kcal",
+          "calories": 1295,
+          "dietary": [],
+          "tags": [
+            "Route 83 Diner"
+          ]
+        },
+        {
+          "name": "Moving Mountains Plant-Based Burger Meal",
+          "description": "Plant-based burger with lettuce, onion, gherkin, and vegan mayo, served with tornado fries and a soft drink.",
+          "priceText": "£11.95–£13.95",
+          "priceMin": 11.95,
+          "priceMax": 13.95,
+          "caloriesText": "1059 kcal",
+          "calories": 1059,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Route 83 Diner"
+          ]
+        },
+        {
+          "name": "Fish Fillet Burger Meal",
+          "description": "Crispy fish fillet burger with lettuce and tartare sauce, served with tornado fries and a soft drink.",
+          "priceText": "£11.50–£13.50",
+          "priceMin": 11.5,
+          "priceMax": 13.5,
+          "caloriesText": "958 kcal",
+          "calories": 958,
+          "dietary": [],
+          "tags": [
+            "Route 83 Diner"
+          ]
+        },
+        {
+          "name": "Chicken Tenders Meal with BBQ Sauce",
+          "description": "Hand-breaded southern-fried halal chicken tenders with BBQ dip, tornado fries, and a soft drink.",
+          "priceText": "£11.50–£13.50",
+          "priceMin": 11.5,
+          "priceMax": 13.5,
+          "caloriesText": "1090 kcal",
+          "calories": 1090,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Route 83 Diner",
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Bad Boy Dog Meal",
+          "description": "Smoky pork hot dog topped with crispy onions, served with tornado fries and a soft drink.",
+          "priceText": "£10.95–£12.95",
+          "priceMin": 10.95,
+          "priceMax": 12.95,
+          "caloriesText": "1144 kcal",
+          "calories": 1144,
+          "dietary": [],
+          "tags": [
+            "Route 83 Diner"
+          ]
+        },
+        {
+          "name": "The Chilli Dog Meal",
+          "description": "Smoky pork hot dog loaded with beef chilli and crispy onions, served with tornado fries and a soft drink.",
+          "priceText": "£11.95–£13.95",
+          "priceMin": 11.95,
+          "priceMax": 13.95,
+          "caloriesText": "1277 kcal",
+          "calories": 1277,
+          "dietary": [],
+          "tags": [
+            "Route 83 Diner"
+          ]
+        },
+        {
+          "name": "'Not' Dog Meal",
+          "description": "Plant-based hot dog sausage with crispy onions, served with tornado fries and a soft drink.",
+          "priceText": "£10.95–£12.95",
+          "priceMin": 10.95,
+          "priceMax": 12.95,
+          "caloriesText": "1015 kcal",
+          "calories": 1015,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Route 83 Diner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peppa-pig-world-dining",
+      "title": "Peppa Pig World: Daddy Pig's Café & Miss Rabbit's",
+      "description": "Quick hot pasties, handheld pizzas, soft-serve ice creams, and toddler-friendly drinks inside Peppa Pig World at Daddy Pig's Café, The Pancake Kitchen, and Miss Rabbit's Ice Cream Parlour.",
+      "items": [
+        {
+          "name": "Cornish Pasty",
+          "description": "Hot traditional Cornish pasty baked fresh at Daddy Pig's Café.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "652 kcal",
+          "calories": 652,
+          "dietary": [],
+          "tags": [
+            "Peppa Pig World"
+          ]
+        },
+        {
+          "name": "Vegan Keralan Cauliflower, Chickpea & Onion Bhaji Pasty",
+          "description": "Spiced plant-based pasty filled with cauliflower, chickpea, and onion bhaji.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "823 kcal",
+          "calories": 823,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Peppa Pig World"
+          ]
+        },
+        {
+          "name": "Sausage Roll",
+          "description": "Warm flaky pastry pork sausage roll.",
+          "priceText": "£4.25–£4.95",
+          "priceMin": 4.25,
+          "priceMax": 4.95,
+          "caloriesText": "598 kcal",
+          "calories": 598,
+          "dietary": [],
+          "tags": [
+            "Peppa Pig World"
+          ]
+        },
+        {
+          "name": "Margherita Handheld Pizza",
+          "description": "Hot grab-and-go cheese and tomato handheld pizza slice.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "478 kcal",
+          "calories": 478,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Peppa Pig World",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ham & Cheese Handheld Pizza",
+          "description": "Hot grab-and-go ham and mozzarella handheld pizza slice.",
+          "priceText": "£5.75–£6.75",
+          "priceMin": 5.75,
+          "priceMax": 6.75,
+          "caloriesText": "422 kcal",
+          "calories": 422,
+          "dietary": [],
+          "tags": [
+            "Peppa Pig World"
+          ]
+        },
+        {
+          "name": "Miss Rabbit's Small Whippy Cone",
+          "description": "Soft vanilla ice cream served in a wafer cone (with chocolate flake: 140 kcal).",
+          "priceText": "£3.25–£3.95",
+          "priceMin": 3.25,
+          "priceMax": 3.95,
+          "caloriesText": "99 kcal",
+          "calories": 99,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Peppa Pig World",
+            "Kids"
+          ]
+        },
+        {
+          "name": "Miss Rabbit's Standard Whippy Cone with Flake",
+          "description": "Standard soft vanilla ice cream served in a wafer cone with a chocolate flake.",
+          "priceText": "£4.25–£4.95",
+          "priceMin": 4.25,
+          "priceMax": 4.95,
+          "caloriesText": "175 kcal",
+          "calories": 175,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Peppa Pig World",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-meals-and-lunch-boxes",
+      "title": "Kids' Meals, Mini Baskets & Lunch Boxes",
+      "description": "Dedicated children's meals across Wild Forest Family Restaurant, Route 83 Diner Mini Baskets, and pick-and-mix kids' lunch bags.",
+      "items": [
+        {
+          "name": "Wild Forest Kids' Chicken Bites Meal",
+          "description": "Crispy chicken bites served with skin-on fries and baked beans.",
+          "priceText": "£6.50–£7.95",
+          "priceMin": 6.5,
+          "priceMax": 7.95,
+          "caloriesText": "344 kcal",
+          "calories": 344,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Wild Forest"
+          ]
+        },
+        {
+          "name": "Wild Forest Kids' Pizza Meal",
+          "description": "Child-sized Margherita pizza served with skin-on fries and baked beans.",
+          "priceText": "£6.50–£7.95",
+          "priceMin": 6.5,
+          "priceMax": 7.95,
+          "caloriesText": "525 kcal",
+          "calories": 525,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Wild Forest"
+          ]
+        },
+        {
+          "name": "Wild Forest Kids' Half Jacket Potato (Cheese or Beans)",
+          "description": "Half jacket potato with cheddar cheese (269 kcal, V) or baked beans (244 kcal, VG).",
+          "priceText": "£5.50–£6.95",
+          "priceMin": 5.5,
+          "priceMax": 6.95,
+          "caloriesText": "244 kcal",
+          "calories": 244,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Lighter choice"
+          ]
+        },
+        {
+          "name": "Route 83 Mini 83 Burger Basket",
+          "description": "Child-sized hamburger with tornado fries and a soft drink (Gluten Free Mini 83 Burger: 575 kcal).",
+          "priceText": "£7.50–£8.95",
+          "priceMin": 7.5,
+          "priceMax": 8.95,
+          "caloriesText": "768 kcal",
+          "calories": 768,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Route 83 Diner",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Route 83 Kids' Chicken Tenders Basket",
+          "description": "Southern-fried halal chicken tenders with tornado fries and a soft drink.",
+          "priceText": "£7.50–£8.95",
+          "priceMin": 7.5,
+          "priceMax": 8.95,
+          "caloriesText": "553 kcal",
+          "calories": 553,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Kids",
+            "Route 83 Diner"
+          ]
+        },
+        {
+          "name": "Route 83 Kids' Mac & Cheese Bites Basket",
+          "description": "Crispy breaded macaroni cheese bites with tornado fries and a soft drink.",
+          "priceText": "£7.50–£8.95",
+          "priceMin": 7.5,
+          "priceMax": 8.95,
+          "caloriesText": "632 kcal",
+          "calories": 632,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Route 83 Diner"
+          ]
+        },
+        {
+          "name": "Peppa Pig World Pick & Mix Kids' Lunch Bag",
+          "description": "Children's lunch box with a sandwich or snack selection, piece of fruit, drink, and activity sheet with crayons.",
+          "priceText": "£6.50–£7.95",
+          "priceMin": 6.5,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Peppa Pig World",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-snacks-and-drinks",
+      "title": "Sides, Sweet Treats & Drinks",
+      "description": "Fries, sharers, doughnuts, milkshakes, Slushy Jack's, and bean-to-cup coffees served across Paultons Park.",
+      "items": [
+        {
+          "name": "Skin-On Fries",
+          "description": "Crispy seasoned skin-on fries.",
+          "priceText": "£3.75–£4.50",
+          "priceMin": 3.75,
+          "priceMax": 4.5,
+          "caloriesText": "319 kcal",
+          "calories": 319,
+          "dietary": [
+            "VG",
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Side"
+          ]
+        },
+        {
+          "name": "Tornado Fries",
+          "description": "Signature seasoned Tornado Springs fries (regular 332 kcal; large 457 kcal).",
+          "priceText": "£3.95–£4.95",
+          "priceMin": 3.95,
+          "priceMax": 4.95,
+          "caloriesText": "332 kcal",
+          "calories": 332,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Side",
+            "Route 83 Diner"
+          ]
+        },
+        {
+          "name": "Mozzarella Sticks with Sweet Chilli Jam",
+          "description": "Crispy breaded mozzarella sticks served with sweet chilli jam.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "663 kcal",
+          "calories": 663,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Side"
+          ]
+        },
+        {
+          "name": "Homemade Chocolate Brownie",
+          "description": "Rich homemade chocolate brownie traybake available at Wild Forest and Daddy Pig's Café.",
+          "priceText": "£3.95–£4.50",
+          "priceMin": 3.95,
+          "priceMax": 4.5,
+          "caloriesText": "636 kcal",
+          "calories": 636,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sweet treat"
+          ]
+        },
+        {
+          "name": "Sugar Ring Donut",
+          "description": "Classic plant-based sugar-coated ring doughnut.",
+          "priceText": "£2.75–£3.50",
+          "priceMin": 2.75,
+          "priceMax": 3.5,
+          "caloriesText": "213 kcal",
+          "calories": 213,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Sweet treat"
+          ]
+        },
+        {
+          "name": "Route 83 Milkshake (Vanilla, Strawberry, Chocolate or Banana)",
+          "description": "Thick American-style diner milkshake (334–366 kcal depending on flavour).",
+          "priceText": "£4.50–£5.25",
+          "priceMin": 4.5,
+          "priceMax": 5.25,
+          "caloriesText": "339 kcal",
+          "calories": 339,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Cold drink",
+            "Route 83 Diner"
+          ]
+        },
+        {
+          "name": "12oz Latte or Flat White",
+          "description": "Freshly ground bean-to-cup coffee (oat and soya milk available).",
+          "priceText": "£3.60–£4.25",
+          "priceMin": 3.6,
+          "priceMax": 4.25,
+          "caloriesText": "140 kcal",
+          "calories": 140,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Hot drink",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "The Works Hot Chocolate",
+          "description": "Hot chocolate topped with squirty cream, marshmallows, and a chocolate flake.",
+          "priceText": "£4.25–£4.95",
+          "priceMin": 4.25,
+          "priceMax": 4.95,
+          "caloriesText": "326 kcal",
+          "calories": 326,
+          "dietary": [],
+          "tags": [
+            "Hot drink"
+          ]
+        },
+        {
+          "name": "Slushy Jack's Reduced Sugar Slush",
+          "description": "Chilled fruit slush available in Strawberry, White Peach, or Bubble Gum.",
+          "priceText": "£3.50–£4.50",
+          "priceMin": 3.5,
+          "priceMax": 4.5,
+          "caloriesText": "86 kcal",
+          "calories": 86,
+          "dietary": [],
+          "tags": [
+            "Cold drink"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "themed-worlds-and-outlets",
+      "title": "Dining Across Paultons Park's Themed Worlds",
+      "paragraphs": [
+        "Paultons Park spreads its dining outlets across each themed land so families never have to walk far with tired toddlers. Note that the park's older Railroad Diner and Base Camp (Lost Kingdom) dining formats have evolved into an expanded 2026 line-up anchored by Route 83 Diner, Wild Forest Family Restaurant, The Hay Barn, Fish & Chips, Grande Central Café, Valgard's Feasting Hall, and Peppa Pig World's kiosks.",
+        "Because Paultons Park publishes exact calorie and allergen tables online rather than fixed item prices, the GBP figures above are indicative UK theme park ranges; live prices appear on outlet boards and in the Paultons Park mobile ordering app."
+      ],
+      "bullets": [
+        "Peppa Pig World: Daddy Pig's Café, The Pancake Kitchen, and Miss Rabbit's Ice Cream Parlour for pasties, handheld pizzas, loaded pancakes, bubble tea, and soft-serve cones.",
+        "Tornado Springs: Route 83 Diner for American burgers, hot dogs, and milkshakes, plus The Hay Barn for burritos and loaded fries.",
+        "Valgard (Realm of the Vikings): The Feasting Hall for flame-grilled chicken, tenders, pancakes, sundaes, and the exclusive Golden Apple Frost drink.",
+        "Lost Kingdom & Main Park: Dino Dogs, Fish & Chips (with large undercover seating), Grande Central Café, Ciao Bella, and The Pavilion near Water Kingdom."
+      ]
+    },
+    {
+      "id": "picnic-policy-and-budget-tips",
+      "title": "Picnic Policy, Cashless Rules & Family Budgeting Tips",
+      "paragraphs": [
+        "Paultons Park actively welcomes picnics and has extensive landscaped gardens and designated picnic areas across the site, including near the main entrance and Peppa Pig World. Barbecues are not permitted, and the entire park operates cashless (debit/credit cards, Apple Pay, and Google Pay accepted; American Express is not accepted, though cash can be loaded onto a gift card at guest services).",
+        "Parking at Paultons Park is free, and baby bottle and food warming is available at restaurants and kiosks throughout the park."
+      ],
+      "bullets": [
+        "Use the free water refill stations dotted around the park to avoid buying bottled water on warm days.",
+        "Hire a £4.00 all-day locker near the main entrance to store heavy picnic bags and splash-pad swimwear, then return to it at lunchtime.",
+        "Use the Paultons Park app for mobile food ordering to skip peak 12:00pm–1:30pm lunchtime queues at Wild Forest and Route 83 Diner.",
+        "Eat outside peak hours (11:30am or after 1:45pm) to find indoor booth seating easily with pushchairs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you take your own food and picnic into Paultons Park and Peppa Pig World?",
+      "answer": "Yes. Paultons Park welcomes visitors to bring their own packed lunches, snacks, and drinks, with plentiful green spaces and designated picnic areas across the park. Barbecues are not allowed."
+    },
+    {
+      "question": "Does Paultons Park have free water refill stations?",
+      "answer": "Yes. Free drinking water refill stations are located across Paultons Park so families can top up reusable bottles throughout the day."
+    },
+    {
+      "question": "Is Paultons Park cashless for food and drink?",
+      "answer": "Yes. Paultons Park is completely cashless across all restaurants, cafés, and kiosks. Visa, Mastercard, Apple Pay, and Google Pay are accepted (American Express is not accepted). Visitors carrying cash can load it onto a park gift card on arrival."
+    },
+    {
+      "question": "Does Paultons Park serve halal food?",
+      "answer": "Yes. Paultons Park's official allergen and dietary filter lists halal-certified dishes across major outlets, including the Fajita Chicken Wrap and Crispy Shredded Chicken Flatbread at Wild Forest Family Restaurant, and Chicken Tenders, Boneless Chicken Wings, and Kids' Chicken Tenders Basket at Route 83 Diner."
+    },
+    {
+      "question": "What vegan and gluten-free food is available at Paultons Park?",
+      "answer": "Vegan choices include the Moving Mountains burger and 'Not' Dog at Route 83 Diner, jacket potatoes with beans or vegan coleslaw at Wild Forest, and the Vegan Keralan Bhaji Pasty at Daddy Pig's Café. Gluten-free burgers (adult and kids' Gluten Free 83 Burger with skin-on fries) are available at Route 83 Diner, and every outlet page on paultonspark.co.uk includes an interactive allergen filter."
+    },
+    {
+      "question": "Are baby food warming facilities available at Paultons Park?",
+      "answer": "Yes. Baby bottle and baby food heating is available at restaurants and kiosks across Paultons Park, alongside baby changing facilities in both ladies' and gents' toilets."
+    }
+  ],
+  "locations": {
+    "summary": "Paultons Park is a single-site UK family theme park on the edge of the New Forest National Park in Ower, near Romsey in Hampshire, just off Junction 2 of the M27 with free on-site parking.",
+    "branches": [
+      "Paultons Park, Ower, Romsey, The New Forest, Hampshire, SO51 6AL — Theme Park & Peppa Pig World (free parking)."
+    ]
+  },
+  "relatedSlugs": [
+    "drayton-manor",
+    "flamingo-land",
+    "chester-zoo",
+    "eden-project"
+  ],
+  "sources": [
+    "https://paultonspark.co.uk/food-and-drink/",
+    "https://paultonspark.co.uk/food-and-drink/wild-forest-family-restaurant",
+    "https://paultonspark.co.uk/food-and-drink/route-83-diner",
+    "https://paultonspark.co.uk/food-and-drink/peppa-pig-world-refreshments",
+    "https://paultonspark.co.uk/food-and-drink/the-hay-barn",
+    "https://paultonspark.co.uk/blog/a-guide-to-peppa-pig-world-top-tips-tricks-and-how-to-make-the-most-of-your-visit"
+  ],
+  "stats": {
+    "totalItems": 43,
+    "totalSections": 5,
+    "minPrice": 2.75,
+    "maxPrice": 12.5,
+    "avgMainPrice": 9.96,
+    "avgCalories": 842,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 21,
+    "veganCount": 8,
+    "gfCount": 0
+  }
+}

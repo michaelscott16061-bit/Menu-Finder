@@ -1,0 +1,655 @@
+{
+  "slug": "showcase-cinemas",
+  "legacySlug": null,
+  "name": "Showcase Cinemas",
+  "cuisine": "Cinema Concessions",
+  "cuisineSlug": "cinemas",
+  "subCuisines": [
+    "Cinema Snacks",
+    "Popcorn & Hot Food",
+    "VIP Gallery Lounge"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£18",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Showcase Cinemas UK Menu, Prices & Food Guide (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Showcase Cinemas UK & Cinema de Lux food and drink menu with typical GBP prices for popcorn, nachos, hot dogs, combos, Coca-Cola Freestyle, Costa Coffee, Ben & Jerry's and The Gallery.",
+  "summary": "Showcase Cinemas operates 16 UK multiplexes — most branded as Showcase Cinema de Lux with fully reclining seats, supersized XPlus screens, and VIP Gallery lounges. Concessions feature freshly popped sweet and salted popcorn, nachos, hot dogs, Coca-Cola Freestyle machines, frozen slush drinks, Ben & Jerry's ice cream, Costa Coffee, and licensed bars, with typical regional prices around £5.25–£7.25 for popcorn and £9.95–£14.50 for combos.",
+  "sections": [
+    {
+      "id": "popcorn",
+      "title": "Cinema Popcorn",
+      "description": "Freshly popped sweet, salted, or mixed cinema popcorn in Small, Medium, and Large portions, plus pre-packed gourmet popcorn.",
+      "items": [
+        {
+          "name": "Small Popcorn (Sweet, Salted or Mixed)",
+          "description": "Small box of freshly popped sweet, salted, or mixed cinema popcorn.",
+          "priceText": "£5.25–£5.75",
+          "priceMin": 5.25,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Medium Popcorn (Sweet, Salted or Mixed)",
+          "description": "Medium box of freshly popped sweet, salted, or mixed cinema popcorn.",
+          "priceText": "£5.95–£6.65",
+          "priceMin": 5.95,
+          "priceMax": 6.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Popcorn (Sweet, Salted or Mixed)",
+          "description": "Large sharing bucket of freshly popped sweet, salted, or mixed cinema popcorn.",
+          "priceText": "£6.75–£7.50",
+          "priceMin": 6.75,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Butterkist / Gourmet Bagged Popcorn",
+          "description": "Pre-packed sharing bag of toffee or gourmet flavoured popcorn.",
+          "priceText": "£4.25–£4.95",
+          "priceMin": 4.25,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-food-and-nachos",
+      "title": "Hot Dogs, Nachos & Hot Bites",
+      "description": "Warm cinema snacks served at main concession stands and Cinema de Lux lounges.",
+      "items": [
+        {
+          "name": "Small Nachos",
+          "description": "Salted tortilla chips served with choice of warm cheese sauce, salsa, guacamole, or jalapeños.",
+          "priceText": "£5.95–£6.75",
+          "priceMin": 5.95,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Large Sharing Nachos",
+          "description": "Large tray of tortilla chips with two or three dips (warm cheese sauce, salsa, guacamole) and optional jalapeños.",
+          "priceText": "£7.25–£8.25",
+          "priceMin": 7.25,
+          "priceMax": 8.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Classic Pork Hot Dog",
+          "description": "Steamed frankfurter in a soft jumbo roll with optional ketchup, mustard, and crispy onions.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Loaded Hot Dog",
+          "description": "Hot dog topped with warm nacho cheese sauce, crispy onions, and jalapeños.",
+          "priceText": "£7.95–£8.95",
+          "priceMin": 7.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Hot Dog",
+          "description": "Vegan hot dog served in a soft roll with ketchup, mustard, and crispy onions.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Strips",
+          "description": "Portion of hot southern-style breaded chicken strips (available at selected Cinema de Lux venues).",
+          "priceText": "£6.95–£7.95",
+          "priceMin": 6.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Personal Stonebaked Pizza",
+          "description": "Hot Margherita or Pepperoni cinema pizza baked to order at participating Cinema de Lux sites.",
+          "priceText": "£7.50–£8.95",
+          "priceMin": 7.5,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Extra Dip / Jalapeños",
+          "description": "Additional pot of warm cheese sauce, salsa, guacamole, or sliced jalapeños.",
+          "priceText": "£1.50–£1.95",
+          "priceMin": 1.5,
+          "priceMax": 1.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "combos-and-deals",
+      "title": "Combos & Sharing Bundles",
+      "description": "Value snack-and-drink combos, Saver Mondays Popcorn Combo offers, and kids packs.",
+      "items": [
+        {
+          "name": "Small Popcorn & Drink Combo",
+          "description": "Small sweet, salted, or mixed popcorn paired with a small dispensed Coca-Cola Freestyle drink.",
+          "priceText": "£9.45–£10.45",
+          "priceMin": 9.45,
+          "priceMax": 10.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Medium Popcorn & Drink Combo",
+          "description": "Medium popcorn paired with a medium dispensed soft drink or frozen slush upgrade.",
+          "priceText": "£10.95–£12.25",
+          "priceMin": 10.95,
+          "priceMax": 12.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Popcorn & Drink Combo",
+          "description": "Large sharing popcorn paired with a large Coca-Cola Freestyle drink.",
+          "priceText": "£11.95–£13.45",
+          "priceMin": 11.95,
+          "priceMax": 13.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Hot Dog or Nachos Combo",
+          "description": "Choice of Classic Hot Dog or Nachos paired with a regular dispensed soft drink.",
+          "priceText": "£11.45–£12.95",
+          "priceMin": 11.45,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Combo"
+          ]
+        },
+        {
+          "name": "Kids Snack Pack",
+          "description": "Child's popcorn, a Fruit Shoot or bottled water, and a mini sweet or chocolate treat.",
+          "priceText": "£4.95–£5.75",
+          "priceMin": 4.95,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Sharer Combo (For Two)",
+          "description": "Large popcorn paired with two medium dispensed soft drinks (or slush upgrade).",
+          "priceText": "£14.45–£16.45",
+          "priceMin": 14.45,
+          "priceMax": 16.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweets-and-ice-cream",
+      "title": "Sweets, Pick 'n' Mix & Ben & Jerry's",
+      "description": "Pick 'n' Mix cups, sharing bags of chocolate and sweets, plus scooped Ben & Jerry's ice cream counters at Cinema de Lux sites.",
+      "items": [
+        {
+          "name": "Pick 'n' Mix Cup (Regular / Large)",
+          "description": "Self-serve cup of classic jelly, fizzy, and chocolate Pick 'n' Mix sweets.",
+          "priceText": "£4.95–£6.45",
+          "priceMin": 4.95,
+          "priceMax": 6.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chocolate & Sweet Sharing Bags",
+          "description": "Sharing pouches including Maltesers, Minstrels, M&M's, Haribo, and Skittles.",
+          "priceText": "£3.95–£4.50",
+          "priceMin": 3.95,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Ben & Jerry's 1 Scoop Tub or Cone",
+          "description": "Single scoop of Ben & Jerry's ice cream from the in-cinema scoop counter.",
+          "priceText": "£3.45–£3.95",
+          "priceMin": 3.45,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ben & Jerry's 2 Scoop Tub or Cone",
+          "description": "Two scoops of Ben & Jerry's ice cream in your choice of flavours.",
+          "priceText": "£4.95–£5.75",
+          "priceMin": 4.95,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ben & Jerry's Milkshake",
+          "description": "Thick hand-spun milkshake blended from Ben & Jerry's scooped ice cream.",
+          "priceText": "£5.25–£6.25",
+          "priceMin": 5.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks-slush-and-costa",
+      "title": "Coca-Cola Freestyle, Slush & Costa Coffee",
+      "description": "Self-serve Coca-Cola Freestyle soft drinks, frozen slush drinks, bottled water, Fruit Shoots, and Costa Coffee hot drinks.",
+      "items": [
+        {
+          "name": "Coca-Cola Freestyle (Small / Medium)",
+          "description": "Dispensed cup from Showcase's Coca-Cola Freestyle machines with over 100 flavour mixes.",
+          "priceText": "£4.25–£4.95",
+          "priceMin": 4.25,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Coca-Cola Freestyle (Large)",
+          "description": "Large dispensed Coca-Cola Freestyle cup.",
+          "priceText": "£5.25–£5.75",
+          "priceMin": 5.25,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Frozen Slush / ICEE (Regular / Large)",
+          "description": "Carbonated frozen slush drink in Blue Raspberry, Cherry, or Mixed flavours.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bottled Water (Still or Sparkling)",
+          "description": "Chilled 500ml bottled spring water.",
+          "priceText": "£2.75–£3.25",
+          "priceMin": 2.75,
+          "priceMax": 3.25,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Robinsons Fruit Shoot",
+          "description": "No-added-sugar Apple & Blackcurrant or Orange kids drink.",
+          "priceText": "£2.50–£2.95",
+          "priceMin": 2.5,
+          "priceMax": 2.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Costa Coffee (Americano, Latte, Cappuccino)",
+          "description": "Freshly brewed Costa Coffee hot drinks and teas served at Cinema de Lux foyers.",
+          "priceText": "£3.25–£4.45",
+          "priceMin": 3.25,
+          "priceMax": 4.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "studio-bar-and-gallery",
+      "title": "Lounge Bar & The Gallery VIP",
+      "description": "Licensed bar drinks at Showcase Cinema de Lux lounges and The Gallery VIP experience (where tickets include a welcome drink and unlimited popcorn).",
+      "items": [
+        {
+          "name": "Bottled Beer & Cider",
+          "description": "Chilled lagers, ales, and ciders served from the Cinema de Lux lounge bar (18+ only).",
+          "priceText": "£4.95–£6.25",
+          "priceMin": 4.95,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "House Wine (175ml Glass)",
+          "description": "Red, white, or rosé wine served in the lounge bar or plastic glassware for screens (18+ only).",
+          "priceText": "£5.95–£7.50",
+          "priceMin": 5.95,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Prosecco (125ml / 200ml)",
+          "description": "Chilled Italian Prosecco served at the Cinema de Lux bar.",
+          "priceText": "£6.95–£8.50",
+          "priceMin": 6.95,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Single Spirit & Mixer / Cocktail",
+          "description": "House spirits with mixers or pre-mixed bar cocktails at licensed lounges (18+ only).",
+          "priceText": "£6.50–£9.50",
+          "priceMin": 6.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "insider-rewards-and-family-budgeting",
+      "title": "Family Combo Budgeting, Insider Rewards & The Gallery",
+      "paragraphs": [
+        "Showcase Cinemas is strong on family value: many UK sites run a £25.00 Family Ticket (every day before 5:00 PM) and Saver Mondays (tickets from £4.99–£5.99 plus discounted Saver Mondays Popcorn Combo deals). Pairing Kids Snack Packs (£4.95–£5.75) with one shared Large Popcorn (£6.75–£7.50) keeps a family of four well under £25.00 on snacks.",
+        "Joining the free Showcase Insider loyalty scheme is essential before you buy concessions: Insider members earn 10% rewards back on every ticket, snack, and drink purchase, which can be spent on future cinema food or tickets, plus occasional complimentary small popcorn offers on selected opening nights. At selected Cinema de Lux venues (such as Southampton Westquay and Bluewater), upgrading to The Gallery VIP ticket includes luxury balcony seating, access to the private bar, a complimentary welcome drink, and sweet or salted popcorn before, during, and after your film."
+      ],
+      "bullets": [
+        "Free Showcase Insider membership earns 10% back in rewards on all tickets, snacks, and drinks.",
+        "Saver Mondays combine cheaper tickets with dedicated Saver Mondays Popcorn Combo offers.",
+        "The Gallery VIP tickets (at selected Cinema de Lux sites) include a welcome drink and unlimited popcorn.",
+        "Pre-ordered online food and drink can be refunded up to 2 hours before the screening if booked via showcasecinemas.co.uk."
+      ]
+    },
+    {
+      "id": "outside-food-policy",
+      "title": "Showcase Cinemas Outside Food & Drink Policy",
+      "paragraphs": [
+        "Showcase Cinemas allows guests to bring their own cold snacks and non-alcoholic drinks in plastic bottles or cartons into UK cinemas.",
+        "However, Showcase strictly prohibits externally purchased hot food, alcoholic beverages, and drinks in glass containers inside its buildings, and reserves the right to refuse admission to guests carrying restricted items."
+      ],
+      "bullets": [
+        "Allowed: cold snacks, sweets, supermarket popcorn, and non-alcoholic drinks in plastic bottles or cartons.",
+        "Prohibited: hot takeaway food, outside alcohol, and any drinks in glass containers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you bring your own food and drink into Showcase Cinemas UK?",
+      "answer": "Yes, cold snacks and non-alcoholic drinks (not in glass) are allowed. Showcase Cinemas strictly bans externally purchased hot food, alcoholic beverages, and drinks in glass containers."
+    },
+    {
+      "question": "How much is popcorn and a drink at Showcase Cinemas?",
+      "answer": "Typical UK prices are around £5.25–£5.75 for Small popcorn, £5.95–£6.65 for Medium, and £6.75–£7.50 for Large, with Popcorn & Drink combos running roughly £9.45–£13.45 depending on size and location."
+    },
+    {
+      "question": "How does Showcase Insider work for food and drink?",
+      "answer": "Showcase Insider is free to join and earns 10% rewards back on every ticket, snack, and drink purchase, which you can redeem against future concessions or tickets. Members also get discounted Sunday evening, Monday, and Tuesday tickets."
+    },
+    {
+      "question": "What food and drink is included with Showcase Gallery tickets?",
+      "answer": "At participating Showcase Cinema de Lux venues (such as Bluewater and Southampton), The Gallery VIP ticket includes access to the exclusive Gallery bar, a complimentary welcome drink, and sweet or salted popcorn before, during, and after the film."
+    },
+    {
+      "question": "Does Showcase Cinemas publish nutritional and allergen information?",
+      "answer": "Yes. Showcase Cinemas UK provides Allergens and Nutritional Information links in the footer of showcasecinemas.co.uk and allergen folders at concession counters. Because individual item calories are not published in a single public UK price sheet, confirm exact figures in venue before ordering."
+    },
+    {
+      "question": "What vegan snacks are available at Showcase Cinemas?",
+      "answer": "Freshly popped sweet and salted popcorn, Coca-Cola Freestyle soft drinks, frozen slush drinks, plant-based hot dogs, and nachos with salsa, guacamole, and jalapeños (without cheese sauce) are vegan-friendly choices."
+    }
+  ],
+  "locations": {
+    "summary": "Showcase Cinemas operates 16 multiplexes across England, Wales, and Scotland — primarily Showcase Cinema de Lux venues with all-recliner seating, XPlus supersized screens, Costa Coffee, and Ben & Jerry's counters.",
+    "branches": [
+      "Showcase Cinema de Lux Bluewater — Bluewater Parkway, Greenhithe, Kent, DA9 9SG (17-screen flagship with XPlus & The Gallery)",
+      "Showcase Cinema de Lux Southampton — Westquay South, Southampton, SO15 1DE (10-screen Cinema de Lux with The Gallery & XPlus)",
+      "Showcase Cinema de Lux Nottingham — Redfield Way, Lenton, Nottingham, NG7 2UW (UK headquarters flagship multiplex)",
+      "Showcase Cinema de Lux Leeds — Gelderd Road, Birstall, Batley, WF17 9TB (14-screen reclining Cinema de Lux)",
+      "Showcase Cinema de Lux Leicester — Highcross, 60 Shires Lane, Leicester, LE1 4AN (City-centre Cinema de Lux)",
+      "Showcase Cinema de Lux Liverpool — East Lancashire Road, Norris Green, Liverpool, L11 9YJ (12-screen reclining multiplex)"
+    ]
+  },
+  "relatedSlugs": [
+    "odeon",
+    "cineworld",
+    "vue",
+    "everyman-cinema",
+    "costa-coffee",
+    "pizza-hut"
+  ],
+  "sources": [
+    "https://www.showcasecinemas.co.uk/",
+    "https://www.showcasecinemas.co.uk/gallery/",
+    "https://www.showcasecinemas.co.uk/offers-competitions/",
+    "https://www.showcasecinemas.co.uk/terms/",
+    "https://www.mirror.co.uk/lifestyle/outside-food-cinema-rules-vue-37905407"
+  ],
+  "stats": {
+    "totalItems": 33,
+    "totalSections": 6,
+    "minPrice": 1.5,
+    "maxPrice": 14.45,
+    "avgMainPrice": 6.68,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 24,
+    "veganCount": 13,
+    "gfCount": 18
+  }
+}

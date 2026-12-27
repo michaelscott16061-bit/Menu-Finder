@@ -1,0 +1,922 @@
+{
+  "slug": "odeon",
+  "legacySlug": null,
+  "name": "Odeon",
+  "cuisine": "Cinema Concessions",
+  "cuisineSlug": "cinemas",
+  "subCuisines": [
+    "Cinema Snacks",
+    "Popcorn & Hot Food",
+    "Bar & Drinks"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£19",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Odeon UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Odeon UK cinema food and drink menu with typical GBP prices, verified calorie counts, popcorn, nachos, hot dogs, combos, Tango Ice Blast and Oscar's Bar.",
+  "summary": "Odeon is the UK's largest cinema chain, serving classic freshly popped sweet and salted popcorn, Triple Dip Nachos, pork and plant-based hot dogs, stonebaked pizzellas, Ben & Jerry's scooped ice cream, Costa Coffee, and Tango Ice Blasts across standard and ODEON Luxe cinemas. Typical regional prices run £5.99–£7.49 for popcorn and £11.95–£16.49 for combos, with London West End sites (such as ODEON Luxe Leicester Square) and ODEON Luxe & Dine Islington charging higher prices.",
+  "sections": [
+    {
+      "id": "popcorn",
+      "title": "Cinema Popcorn",
+      "description": "Freshly popped sweet, salted, or mixed popcorn in Regular, Medium, and Large boxes, alongside pre-packed gourmet popcorn bags.",
+      "items": [
+        {
+          "name": "Regular Sweet Popcorn",
+          "description": "Freshly popped sweet cinema popcorn (87g typical serving).",
+          "priceText": "£5.99–£6.49",
+          "priceMin": 5.99,
+          "priceMax": 6.49,
+          "caloriesText": "404 kcal",
+          "calories": 404,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Regular Salted Popcorn",
+          "description": "Freshly popped salted cinema popcorn (59g typical serving).",
+          "priceText": "£5.99–£6.49",
+          "priceMin": 5.99,
+          "priceMax": 6.49,
+          "caloriesText": "252 kcal",
+          "calories": 252,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Medium Sweet Popcorn",
+          "description": "Medium box of freshly popped sweet cinema popcorn (191g typical serving).",
+          "priceText": "£6.49–£6.99",
+          "priceMin": 6.49,
+          "priceMax": 6.99,
+          "caloriesText": "880 kcal",
+          "calories": 880,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Medium Salted Popcorn",
+          "description": "Medium box of freshly popped salted cinema popcorn (131g typical serving).",
+          "priceText": "£6.49–£6.99",
+          "priceMin": 6.49,
+          "priceMax": 6.99,
+          "caloriesText": "557 kcal",
+          "calories": 557,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Medium Sweet & Salted Popcorn",
+          "description": "Half-and-half mix of freshly popped sweet and salted cinema popcorn (176g typical serving).",
+          "priceText": "£6.49–£6.99",
+          "priceMin": 6.49,
+          "priceMax": 6.99,
+          "caloriesText": "718 kcal",
+          "calories": 718,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Sweet Popcorn",
+          "description": "Large sharing box of freshly popped sweet cinema popcorn (297g typical serving).",
+          "priceText": "£6.99–£7.49",
+          "priceMin": 6.99,
+          "priceMax": 7.49,
+          "caloriesText": "1369 kcal",
+          "calories": 1369,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Large Salted Popcorn",
+          "description": "Large sharing box of freshly popped salted cinema popcorn (187g typical serving).",
+          "priceText": "£6.99–£7.49",
+          "priceMin": 6.99,
+          "priceMax": 7.49,
+          "caloriesText": "795 kcal",
+          "calories": 795,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Large Sweet & Salted Popcorn",
+          "description": "Large sharing box mixing sweet and salted freshly popped popcorn (298g typical serving).",
+          "priceText": "£6.99–£7.49",
+          "priceMin": 6.99,
+          "priceMax": 7.49,
+          "caloriesText": "1082 kcal",
+          "calories": 1082,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Joe & Seph's Gourmet Popcorn",
+          "description": "Pre-packed gourmet popcorn in flavours such as Salted Caramel or Caramel & Belgian Chocolate.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Butterkist Toffee Popcorn Bag",
+          "description": "Pre-packed sharing bag of crunchy toffee-coated popcorn.",
+          "priceText": "£4.59",
+          "priceMin": 4.59,
+          "priceMax": 4.59,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-food-and-sides",
+      "title": "Hot Food, Nachos & Sides",
+      "description": "Made-for-cinema hot food including Triple Dip Nachos, pork and plant-based hot dogs, southern fried chicken strips, stonebaked pizzellas, and sides.",
+      "items": [
+        {
+          "name": "Triple Dip Nachos",
+          "description": "150g sharing tray of salted tortilla chips with three dips (choose from mature cheese sauce, salsa, guacamole, or jalapeños). Base chips 717 kcal; dips add 15–273 kcal each.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "717 kcal",
+          "calories": 717,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Pork Hot Dog",
+          "description": "Large 120g pork frankfurter served in a side-sliced jumbo hot dog roll (579 kcal plain, excluding condiments).",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "579 kcal",
+          "calories": 579,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Loaded Pork Hot Dog",
+          "description": "Jumbo pork hot dog topped with mature cheese sauce, bacon-flavoured bits, crispy onions, salsa, or jalapeños.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Plant Dog",
+          "description": "90g plant-based hot dog served in a side-sliced jumbo roll (336 kcal plain, excluding sauces; Loaded Plant Dog £9.99).",
+          "priceText": "£7.99–£9.99",
+          "priceMin": 7.99,
+          "priceMax": 9.99,
+          "caloriesText": "336 kcal",
+          "calories": 336,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "6 Southern Fried Chicken Strips",
+          "description": "Six crispy southern fried coated chicken breast strips (270g portion).",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "597 kcal",
+          "calories": 597,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Stonebaked Margherita Pizzella",
+          "description": "Personal 200g stonebaked pizza topped with tomato sauce and melted mozzarella.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "498 kcal",
+          "calories": 498,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stonebaked Pepperoni Pizzella",
+          "description": "Personal 225g stonebaked pizza topped with tomato sauce, mozzarella, and pepperoni.",
+          "priceText": "£7.99",
+          "priceMin": 7.99,
+          "priceMax": 7.99,
+          "caloriesText": "524 kcal",
+          "calories": 524,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Side of Mozzarella Sticks (4 Pieces)",
+          "description": "Four breaded mozzarella cheese sticks served hot (114g portion).",
+          "priceText": "£4.29",
+          "priceMin": 4.29,
+          "priceMax": 4.29,
+          "caloriesText": "363 kcal",
+          "calories": 363,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Side of Potato Tots",
+          "description": "Crispy seasoned potato pops served hot (170g portion).",
+          "priceText": "£4.29",
+          "priceMin": 4.29,
+          "priceMax": 4.29,
+          "caloriesText": "371 kcal",
+          "calories": 371,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Loaded Potato Tots",
+          "description": "Crispy potato tots topped Classic-style (cheese sauce, bacon-flavoured bits, crispy onions) or Thriller-style (cheese sauce, salsa, jalapeños).",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Extra Dip (Cheese Sauce, Salsa, Guacamole or Jalapeños)",
+          "description": "Individual dip pot: jalapeños (15 kcal), Mexican salsa (98 kcal), guacamole (137 kcal), or vegetarian mature cheese sauce (273 kcal).",
+          "priceText": "£1.99",
+          "priceMin": 1.99,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combos-and-sharing-deals",
+      "title": "Combos & Sharing Deals",
+      "description": "Value bundles pairing popcorn or hot food with dispensed drinks or Tango Ice Blasts, plus kids and family saver meals.",
+      "items": [
+        {
+          "name": "Classic Combo (Medium)",
+          "description": "Medium sweet, salted, or mixed popcorn paired with a medium dispensed soft drink or bottled drink.",
+          "priceText": "£11.95–£12.95",
+          "priceMin": 11.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Large Classic Combo",
+          "description": "Large sweet, salted, or mixed popcorn paired with a large dispensed drink (upgradeable to Tango Ice Blast for a supplement).",
+          "priceText": "£10.45–£13.95",
+          "priceMin": 10.45,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Nachos Movie Meal",
+          "description": "Triple Dip Nachos with a side and dispensed soft drink or bottled drink.",
+          "priceText": "£13.99–£16.49",
+          "priceMin": 13.99,
+          "priceMax": 16.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Combo"
+          ]
+        },
+        {
+          "name": "Pork Hot Dog Movie Meal",
+          "description": "Jumbo pork hot dog paired with a side and dispensed soft drink or bottled drink.",
+          "priceText": "£13.99–£16.49",
+          "priceMin": 13.99,
+          "priceMax": 16.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Combo"
+          ]
+        },
+        {
+          "name": "Plant Dog Movie Meal",
+          "description": "The Plant Dog paired with a side and dispensed soft drink or bottled drink.",
+          "priceText": "£13.99–£16.49",
+          "priceMin": 13.99,
+          "priceMax": 16.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Combo",
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "6 Chicken Strips Movie Meal",
+          "description": "Six southern fried chicken strips paired with a side and dispensed soft drink or bottled drink.",
+          "priceText": "£13.99–£16.49",
+          "priceMin": 13.99,
+          "priceMax": 16.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Combo"
+          ]
+        },
+        {
+          "name": "Kids Mix Meal",
+          "description": "Kids sweet or salted popcorn (158–236 kcal), a kids drink (Fruit Shoot, water, or 12oz soft drink), and a mini sweet treat.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Family Saver Meal",
+          "description": "Family sharing bundle including large popcorn, two kids mix meals, and two regular adult drinks (contents vary slightly by site).",
+          "priceText": "£22.99–£24.99",
+          "priceMin": 22.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "The Movie Night Bundle (For Two)",
+          "description": "Sharing bundle for two typically featuring nachos, a hot dog, two drinks, and a sharing bag of sweets.",
+          "priceText": "£25.99",
+          "priceMin": 25.99,
+          "priceMax": 25.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweets-churros-and-ice-cream",
+      "title": "Sweet Treats, Churros & Ben & Jerry's",
+      "description": "Warm cinnamon churros, Candyking Pick 'n' Mix, sharing pouches of chocolate and sweets, plus scooped Ben & Jerry's ice cream and shakes.",
+      "items": [
+        {
+          "name": "3 Churros with Cinnamon Sugar & Dip",
+          "description": "Three warm cinnamon-sugar churros (304 kcal) served with chocolate or salted caramel dip (+68–82 kcal).",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "304 kcal",
+          "calories": 304,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "5 Churros with Cinnamon Sugar & Dip",
+          "description": "Five warm cinnamon-sugar churros (507 kcal) served with vegan chocolate or salted caramel dip.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "507 kcal",
+          "calories": 507,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Candyking Pick 'n' Mix Cup",
+          "description": "Self-serve cup of classic fizzy, jelly, and chocolate Pick 'n' Mix sweets.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chocolate & Sweet Sharing Bags",
+          "description": "Choice of Maltesers, Minstrels, Cadbury Giant Buttons, Haribo Starmix, Sour Patch Kids, or M&M's Peanut (often 2 for £8.00).",
+          "priceText": "£4.29",
+          "priceMin": 4.29,
+          "priceMax": 4.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "2 for £8"
+          ]
+        },
+        {
+          "name": "Ben & Jerry's 1 Scoop Tub",
+          "description": "Single 85g scoop of Ben & Jerry's ice cream (196–273 kcal per scoop across Cookie Dough, Phish Food, Chocolate Fudge Brownie, and Non-Dairy options).",
+          "priceText": "£3.49",
+          "priceMin": 3.49,
+          "priceMax": 3.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Ben & Jerry's 2 or 3 Scoop Tub",
+          "description": "Two (£5.29) or three (£6.59) 85g scoops of Ben & Jerry's ice cream served in a tub or waffle cone.",
+          "priceText": "£5.29–£6.59",
+          "priceMin": 5.29,
+          "priceMax": 6.59,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ben & Jerry's Milkshake (Regular / Large)",
+          "description": "Thick hand-spun milkshake blended from your choice of Ben & Jerry's scooped ice cream.",
+          "priceText": "£5.49–£6.35",
+          "priceMin": 5.49,
+          "priceMax": 6.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks-slush-and-coffee",
+      "title": "Soft Drinks, Tango Ice Blast & Costa Coffee",
+      "description": "Coca-Cola dispensed and Freestyle soft drinks, frozen Tango Ice Blasts, bottled water, Fruit Shoots, and Costa Coffee hot and iced drinks.",
+      "items": [
+        {
+          "name": "Coca-Cola Dispensed (Regular 22oz)",
+          "description": "Regular 22oz dispensed Coca-Cola Original Taste.",
+          "priceText": "£4.49–£4.99",
+          "priceMin": 4.49,
+          "priceMax": 4.99,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola Zero Sugar Dispensed (Regular 22oz)",
+          "description": "Regular 22oz dispensed Coca-Cola Zero Sugar or Diet Coke.",
+          "priceText": "£4.29–£4.79",
+          "priceMin": 4.29,
+          "priceMax": 4.79,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Coca-Cola Freestyle Cup (Regular / Large)",
+          "description": "Self-serve Coca-Cola Freestyle cup with over 100 flavour combinations across Coke, Fanta, Sprite, and Dr Pepper.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tango Ice Blast (Regular / Large)",
+          "description": "Sugar-free frozen carbonated slush in Cherry, Blue Raspberry, or Mixed flavours.",
+          "priceText": "£5.29–£6.29",
+          "priceMin": 5.29,
+          "priceMax": 6.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bottled Soft Drinks (500ml)",
+          "description": "500ml chilled bottle of Coca-Cola, Coke Zero, Fanta Fruit Twist, Oasis, or Lipton Ice Tea.",
+          "priceText": "£4.29–£4.43",
+          "priceMin": 4.29,
+          "priceMax": 4.43,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Glacéau Smartwater Still / Sparkling",
+          "description": "Chilled 600ml–850ml bottle of still or sparkling water (often 2 for £5.00 in cinema).",
+          "priceText": "£2.99–£3.49",
+          "priceMin": 2.99,
+          "priceMax": 3.49,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Robinsons Fruit Shoot (275ml)",
+          "description": "No-added-sugar Apple & Blackcurrant or Orange kids fruit drink.",
+          "priceText": "£2.85",
+          "priceMin": 2.85,
+          "priceMax": 2.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Costa Coffee (Hot or Iced)",
+          "description": "Freshly brewed Costa Coffee available at in-cinema Costa stations, including Americano, Latte, Cappuccino, and Iced Latte.",
+          "priceText": "£2.99–£4.20",
+          "priceMin": 2.99,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "oscars-bar-drinks",
+      "title": "Oscar's Bar (Beer, Wine & Cocktails)",
+      "description": "Licensed bar drinks available at ODEON Luxe and selected ODEON cinemas, permitted inside screens (18+ only).",
+      "items": [
+        {
+          "name": "Bottled Beer & Cider",
+          "description": "Chilled bottled lagers, pale ales, and ciders served from Oscar's Bar.",
+          "priceText": "£3.75–£5.95",
+          "priceMin": 3.75,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "House Wine (Red, White or Rosé)",
+          "description": "Single-serve or 175ml glass of red, white, or rosé wine.",
+          "priceText": "£5.00–£7.50",
+          "priceMin": 5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Prosecco (125ml Glass)",
+          "description": "Chilled Italian Prosecco by the glass (selected ODEON Luxe sites also run a 2 for £10.00 Prosecco offer).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "2 for £10"
+          ]
+        },
+        {
+          "name": "Cocktails & Mocktails",
+          "description": "Pre-mixed or freshly poured bar cocktails and alcohol-free mocktails at Oscar's Bar.",
+          "priceText": "£6.00–£8.50",
+          "priceMin": 6,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Single Spirit & Mixer",
+          "description": "House gin, vodka, rum, or whisky paired with a mixer at Oscar's Bar.",
+          "priceText": "£6.50–£9.30",
+          "priceMin": 6.5,
+          "priceMax": 9.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "family-budgeting-and-discounts",
+      "title": "Family Combo Budgeting & myLIMITLESS Discounts",
+      "paragraphs": [
+        "Concessions at Odeon can add up quickly for a family of four if ordered individually, so bundling is the simplest way to keep spend under control. The Kids Mix Meal (£4.99–£5.99) includes a child's popcorn, a Fruit Shoot or water, and a small sweet treat — significantly cheaper than buying a regular popcorn and bottled drink separately. For four people, the Family Saver Meal (£22.99–£24.99) cuts several pounds off individual prices.",
+        "Regular visitors should note that myLIMITLESS and myLIMITLESS Plus members receive 10% off all in-cinema food and drink, while free ODEON Extras members earn 25 points per £1 spent to redeem against future treats. Prices vary by location: London West End sites such as ODEON Luxe Leicester Square and ODEON Luxe & Dine Islington charge more than regional multiplexes, and delivery apps (Just Eat / Uber Eats) can carry a markup on individual snacks."
+      ],
+      "bullets": [
+        "myLIMITLESS members get 10% off food and drinks at every UK Odeon.",
+        "Kids Mix Meals (£4.99–£5.99) beat buying small snacks and drinks à la carte.",
+        "Pre-ordering snacks via the ODEON app skips foyer queues and occasionally unlocks app-only bundles.",
+        "Buying 2 sweet sharing bags for £8.00 saves 58p over the £4.29 single-bag price."
+      ]
+    },
+    {
+      "id": "outside-food-policy",
+      "title": "Odeon Outside Food & Drink Policy",
+      "paragraphs": [
+        "Odeon officially permits guests to bring their own cold snacks and non-alcoholic drinks into standard UK cinemas. Supermarket popcorn, sweets, crisps, sandwiches, and soft drinks are all fine, which is a straightforward way for families on a budget to save money.",
+        "Hot food, pungent or strong-smelling food, and externally purchased alcohol are strictly prohibited across all Odeon cinemas. One notable exception is ODEON Luxe & Dine Islington in London, which operates as a full dine-in cinema and does not allow outside food or drink."
+      ],
+      "bullets": [
+        "Allowed: cold snacks, sweets, crisps, supermarket popcorn, water, and soft drinks.",
+        "Not allowed: hot takeaway food, strong-smelling food, and outside alcohol.",
+        "Exception: ODEON Luxe & Dine Islington does not permit outside food or drink."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is popcorn at Odeon UK in 2026?",
+      "answer": "At typical regional Odeon and ODEON Luxe cinemas, freshly popped sweet, salted, or mixed popcorn costs around £5.99–£6.49 for a Regular, £6.49–£6.99 for a Medium, and £6.99–£7.49 for a Large. London West End sites can be £0.50–£1.50 higher."
+    },
+    {
+      "question": "Can you bring your own food and drink into Odeon?",
+      "answer": "Yes. Odeon allows guests to bring cold snacks and non-alcoholic drinks into standard UK cinemas. Hot food, pungent food, and outside alcohol are banned, and ODEON Luxe & Dine Islington does not allow outside food."
+    },
+    {
+      "question": "How many calories are in Odeon popcorn and nachos?",
+      "answer": "According to Odeon's official UK nutritional guide, Regular Salted Popcorn is 252 kcal (Sweet 404 kcal), Medium Salted is 557 kcal (Sweet 880 kcal), and Large Salted is 795 kcal (Sweet 1,369 kcal). Large Tortilla Chips for nachos are 717 kcal before dips (Cheese Sauce adds 273 kcal, Guacamole 137 kcal, Salsa 98 kcal, and Jalapeños 15 kcal)."
+    },
+    {
+      "question": "Does Odeon have vegan and gluten-free cinema snacks?",
+      "answer": "Yes. Freshly popped sweet and salted popcorn is vegan and gluten-free, and Odeon serves The Plant Dog (336 kcal plain), Potato Tots, salsa, guacamole, jalapeños, Tango Ice Blasts, and non-dairy Ben & Jerry's ice cream. Always check Odeon's in-cinema allergen matrix for cross-contamination notices."
+    },
+    {
+      "question": "What discount do myLIMITLESS members get on Odeon food and drink?",
+      "answer": "Both myLIMITLESS and myLIMITLESS Plus members receive 10% off food and drink purchases at UK Odeon cinemas upon scanning their digital membership card."
+    },
+    {
+      "question": "Does Odeon serve alcohol inside the screens?",
+      "answer": "Yes. Most ODEON Luxe cinemas and many standard sites have an Oscar's Bar selling beer, cider, wine, Prosecco, spirits, and cocktails that guests aged 18+ can take into the screen."
+    }
+  ],
+  "locations": {
+    "summary": "Odeon operates around 100 cinemas across England, Scotland, Wales, and Northern Ireland, including standard multiplexes, reclining ODEON Luxe venues, and the dine-in ODEON Luxe & Dine Islington flagship. Most cinemas open 30 minutes before the first morning screening and close after the final evening film begins.",
+    "branches": [
+      "ODEON Luxe Leicester Square — 22–24 Leicester Square, London, WC2H 7JY (Flagship West End Dolby Cinema & Oscar's Bar)",
+      "ODEON Luxe & Dine Islington — 135 Upper Street, London, N1 1QP (Full dine-in menu delivered to recliner seats)",
+      "ODEON Luxe Bristol Cabot Circus — Bond Street South, Bristol, BS1 3BD (IMAX, iSense, Luxe Suites & Costa)",
+      "ODEON Manchester Great Northern — 235 Deansgate, Manchester, M3 4EN (City-centre multiplex with IMAX)",
+      "ODEON Luxe Birmingham Broadway Plaza — 220 Ladywood Middleway, Birmingham, B16 8LP (Fully reclining Luxe venue)",
+      "ODEON Braehead — King's Inch Road, Renfrew, Glasgow, PA4 8XQ (Major Scottish multiplex with IMAX)"
+    ]
+  },
+  "relatedSlugs": [
+    "cineworld",
+    "vue",
+    "showcase-cinemas",
+    "everyman-cinema",
+    "costa-coffee",
+    "nandos"
+  ],
+  "sources": [
+    "https://www.odeon.co.uk/experiences/food-drinks/",
+    "https://www.odeon.co.uk/experiences/food-drinks/food-and-drinks-facts-and-figures/",
+    "https://www.odeon.co.uk/media/zkddldzf/nutritional-information-november-2025-pdf-v15-13_11_2025-uk-version.pdf",
+    "https://www.odeon.co.uk/limitless/sign-up/",
+    "https://www.bristolpost.co.uk/whats-on/food-drink/how-much-food-drink-costs-10809001"
+  ],
+  "stats": {
+    "totalItems": 50,
+    "totalSections": 6,
+    "minPrice": 1.99,
+    "maxPrice": 25.99,
+    "avgMainPrice": 6.55,
+    "avgCalories": 603,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 38,
+    "veganCount": 20,
+    "gfCount": 23
+  }
+}

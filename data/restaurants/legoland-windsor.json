@@ -1,0 +1,830 @@
+{
+  "slug": "legoland-windsor",
+  "legacySlug": null,
+  "name": "Legoland Windsor",
+  "cuisine": "Theme Parks & Attractions",
+  "cuisineSlug": "theme-parks",
+  "subCuisines": [
+    "Theme Park Dining",
+    "Family Buffets",
+    "Burgers & Fish & Chips"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£13–£25",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Legoland Windsor Food Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Explore 2026 Legoland Windsor food prices across City Walk Pizza & Pasta, Pirate's Burger Kitchen, Farmer Joe's Chicken, Hungry Troll, Freestyle cups & hotel dining.",
+  "summary": "LEGOLAND Windsor Resort in Berkshire caters primarily to young families, with counter-service restaurants across Heartlake City, Pirate Shores, DUPLO Valley, and LEGO Mythica plus Costa Coffee cafés and dessert kiosks. Expect £10.20–£14.50 for adult counter-service meals, £7.50–£8.95 for kids' meals, and £18.50 adult / £12.00 child (under-5s free) at City Walk Pizza & Pasta Buffet. All food units across the resort are cashless.",
+  "sections": [
+    {
+      "id": "city-walk-pizza-pasta",
+      "title": "City Walk Pizza & Pasta Buffet (Heartlake City)",
+      "description": "LEGOLAND Windsor's all-you-can-eat Italian buffet serving freshly baked pizzas, pasta dishes, salad bar, and refillable soft drinks. Under-5s eat free with a paying adult.",
+      "items": [
+        {
+          "name": "Adult All-You-Can-Eat Pizza & Pasta Buffet",
+          "description": "Unlimited pizza slices, classic pasta dishes, fresh salad bar, and refillable soft drinks in Heartlake City.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "All-you-can-eat",
+            "Popular",
+            "Vegetarian options",
+            "Value"
+          ]
+        },
+        {
+          "name": "Child All-You-Can-Eat Pizza & Pasta Buffet (Ages 5–11)",
+          "description": "Unlimited pizza, pasta, salad, and soft drinks for children aged 5 to 11 (children under 5 eat free with a paying adult).",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "All-you-can-eat",
+            "Kids"
+          ]
+        },
+        {
+          "name": "Passholder Adult Pizza & Pasta Buffet (After 2PM)",
+          "description": "Discounted Merlin Annual Passholder rate after 2:00 PM including unlimited buffet and refillable soft drink.",
+          "priceText": "£16.75",
+          "priceMin": 16.75,
+          "priceMax": 16.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "All-you-can-eat",
+            "Passholder deal",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pirates-burger-kitchen",
+      "title": "Pirate's Burger Kitchen (Pirate Shores)",
+      "description": "Indoor and outdoor counter-service burger restaurant with touchscreen kiosks, vegetarian and vegan options, and pre-packaged gluten-free buns available on request.",
+      "items": [
+        {
+          "name": "Adult Burger Meal with Fries",
+          "description": "Classic beef or chicken burger served with seasoned fries.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Blackbeard's Buccaneer Burger Meal",
+          "description": "Loaded signature Pirate Shores burger served with fries.",
+          "priceText": "£14.50–£16.50",
+          "priceMin": 14.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Captain's Burger Meal",
+          "description": "Double-stacked premium burger served with fries (top-tier Pirate's Burger Kitchen main).",
+          "priceText": "£18.00–£22.00",
+          "priceMin": 18,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Premium"
+          ]
+        },
+        {
+          "name": "Plant-Based Burger Meal with Fries",
+          "description": "Vegan burger patty in a toasted bun served with fries.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Adult Hot Dog with Fries",
+          "description": "Classic frankfurter hot dog in a soft roll served with fries.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Passholder Adult Main & Soft Drink Deal",
+          "description": "Merlin Annual Passholder offer pairing a regular adult main course with a soft drink.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Passholder deal",
+            "Value"
+          ]
+        },
+        {
+          "name": "Kids Burger or Hot Dog Meal with Fries",
+          "description": "Children's burger, chicken, or hot dog main served with fries.",
+          "priceText": "£8.95",
+          "priceMin": 8.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Passholder Kids Main Meal Deal",
+          "description": "Discounted regular kids' main meal for Merlin Annual Pass holders.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Passholder deal",
+            "Value"
+          ]
+        },
+        {
+          "name": "Pirate's Ice Cream Sundae",
+          "description": "Soft-serve ice cream sundae topped with sweet sauces and sprinkles.",
+          "priceText": "£5.75–£6.25",
+          "priceMin": 5.75,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Dessert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farmer-joes-chicken",
+      "title": "Farmer Joe's Chicken Company (DUPLO Valley)",
+      "description": "Compact family chicken restaurant next to DUPLO Valley serving boneless tenders, wings, chicken sandwiches, and a sharing family box. Pre-packaged gluten-free bread available on request.",
+      "items": [
+        {
+          "name": "Boneless Chicken Tenders Meal",
+          "description": "Crispy boneless chicken tenders with choice of dip and seasoned fries.",
+          "priceText": "£12.50–£13.75",
+          "priceMin": 12.5,
+          "priceMax": 13.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Sandwich Meal",
+          "description": "Breaded chicken fillet burger served with fries.",
+          "priceText": "£12.50–£13.75",
+          "priceMin": 12.5,
+          "priceMax": 13.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Vegetarian Chicken-Style Meal",
+          "description": "Meat-free crispy tenders or fillet served with fries.",
+          "priceText": "£12.50–£13.75",
+          "priceMin": 12.5,
+          "priceMax": 13.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Family Chicken Box (Serves 4)",
+          "description": "Sharing feast of boneless chicken tenders, wings, fries, and dips sized for four.",
+          "priceText": "£39.50",
+          "priceMin": 39.5,
+          "priceMax": 39.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Kids Chicken Meal",
+          "description": "Child-sized portion of chicken tenders or bites with fries.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hungry-troll",
+      "title": "The Hungry Troll (LEGO Mythica)",
+      "description": "British chippy-style counter in LEGO Mythica serving battered fish and chips, sausages, vegan fish finger sandwiches, and gluten-free salads. The only in-park outlet licensed to serve alcohol.",
+      "items": [
+        {
+          "name": "Battered Fish & Chips",
+          "description": "Golden battered fish fillet served with chunky chips (add mushy peas or curry sauce).",
+          "priceText": "£10.20–£12.40",
+          "priceMin": 10.2,
+          "priceMax": 12.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Plant Fish Finger Sandwich & Chips",
+          "description": "Vegan fish-style fingers in bread with tartare-style dressing and chunky chips.",
+          "priceText": "£10.20–£12.40",
+          "priceMin": 10.2,
+          "priceMax": 12.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Battered Sausage & Chips",
+          "description": "Chip-shop battered sausage served with chunky chips.",
+          "priceText": "£8.20",
+          "priceMin": 8.2,
+          "priceMax": 8.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Gluten-Free Salad Bowl",
+          "description": "Fresh salad option prepared without gluten-containing ingredients.",
+          "priceText": "£9.50–£10.50",
+          "priceMin": 9.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Lighter option"
+          ]
+        },
+        {
+          "name": "Kids Fish & Chips or Nuggets Meal",
+          "description": "Junior portion of fish bites, sausage, or nuggets served with chips.",
+          "priceText": "£8.10",
+          "priceMin": 8.1,
+          "priceMax": 8.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotel-dining",
+      "title": "Resort Hotel Dining (Skyline Bar, Clubhouse & Tournament Tavern)",
+      "description": "Skyline Bar (LEGOLAND Resort Hotel) welcomes day guests for lunch (11am–2pm) without booking; Tournament Tavern (Castle Hotel) and Clubhouse Restaurant & Bar (Woodland Village) are for hotel residents.",
+      "items": [
+        {
+          "name": "Skyline Beef Burger",
+          "description": "Resort Hotel atrium beef burger served with seasoned fries.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Day guests (lunch)"
+          ]
+        },
+        {
+          "name": "Skyline Chicken Burger",
+          "description": "Grilled or crispy chicken burger served with fries at Skyline Bar.",
+          "priceText": "£14.99",
+          "priceMin": 14.99,
+          "priceMax": 14.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Day guests (lunch)"
+          ]
+        },
+        {
+          "name": "Skyline Veggie Burger",
+          "description": "Vegetarian burger served with fries at Skyline Bar.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Day guests (lunch)"
+          ]
+        },
+        {
+          "name": "Skyline Fries",
+          "description": "Portion of golden fries (Onion Rings £4.20; Garlic Bread or Side Salad £4.40).",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Side"
+          ]
+        },
+        {
+          "name": "Clubhouse Artisan Pizza (Woodland Village)",
+          "description": "Stone-baked pizza served at the LEGOLAND Woodland Village Clubhouse Restaurant & Bar.",
+          "priceText": "£18.00–£18.25",
+          "priceMin": 18,
+          "priceMax": 18.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Hotel residents",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Clubhouse Creamy Risotto (Woodland Village)",
+          "description": "Vegetarian risotto served for dinner at Woodland Village Clubhouse Restaurant & Bar.",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Hotel residents"
+          ]
+        },
+        {
+          "name": "Tournament Tavern À La Carte Main (Castle Hotel)",
+          "description": "Table-service British main courses served inside the LEGOLAND Castle Hotel (reservation required).",
+          "priceText": "£19.50–£25.50",
+          "priceMin": 19.5,
+          "priceMax": 25.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Hotel residents",
+            "Premium"
+          ]
+        },
+        {
+          "name": "Tournament Tavern Black Rock Grill Main",
+          "description": "Sizzling volcanic-stone grill steaks and cuts at Castle Hotel's Tournament Tavern.",
+          "priceText": "£20.50–£32.00",
+          "priceMin": 20.5,
+          "priceMax": 32,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Hotel residents",
+            "Premium"
+          ]
+        },
+        {
+          "name": "Skyline Bar Draught Pint",
+          "description": "Draught lager or ale served at Skyline Bar (175ml house wine £7.75).",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "18+",
+            "Alcoholic"
+          ]
+        },
+        {
+          "name": "Skyline Bar Signature Cocktail",
+          "description": "House cocktail served in the Resort Hotel atrium (mocktails £6.00).",
+          "priceText": "£11.75",
+          "priceMin": 11.75,
+          "priceMax": 11.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "18+",
+            "Alcoholic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snack-kiosks-treats",
+      "title": "Snack Kiosks, Doughnuts & Sweet Treats",
+      "description": "Quick bites across Knight's Kingdom, Heartlake City, Beastly Bites, Wizard's Frozen Wonders, and LEGOLAND Coffee Co. (Costa Coffee) stands.",
+      "items": [
+        {
+          "name": "Knight's Kingdom Top Dog",
+          "description": "Classic hot dog served in a roll from Knight's Kingdom Hot Dog Stand.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Grab-and-go"
+          ]
+        },
+        {
+          "name": "Knight's Kingdom Plant Dog",
+          "description": "Vegan plant-based hot dog served in a soft roll.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Knight's Kingdom Nachos",
+          "description": "Shareable tray of tortilla chips with cheese sauce and dips.",
+          "priceText": "£6.25",
+          "priceMin": 6.25,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Heartlake City Fresh Doughnuts (5-Pack)",
+          "description": "Five warm sugar-coated doughnuts (single doughnut £2.50; 10-pack £10.00).",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Sweet treat"
+          ]
+        },
+        {
+          "name": "Heartlake City Fresh Doughnuts (10-Pack)",
+          "description": "Ten warm doughnuts ideal for sharing across the family.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Beastly Bites Themed Doughnuts (5-Pack)",
+          "description": "Five freshly cooked doughnuts (single £1.95; 10-pack £9.50).",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sweet treat"
+          ]
+        },
+        {
+          "name": "Soft-Serve Whippy Ice Cream",
+          "description": "Whippy cone from Wizard's Frozen Wonders or Heartlake City Ice Cream Parlour.",
+          "priceText": "£5.50–£6.00",
+          "priceMin": 5.5,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sweet treat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freestyle-cups-drinks",
+      "title": "Coca-Cola Freestyle Cups & Drinks",
+      "description": "Unlimited soft-drink refills at Coca-Cola Freestyle stations (The Beginning, LEGO City, Heartlake City, and more), with tiered online pre-booking discounts.",
+      "items": [
+        {
+          "name": "Coca-Cola Freestyle Refillable Cup (On-Park)",
+          "description": "Souvenir refillable cup purchased on the day for unlimited all-day soft drinks across the park.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Refillable",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Coca-Cola Freestyle Cup (Online Advance — Single)",
+          "description": "Pre-booked online Freestyle cup saving £3.00 off the on-park price (£11.00 each when buying two).",
+          "priceText": "£11.00–£13.00",
+          "priceMin": 11,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Refillable",
+            "Value"
+          ]
+        },
+        {
+          "name": "Coca-Cola Freestyle Cup (Online Bundle — 3+ Cups)",
+          "description": "Multi-cup online advance rate (£10.00 per cup when ordering three or more) for families.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Refillable",
+            "Value",
+            "Family"
+          ]
+        },
+        {
+          "name": "Large Soft Drink (Adult)",
+          "description": "Chilled large fountain or bottled soft drink at park eateries.",
+          "priceText": "£5.25",
+          "priceMin": 5.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kids Soft Drink",
+          "description": "Child-sized juice or soft drink carton/bottle.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Bottled Water (500ml)",
+          "description": "Still bottled water; free drinking-water refill stations are also available across five park zones.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "family-budget-freestyle-tips",
+      "title": "Family Budgeting, Merlin Annual Pass & Freestyle Cup Savings",
+      "paragraphs": [
+        "LEGOLAND Windsor is fully cashless across all food and beverage units. Without planning, a family of four buying lunches, ice creams, and soft drinks can easily spend £70–£100 in a single day, though smart pre-booking and passholder perks trim that bill considerably.",
+        "There is no all-inclusive daytime meal pass at LEGOLAND Windsor in 2026, so the highest-impact savings come from pre-booking Coca-Cola Freestyle cups online, sharing a Farmer Joe's Family Box (£39.50 for four), or taking advantage of under-5s eating free at City Walk Pizza & Pasta."
+      ],
+      "bullets": [
+        "Pre-book Freestyle cups online: Cups drop from £16.00 on-park to £13.00 for one, £11.00 each for two, or £10.00 each for three or more — breaking even after just two large £5.25 soft drinks.",
+        "Merlin Annual Pass savings: Gold and Platinum holders get up to 20% off food and drink (Silver 10%), plus targeted deals such as £12.00 adult main + drink and £5.00 kids' meals at Pirate's Burger Kitchen, or £16.75 adult buffet at City Walk after 2pm.",
+        "Under-5s eat free at City Walk: For families with toddlers and pre-schoolers, City Walk Pizza & Pasta (£18.50 adult, £12.00 age 5–11, under-5s free) is the best-value sit-down lunch.",
+        "Eat early at 11:30 AM: Pirate's Burger Kitchen and Farmer Joe's Chicken Company fill up rapidly by 12:15 PM on weekends and school holidays. Note that Kingdom of the Pharaohs, Miniland, and LEGO NINJAGO World have no permanent food outlets."
+      ]
+    },
+    {
+      "id": "picnic-rules-allergens",
+      "title": "Picnic Rules, Baby Facilities & Allergen Guidance",
+      "paragraphs": [
+        "Outside food, snacks, cool bags, and non-alcoholic drinks are permitted inside LEGOLAND Windsor Theme Park (alcohol is confiscated at security). However, there is no longer a dedicated formal picnic pavilion, so families bringing packed lunches use scattered benches and grassy banks around Miniland and DUPLO Valley. Outside food is not allowed in any of the three on-site hotels.",
+        "Free water refill stations are located in The Beginning, Heartlake City, Bricktopia, DUPLO Valley, and Pirate Shores, and every restaurant provides tap water and hot-water jugs for warming baby food or formula on request. Note that City Walk Pizza & Pasta removed gluten-free pizza bases and vegan cheese in late 2024, so coeliac and dairy-free diners should check the 14-allergen folder at Pirate's Burger Kitchen, Farmer Joe's, or The Hungry Troll (all carry pre-packaged gluten-free bread on request)."
+      ],
+      "bullets": [
+        "Picnics welcome in park: Pack snacks and refillable bottles to cut day-trip food costs in half.",
+        "Baby food on site: Jarred baby food is sold at Heartlake Café and Hill Top Café; kitchens cannot microwave guest food but will supply hot water jugs.",
+        "Alcohol rule: The Hungry Troll in LEGO Mythica is the only theme park outlet selling alcohol (hotel bars also serve alcohol)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does food cost at Legoland Windsor in 2026?",
+      "answer": "During 2026 visits, adult burger or chicken meals with fries cost £12.50–£13.75, fish and chips at The Hungry Troll costs £10.20–£12.40, kids' meals run £7.50–£8.95, and City Walk Pizza & Pasta Buffet is £18.50 for adults and £12.00 for children (under-5s eat free). Budget £25–£35 per adult if buying all meals and snacks on park."
+    },
+    {
+      "question": "Can you bring your own food and picnic into Legoland Windsor?",
+      "answer": "Yes. You can bring packed lunches, cool bags, baby food, and non-alcoholic drinks into LEGOLAND Windsor Theme Park. Alcohol is not allowed, and outside food cannot be consumed inside the resort hotels."
+    },
+    {
+      "question": "How much are Coca-Cola Freestyle refill cups at Legoland Windsor?",
+      "answer": "Coca-Cola Freestyle cups cost £16.00 when bought on park, or less when pre-booked online in advance: £13.00 for one cup, £11.00 each for two cups, and £10.00 each when buying three or more."
+    },
+    {
+      "question": "Is Legoland Windsor cashless for food and drink?",
+      "answer": "Yes. All food and beverage outlets across LEGOLAND Windsor Resort are cashless and accept debit/credit cards and contactless mobile payments only."
+    },
+    {
+      "question": "What are the best gluten-free and vegan food options at Legoland Windsor?",
+      "answer": "Vegan mains include the Plant-Based Burger at Pirate's Burger Kitchen (£13.50), the Plant Fish Finger Sandwich at The Hungry Troll (£10.20–£12.40), and the Plant Dog in Knight's Kingdom (£8.75). For gluten-free diners, Pirate's Burger Kitchen, Farmer Joe's, and The Hungry Troll offer pre-packaged gluten-free bread on request (note that City Walk Pizza & Pasta no longer stocks GF pizza bases)."
+    },
+    {
+      "question": "Can day visitors eat at the Legoland Windsor hotels?",
+      "answer": "Skyline Bar inside the LEGOLAND Resort Hotel welcomes theme park day guests for lunch (11am–2pm) with no reservation needed. Bricks Family Restaurant, Tournament Tavern, and Woodland Village Clubhouse are restricted to residents staying at those respective hotels."
+    }
+  ],
+  "locations": {
+    "summary": "LEGOLAND Windsor Resort sits on Winkfield Road just outside Windsor, Berkshire, about two miles from Windsor & Eton Central and Riverside stations (served by a dedicated shuttle bus). Park restaurants span The Beginning, Heartlake City, DUPLO Valley, Pirate Shores, Knight's Kingdom, and LEGO Mythica.",
+    "branches": [
+      "LEGOLAND Windsor Resort — Winkfield Road, Windsor, Berkshire, SL4 4AY",
+      "City Walk Pizza & Pasta & Heartlake Café — Heartlake City",
+      "Pirate's Burger Kitchen — Pirate Shores",
+      "Farmer Joe's Chicken Company — DUPLO Valley",
+      "The Hungry Troll — LEGO Mythica"
+    ]
+  },
+  "relatedSlugs": [
+    "pizza-hut",
+    "burger-king",
+    "costa-coffee",
+    "frankie-and-bennys"
+  ],
+  "sources": [
+    "https://www.legoland.co.uk/explore/facilities/dining/",
+    "https://www.legoland.co.uk/explore/facilities/allergen-information/",
+    "https://themeparkpro.com/legoland-windsor-food-prices/",
+    "https://themeparkpro.com/legoland-windsor-refillable-cups/",
+    "https://www.squidge-eats.com/post/food-at-legoland-windsor"
+  ],
+  "stats": {
+    "totalItems": 45,
+    "totalSections": 7,
+    "minPrice": 2.5,
+    "maxPrice": 39.5,
+    "avgMainPrice": 12.75,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 22,
+    "veganCount": 11,
+    "gfCount": 7
+  }
+}

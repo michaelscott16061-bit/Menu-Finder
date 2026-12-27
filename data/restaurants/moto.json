@@ -1,0 +1,750 @@
+{
+  "slug": "moto",
+  "legacySlug": null,
+  "name": "Moto Services",
+  "cuisine": "Motorway Service Stations",
+  "cuisineSlug": "service-stations",
+  "subCuisines": [
+    "Motorway Food Court",
+    "Fast Food",
+    "Coffee & Bakery",
+    "Grab & Go"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£8–£16",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Moto Services Menu, Prices & High-Street Markup (2026) | MenuFinder",
+  "metaDescription": "Compare 2026 Moto motorway service station food prices across Greggs, Costa Coffee, Burger King, KFC, Pret & M&S Food, with calories and high-street markups.",
+  "summary": "Moto is the UK's largest motorway service area operator, running over 50 sites across the M1, M6, M4, M5, M25, M40, M62, and A1(M). Its food courts centre on high-street franchises including Costa Coffee, Greggs, Burger King, KFC, Pret A Manger, M&S Food, Chopstix, and Krispy Kreme — typically priced 15–25% higher than standard UK high-street branches to reflect 24/7 motorway operating costs.",
+  "sections": [
+    {
+      "id": "greggs-at-moto",
+      "title": "Greggs at Moto",
+      "description": "Franchise-operated Greggs bakeries at Moto sites carry a typical 20–26% motorway markup over standard UK high-street shops (for example, a £1.60–£1.70 Sausage Roll vs £1.35 on the high street).",
+      "items": [
+        {
+          "name": "Greggs Sausage Roll",
+          "description": "Seasoned pork sausage meat wrapped in puff pastry. Typically £1.60–£1.70 at Moto motorway services versus £1.35 at a standard high-street Greggs (+19–26%).",
+          "priceText": "£1.60–£1.70",
+          "priceMin": 1.6,
+          "priceMax": 1.7,
+          "caloriesText": "347 kcal",
+          "calories": 347,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Motorway markup"
+          ]
+        },
+        {
+          "name": "Greggs Vegan Sausage Roll",
+          "description": "Bespoke Quorn savoury filling baked in dairy-free puff pastry. Typically £1.60–£1.70 at Moto services versus £1.35 on the high street (+19–26%).",
+          "priceText": "£1.60–£1.70",
+          "priceMin": 1.6,
+          "priceMax": 1.7,
+          "caloriesText": "308 kcal",
+          "calories": 308,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Greggs Steak Bake",
+          "description": "Diced beef in rich gravy inside glazed puff pastry. Typically £2.70–£2.80 at Moto versus £2.25 on the high street (+20–24%).",
+          "priceText": "£2.70–£2.80",
+          "priceMin": 2.7,
+          "priceMax": 2.8,
+          "caloriesText": "411 kcal",
+          "calories": 411,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Motorway markup"
+          ]
+        },
+        {
+          "name": "Greggs Chicken Bake",
+          "description": "Diced chicken breast in creamy white sauce wrapped in golden puff pastry. Typically £2.65–£2.75 at Moto versus £2.20 on the high street (+20–25%).",
+          "priceText": "£2.65–£2.75",
+          "priceMin": 2.65,
+          "priceMax": 2.75,
+          "caloriesText": "420 kcal",
+          "calories": 420,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Greggs Cheese & Onion Bake",
+          "description": "Diced onion and melted cheddar and cheese sauce in crisp puff pastry. Typically £2.50–£2.65 at Moto versus £2.10 on the high street.",
+          "priceText": "£2.50–£2.65",
+          "priceMin": 2.5,
+          "priceMax": 2.65,
+          "caloriesText": "436 kcal",
+          "calories": 436,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Greggs Sausage, Bean & Cheese Melt",
+          "description": "Baked beans, pork sausage pieces, and melted cheddar in puff pastry. Typically £2.70–£2.80 at Moto versus £2.25 on the high street.",
+          "priceText": "£2.70–£2.80",
+          "priceMin": 2.7,
+          "priceMax": 2.8,
+          "caloriesText": "453 kcal",
+          "calories": 453,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Greggs Bacon Breakfast Roll",
+          "description": "Sweetcure bacon in a soft white roll, served until 11am. Typically £3.10–£3.25 at Moto versus £2.60 on the high street (+19–25%).",
+          "priceText": "£3.10–£3.25",
+          "priceMin": 3.1,
+          "priceMax": 3.25,
+          "caloriesText": "321 kcal",
+          "calories": 321,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Greggs Margherita Pizza Slice",
+          "description": "Focaccia-style pizza slice topped with tomato sauce and mozzarella. Typically £2.95–£3.10 at Moto versus £2.50 on the high street.",
+          "priceText": "£2.95–£3.10",
+          "priceMin": 2.95,
+          "priceMax": 3.1,
+          "caloriesText": "542 kcal",
+          "calories": 542,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "costa-coffee-at-moto",
+      "title": "Costa Coffee at Moto",
+      "description": "Costa Coffee operates at every Moto motorway service station in the UK. Medium barista drinks typically cost 25p–50p more than standard regional high-street Costa stores.",
+      "items": [
+        {
+          "name": "Costa Latte (Medium)",
+          "description": "Signature Mocha Italia espresso topped with steamed semi-skimmed milk. Typically £4.50–£4.80 at Moto services versus £4.20–£4.45 on the high street.",
+          "priceText": "£4.50–£4.80",
+          "priceMin": 4.5,
+          "priceMax": 4.8,
+          "caloriesText": "96 kcal",
+          "calories": 96,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Motorway markup"
+          ]
+        },
+        {
+          "name": "Costa Flat White",
+          "description": "Velvety textured milk poured over a rich Cortissimo espresso shot. Typically £4.45–£4.75 at Moto services versus £4.15–£4.35 on the high street.",
+          "priceText": "£4.45–£4.75",
+          "priceMin": 4.45,
+          "priceMax": 4.75,
+          "caloriesText": "135 kcal",
+          "calories": 135,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Motorway markup"
+          ]
+        },
+        {
+          "name": "Costa Cappuccino (Medium)",
+          "description": "Espresso with steamed milk and a thick, frothy milk-foam top dusted with cocoa. Typically £4.50–£4.80 at Moto versus £4.20–£4.45 on the high street.",
+          "priceText": "£4.50–£4.80",
+          "priceMin": 4.5,
+          "priceMax": 4.8,
+          "caloriesText": "123 kcal",
+          "calories": 123,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Costa Americano (Medium)",
+          "description": "Espresso diluted with hot water, served black or with a splash of milk. Typically £3.95–£4.25 at Moto versus £3.65–£3.85 on the high street.",
+          "priceText": "£3.95–£4.25",
+          "priceMin": 3.95,
+          "priceMax": 4.25,
+          "caloriesText": "12 kcal",
+          "calories": 12,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Costa Mocha (Medium)",
+          "description": "Hot chocolate blended with espresso and steamed milk. Typically £4.75–£5.05 at Moto versus £4.45 on the high street.",
+          "priceText": "£4.75–£5.05",
+          "priceMin": 4.75,
+          "priceMax": 5.05,
+          "caloriesText": "182 kcal",
+          "calories": 182,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Costa Hot Chocolate (Medium)",
+          "description": "Creamy cocoa blended with steamed semi-skimmed milk. Typically £4.75–£5.05 at Moto versus £4.40–£4.85 on the high street.",
+          "priceText": "£4.75–£5.05",
+          "priceMin": 4.75,
+          "priceMax": 5.05,
+          "caloriesText": "182 kcal",
+          "calories": 182,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Costa English Breakfast Tea (Medium)",
+          "description": "Classic black tea brewed to order. Typically £3.35–£3.65 at Moto versus £3.10 on the high street.",
+          "priceText": "£3.35–£3.65",
+          "priceMin": 3.35,
+          "priceMax": 3.65,
+          "caloriesText": "3 kcal",
+          "calories": 3,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burger-king-at-moto",
+      "title": "Burger King at Moto",
+      "description": "Burger King is Moto's flagship burger brand across most UK sites. Motorway branches are excluded from many national Burger King app vouchers and typically charge £1.00–£2.20 more per meal than high-street outlets.",
+      "items": [
+        {
+          "name": "Burger King Whopper (Burger Only)",
+          "description": "Flame-grilled beef patty with tomatoes, lettuce, mayo, pickles, and onions in a sesame bun. Typically £7.99–£8.29 at Moto versus £6.19–£7.49 on the high street.",
+          "priceText": "£7.99–£8.29",
+          "priceMin": 7.99,
+          "priceMax": 8.29,
+          "caloriesText": "595 kcal",
+          "calories": 595,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Motorway markup"
+          ]
+        },
+        {
+          "name": "Burger King Whopper Regular Meal",
+          "description": "Whopper burger served with regular fries and a regular drink. Typically £11.29–£12.19 at Moto versus £9.49–£10.79 at high-street branches (+15–20%).",
+          "priceText": "£11.29–£12.19",
+          "priceMin": 11.29,
+          "priceMax": 12.19,
+          "caloriesText": "870 kcal",
+          "calories": 870,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Motorway markup"
+          ]
+        },
+        {
+          "name": "Burger King Double Whopper (Burger Only)",
+          "description": "Two flame-grilled beef patties with salad, pickles, ketchup, and mayo in a sesame seed bun.",
+          "priceText": "£9.29–£9.79",
+          "priceMin": 9.29,
+          "priceMax": 9.79,
+          "caloriesText": "840 kcal",
+          "calories": 840,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Burger King Bacon Double Cheese XL",
+          "description": "Two flame-grilled beef patties layered with American cheese and smoky bacon.",
+          "priceText": "£9.49–£9.99",
+          "priceMin": 9.49,
+          "priceMax": 9.99,
+          "caloriesText": "910 kcal",
+          "calories": 910,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Burger King Chicken Royale",
+          "description": "Crispy coated chicken breast fillet with lettuce and creamy mayo in a long sesame bun. Verified at £7.99 at Moto motorway sites.",
+          "priceText": "£7.99–£8.19",
+          "priceMin": 7.99,
+          "priceMax": 8.19,
+          "caloriesText": "568 kcal",
+          "calories": 568,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Burger King Plant-Based Whopper",
+          "description": "Soy-based flame-grilled patty with tomatoes, lettuce, pickles, onions, ketchup, and egg-free mayo (cooked on shared broiler).",
+          "priceText": "£7.89–£8.19",
+          "priceMin": 7.89,
+          "priceMax": 8.19,
+          "caloriesText": "528 kcal",
+          "calories": 528,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Burger King 20 Chicken Nuggets Sharebox",
+          "description": "Twenty crispy golden chicken breast nuggets served with dipping sauces. Verified at £9.19 at Moto motorway branches.",
+          "priceText": "£9.19",
+          "priceMin": 9.19,
+          "priceMax": 9.19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Burger King Chilli Cheese Bites (6 Pieces)",
+          "description": "Crispy coated melted cheese bites with diced green jalapeños. Verified at £5.99 at Moto motorway sites.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Burger King Onion Rings",
+          "description": "Crispy golden-battered onion rings. Verified at £4.59 at Moto motorway sites.",
+          "priceText": "£4.59",
+          "priceMin": 4.59,
+          "priceMax": 4.59,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kfc-at-moto",
+      "title": "KFC at Moto",
+      "description": "KFC operates at major Moto hubs including Rugby, Medway, Leigh Delamere, and Tamworth. Motorway KFC box meals typically run £1.50–£3.00 higher than standard UK high-street prices.",
+      "items": [
+        {
+          "name": "KFC Zinger Burger (Burger Only)",
+          "description": "Spicy 100% chicken breast fillet with lettuce and spicy Supercharger mayo in a sesame bun. Typically £6.99–£7.79 at Moto versus £5.99 on the high street.",
+          "priceText": "£6.99–£7.79",
+          "priceMin": 6.99,
+          "priceMax": 7.79,
+          "caloriesText": "468 kcal",
+          "calories": 468,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "KFC Zinger Box Meal",
+          "description": "Zinger Burger with 2 Hot Wings, regular Signature Fries, a regular side (gravy, beans, or corn), and a drink. Typically £11.49–£12.89 at Moto versus £9.69–£9.99 on the high street (+18–29%).",
+          "priceText": "£11.49–£12.89",
+          "priceMin": 11.49,
+          "priceMax": 12.89,
+          "caloriesText": "965 kcal",
+          "calories": 965,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Motorway markup"
+          ]
+        },
+        {
+          "name": "KFC Original Recipe Fillet Burger",
+          "description": "100% chicken breast fillet coated in Colonel's Original Recipe herbs and spices with lettuce and pepper mayo.",
+          "priceText": "£6.99–£7.79",
+          "priceMin": 6.99,
+          "priceMax": 7.79,
+          "caloriesText": "463 kcal",
+          "calories": 463,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "KFC Fillet Tower Burger",
+          "description": "Original Recipe chicken fillet topped with a crispy hash brown, cheddar cheese slice, tangy salsa, and pepper mayo.",
+          "priceText": "£7.79–£8.29",
+          "priceMin": 7.79,
+          "priceMax": 8.29,
+          "caloriesText": "635 kcal",
+          "calories": 635,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "KFC Boneless Banquet",
+          "description": "Three Original Recipe chicken tenders, small Popcorn Chicken, regular Signature Fries, side, dip, and drink.",
+          "priceText": "£11.99–£13.19",
+          "priceMin": 11.99,
+          "priceMax": 13.19,
+          "caloriesText": "920 kcal",
+          "calories": 920,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "KFC Trilogy Box Meal",
+          "description": "Original Recipe Fillet or Zinger Burger with one chicken tender, small Popcorn Chicken, regular fries, side, and drink.",
+          "priceText": "£12.49–£13.89",
+          "priceMin": 12.49,
+          "priceMax": 13.89,
+          "caloriesText": "1065 kcal",
+          "calories": 1065,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "KFC Smokey BBQ Twister Wrap",
+          "description": "Crispy chicken tender with smoky BBQ sauce, pepper mayo, lettuce, and pickled slaw in a toasted tortilla wrap.",
+          "priceText": "£6.29–£6.99",
+          "priceMin": 6.29,
+          "priceMax": 6.99,
+          "caloriesText": "492 kcal",
+          "calories": 492,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pret-and-ms-food-at-moto",
+      "title": "Pret A Manger & M&S Food at Moto",
+      "description": "Selected Moto sites (such as Rugby, Cherwell Valley, and Leigh Delamere) host Pret A Manger cafes alongside M&S Simply Food forecourt and concourse stores.",
+      "items": [
+        {
+          "name": "Pret Flat White",
+          "description": "Organic espresso topped with micro-foamed milk. Typically £4.15–£4.35 at motorway Pret sites versus £3.95 on the high street.",
+          "priceText": "£4.15–£4.35",
+          "priceMin": 4.15,
+          "priceMax": 4.35,
+          "caloriesText": "116 kcal",
+          "calories": 116,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pret Organic Latte",
+          "description": "Organic espresso with steamed milk, served hot or iced.",
+          "priceText": "£4.15–£4.35",
+          "priceMin": 4.15,
+          "priceMax": 4.35,
+          "caloriesText": "153 kcal",
+          "calories": 153,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pret Organic Filter Coffee",
+          "description": "Single-origin organic filter coffee — one of the best-value barista coffees at Moto sites.",
+          "priceText": "£2.20–£2.45",
+          "priceMin": 2.2,
+          "priceMax": 2.45,
+          "caloriesText": "5 kcal",
+          "calories": 5,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "M&S Food On The Move Sandwich",
+          "description": "Chilled grab-and-go sandwiches from the M&S Simply Food store (such as Prawn Mayo, Chicken & Bacon, or Egg & Cress). Motorway M&S stores generally carry a modest convenience premium over high-street Foodhalls.",
+          "priceText": "£3.75–£4.95",
+          "priceMin": 3.75,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Grab & Go"
+          ]
+        },
+        {
+          "name": "M&S Food Hot Sausage Roll or Bakery Pastry",
+          "description": "Freshly baked savoury pastries and sausage rolls from the M&S Food in-store bakery counter.",
+          "priceText": "£2.25–£3.25",
+          "priceMin": 2.25,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Grab & Go"
+          ]
+        },
+        {
+          "name": "WHSmith Motorway Meal Deal",
+          "description": "Chilled main (sandwich, wrap, or pasta pot), snack, and cold drink from WHSmith — consistently one of the cheapest complete lunches at Moto sites.",
+          "priceText": "£4.99–£5.49",
+          "priceMin": 4.99,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Grab & Go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chopstix-and-krispy-kreme-at-moto",
+      "title": "Chopstix, Chozen Noodle & Krispy Kreme at Moto",
+      "description": "Pan-Asian wok counters (Chopstix, Chozen, and Chow) and Krispy Kreme doughnut cabinets are stocked across selected Moto motorway food courts.",
+      "items": [
+        {
+          "name": "Chopstix Salt & Pepper Chicken Box (Medium)",
+          "description": "Crispy chicken tossed in salt, pepper, chilli, and garlic seasoning over vegetable noodles or egg fried rice.",
+          "priceText": "£8.99–£9.99",
+          "priceMin": 8.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chopstix Caramel Drizzle Chicken Box (Medium)",
+          "description": "Sweet sticky caramel-glazed crispy chicken served over noodles or rice.",
+          "priceText": "£8.99–£9.99",
+          "priceMin": 8.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chopstix Pumpkin Katsu Curry Box (Medium)",
+          "description": "Crispy coated pumpkin pieces in aromatic Japanese-style katsu curry sauce over noodles or rice.",
+          "priceText": "£8.99–£9.99",
+          "priceMin": 8.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Krispy Kreme Original Glazed Doughnut",
+          "description": "Signature melt-in-the-mouth ring doughnut covered in sweet sugar glaze from Moto's Krispy Kreme self-serve cabinet.",
+          "priceText": "£2.95–£3.25",
+          "priceMin": 2.95,
+          "priceMax": 3.25,
+          "caloriesText": "225 kcal",
+          "calories": 225,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Krispy Kreme Original Glazed Vegan",
+          "description": "Plant-based version of the signature glazed ring doughnut, available at selected Moto cabinets.",
+          "priceText": "£2.95–£3.25",
+          "priceMin": 2.95,
+          "priceMax": 3.25,
+          "caloriesText": "225 kcal",
+          "calories": 225,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Krispy Kreme Lotus Biscoff Filled Doughnut",
+          "description": "Soft shell doughnut filled with Biscoff kreme and topped with caramelised biscuit spread and crumb.",
+          "priceText": "£4.55–£4.85",
+          "priceMin": 4.55,
+          "priceMax": 4.85,
+          "caloriesText": "425 kcal",
+          "calories": 425,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "motorway-vs-high-street-markup",
+      "title": "Moto Motorway Prices vs UK High-Street Prices (2026 Breakdown)",
+      "paragraphs": [
+        "Most food and drink outlets inside Moto motorway service stations are operated under franchise agreements by Moto Hospitality rather than directly by the high-street parent company. Because motorway sites must remain open 24/7/365 with high site rents, free two-hour parking, and round-the-clock staffing, menu prices typically sit 15% to 26% above standard regional UK high-street branches.",
+        "Eating in at Greggs or other hot-food counters can also add 20% VAT where applicable, and many national promotional vouchers (such as Burger King app offers or Octopus Rewards free Greggs hot drinks) explicitly exclude Moto motorway service areas."
+      ],
+      "bullets": [
+        "Greggs Sausage Roll: £1.60–£1.70 at Moto vs £1.35 on the high street (+19% to +26%)",
+        "Greggs Steak Bake: £2.70–£2.80 at Moto vs £2.25 on the high street (+20% to +24%)",
+        "Costa Coffee Flat White / Medium Latte: £4.45–£4.80 at Moto vs £4.15–£4.45 on the high street (+25p to +50p)",
+        "Burger King Whopper Regular Meal: £11.29–£12.19 at Moto vs £9.49–£10.79 on the high street (+15% to +20%)",
+        "KFC Zinger Box Meal: £11.49–£12.89 at Moto vs £9.69–£9.99 on the high street (+18% to +29%)",
+        "Best-value ways to cut costs at Moto: WHSmith meal deals (£4.99–£5.49), Pret Organic Filter Coffee (£2.20–£2.45), Greggs savouries, or self-serve coffee machines instead of full barista counters."
+      ]
+    },
+    {
+      "id": "dietary-and-loyalty",
+      "title": "Dietary Options, Loyalty Apps & Order-and-Collect at Moto",
+      "paragraphs": [
+        "Vegetarian and vegan travellers are best served at Greggs (Vegan Sausage Roll, Cheese & Onion Bake), Pret A Manger, M&S Simply Food, and Chopstix (Pumpkin Katsu Curry). Gluten-free hot meals are more limited across fast-food counters, making M&S Food chilled salads, Pret soups/salads, and Costa/Pret coffees the safest choices.",
+        "Moto supports Order and Collect at selected Burger King and KFC outlets so drivers can pre-order before arriving. Standard Costa Club beans and Greggs Rewards scans generally work at participating Moto sites, though selected third-party reward promos (such as Octopus Rewards) exclude Moto locations."
+      ],
+      "bullets": [
+        "Halal: Chopstix chicken is halal-certified; KFC and Burger King halal status varies by individual Moto site — check signage at the counter.",
+        "Parking: Up to 2 hours of free parking is standard across Moto motorway service areas, with paid extensions available for longer stays."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much more expensive is food at Moto motorway services than on the high street?",
+      "answer": "Food and coffee at Moto motorway services typically costs 15–26% more than at a standard UK high-street shop. For example, a Greggs Sausage Roll is £1.60–£1.70 (vs £1.35 on the high street), a Costa medium Latte is £4.50–£4.80 (vs £4.20–£4.45), and a Burger King Whopper Meal or KFC Zinger Box Meal is £1.50–£2.50 more expensive than in town."
+    },
+    {
+      "question": "Which food brands are at Moto motorway service stations?",
+      "answer": "Every Moto site has a Costa Coffee, and most major sites also feature Burger King, Greggs, M&S Food, and WHSmith. Larger flagship sites such as Moto Rugby (M6), Cherwell Valley (M40), and Leigh Delamere (M4) also include KFC, Pret A Manger, Chopstix or Chozen Noodle, and Krispy Kreme."
+    },
+    {
+      "question": "Are Moto services open 24 hours for food?",
+      "answer": "Moto service area buildings, toilets, fuel forecourts, and EV charging hubs are open 24/7, with WHSmith and M&S Food or convenience counters typically available overnight. Individual hot-food franchises such as Burger King, KFC, Greggs, and Pret operate set hours (commonly 7am–10pm or 11pm, varying by site)."
+    },
+    {
+      "question": "Do Burger King and Greggs app vouchers work at Moto services?",
+      "answer": "Many national Burger King app deals and third-party promotions (such as Octopus Rewards free Greggs coffees) explicitly exclude motorway service stations. You can still collect standard Costa Club beans at most Moto Costa outlets, and Moto offers its own Order and Collect service at selected sites."
+    },
+    {
+      "question": "What is the cheapest meal you can buy at Moto services?",
+      "answer": "The cheapest hot snack is a Greggs Sausage Roll or Vegan Sausage Roll (£1.60–£1.70). For a full lunch, a WHSmith meal deal (sandwich, snack, and drink for £4.99–£5.49) or a Greggs bake with a Pret filter coffee (£2.20–£2.45) is significantly cheaper than a £11–£13 fast-food meal."
+    },
+    {
+      "question": "Which Moto service stations are the best rated?",
+      "answer": "Moto Rugby (M6 Junction 1) is Moto's flagship modern service area and consistently ranks as Moto's highest-rated site in independent UK surveys (including Which? 2026), featuring Costa, Burger King, KFC, Pret A Manger, Greggs, M&S Food, and extensive ultra-rapid EV charging."
+    }
+  ],
+  "locations": {
+    "summary": "Moto Hospitality operates over 50 motorway and trunk-road service areas across England, Scotland, and Wales, covering major arteries including the M1, M6, M4, M5, M25, M40, M62, M2, M23, and A1(M). All sites provide 24-hour access, up to 2 hours of free parking, and EV charging via GRIDSERVE and Tesla Superchargers.",
+    "branches": [
+      "Moto Rugby — M6 Junction 1, Leicester Road, Rugby, CV23 0EZ (Flagship site with Costa, Pret, Burger King, KFC, Greggs & M&S Food)",
+      "Moto Cherwell Valley — M40 Junction 10, Bicester, OX27 7RD (Costa, Burger King, Greggs, WHSmith & M&S Food)",
+      "Moto Donington Park — M1 Junction 23A, Derby, DE74 2TN (Costa, Burger King, KFC, Greggs & M&S Food)",
+      "Moto Leigh Delamere — M4 Junction 17–18, Chippenham, SN14 6LB (Eastbound & Westbound; Costa, Burger King, KFC, Greggs & M&S Food)",
+      "Moto Thurrock — M25 Junction 30–31, Grays, RM16 3BG (Costa, Burger King, Greggs, WHSmith & M&S Food)",
+      "Moto Ferrybridge — M62 Junction 33 / A1(M), Knottingley, WF11 0AF (Costa, Burger King, Greggs & M&S Food)"
+    ]
+  },
+  "relatedSlugs": [
+    "welcome-break",
+    "roadchef",
+    "extra-msa",
+    "greggs",
+    "costa-coffee",
+    "burger-king",
+    "kfc"
+  ],
+  "sources": [
+    "https://moto-way.com/brands/",
+    "https://moto-way.com/services/",
+    "https://greggsmenus.com/guides/menu/greggs-menu-prices-by-shop-type",
+    "https://www.ubereats.com/gb/store/burger-king-medway-moto-services/BMVLxfuqW225cZ5SkVQdBw",
+    "https://www.which.co.uk/reviews/motorway-service-stations/article/best-and-worst-motorway-service-stations-aw3Ww9F9pEIw"
+  ],
+  "stats": {
+    "totalItems": 43,
+    "totalSections": 6,
+    "minPrice": 1.6,
+    "maxPrice": 12.49,
+    "avgMainPrice": 8.96,
+    "avgCalories": 459,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 20,
+    "veganCount": 6,
+    "gfCount": 10
+  }
+}

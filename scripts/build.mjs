@@ -230,9 +230,12 @@ const CUISINE_KEYWORDS = {
   'sandwiches-and-grab-and-go': ['sandwich chains', 'sandwich chain', 'grab-and-go', 'lunch bowls', 'bagel'],
   'desserts-gelato-and-shakes': ['dessert parlours', 'dessert parlour', 'gelato', 'milkshakes'],
   'bubble-tea': ['bubble tea', 'boba tea', 'milk tea'],
+  'cinemas': ['cinema concessions', 'cinema snacks', 'cinema popcorn', 'cinema food'],
+  'theme-parks': ['theme park dining', 'theme park food', 'theme park'],
+  'service-stations': ['motorway services', 'service station', 'service stations', 'motorway markup'],
 };
 
-const SKIP_AUTO_BRAND_SLUGS = new Set(['pure', 'pho', 'tossed', 'bills', 'leon', 'salsa', 'munch', 'tapi', 'sides', 'grind', 'caravan', 'hagen', 'pasture', 'banyan', 'simmons']);
+const SKIP_AUTO_BRAND_SLUGS = new Set(['pure', 'pho', 'tossed', 'bills', 'leon', 'salsa', 'munch', 'tapi', 'sides', 'grind', 'caravan', 'hagen', 'pasture', 'banyan', 'simmons', 'vue', 'moto']);
 const BRAND_ALIASES = [
   ['Pizza Express', 'pizza-express'],
   ["Domino's", 'dominos-pizza'],
@@ -248,6 +251,8 @@ const BRAND_ALIASES = [
   ["Pepe's", 'pepes-piri-piri'],
   ['Mowgli', 'mowgli-street-food'],
   ["Rudy's", 'rudys-pizza'],
+  ['Tebay Services', 'westmorland-family'],
+  ['Gloucester Services', 'westmorland-family'],
 ];
 
 const internalLinkRules = [];
@@ -306,6 +311,9 @@ const CUISINE_FALLBACK_KEYWORDS = {
   'sandwiches-and-grab-and-go': ['baguettes', 'sandwiches', 'wraps', 'salads', 'bagels'],
   'desserts-gelato-and-shakes': ['waffles', 'ice cream', 'desserts', 'shakes'],
   'bubble-tea': ['tapioca', 'boba', 'fruit tea'],
+  'cinemas': ['popcorn', 'nachos', 'cinema', 'combos'],
+  'theme-parks': ['theme park', 'park dining', 'attractions', 'family dining'],
+  'service-stations': ['motorway', 'forecourt', 'services', 'food court'],
 };
 
 const ownCuisineFallbackRules = new Map();
@@ -2239,6 +2247,13 @@ const redirectLines = [
   '/cuisines/steak-wings-and-american-style/ /cuisines/steakhouses-and-american-bbq/ 301',
   '/cuisines/grab-and-go-sandwiches-and-quick-bites/ /cuisines/sandwiches-and-grab-and-go/ 301',
   '/cuisines/desserts-bubble-tea-and-sweets/ /cuisines/desserts-gelato-and-shakes/ 301',
+  '# Shortcut hub URLs',
+  '/cinemas /cuisines/cinemas/ 301',
+  '/cinemas/ /cuisines/cinemas/ 301',
+  '/theme-parks /cuisines/theme-parks/ 301',
+  '/theme-parks/ /cuisines/theme-parks/ 301',
+  '/service-stations /cuisines/service-stations/ 301',
+  '/service-stations/ /cuisines/service-stations/ 301',
   '# WordPress sitemap redirects',
   '/sitemap_index.xml /sitemap.xml 301',
   '/wp-sitemap.xml /sitemap.xml 301',

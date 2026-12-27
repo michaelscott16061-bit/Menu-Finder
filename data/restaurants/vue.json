@@ -1,0 +1,732 @@
+{
+  "slug": "vue",
+  "legacySlug": null,
+  "name": "Vue",
+  "cuisine": "Cinema Concessions",
+  "cuisineSlug": "cinemas",
+  "subCuisines": [
+    "Cinema Snacks",
+    "Popcorn & Hot Food",
+    "Tango Ice Blast"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£18",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Vue Cinemas UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "View the 2026 Vue Cinemas UK food and drink menu with typical GBP prices, verified official calorie counts, popcorn, Doritos nachos, signature hot dogs, Tango Ice Blast and Kids Combos.",
+  "summary": "Vue is one of the UK's big three cinema chains, offering freshly popped sweet and salted popcorn, Doritos nachos, five signature hot dog combinations, Tango Ice Blasts, milkshakes, and self-service 'Vue Your Way' snack stations at refurbished venues. Regional prices typically start at £4.99 for Kids Combos and £5.99–£7.99 for popcorn and hot food, while central London sites such as Vue West End (Leicester Square) and Vue Westfield charge higher concession prices.",
+  "sections": [
+    {
+      "id": "popcorn-and-toppings",
+      "title": "Popcorn & Gourmet Bags",
+      "description": "Freshly popped sweet, salted, or mixed popcorn (with verified official UK calories) plus M&M's and Wotsits toppings and Joe & Seph's gourmet bags.",
+      "items": [
+        {
+          "name": "Kids / Snackit Sweet Popcorn",
+          "description": "Child-sized portion of freshly popped sweet cinema popcorn.",
+          "priceText": "£3.99–£4.49",
+          "priceMin": 3.99,
+          "priceMax": 4.49,
+          "caloriesText": "242 kcal",
+          "calories": 242,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids / Snackit Salted Popcorn",
+          "description": "Child-sized portion of freshly popped salted cinema popcorn.",
+          "priceText": "£3.99–£4.49",
+          "priceMin": 3.99,
+          "priceMax": 4.49,
+          "caloriesText": "241 kcal",
+          "calories": 241,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Regular Sweet Popcorn",
+          "description": "Regular box of freshly popped sweet cinema popcorn.",
+          "priceText": "£5.99–£6.79",
+          "priceMin": 5.99,
+          "priceMax": 6.79,
+          "caloriesText": "968 kcal",
+          "calories": 968,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Regular Salted Popcorn",
+          "description": "Regular box of freshly popped salted cinema popcorn.",
+          "priceText": "£5.99–£6.79",
+          "priceMin": 5.99,
+          "priceMax": 6.79,
+          "caloriesText": "962 kcal",
+          "calories": 962,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Large Sweet Popcorn",
+          "description": "Large sharing bucket of freshly popped sweet cinema popcorn.",
+          "priceText": "£6.79–£7.79",
+          "priceMin": 6.79,
+          "priceMax": 7.79,
+          "caloriesText": "1210 kcal",
+          "calories": 1210,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Large Salted Popcorn",
+          "description": "Large sharing bucket of freshly popped salted cinema popcorn.",
+          "priceText": "£6.79–£7.79",
+          "priceMin": 6.79,
+          "priceMax": 7.79,
+          "caloriesText": "1203 kcal",
+          "calories": 1203,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "M&M's Chocolate Popcorn Topping (60g)",
+          "description": "Milk chocolate M&M's topping pot to pour over sweet or salted popcorn.",
+          "priceText": "£1.99–£2.49",
+          "priceMin": 1.99,
+          "priceMax": 2.49,
+          "caloriesText": "288 kcal",
+          "calories": 288,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wotsits Crunchy Popcorn Topping (35g)",
+          "description": "Really Cheesy (193 kcal) or Flamin' Hot (191 kcal) crunchy corn puff topping for popcorn.",
+          "priceText": "£1.79–£2.29",
+          "priceMin": 1.79,
+          "priceMax": 2.29,
+          "caloriesText": "193 kcal",
+          "calories": 193,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Joe & Seph's Salted Caramel Popcorn (80g)",
+          "description": "Pre-packed gourmet air-popped popcorn coated in salted caramel.",
+          "priceText": "£4.49–£4.99",
+          "priceMin": 4.49,
+          "priceMax": 4.99,
+          "caloriesText": "385 kcal",
+          "calories": 385,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Joe & Seph's Caramel & Belgian Chocolate Popcorn (80g)",
+          "description": "Pre-packed gourmet popcorn coated in rich caramel and Belgian chocolate.",
+          "priceText": "£4.49–£4.99",
+          "priceMin": 4.49,
+          "priceMax": 4.99,
+          "caloriesText": "384 kcal",
+          "calories": 384,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-dogs-and-nachos",
+      "title": "Big Bites: Hot Dogs, Nachos & Hot Food",
+      "description": "Vue's signature hot dog combinations, Doritos tortilla nachos with cheese sauce and Hombre salsa, plus expanded hot food at selected venues.",
+      "items": [
+        {
+          "name": "The Yankee Hot Dog (Regular)",
+          "description": "Classic pork frankfurter in a soft bread roll with ketchup and American-style mustard (Large 644 kcal).",
+          "priceText": "£6.49–£7.49",
+          "priceMin": 6.49,
+          "priceMax": 7.49,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Brooklyn Hot Dog (Regular)",
+          "description": "Pork frankfurter in a soft roll topped with classic sauces and crispy onions.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "552 kcal",
+          "calories": 552,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Nacho Libre Hot Dog (Regular)",
+          "description": "Pork frankfurter topped with warm nacho cheese sauce and jalapeños.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "449 kcal",
+          "calories": 449,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "West Side Sizzler Hot Dog (Regular)",
+          "description": "Pork frankfurter loaded with smoky BBQ-style toppings (Large 654 kcal).",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "530 kcal",
+          "calories": 530,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Harlem Hot Dog (Regular)",
+          "description": "Spicy pork frankfurter combination with tangy sauce and jalapeños.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "533 kcal",
+          "calories": 533,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Regular Doritos Nachos (Lightly Salted)",
+          "description": "Regular tray of Lightly Salted Doritos (293 kcal) served with warm cheese sauce and Hombre salsa dips.",
+          "priceText": "£6.49–£7.49",
+          "priceMin": 6.49,
+          "priceMax": 7.49,
+          "caloriesText": "293 kcal",
+          "calories": 293,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Doritos Nachos (Tangy Cheese or Chilli Heatwave)",
+          "description": "Large sharing tray of Tangy Cheese (549 kcal) or Chilli Heatwave (545 kcal) Doritos with cheese sauce, salsa, and jalapeños.",
+          "priceText": "£7.49–£8.49",
+          "priceMin": 7.49,
+          "priceMax": 8.49,
+          "caloriesText": "549 kcal",
+          "calories": 549,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Chicken Tenders / Chicken Popcorn",
+          "description": "Hot crispy breaded chicken tenders or bite-sized chicken popcorn (available at selected Vue hot food venues).",
+          "priceText": "£6.49–£7.99",
+          "priceMin": 6.49,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Seasoned Potato Wedges",
+          "description": "Hot crispy seasoned potato wedges served at selected Vue venues.",
+          "priceText": "£4.49–£5.49",
+          "priceMin": 4.49,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stonebaked Personal Pizza",
+          "description": "Hot Margherita or Pepperoni personal cinema pizza (available at participating Vue venues).",
+          "priceText": "£7.49–£8.49",
+          "priceMin": 7.49,
+          "priceMax": 8.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "combos-and-kids",
+      "title": "Combos & Kids Boxes",
+      "description": "Value snack bundles including Vue's Kids Combo from £4.99, Snack It Combos, and sharing deals.",
+      "items": [
+        {
+          "name": "Kids Combo Box",
+          "description": "Small sweet or salted popcorn (or Monster Munch), a kids snack, and a choice of water or Fruit Shoot.",
+          "priceText": "£4.99–£5.49",
+          "priceMin": 4.99,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Snack It Combo",
+          "description": "Sweet or salted popcorn, a small chocolate bar or snack, and a junior soft drink (upgradeable to sugar-free Tango Ice Blast).",
+          "priceText": "£7.99–£9.49",
+          "priceMin": 7.99,
+          "priceMax": 9.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Regular Popcorn & Drink Combo",
+          "description": "Regular sweet, salted, or mixed popcorn paired with a regular dispensed Pepsi or upgradeable Tango Ice Blast.",
+          "priceText": "£10.49–£11.99",
+          "priceMin": 10.49,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Big Bite Combo (Nachos or Hot Dog + Drink)",
+          "description": "Choice of Large Doritos Nachos or a Large Signature Hot Dog paired with a large dispensed soft drink.",
+          "priceText": "£11.99–£13.99",
+          "priceMin": 11.99,
+          "priceMax": 13.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Combo"
+          ]
+        },
+        {
+          "name": "Sharing Combo for Two",
+          "description": "Large sweet, salted, or mixed popcorn with two regular dispensed soft drinks (or upgrade to two Tango Ice Blasts).",
+          "priceText": "£14.49–£16.49",
+          "priceMin": 14.49,
+          "priceMax": 16.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweets-crisps-and-ice-cream",
+      "title": "Sweets, Crisps & Ice Cream",
+      "description": "Pick 'n' Mix, sharing bags of crisps and sweets, mini donuts and pancakes at selected venues, and scooped or tubbed ice cream.",
+      "items": [
+        {
+          "name": "Pick 'n' Mix Cup (Regular / Large)",
+          "description": "Self-serve Pick 'n' Mix cup featuring fizzy bottles, gummies, peach rings, and chocolate sweets.",
+          "priceText": "£4.99–£6.49",
+          "priceMin": 4.99,
+          "priceMax": 6.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chocolate & Sweet Sharing Pouches",
+          "description": "Sharing bags of Maltesers, Minstrels, M&M's, Haribo, or Skittles.",
+          "priceText": "£3.99–£4.79",
+          "priceMin": 3.99,
+          "priceMax": 4.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Walkers Sensations Thai Sweet Chilli (150g)",
+          "description": "Sharing bag of Walkers Sensations Thai Sweet Chilli potato crisps.",
+          "priceText": "£3.99–£4.49",
+          "priceMin": 3.99,
+          "priceMax": 4.49,
+          "caloriesText": "756 kcal",
+          "calories": 756,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Walkers Wotsits Giants (130g)",
+          "description": "Sharing bag of Really Cheesy (642 kcal) or Flamin' Hot (693 kcal) giant corn puffs.",
+          "priceText": "£3.79–£4.29",
+          "priceMin": 3.79,
+          "priceMax": 4.29,
+          "caloriesText": "642 kcal",
+          "calories": 642,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ben & Jerry's / Scooped Ice Cream Tub",
+          "description": "Single or double scoop ice cream tub or pre-packed mini tub.",
+          "priceText": "£3.49–£5.49",
+          "priceMin": 3.49,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mini Donuts / Mini Pancakes",
+          "description": "Warm cinnamon-sugar mini donuts or mini pancakes with sweet dipping sauce (available at selected hot food sites).",
+          "priceText": "£4.49–£5.49",
+          "priceMin": 4.49,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks-and-bar",
+      "title": "Tango Ice Blast, Soft Drinks, Shakes & Bar",
+      "description": "Self-serve Pepsi dispensed drinks, iconic sugar-free Tango Ice Blasts, thick milkshakes, coffee, and licensed bar drinks.",
+      "items": [
+        {
+          "name": "Tango Ice Blast (Regular)",
+          "description": "Regular sugar-free frozen Tango Ice Blast in Cherry, Blue Raspberry, or Mixed.",
+          "priceText": "£4.99–£5.79",
+          "priceMin": 4.99,
+          "priceMax": 5.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tango Ice Blast (Large)",
+          "description": "Large sugar-free frozen Tango Ice Blast in Cherry, Blue Raspberry, or Mixed.",
+          "priceText": "£5.79–£6.49",
+          "priceMin": 5.79,
+          "priceMax": 6.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Dispensed Pepsi / Pepsi Max / 7UP Free (Regular)",
+          "description": "Regular dispensed soft drink from Vue's fountain or self-serve Vue Your Way station.",
+          "priceText": "£4.29–£4.99",
+          "priceMin": 4.29,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dispensed Pepsi / Pepsi Max / 7UP Free (Large)",
+          "description": "Large dispensed soft drink cup.",
+          "priceText": "£4.99–£5.79",
+          "priceMin": 4.99,
+          "priceMax": 5.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Thick Milkshake",
+          "description": "Chilled dairy milkshake available at Vue drink stations in chocolate, strawberry, vanilla, or banana.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bottled Water (Still or Sparkling)",
+          "description": "Chilled 500ml bottled spring water.",
+          "priceText": "£2.79–£3.29",
+          "priceMin": 2.79,
+          "priceMax": 3.29,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Hot Coffee & Tea (Costa Express / Barista)",
+          "description": "Americano, Latte, Cappuccino, or tea from foyer coffee stations.",
+          "priceText": "£3.25–£4.25",
+          "priceMin": 3.25,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beer & Cider (Draught Pint or Bottle)",
+          "description": "Chilled lager, IPA, or cider served at licensed Vue bars and Vue Your Way retail zones (18+ only).",
+          "priceText": "£5.25–£6.75",
+          "priceMin": 5.25,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Wine (175ml / 187ml Glass or Bottle)",
+          "description": "Red, white, or rosé wine available at licensed Vue bars (18+ only).",
+          "priceText": "£5.95–£7.95",
+          "priceMin": 5.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "family-budgeting-and-vue-your-way",
+      "title": "Family Combo Budgeting & Vue Your Way Tips",
+      "paragraphs": [
+        "Vue is widely known for competitive online ticket pricing (often from £5.99–£7.99 at regional Lux venues), which makes it tempting to overspend at the snack counter. Families can keep costs down by sticking to Kids Combo Boxes (from £4.99, including popcorn or Monster Munch, a snack, and a Fruit Shoot or water) and sharing one Large Popcorn (£6.79–£7.79) between adults instead of buying individual boxes.",
+        "Newly refurbished venues feature 'Vue Your Way' — an open-plan self-service snack market where you scan your ticket, pour your own Tango Ice Blast or Pepsi, grab hot bites and sweets, and pay at self-checkout. Joining the free Vue Membership unlocks occasional snack vouchers and ticket refund flexibility, and Club Lloyds banking customers often receive complimentary Vue ticket and popcorn perks."
+      ],
+      "bullets": [
+        "Kids Combo Boxes start from £4.99 — the best-value kids snack deal at Vue.",
+        "Regular Vue popcorn is huge (962–968 kcal), so two people can easily share one Regular or Large tub.",
+        "Expect higher concession prices at Vue West End (Leicester Square) and Vue Westfield London compared with regional sites.",
+        "Free Vue Membership provides periodic exclusive snack and drink discounts."
+      ]
+    },
+    {
+      "id": "outside-food-policy",
+      "title": "Vue Outside Food & Drink Policy",
+      "paragraphs": [
+        "Vue explicitly welcomes guests to bring their own cold snacks and non-alcoholic drinks into any UK venue. Supermarket popcorn, chocolate, crisps, and soft drinks are all permitted inside screens.",
+        "To keep auditoria clean and comfortable for other filmgoers, Vue prohibits externally purchased hot food (such as fast-food takeaways) and any outside alcoholic drinks."
+      ],
+      "bullets": [
+        "Allowed: cold snacks, sweets, crisps, supermarket popcorn, water, and soft drinks.",
+        "Not allowed: hot takeaway food and externally purchased alcohol."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is popcorn and a Tango Ice Blast at Vue UK?",
+      "answer": "At typical regional UK Vue cinemas, Regular popcorn is around £5.99–£6.79, Large popcorn is £6.79–£7.79, and a Tango Ice Blast is £4.99–£5.79 (Regular) or £5.79–£6.49 (Large). Central London sites such as Vue West End charge more."
+    },
+    {
+      "question": "Can I bring my own food and drink into Vue Cinema?",
+      "answer": "Yes. Vue allows guests to bring cold food and non-alcoholic drinks into all UK cinemas. Externally purchased hot food and alcohol are not permitted."
+    },
+    {
+      "question": "How many calories are in Vue popcorn and hot dogs?",
+      "answer": "Per Vue's official UK nutritional PDF, Kids Sweet Popcorn is 242 kcal (Salted 241 kcal), Regular Sweet is 968 kcal (Salted 962 kcal), and Large Sweet is 1,210 kcal (Salted 1,203 kcal). Regular signature hot dogs range from 449 kcal (Nacho Libre) to 552 kcal (The Brooklyn)."
+    },
+    {
+      "question": "How much is the Vue Kids Combo?",
+      "answer": "Vue's Kids Combo starts from £4.99 and includes a small popcorn (or Monster Munch), a kids snack, and a choice of bottled water or Robinsons Fruit Shoot."
+    },
+    {
+      "question": "What is Vue Your Way?",
+      "answer": "Vue Your Way is Vue's self-service retail layout at refurbished cinemas (such as Vue Poole and major Lux sites), allowing guests to pick up popcorn, Doritos nachos, hot dogs, sweets, and pour their own Pepsi or Tango Ice Blast before paying at self-checkout."
+    },
+    {
+      "question": "Does Vue have vegan and gluten-free snacks?",
+      "answer": "Yes. Freshly popped sweet and salted popcorn, Tango Ice Blasts, Pepsi Max, and Lightly Salted Doritos (with salsa and jalapeños, without cheese sauce) are vegan and gluten-free. Vue publishes separate allergen PDFs for food, drinks, sweets, ice cream, and alcohol on myvue.com."
+    }
+  ],
+  "locations": {
+    "summary": "Vue operates over 90 cinemas across the UK and Ireland, with most refurbished venues featuring reclining Lux or Ultra Lux seating, Laser by Barco projection, and Vue Your Way snack stations.",
+    "branches": [
+      "Vue London West End — 3 Cranbourn Street, Leicester Square, London, WC2H 7AL (Central London flagship)",
+      "Vue London Westfield Stratford City — 2 Stratford Place, London, E20 1EJ (20-screen East London multiplex)",
+      "Vue Manchester Printworks — 27 Withy Grove, Manchester, M4 2BS (City-centre multiplex with IMAX)",
+      "Vue Edinburgh Omni — 61–65 Greenside Row, Edinburgh, EH1 3AA (12-screen central Edinburgh Lux venue)",
+      "Vue Birmingham Star City — Watson Road, Nechells, Birmingham, B7 5SA (25-screen regional flagship)",
+      "Vue York — Clifton Moor Centre, Stirling Road, York, YO30 4XY (12-screen Lux & Ultra Lux cinema)"
+    ]
+  },
+  "relatedSlugs": [
+    "odeon",
+    "cineworld",
+    "showcase-cinemas",
+    "everyman-cinema",
+    "five-guys",
+    "nandos"
+  ],
+  "sources": [
+    "https://www.myvue.com/explore/food-and-drink",
+    "https://www.myvue.com/explore/food-and-drink/combos",
+    "https://www.myvue.com/explore/food-and-drink/big-bites",
+    "https://www.myvue.com/legal/nutritional-information",
+    "https://www.myvue.com/-/media/vuecinemas/documents/allergens-info/m20071-allergens-and-nutritional-final-files/m20071-nutritional-info-food.pdf?rev=e73a60d975cc47e79dd1ec1034b3c523"
+  ],
+  "stats": {
+    "totalItems": 40,
+    "totalSections": 5,
+    "minPrice": 1.79,
+    "maxPrice": 14.49,
+    "avgMainPrice": 6.77,
+    "avgCalories": 574,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 29,
+    "veganCount": 13,
+    "gfCount": 18
+  }
+}

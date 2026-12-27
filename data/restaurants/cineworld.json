@@ -1,0 +1,739 @@
+{
+  "slug": "cineworld",
+  "legacySlug": null,
+  "name": "Cineworld",
+  "cuisine": "Cinema Concessions",
+  "cuisineSlug": "cinemas",
+  "subCuisines": [
+    "Cinema Snacks",
+    "Popcorn & ICEE",
+    "Hot Food & Combos"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£18",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Cineworld UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the 2026 Cineworld UK cinema food and drink menu with typical GBP prices, popcorn, updated triple-dip nachos, hot dogs, ICEE frozen drinks, Kids Munchboxes and Unlimited discounts.",
+  "summary": "Cineworld is one of the UK's largest multiplex chains, known for freshly popped sweet and salted popcorn, ICEE frozen drinks, hot dogs, revamped triple-dip nachos, Baskin-Robbins scooped ice cream, and in-cinema Starbucks cafés at many sites. Typical regional prices run £5.50–£7.80 for popcorn and £8.95–£13.50 for combos, while London West End flagships such as Cineworld Leicester Square charge £1.50–£2.50 more across most concession items.",
+  "sections": [
+    {
+      "id": "popcorn",
+      "title": "Popcorn & Toppers",
+      "description": "Freshly popped sweet, salted, or mixed popcorn served in Small, Regular, and Large boxes, plus seasonal toppers and pre-packed bags.",
+      "items": [
+        {
+          "name": "Small Popcorn (Sweet, Salted or Mixed)",
+          "description": "Small box of freshly popped sweet, salted, or half-and-half cinema popcorn.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Regular Popcorn (Sweet, Salted or Mixed)",
+          "description": "Regular box of freshly popped sweet, salted, or mixed cinema popcorn.",
+          "priceText": "£5.99–£7.29",
+          "priceMin": 5.99,
+          "priceMax": 7.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Popcorn (Sweet, Salted or Mixed)",
+          "description": "Large sharing box of freshly popped sweet, salted, or mixed cinema popcorn (higher at Leicester Square, up to £8.39).",
+          "priceText": "£6.99–£8.39",
+          "priceMin": 6.99,
+          "priceMax": 8.39,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Cheetos Cheese Popcorn",
+          "description": "Signature cheesy popcorn upgrade topped with Crunchy Cheetos.",
+          "priceText": "£6.99–£8.49",
+          "priceMin": 6.99,
+          "priceMax": 8.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Limited edition"
+          ]
+        },
+        {
+          "name": "Popcorn Topper (Mini Oreo or Seasonal Flavour)",
+          "description": "Add-on sweet topper shaken over your popcorn box (flavours rotate seasonally, e.g. Mini Oreo or Toffee Apple).",
+          "priceText": "£1.50–£2.00",
+          "priceMin": 1.5,
+          "priceMax": 2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bagged Gourmet Popcorn (Jimmy's or Joe & Seph's)",
+          "description": "Pre-packed gourmet popcorn bag available at retail stands and in the Water & Bagged Popcorn Special.",
+          "priceText": "£3.99–£4.99",
+          "priceMin": 3.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-food",
+      "title": "Nachos & Hot Food",
+      "description": "Hot cinema favourites including Cineworld's updated nachos with three fresh dips, pork and vegan hot dogs, and loaded fries at selected sites.",
+      "items": [
+        {
+          "name": "Nachos with Three Dips",
+          "description": "Choice of salted, cheese, or BBQ tortilla chips served with three dips (cheese sauce, fresh salsa, and guacamole) plus optional jalapeños or drop peppers.",
+          "priceText": "£6.99–£8.49",
+          "priceMin": 6.99,
+          "priceMax": 8.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Regular Pork Hot Dog",
+          "description": "Classic steamed pork frankfurter in a soft hot dog roll with optional ketchup, mustard, and crispy onions.",
+          "priceText": "£6.25–£7.50",
+          "priceMin": 6.25,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Pork Hot Dog",
+          "description": "Jumbo pork frankfurter in a soft roll with choice of sauces and crispy onions.",
+          "priceText": "£6.99–£8.25",
+          "priceMin": 6.99,
+          "priceMax": 8.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Hot Dog",
+          "description": "Vegan frankfurter served in a soft hot dog roll with ketchup, mustard, and crispy onions.",
+          "priceText": "£6.50–£7.75",
+          "priceMin": 6.5,
+          "priceMax": 7.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Chicken Tenders / Bites",
+          "description": "Hot crispy breaded chicken tenders served at selected Cineworld hot food counters.",
+          "priceText": "£6.99–£7.99",
+          "priceMin": 6.99,
+          "priceMax": 7.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Mozzarella Dippers",
+          "description": "Warm breaded mozzarella sticks served with salsa dip at selected cinemas.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Extra Nacho Dip / Jalapeños",
+          "description": "Additional pot of warm cheese sauce, salsa, guacamole, or sliced jalapeños.",
+          "priceText": "£1.50–£1.99",
+          "priceMin": 1.5,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "combos-and-family-deals",
+      "title": "Combos, Munchboxes & Family Deals",
+      "description": "Bundle offers including Cineworld's 2 For solo combo, Kids Munchboxes, and the Family Special for Family Ticket holders.",
+      "items": [
+        {
+          "name": "2 For Combo (Regular)",
+          "description": "Any regular popcorn, hot dog, or nachos paired with a regular dispensed soft drink (go large for around £1.00 extra; +20p sugar levy on regular Pepsi).",
+          "priceText": "£8.95–£11.49",
+          "priceMin": 8.95,
+          "priceMax": 11.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Large Snack & Drink Combo",
+          "description": "Large popcorn, hot dog, or nachos paired with a large dispensed soft drink or frozen ICEE upgrade.",
+          "priceText": "£9.95–£13.49",
+          "priceMin": 9.95,
+          "priceMax": 13.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Combo"
+          ]
+        },
+        {
+          "name": "Kids Munchbox",
+          "description": "Child's sweet or salted popcorn, a 200ml Fruit Shoot or 500ml water, plus Milky Way Magic Stars (33g), Cadbury Little Bar (18g), or Oreo 2-Pack.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Family Special Bundle",
+          "description": "Available to Family Ticket holders: 1 regular popcorn, 2 regular soft or frozen drinks, and 2 Kids Munchboxes (go large for +£2.00).",
+          "priceText": "£19.99–£23.99",
+          "priceMin": 19.99,
+          "priceMax": 23.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Sharer Combo (For Two)",
+          "description": "Large sweet, salted, or mixed popcorn with two regular dispensed drinks (or upgrade to two ICEEs).",
+          "priceText": "£14.49–£16.99",
+          "priceMin": 14.49,
+          "priceMax": 16.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Souvenir Cup & Large Soft Drink",
+          "description": "Collectible film-themed souvenir cup filled with any large dispensed soft drink (prices vary by film release).",
+          "priceText": "£8.99–£12.99",
+          "priceMin": 8.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Collectible"
+          ]
+        },
+        {
+          "name": "Collectible Popcorn Tin & Large Popcorn",
+          "description": "Limited-edition film release popcorn tin served with any large popcorn (Unlimited discount applies).",
+          "priceText": "£12.99–£19.99",
+          "priceMin": 12.99,
+          "priceMax": 19.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Collectible"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweets-and-ice-cream",
+      "title": "Sweets, Pick 'n' Mix & Ice Cream",
+      "description": "Self-serve Pick 'n' Mix, sharing pouches of chocolate and sweets, and Baskin-Robbins scooped ice cream counters.",
+      "items": [
+        {
+          "name": "Pick 'n' Mix Cup (Regular / Large)",
+          "description": "Self-serve cup filled from Cineworld's Candy King Pick 'n' Mix wall.",
+          "priceText": "£4.99–£6.99",
+          "priceMin": 4.99,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Maltesers Sharing Pouch (121g)",
+          "description": "Sharing bag of crispy malt honeycomb balls coated in milk chocolate.",
+          "priceText": "£3.99–£4.79",
+          "priceMin": 3.99,
+          "priceMax": 4.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Galaxy Minstrels Sharing Pouch",
+          "description": "Smooth milk chocolate buttons in a crisp sugar shell.",
+          "priceText": "£3.99–£4.79",
+          "priceMin": 3.99,
+          "priceMax": 4.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "M&M's Peanut / Crispy Sharing Pouch",
+          "description": "Sharing bag of roasted peanut or crispy milk chocolate M&M's.",
+          "priceText": "£3.99–£4.79",
+          "priceMin": 3.99,
+          "priceMax": 4.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Haribo / Jelly Sweets Sharing Bag",
+          "description": "Assorted fruit gum and jelly sharing pouches including Haribo Starmix, Tangfastics, and Skittles.",
+          "priceText": "£3.79–£4.59",
+          "priceMin": 3.79,
+          "priceMax": 4.59,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Baskin-Robbins 1 Scoop Tub or Cone",
+          "description": "Single scoop from the in-cinema Baskin-Robbins counter (available at participating UK Cineworld sites).",
+          "priceText": "£3.49–£3.99",
+          "priceMin": 3.49,
+          "priceMax": 3.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baskin-Robbins 2 Scoop Tub or Cone",
+          "description": "Two scoops of Baskin-Robbins ice cream in your choice of flavours.",
+          "priceText": "£4.99–£5.79",
+          "priceMin": 4.99,
+          "priceMax": 5.79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baskin-Robbins Milkshake",
+          "description": "Thick hand-blended milkshake made with any Baskin-Robbins ice cream flavour.",
+          "priceText": "£5.49–£6.49",
+          "priceMin": 5.49,
+          "priceMax": 6.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks-icee-and-starbucks",
+      "title": "Soft Drinks, ICEE & Starbucks",
+      "description": "Dispensed Pepsi Max and 7UP Free, frozen ICEE drinks, bottled soft drinks, water, and in-cinema Starbucks coffee.",
+      "items": [
+        {
+          "name": "Dispensed Soft Drink (Regular)",
+          "description": "Regular dispensed Pepsi Max, Pepsi Max Cherry, 7UP Free, or Tango Orange (+20p sugar levy on regular Pepsi).",
+          "priceText": "£4.29–£4.99",
+          "priceMin": 4.29,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dispensed Soft Drink (Large)",
+          "description": "Large dispensed Pepsi Max, Diet Pepsi, 7UP Free, or Tango Orange (+20p sugar levy on regular Pepsi).",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "ICEE Frozen Drink (Regular)",
+          "description": "Regular carbonated frozen ICEE slush in Blue Raspberry, Cherry, or Mixed flavours.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "ICEE Frozen Drink (Large)",
+          "description": "Large carbonated frozen ICEE slush in Blue Raspberry, Cherry, or seasonal flavours.",
+          "priceText": "£5.79–£6.99",
+          "priceMin": 5.79,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Still or Sparkling Water (500ml)",
+          "description": "Chilled 500ml bottled still or sparkling spring water.",
+          "priceText": "£2.79–£3.29",
+          "priceMin": 2.79,
+          "priceMax": 3.29,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Robinsons Fruit Shoot (200ml)",
+          "description": "Kids no-added-sugar Apple & Blackcurrant or Orange drink.",
+          "priceText": "£2.49–£2.99",
+          "priceMin": 2.49,
+          "priceMax": 2.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Starbucks Hot Coffee (Tall / Grande)",
+          "description": "Freshly prepared Starbucks Americano, Latte, Cappuccino, or Flat White at in-cinema Starbucks cafés (Unlimited members receive 10% off).",
+          "priceText": "£3.40–£4.75",
+          "priceMin": 3.4,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bar-drinks",
+      "title": "Licensed Bar Drinks",
+      "description": "Alcoholic drinks available at licensed Cineworld bars and kiosks for guests aged 18+ to enjoy in the lounge or inside licensed screens.",
+      "items": [
+        {
+          "name": "Bottled Beer & Cider",
+          "description": "Chilled bottled lagers and ciders served in plastic glassware for in-screen viewing.",
+          "priceText": "£4.99–£6.25",
+          "priceMin": 4.99,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Wine (187ml Single-Serve Bottle)",
+          "description": "Red, white, or rosé single-serve wine bottle served chilled.",
+          "priceText": "£5.99–£7.50",
+          "priceMin": 5.99,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Prosecco (200ml Mini Bottle)",
+          "description": "Chilled single-serve Italian Prosecco.",
+          "priceText": "£6.99–£8.50",
+          "priceMin": 6.99,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Pre-Mixed Spirit & Mixer Can",
+          "description": "Chilled ready-to-drink gin & tonic or rum & cola cans.",
+          "priceText": "£5.50–£6.99",
+          "priceMin": 5.5,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "unlimited-and-family-budgeting",
+      "title": "Family Combo Budgeting & Cineworld Unlimited Discounts",
+      "paragraphs": [
+        "Cineworld's pricing varies noticeably across the UK: regional multiplexes (such as Birmingham, Newcastle, or Sheffield) are often £1.50–£2.50 cheaper per item than Cineworld Leicester Square in London's West End. For families, the Family Ticket (where adults pay kids' prices for 2 adults + 2 children or 1 adult + 3 children) unlocks the Family Special snack bundle — pairing 1 regular popcorn, 2 regular soft or frozen drinks, and 2 Kids Munchboxes for £19.99–£23.99 (with a £2.00 upgrade to go large).",
+        "Frequent cinemagoers get the steepest concession savings in the UK cinema market through Cineworld Unlimited: new members get 10% off all in-cinema food and drink immediately, rising to 25% off after 3 months (or from day one if you pay for 12 months upfront for an instant Black Unlimited Card). Unlimited members also receive 10% off at in-cinema Starbucks cafés and 25% off at partner restaurants including Frankie & Benny's and Banana Tree."
+      ],
+      "bullets": [
+        "Black Unlimited Card (after 3 months or annual payment) gives 25% off cinema snacks, popcorn, nachos, ICEEs, and merch.",
+        "Kids Munchboxes (£4.99–£5.99) include popcorn, Fruit Shoot or water, and a chocolate treat — great value even for solo adults.",
+        "The 2 For Combo (£8.95–£11.49) pairs any regular popcorn, hot dog, or nachos with a regular drink.",
+        "Choosing Pepsi Max or 7UP Free avoids the 20p sugar levy applied to full-sugar Pepsi."
+      ]
+    },
+    {
+      "id": "outside-food-policy",
+      "title": "Cineworld Outside Food & Drink Policy",
+      "paragraphs": [
+        "Cineworld allows customers to bring their own cold food and non-alcoholic drinks into UK cinema screens. You do not need to hide supermarket sweets, crisps, bottled drinks, or cold snacks at the ticket check.",
+        "However, Cineworld enforces a strict policy against externally purchased hot food and alcohol, and reserves the right to refuse screen entry to anyone carrying hot takeaways or outside alcoholic drinks."
+      ],
+      "bullets": [
+        "Allowed: cold snacks, supermarket popcorn, sweets, sandwiches, water, and soft drinks.",
+        "Strictly prohibited: externally purchased hot food and any outside alcohol."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is popcorn at Cineworld UK in 2026?",
+      "answer": "Typical regional UK Cineworld prices are roughly £4.99–£5.99 for Small popcorn, £5.99–£7.29 for Regular, and £6.99–£7.80 for Large. At Cineworld Leicester Square in central London, Large popcorn reaches around £8.39."
+    },
+    {
+      "question": "Can you take your own food and drink into Cineworld?",
+      "answer": "Yes, cold food and non-alcoholic drinks are permitted. Cineworld has a strict no externally purchased hot food or alcohol policy and may refuse entry to screens with hot takeaways or outside alcohol."
+    },
+    {
+      "question": "How much discount do Cineworld Unlimited members get on snacks?",
+      "answer": "Cineworld Unlimited members get 10% off in-cinema snacks and drinks for the first 3 months, upgrading to 25% off after 3 months (or immediately on a 12-month upfront Black Unlimited Card). All Unlimited members get 10% off in-cinema Starbucks."
+    },
+    {
+      "question": "What is included in a Cineworld Kids Munchbox?",
+      "answer": "A Kids Munchbox (£4.99–£5.99) includes sweet or salted popcorn, a 200ml Robinsons Fruit Shoot or 500ml water, and a treat choice such as Milky Way Magic Stars (33g), a Cadbury Little Bar (18g), or an Oreo 2-Pack."
+    },
+    {
+      "question": "Does Cineworld publish calorie information for its menu?",
+      "answer": "Yes, Cineworld provides allergen and nutritional PDF guides via cineworld.co.uk/allergens-and-nutrition and at cinema counters. Because exact portion weights and recipes (such as the updated triple-dip nachos) vary by site and supplier, check the current in-cinema allergen folder before ordering."
+    },
+    {
+      "question": "What vegan options are available at Cineworld?",
+      "answer": "Sweet and salted popcorn, ICEE frozen drinks, Pepsi Max/7UP Free, plant-based hot dogs, and nachos with salsa, guacamole, and jalapeños (without cheese sauce) are widely available vegan choices."
+    }
+  ],
+  "locations": {
+    "summary": "Cineworld operates around 90 multiplex cinemas across England, Scotland, Wales, and Northern Ireland, featuring IMAX, 4DX, ScreenX, and Superscreen auditoriums alongside Baskin-Robbins and Starbucks concessions at many sites.",
+    "branches": [
+      "Cineworld London Leicester Square — 5–6 Leicester Square, London, WC2H 7NA (West End flagship with IMAX, 4DX & Superscreen)",
+      "Cineworld The O2 Greenwich — Peninsula Square, London, SE10 0DX (19-screen London flagship with 4DX & ScreenX)",
+      "Cineworld Birmingham Broad Street — 181 Broad Street, Birmingham, B15 1DA (City-centre multiplex with IMAX & 4DX)",
+      "Cineworld Glasgow Renfrew Street — 7 Renfrew Street, Glasgow, G2 3AB (Tallest cinema in the world, 18 screens)",
+      "Cineworld Newcastle upon Tyne — The Gate, Newgate Street, Newcastle, NE1 5TG (Central multiplex with IMAX & 4DX)",
+      "Cineworld Sheffield — Valley Centertainment, Broughton Lane, Sheffield, S9 2EP (20-screen regional flagship)"
+    ]
+  },
+  "relatedSlugs": [
+    "odeon",
+    "vue",
+    "showcase-cinemas",
+    "picturehouse",
+    "frankie-and-bennys",
+    "starbucks"
+  ],
+  "sources": [
+    "https://www.cineworld.co.uk/food-and-drinks/",
+    "https://www.cineworld.co.uk/allergens-and-nutrition/",
+    "https://www.cineworld.co.uk/offers-and-promotions-terms/",
+    "https://help.cineworld.co.uk/support/solutions/articles/103000314311-can-i-bring-in-my-own-food-and-drink-",
+    "https://www.getintonewcastle.co.uk/offers/cineworld/8-95-drink-snack"
+  ],
+  "stats": {
+    "totalItems": 39,
+    "totalSections": 6,
+    "minPrice": 1.5,
+    "maxPrice": 19.99,
+    "avgMainPrice": 6.71,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 30,
+    "veganCount": 13,
+    "gfCount": 16
+  }
+}

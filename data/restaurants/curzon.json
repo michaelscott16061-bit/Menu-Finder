@@ -1,0 +1,759 @@
+{
+  "slug": "curzon",
+  "legacySlug": null,
+  "name": "Curzon",
+  "cuisine": "Cinema Concessions",
+  "cuisineSlug": "cinemas",
+  "subCuisines": [
+    "Arthouse Cinema Bar",
+    "Pizza & Small Plates",
+    "Cocktails & Wine"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£15–£30",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Curzon Cinema UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the 2026 Curzon UK cinema food and drink menu with verified official GBP prices and calories for pizzas, 3-for-£16 sharing plates, gourmet hot dogs, cocktails, wines, Jude's ice cream and popcorn.",
+  "summary": "Curzon is one of the UK's premier arthouse cinema groups, combining curated film programming with stylish all-day bars serving cooked-to-order pizzas (£12.00–£13.50), 3-for-£16 sharing plates, gourmet beef and vegan hot dogs (£9.00), Jude's ice cream, smoothies, and an extensive cocktail and wine list. Regional and London venues follow a consistent menu structure, with Happy Hour 2-for cocktail deals and a £6.50–£6.75 weekday Coffee & Cake offer.",
+  "sections": [
+    {
+      "id": "pizzas-and-dips",
+      "title": "Cooked-to-Order Pizzas",
+      "description": "Freshly baked sourdough-style pizzas cooked to order at Curzon kitchens, with vegan options available on selected pizzas.",
+      "items": [
+        {
+          "name": "Margherita Pizza",
+          "description": "Tomato sauce topped with buffalo mozzarella, fior di latte mozzarella, and fresh basil (vegan option available).",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "777 kcal",
+          "calories": 777,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Pepperoni & Hot Honey Pizza",
+          "description": "Fior di latte mozzarella, cured pepperoni, and a sweet-spicy drizzle of hot honey.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "702 kcal",
+          "calories": 702,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "'Nduja Pizza",
+          "description": "Buffalo mozzarella, fior di latte mozzarella, and spicy Calabrian 'nduja sausage.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "771 kcal",
+          "calories": 771,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Goat's Cheese & Caramelised Onion Pizza",
+          "description": "Fior di latte mozzarella, tangy goat's cheese, and sweet caramelised red onion.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "823 kcal",
+          "calories": 823,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mushroom & Truffle Oil Pizza",
+          "description": "Fior di latte mozzarella, sliced mushrooms, aromatic truffle oil, and thyme (vegan option available).",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "683 kcal",
+          "calories": 683,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Pizza Crust Dip (Hummus, 'Nduja Aioli or Truffle Aioli)",
+          "description": "Choice of Hummus (187 kcal), 'Nduja Aioli (319 kcal), or Truffle Aioli (363 kcal).",
+          "priceText": "£1.85",
+          "priceMin": 1.85,
+          "priceMax": 1.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sharing-plates-hot-dogs-and-nachos",
+      "title": "Sharing Plates, Hot Dogs & Nachos",
+      "description": "Small plates available individually or as 3 for £16.00, alongside gourmet hot dogs and sharing nachos.",
+      "items": [
+        {
+          "name": "Sharing Plates — Any 3 for £16.00",
+          "description": "Mix and match any three small plates (Corn Ribs, Padrón Peppers, Tortilla Chips, Hummus & Flatbread, or Nocellara Olives).",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Corn Ribs",
+          "description": "Cajun-spiced crispy corn ribs finished with lime mayo and fresh coriander.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Padrón Peppers",
+          "description": "Charred Spanish Padrón peppers tossed in sea salt and olive oil.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "20 kcal",
+          "calories": 20,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Tortilla Chips with Guacamole or Salsa",
+          "description": "Crisp tortilla chips served with guacamole (651 kcal) or fresh salsa.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "651 kcal",
+          "calories": 651,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hummus & Flatbread",
+          "description": "Paprika-dusted creamy hummus served with warm sliced flatbread.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "866 kcal",
+          "calories": 866,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Nocellara Olives",
+          "description": "Whole Sicilian green Nocellara olives.",
+          "priceText": "£4.75",
+          "priceMin": 4.75,
+          "priceMax": 4.75,
+          "caloriesText": "278 kcal",
+          "calories": 278,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Gourmet Beef Hot Dog",
+          "description": "Gourmet beef frankfurter in a soft bun topped with crispy onions, ketchup, and mustard.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "1096 kcal",
+          "calories": 1096,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegan Hot Dog (Moving Mountains)",
+          "description": "Moving Mountains plant-based hot dog in a soft bun with crispy onions, ketchup, and mustard.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "397 kcal",
+          "calories": 397,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Loaded Nachos",
+          "description": "Tortilla chips topped with melted cheddar, guacamole, salsa, and sour cream.",
+          "priceText": "£9.75",
+          "priceMin": 9.75,
+          "priceMax": 9.75,
+          "caloriesText": "812 kcal",
+          "calories": 812,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "popcorn-snacks-and-ice-cream",
+      "title": "Popcorn, Snack Pots, Cakes & Jude's Ice Cream",
+      "description": "Cinema popcorn, savoury and sweet snack pots, Jude's dairy and vegan ice cream tubs, and weekday Coffee & Cake deals.",
+      "items": [
+        {
+          "name": "Small Popcorn (Salted, Sweet or Mixed)",
+          "description": "Small tub of freshly popped salted, sweet, or mixed cinema popcorn.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Large Popcorn (Salted, Sweet or Mixed)",
+          "description": "Large sharing tub of salted, sweet, or mixed cinema popcorn.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Jude's Ice Cream Tub (Dairy or Plant-Based)",
+          "description": "Individual tub of Jude's ice cream (118–158 kcal across Vanilla, Chocolate, Salted Caramel, Strawberries & Cream, Plant-Based Mint Choc Chip, or Mango Sorbet 85 kcal).",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "132 kcal",
+          "calories": 132,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Sweet Snack Pots (Buttons, Honeycomb, Fizzy or Vegan Gummy Bears)",
+          "description": "Curzon snack pots: Vegan Gummy Bears (323 kcal), Jelly Mix (326 kcal), Fizzy Mix (465 kcal), Milk Chocolate Honeycomb (481 kcal), or Milk Chocolate Buttons (557 kcal).",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Savoury Nut & Chilli Bite Pots",
+          "description": "Curzon bar snack pots: Chilli Bites (378 kcal), Honey Cashews (503 kcal), or Salt & Pepper Nut Mix (605 kcal).",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cakes, Traybakes & Cookies",
+          "description": "Rotating selection of freshly baked cakes, cookies, and traybakes.",
+          "priceText": "£3.10–£4.50",
+          "priceMin": 3.1,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coffee & Cake Deal (Mon–Fri before 5pm)",
+          "description": "Any regular hot drink paired with a slice of cake or traybake (Monday to Friday before 5:00 PM).",
+          "priceText": "£6.50–£6.75",
+          "priceMin": 6.5,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-drinks-shakes-and-soft-drinks",
+      "title": "Hot Drinks, Milkshakes, Smoothies & Soft Drinks",
+      "description": "Barista coffee, indulgent milkshakes, fruit smoothies, and organic soft drinks.",
+      "items": [
+        {
+          "name": "Tea (English Breakfast, Earl Grey, Green or Herbal)",
+          "description": "Pot or mug of English Breakfast, decaf, peppermint, green, Earl Grey, lemon & ginger, or chamomile tea.",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano (Hot or Iced)",
+          "description": "Double espresso topped with hot or iced water.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte / Cappuccino / Flat White / Hot Chocolate",
+          "description": "Barista-made coffee or hot chocolate (oat milk and decaf available; add flavoured syrup +£0.50).",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mocha",
+          "description": "Espresso blended with hot chocolate and steamed milk.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Oreo Milkshake",
+          "description": "Thick indulgent milkshake blended with Oreo biscuits (add a shot of Baileys +£4.00).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "1079 kcal",
+          "calories": 1079,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Milkshake (Vanilla, Chocolate or Strawberry)",
+          "description": "Creamy dairy milkshake (Vanilla 807 kcal, Strawberry 888 kcal, Chocolate 956 kcal).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "888 kcal",
+          "calories": 888,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fruit Smoothies",
+          "description": "Blended fruit smoothie: Mango, Passion Fruit & Pineapple (187 kcal), Strawberry & Banana (200 kcal), or Mixed Berry (210 kcal).",
+          "priceText": "£6.20",
+          "priceMin": 6.2,
+          "priceMax": 6.2,
+          "caloriesText": "200 kcal",
+          "calories": 200,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Coca-Cola / Fanta / Sprite Zero / Cawston Press",
+          "description": "Chilled soft drinks including Coca-Cola Classic, Diet, Zero, Fanta Orange, Sprite Zero, or Cawston Press Sparkling.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lemonaid Organic Sparkling",
+          "description": "Fairtrade organic sparkling drink in Blood Orange, Lime, or Passion Fruit.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still or Sparkling Water",
+          "description": "Chilled bottled still or sparkling mineral water.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cocktails-wine-and-beer",
+      "title": "Cocktails, Spritz, Wine & Beer",
+      "description": "Curzon's full cocktail, spritz, gin & tonic, curated wine, and craft beer bar list (Happy Hour 2-for cocktail deals run daily 5–10pm, and all day at Soho, Victoria, and Bloomsbury).",
+      "items": [
+        {
+          "name": "Classic Cocktails",
+          "description": "Espresso Martini, Cosmopolitan, Margarita, Mojito, Negroni, Picante, Amaretto/Whiskey Sour, or Tom Collins.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "Popular",
+            "Happy Hour"
+          ]
+        },
+        {
+          "name": "Spritz (Aperol, Campari, Hugo or Sarti Passion Fruit)",
+          "description": "Italian aperitivo spritz served over ice with Prosecco and soda.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "Happy Hour"
+          ]
+        },
+        {
+          "name": "Signature Gin & Tonic",
+          "description": "Elderflower, Pineapple, Rhubarb, or Mirabeau Rosé Pink Gin with premium tonic.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Alcohol-Free Cocktails (Everleaf Margarita / Mojito / Crodino Spritz)",
+          "description": "Zero-proof Crodino Spritz or Shirley Temple (£7.75) and Everleaf Marine Margarita, Mojito, or Tom Collins (£10.00).",
+          "priceText": "£7.75–£10.00",
+          "priceMin": 7.75,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol-free"
+          ]
+        },
+        {
+          "name": "Wine by the Glass (175ml)",
+          "description": "Curated Italian, French, Spanish, and New World reds, whites, and rosés (£6.90–£10.70 per 175ml glass; bottles £25.00–£36.00).",
+          "priceText": "£6.90–£10.70",
+          "priceMin": 6.9,
+          "priceMax": 10.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Prosecco or Brut Rosé (125ml Glass)",
+          "description": "Via Vai Italian Prosecco or Rivarose French Brut Rosé (bottles £35.00).",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Asahi Super Dry (500ml) / Craft Beer & Cider",
+          "description": "Guest craft beers (from £6.00), Hitachino Nest White Ale (£6.25), Cornish Orchards Cider (£6.95), or Asahi Super Dry 500ml (£7.30).",
+          "priceText": "£6.00–£7.30",
+          "priceMin": 6,
+          "priceMax": 7.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Alcohol-Free Beer (Asahi 0.0% or Days Pale Ale 0.0%)",
+          "description": "Chilled 330ml bottle of 0.0% lager or pale ale.",
+          "priceText": "£5.80",
+          "priceMin": 5.8,
+          "priceMax": 5.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol-free"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "value-deals-and-membership",
+      "title": "Curzon Value Deals, Family Tips & Membership Discounts",
+      "paragraphs": [
+        "Curzon's bar and kitchen sit at the premium end of UK cinema dining, but several built-in deals help control your bill. Sharing 3 Small Plates for £16.00 saves up to £4.45 compared with ordering individually, while the Monday–Friday Coffee & Cake Deal (£6.50–£6.75 before 5:00 PM) is ideal for matinee screenings. Cocktail drinkers can take advantage of Curzon's Happy Hour (daily 5:00–10:00 PM, and all day every day at Curzon Soho, Victoria, and Bloomsbury).",
+        "Curzon Classic, Cult, and Under-25 Members receive a 10% discount on food and drink across Curzon cinemas, and tickets for Baby Club and Silver Screen showings include a complimentary coffee and small popcorn. Note that central London venues (Mayfair, Soho, Bloomsbury) may carry slightly higher prices on selected drinks than regional sites such as Canterbury or Knutsford."
+      ],
+      "bullets": [
+        "Curzon Members get 10% off all food and bar drinks.",
+        "3 Sharing Plates for £16.00 is the best-value savoury option for two.",
+        "Coffee & Cake Deal (£6.50–£6.75 Mon–Fri before 5pm) pairs any hot drink with cake.",
+        "Baby Club and Silver Screen tickets include free coffee and small popcorn."
+      ]
+    },
+    {
+      "id": "outside-food-policy",
+      "title": "Curzon Outside Food & Drink Policy",
+      "paragraphs": [
+        "Curzon enforces a strict no outside food or drink policy across all its cinemas. As stated in Curzon's Terms & Conditions and FAQs, only food and beverages purchased within Curzon cinemas may be consumed in the bar or screening rooms.",
+        "All drinks and snacks bought at the Curzon bar can be taken into the screens."
+      ],
+      "bullets": [
+        "Strict policy: outside food and drink are not permitted in Curzon cinemas.",
+        "Bar drinks, pizzas, small plates, and snacks bought on site may be taken into the screens."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you bring your own food or drinks into Curzon Cinema?",
+      "answer": "No. Curzon's Visiting Our Cinemas policy states that customers are not permitted to bring outside food or drink into Curzon cinemas; only food and beverages purchased on site may be consumed."
+    },
+    {
+      "question": "How much are pizzas and cocktails at Curzon?",
+      "answer": "Cooked-to-order pizzas at Curzon cost £12.00 (Margherita) to £13.50 (Pepperoni & Hot Honey, 'Nduja, Goat's Cheese & Onion). Classic cocktails are £11.95, Spritzes £10.95, and G&Ts £10.50, with 2-for Happy Hour savings daily from 5–10pm (and all day at Soho, Victoria, and Bloomsbury)."
+    },
+    {
+      "question": "How much is popcorn at Curzon?",
+      "answer": "Salted, sweet, or mixed popcorn costs £5.50 for a Small tub and £6.50 for a Large tub."
+    },
+    {
+      "question": "What discount do Curzon Members get on food and drink?",
+      "answer": "Curzon Classic, Cult, and Under-25 Members receive 10% off food and drink purchases at Curzon cinema bars."
+    },
+    {
+      "question": "Does Curzon have vegan and gluten-free food?",
+      "answer": "Yes. Curzon offers a Moving Mountains Vegan Hot Dog (397 kcal), vegan Margherita and Mushroom & Truffle Oil pizzas, Padrón Peppers (20 kcal), Hummus & Flatbread (866 kcal), Tortilla Chips with Guacamole (651 kcal), plant-based Jude's ice cream, fruit smoothies, and Vegan Gummy Bears (323 kcal). Gluten-free options include olives, Padrón peppers, nachos, and Jude's ice cream."
+    },
+    {
+      "question": "Does Curzon publish official calorie information?",
+      "answer": "Yes. Curzon publishes venue-specific menu PDFs and an official Allergen Matrix & Calorie Information PDF at curzon.com/food-and-drink/."
+    }
+  ],
+  "locations": {
+    "summary": "Curzon operates 15 cinemas across England, with a major footprint in London (Soho, Mayfair, Bloomsbury, Victoria, Aldgate, Camden, Hoxton, Richmond, Wimbledon, Kingston) alongside regional cinemas in Oxford, Canterbury, Colchester, and Knutsford.",
+    "branches": [
+      "Curzon Soho — 99 Shaftesbury Avenue, London, W1D 5DY (Flagship West End arthouse cinema & all-day Happy Hour bar)",
+      "Curzon Mayfair — 38 Curzon Street, London, W1J 7TY (Historic Grade II-listed cinema & cocktail bar)",
+      "Curzon Bloomsbury — The Brunswick Centre, London, WC1N 1AW (Six-screen cinema & café-bar)",
+      "Curzon Oxford — Westgate Shopping Centre, Queen Street, Oxford, OX1 1PE (Five-screen cinema & rooftop-adjacent bar)",
+      "Curzon Kingston — The Bentall Centre, Wood Street, Kingston upon Thames, KT1 1TP (Includes Rooftop Bar & Pizza Kitchen)",
+      "Curzon Canterbury Riverside — Kingsmead Road, Canterbury, CT1 1BW (Five-screen riverside cinema & bar)"
+    ]
+  },
+  "relatedSlugs": [
+    "everyman-cinema",
+    "picturehouse",
+    "odeon",
+    "franco-manca",
+    "pizza-pilgrims",
+    "gails-bakery"
+  ],
+  "sources": [
+    "https://www.curzon.com/food-and-drink/",
+    "https://www.curzon.com/media/u2igxab1/curzon-canterbury-westgate-food-drinks-menu.pdf",
+    "https://www.curzon.com/media/xeancrs0/menu-1_nutritional-info.pdf",
+    "https://www.curzon.com/faq/",
+    "https://www.curzon.com/terms-and-conditions/visiting-our-cinemas/"
+  ],
+  "stats": {
+    "totalItems": 40,
+    "totalSections": 5,
+    "minPrice": 1.85,
+    "maxPrice": 16,
+    "avgMainPrice": 13.1,
+    "avgCalories": 648,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 34,
+    "veganCount": 15,
+    "gfCount": 18
+  }
+}

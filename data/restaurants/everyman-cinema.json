@@ -1,0 +1,771 @@
+{
+  "slug": "everyman-cinema",
+  "legacySlug": null,
+  "name": "Everyman Cinema",
+  "cuisine": "Cinema Concessions",
+  "cuisineSlug": "cinemas",
+  "subCuisines": [
+    "Boutique Dine-In Cinema",
+    "Burgers & Pizza",
+    "Cocktails & Bar"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£18–£34",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Everyman Cinema UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Everyman Cinema UK food and drink menu with verified Spielburger prices and calories, hand-stretched pizzas, sharing plates, cookie dough, milkshakes and cocktails delivered to your sofa.",
+  "summary": "Everyman Cinema is the UK's leading boutique sofa-seating cinema chain, famous for waiter service that delivers freshly cooked Spielburgers, hand-stretched pizzas, small plates, warm cookie dough, thick milkshakes, and handcrafted cocktails directly to your velvet sofa. Burgers and pizzas typically cost £11.00–£16.70 and cocktails £9.50–£12.50, with central London venues (such as Hampstead, King's Cross, and The Whiteley) pricing slightly above regional sites.",
+  "sections": [
+    {
+      "id": "spielburgers-and-hot-dogs",
+      "title": "Spielburgers & Hot Dogs",
+      "description": "Everyman's signature Spielburger kitchen range made with dry-aged British beef, buttermilk chicken, or plant-based patties, served to your seat or in the foyer bar.",
+      "items": [
+        {
+          "name": "The Spielburger",
+          "description": "Dry-aged British beef patty, melted cheddar, house sauce, baby gem, red onion, beef tomato, and pickle in a sesame bun (typically served with hand-cut chips; 1,415 kcal with chips).",
+          "priceText": "£12.60–£15.90",
+          "priceMin": 12.6,
+          "priceMax": 15.9,
+          "caloriesText": "1415 kcal",
+          "calories": 1415,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "1216 Beef Burger",
+          "description": "Dry-aged British beef patty topped with smoked bacon, melted cheese, harissa mayo, and crispy potato scraps.",
+          "priceText": "£14.90–£16.50",
+          "priceMin": 14.9,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Double Smash Burger",
+          "description": "Double smashed dry-aged beef patties with American cheese, dirty sauce, grilled onions, and pickles in a toasted sesame bun.",
+          "priceText": "£12.55–£15.25",
+          "priceMin": 12.55,
+          "priceMax": 15.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Piri Piri Chicken Burger",
+          "description": "Grilled piri piri-marinated chicken breast with house sauce, baby gem, red onion, beef tomato, and pickle (1,199 kcal with chips).",
+          "priceText": "£13.15–£16.40",
+          "priceMin": 13.15,
+          "priceMax": 16.4,
+          "caloriesText": "1199 kcal",
+          "calories": 1199,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Korean Fried Chicken Burger",
+          "description": "Buttermilk fried chicken breast glazed in gochujang sauce with kimchi-style pickled onion and crispy onions.",
+          "priceText": "£13.15–£16.70",
+          "priceMin": 13.15,
+          "priceMax": 16.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Vegan Cheeseburger",
+          "description": "Plant-based burger patty, smoked vegan cheese, pickle, red onion, baby gem, ketchup, mustard, and vegan mayo (1,232 kcal with chips).",
+          "priceText": "£13.40–£16.25",
+          "priceMin": 13.4,
+          "priceMax": 16.25,
+          "caloriesText": "1232 kcal",
+          "calories": 1232,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Grilled Halloumi Burger",
+          "description": "Chargrilled halloumi cheese with harissa mayo, baby gem lettuce, roasted red pepper, and caramelised red onion.",
+          "priceText": "£13.10–£15.50",
+          "priceMin": 13.1,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fish Finger Sandwich",
+          "description": "Lightly battered cod fillet with American cheese, mushy pea tartare sauce, dill pickles, salt & vinegar crisps, and watercress, served with hand-cut fries.",
+          "priceText": "£15.50–£16.70",
+          "priceMin": 15.5,
+          "priceMax": 16.7,
+          "caloriesText": "1524 kcal",
+          "calories": 1524,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Beef Hot Dog",
+          "description": "All-beef frankfurter in a warm brioche-style roll with mustard, ketchup, and crispy onions.",
+          "priceText": "£8.50–£9.10",
+          "priceMin": 8.5,
+          "priceMax": 9.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Hot Dog",
+          "description": "Vegan hot dog in a soft roll topped with ketchup, mustard, and crispy onions.",
+          "priceText": "£8.50–£9.10",
+          "priceMin": 8.5,
+          "priceMax": 9.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hand-stretched-pizzas",
+      "title": "Hand-Stretched Pizzas",
+      "description": "Freshly baked hand-stretched pizzas cut for easy sofa dining, with vegan cheese and gluten-free bases available on request at most venues.",
+      "items": [
+        {
+          "name": "Margherita Pizza",
+          "description": "Hand-stretched dough topped with tomato sauce, melted mozzarella, and fresh basil.",
+          "priceText": "£10.50–£12.00",
+          "priceMin": 10.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "description": "Hand-stretched pizza topped with tomato sauce, mozzarella, and spicy pepperoni.",
+          "priceText": "£12.00–£13.95",
+          "priceMin": 12,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "House Pizza",
+          "description": "Everyman signature pizza topped with tomato, mozzarella, roasted toppings, and herbs.",
+          "priceText": "£12.50–£14.00",
+          "priceMin": 12.5,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garden Veggie / Vegan Pizza",
+          "description": "Hand-stretched pizza topped with roasted Mediterranean vegetables, tomato sauce, and mozzarella or plant-based cheese.",
+          "priceText": "£11.50–£13.50",
+          "priceMin": 11.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Spicy 'Nduja & Hot Honey Pizza",
+          "description": "Hand-stretched pizza with Calabrian 'nduja sausage, mozzarella, and a drizzle of hot honey.",
+          "priceText": "£12.95–£14.50",
+          "priceMin": 12.95,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-plates-and-sides",
+      "title": "Small Plates, Sharers & Hand-Cut Fries",
+      "description": "Bite-sized sharing dishes and hand-cut Agria potato fries designed for effortless eating during the film.",
+      "items": [
+        {
+          "name": "Hot Honey Halloumi",
+          "description": "Golden fried halloumi pieces marinated and drizzled in sweet chilli hot honey.",
+          "priceText": "£6.50–£6.80",
+          "priceMin": 6.5,
+          "priceMax": 6.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Popcorn Chicken",
+          "description": "Crispy bite-sized fried chicken mini fillets served with buffalo dressing.",
+          "priceText": "£7.25–£7.65",
+          "priceMin": 7.25,
+          "priceMax": 7.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tempura Prawns",
+          "description": "Lightly battered crispy king prawns served with dipping sauce.",
+          "priceText": "£7.50–£8.95",
+          "priceMin": 7.5,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic Dough Balls",
+          "description": "Warm freshly baked dough balls tossed in garlic butter.",
+          "priceText": "£5.95–£6.50",
+          "priceMin": 5.95,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Guacamole & Tortilla Chips",
+          "description": "Freshly smashed avocado guacamole served with crisp salted tortilla chips.",
+          "priceText": "£6.05–£6.40",
+          "priceMin": 6.05,
+          "priceMax": 6.4,
+          "caloriesText": "404 kcal",
+          "calories": 404,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Padron Peppers",
+          "description": "Blistered roasted Padron peppers finished with flaky sea salt.",
+          "priceText": "£5.95–£6.35",
+          "priceMin": 5.95,
+          "priceMax": 6.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mini Cumberland Sausages",
+          "description": "Honey and mustard glazed mini Cumberland sausages finished with roasted rosemary.",
+          "priceText": "£7.25–£7.55",
+          "priceMin": 7.25,
+          "priceMax": 7.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Skin-On Hand-Cut Fries",
+          "description": "Freshly cut Agria potato chips fried crisp with sea salt.",
+          "priceText": "£4.00–£4.65",
+          "priceMin": 4,
+          "priceMax": 4.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sweet Potato Fries",
+          "description": "Crispy seasoned sweet potato fries.",
+          "priceText": "£5.00–£5.65",
+          "priceMin": 5,
+          "priceMax": 5.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Truffle & Parmesan Fries",
+          "description": "Skin-on hand-cut fries tossed in truffle oil and grated Parmesan.",
+          "priceText": "£5.75–£6.10",
+          "priceMin": 5.75,
+          "priceMax": 6.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "popcorn-snack-pots-and-desserts",
+      "title": "Popcorn, Snack Pots & Desserts",
+      "description": "Freshly popped cinema popcorn, Everyman retro sweet pots, warm baked cookie dough, and ice cream sundaes.",
+      "items": [
+        {
+          "name": "Cinema Popcorn (Sweet, Salted or Mixed)",
+          "description": "Freshly popped sweet, salted, or mixed cinema popcorn served in a paper tub.",
+          "priceText": "£4.75–£5.95",
+          "priceMin": 4.75,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Everyman Snack Pots",
+          "description": "Resealable cinema snack pots: Honeycomb Bites, Milk Chocolate Buttons, Chocolate Fruit & Nut Mix, Jelly Retro Candy, or Fizzy Retro Candy.",
+          "priceText": "£4.50–£4.70",
+          "priceMin": 4.5,
+          "priceMax": 4.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Warm Baked Cookie Dough",
+          "description": "Freshly baked gooey chocolate chip cookie dough served warm (optional scoop of ice cream extra).",
+          "priceText": "£4.60–£6.95",
+          "priceMin": 4.6,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Build Your Own Ice Cream Sundae",
+          "description": "Two or three scoops of luxury dairy or plant-based ice cream with choice of sauces and toppings.",
+          "priceText": "£5.95–£7.50",
+          "priceMin": 5.95,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Chocolate Brownie",
+          "description": "Rich dark chocolate fudge brownie served warm in the foyer or to your seat.",
+          "priceText": "£5.25–£6.50",
+          "priceMin": 5.25,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "milkshakes-and-soft-drinks",
+      "title": "Milkshakes, Soft Drinks & Hot Drinks",
+      "description": "Indulgent dairy and vegan milkshakes (with verified official calories), organic Karma soft drinks, and barista coffee.",
+      "items": [
+        {
+          "name": "Oreo Milkshake",
+          "description": "Thick hand-spun dairy milkshake blended with crushed Oreo biscuits.",
+          "priceText": "£6.20–£6.85",
+          "priceMin": 6.2,
+          "priceMax": 6.85,
+          "caloriesText": "818 kcal",
+          "calories": 818,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salted Caramel Milkshake",
+          "description": "Creamy dairy milkshake blended with salted caramel sauce.",
+          "priceText": "£6.20–£6.85",
+          "priceMin": 6.2,
+          "priceMax": 6.85,
+          "caloriesText": "512 kcal",
+          "calories": 512,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vanilla / Chocolate / Strawberry Milkshake",
+          "description": "Classic thick dairy milkshake (Strawberry 508 kcal, Chocolate 554 kcal, Vanilla 628 kcal).",
+          "priceText": "£6.20–£6.85",
+          "priceMin": 6.2,
+          "priceMax": 6.85,
+          "caloriesText": "554 kcal",
+          "calories": 554,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Oreo Milkshake",
+          "description": "Plant-based thick milkshake blended with crushed Oreo biscuits.",
+          "priceText": "£6.20–£6.85",
+          "priceMin": 6.2,
+          "priceMax": 6.85,
+          "caloriesText": "541 kcal",
+          "calories": 541,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Karma Organic Soft Drinks (Lemony Lemonade / Gingerella / Orangeade)",
+          "description": "Chilled bottle of organic Fairtrade sparkling soft drink.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coca-Cola / Diet Coke / Coke Zero",
+          "description": "Chilled 330ml glass bottle served with ice.",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Everyman Reusable Still or Sparkling Water",
+          "description": "Chilled still or sparkling water in an Everyman reusable bottle.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        },
+        {
+          "name": "Barista Coffee & Matcha Latte",
+          "description": "Freshly pulled espresso, Americano, Flat White, Latte, Cappuccino, or Iced Matcha Latte (oat milk available).",
+          "priceText": "£3.25–£4.50",
+          "priceMin": 3.25,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cocktails-wine-and-beer",
+      "title": "Cocktails, Wine & Beer Bar",
+      "description": "Full boutique cocktail bar serving signature cocktails, alcohol-free mocktails, curated wines, and craft beers — all delivered to your sofa.",
+      "items": [
+        {
+          "name": "Signature House Cocktails",
+          "description": "Handcrafted bar cocktails including Espresso Martini, Spicy Margarita, Negroni, Pornstar Martini, and seasonal house specials.",
+          "priceText": "£9.50–£12.50",
+          "priceMin": 9.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Alcohol-Free Cocktails & Spritz",
+          "description": "Zero-proof handcrafted cocktails and botanical spritzes.",
+          "priceText": "£6.50–£8.00",
+          "priceMin": 6.5,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol-free"
+          ]
+        },
+        {
+          "name": "House Wine (175ml Glass)",
+          "description": "Curated red, white, or rosé wine by the glass (bottles £24.00–£55.00).",
+          "priceText": "£6.50–£9.50",
+          "priceMin": 6.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Freedom Organic Helles Lager / Craft Beer",
+          "description": "Chilled bottle or can of Freedom Organic Helles or guest UK craft beer.",
+          "priceText": "£5.70–£6.75",
+          "priceMin": 5.7,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Lucky Saint 0.5% Unfiltered Lager",
+          "description": "Alcohol-free 0.5% ABV German-style unfiltered lager.",
+          "priceText": "£5.30–£5.75",
+          "priceMin": 5.3,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol-free"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "family-budgeting-and-value-tips",
+      "title": "Dining Budget Tips, Family Clubs & Membership",
+      "paragraphs": [
+        "Everyman is positioned as a dinner-and-a-movie destination rather than a budget multiplex: a couple ordering two Spielburgers, a side, and two cocktails can easily spend £50–£60 on top of tickets. To keep costs reasonable without missing the sofa-service experience, consider sharing a hand-stretched Margherita or Pepperoni Pizza (£10.50–£13.95) alongside two small plates such as Hot Honey Halloumi (£6.80) and Hand-Cut Fries (£4.00–£4.65).",
+        "Families visiting daytime screenings should check Everyman's Family Film Club (half-price tickets for kids aged 5+ at selected venues), Toddler Club, and Baby Club — where tickets include a complimentary hot drink plus a slice of cake or small popcorn (and a free Ella's Kitchen pouch for babies). Everyman Members also receive 10% off food and drink, and select venues offer a dedicated Little Guests Kids' Menu (~£5.00–£7.50)."
+      ],
+      "bullets": [
+        "Everyman Members get 10% off food and drink across all UK venues.",
+        "Arrive 15–20 minutes early so your server can take your sofa order before the main feature starts.",
+        "Baby Club and Toddler Club tickets include a complimentary hot drink and cake or small popcorn.",
+        "Spielburger kitchens are also on Deliveroo and Uber Eats, where prices can sit 10–15% above in-cinema menu prices."
+      ]
+    },
+    {
+      "id": "outside-food-policy",
+      "title": "Everyman Outside Food & Drink Policy",
+      "paragraphs": [
+        "Unlike Odeon, Vue, and Cineworld, Everyman operates a strict no outside food or drink policy across all UK venues. Because every Everyman cinema runs a full licensed bar and Spielburger kitchen with table and in-screen waiter service, only food and beverages purchased on site may be taken into the screening rooms.",
+        "Guests with specific medical or baby-feeding needs are accommodated — simply let front-of-house staff know on arrival."
+      ],
+      "bullets": [
+        "Strict policy: only food and drink purchased at Everyman may be consumed in the bar or screens.",
+        "Exceptions apply for baby food/milk and essential medical dietary requirements."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you bring your own food or sweets into Everyman Cinema?",
+      "answer": "No. Everyman Cinema enforces a blanket ban on outside food and drink — only food and drinks purchased at the Everyman bar or Spielburger kitchen may be taken into the screens."
+    },
+    {
+      "question": "How does in-seat food delivery work at Everyman?",
+      "answer": "You can order at the foyer bar before entering the screen or place your order with a waiter from your velvet sofa during the adverts and trailers. Hot food and cocktails are delivered directly to your seat table before the main film gets underway."
+    },
+    {
+      "question": "How much does a meal and drinks cost at Everyman Cinema?",
+      "answer": "Expect £12.50–£16.70 for a Spielburger with chips, £10.50–£14.50 for a hand-stretched pizza, £6.00–£8.95 for small plates, £6.20–£6.85 for a milkshake, and £9.50–£12.50 for a cocktail. A typical dinner-and-drink spend is £18–£34 per person before tickets."
+    },
+    {
+      "question": "What vegan and gluten-free options does Everyman offer?",
+      "answer": "Everyman serves a dedicated Vegan Cheeseburger (1,232 kcal with chips), Plant-Based Hot Dog, Vegan Oreo and Vanilla Milkshakes (353–541 kcal), Padron Peppers, Guacamole & Tortilla Chips (404 kcal), and vegan cheese pizzas. Gluten-free pizza bases and bunless ('naked') burgers are available on request, though kitchens handle gluten and allergens."
+    },
+    {
+      "question": "Is Everyman Cinema food halal?",
+      "answer": "Everyman is not halal-certified chain-wide and serves alcohol and pork across its kitchens. Check with your local venue if you require specific dietary sourcing, or choose vegetarian, vegan, or seafood dishes."
+    },
+    {
+      "question": "Does Everyman publish calorie counts for its menu?",
+      "answer": "Yes. Everyman publishes an official Calories Menu at everymancinema.com/menu-details/ and displays verified calorie counts on its Spielburger Deliveroo menus."
+    }
+  ],
+  "locations": {
+    "summary": "Everyman operates over 45 boutique cinemas across Greater London, England, Wales, and Scotland — including flagship venues in Central London (The Whiteley, King's Cross, Borough Yards, Hampstead), Manchester, Birmingham, Leeds, Liverpool, Bristol, Cardiff, Edinburgh, and Glasgow.",
+    "branches": [
+      "Everyman at The Whiteley — 8 Porchester Gardens, Bayswater, London, W2 4DB (2025 flagship with 5 screens & two bars)",
+      "Everyman King's Cross — 14–18 Handyside Street, London, N1C 4DN (Central London venue with Spielburger kitchen)",
+      "Everyman Hampstead — 5 Holly Bush Vale, London, NW3 6TX (Original flagship cinema with adjacent Spielburger restaurant)",
+      "Everyman Manchester St. John's — 21–23 Quay Street, Manchester, M3 3GY (Boutique sofa cinema & cocktail bar)",
+      "Everyman Birmingham Mailbox — 116 Commercial Street, The Mailbox, Birmingham, B1 1RF (Three-screen canal-side venue)",
+      "Everyman Leeds — Level 4, Trinity Leeds, Albion Street, Leeds, LS1 5AY (Five-screen flagship with full Spielburger menu)"
+    ]
+  },
+  "relatedSlugs": [
+    "curzon",
+    "picturehouse",
+    "odeon",
+    "honest-burger",
+    "pizza-express",
+    "five-guys"
+  ],
+  "sources": [
+    "https://www.everymancinema.com/food-and-drink/",
+    "https://www.everymancinema.com/menu-details/",
+    "https://www.everymancinema.com/everyman-family-hub/",
+    "https://deliveroo.co.uk/menu/harrogate/harrogate-city-centre/spielburger-ateveryman-harrogate",
+    "https://deliveroo.co.uk/menu/york/south-bank/spielburger-at-everyman-york"
+  ],
+  "stats": {
+    "totalItems": 43,
+    "totalSections": 6,
+    "minPrice": 3.25,
+    "maxPrice": 15.5,
+    "avgMainPrice": 12.32,
+    "avgCalories": 1155,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 28,
+    "veganCount": 13,
+    "gfCount": 8
+  }
+}

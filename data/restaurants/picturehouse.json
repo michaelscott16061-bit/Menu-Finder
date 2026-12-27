@@ -1,0 +1,677 @@
+{
+  "slug": "picturehouse",
+  "legacySlug": null,
+  "name": "Picturehouse",
+  "cuisine": "Cinema Concessions",
+  "cuisineSlug": "cinemas",
+  "subCuisines": [
+    "Independent Cinema Café-Bar",
+    "Sourdough Pizza & Kitchen",
+    "Craft Beer & Cocktails"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£24",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Picturehouse UK Menu, Prices & Food Guide (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Picturehouse UK cinema café-bar and kiosk menu with typical GBP prices for Classic Duo popcorn combos, sourdough pizzas, sourdough toasties, cakes, craft beer and cocktails.",
+  "summary": "Picturehouse operates 25 neighbourhood cinemas across the UK, pairing indie and blockbuster screenings with lively café-bars, freshly made sourdough pizzas, toasties, cakes, craft beers, and classic kiosk popcorn. Cinema snack combos start at £4.99 for a Kids Duo and £8.99–£9.99 for Classic Duos, while hot kitchen mains and cocktails at flagship venues like Picturehouse Central (Piccadilly Circus) sit slightly higher than regional café-bars.",
+  "sections": [
+    {
+      "id": "cinema-kiosk-and-combos",
+      "title": "Cinema Kiosk Deals & Popcorn",
+      "description": "Classic cinema snacks and pre-orderable kiosk combos available to take straight into the screen.",
+      "items": [
+        {
+          "name": "Kids Duo (Small Popcorn & Drink)",
+          "description": "Small sweet or salted popcorn paired with a kids soft drink or water.",
+          "priceText": "£4.99",
+          "priceMin": 4.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Classic Duo (Regular Popcorn & Regular Drink)",
+          "description": "Regular freshly popped sweet, salted, or mixed popcorn with a regular soft drink.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Large Classic Duo (Large Popcorn & Large Drink)",
+          "description": "Large sharing popcorn paired with a large soft drink.",
+          "priceText": "£9.99",
+          "priceMin": 9.99,
+          "priceMax": 9.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Regular Popcorn (Sweet, Salted or Mixed)",
+          "description": "Freshly popped sweet, salted, or half-and-half cinema popcorn.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Large Popcorn (Sweet, Salted or Mixed)",
+          "description": "Large sharing box of sweet, salted, or mixed cinema popcorn.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Loaded Nachos",
+          "description": "Salted tortilla chips served with melted cheese sauce, salsa, guacamole, and jalapeños (available at participating kiosks and bars).",
+          "priceText": "£6.50–£8.50",
+          "priceMin": 6.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Pretzel Bites",
+          "description": "Warm salted soft pretzel bites served with dipping sauce at selected Picturehouse kiosks.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sourdough-pizzas",
+      "title": "Café-Bar Sourdough Pizzas",
+      "description": "Hand-stretched sourdough pizzas baked fresh in Picturehouse café-bar kitchens (exact toppings vary by neighbourhood venue).",
+      "items": [
+        {
+          "name": "Sourdough Margherita Pizza",
+          "description": "Hand-stretched sourdough base with San Marzano tomato sauce, fior di latte mozzarella, and fresh basil (vegan cheese option available).",
+          "priceText": "£10.50–£12.50",
+          "priceMin": 10.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Pepperoni Sourdough Pizza",
+          "description": "Hand-stretched sourdough pizza topped with tomato sauce, mozzarella, and cured pepperoni.",
+          "priceText": "£12.00–£14.00",
+          "priceMin": 12,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spicy 'Nduja & Honey Sourdough Pizza",
+          "description": "Hand-stretched sourdough topped with tomato, mozzarella, spicy Calabrian 'nduja, and hot honey.",
+          "priceText": "£12.50–£14.50",
+          "priceMin": 12.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Mushroom & Truffle Sourdough Pizza",
+          "description": "Roasted wild and chestnut mushrooms, mozzarella (or vegan cheese), garlic oil, and thyme on sourdough.",
+          "priceText": "£11.50–£13.50",
+          "priceMin": 11.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Vegan Mediterranean Veg Sourdough Pizza",
+          "description": "Roasted peppers, courgettes, red onion, olives, tomato sauce, and plant-based mozzarella on hand-stretched sourdough.",
+          "priceText": "£11.50–£13.50",
+          "priceMin": 11.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toasties-kitchen-and-sides",
+      "title": "Toasties, Kitchen Plates & Sides",
+      "description": "All-day café-bar sourdough toasties, burgers, salads, and craft chips (selected venues such as Hackney and Ealing also host partner street-food kitchens).",
+      "items": [
+        {
+          "name": "Brie, Smoked Bacon & Caramelised Onion Sourdough Toastie",
+          "description": "Picturehouse signature grilled sourdough toastie filled with Cornish brie, smoked back bacon, and sweet red onion chutney.",
+          "priceText": "£8.50–£10.50",
+          "priceMin": 8.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mature Cheddar & Onion Chutney Sourdough Toastie",
+          "description": "Toasted sourdough filled with melted West Country cheddar and caramelised onion chutney (vegan cheese option available).",
+          "priceText": "£7.50–£9.00",
+          "priceMin": 7.5,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "House Beef Burger & Craft Chips",
+          "description": "Grilled beef burger with cheddar, lettuce, tomato, pickle, and house sauce, served with skin-on chips (available at kitchen venues including Picturehouse Central).",
+          "priceText": "£13.50–£16.50",
+          "priceMin": 13.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Burger & Craft Chips",
+          "description": "Vegan burger patty with plant-based cheese, salad, and vegan mayo served with skin-on chips.",
+          "priceText": "£13.00–£15.50",
+          "priceMin": 13,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Seasonal Café Salad Bowl",
+          "description": "Fresh seasonal greens, grains, roasted vegetables, and house dressing (available at Picturehouse Central and kitchen venues).",
+          "priceText": "£10.50–£13.00",
+          "priceMin": 10.5,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Skin-On Craft Chips",
+          "description": "Portion of crispy skin-on chips seasoned with sea salt.",
+          "priceText": "£4.25–£5.25",
+          "priceMin": 4.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Marinated Olives / Hummus & Flatbread",
+          "description": "Pre-film bar nibbles for sharing in the café-bar.",
+          "priceText": "£4.50–£6.50",
+          "priceMin": 4.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cakes-sweets-and-ice-cream",
+      "title": "Cakes, Pastries, Sweets & Ice Cream",
+      "description": "Bakery cakes and traybakes for daytime coffee visits, hand-picked artisan sweets, and ice cream tubs.",
+      "items": [
+        {
+          "name": "Daily Bakery Cake or Traybake",
+          "description": "Selection of freshly baked cakes, brownies, and vegan traybakes displayed at the café counter.",
+          "priceText": "£3.50–£4.75",
+          "priceMin": 3.5,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Croissant / Pain au Chocolat",
+          "description": "Morning pastry baked fresh for matinee and brunch visitors.",
+          "priceText": "£2.95–£3.75",
+          "priceMin": 2.95,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Artisan Sweet & Chocolate Pouches",
+          "description": "Curated range of indie chocolate bars, vegan gummy sweets, and classic cinema confectionery.",
+          "priceText": "£3.50–£4.50",
+          "priceMin": 3.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Luxury Ice Cream Tub (100ml–120ml)",
+          "description": "Individual dairy or vegan sorbet/ice cream tub sold at the kiosk.",
+          "priceText": "£3.50–£4.25",
+          "priceMin": 3.5,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-tea-and-soft-drinks",
+      "title": "Speciality Coffee, Tea & Soft Drinks",
+      "description": "Barista coffee with oat milk available, loose-leaf teas, and chilled soft drinks.",
+      "items": [
+        {
+          "name": "Americano / Espresso",
+          "description": "Freshly brewed speciality roast coffee (iced available).",
+          "priceText": "£3.10–£3.75",
+          "priceMin": 3.1,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White / Latte / Cappuccino",
+          "description": "Barista-made espresso with steamed dairy or oat milk.",
+          "priceText": "£3.50–£4.25",
+          "priceMin": 3.5,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pot of Tea / Herbal Infusion",
+          "description": "English Breakfast, Earl Grey, Green, Peppermint, or Chamomile tea.",
+          "priceText": "£2.95–£3.40",
+          "priceMin": 2.95,
+          "priceMax": 3.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate / Chai Latte",
+          "description": "Steamed milk with rich cocoa or spiced chai syrup.",
+          "priceText": "£3.60–£4.25",
+          "priceMin": 3.6,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chilled Soft Drinks (Coca-Cola / Karma / Cawston Press)",
+          "description": "Chilled bottles and cans of Coca-Cola, Diet Coke, Coke Zero, Karma Drinks, or Cawston Press.",
+          "priceText": "£3.25–£4.00",
+          "priceMin": 3.25,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Still or Sparkling Bottled Water",
+          "description": "Chilled bottled mineral water.",
+          "priceText": "£2.50–£3.00",
+          "priceMin": 2.5,
+          "priceMax": 3,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Low calorie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar-beer-wine-and-cocktails",
+      "title": "Craft Beer, Wine & Cocktails",
+      "description": "Licensed neighbourhood bar drinks — guests can take bar drinks into screens in reusable cups (valid ticket may be required after 21:00).",
+      "items": [
+        {
+          "name": "Draught Craft Beer or Lager (Pint)",
+          "description": "Rotating local independent and international draught beers and lagers.",
+          "priceText": "£5.75–£7.25",
+          "priceMin": 5.75,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Canned Craft Beer / Cider (330ml–440ml)",
+          "description": "Chilled independent craft pale ales, IPAs, ciders, and 0.0%–0.5% alcohol-free beers.",
+          "priceText": "£4.95–£6.50",
+          "priceMin": 4.95,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "House Wine (175ml Glass)",
+          "description": "Curated red, white, or rosé wine by the glass (bottles from ~£24.00).",
+          "priceText": "£6.50–£9.50",
+          "priceMin": 6.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Prosecco (125ml Glass)",
+          "description": "Chilled Italian Prosecco served by the glass.",
+          "priceText": "£7.25–£9.00",
+          "priceMin": 7.25,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "House Cocktails & Spritz",
+          "description": "Classic cocktails such as Aperol Spritz, Negroni, Espresso Martini, and Margarita served in Picturehouse bars.",
+          "priceText": "£9.50–£12.50",
+          "priceMin": 9.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "membership-and-family-budgeting",
+      "title": "Family Combo Budgeting & Picturehouse Membership",
+      "paragraphs": [
+        "Picturehouse kiosk bundles offer noticeably better value than big multiplexes: the Kids Duo (£4.99) includes small popcorn and a drink, while the Classic Duo (£8.99) and Large Classic Duo (£9.99) keep a couple's snack bill under £10.00 before membership discounts. Families can also take advantage of Kids' Club weekend screenings and Happy Mondays ticket pricing.",
+        "All Picturehouse Members (Light, Classic, and West End tiers) receive 10% off food and drink purchases at Picturehouse kiosks, cafés, bars, and restaurants (note that Light and Classic memberships exclude Picturehouse Central and its Members' Bar, which require West End membership). Student Memberships have historically offered up to 25% off food and drink — check current terms when joining."
+      ],
+      "bullets": [
+        "Large Classic Duo (£9.99) is one of the best-value cinema popcorn-and-drink combos in the UK.",
+        "Picturehouse Members save 10% on all food, coffee, pizza, and bar drinks.",
+        "Several venues host local street-food kitchen residencies (e.g. Original Flava at Hackney, Sarv's Slice at Ealing, Chérie crêperie at Crouch End), so hot menus vary by cinema.",
+        "London West End prices at Picturehouse Central are typically 10–15% higher than regional venues such as Norwich or Exeter."
+      ]
+    },
+    {
+      "id": "outside-food-policy",
+      "title": "Picturehouse Outside Food & Drink Policy",
+      "paragraphs": [
+        "Picturehouse permits guests to bring their own cold, quiet snacks, soft drinks, and water into cinema screens. However, no outside food or drink may be consumed in Picturehouse bar, café, or restaurant seating areas.",
+        "Alcoholic beverages, glass containers, and hot or strong-smelling food are strictly prohibited inside all screens."
+      ],
+      "bullets": [
+        "Allowed in screens: soft drinks, water, and quiet cold snacks.",
+        "Not allowed in screens: outside alcohol, glass bottles, hot food, or strong-smelling food.",
+        "Café-bars & restaurants: strictly no outside food or drink consumed at café tables."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I bring my own food and drink into Picturehouse?",
+      "answer": "Yes, you can take cold, quiet snacks, water, and soft drinks into Picturehouse cinema screens. Outside alcohol, glass containers, and hot or strong-smelling food are banned, and no outside food or drink can be consumed in Picturehouse café, bar, or restaurant areas."
+    },
+    {
+      "question": "How much are popcorn and combos at Picturehouse?",
+      "answer": "Picturehouse's kiosk deals are £4.99 for a Kids Duo (small popcorn & drink), £8.99 for a Classic Duo (regular popcorn & drink), and £9.99 for a Large Classic Duo (large popcorn & drink). Individual popcorn typically runs £4.50–£6.50."
+    },
+    {
+      "question": "What discount do Picturehouse Members get on food and drink?",
+      "answer": "Picturehouse Members get 10% off food and drink purchases anytime at eligible Picturehouse cinemas. West End Membership is required to use member benefits and access the Members' Bar at Picturehouse Central."
+    },
+    {
+      "question": "Do all Picturehouse cinemas have the same hot food menu?",
+      "answer": "No. While most venues serve sourdough pizzas, toasties, cakes, coffee, and kiosk snacks, flagship and neighbourhood sites tailor their kitchens — for example, Picturehouse Central has a First-Floor Restaurant, Hackney hosts Original Flava Caribbean kitchen, and Ealing features Sarv's Slice Detroit-style pizza."
+    },
+    {
+      "question": "Does Picturehouse have vegan options?",
+      "answer": "Yes. Picturehouse cafés and kiosks offer vegan popcorn, vegan cheese sourdough pizzas, vegan toasties, daily vegan cakes, oat milk for coffee, and vegan ice cream/sorbet tubs."
+    },
+    {
+      "question": "Are calories published on the Picturehouse menu?",
+      "answer": "Picturehouse provides allergen and nutritional information via picturehouses.com/blog/food-allergen-and-nutritional-information and in-venue allergen folders. Because kitchen menus vary widely across its 25 sites, calorie counts are not published uniformly across all dishes online."
+    }
+  ],
+  "locations": {
+    "summary": "Picturehouse operates 25 independent-style neighbourhood cinemas across England and Scotland, including 10 in London (headed by Picturehouse Central on Shaftesbury Avenue) plus regional hubs in Brighton, Cambridge, Norwich, Oxford, York, Liverpool, Exeter, Chester, and Edinburgh.",
+    "branches": [
+      "Picturehouse Central — Corner of Shaftesbury Avenue & Great Windmill Street, London, W1D 7DH (West End flagship with First-Floor Restaurant & Members' Bar)",
+      "Hackney Picturehouse — 270 Mare Street, London, E8 1HE (East London landmark with bar & Original Flava kitchen)",
+      "Ritzy Picturehouse — Brixton Oval, Coldharbour Lane, London, SW2 1JG (Historic Brixton cinema & café-bar)",
+      "Arts Picturehouse Cambridge — 38–39 St Andrew's Street, Cambridge, CB2 3AR (Three-screen cinema & café-bar)",
+      "Cinema City Norwich — St Andrew's Street, Norwich, NR2 4AD (17th-century Suckling House bar & kitchen)",
+      "Duke of York's Picturehouse — Preston Circus, Brighton, BN1 4NA (Britain's oldest purpose-built cinema still in operation)"
+    ]
+  },
+  "relatedSlugs": [
+    "curzon",
+    "everyman-cinema",
+    "cineworld",
+    "odeon",
+    "franco-manca",
+    "gails-bakery"
+  ],
+  "sources": [
+    "https://www.picturehouses.com/food-and-drink/22/downstairs-caf",
+    "https://www.picturehouses.com/food-and-drink/10/caf-bar",
+    "https://web.sandbox.picturehouses.com/food-and-drink",
+    "https://help.picturehouses.com/support/solutions/articles/103000337406-can-i-bring-my-own-food-into-the-cinema-",
+    "https://www.picturehouses.com/membership"
+  ],
+  "stats": {
+    "totalItems": 34,
+    "totalSections": 6,
+    "minPrice": 2.5,
+    "maxPrice": 13.5,
+    "avgMainPrice": 9.89,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 27,
+    "veganCount": 13,
+    "gfCount": 12
+  }
+}
