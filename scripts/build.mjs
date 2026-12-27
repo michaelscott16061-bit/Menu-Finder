@@ -103,6 +103,13 @@ const cuisines = [...cuisineMap.values()].map((c) => {
   };
 }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 
+const VENUE_CATEGORY_SLUGS = new Set(['cinemas', 'attractions', 'service-stations']);
+function categoryUrl(slug) {
+  return VENUE_CATEGORY_SLUGS.has(slug) ? `/${slug}/` : `/cuisines/${slug}/`;
+}
+const foodCuisines = cuisines.filter((c) => !VENUE_CATEGORY_SLUGS.has(c.slug));
+const venueCategories = cuisines.filter((c) => VENUE_CATEGORY_SLUGS.has(c.slug));
+
 // Global computed stats
 const NON_MEAL_CUISINES = new Set([
   'coffee-shops-and-cafes',
@@ -234,7 +241,7 @@ const CUISINE_KEYWORDS = {
   'desserts-gelato-and-shakes': ['dessert parlours', 'dessert parlour', 'gelato', 'milkshakes'],
   'bubble-tea': ['bubble tea', 'boba tea', 'milk tea'],
   'cinemas': ['cinema concessions', 'cinema snacks', 'cinema popcorn', 'cinema food'],
-  'theme-parks': ['theme park dining', 'theme park food', 'theme park'],
+  'attractions': ['theme park dining', 'theme park food', 'theme park', 'UK attractions', 'attraction dining'],
   'service-stations': ['motorway services', 'service station', 'service stations', 'motorway markup'],
 };
 
@@ -264,7 +271,7 @@ for (const [slug, phrases] of Object.entries(CUISINE_KEYWORDS)) {
   for (const phrase of phrases) {
     internalLinkRules.push({
       phrase,
-      url: `/cuisines/${slug}/`,
+      url: categoryUrl(slug),
       regex: new RegExp(`(?<![A-Za-z0-9'’])(${escapeRegex(phrase)})(?![A-Za-z0-9'’])`, 'i'),
     });
   }
@@ -315,7 +322,7 @@ const CUISINE_FALLBACK_KEYWORDS = {
   'desserts-gelato-and-shakes': ['waffles', 'ice cream', 'desserts', 'shakes'],
   'bubble-tea': ['tapioca', 'boba', 'fruit tea'],
   'cinemas': ['popcorn', 'nachos', 'cinema', 'combos'],
-  'theme-parks': ['theme park', 'park dining', 'attractions', 'family dining'],
+  'attractions': ['theme park', 'park dining', 'attractions', 'family dining'],
   'service-stations': ['motorway', 'forecourt', 'services', 'food court'],
 };
 
@@ -328,7 +335,7 @@ for (const [slug, phrases] of Object.entries(CUISINE_FALLBACK_KEYWORDS)) {
       .sort((a, b) => b.length - a.length)
       .map((phrase) => ({
         phrase,
-        url: `/cuisines/${slug}/`,
+        url: categoryUrl(slug),
         regex: new RegExp(`(?<![A-Za-z0-9'’])(${escapeRegex(phrase)})(?![A-Za-z0-9'’])`, 'i'),
       }))
   );
@@ -384,9 +391,11 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
   const navItems = [
     { href: '/restaurants/', label: 'All Menus', key: 'restaurants' },
     { href: '/cuisines/', label: 'Cuisines', key: 'cuisines' },
+    { href: '/cinemas/', label: 'Cinemas', key: 'cinemas' },
+    { href: '/attractions/', label: 'Attractions', key: 'attractions' },
+    { href: '/service-stations/', label: 'Service Stations', key: 'service-stations' },
     { href: '/uk-menu-price-index/', label: 'Price Index', key: 'index' },
     { href: '/guides/', label: 'Guides', key: 'guides' },
-    { href: '/about/', label: 'About', key: 'about' },
   ];
 
   const ldScripts = jsonLd
@@ -449,6 +458,7 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
               `<a class="${activeNav === n.key ? 'is-active' : ''}" href="${n.href}">${n.label}</a>`
           )
           .join('')}
+        <a href="/about/">About MenuFinder</a>
         <a href="/contact/">Contact Us</a>
         <a href="/submit/">Request a Menu Update</a>
       </div>
@@ -471,19 +481,20 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
             </span>
           </a>
           <p class="footer-brand__desc">
-            Independent UK restaurant menu directory with verified GBP prices, calorie counts, and vegetarian, vegan &amp; gluten-free filters across ${restaurants.length} national chains.
+            Independent UK restaurant menu directory with verified GBP prices, calorie counts, and vegetarian, vegan &amp; gluten-free filters across ${restaurants.length} national chains &amp; venues.
           </p>
         </div>
         <div class="footer-col">
           <div class="footer-col__title">Browse Cuisines</div>
           <ul>
-            ${cuisines.map((c) => `<li><a href="/cuisines/${c.slug}/">${esc(c.name)} (${c.count})</a></li>`).join('')}
-            <li><a href="/restaurants/">All ${restaurants.length} UK Chains</a></li>
+            ${foodCuisines.map((c) => `<li><a href="/cuisines/${c.slug}/">${esc(c.name)} (${c.count})</a></li>`).join('')}
+            <li><a href="/restaurants/">All ${restaurants.length} UK Menus</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <div class="footer-col__title">Tools &amp; Guides</div>
+          <div class="footer-col__title">Venues &amp; Guides</div>
           <ul>
+            ${venueCategories.map((v) => `<li><a href="/${v.slug}/">${esc(v.slug === 'cinemas' ? 'Cinemas' : v.slug === 'attractions' ? 'Attractions' : 'Service Stations')} (${v.count})</a></li>`).join('')}
             <li><a href="/uk-menu-price-index/">UK Menu Price Index</a></li>
             ${guides.map((g) => `<li><a href="/guides/${g.slug}/">${esc(g.title.split(':')[0])}</a></li>`).join('')}
           </ul>
@@ -677,7 +688,7 @@ function renderRestaurantCard(r) {
         <a class="btn btn--outline btn--sm" href="/cuisines/">All Cuisines →</a>
       </div>
       <div class="cuisine-grid">
-        ${cuisines
+        ${foodCuisines
           .map(
             (c) => `<a class="cuisine-card" href="/cuisines/${c.slug}/">
             <div class="cuisine-card__top">
@@ -690,6 +701,30 @@ function renderRestaurantCard(r) {
             <span class="cuisine-card__arrow">Explore ${esc(c.name)} →</span>
           </a>`
           )
+          .join('')}
+      </div>
+
+      <div class="section__head" style="margin-top:44px">
+        <div>
+          <span class="eyebrow">Days Out &amp; Travel Dining</span>
+          <h2 class="section__title">Cinemas, Attractions &amp; Service Stations</h2>
+        </div>
+      </div>
+      <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        ${venueCategories
+          .map((v) => {
+            const label = v.slug === 'cinemas' ? 'Cinemas' : v.slug === 'attractions' ? 'Attractions' : 'Service Stations';
+            return `<a class="cuisine-card" href="/${v.slug}/">
+            <div class="cuisine-card__top">
+              <span class="cuisine-card__count">${v.count} UK venues</span>
+            </div>
+            <div>
+              <h3 class="cuisine-card__title">${esc(label)}</h3>
+              <div class="cuisine-card__meta">${v.totalDishes} menu items · avg £${v.avgMainPrice?.toFixed(2) ?? '—'}</div>
+            </div>
+            <span class="cuisine-card__arrow">Explore ${esc(label)} →</span>
+          </a>`;
+          })
           .join('')}
       </div>
     </div>
@@ -1292,17 +1327,20 @@ for (const r of restaurants) {
         </section>`
       : '';
 
+  const isVenue = VENUE_CATEGORY_SLUGS.has(r.cuisineSlug);
+  const catHref = categoryUrl(r.cuisineSlug);
+
   const bodyHtml = `
   <section class="page-band">
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/">MenuFinder</a><span>/</span>
-        <a href="/restaurants/">Restaurants</a><span>/</span>
-        <a href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a><span>/</span>
+        ${isVenue ? '' : `<a href="/restaurants/">Restaurants</a><span>/</span>`}
+        <a href="${catHref}">${esc(r.cuisine)}</a><span>/</span>
         <span>${esc(r.name)}</span>
       </nav>
       <div class="badges" style="margin-bottom:12px">
-        <a class="badge badge--tier" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)} · ${esc(r.priceTier)}</a>
+        <a class="badge badge--tier" href="${catHref}">${esc(r.cuisine)} · ${esc(r.priceTier)}</a>
         <time class="badge badge--verified" datetime="${esc(r.lastVerified)}">Prices verified ${formatMonthYear(r.lastVerified)}</time>
       </div>
       <h1 class="page-band__title">${esc(r.name)} Menu, Prices &amp; Calories</h1>
@@ -1429,7 +1467,7 @@ for (const r of restaurants) {
                 <span class="eyebrow">Keep Exploring</span>
                 <h2 class="section__title">Similar UK menus</h2>
               </div>
-              <a class="btn btn--outline btn--sm" href="/cuisines/${r.cuisineSlug}/">More ${esc(r.cuisine)} →</a>
+              <a class="btn btn--outline btn--sm" href="${catHref}">More ${esc(r.cuisine)} →</a>
             </div>
             <div class="cards-grid">${related.map(renderRestaurantCard).join('')}</div>
           </div>
@@ -1461,12 +1499,18 @@ for (const r of restaurants) {
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
-        { '@type': 'ListItem', position: 2, name: 'Restaurants', item: `${SITE_URL}/restaurants/` },
-        { '@type': 'ListItem', position: 3, name: r.cuisine, item: `${SITE_URL}/cuisines/${r.cuisineSlug}/` },
-        { '@type': 'ListItem', position: 4, name: r.name, item: `${SITE_URL}/restaurants/${r.slug}/` },
-      ],
+      itemListElement: isVenue
+        ? [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: r.cuisine, item: `${SITE_URL}${catHref}` },
+            { '@type': 'ListItem', position: 3, name: r.name, item: `${SITE_URL}/restaurants/${r.slug}/` },
+          ]
+        : [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Restaurants', item: `${SITE_URL}/restaurants/` },
+            { '@type': 'ListItem', position: 3, name: r.cuisine, item: `${SITE_URL}${catHref}` },
+            { '@type': 'ListItem', position: 4, name: r.name, item: `${SITE_URL}/restaurants/${r.slug}/` },
+          ],
     },
     {
       '@context': 'https://schema.org',
@@ -2326,13 +2370,13 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     <div class="container">
       <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>Cuisines</span></nav>
       <h1 class="page-band__title">Browse UK Menus by Cuisine</h1>
-      <p class="page-band__lead">Compare menus, average main prices, and dietary variety across ${cuisines.length} cuisine categories.</p>
+      <p class="page-band__lead">Compare menus, average main prices, and dietary variety across ${foodCuisines.length} food cuisine categories.</p>
     </div>
   </section>
   <section class="section">
     <div class="container">
       <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
-        ${cuisines
+        ${foodCuisines
           .map(
             (c) => `<a class="cuisine-card" href="/cuisines/${c.slug}/">
             <div class="cuisine-card__top"><span class="cuisine-card__count">${c.count} ${c.count === 1 ? 'chain' : 'chains'}</span></div>
@@ -2352,14 +2396,14 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     'cuisines/index.html',
     renderLayout({
       title: 'Browse UK Restaurant Menus by Cuisine | MenuFinder',
-      description: `Compare UK chain restaurant menus by cuisine: ${cuisines.map((c) => c.name).join(', ')}.`,
+      description: `Compare UK chain restaurant menus by cuisine: ${foodCuisines.map((c) => c.name).join(', ')}.`,
       canonicalPath: '/cuisines/',
       activeNav: 'cuisines',
       bodyHtml,
     })
   );
 
-  for (const c of cuisines) {
+  for (const c of foodCuisines) {
     const cBody = `
     <section class="page-band">
       <div class="container">
@@ -2419,6 +2463,125 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
         canonicalPath: `/cuisines/${c.slug}/`,
         activeNav: 'cuisines',
         bodyHtml: cBody,
+      })
+    );
+  }
+}
+
+// =========================================================================
+// 6B. TOP-LEVEL VENUE HUBS (/cinemas/, /attractions/, /service-stations/)
+// =========================================================================
+{
+  const VENUE_META = {
+    cinemas: {
+      crumb: 'Cinemas',
+      h1: 'UK Cinema Concessions Menus & Prices',
+      title: 'UK Cinema Concessions Menus & Prices (2026) | MenuFinder',
+      lead: (v) =>
+        `Compare popcorn, nachos, hot food, combos, and drink prices across ${v.count} major UK cinema chains covering ${v.totalDishes} verified concession items before you visit.`,
+      desc: (v) =>
+        `Compare UK cinema concession menus, popcorn & combo prices, and calories across ${v.count} UK cinema chains including Odeon, Cineworld, Vue & Everyman.`,
+      colLabel: 'Cinema Chain',
+    },
+    attractions: {
+      crumb: 'Attractions',
+      h1: 'UK Attractions Dining Menus & Prices',
+      title: 'UK Attractions Dining Menus & Prices (2026) | MenuFinder',
+      lead: (v) =>
+        `Plan your family day out with verified food, café, and restaurant menus across ${v.count} major UK attractions covering ${v.totalDishes} dishes and snack items.`,
+      desc: (v) =>
+        `Compare UK attraction dining menus, GBP prices, and calories across ${v.count} major UK days out including Alton Towers, Legoland, Thorpe Park, Chester Zoo & Eden Project.`,
+      colLabel: 'Attraction',
+    },
+    'service-stations': {
+      crumb: 'Service Stations',
+      h1: 'UK Motorway Service Station Menus & Prices',
+      title: 'UK Motorway Service Station Menus & Prices (2026) | MenuFinder',
+      lead: (v) =>
+        `Compare motorway markup vs. high-street prices for Greggs, KFC, Costa, Burger King, and farm-shop kitchens across ${v.count} UK motorway service operators (${v.totalDishes} verified items).`,
+      desc: (v) =>
+        `Compare UK motorway service station food prices & markups across ${v.count} operators: Moto, Welcome Break, Roadchef, Extra MSA & Westmorland Family.`,
+      colLabel: 'Operator',
+    },
+  };
+
+  for (const v of venueCategories) {
+    const meta = VENUE_META[v.slug];
+    if (!meta) continue;
+    const canonicalPath = `/${v.slug}/`;
+    const vBody = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">MenuFinder</a><span>/</span><span>${esc(meta.crumb)}</span>
+        </nav>
+        <div class="badges" style="margin-bottom:12px">
+          <span class="badge badge--tier">${esc(meta.crumb)} · ${v.count} UK Venues</span>
+          <time class="badge badge--verified" datetime="${esc(latestVerified)}">Prices verified ${formatMonthYear(latestVerified)}</time>
+        </div>
+        <h1 class="page-band__title">${esc(meta.h1)}</h1>
+        <p class="page-band__lead">${esc(meta.lead(v))}</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cards-grid" style="margin-bottom:44px">
+          ${v.restaurants.map(renderRestaurantCard).join('')}
+        </div>
+
+        <h2 class="section__title" style="margin-bottom:18px">Side-by-side ${esc(meta.crumb)} comparison</h2>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>${esc(meta.colLabel)}</th>
+                <th>Tier</th>
+                <th>Items</th>
+                <th>Avg Price</th>
+                <th>Vegan</th>
+                <th>Gluten-Free</th>
+                <th>Verified</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${v.restaurants
+                .map(
+                  (r) => `<tr>
+                    <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
+                    <td class="mono">${esc(r.priceTier)}</td>
+                    <td class="mono">${r.stats?.totalItems || 0}</td>
+                    <td class="mono">${r.stats?.avgMainPrice ? `£${r.stats.avgMainPrice.toFixed(2)}` : '—'}</td>
+                    <td class="mono">${r.stats?.veganCount || 0}</td>
+                    <td class="mono">${r.stats?.gfCount || 0}</td>
+                    <td class="mono">${formatDate(r.lastVerified)}</td>
+                  </tr>`
+                )
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>`;
+
+    writePage(
+      `${v.slug}/index.html`,
+      renderLayout({
+        title: meta.title,
+        description: meta.desc(v),
+        canonicalPath,
+        activeNav: v.slug,
+        jsonLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: meta.crumb, item: `${SITE_URL}${canonicalPath}` },
+            ],
+          },
+        ],
+        bodyHtml: vBody,
       })
     );
   }
@@ -2544,7 +2707,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
                 const pct = Math.round((avg / maxAvg) * 100);
                 return `<tr data-idx-row data-cuisine="${r.cuisineSlug}">
                   <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
-                  <td><a class="badge badge--cuisine" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a></td>
+                  <td><a class="badge badge--cuisine" href="${categoryUrl(r.cuisineSlug)}">${esc(r.cuisine)}</a></td>
                   <td class="mono"><span class="bar-track"><span class="bar-fill" style="width:${pct}%"></span></span>£${avg.toFixed(2)}</td>
                   <td class="mono">${r.stats?.totalItems || 0}</td>
                   <td class="mono">${r.stats?.avgCalories ? `${r.stats.avgCalories} kcal` : '—'}</td>
@@ -2629,7 +2792,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
         <div class="data-table-wrap" style="margin:18px 0 28px">
           <table class="data-table">
             <thead>
-              <tr><th>#</th><th>Chain</th><th>Cuisine</th><th>Avg Main</th><th>Typical Spend</th><th>Dishes</th></tr>
+              <tr><th>#</th><th>Chain</th><th>Category</th><th>Avg Main</th><th>Typical Spend</th><th>Dishes</th></tr>
             </thead>
             <tbody>
               ${top15
@@ -2637,7 +2800,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
                   (r, i) => `<tr>
                     <td class="mono">${i + 1}</td>
                     <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
-                    <td><a class="badge badge--cuisine" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a></td>
+                    <td><a class="badge badge--cuisine" href="${categoryUrl(r.cuisineSlug)}">${esc(r.cuisine)}</a></td>
                     <td class="mono">£${r.stats.avgMainPrice.toFixed(2)}</td>
                     <td class="mono">${esc(r.typicalSpend)}</td>
                     <td class="mono">${r.stats.totalItems}</td>
@@ -2647,17 +2810,17 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
             </tbody>
           </table>
         </div>
-        <h3>Best-Value Chain in Every UK Cuisine Category</h3>
+        <h3>Best-Value Chain in Every UK Category</h3>
         <div class="data-table-wrap" style="margin:14px 0 28px">
           <table class="data-table">
             <thead>
-              <tr><th>Cuisine</th><th>Best-Value Chain</th><th>Avg Price</th><th>Typical Spend</th></tr>
+              <tr><th>Category</th><th>Best-Value Chain</th><th>Avg Price</th><th>Typical Spend</th></tr>
             </thead>
             <tbody>
               ${bestByCuisine
                 .map(
                   ({ c, best }) => `<tr>
-                    <td><a class="badge badge--cuisine" href="/cuisines/${c.slug}/">${esc(c.name)}</a></td>
+                    <td><a class="badge badge--cuisine" href="${categoryUrl(c.slug)}">${esc(c.name)}</a></td>
                     <td><a href="/restaurants/${best.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(best.name)}</a></td>
                     <td class="mono">£${best.stats.avgMainPrice.toFixed(2)}</td>
                     <td class="mono">${esc(best.typicalSpend)}</td>
@@ -2675,7 +2838,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
         <div class="data-table-wrap" style="margin:18px 0 28px">
           <table class="data-table">
             <thead>
-              <tr><th>#</th><th>Chain</th><th>Cuisine</th><th>≤ 600 kcal</th><th>Labelled Items</th><th>Avg kcal</th></tr>
+              <tr><th>#</th><th>Chain</th><th>Category</th><th>≤ 600 kcal</th><th>Labelled Items</th><th>Avg kcal</th></tr>
             </thead>
             <tbody>
               ${top15
@@ -2683,7 +2846,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
                   ({ r, rKcal, rUnder600 }, i) => `<tr>
                     <td class="mono">${i + 1}</td>
                     <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
-                    <td><a class="badge badge--cuisine" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a></td>
+                    <td><a class="badge badge--cuisine" href="${categoryUrl(r.cuisineSlug)}">${esc(r.cuisine)}</a></td>
                     <td class="mono"><strong>${rUnder600}</strong></td>
                     <td class="mono">${rKcal}</td>
                     <td class="mono">${r.stats.avgCalories ? `${r.stats.avgCalories} kcal` : '—'}</td>
@@ -2703,7 +2866,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
         <div class="data-table-wrap" style="margin:14px 0 28px">
           <table class="data-table">
             <thead>
-              <tr><th>#</th><th>Chain</th><th>Cuisine</th><th>Vegan Dishes</th><th>Total Dishes</th><th>Avg Main</th></tr>
+              <tr><th>#</th><th>Chain</th><th>Category</th><th>Vegan Dishes</th><th>Total Dishes</th><th>Avg Main</th></tr>
             </thead>
             <tbody>
               ${topVegan
@@ -2711,7 +2874,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
                   (r, i) => `<tr>
                     <td class="mono">${i + 1}</td>
                     <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
-                    <td><a class="badge badge--cuisine" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a></td>
+                    <td><a class="badge badge--cuisine" href="${categoryUrl(r.cuisineSlug)}">${esc(r.cuisine)}</a></td>
                     <td class="mono"><strong>${r.stats.veganCount}</strong></td>
                     <td class="mono">${r.stats.totalItems}</td>
                     <td class="mono">${r.stats.avgMainPrice ? `£${r.stats.avgMainPrice.toFixed(2)}` : '—'}</td>
@@ -2725,7 +2888,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
         <div class="data-table-wrap" style="margin:14px 0 28px">
           <table class="data-table">
             <thead>
-              <tr><th>#</th><th>Chain</th><th>Cuisine</th><th>GF Dishes</th><th>Total Dishes</th><th>Avg Main</th></tr>
+              <tr><th>#</th><th>Chain</th><th>Category</th><th>GF Dishes</th><th>Total Dishes</th><th>Avg Main</th></tr>
             </thead>
             <tbody>
               ${topGf
@@ -2733,7 +2896,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
                   (r, i) => `<tr>
                     <td class="mono">${i + 1}</td>
                     <td><a href="/restaurants/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
-                    <td><a class="badge badge--cuisine" href="/cuisines/${r.cuisineSlug}/">${esc(r.cuisine)}</a></td>
+                    <td><a class="badge badge--cuisine" href="${categoryUrl(r.cuisineSlug)}">${esc(r.cuisine)}</a></td>
                     <td class="mono"><strong>${r.stats.gfCount}</strong></td>
                     <td class="mono">${r.stats.totalItems}</td>
                     <td class="mono">${r.stats.avgMainPrice ? `£${r.stats.avgMainPrice.toFixed(2)}` : '—'}</td>
@@ -3037,7 +3200,7 @@ const searchIndex = {
     dishes: r.stats?.totalItems || 0,
     typicalSpend: r.typicalSpend,
   })),
-  cuisines: cuisines.map((c) => ({ slug: c.slug, name: c.name, count: c.count })),
+  cuisines: cuisines.map((c) => ({ slug: c.slug, name: c.name, count: c.count, url: categoryUrl(c.slug) })),
   dishes: restaurants.flatMap((r) =>
     r.sections.flatMap((sec) =>
       sec.items.map((it) => ({
@@ -3056,6 +3219,7 @@ const sitemapEntries = [
   { url: '/', lastmod: latestVerified },
   { url: '/restaurants/', lastmod: latestVerified },
   { url: '/cuisines/', lastmod: latestVerified },
+  ...venueCategories.map((v) => ({ url: `/${v.slug}/`, lastmod: latestVerified })),
   { url: '/uk-menu-price-index/', lastmod: latestVerified },
   { url: '/guides/', lastmod: latestVerified },
   { url: '/about/', lastmod: latestVerified },
@@ -3063,7 +3227,7 @@ const sitemapEntries = [
   { url: '/submit/', lastmod: latestVerified },
   { url: '/disclaimer/', lastmod: latestVerified },
   { url: '/privacy-policy/', lastmod: latestVerified },
-  ...cuisines.map((c) => ({ url: `/cuisines/${c.slug}/`, lastmod: latestVerified })),
+  ...foodCuisines.map((c) => ({ url: `/cuisines/${c.slug}/`, lastmod: latestVerified })),
   ...restaurants.map((r) => ({ url: `/restaurants/${r.slug}/`, lastmod: r.lastVerified || latestVerified })),
   ...subpageSitemapEntries,
   ...guides.map((g) => ({ url: `/guides/${g.slug}/`, lastmod: g.published || latestVerified })),
@@ -3115,13 +3279,17 @@ const redirectLines = [
   '/cuisines/steak-wings-and-american-style/ /cuisines/steakhouses-and-american-bbq/ 301',
   '/cuisines/grab-and-go-sandwiches-and-quick-bites/ /cuisines/sandwiches-and-grab-and-go/ 301',
   '/cuisines/desserts-bubble-tea-and-sweets/ /cuisines/desserts-gelato-and-shakes/ 301',
-  '# Shortcut hub URLs',
-  '/cinemas /cuisines/cinemas/ 301',
-  '/cinemas/ /cuisines/cinemas/ 301',
-  '/theme-parks /cuisines/theme-parks/ 301',
-  '/theme-parks/ /cuisines/theme-parks/ 301',
-  '/service-stations /cuisines/service-stations/ 301',
-  '/service-stations/ /cuisines/service-stations/ 301',
+  '# Promoted top-level venue categories (moved out of /cuisines/)',
+  '/cuisines/cinemas /cinemas/ 301',
+  '/cuisines/cinemas/ /cinemas/ 301',
+  '/cuisines/theme-parks /attractions/ 301',
+  '/cuisines/theme-parks/ /attractions/ 301',
+  '/cuisines/attractions /attractions/ 301',
+  '/cuisines/attractions/ /attractions/ 301',
+  '/theme-parks /attractions/ 301',
+  '/theme-parks/ /attractions/ 301',
+  '/cuisines/service-stations /service-stations/ 301',
+  '/cuisines/service-stations/ /service-stations/ 301',
   '# WordPress sitemap redirects',
   '/sitemap_index.xml /sitemap.xml 301',
   '/wp-sitemap.xml /sitemap.xml 301',
@@ -3133,5 +3301,5 @@ const redirectLines = [
 writePage('_redirects', redirectLines.join('\n') + '\n');
 
 console.log(
-  `✓ Built MenuFinder static site into dist/ — ${urls.length} pages (${subpageSitemapEntries.length} sub-pages), ${restaurants.length} chains, ${totalDishes} dishes, ${cuisines.length} cuisine hubs, ${guides.length} guides.`
+  `✓ Built MenuFinder static site into dist/ — ${urls.length} pages (${subpageSitemapEntries.length} sub-pages), ${restaurants.length} chains, ${totalDishes} dishes, ${foodCuisines.length} cuisine hubs, ${venueCategories.length} venue hubs, ${guides.length} guides.`
 );

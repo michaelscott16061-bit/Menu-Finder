@@ -74,10 +74,10 @@
           .join('');
       }
       if (matchedCuisines.length) {
-        html += `<div class="search-dropdown__group">Cuisines</div>`;
+        html += `<div class="search-dropdown__group">Categories &amp; Cuisines</div>`;
         html += matchedCuisines
           .map(
-            (c) => `<a class="search-dropdown__item" role="option" href="/cuisines/${c.slug}/">
+            (c) => `<a class="search-dropdown__item" role="option" href="${c.url || `/cuisines/${c.slug}/`}">
               <div>
                 <div class="search-dropdown__title">${escapeHtml(c.name)} Menus</div>
                 <div class="search-dropdown__sub">${c.count} UK chains tracked</div>
@@ -256,12 +256,15 @@
         }
         if (moreEl) {
           const isSpecial = filter === 'vegan' || filter === 'gf' || filter === 'value';
+          const isVenue = filter === 'cinemas' || filter === 'attractions' || filter === 'service-stations';
           const href = isSpecial
             ? filter === 'vegan'
               ? '/restaurants/?diet=vegan'
               : filter === 'gf'
               ? '/restaurants/?diet=gf'
               : '/uk-menu-price-index/'
+            : isVenue
+            ? `/${encodeURIComponent(filter)}/`
             : `/cuisines/${encodeURIComponent(filter)}/`;
           const ctaText = isSpecial
             ? matches.length > MAX_HOME_CARDS

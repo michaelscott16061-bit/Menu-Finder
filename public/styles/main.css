@@ -201,14 +201,15 @@ h1, h2, h3, h4 {
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 
 .site-nav__link {
-  padding: 8px 14px;
+  padding: 7px 11px;
   border-radius: var(--radius-pill);
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 600;
+  white-space: nowrap;
   color: var(--ink-secondary);
   transition: background 0.15s ease, color 0.15s ease;
 }
@@ -1966,7 +1967,7 @@ a.badge:hover {
   }
 }
 
-@media (max-width: 820px) {
+@media (max-width: 1080px) {
   .site-nav,
   .header-actions .btn {
     display: none;
@@ -1974,6 +1975,9 @@ a.badge:hover {
   .nav-toggle {
     display: inline-flex;
   }
+}
+
+@media (max-width: 820px) {
   .kpi-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
