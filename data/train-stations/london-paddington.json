@@ -1,0 +1,206 @@
+{
+  "slug": "london-paddington",
+  "name": "London Paddington",
+  "shortName": "London Paddington",
+  "city": "London",
+  "group": "london",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "London Paddington pairs classic concourse and Lawn balcony dining — including Fuller's Mad Bishop & Bear pub, LEON, Pret A Manger, Upper Crust, Burger King and a freshly refurbished M&S Simply Food — with the adjacent Paddington Square quarter (Market Halls, Wahaca and GAIL's). Sainsbury's Local and Boots keep meal deal costs low before GWR and Heathrow Express journeys.",
+  "quickFacts": {
+    "cheapestCoffee": "Pret A Manger / Costa Coffee · from £3.50–£3.95",
+    "cheapestCoffeeNum": 3.50,
+    "cheapestBreakfast": "Sainsbury's / Pret A Manger · from £2.20–£4.25",
+    "cheapestBreakfastNum": 2.20,
+    "cheapestMealDealNum": 3.95,
+    "bestSitDown": "The Mad Bishop & Bear (1st Floor) / Market Halls Paddington",
+    "lateEarlyNotes": "Pret, Costa & Upper Crust open from ~6:00am–7:00am; Mad Bishop & Bear opens 8:00am until 11:00pm"
+  },
+  "outlets": [
+    {
+      "name": "The Mad Bishop & Bear",
+      "category": "Pub",
+      "location": "First Floor (above The Lawn, overlooking Concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Historic Fuller's station pub serving hearty breakfasts from 8am, British pub mains and cask ales"
+    },
+    {
+      "name": "LEON",
+      "category": "Fast Food",
+      "location": "The Lawn Balcony (Upper Concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "leon",
+      "note": "Fast hot rice boxes, grilled wraps and breakfast muffins overlooking the main concourse"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Concourse & Paddington Square",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Quickest grab-and-go sandwiches, soups and coffee before GWR or Elizabeth line departures"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Unit 19, Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Freshly baked filled baguettes open 7am–9pm daily"
+    },
+    {
+      "name": "Wasabi",
+      "category": "Grab & Go",
+      "location": "The Lawn (Concourse Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "wasabi",
+      "note": "Sushi sets and hot katsu curry bowls right beside the main seating area"
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Unit 18, near Platforms 7 & 8",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Hot burgers, fries and breakfast rolls right next to the GWR mainline gates"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Unit 33, Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Busy espresso bar and toasties facing the main departure screens"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "The Lawn & Paddington Square",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Espresso drinks, cold brews and pastries with seating near the Lawn"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "The Lawn (Main Concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Refurbished late 2025 with expanded food-to-go chillers, bakery and train picnic essentials"
+    },
+    {
+      "name": "Sainsbury's Local",
+      "category": "Grab & Go",
+      "location": "Main Concourse (near Praed Street exit)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Cheapest £3.95 standard meal deal (£5.50 Premium) at Paddington"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "The Lawn (Concourse Level)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "London meal deal from £4.99 plus travel essentials before Heathrow Express trips"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Open early to late for bottled drinks and snacks, though meal deals are pricier than Sainsbury's"
+    },
+    {
+      "name": "Market Halls Paddington",
+      "category": "Sit-Down",
+      "location": "Paddington Square (adjacent to main concourse ramp)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Two-floor street-food hall and bar seconds from the concourse with 8 independent kitchens"
+    },
+    {
+      "name": "GAIL's Bakery",
+      "category": "Bakery",
+      "location": "Paddington Square (seconds from concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "gails-bakery",
+      "note": "Artisan sourdough sandwiches, pastries and specialty coffee right outside the main entrance"
+    },
+    {
+      "name": "Wahaca",
+      "category": "Sit-Down",
+      "location": "Paddington Square (adjacent to station)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "wahaca",
+      "note": "Sit-down Mexican street food and tacos steps from the Praed Street entrance"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Hot Pastry / Breakfast Roll (Concourse Bakeries)",
+      "stationPrice": "£2.20–£4.95",
+      "highStreetPrice": "£1.80–£3.95",
+      "markupNote": "+15–25% travel-hub tier on concourse bakeries"
+    },
+    {
+      "item": "Filled Baguette (Upper Crust / Pret)",
+      "stationPrice": "£5.99–£7.49",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "Upper Crust station pricing runs ~25% over high-street sandwich shops"
+    },
+    {
+      "item": "Regular Latte (Costa / Starbucks / Pret)",
+      "stationPrice": "£3.75–£4.45",
+      "highStreetPrice": "£3.35–£3.95",
+      "markupNote": "+10–15% station surcharge"
+    },
+    {
+      "item": "Supermarket Meal Deal (Sainsbury's / Boots / WHSmith)",
+      "stationPrice": "£3.95–£6.99",
+      "highStreetPrice": "£3.95–£4.50",
+      "markupNote": "Sainsbury's (£3.95) and Boots (£4.99) easily beat WHSmith (£5.99–£6.99)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food outlets beyond the GWR mainline, Heathrow Express or Elizabeth line ticket barriers. Pick up all food and drinks on The Lawn or main concourse before scanning through.",
+    "quickDash": "For a 5-minute dash to Platforms 1–8, M&S Simply Food, Burger King, Costa and Upper Crust sit closest to the barrier line. If you have 25+ minutes, step out to Paddington Square for Market Halls or Wahaca.",
+    "onboardNote": "Long-distance GWR Intercity Express trains have a trolley service (and Pullman Dining on selected West Country services), while Heathrow Express has no onboard food service — check our GWR onboard menu before boarding."
+  },
+  "onboardOperators": ["gwr"],
+  "faqs": [
+    {
+      "question": "What food options are inside London Paddington?",
+      "answer": "Inside Paddington's concourse and Lawn balcony you'll find The Mad Bishop & Bear pub, LEON, Pret A Manger, Upper Crust, Wasabi, Burger King, Costa Coffee, Starbucks, M&S Simply Food, Sainsbury's Local, Boots and WHSmith — plus Market Halls, GAIL's and Wahaca seconds away in Paddington Square."
+    },
+    {
+      "question": "Are Costa, Pret or Upper Crust prices higher at London Paddington?",
+      "answer": "Yes. Concourse branches at Paddington charge London travel-hub rates, typically 10–25% higher than suburban high-street shops. Sainsbury's Local (£3.95 meal deal) is the best way to avoid the station markup."
+    },
+    {
+      "question": "Is there a pub inside London Paddington?",
+      "answer": "Yes. The Mad Bishop & Bear is a spacious Fuller's pub on the first floor overlooking The Lawn, serving cask ales, breakfasts from 8am and full British pub meals until late."
+    },
+    {
+      "question": "Is there a supermarket meal deal at London Paddington?",
+      "answer": "Yes. Sainsbury's Local on the concourse offers its £3.95 standard meal deal (£5.50 Premium), and Boots on The Lawn stocks the £4.99 London meal deal — both far cheaper than WHSmith."
+    }
+  ]
+}

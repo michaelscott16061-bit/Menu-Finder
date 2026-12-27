@@ -1,0 +1,134 @@
+{
+  "slug": "oxford",
+  "name": "Oxford Station",
+  "shortName": "Oxford",
+  "city": "Oxford",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "Oxford Station is a busy regional interchange and university gateway where Great Western Railway (London Paddington & Cotswold Line), CrossCountry (Bournemouth–Manchester/Newcastle), and Chiltern Railways (London Marylebone) intersect. Inside the compact station, dining is handled by M&S Simply Food, Costa Coffee, Upper Crust, Pumpkin Café, and WHSmith, while stepping 1 minute out onto Frideswide Square unlocks a Sainsbury's Local at standard high-street prices and a 5-minute walk reaches George Street's pubs and restaurants.",
+  "quickFacts": {
+    "cheapestCoffee": "£3.40–£4.25 at Costa Coffee / Pumpkin Café (or £2.50+ nearby)",
+    "cheapestCoffeeNum": 3.40,
+    "cheapestBreakfast": "£4.50–£5.95 at Upper Crust / M&S Simply Food (or £3.95 Sainsbury's Local)",
+    "cheapestBreakfastNum": 4.50,
+    "cheapestMealDealNum": 3.95,
+    "bestSitDown": "The Four Candles Wetherspoon (5–6 mins walk on George St) or Frideswide Square cafés",
+    "lateEarlyNotes": "Costa opens from ~05:00–05:30 weekdays; Upper Crust & M&S Simply Food open from 06:00 (M&S until 21:00–22:00 Mon–Sat)"
+  },
+  "outlets": [
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Unit 1, Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Open 06:00–21:00 Mon–Wed, 06:00–22:00 Thu–Fri, 07:00–22:00 Sat, and 09:00–18:00 Sun; the strongest concourse option for quality sandwiches, salads, sushi, and late-evening snacks."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Concourse travel store stocking WHSmith meal deals (£5.49–£6.99), snacks, chilled drinks, and books right beside the ticket office."
+    },
+    {
+      "name": "Sainsbury's Local (Frideswide Square)",
+      "category": "Grab & Go",
+      "location": "Frideswide Square (1 min outside Main Exit)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Literally steps outside the station exit on Frideswide Square; offers standard high-street meal deals (~£3.95) and bottled water without station concourse markups."
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Main concourse coffee outlet (operating from the former AMT Coffee site) serving espresso drinks, breakfast baps, pastries, and toasties from early morning."
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Platform 1 / Concourse Side",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "upper-crust",
+      "note": "Freshly baked breakfast rolls, filled baguettes, pastries, and coffee positioned for fast GWR and CrossCountry departures (typically 06:00–18:00 Mon–Sat, 08:00–18:00 Sun)."
+    },
+    {
+      "name": "Pumpkin Café Shop",
+      "category": "Coffee",
+      "location": "Platform Side (Beyond Ticket Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pumpkin-cafe",
+      "note": "SSP platform café serving hot drinks, sandwiches, and warm snacks past the ticket gates (note that platform catering hours can vary during ongoing Oxford Station redevelopment works)."
+    },
+    {
+      "name": "The Four Candles (Wetherspoon)",
+      "category": "Pub",
+      "location": "51–53 George Street (5–6 mins walk from Station)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Oxford Station has no concourse pub; this popular Wetherspoon opens from 08:00 daily for cheap cooked breakfasts, pub mains, and pints a short walk along Park End Street and George Street."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Regular Coffee (Americano / Latte)",
+      "stationPrice": "£3.40–£4.45",
+      "highStreetPrice": "£2.95–£3.95",
+      "markupNote": "Costa Coffee and Pumpkin Café inside Oxford Station sit ~10–15% above city-centre coffee prices; there is no Greggs inside the station."
+    },
+    {
+      "item": "Lunch Meal Deal",
+      "stationPrice": "£3.95–£6.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Walking 1 minute outside to Sainsbury's Local on Frideswide Square (~£3.95) saves £1.50–£3.00 compared with WHSmith's concourse meal deal (£5.49–£6.99)."
+    },
+    {
+      "item": "Freshly Baked Baguette",
+      "stationPrice": "£5.99–£7.99",
+      "highStreetPrice": "£4.50–£5.75",
+      "markupNote": "Upper Crust baguettes are freshly baked and convenient for Platform 1, but carry typical SSP rail-station markups."
+    },
+    {
+      "item": "Onboard Train Coffee + Snack vs. Concourse",
+      "stationPrice": "£5.50–£7.50",
+      "highStreetPrice": "£3.95–£5.50",
+      "markupNote": "GWR and CrossCountry trolley prices are comparable to station cafés, so buying from Sainsbury's Local or M&S Simply Food before boarding gives far better variety and value."
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "M&S Simply Food, WHSmith, and the main concourse Costa Coffee sit before the ticket barriers. Past the gates, Upper Crust (Platform 1) and Pumpkin Café provide platform-side coffee, baguettes, and snacks—ideal if you are making a tight GWR-to-CrossCountry transfer.",
+    "quickDash": "If you have 3–4 minutes before boarding, M&S Simply Food self-checkouts on the concourse are fastest; with 6+ minutes, nipping out to Sainsbury's Local on Frideswide Square cuts your lunch cost nearly in half.",
+    "onboardNote": "Oxford is a major crossover for Great Western Railway (Paddington / Cotswold Line) and CrossCountry (south coast to the Midlands and North). Both operators run onboard trolley services on most long-distance trains, though availability can be patchy at peak times—Chiltern Railways services to London Marylebone generally have no onboard catering."
+  },
+  "onboardOperators": ["gwr", "crosscountry"],
+  "faqs": [
+    {
+      "question": "Is there a supermarket near Oxford Railway Station?",
+      "answer": "Yes. M&S Simply Food is right on the station concourse (open 06:00–21:00/22:00 weekdays), and a Sainsbury's Local sits 1 minute outside the main exit on Frideswide Square with standard high-street meal deals (~£3.95)."
+    },
+    {
+      "question": "What food is past the ticket barriers at Oxford Station?",
+      "answer": "Upper Crust (Platform 1) and Pumpkin Café serve passengers past the ticket barriers with freshly baked baguettes, pastries, sandwiches, and hot drinks—handy for tight GWR and CrossCountry connections."
+    },
+    {
+      "question": "Is there a pub inside Oxford Railway Station?",
+      "answer": "No. There is no pub inside the station building itself. The nearest sit-down pubs and restaurants are a 2–6 minute walk along Frideswide Square, Park End Street, and George Street, including The Four Candles (JD Wetherspoon) open from 08:00."
+    },
+    {
+      "question": "Do trains from Oxford have onboard food and drinks?",
+      "answer": "Most long-distance Great Western Railway (GWR) and CrossCountry services departing Oxford offer an onboard catering trolley, whereas Chiltern Railways trains to London Marylebone and local GWR stopping services generally do not."
+    }
+  ]
+}

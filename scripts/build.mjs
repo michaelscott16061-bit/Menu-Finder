@@ -10,6 +10,7 @@ const SUBPAGES_PATH = path.resolve('data/subpages.json');
 const MEAL_DEAL_TRACKER_PATH = path.resolve('data/meal-deal-tracker.json');
 const AIRPORTS_DIR = path.resolve('data/airports');
 const VENUES_DIR = path.resolve('data/venues');
+const TRAIN_STATIONS_DIR = path.resolve('data/train-stations');
 const PUBLIC_DIR = path.resolve('public');
 const DIST_DIR = path.resolve('dist');
 
@@ -100,9 +101,18 @@ const sportsVenues = fs.existsSync(VENUES_DIR)
       .map((f) => JSON.parse(fs.readFileSync(path.join(VENUES_DIR, f), 'utf8')))
       .sort((a, b) => a.name.localeCompare(b.name))
   : [];
+const trainStations = fs.existsSync(TRAIN_STATIONS_DIR)
+  ? fs
+      .readdirSync(TRAIN_STATIONS_DIR)
+      .filter((f) => f.endsWith('.json'))
+      .sort()
+      .map((f) => JSON.parse(fs.readFileSync(path.join(TRAIN_STATIONS_DIR, f), 'utf8')))
+      .sort((a, b) => (a.phase || 9) - (b.phase || 9) || a.name.localeCompare(b.name))
+  : [];
 const subpageSitemapEntries = [];
 const airportSitemapEntries = [];
 const venueSitemapEntries = [];
+const stationSitemapEntries = [];
 
 // Group cuisines
 const cuisineMap = new Map();
@@ -442,9 +452,10 @@ const LOGO_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" st
 
 function renderLayout({ title, description, canonicalPath, activeNav = '', jsonLd = [], bodyHtml, modifiedTime = latestVerified }) {
   const canonical = `${SITE_URL}${canonicalPath}`;
-  const isVenueNavActive = VENUE_CATEGORY_SLUGS.has(activeNav) || activeNav === 'airports';
+  const isVenueNavActive = VENUE_CATEGORY_SLUGS.has(activeNav) || activeNav === 'airports' || activeNav === 'train-stations';
   const venueDropdownItems = [
     ...(airports.length ? [{ href: '/airports/', label: 'Airports', key: 'airports', count: airports.length }] : []),
+    ...(trainStations.length ? [{ href: '/train-stations/', label: 'Train Stations', key: 'train-stations', count: trainStations.length }] : []),
     ...venueCategories.map((v) => ({
       href: `/${v.slug}/`,
       label: VENUE_LABELS[v.slug] || v.name,
@@ -795,6 +806,20 @@ function renderRestaurantCard(r) {
               <div class="cuisine-card__meta">Terminal guides · airside &amp; landside pint &amp; breakfast prices</div>
             </div>
             <span class="cuisine-card__arrow">Explore UK Airports →</span>
+          </a>`
+            : ''
+        }
+        ${
+          trainStations.length
+            ? `<a class="cuisine-card" href="/train-stations/">
+            <div class="cuisine-card__top">
+              <span class="cuisine-card__count">${trainStations.length} UK stations</span>
+            </div>
+            <div>
+              <h3 class="cuisine-card__title">UK Train Stations</h3>
+              <div class="cuisine-card__meta">Concourse pubs, grab-and-go &amp; station markup benchmarks</div>
+            </div>
+            <span class="cuisine-card__arrow">Explore Train Stations →</span>
           </a>`
             : ''
         }
@@ -4331,6 +4356,501 @@ if (sportsVenues.length > 0) {
 }
 
 // =========================================================================
+// 6E. UK TRAIN STATIONS (/train-stations/ and /train-stations/<slug>/)
+// =========================================================================
+if (trainStations.length > 0) {
+  const renderStationTable = (outlets) => `<div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Outlet Name</th>
+          <th>Category</th>
+          <th>Concourse Location</th>
+          <th>Tier</th>
+          <th>Menu Link</th>
+          <th>V / VE</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${outlets
+          .map((o) => {
+            const linked = o.restaurantSlug && restaurantBySlug.has(o.restaurantSlug)
+              ? restaurantBySlug.get(o.restaurantSlug)
+              : null;
+            const dietHtml = (o.dietary || [])
+              .filter((d) => d === 'V' || d === 'VE' || d === 'VG')
+              .map((d) => {
+                const lbl = d === 'VG' ? 'VE' : d;
+                return `<span class="badge ${lbl === 'VE' ? 'badge--vg' : 'badge--v'}">${lbl}</span>`;
+              })
+              .join(' ');
+            const menuCell = linked
+              ? `<a href="/restaurants/${esc(linked.slug)}/" style="font-weight:700;color:var(--brand-emerald)">View Menu →</a><div style="font-size:11.5px;color:var(--ink-muted)">Station surcharge applies</div>`
+              : `<span style="font-size:12.5px;color:var(--ink-muted)">Station venue</span>`;
+            return `<tr>
+              <td>
+                <strong>${esc(o.name)}</strong>
+                ${o.note ? `<div style="font-size:12.5px;color:var(--ink-secondary);margin-top:2px">${esc(o.note)}</div>` : ''}
+              </td>
+              <td><span class="badge badge--tag">${esc(o.category)}</span></td>
+              <td style="font-size:13.5px">${esc(o.location)}</td>
+              <td class="mono">${esc(o.priceTier || '££')}</td>
+              <td>${menuCell}</td>
+              <td>${dietHtml || '<span style="color:var(--ink-muted);font-size:12px">Ask in-store</span>'}</td>
+            </tr>`;
+          })
+          .join('')}
+      </tbody>
+    </table>
+  </div>`;
+
+  for (const st of trainStations) {
+    const stPath = `/train-stations/${st.slug}/`;
+    const qf = st.quickFacts || {};
+    const verified = st.lastVerified || latestVerified;
+    const allOutlets = st.outlets || [];
+    const grabOutlets = allOutlets.filter((o) => /grab|fast food/i.test(o.category || ''));
+    const coffeeOutlets = allOutlets.filter((o) => /coffee|bakery/i.test(o.category || ''));
+    const sitDownOutlets = allOutlets.filter((o) => /pub|sit-down|bar|restaurant/i.test(o.category || ''));
+    const otherOutlets = allOutlets.filter(
+      (o) => !grabOutlets.includes(o) && !coffeeOutlets.includes(o) && !sitDownOutlets.includes(o)
+    );
+    const mergedGrab = [...grabOutlets, ...otherOutlets];
+
+    const validOnboard = (st.onboardOperators || [])
+      .filter((slug) => restaurantBySlug.has(slug))
+      .map((slug) => restaurantBySlug.get(slug));
+
+    const stBody = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">MenuFinder</a><span>/</span>
+          <a href="/train-stations/">Train Stations</a><span>/</span>
+          <span>${esc(st.shortName || st.name)}</span>
+        </nav>
+        <div class="badges" style="margin-bottom:12px">
+          <span class="badge badge--tier">${esc(st.city)} · ${allOutlets.length} Station Outlets</span>
+          <time class="badge badge--verified" datetime="${esc(verified)}">Prices verified ${formatMonthYear(verified)}</time>
+        </div>
+        <h1 class="page-band__title">${esc(st.name)} Restaurants, Coffee &amp; Food Guide</h1>
+        <p class="page-band__lead">${esc(st.summary)}</p>
+
+        <!-- Block 1: Quick-Fact Summary Strip -->
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-card__label">Cheapest Coffee</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(qf.cheapestCoffee || 'Check concourse')}</div>
+            <div class="kpi-card__sub">Regular coffee baseline</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Cheapest Hot Breakfast / Grab-and-Go</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(qf.cheapestBreakfast || 'Greggs / M&S')}</div>
+            <div class="kpi-card__sub">Quick platform pick</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Best Sit-Down / Bar</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(qf.bestSitDown || 'Station pub / café')}</div>
+            <div class="kpi-card__sub">Pre-train food &amp; pints</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Early-Morning &amp; Late-Night</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(qf.lateEarlyNotes || 'Opens pre-6:00am')}</div>
+            <div class="kpi-card__sub">Commuter opening hours</div>
+          </div>
+        </div>
+
+        <div class="disclaimer-callout" role="note" aria-label="Station markup, dietary and allergy disclaimer">
+          <svg class="disclaimer-callout__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+          <div>
+            <span class="disclaimer-callout__label">Station Pricing, Dietary &amp; Allergy Disclaimer</span>
+            <p class="disclaimer-callout__text">
+              Franchise stores inside major UK railway stations (including Greggs, Upper Crust, Costa, Pret, and WHSmith) routinely sit on higher travel-hub pricing tiers than standard high-street branches. V (Vegetarian) and VE (Vegan) tags are compiled for reference only — we cannot guarantee gluten-free or allergen-free preparation; always verify ingredients directly in-store before ordering.
+            </p>
+          </div>
+        </div>
+
+        <!-- Block 2: Jump Navigation Bar -->
+        <nav class="subpage-tabs" aria-label="Jump to station dining sections">
+          ${mergedGrab.length ? `<a class="subpage-tab" href="#grab-and-go">Grab &amp; Go (${mergedGrab.length})</a>` : ''}
+          ${coffeeOutlets.length ? `<a class="subpage-tab" href="#coffee-and-bakery">Coffee &amp; Bakery (${coffeeOutlets.length})</a>` : ''}
+          ${sitDownOutlets.length ? `<a class="subpage-tab" href="#sit-down-and-pubs">Sit-Down &amp; Pubs (${sitDownOutlets.length})</a>` : ''}
+          <a class="subpage-tab" href="#station-benchmarks">Station vs. High Street Prices</a>
+          <a class="subpage-tab" href="#platform-tips">Platform Tips</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Block 3: Structured Station Dining Tables -->
+        ${
+          mergedGrab.length
+            ? `<section class="menu-section" id="grab-and-go" style="margin-bottom:36px">
+                <div class="menu-section__head">
+                  <h2 class="menu-section__title">Grab &amp; Go and Fast Food at ${esc(st.shortName || st.name)}</h2>
+                  <span class="menu-section__count">${mergedGrab.length} outlets</span>
+                </div>
+                ${renderStationTable(mergedGrab)}
+              </section>`
+            : ''
+        }
+
+        ${
+          coffeeOutlets.length
+            ? `<section class="menu-section" id="coffee-and-bakery" style="margin-bottom:36px">
+                <div class="menu-section__head">
+                  <h2 class="menu-section__title">Coffee Shops &amp; Bakeries at ${esc(st.shortName || st.name)}</h2>
+                  <span class="menu-section__count">${coffeeOutlets.length} outlets</span>
+                </div>
+                ${renderStationTable(coffeeOutlets)}
+              </section>`
+            : ''
+        }
+
+        ${
+          sitDownOutlets.length
+            ? `<section class="menu-section" id="sit-down-and-pubs" style="margin-bottom:36px">
+                <div class="menu-section__head">
+                  <h2 class="menu-section__title">Sit-Down Restaurants &amp; Station Pubs at ${esc(st.shortName || st.name)}</h2>
+                  <span class="menu-section__count">${sitDownOutlets.length} outlets</span>
+                </div>
+                ${renderStationTable(sitDownOutlets)}
+              </section>`
+            : ''
+        }
+
+        <!-- Block 4: Station Markup Benchmark Table -->
+        <section class="menu-section" id="station-benchmarks" style="margin-bottom:36px">
+          <div class="menu-section__head">
+            <h2 class="menu-section__title">${esc(st.shortName || st.name)} vs. High Street Price Benchmarks</h2>
+            <span class="menu-section__count">${(st.benchmarks || []).length} benchmarks</span>
+          </div>
+          <p class="menu-section__desc">Compare station concourse prices against our <a class="inline-link" href="/uk-menu-price-index/">UK Menu Price Index</a> and <a class="inline-link" href="/meal-deals/">UK Supermarket Meal Deal Tracker</a>.</p>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Item</th><th>Station Price</th><th>High-Street Baseline</th><th>Markup / Tip</th></tr>
+              </thead>
+              <tbody>
+                ${(st.benchmarks || [])
+                  .map(
+                    (b) => `<tr>
+                      <td><strong>${esc(b.item)}</strong></td>
+                      <td class="mono"><strong>${esc(b.stationPrice)}</strong></td>
+                      <td class="mono">${esc(b.highStreetPrice)}</td>
+                      <td style="font-size:13.5px;color:var(--ink-secondary)">${esc(b.markupNote)}</td>
+                    </tr>`
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Block 5: Practical Station Notes & Onboard Crossover -->
+        <section class="editorial-box" id="platform-tips" style="margin-bottom:36px">
+          <h2>Platform Tips, Barriers &amp; Onboard Train Dining</h2>
+          <ul>
+            ${st.practicalNotes?.beyondBarriers ? `<li><strong>Beyond the Ticket Barriers:</strong> ${esc(st.practicalNotes.beyondBarriers)}</li>` : ''}
+            ${st.practicalNotes?.quickDash ? `<li><strong>Best 2-Minute Platform Dash:</strong> ${esc(st.practicalNotes.quickDash)}</li>` : ''}
+            ${st.practicalNotes?.onboardNote ? `<li><strong>Station vs. Onboard Train Food:</strong> ${esc(st.practicalNotes.onboardNote)}</li>` : ''}
+          </ul>
+          ${
+            validOnboard.length
+              ? `<div style="margin-top:16px">
+                  <strong style="font-size:13.5px;color:var(--ink-primary)">Compare Onboard Train Menus Departing ${esc(st.shortName || st.name)}:</strong>
+                  <div class="subpage-tabs" style="margin-top:10px">
+                    ${validOnboard
+                      .map((op) => `<a class="subpage-tab" href="/restaurants/${esc(op.slug)}/">${esc(op.name)} Onboard Menu →</a>`)
+                      .join('')}
+                    <a class="subpage-tab" href="/travel/">All UK Train &amp; Ferry Menus →</a>
+                  </div>
+                </div>`
+              : `<p style="margin-top:12px"><a class="inline-link" href="/travel/">Compare UK onboard train &amp; ferry menus →</a></p>`
+          }
+        </section>
+
+        <div class="editorial-box" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;margin-bottom:36px">
+          <div>
+            <strong style="color:var(--ink-primary)">Spotted a new opening or price change inside ${esc(st.shortName || st.name)}?</strong>
+            <span style="color:var(--ink-secondary);font-size:14px"> Verified ${formatDate(verified)} — flag an update in 5 seconds.</span>
+          </div>
+          <a class="btn btn--outline btn--sm" href="/submit/?chain=train-stations&amp;name=${encodeURIComponent(st.name)}">Flag a Price Change →</a>
+        </div>
+
+        <!-- Block 6: FAQ Block -->
+        ${
+          st.faqs?.length
+            ? `<section class="menu-section" id="faqs">
+                <div class="menu-section__head">
+                  <h2 class="menu-section__title">${esc(st.shortName || st.name)} Food &amp; Dining FAQs</h2>
+                  <span class="menu-section__count">${st.faqs.length} questions</span>
+                </div>
+                <div class="faq-list">
+                  ${st.faqs
+                    .map(
+                      (f, idx) => `<details class="faq-item"${idx === 0 ? ' open' : ''}>
+                        <summary>${esc(f.question)}</summary>
+                        <p>${esc(f.answer)}</p>
+                      </details>`
+                    )
+                    .join('')}
+                </div>
+              </section>`
+            : ''
+        }
+      </div>
+    </section>`;
+
+    const stTitleFull = `${st.name} Restaurants, Coffee & Food Prices (2026) | MenuFinder`;
+    const stTitle = stTitleFull.length <= 68 ? stTitleFull : `${st.shortName || st.name} Food, Pubs & Prices (2026)`;
+    const stDesc = `${st.name} dining guide (${allOutlets.length} outlets): cheapest coffee, Greggs/Pret/M&S station markups, pubs inside the station & onboard train menus. Verified ${formatShortMonthYear(verified)}.`;
+
+    writePage(
+      `train-stations/${st.slug}/index.html`,
+      renderLayout({
+        title: stTitle,
+        description: stDesc.slice(0, 160),
+        canonicalPath: stPath,
+        activeNav: 'train-stations',
+        modifiedTime: verified,
+        jsonLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            name: stTitle,
+            url: `${SITE_URL}${stPath}`,
+            inLanguage: 'en-GB',
+            dateModified: verified,
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Train Stations', item: `${SITE_URL}/train-stations/` },
+              { '@type': 'ListItem', position: 3, name: st.shortName || st.name, item: `${SITE_URL}${stPath}` },
+            ],
+          },
+          ...(st.faqs?.length
+            ? [
+                {
+                  '@context': 'https://schema.org',
+                  '@type': 'FAQPage',
+                  mainEntity: st.faqs.map((f) => ({
+                    '@type': 'Question',
+                    name: f.question,
+                    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+                  })),
+                },
+              ]
+            : []),
+        ],
+        bodyHtml: stBody,
+      })
+    );
+    stationSitemapEntries.push({ url: stPath, lastmod: verified });
+  }
+
+  // Master /train-stations/ Hub Page
+  const londonStations = trainStations.filter((s) => s.group === 'london');
+  const regionalHubs = trainStations.filter((s) => s.group === 'regional-hub');
+  const interchanges = trainStations.filter((s) => s.group !== 'london' && s.group !== 'regional-hub');
+  const sortedByCoffee = [...trainStations].sort(
+    (a, b) => (a.quickFacts?.cheapestCoffeeNum ?? 99) - (b.quickFacts?.cheapestCoffeeNum ?? 99)
+  );
+  const cheapestCoffeeSt = sortedByCoffee[0];
+  const cheapestMealDealSt = [...trainStations].sort(
+    (a, b) => (a.quickFacts?.cheapestMealDealNum ?? 99) - (b.quickFacts?.cheapestMealDealNum ?? 99)
+  )[0];
+  const pubsCount = trainStations.filter((s) => (s.outlets || []).some((o) => /pub|bar/i.test(o.category || ''))).length;
+
+  const renderStationCard = (st) => `<a class="restaurant-card" href="/train-stations/${st.slug}/">
+    <div class="restaurant-card__top">
+      <span class="badge badge--tier">${esc(st.city)}</span>
+      <span class="mono" style="font-size:12.5px;color:var(--ink-muted)">${(st.outlets || []).length} outlets</span>
+    </div>
+    <h3 class="restaurant-card__title">${esc(st.name)}</h3>
+    <p class="restaurant-card__desc">${esc(st.summary)}</p>
+    <div class="restaurant-card__meta">
+      <span>Coffee: <strong>${st.quickFacts?.cheapestCoffeeNum ? `from £${st.quickFacts.cheapestCoffeeNum.toFixed(2)}` : 'Varies'}</strong></span>
+      <span>Meal Deal: <strong>${st.quickFacts?.cheapestMealDealNum ? `from £${st.quickFacts.cheapestMealDealNum.toFixed(2)}` : 'Varies'}</strong></span>
+    </div>
+    <span class="restaurant-card__cta">View ${esc(st.shortName || st.name)} Food Guide →</span>
+  </a>`;
+
+  const hubStationsBody = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">MenuFinder</a><span>/</span><span>Train Stations</span>
+      </nav>
+      <div class="badges" style="margin-bottom:12px">
+        <span class="badge badge--tier">UK Railway Station Dining · ${trainStations.length} Major Stations</span>
+        <time class="badge badge--verified" datetime="${esc(latestVerified)}">Prices verified ${formatMonthYear(latestVerified)}</time>
+      </div>
+      <h1 class="page-band__title">UK Train Station Restaurants, Pubs &amp; Food Price Index (2026)</h1>
+      <p class="page-band__lead">Compare concourse coffee shops, Greggs &amp; Upper Crust station markups, supermarket meal deals, and platform pubs across ${trainStations.length} major UK railway stations — plus direct links to onboard rail menus.</p>
+
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-card__label">Cheapest Station Coffee</div>
+          <div class="kpi-card__val">${cheapestCoffeeSt?.quickFacts?.cheapestCoffeeNum ? `£${cheapestCoffeeSt.quickFacts.cheapestCoffeeNum.toFixed(2)}` : '—'}</div>
+          <div class="kpi-card__sub">${esc(cheapestCoffeeSt?.shortName || '')}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Cheapest Station Meal Deal</div>
+          <div class="kpi-card__val">${cheapestMealDealSt?.quickFacts?.cheapestMealDealNum ? `£${cheapestMealDealSt.quickFacts.cheapestMealDealNum.toFixed(2)}` : '—'}</div>
+          <div class="kpi-card__sub">${esc(cheapestMealDealSt?.shortName || '')}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Stations with Pubs Inside</div>
+          <div class="kpi-card__val">${pubsCount} / ${trainStations.length}</div>
+          <div class="kpi-card__sub">Pre-train pints &amp; sit-down</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">UK Stations Tracked</div>
+          <div class="kpi-card__val">${trainStations.length}</div>
+          <div class="kpi-card__sub">London termini &amp; regional hubs</div>
+        </div>
+      </div>
+
+      <div class="disclaimer-callout" role="note" aria-label="Station markup and allergy disclaimer">
+        <svg class="disclaimer-callout__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+        <div>
+          <span class="disclaimer-callout__label">Station Markup &amp; Allergen Disclaimer</span>
+          <p class="disclaimer-callout__text">
+            Major Network Rail stations often operate higher travel-hub pricing tiers than standard high-street stores. Always verify live prices on concourse boards and confirm allergens directly in-store.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      ${
+        londonStations.length
+          ? `<div class="section__head" style="margin-bottom:20px">
+              <div>
+                <span class="eyebrow">London Termini</span>
+                <h2 class="section__title">London Train Station Dining Guides (${londonStations.length})</h2>
+              </div>
+            </div>
+            <div class="cards-grid" style="margin-bottom:44px">${londonStations.map(renderStationCard).join('')}</div>`
+          : ''
+      }
+
+      ${
+        regionalHubs.length
+          ? `<div class="section__head" style="margin-bottom:20px">
+              <div>
+                <span class="eyebrow">Major Regional Hubs</span>
+                <h2 class="section__title">UK City-Centre Station Guides (${regionalHubs.length})</h2>
+              </div>
+            </div>
+            <div class="cards-grid" style="margin-bottom:44px">${regionalHubs.map(renderStationCard).join('')}</div>`
+          : ''
+      }
+
+      ${
+        interchanges.length
+          ? `<div class="section__head" style="margin-bottom:20px">
+              <div>
+                <span class="eyebrow">Regional Interchanges</span>
+                <h2 class="section__title">High-Traffic UK Interchange Stations (${interchanges.length})</h2>
+              </div>
+            </div>
+            <div class="cards-grid" style="margin-bottom:48px">${interchanges.map(renderStationCard).join('')}</div>`
+          : ''
+      }
+
+      <div data-station-index>
+        <div class="section__head" style="margin-bottom:18px">
+          <div>
+            <span class="eyebrow">UK Station Price Index</span>
+            <h2 class="section__title">Compare Station Coffee, Breakfast &amp; Meal Deal Prices</h2>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+            <input type="search" data-st-search placeholder="Filter station or city (e.g. Euston, York)..." aria-label="Filter train stations" style="padding:8px 12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-card);min-width:220px">
+            <select data-st-sort aria-label="Sort train stations" style="padding:8px 12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-card);font-weight:600">
+              <option value="coffee">Sort: Cheapest Coffee</option>
+              <option value="breakfast">Sort: Cheapest Grab-and-Go</option>
+              <option value="mealdeal">Sort: Cheapest Meal Deal</option>
+            </select>
+          </div>
+        </div>
+        <div class="data-table-wrap" style="margin-bottom:40px">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Station</th>
+                <th>City</th>
+                <th>Cheapest Coffee</th>
+                <th>Cheapest Grab-and-Go</th>
+                <th>Meal Deal</th>
+                <th>Best Sit-Down / Pub</th>
+                <th>Outlets</th>
+              </tr>
+            </thead>
+            <tbody data-st-tbody>
+              ${sortedByCoffee
+                .map((st) => {
+                  const qf = st.quickFacts || {};
+                  return `<tr
+                    data-st-row
+                    data-text="${esc(`${st.name} ${st.city}`)}"
+                    data-coffee="${qf.cheapestCoffeeNum ?? 99}"
+                    data-breakfast="${qf.cheapestBreakfastNum ?? 99}"
+                    data-mealdeal="${qf.cheapestMealDealNum ?? 99}">
+                    <td><a href="/train-stations/${st.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(st.shortName || st.name)}</a></td>
+                    <td>${esc(st.city)}</td>
+                    <td class="mono"><strong>${typeof qf.cheapestCoffeeNum === 'number' ? `£${qf.cheapestCoffeeNum.toFixed(2)}` : '—'}</strong></td>
+                    <td class="mono">${typeof qf.cheapestBreakfastNum === 'number' ? `£${qf.cheapestBreakfastNum.toFixed(2)}` : '—'}</td>
+                    <td class="mono">${typeof qf.cheapestMealDealNum === 'number' ? `£${qf.cheapestMealDealNum.toFixed(2)}` : '—'}</td>
+                    <td style="font-size:13px;color:var(--ink-secondary)">${esc(qf.bestSitDown || '—')}</td>
+                    <td class="mono">${(st.outlets || []).length}</td>
+                  </tr>`;
+                })
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="editorial-box">
+        <h2>Buying Before You Board vs. Onboard Train Catering</h2>
+        <p>Not sure whether to grab food on the concourse or wait for the onboard trolley? Compare station prices against our <a class="inline-link" href="/travel/">UK Trains &amp; Ferries onboard dining hub</a> (Avanti West Coast, LNER, GWR, Eurostar, TransPennine Express, CrossCountry &amp; Caledonian Sleeper) and our <a class="inline-link" href="/meal-deals/">UK Supermarket Meal Deal Tracker</a>.</p>
+      </div>
+    </div>
+  </section>`;
+
+  writePage(
+    'train-stations/index.html',
+    renderLayout({
+      title: 'UK Train Station Restaurants, Pubs & Food Prices (2026) | MenuFinder',
+      description: `Compare food options, coffee & Greggs station markups, supermarket meal deals & platform pubs across ${trainStations.length} major UK train stations including St Pancras, Euston & Manchester Piccadilly.`,
+      canonicalPath: '/train-stations/',
+      activeNav: 'train-stations',
+      modifiedTime: latestVerified,
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Train Stations', item: `${SITE_URL}/train-stations/` },
+          ],
+        },
+      ],
+      bodyHtml: hubStationsBody,
+    })
+  );
+  stationSitemapEntries.unshift({ url: '/train-stations/', lastmod: latestVerified });
+}
+
+// =========================================================================
 // 7. UK MENU PRICE & CALORIE INDEX (/uk-menu-price-index/)
 // =========================================================================
 {
@@ -5003,6 +5523,7 @@ const sitemapEntries = [
   ...foodCuisines.map((c) => ({ url: `/cuisines/${c.slug}/`, lastmod: latestVerified })),
   ...airportSitemapEntries,
   ...venueSitemapEntries,
+  ...stationSitemapEntries,
   ...restaurants.map((r) => ({ url: `/restaurants/${r.slug}/`, lastmod: r.lastVerified || latestVerified })),
   ...subpageSitemapEntries,
   ...guides.map((g) => ({ url: `/guides/${g.slug}/`, lastmod: g.published || latestVerified })),
@@ -5034,9 +5555,18 @@ ${venueSitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmod>
   writePage('venues-sitemap.xml', venueSitemapXml);
 }
 
+if (stationSitemapEntries.length) {
+  const stationSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${stationSitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmod>${e.lastmod}</lastmod></url>`).join('\n')}
+</urlset>
+`;
+  writePage('train-stations-sitemap.xml', stationSitemapXml);
+}
+
 writePage(
   'robots.txt',
-  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n${airportSitemapEntries.length ? `Sitemap: ${SITE_URL}/airport-sitemap.xml\n` : ''}${venueSitemapEntries.length ? `Sitemap: ${SITE_URL}/venues-sitemap.xml\n` : ''}`
+  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n${airportSitemapEntries.length ? `Sitemap: ${SITE_URL}/airport-sitemap.xml\n` : ''}${venueSitemapEntries.length ? `Sitemap: ${SITE_URL}/venues-sitemap.xml\n` : ''}${stationSitemapEntries.length ? `Sitemap: ${SITE_URL}/train-stations-sitemap.xml\n` : ''}`
 );
 
 // Cloudflare Pages _redirects (preserve SEO for legacy long slugs, aliases + old cuisine hubs)

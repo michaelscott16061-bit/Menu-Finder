@@ -1,0 +1,125 @@
+{
+  "slug": "manchester-victoria",
+  "name": "Manchester Victoria Station",
+  "shortName": "Manchester Victoria",
+  "city": "Manchester",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "Manchester's northern rail and Metrolink gateway—serving TransPennine Express links to Leeds, York, Newcastle and Liverpool alongside Northern trains and AO Arena events—has a compact but well-chosen food line-up. Highlights include The Victoria Tap craft-beer micropub (complete with an all-weather tram-side beer garden), a busy Greggs concourse kiosk, M&S Simply Food, Costa Coffee, Starbucks and WHSmith.",
+  "quickFacts": {
+    "cheapestCoffee": "Greggs · from £2.45–£2.95",
+    "cheapestCoffeeNum": 2.45,
+    "cheapestBreakfast": "Greggs (sausage roll / breakfast roll deal) · from £1.55–£3.20",
+    "cheapestBreakfastNum": 1.55,
+    "cheapestMealDealNum": 5.49,
+    "bestSitDown": "The Victoria Tap (craft beer & tram-side beer garden) / Costa Coffee",
+    "lateEarlyNotes": "Greggs, Costa and Starbucks serve early-morning commuters from ~6:30am–7:00am; Greggs often trades late on AO Arena event nights, and The Victoria Tap is open until 11:00pm daily"
+  },
+  "outlets": [
+    {
+      "name": "The Victoria Tap",
+      "category": "Pub",
+      "location": "Corner of Main Concourse (Overlooking Metrolink Tram Tracks)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Sister micropub to Piccadilly Tap featuring 4 cask ales, a rotating craft-keg wall, live departure boards and an all-weather beer garden; open 12pm–11pm Mon–Wed, 11am–11pm Thu–Sun"
+    },
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Main Concourse Kiosk",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Cheapest coffee, sausage rolls, bakes and breakfast deals in Victoria Station; stays busy before AO Arena gigs"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Entrance / Station Approach Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Reliable pre-train foodhall for sandwiches, salads, chilled drinks and dine-in snacks right by the main entrance"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Main sit-down coffee shop on the concourse serving espresso drinks, toasties and breakfast baps"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Grab-and-go coffee, iced drinks and warm pastries positioned on the main concourse before the ticket gates"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Compact concourse newsagent stocking rail meal deals (£5.49–£6.49), snacks, drinks and travel essentials"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll (Greggs)",
+      "stationPrice": "£1.55",
+      "highStreetPrice": "£1.35",
+      "markupNote": "+15% travel-hub tier; still comfortably the cheapest hot snack in Victoria"
+    },
+    {
+      "item": "Regular Latte (Costa / Starbucks)",
+      "stationPrice": "£3.90–£4.50",
+      "highStreetPrice": "£3.45–£4.00",
+      "markupNote": "+10–15% rail-station surcharge; Greggs coffee starts from ~£2.45"
+    },
+    {
+      "item": "Grab-and-Go Meal Deal (WHSmith / M&S Simply Food)",
+      "stationPrice": "£5.49–£6.99",
+      "highStreetPrice": "£3.75–£4.50",
+      "markupNote": "No Sainsbury's or Boots inside Victoria; walk 3 minutes to Exchange Square / Arndale if you want a cheaper supermarket meal deal"
+    },
+    {
+      "item": "Draught Pint (The Victoria Tap)",
+      "stationPrice": "£4.50–£6.40",
+      "highStreetPrice": "£4.50–£6.20",
+      "markupNote": "Fair city-centre pricing for cask and Northern craft beer (Runaway, Brew York, Blackjack) with takeaway cans available"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food or coffee outlets past the automatic ticket barriers onto Platforms 1–6 at Manchester Victoria. Buy everything on the main concourse (Greggs, M&S Simply Food, Costa, Starbucks, WHSmith or takeaway cans from The Victoria Tap) before scanning through.",
+    "quickDash": "Greggs on the concourse is fastest for a £2–£3 hot pastry and coffee, while M&S Simply Food right by the Station Approach entrance is best for cold sandwiches and salads. If you have 15+ minutes, Exchange Square, Corn Exchange and Mackie Mayor are just a 3–8 minute walk away.",
+    "onboardNote": "TransPennine Express trains from Manchester Victoria to Leeds, York and Newcastle offer trolley refreshments (and complimentary First Class catering on many services), while Northern services have no onboard catering—stock up on the concourse before boarding."
+  },
+  "onboardOperators": ["transpennine-express"],
+  "faqs": [
+    {
+      "question": "Is there a pub inside Manchester Victoria Station?",
+      "answer": "Yes — The Victoria Tap is a craft-beer micropub tucked in the corner of the main concourse with a live departure board and an all-weather beer garden overlooking the Metrolink tracks. Run by the Piccadilly Tap team, it opens 12pm–11pm Mon–Wed and 11am–11pm Thu–Sun."
+    },
+    {
+      "question": "Are there any food shops past the ticket barriers at Manchester Victoria?",
+      "answer": "No. All food and drink outlets—Greggs, M&S Simply Food, Costa Coffee, Starbucks, WHSmith and The Victoria Tap—are located on the main concourse before the National Rail ticket gates."
+    },
+    {
+      "question": "Where is the cheapest place to eat at Manchester Victoria?",
+      "answer": "Greggs on the main concourse is the cheapest option inside the station (coffee from ~£2.45 and sausage rolls from ~£1.55). For sit-down restaurants, the Corn Exchange and Arndale Food Market are a 3–5 minute walk outside."
+    },
+    {
+      "question": "Is Manchester Victoria good for pre-concert food before AO Arena?",
+      "answer": "The concourse has quick grab-and-go options (Greggs, M&S, Costa, Starbucks) and The Victoria Tap for pre-gig pints, though queues build fast on event nights—arriving 20 minutes early or eating at the Corn Exchange next door is recommended."
+    }
+  ]
+}

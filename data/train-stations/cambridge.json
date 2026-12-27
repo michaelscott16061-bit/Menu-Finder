@@ -1,0 +1,161 @@
+{
+  "slug": "cambridge",
+  "name": "Cambridge Station",
+  "shortName": "Cambridge",
+  "city": "Cambridge",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "Cambridge Station is East Anglia's busiest rail interchange, linking London King's Cross, London Liverpool Street, Stansted Airport, Norwich, and CrossCountry services to Birmingham. Thanks to the modern CB1 Station Square directly outside the entrance, passengers enjoy one of the best regional station food line-ups in the UK: M&S Simply Food, WHSmith, Costa, Upper Crust (Platform 1), and The Old Ticket Office pub inside the station, plus Pret A Manger, Caffè Nero, GAIL's Bakery, Tesco Express, and The Station Tavern literally 1 minute outside.",
+  "quickFacts": {
+    "cheapestCoffee": "£2.50–£3.20 at Pret filter (Station Sq) or £3.50–£4.25 at Costa/Nero",
+    "cheapestCoffeeNum": 2.50,
+    "cheapestBreakfast": "£3.85–£4.25 at Tesco Express (meal deal) or £4.50–£6.50 at Pret / GAIL's",
+    "cheapestBreakfastNum": 3.85,
+    "cheapestMealDealNum": 3.85,
+    "bestSitDown": "The Station Tavern (Young's pub, 1 min outside) or The Old Ticket Office (inside station)",
+    "lateEarlyNotes": "Concourse cafés open from ~06:00; Tesco Express on Station Square runs until 23:00; Station Tavern opens 09:00–23:00 daily"
+  },
+  "outlets": [
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Station Approach, Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Well-stocked rail foodhall on Station Approach for chilled sandwiches, salads, bakery snacks, cold drinks, and evening ready meals."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Concourse newsagent stocking WHSmith travel meal deals (£5.49–£6.99), snacks, drinks, and commuter reading."
+    },
+    {
+      "name": "Tesco Express",
+      "category": "Grab & Go",
+      "location": "4 Station Square (1 min outside Main Exit)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "tesco-meal-deal",
+      "note": "Directly on Station Square and open until 23:00; delivers the cheapest supermarket meal deal (£3.85 with Clubcard / £4.25 without) and standard-priced snacks and water."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Coffee",
+      "location": "Unit 4, 1 Station Square (1 min outside Main Exit)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Spacious Station Square branch with seating, serving freshly made baguettes, wraps, hot porridge, soups, and organic filter/barista coffee."
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "1 The Square, Station Road (1 min outside Main Exit)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian-style coffee house right on Station Square with indoor seating, espresso drinks, paninis, and pastries."
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse / Station Square (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Convenient commuter coffee stop serving hot drinks, breakfast baps, and toasties for King's Cross and Liverpool Street trains."
+    },
+    {
+      "name": "GAIL's Bakery",
+      "category": "Bakery",
+      "location": "Station Square, CB1 (1 min outside Main Exit)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "gails-bakery",
+      "note": "Artisan sourdough bakery and café directly on Station Square offering hand-crafted pastries, sausage rolls, sourdough sandwiches, and specialty coffee."
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Platform 1 (Beyond Ticket Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "upper-crust",
+      "note": "Located right on Platform 1 past the ticket barriers for last-minute freshly baked baguettes, hot breakfast rolls, and coffee before boarding."
+    },
+    {
+      "name": "The Old Ticket Office",
+      "category": "Pub",
+      "location": "Cambridge Railway Station Building (Beside Concourse & Platform 4 Hatch)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Cosy heritage station pub inside the historic station building serving cask and craft beers, pub food, and a Platform 4 takeaway coffee hatch (open Mon 12:00–21:45, Tue–Sat 12:00–22:45)."
+    },
+    {
+      "name": "The Station Tavern",
+      "category": "Pub",
+      "location": "2 Station Square (1 min outside Main Exit)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Young's gastropub directly opposite the station exit open 09:00–23:00 daily for cooked breakfasts, seasonal British pub mains, Sunday roasts, and craft beers."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Regular Coffee (Filter / Latte)",
+      "stationPrice": "£2.50–£4.35",
+      "highStreetPrice": "£2.20–£3.95",
+      "markupNote": "Stepping 1 minute out to Station Square (Pret, Caffè Nero, GAIL's) gives city-centre pricing and better seating than captive platform kiosks."
+    },
+    {
+      "item": "Supermarket Meal Deal",
+      "stationPrice": "£3.85–£6.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Tesco Express at 4 Station Square (£3.85 Clubcard / £4.25 standard) saves up to £3 over WHSmith's concourse meal deal (£5.49–£6.99)."
+    },
+    {
+      "item": "Filled Baguette / Pastry",
+      "stationPrice": "£4.50–£7.99",
+      "highStreetPrice": "£3.95–£6.25",
+      "markupNote": "Upper Crust on Platform 1 is fastest past the barriers (~£5.99–£7.99), while Pret and GAIL's on Station Square offer stronger quality-to-price ratio."
+    },
+    {
+      "item": "Pre-Train Pint (Station Pub)",
+      "stationPrice": "£5.80–£7.20",
+      "highStreetPrice": "£5.50–£6.80",
+      "markupNote": "Both The Old Ticket Office (inside the station building) and The Station Tavern (Young's on Station Square) pour quality cask and craft pints at typical Cambridge city prices."
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Upper Crust on Platform 1 and The Old Ticket Office's Platform 4 takeaway hatch are the key stops past the ticket barriers. Everything else—including M&S Simply Food, WHSmith, Tesco Express, Pret, Caffè Nero, GAIL's, and The Station Tavern—is before the barriers or 1 minute outside on Station Square.",
+    "quickDash": "Already past the barriers with 2 minutes? Hit Upper Crust on Platform 1. Arriving from Station Square with 5 minutes? Tesco Express self-checkouts or Pret A Manger are your fastest value grabs.",
+    "onboardNote": "Great Northern, Thameslink, and Greater Anglia services from Cambridge to London King's Cross, Liverpool Street, and Stansted Airport do not have onboard catering. CrossCountry services towards Peterborough, Leicester, and Birmingham New Street usually carry a limited trolley, so buying food at Station Square or M&S Simply Food before boarding is strongly advised."
+  },
+  "onboardOperators": ["crosscountry"],
+  "faqs": [
+    {
+      "question": "Is there a pub inside Cambridge Railway Station?",
+      "answer": "Yes. The Old Ticket Office is located inside the historic Cambridge Station building (with a Platform 4 takeaway coffee hatch), and The Station Tavern (Young's) sits 1 minute outside on Station Square, open from 09:00 to 23:00 daily."
+    },
+    {
+      "question": "Where is the cheapest meal deal at Cambridge Station?",
+      "answer": "Tesco Express at 4 Station Square (1 minute outside the main exit, open until 23:00) offers the cheapest meal deal at £3.85 with a Clubcard (£4.25 without), beating WHSmith's concourse meal deal (£5.49–£6.99)."
+    },
+    {
+      "question": "What food is past the ticket barriers at Cambridge Station?",
+      "answer": "Upper Crust sits directly on Platform 1 past the ticket barriers for freshly baked baguettes and coffee, and The Old Ticket Office also runs a Platform 4 takeaway hatch."
+    },
+    {
+      "question": "What coffee shops are at Cambridge Station?",
+      "answer": "You have Costa Coffee on the concourse, plus Pret A Manger, Caffè Nero, and GAIL's Bakery all clustered 1 minute outside the main entrance on Station Square."
+    }
+  ]
+}

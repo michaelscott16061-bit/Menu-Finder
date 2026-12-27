@@ -1,0 +1,188 @@
+{
+  "slug": "london-kings-cross",
+  "name": "London King's Cross",
+  "shortName": "London King's Cross",
+  "city": "London",
+  "group": "london",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "The airy Western Concourse at London King's Cross packs in strong grab-and-go and sit-down dining for East Coast Main Line travellers, anchored by Fuller's Grade I-listed Parcel Yard pub, GAIL's Bakery, Pret A Manger, Wasabi, Greggs and M&S Simply Food. Travel-hub markups apply across chain outlets, though Little Waitrose, Boots and Greggs keep pre-train costs manageable.",
+  "quickFacts": {
+    "cheapestCoffee": "Greggs / Pret A Manger · from £2.55–£3.60",
+    "cheapestCoffeeNum": 2.55,
+    "cheapestBreakfast": "Greggs / Boots · from £1.70–£3.95",
+    "cheapestBreakfastNum": 1.70,
+    "cheapestMealDealNum": 4.99,
+    "bestSitDown": "The Parcel Yard (Fuller's Pub & Restaurant)",
+    "lateEarlyNotes": "Greggs, Pret & Costa open from ~5:30am–6:00am; The Parcel Yard opens 8:00am–11:00pm"
+  },
+  "outlets": [
+    {
+      "name": "The Parcel Yard",
+      "category": "Pub",
+      "location": "Western Concourse (Mezzanine & Ground, next to Platform 9)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Grade I-listed Fuller's pub across two floors with seasonal British mains, brunch and real ales"
+    },
+    {
+      "name": "GAIL's Bakery",
+      "category": "Bakery",
+      "location": "Western Concourse (Mezzanine Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "gails-bakery",
+      "note": "Fresh sourdough sandwiches, pastries and specialty coffee above the main departure boards"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Western Concourse (Ground & Mezzanine)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Fast queue turnover for hot baguettes, wraps, salads and organic coffee"
+    },
+    {
+      "name": "Wasabi",
+      "category": "Grab & Go",
+      "location": "Unit M6, Western Concourse (Mezzanine Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "wasabi",
+      "note": "Freshly packed sushi sets and hot katsu curry bowls ideal for long LNER journeys"
+    },
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Main Concourse (near Platforms 0–8)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Cheapest hot bakes, sausage rolls and breakfast roll deals inside the terminus"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Freshly baked filled baguettes open from 7am until 10pm most days"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Reliable early-morning espresso, toasties and pastries right by the departure boards"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Western Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Espresso bar with iced drinks and grab-and-go breakfast rolls"
+    },
+    {
+      "name": "The Pasty Shop",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Hot Cornish pasties and savoury slices that travel well on East Coast services"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Western Concourse (Ground Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Well-stocked food hall for sandwiches, salads, snacks and cold drinks before boarding"
+    },
+    {
+      "name": "Little Waitrose",
+      "category": "Grab & Go",
+      "location": "Western Concourse (Ground Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "waitrose-meal-deal",
+      "note": "Waitrose £5.00 meal deal (and free myWaitrose hot drink with purchase) right inside the station"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Western Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "London meal deal from £4.99 — cheapest three-item lunch combo on the concourse"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Western Concourse & Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Convenient for late-evening snacks and drinks, though meal deals carry a steep station markup"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll (Greggs)",
+      "stationPrice": "£1.70",
+      "highStreetPrice": "£1.35",
+      "markupNote": "+26% travel-hub tier"
+    },
+    {
+      "item": "Filled Baguette (Upper Crust / Pret)",
+      "stationPrice": "£5.99–£7.49",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "Upper Crust travel-hub pricing runs higher than Pret"
+    },
+    {
+      "item": "Regular Latte (Costa / Starbucks / Pret)",
+      "stationPrice": "£3.75–£4.45",
+      "highStreetPrice": "£3.35–£3.95",
+      "markupNote": "+10–15% station surcharge; Greggs around £2.55"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / Little Waitrose / WHSmith)",
+      "stationPrice": "£4.99–£6.99",
+      "highStreetPrice": "£3.99–£5.00",
+      "markupNote": "Boots (£4.99) and Little Waitrose (£5.00) beat WHSmith (£5.99–£6.99)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food outlets beyond the ticket barriers on Platforms 0–11. Buy all food and drinks on the Western Concourse or Mezzanine before heading through the gates.",
+    "quickDash": "For a 5-minute dash to LNER platforms 0–8, Greggs, Boots and M&S Simply Food sit directly on the concourse level. Note that LEON inside King's Cross closed, with the nearest open LEON a 3-minute walk away in Pancras Square.",
+    "onboardNote": "LNER Azuma trains feature a Café Bar in Coach C (or at-seat QR ordering via Let's Eat At Your Seat) with hot bacon rolls, toasties and drinks, while First Class tickets include complimentary dining. Bringing a Little Waitrose or M&S picnic from the concourse still saves £4–£8 in Standard."
+  },
+  "onboardOperators": ["lner"],
+  "faqs": [
+    {
+      "question": "What food options are inside London King's Cross?",
+      "answer": "Inside the Western Concourse and Mezzanine you'll find The Parcel Yard pub, GAIL's Bakery, Pret A Manger, Wasabi, Greggs, Upper Crust, The Pasty Shop, Costa Coffee, Starbucks, M&S Simply Food, Little Waitrose, Boots and WHSmith. Pancras Square and Coal Drops Yard are also a 2–5 minute walk outside."
+    },
+    {
+      "question": "Are Greggs, Costa or Pret prices higher at London King's Cross?",
+      "answer": "Yes. Expect London travel-hub pricing across chains: a Greggs sausage roll is around £1.70 (versus £1.35 standard high street), and coffees at Costa, Starbucks and Pret carry a 10–15% station markup."
+    },
+    {
+      "question": "Is there a pub inside London King's Cross?",
+      "answer": "Yes. The Parcel Yard is a two-floor Fuller's pub built into the Grade I-listed station building beside Platform 9 and the Platform 9¾ photo spot, serving real ales, brunch, lunch and dinner."
+    },
+    {
+      "question": "Is there a supermarket meal deal at London King's Cross?",
+      "answer": "Yes — King's Cross has three supermarket/high-street options on the concourse: Boots (from £4.99), Little Waitrose (£5.00 meal deal) and M&S Simply Food (£6.99 London travel deal), all offering better value than WHSmith."
+    }
+  ]
+}

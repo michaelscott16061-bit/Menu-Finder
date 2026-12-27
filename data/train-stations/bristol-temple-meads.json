@@ -1,0 +1,143 @@
+{
+  "slug": "bristol-temple-meads",
+  "name": "Bristol Temple Meads",
+  "shortName": "Bristol Temple Meads",
+  "city": "Bristol",
+  "group": "regional-hub",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Bristol Temple Meads is Isambard Kingdom Brunel's Grade I-listed gateway to the South West, serving GWR expresses to London Paddington and CrossCountry intercity trains. Inside the station, M&S Simply Food, Café Local (on the platforms), Costa Coffee, Starbucks, The Pasty Shop and WHSmith handle quick provisions, while just underneath the station arches sits Hart's Bakery — widely regarded as one of the finest independent station bakeries in Britain — and JD Wetherspoon's The Knights Templar is a 2-minute walk across Temple Quay.",
+  "quickFacts": {
+    "cheapestCoffee": "The Knights Templar Wetherspoon (2 min walk) / Café Local / Hart's Bakery · from £1.56–£3.60",
+    "cheapestCoffeeNum": 1.56,
+    "cheapestBreakfast": "Hart's Bakery / The Pasty Shop / M&S · from £3.50–£5.50",
+    "cheapestBreakfastNum": 3.50,
+    "cheapestMealDealNum": 5.49,
+    "bestSitDown": "The Knights Templar (Wetherspoon, 2 min walk) / Hart's Bakery (Arch 35, Tue–Sat)",
+    "lateEarlyNotes": "Main entrance opens 04:30–01:45 Mon–Fri (05:30 Sat, 07:00 Sun); Café Local on Platforms 4/5 & 10/12 opens 06:00–20:00/21:00 (08:00 Sun); Hart's Bakery opens Tue–Sat 07:00–15:00 (closed Sun–Mon); The Knights Templar Wetherspoon opens 07:00–00:00 Mon–Sat (08:00 Sun)"
+  },
+  "outlets": [
+    {
+      "name": "Hart's Bakery",
+      "category": "Bakery",
+      "location": "Arch 35, Lower Approach Road (directly beneath station entrance)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Cult Bristol sourdough bakery (Tue–Sat 07:00–15:00, closed Sun–Mon) famous for warm sausage rolls, custard tarts, daily hot lunches and speciality coffee"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse / Booking Hall",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Best inside-station chiller selection for fresh sandwiches, salads, snacks and drinks before GWR or CrossCountry journeys"
+    },
+    {
+      "name": "Café Local",
+      "category": "Coffee",
+      "location": "Beyond Ticket Barriers (Platforms 4/5 & Platforms 10/12)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Highly rated platform-side cafés (06:00–20:00/21:00 Mon–Sat, 08:00–20:00 Sun) serving barista coffee, hot paninis and pastries right beside the trains"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse / Platform 3",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Familiar espresso drinks, toasted sandwiches and breakfast baps for early London Paddington commuters"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse / Station Approach",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Full Starbucks coffee, cold brew and grab-and-go food range"
+    },
+    {
+      "name": "The Pasty Shop",
+      "category": "Bakery",
+      "location": "Main Concourse / Platform 3",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Hot West Country Cornish pasties, sausage rolls and vegan slices"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse & Platform Subway",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Early-to-late newsagent stocking cold drinks, snacks and travel meal deals (£5.49–£6.49)"
+    },
+    {
+      "name": "The Knights Templar (JD Wetherspoon)",
+      "category": "Pub",
+      "location": "1 The Square, Temple Quay (2-minute walk outside station)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Closest full pub and sit-down dining to Temple Meads; opens 07:00–00:00 Mon–Sat (08:00 Sun) for cheap breakfasts, free-refill coffee and pints"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll / Pasty (Hart's Bakery / The Pasty Shop)",
+      "stationPrice": "£4.20–£5.75",
+      "highStreetPrice": "£3.50–£4.75",
+      "markupNote": "Hart's Bakery under Arch 35 is artisan quality at fair local prices; The Pasty Shop inside carries a ~15–20% station uplift"
+    },
+    {
+      "item": "Regular Coffee (Café Local / Costa / Starbucks)",
+      "stationPrice": "£3.60–£4.50",
+      "highStreetPrice": "£3.40–£4.05",
+      "markupNote": "+10–15% station surcharge inside; Wetherspoon The Knights Templar (2 mins away) does £1.56 free-refill coffee"
+    },
+    {
+      "item": "Full Cooked Breakfast (The Knights Templar Wetherspoon)",
+      "stationPrice": "£5.99–£7.99",
+      "highStreetPrice": "£5.99–£7.50",
+      "markupNote": "Zero station markup just 2 minutes outside in Temple Quay"
+    },
+    {
+      "item": "Station Meal Deal (WHSmith / M&S Simply Food)",
+      "stationPrice": "£5.49–£6.50",
+      "highStreetPrice": "£3.95–£4.50",
+      "markupNote": "No Boots or Sainsbury's inside Temple Meads — WHSmith (£5.49–£6.49) and M&S (£6.50) are the main inside-station meal deals"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Bristol Temple Meads is one of the better regional hubs once you pass the ticket gates: Café Local operates platform-side units on Platforms 4/5 and Platforms 10/12 (open from 06:00 Mon–Sat, 08:00 Sun), plus Costa Coffee and The Pasty Shop sit along Platform 3.",
+    "quickDash": "If travelling Tuesday to Saturday between 07:00 and 15:00 with 10+ minutes to spare, duck down Lower Approach Road to Arch 35 for Hart's Bakery — it beats every chain in the station. On Sundays or evenings, head 2 minutes across to Temple Quay for The Knights Templar Wetherspoon or grab M&S Simply Food in the booking hall.",
+    "onboardNote": "GWR Intercity Express Trains (IETs) to London Paddington run a limited trolley/Pullman service (no full buffet counter on most services), and CrossCountry trains frequently run with minimal or no trolley catering — buying food at Temple Meads before boarding is strongly recommended."
+  },
+  "onboardOperators": ["gwr", "crosscountry"],
+  "faqs": [
+    {
+      "question": "Is there food past the ticket barriers at Bristol Temple Meads?",
+      "answer": "Yes. Café Local operates well-reviewed platform cafés on Platforms 4/5 and Platforms 10/12 (06:00–20:00/21:00 Mon–Sat, 08:00–20:00 Sun), and Costa Coffee and The Pasty Shop are accessible along the Platform 3 concourse."
+    },
+    {
+      "question": "Where is Hart's Bakery at Bristol Temple Meads?",
+      "answer": "Hart's Bakery is tucked directly beneath the station at Arch 35, Lower Approach Road (about a 2-minute walk down from the main entrance). It opens Tuesday to Saturday 7am–3pm (closed Sunday and Monday) and is famous for sausage rolls, pastries and hot daily specials."
+    },
+    {
+      "question": "Is there a pub inside or near Bristol Temple Meads?",
+      "answer": "With Bonapartes no longer trading as a station pub, the closest full pub is JD Wetherspoon's The Knights Templar at 1 The Square, Temple Quay — a flat 2-minute walk from the station entrance, open 7am–midnight (8am Sunday)."
+    },
+    {
+      "question": "Is there a supermarket meal deal inside Bristol Temple Meads?",
+      "answer": "There is no Boots, Sainsbury's or Tesco inside Temple Meads itself, so M&S Simply Food (£6.50 regional travel deal) and WHSmith (£5.49–£6.49) are the main inside-station grab-and-go meal options."
+    }
+  ]
+}

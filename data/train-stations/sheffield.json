@@ -1,0 +1,152 @@
+{
+  "slug": "sheffield",
+  "name": "Sheffield Station",
+  "shortName": "Sheffield",
+  "city": "Sheffield",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "Sheffield Midland Station is a major CrossCountry, TransPennine Express, East Midlands Railway and Northern hub best known to rail travellers for The Sheffield Tap—an award-winning Grade II listed pub and on-site microbrewery right on Platform 1B. Alongside the Tap, the concourse and platforms offer M&S Simply Food, Burger King, Upper Crust, Starbucks, Costa Coffee, WHSmith, Coffee Room Sheffield and Cafe Local, with no automatic ticket barriers restricting movement.",
+  "quickFacts": {
+    "cheapestCoffee": "Upper Crust / Coffee Room Sheffield · from £3.20–£3.65",
+    "cheapestCoffeeNum": 3.20,
+    "cheapestBreakfast": "Upper Crust (breakfast baguette) / M&S Simply Food · from £3.50–£5.25",
+    "cheapestBreakfastNum": 3.50,
+    "cheapestMealDealNum": 5.49,
+    "bestSitDown": "The Sheffield Tap (Platform 1B pub & microbrewery) / Burger King",
+    "lateEarlyNotes": "Upper Crust opens from 5:00am Mon–Fri and Coffee Room Sheffield from 5:45am; Burger King serves until 9:00pm (10:00pm Sat) and The Sheffield Tap stays open until 11:00pm Sun–Thu and midnight Fri–Sat"
+  },
+  "outlets": [
+    {
+      "name": "The Sheffield Tap",
+      "category": "Pub",
+      "location": "Platform 1B (Former 1904 Edwardian First-Class Refreshment & Dining Rooms)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "CAMRA Three-Star historic railway pub with its own on-site Tapped Brew Co. microbrewery, 11 cask handpumps, craft kegs, 200+ bottled beers and pork pies/bar snacks; open 11am–11pm Sun–Thu, 10am–midnight Fri–Sat"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Sheaf Street Entrance)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Primary supermarket-style grab-and-go stop in Sheffield Station for sandwiches, salads, snacks and wine/beer for onward journeys"
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Main Concourse (Sheaf Street)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Main hot fast-food option inside the station with seating; open 9am–9pm Sun–Fri and 8am–10pm Sat"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Earliest opening bakery in the station (5:00am Mon–Fri, 7:00am Sat, 8:00am Sun) for hot breakfast baguettes and coffee"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Concourse coffee shop open from 6:00am Mon–Fri (7:00am Sat, 8:00am Sun) until 7:00pm"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Platforms 2–5 / Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Handy platform-side Costa serving hot drinks, toasties and pastries right by the busy through-platforms"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Newsagent and travel essentials with standard WHSmith rail meal deals (£5.49–£6.49)"
+    },
+    {
+      "name": "Coffee Room Sheffield",
+      "category": "Coffee",
+      "location": "Main Concourse / Sheaf Street Side",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Well-reviewed station coffee bar open 5:45am–6:00pm Mon–Fri (8am Sat, 10am Sun) for quick espresso and pastries"
+    },
+    {
+      "name": "Cafe Local",
+      "category": "Coffee",
+      "location": "Platforms / Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Highly rated independent-feel station café serving barista coffee, sandwiches and bakes 6am–8pm Sun–Fri (7am–8pm Sat)"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (The Sheffield Tap)",
+      "stationPrice": "£4.40–£6.20",
+      "highStreetPrice": "£4.00–£5.60",
+      "markupNote": "House Tapped Brew Co. cask ales brewed on-site are among the best-value station pints in the UK"
+    },
+    {
+      "item": "Regular Latte (Starbucks / Costa / Coffee Room)",
+      "stationPrice": "£3.85–£4.45",
+      "highStreetPrice": "£3.45–£4.00",
+      "markupNote": "+10–15% rail-station markup on major coffee chains"
+    },
+    {
+      "item": "Filled Baguette (Upper Crust)",
+      "stationPrice": "£5.45–£6.75",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "+15–20% station premium; opens from 5:00am for early London EMR trains"
+    },
+    {
+      "item": "Rail Meal Deal (WHSmith / M&S Simply Food)",
+      "stationPrice": "£5.49–£6.99",
+      "highStreetPrice": "£3.75–£4.50",
+      "markupNote": "No Sainsbury's or Boots inside the station, so WHSmith (£5.49–£6.49) is the cheapest bundled meal deal"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Sheffield Station has no automatic ticket barriers—the footbridge linking Sheaf Square to the Supertram stop is an open thoroughfare—so you can walk freely between the main concourse, The Sheffield Tap on Platform 1B, Costa on Platforms 2–5 and Cafe Local without passing gates (though ticket checks occur on trains and occasionally at peak times).",
+    "quickDash": "For a 2-minute grab before boarding, hit M&S Simply Food or Upper Crust on the main concourse, or use Costa Coffee right on the Platform 2–5 island if you are changing between CrossCountry and TransPennine Express services.",
+    "onboardNote": "CrossCountry and TransPennine Express run trolley catering on many Sheffield services, while EMR Intercity trains to London St Pancras have a café/trolley service and First Class Lounge on Platform 5. Because there is no Greggs inside the station, grab value food at M&S Simply Food or walk 5 minutes up Howard Street if you have a longer wait."
+  },
+  "onboardOperators": ["crosscountry", "transpennine-express"],
+  "faqs": [
+    {
+      "question": "Where is The Sheffield Tap located at Sheffield Station?",
+      "answer": "The Sheffield Tap sits directly on Platform 1B in the restored 1904 Edwardian first-class refreshment and dining rooms, with entrances from both the platform and the street/concourse side. It has its own on-site microbrewery (Tapped Brew Co.) and is open 11am–11pm Sun–Thu and 10am–midnight Fri–Sat."
+    },
+    {
+      "question": "Does Sheffield Station have ticket barriers separating the shops from platforms?",
+      "answer": "No. Sheffield is an open station with no automatic ticket gates, so passengers and visitors can freely access The Sheffield Tap (Platform 1B), Costa Coffee (Platforms 2–5) and all main concourse outlets."
+    },
+    {
+      "question": "Is there hot fast food or a Greggs inside Sheffield Station?",
+      "answer": "Sheffield Station has a Burger King on the main concourse (open 9am–9pm Sun–Fri, 8am–10pm Sat) plus hot baguettes from Upper Crust, but there is no Greggs inside the station itself (the nearest Greggs is a short walk into Sheffield city centre)."
+    },
+    {
+      "question": "What is open for early-morning trains at Sheffield Station?",
+      "answer": "Upper Crust opens at 5:00am Monday to Friday for breakfast baguettes and coffee, followed by Coffee Room Sheffield at 5:45am and Starbucks and Cafe Local at 6:00am."
+    }
+  ]
+}

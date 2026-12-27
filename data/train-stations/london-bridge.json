@@ -1,0 +1,197 @@
+{
+  "slug": "london-bridge",
+  "name": "London Bridge",
+  "shortName": "London Bridge",
+  "city": "London",
+  "group": "london",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Following its huge modern redevelopment, London Bridge boasts a bright, spacious Lower Concourse and Stainer Street arcade lined with Greggs, LEON, Pret A Manger, GAIL's Bakery, Caffè Nero, M&S Simply Food and Boots — plus Honest Burgers, Farmer J, Pizza Pilgrims, Wasabi and Borough Market right outside the arches. Greggs and Boots keep concourse prices down despite typical London station markups.",
+  "quickFacts": {
+    "cheapestCoffee": "Greggs / Pret A Manger · from £2.55–£3.60",
+    "cheapestCoffeeNum": 2.55,
+    "cheapestBreakfast": "Greggs / M&S Simply Food · from £1.70–£3.95",
+    "cheapestBreakfastNum": 1.70,
+    "cheapestMealDealNum": 4.99,
+    "bestSitDown": "Honest Burgers / Pizza Pilgrims / Comptoir Libanais (Station Arches)",
+    "lateEarlyNotes": "Greggs, Pret & M&S open from ~5:30am–6:00am; Stainer Street arches & Borough Market pubs open until 11:00pm"
+  },
+  "outlets": [
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Lower Concourse (Main Retail Hall)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Cheapest sausage rolls, bakes and breakfast roll deals inside London Bridge"
+    },
+    {
+      "name": "GAIL's Bakery",
+      "category": "Bakery",
+      "location": "Lower Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "gails-bakery",
+      "note": "Artisan sourdough sandwiches, cinnamon buns and specialty coffee inside the concourse"
+    },
+    {
+      "name": "LEON",
+      "category": "Fast Food",
+      "location": "Lower Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "leon",
+      "note": "Naturally fast rice boxes, grilled wraps and breakfast muffins before Thameslink or Southern trains"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Lower Concourse & Western Arcade",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Fast commuter coffee, baguettes and soups across multiple concourse points"
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "Lower Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian espresso, pastries and hot paninis with quick commuter service"
+    },
+    {
+      "name": "The Pasty Shop",
+      "category": "Bakery",
+      "location": "Lower Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Hot Cornish pasties and savoury bakes handy for late-evening commutes"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Lower Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Large commuter food hall for sandwiches, salads, bakery and dinner-for-tonight boxes"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Lower Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "London meal deal from £4.99 — cheapest three-item lunch combo inside the concourse"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Lower Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Drinks and snacks open early to late, though pricier than Boots"
+    },
+    {
+      "name": "Honest Burgers",
+      "category": "Sit-Down",
+      "location": "Bermondsey Street / Station Arches (2 mins from concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "honest-burger",
+      "note": "British beef and plant burgers with rosemary salted chips steps from the station arches"
+    },
+    {
+      "name": "Farmer J",
+      "category": "Fast Food",
+      "location": "Station Arches / Tooley Street (1 min from concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "farmer-j",
+      "note": "Popular hot fieldtrays with chargrilled proteins, grains and seasonal veg"
+    },
+    {
+      "name": "Pizza Pilgrims",
+      "category": "Sit-Down",
+      "location": "Bermondsey Street / Station Arches",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pizza-pilgrims",
+      "note": "Fast Neapolitan sourdough pizzas right outside the station"
+    },
+    {
+      "name": "Wasabi",
+      "category": "Grab & Go",
+      "location": "Borough High Street / Station Exit",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "wasabi",
+      "note": "Fresh sushi sets and hot katsu curry right beside the station exit"
+    },
+    {
+      "name": "Comptoir Libanais",
+      "category": "Sit-Down",
+      "location": "Station Arches / London Bridge Street",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "comptoir-libanais",
+      "note": "Lebanese mezze, wraps and grilled flatbreads for sit-down or takeaway"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll (Greggs)",
+      "stationPrice": "£1.70",
+      "highStreetPrice": "£1.35",
+      "markupNote": "+26% travel-hub tier inside the Lower Concourse"
+    },
+    {
+      "item": "Filled Baguette / Sourdough Sandwich (Pret / GAIL's)",
+      "stationPrice": "£5.50–£7.25",
+      "highStreetPrice": "£4.75–£6.25",
+      "markupNote": "+15–20% station premium"
+    },
+    {
+      "item": "Regular Latte (Caffè Nero / Pret / GAIL's)",
+      "stationPrice": "£3.75–£4.45",
+      "highStreetPrice": "£3.35–£3.95",
+      "markupNote": "+10–15% surcharge; Greggs cheapest at ~£2.55"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / M&S / WHSmith)",
+      "stationPrice": "£4.99–£6.99",
+      "highStreetPrice": "£3.99–£4.50",
+      "markupNote": "Boots (£4.99 London tier) beats M&S (£6.99) and WHSmith (£5.99–£6.99)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food outlets up on the elevated platforms (Platforms 1–15) past the ticket gates — buy everything on the Lower Concourse before taking the escalators up.",
+    "quickDash": "Greggs, Pret, Boots and M&S sit centrally on the Lower Concourse right beneath the platform escalators. If you have 15+ minutes, Borough Market is a 3-minute walk from the Borough High Street exit for London's best street food.",
+    "onboardNote": "Thameslink, Southern and Southeastern services through London Bridge have no onboard catering, so pick up food and water on the Lower Concourse."
+  },
+  "onboardOperators": [],
+  "faqs": [
+    {
+      "question": "What food options are inside London Bridge?",
+      "answer": "Inside the modern Lower Concourse you'll find Greggs, GAIL's Bakery, LEON, Pret A Manger, Caffè Nero, The Pasty Shop, M&S Simply Food, Boots and WHSmith. Immediately outside under the arches are Honest Burgers, Farmer J, Pizza Pilgrims, Comptoir Libanais and Wasabi — plus Borough Market 3 minutes away."
+    },
+    {
+      "question": "Are Greggs, Caffè Nero or Pret prices higher at London Bridge?",
+      "answer": "Yes. Lower Concourse outlets use London travel-hub pricing, with Greggs sausage rolls around £1.70 (vs £1.35 standard) and coffees 10–15% pricier than suburban branches."
+    },
+    {
+      "question": "Is there a pub inside London Bridge?",
+      "answer": "There is no full pub inside the ticketed concourse itself, but several historic pubs sit within a 2–3 minute walk of the exits, including The Bunch of Grapes, The Shipwrights Arms and The George Inn on Borough High Street."
+    },
+    {
+      "question": "Is there a supermarket meal deal at London Bridge?",
+      "answer": "Yes. Boots on the Lower Concourse offers its £4.99 London meal deal, beating M&S Simply Food (£6.99 London travel deal) and WHSmith. There is also a Sainsbury's Local a 3-minute walk away on Tooley Street."
+    }
+  ]
+}

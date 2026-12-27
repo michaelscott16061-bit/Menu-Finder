@@ -1,0 +1,197 @@
+{
+  "slug": "birmingham-new-street",
+  "name": "Birmingham New Street",
+  "shortName": "Birmingham New Street",
+  "city": "Birmingham",
+  "group": "regional-hub",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Birmingham New Street is Britain's busiest interchange outside London, crowned by the Grand Central shopping and dining concourse directly above the platforms. Passengers can grab quick meal deals from Boots or M&S Simply Food on the main concourse, pick up pasties or Costa coffee beyond the ticket barriers, or take the escalator up to Grand Central for over 40 eateries including Pho, Mowgli, Five Guys, Comptoir Libanais, Pret A Manger and All Bar One.",
+  "quickFacts": {
+    "cheapestCoffee": "Greggs (Grand Central / nearby) / Costa · from £2.45–£3.95",
+    "cheapestCoffeeNum": 2.45,
+    "cheapestBreakfast": "Greggs / Boots / M&S · from £1.50–£3.99",
+    "cheapestBreakfastNum": 1.50,
+    "cheapestMealDealNum": 3.60,
+    "bestSitDown": "Pho / Mowgli / Comptoir Libanais (Grand Central) / All Bar One",
+    "lateEarlyNotes": "Concourse cafés and Boots/WHSmith open from ~06:00–07:00; Grand Central sit-down restaurants typically open 11:30–21:00/22:00 (earlier Sundays); The Briar Rose Wetherspoon on Bennetts Hill opens 07:00–00:00 (01:00 Fri–Sat)"
+  },
+  "outlets": [
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Concourse (before ticket barriers)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Best-value meal deal inside New Street (£3.60 with Advantage Card / £3.99 regular outside London), with strong vegan and gluten-free sandwich options"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse (before ticket barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Large travel-hub chiller range with salads, sandwiches, bakery and drinks for Avanti and CrossCountry journeys"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (before ticket barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Early-to-late snacks, drinks and travel meal deals next to the ticket office, though pricier than Boots"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Unpaid Concourse (near Spanish Steps entrance)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Full espresso bar, cold drinks and breakfast toasties on the unpaid concourse side"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Paid Concourse (beyond ticket barriers, by Platform 5b escalator)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Convenient post-barrier coffee and toastie stop when changing between Avanti and CrossCountry trains"
+    },
+    {
+      "name": "The Pasty Shop",
+      "category": "Bakery",
+      "location": "Paid Concourse (beyond ticket barriers, by Platform 7 escalator)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Hot Cornish pasties, sausage rolls and vegan slices right beside the platform escalators"
+    },
+    {
+      "name": "Camden Food Co.",
+      "category": "Grab & Go",
+      "location": "Paid Concourse (beyond ticket barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Fresh baguettes, wraps, salads and artisan coffee inside the ticketed lounge area"
+    },
+    {
+      "name": "Mi Casa Burritos",
+      "category": "Fast Food",
+      "location": "Paid Concourse (beyond ticket barriers, by Platform 9 escalator)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Made-to-order burritos, burrito bowls and nachos directly inside the paid concourse"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Grand Central (Upper Level, directly above concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Fast sandwiches, soups, porridge and organic coffee a 2-minute escalator ride above the platforms"
+    },
+    {
+      "name": "Five Guys",
+      "category": "Fast Food",
+      "location": "Grand Central (Upper Level)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "five-guys",
+      "note": "Freshly grilled custom burgers, Cajun fries and milkshakes with quick counter turnaround"
+    },
+    {
+      "name": "Pho",
+      "category": "Sit-Down",
+      "location": "Grand Central (Upper Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "pho",
+      "note": "Vietnamese noodle soups, curries and summer rolls with an almost entirely gluten-free menu"
+    },
+    {
+      "name": "Mowgli Street Food",
+      "category": "Sit-Down",
+      "location": "Grand Central (Upper Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "mowgli-street-food",
+      "note": "Popular Indian street-food small plates, tiffin boxes and curries overlooking the station atrium"
+    },
+    {
+      "name": "Comptoir Libanais",
+      "category": "Sit-Down",
+      "location": "Grand Central (Upper Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF", "H"],
+      "restaurantSlug": "comptoir-libanais",
+      "note": "Colourful Lebanese mezze, wraps, tagines and halal grilled mains right above the concourse"
+    },
+    {
+      "name": "All Bar One",
+      "category": "Pub",
+      "location": "Grand Central / New Street Station Concourse",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "all-bar-one",
+      "note": "Stylish station bar serving brunch, tapas, burgers, cocktails and draught beer; Wetherspoon's The Briar Rose is also a 4-minute walk on Bennetts Hill"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Hot Pasty / Sausage Roll (The Pasty Shop / Greggs nearby)",
+      "stationPrice": "£1.50–£5.75",
+      "highStreetPrice": "£1.35–£4.75",
+      "markupNote": "Paid-concourse Pasty Shop carries a ~15–20% station premium; Greggs in/by Grand Central is cheapest"
+    },
+    {
+      "item": "Filled Baguette / Wrap (Camden Food Co. / Pret)",
+      "stationPrice": "£5.25–£6.95",
+      "highStreetPrice": "£4.50–£5.75",
+      "markupNote": "+15–20% station surcharge inside the paid concourse vs Grand Central / city centre"
+    },
+    {
+      "item": "Regular Latte (Costa / Starbucks / Pret)",
+      "stationPrice": "£3.85–£4.50",
+      "highStreetPrice": "£3.40–£4.05",
+      "markupNote": "+10–15% station markup on concourse; Greggs coffee sits around £2.45"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / M&S / WHSmith)",
+      "stationPrice": "£3.60–£6.50",
+      "highStreetPrice": "£3.60–£4.50",
+      "markupNote": "Boots (£3.60 Advantage Card / £3.99 regular) beats WHSmith (£5.49–£6.49) and M&S regional travel deal (£6.50)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Unlike most UK hubs, Birmingham New Street has solid dining beyond the ticket barriers on the paid concourse: Costa Coffee (by Platform 5b escalator), The Pasty Shop (by Platform 7), Mi Casa Burritos (by Platform 9) and Camden Food Co. Note that New Street splits into Red, Blue and Yellow lounges — check your platform letter (A or B) before heading down.",
+    "quickDash": "If you have under 5 minutes between trains, stay inside the paid concourse for Costa, The Pasty Shop or Mi Casa Burritos. With 10–15 minutes, step through the barriers to Boots or M&S Simply Food, or head up the escalator to Grand Central for Pret or Five Guys.",
+    "onboardNote": "Avanti West Coast Pendolino services run an onboard Shop in Coach C (and complimentary First Class dining), while CrossCountry operates a much smaller trolley service (or none on busy legs) — stocking up at New Street is essential before a long CrossCountry trip."
+  },
+  "onboardOperators": ["avanti-west-coast", "crosscountry"],
+  "faqs": [
+    {
+      "question": "What food is available past the ticket barriers at Birmingham New Street?",
+      "answer": "Birmingham New Street has four main outlets beyond the ticket barriers on the paid concourse: Costa Coffee (near the Platform 5b escalator), The Pasty Shop (near Platform 7), Mi Casa Burritos (near Platform 9) and Camden Food Co."
+    },
+    {
+      "question": "What restaurants are in Grand Central above Birmingham New Street?",
+      "answer": "Grand Central sits directly above the station concourse with escalator and lift access to over 40 dining venues, including Pho, Mowgli Street Food, Comptoir Libanais, Five Guys, Pret A Manger, All Bar One, Nando's, Shake Shack and Haidilao."
+    },
+    {
+      "question": "Is there a Wetherspoon pub at Birmingham New Street?",
+      "answer": "There is no Wetherspoon inside the station concourse itself, though All Bar One is on-site. The nearest Wetherspoon is The Briar Rose on Bennetts Hill (open from 7am daily), a 4-minute walk from the Stephenson Street exit."
+    },
+    {
+      "question": "Where is the cheapest meal deal at Birmingham New Street?",
+      "answer": "Boots on the main unpaid concourse offers the cheapest meal deal at £3.60 with an Advantage Card (£3.99 without), significantly cheaper than WHSmith (£5.49–£6.49) and M&S Simply Food's regional travel-hub deal (£6.50)."
+    }
+  ]
+}

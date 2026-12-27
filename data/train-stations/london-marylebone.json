@@ -1,0 +1,161 @@
+{
+  "slug": "london-marylebone",
+  "name": "London Marylebone",
+  "shortName": "London Marylebone",
+  "city": "London",
+  "group": "london",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "London's smallest and calmest mainline terminus still covers every Chiltern Railways travel essential on its compact Edwardian concourse: The Victoria & Albert pub, Greggs, Pret A Manger, Starbucks, Upper Crust, Bagel Factory, Burger King, West Cornwall Pasty Co, M&S Simply Food and WHSmith. Station markups apply at bakery and coffee counters, with Greggs offering the cheapest hot bite.",
+  "quickFacts": {
+    "cheapestCoffee": "Greggs / Pret A Manger · from £2.55–£3.60",
+    "cheapestCoffeeNum": 2.55,
+    "cheapestBreakfast": "Greggs / M&S Simply Food · from £1.70–£3.95",
+    "cheapestBreakfastNum": 1.70,
+    "cheapestMealDealNum": 5.99,
+    "bestSitDown": "The Victoria & Albert Pub / The Landmark London (opposite)",
+    "lateEarlyNotes": "Greggs, Pret & M&S open from ~6:00am–6:30am; Victoria & Albert pub open until ~11:00pm"
+  },
+  "outlets": [
+    {
+      "name": "The Victoria & Albert",
+      "category": "Pub",
+      "location": "Main Concourse (Marylebone Station)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Classic station pub open since 1971 serving real ales, pints and hot pub classics before Chiltern departures"
+    },
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Cheapest sausage rolls, hot bakes, coffee and breakfast roll deals inside Marylebone"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Quickest grab-and-go sandwiches, salads and organic coffee before Oxford or Birmingham trains"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Freshly baked filled baguettes right beside the Chiltern ticket gates"
+    },
+    {
+      "name": "Bagel Factory",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "bagel-factory",
+      "note": "Toasted salt beef, smoked salmon and cream cheese bagels made fast to order"
+    },
+    {
+      "name": "West Cornwall Pasty Co.",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "west-cornwall-pasty-co",
+      "note": "Hot handmade Cornish pasties that stay warm for the journey north"
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Hot burgers, fries and breakfast rolls right on the concourse"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Espresso bar, iced coffees and pastries with seating overlooking the concourse"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Popular pre-train supermarket stop for sandwiches, salads, snacks and wine cans"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Open early to late for newspapers, bottled drinks and travel meal deals"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll (Greggs)",
+      "stationPrice": "£1.70",
+      "highStreetPrice": "£1.35",
+      "markupNote": "+26% travel-hub tier inside Marylebone"
+    },
+    {
+      "item": "Filled Baguette (Upper Crust / Pret)",
+      "stationPrice": "£5.99–£7.49",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "+20–30% station premium at Upper Crust"
+    },
+    {
+      "item": "Regular Latte (Starbucks / Pret)",
+      "stationPrice": "£3.75–£4.45",
+      "highStreetPrice": "£3.35–£3.95",
+      "markupNote": "+10–15% surcharge; Greggs cheapest at ~£2.55"
+    },
+    {
+      "item": "Supermarket Meal Deal (WHSmith / M&S Simply Food)",
+      "stationPrice": "£5.99–£6.99",
+      "highStreetPrice": "£3.95–£4.50",
+      "markupNote": "No Boots or Sainsbury's inside; Tesco Express is a 3-min walk on Melcombe Street"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food outlets beyond the ticket barriers on Platforms 1–6. Because Marylebone is so compact, you can walk from any concourse shop to your train in under 60 seconds.",
+    "quickDash": "Greggs, Pret and M&S Simply Food sit seconds from the gates. If you want a cheaper £3.60–£3.85 supermarket meal deal, nip 3 minutes outside to Tesco Express or Sainsbury's on Melcombe Street / Baker Street.",
+    "onboardNote": "Chiltern Railways services from London Marylebone (to Oxford, Bicester Village and Birmingham Moor Street) do not offer a buffet car or trolley service, so always buy food and drinks on the concourse before boarding."
+  },
+  "onboardOperators": [],
+  "faqs": [
+    {
+      "question": "What food options are inside London Marylebone?",
+      "answer": "Despite being London's smallest mainline terminus, Marylebone's concourse includes The Victoria & Albert pub, Greggs, Pret A Manger, Starbucks, Upper Crust, Bagel Factory, West Cornwall Pasty Co., Burger King, M&S Simply Food and WHSmith."
+    },
+    {
+      "question": "Are Greggs, Starbucks or Pret prices higher at London Marylebone?",
+      "answer": "Yes. Marylebone uses London travel-hub pricing: expect around £1.70 for a Greggs sausage roll (vs £1.35 standard) and 10–25% markups at Starbucks, Pret and Upper Crust."
+    },
+    {
+      "question": "Is there a pub inside London Marylebone?",
+      "answer": "Yes. The Victoria & Albert is a classic railway pub right on the concourse that has been serving Chiltern travellers since 1971, with real ales, lagers and hot pub meals."
+    },
+    {
+      "question": "Is there a supermarket meal deal at London Marylebone?",
+      "answer": "Inside the station you have M&S Simply Food (£6.99 London travel deal) and WHSmith (£5.99–£6.99). There is no Boots or Sainsbury's inside the concourse, though a Tesco Express sits 3 minutes outside on Melcombe Street."
+    }
+  ]
+}

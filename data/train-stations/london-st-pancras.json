@@ -1,0 +1,215 @@
+{
+  "slug": "london-st-pancras",
+  "name": "London St Pancras International",
+  "shortName": "London St Pancras",
+  "city": "London",
+  "group": "london",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "London's premier railway dining destination, combining upscale Eurostar-ready restaurants like Booking Office 1869, Hawksmoor and Searcys Champagne Bar with fast commuter staples including Pret A Manger, Greggs, Gail's Bakery and two M&S Simply Food branches. Expect a 15–35% travel-hub markup on bakery and coffee chains, though Greggs and Boots still offer solid value before security.",
+  "quickFacts": {
+    "cheapestCoffee": "Greggs / Pret A Manger · from £2.55–£3.60",
+    "cheapestCoffeeNum": 2.55,
+    "cheapestBreakfast": "Greggs / M&S Simply Food · from £1.70–£3.95",
+    "cheapestBreakfastNum": 1.70,
+    "cheapestMealDealNum": 4.99,
+    "bestSitDown": "Booking Office 1869 / Hawksmoor / St Pancras Bar & Brasserie",
+    "lateEarlyNotes": "Pret, Greggs & M&S open from ~5:30am–6:00am; Shake Shack and Booking Office 1869 open past midnight Thu–Sat"
+  },
+  "outlets": [
+    {
+      "name": "Booking Office 1869",
+      "category": "Sit-Down",
+      "location": "St Pancras Renaissance Hotel (Grand Entrance, Euston Road)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Reimagined Victorian ticket hall serving all-day brasserie dining and cocktails from 6:30am until midnight+"
+    },
+    {
+      "name": "St Pancras Bar & Brasserie (Searcys)",
+      "category": "Sit-Down",
+      "location": "Grand Terrace (Upper Concourse, overlooking Eurostar platforms)",
+      "priceTier": "£££",
+      "dietary": ["V", "GF"],
+      "restaurantSlug": null,
+      "note": "Europe's longest Champagne bar with press-for-Champagne buttons and seasonal British brasserie menu"
+    },
+    {
+      "name": "Hawksmoor St Pancras",
+      "category": "Sit-Down",
+      "location": "St Pancras Renaissance Building (Upper Level)",
+      "priceTier": "£££",
+      "dietary": ["GF"],
+      "restaurantSlug": "hawksmoor",
+      "note": "Award-winning steaks, seafood and classic cocktails in a grand heritage dining room"
+    },
+    {
+      "name": "The Betjeman Arms",
+      "category": "Pub",
+      "location": "Grand Terrace (Upper Concourse, near Platforms 1–4)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Spacious station pub with outdoor-style terrace seating, real ales, breakfasts and pub classics from 8am"
+    },
+    {
+      "name": "The Barrel Vault (Wetherspoon)",
+      "category": "Pub",
+      "location": "Main Arcade (Lower Level, Pancras Road side)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Best-value pints and cooked breakfasts inside the station, though pricier than suburban Wetherspoons"
+    },
+    {
+      "name": "The Breakfast Club",
+      "category": "Sit-Down",
+      "location": "Main Arcade (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "the-breakfast-club",
+      "note": "All-day brunch favourites including pancakes, Eggs Benedict and full fry-ups"
+    },
+    {
+      "name": "Carluccio's",
+      "category": "Sit-Down",
+      "location": "Main Arcade (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "carluccios",
+      "note": "Italian deli and sit-down pasta, antipasti and espresso right opposite Eurostar arrivals"
+    },
+    {
+      "name": "Shake Shack",
+      "category": "Fast Food",
+      "location": "Main Arcade (Lower Level, near Eurostar Departures)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "shake-shack",
+      "note": "Open 7:30am until midnight (1am Thu–Sat) with breakfast sandwiches until 10:30am and late-night burgers"
+    },
+    {
+      "name": "GAIL's Bakery",
+      "category": "Bakery",
+      "location": "Main Arcade (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "gails-bakery",
+      "note": "Artisan sourdough sandwiches, cinnamon buns and specialty coffee for a quality Eurostar picnic"
+    },
+    {
+      "name": "Blank Street Coffee",
+      "category": "Coffee",
+      "location": "Unit 47A, Main Arcade (Pancras Road side)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "blank-street-coffee",
+      "note": "Fast specialty espresso, iced matcha and seasonal drinks open from 6am Mon–Sat"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Arcade (Lower Level) & Eurostar Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Two branches including the main coffee and sandwich outlet past Eurostar security"
+    },
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Upper Concourse & Lower Level Arcade",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Two station shops offering the cheapest hot pastries and breakfast rolls before boarding"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Arcade (next to Eurostar Check-In) & Circle Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Go-to pre-Eurostar stop for picnic boxes, chilled wine, salads and bakery snacks"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Arcade (Lower Level)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "London meal deal from £4.99 beats WHSmith for a budget sandwich, snack and drink combo"
+    },
+    {
+      "name": "Joe & The Juice",
+      "category": "Coffee",
+      "location": "Main Arcade (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "joe-and-the-juice",
+      "note": "Freshly pressed juices, shakes and toasted flatbreads"
+    },
+    {
+      "name": "PAUL Le Café",
+      "category": "Bakery",
+      "location": "Main Arcade (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "paul-uk",
+      "note": "French viennoiserie, macarons and filled baguettes en route to Paris or Brussels"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll (Greggs)",
+      "stationPrice": "£1.70",
+      "highStreetPrice": "£1.35",
+      "markupNote": "+26% travel-hub tier (+10p over central London high street)"
+    },
+    {
+      "item": "Filled Baguette (Pret / PAUL)",
+      "stationPrice": "£5.50–£6.95",
+      "highStreetPrice": "£4.75–£5.75",
+      "markupNote": "+15–20% station premium"
+    },
+    {
+      "item": "Regular Latte (Costa / Blank Street / Pret)",
+      "stationPrice": "£3.80–£4.50",
+      "highStreetPrice": "£3.40–£4.00",
+      "markupNote": "+10–15% travel-hub surcharge; Greggs cheapest at ~£2.55"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / M&S / WHSmith)",
+      "stationPrice": "£4.99–£6.99",
+      "highStreetPrice": "£3.99–£4.50",
+      "markupNote": "Boots (£4.99 London tier) beats M&S (£6.99) and WHSmith (£5.99–£6.99)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "For domestic EMR, Southeastern and Thameslink platforms there are no food outlets past the ticket gates. Past Eurostar security and passport control, options shrink sharply to a busy Pret A Manger, The Station Pantry (snacks/drinks) and a small duty-free shop — plus complimentary catering in the Eurostar Premier Lounge.",
+    "quickDash": "Buy Eurostar picnic supplies from M&S Simply Food (right beside check-in) or Greggs before joining the passport queue, as queues at the departure-lounge Pret can be long. For EMR/Southeastern trains on the Upper Concourse, grab coffee at the upper Greggs or Costa.",
+    "onboardNote": "Eurostar Standard passengers can use Café Métropole on board (no alcohol limit restrictions on bringing your own snacks through security, though liquids rules are relaxed compared to airports). Eurostar Plus and Premier include at-seat meals; check our Eurostar menu guide before buying at the station."
+  },
+  "onboardOperators": ["eurostar"],
+  "faqs": [
+    {
+      "question": "What food options are inside London St Pancras International?",
+      "answer": "St Pancras has one of the best station dining line-ups in Europe, spanning Booking Office 1869, Hawksmoor, Searcys Champagne Bar, The Betjeman Arms and Wetherspoon's Barrel Vault alongside Shake Shack, GAIL's Bakery, Blank Street Coffee, Pret A Manger, Greggs, Carluccio's, The Breakfast Club, PAUL Le Café and two M&S Simply Food stores."
+    },
+    {
+      "question": "Are Greggs, Costa or Pret prices higher at London St Pancras?",
+      "answer": "Yes. St Pancras sits on the London travel-hub pricing tier: a Greggs sausage roll is around £1.70 versus £1.35 on the standard UK high street, and Pret, Costa and Starbucks add roughly 10–20% compared with suburban branches."
+    },
+    {
+      "question": "Is there a pub inside London St Pancras?",
+      "answer": "Yes — there are two main pubs inside the station. The Betjeman Arms sits on the Upper Concourse with a large terrace overlooking the platforms, while The Barrel Vault (JD Wetherspoon) on the Lower Level offers cheaper pints and breakfasts."
+    },
+    {
+      "question": "Is there a supermarket meal deal at London St Pancras?",
+      "answer": "Yes. Boots on the Main Arcade offers a London meal deal from £4.99, which is cheaper than WHSmith (£5.99–£6.99) and M&S Simply Food's London travel lunch deal (£6.99). M&S is right next to Eurostar check-in for easy pre-train picnics."
+    }
+  ]
+}

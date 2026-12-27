@@ -1,0 +1,170 @@
+{
+  "slug": "newcastle",
+  "name": "Newcastle Central Station",
+  "shortName": "Newcastle Central",
+  "city": "Newcastle upon Tyne",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "Newcastle's Grade I listed East Coast Main Line hub pairs one of Britain's most striking station bars—The Centurion in the restored 1893 first-class waiting lounge—with a packed concourse line-up including Greggs, M&S Simply Food, Sainsbury's Local, Boots, Pret A Manger, Costa Coffee and Caffè Nero. Greggs and Sainsbury's Local keep commuter prices grounded, while LNER, TransPennine Express and CrossCountry all converge here.",
+  "quickFacts": {
+    "cheapestCoffee": "Greggs · from £2.45–£2.95",
+    "cheapestCoffeeNum": 2.45,
+    "cheapestBreakfast": "Greggs (bacon roll & coffee deal) · from £1.55–£3.20",
+    "cheapestBreakfastNum": 1.55,
+    "cheapestMealDealNum": 3.95,
+    "bestSitDown": "The Centurion (restored 1893 first-class lounge & deli)",
+    "lateEarlyNotes": "Pret A Manger opens from 5:30am Mon–Fri (7:00am Sat, 7:30am Sun) and Greggs from ~6:00am; The Centurion stays open until 10:30pm Sun–Mon, 11:00pm Tue–Thu and 11:30pm Fri–Sat"
+  },
+  "outlets": [
+    {
+      "name": "The Centurion",
+      "category": "Pub",
+      "location": "Main Concourse (Neville Street Side, Restored 1893 First-Class Lounge)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Lavish Victorian tiled former first-class lounge (later BTP cells) serving cask/keg pints, cocktails, deli plates and beer-battered fish & chips; open daily from 10am until 10:30pm–11:30pm"
+    },
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Unit 9, Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Home-city staple offering the cheapest coffee, sausage rolls, bakes and morning breakfast roll deals inside the station"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Units 5–7, Main Concourse (Neville Street)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Early-opening commuter hub (5:30am–8:30pm Mon–Fri, 7am–9pm Sat, 7:30am–8pm Sun) for fresh baguettes, porridge and organic coffee"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Well-stocked rail foodhall for salads, sandwiches, dine-in boxes and pre-train snacks for long LNER trips to London or Edinburgh"
+    },
+    {
+      "name": "Sainsbury's Local",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Cheapest supermarket meal deal in the station (~£3.95 with Nectar) plus bakery snacks and cold drinks"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Next to ATMs)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Reliable £4.25–£4.75 meal deals (with Advantage Card) plus travel essentials and chilled drinks"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Spacious concourse coffee shop with seating, hot toasties and breakfast baps"
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian-style espresso bar with paninis, pastries and relaxed seating before ticket barriers"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Books, magazines, travel essentials and grab-and-go meal deals (£5.49–£6.49)"
+    },
+    {
+      "name": "Pumpkin Café",
+      "category": "Coffee",
+      "location": "Main Concourse / Platform Concourse",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "pumpkin-cafe",
+      "note": "SSP station café serving hot breakfast rolls, sandwiches, pastries and barista coffee"
+    },
+    {
+      "name": "AMT Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "amt-coffee",
+      "note": "Fast Fairtrade espresso kiosk positioned for quick platform dashes"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll (Greggs)",
+      "stationPrice": "£1.55",
+      "highStreetPrice": "£1.35",
+      "markupNote": "+15% travel-hub tier; still the cheapest hot snack in the station"
+    },
+    {
+      "item": "Supermarket Meal Deal (Sainsbury's / Boots / WHSmith)",
+      "stationPrice": "£3.95–£6.49",
+      "highStreetPrice": "£3.75–£4.25",
+      "markupNote": "Sainsbury's Local (£3.95 Nectar) and Boots (£4.25–£4.75) undercut WHSmith (£5.49–£6.49)"
+    },
+    {
+      "item": "Regular Latte (Costa / Caffè Nero / Pret)",
+      "stationPrice": "£3.90–£4.45",
+      "highStreetPrice": "£3.45–£4.00",
+      "markupNote": "+10–15% station surcharge; Greggs coffee is cheapest from ~£2.45"
+    },
+    {
+      "item": "Draught Pint (The Centurion)",
+      "stationPrice": "£5.20–£6.60",
+      "highStreetPrice": "£4.30–£5.80",
+      "markupNote": "Heritage station-bar pricing; Newcastle Tap across Neville Street offers 24 craft/cask lines if you have 20+ mins"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Almost all dining sits on the main concourse before the ticket barriers (and The Centurion is accessed from the concourse/Neville Street side). Once through the gates onto the platforms, options are limited to vending machines and the LNER First Class Lounge at the south end of Platform 3.",
+    "quickDash": "With 2 minutes to spare, grab a sausage roll or coffee at Greggs (Unit 9), a pre-packed meal deal at Sainsbury's Local, or an express flat white from AMT Coffee before scanning through the barriers.",
+    "onboardNote": "LNER Azuma trains to London King's Cross and Edinburgh feature a full Café Bar and at-seat ordering (with complimentary hot food in First Class), while TransPennine Express and CrossCountry offer lighter trolley services—stock up at M&S Simply Food or Greggs before long CrossCountry runs south."
+  },
+  "onboardOperators": ["lner", "transpennine-express", "crosscountry"],
+  "faqs": [
+    {
+      "question": "Is there a pub inside Newcastle Central Station?",
+      "answer": "Yes — The Centurion is located directly inside Newcastle Central Station in the Grade I listed 1893 first-class waiting lounge, serving draught pints, cocktails, deli dishes and fish and chips daily from 10am. The Newcastle Tap is also right across Neville Street."
+    },
+    {
+      "question": "Is there a Greggs inside Newcastle Central Station?",
+      "answer": "Yes. Greggs has a branch at Unit 9 on the main concourse (plus another just outside on Neville Street), making it the cheapest spot in the station for coffee (from ~£2.45) and breakfast rolls."
+    },
+    {
+      "question": "What food is available past the ticket barriers at Newcastle Central?",
+      "answer": "Very little — nearly every shop and café (Greggs, M&S Simply Food, Sainsbury's Local, Pret, Costa, Caffè Nero, Boots and WHSmith) is on the main concourse before the barriers, leaving only vending machines and the LNER First Class Lounge (Platform 3) airside of the gates."
+    },
+    {
+      "question": "What opens earliest at Newcastle Central Station?",
+      "answer": "Pret A Manger on the main concourse opens from 5:30am Monday to Friday (7:00am Saturday, 7:30am Sunday), closely followed by Greggs and Costa Coffee around 6:00am."
+    }
+  ]
+}

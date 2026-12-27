@@ -1,0 +1,179 @@
+{
+  "slug": "leeds-city",
+  "name": "Leeds City",
+  "shortName": "Leeds City",
+  "city": "Leeds",
+  "group": "regional-hub",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Leeds City is the busiest railway station in the North of England and one of the best-value regional hubs for travellers, combining an on-concourse JD Wetherspoon (opening at 6am Mon–Sat) with Greggs, LEON, McDonald's, Pret A Manger, Bagel Factory, Boots, Sainsbury's Local and M&S Simply Food. Just outside on New Station Street and Boar Lane, independent icons Laynes Espresso and Bundobust are a 2-minute walk away.",
+  "quickFacts": {
+    "cheapestCoffee": "Wetherspoons (free refills) / Greggs · from £1.56–£2.45",
+    "cheapestCoffeeNum": 1.56,
+    "cheapestBreakfast": "Greggs / Wetherspoons · from £1.45–£3.99",
+    "cheapestBreakfastNum": 1.45,
+    "cheapestMealDealNum": 3.60,
+    "bestSitDown": "Wetherspoons (North Concourse) / The Beer House / Bundobust (2 min walk)",
+    "lateEarlyNotes": "Wetherspoons on the North Concourse opens 06:00–00:00 Mon–Thu, 06:00–00:30 Fri–Sat and 07:30–00:00 Sun; Greggs, McDonald's and Sainsbury's open early for first LNER departures"
+  },
+  "outlets": [
+    {
+      "name": "Wetherspoons (Leeds City Station)",
+      "category": "Pub",
+      "location": "North Concourse (Main Concourse)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Opens 06:00–00:00 Mon–Thu (00:30 Fri–Sat, 07:30 Sun); unbeatable value for cooked breakfasts, free-refill coffee (~£1.56) and station pints"
+    },
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Cheapest hot breakfast rolls, sausage rolls, vegan bakes and coffee inside Leeds station"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Lowest-priced meal deal in the station at £3.60 with Advantage Card (£3.99 regular)"
+    },
+    {
+      "name": "Sainsbury's Local",
+      "category": "Grab & Go",
+      "location": "Main Concourse (near New Station Street)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Standard £3.95 meal deal (£5.50 Premium) plus snacks, fruit and cold drinks for LNER and TPE trips"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Upgraded sandwiches, salads, sushi and bakery right by the main ticket barriers"
+    },
+    {
+      "name": "LEON",
+      "category": "Fast Food",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "leon",
+      "note": "Fast hot rice boxes, grilled wraps and breakfast muffins with strong gluten-free and vegan options"
+    },
+    {
+      "name": "McDonald's",
+      "category": "Fast Food",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "mcdonalds",
+      "note": "Rare inside-station McDonald's serving Saver Menu breakfasts, burgers and McCafé coffee"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Freshly made baguettes, salads, hot soups and organic coffee steps from the main gateline"
+    },
+    {
+      "name": "Bagel Factory",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "bagel-factory",
+      "note": "Toasted filled bagels (salt beef, smoked salmon, breakfast bacon/egg) ready in minutes"
+    },
+    {
+      "name": "Nero Express (Caffè Nero)",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Quick-service Italian espresso bar, paninis and pastries for fast platform connections"
+    },
+    {
+      "name": "The Beer House",
+      "category": "Pub",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Station pub alternative to Wetherspoons with draught beers, burgers and pub classics right inside the concourse"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Open early to late for drinks and travel snacks, though pricier than Boots and Sainsbury's nearby"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll (Greggs)",
+      "stationPrice": "£1.45–£1.55",
+      "highStreetPrice": "£1.35",
+      "markupNote": "Modest ~10–15% regional station uplift; still far cheaper than any other hot bake"
+    },
+    {
+      "item": "Regular Coffee (Wetherspoons / Greggs / Nero Express)",
+      "stationPrice": "£1.56–£4.25",
+      "highStreetPrice": "£1.56–£3.85",
+      "markupNote": "Wetherspoons free-refill coffee (~£1.56) and Greggs (~£2.45) massively undercut branded coffee chains"
+    },
+    {
+      "item": "Full Breakfast / Hot Meal (Wetherspoons / LEON)",
+      "stationPrice": "£6.50–£10.50",
+      "highStreetPrice": "£5.99–£9.50",
+      "markupNote": "Leeds station Wetherspoon carries only a small city-centre/station uplift vs London terminals"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / Sainsbury's / WHSmith)",
+      "stationPrice": "£3.60–£6.49",
+      "highStreetPrice": "£3.60–£3.95",
+      "markupNote": "Boots (£3.60 Advantage Card) and Sainsbury's Local (£3.95) undercut WHSmith (£5.49–£6.49)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "All major food outlets sit on the unpaid North/Main Concourse before the ticket barriers; there are no full cafés on Platforms 0–17 once you pass the gateline (only occasional vending). Buy everything before scanning through.",
+    "quickDash": "For a 3-minute dash, Greggs, Pret, Boots and Sainsbury's Local all line the main concourse right opposite the barriers. With 20+ minutes to spare, step outside onto New Station Street for Laynes Espresso (cult speciality coffee and brunch) or 2 minutes further to Mill Hill for Bundobust (vegetarian Indian street food and craft beer).",
+    "onboardNote": "LNER Azuma trains to London King's Cross run a Café Bar in Coach C (and complimentary First Class dining), TransPennine Express runs a trolley on core routes, and CrossCountry has limited trolley service — Leeds's concourse value (Greggs, Sainsbury's, McDonald's, LEON) makes stocking up here a no-brainer."
+  },
+  "onboardOperators": ["lner", "transpennine-express", "crosscountry"],
+  "faqs": [
+    {
+      "question": "Is there a Wetherspoon inside Leeds train station?",
+      "answer": "Yes. JD Wetherspoon sits directly on the North Concourse inside Leeds City station, opening at 6am Monday to Saturday (7:30am Sunday) until midnight (12:30am Friday–Saturday) for cheap breakfasts, free-refill coffee and pints."
+    },
+    {
+      "question": "Does Leeds train station have a Greggs and McDonald's?",
+      "answer": "Yes — Leeds City is one of the few major UK stations with both Greggs and McDonald's directly on the main concourse, alongside LEON, Pret A Manger, Bagel Factory, Boots, Sainsbury's Local and M&S Simply Food."
+    },
+    {
+      "question": "Are there food shops past the ticket barriers at Leeds station?",
+      "answer": "No. All cafés, supermarkets, fast-food units and pubs are located before the ticket barriers on the main concourse, so grab your food and drinks before heading through to Platforms 0–17."
+    },
+    {
+      "question": "What are the best independent places to eat near Leeds station?",
+      "answer": "Just 2 minutes outside the New Station Street exit you'll find Laynes Espresso (speciality coffee and brunch), Friends of Ham (charcuterie and craft beer) and Bundobust on Mill Hill (vegetarian Indian street food and craft beer)."
+    }
+  ]
+}

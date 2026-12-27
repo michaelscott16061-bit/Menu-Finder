@@ -1,0 +1,152 @@
+{
+  "slug": "london-charing-cross",
+  "name": "London Charing Cross",
+  "shortName": "London Charing Cross",
+  "city": "London",
+  "group": "london",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Compact and right on the Strand, London Charing Cross focuses on fast commuter essentials — Pret A Manger, Costa Coffee, Upper Crust, M&S Simply Food, Boots and WHSmith — plus Platform 7 Bar & Restaurant in The Clermont hotel directly above the concourse. Station markups apply inside, though Villiers Street right beside the side exit is packed with high-street cafés, pubs and a Gordon's Wine Bar.",
+  "quickFacts": {
+    "cheapestCoffee": "Pret A Manger / Costa Coffee · from £3.50–£3.95",
+    "cheapestCoffeeNum": 3.50,
+    "cheapestBreakfast": "Boots / Pret A Manger · from £2.50–£4.50",
+    "cheapestBreakfastNum": 2.50,
+    "cheapestMealDealNum": 4.99,
+    "bestSitDown": "Platform 7 Bar & Restaurant (The Clermont) / Villiers Street (1 min)",
+    "lateEarlyNotes": "Upper Crust opens 7:00am–11:30pm Mon–Sat; Costa & Pret open early for Southeastern commuters"
+  },
+  "outlets": [
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Strand entrance)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Fastest pre-train coffee, baguettes, wraps and porridge right off the Strand"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Busy concourse coffee bar with toasties, pastries and early commuter hours"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Main Concourse (near Platforms 1–6)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Freshly baked filled baguettes open late until 11:30pm Mon–Sat (10:30pm Sun)"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Compact food hall for sandwiches, salads, bakery treats and chilled wine cans"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "London meal deal from £4.99 — cheapest three-item lunch combo inside the station"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Late-opening drinks and snacks, though pricier than Boots"
+    },
+    {
+      "name": "Platform 7 Bar & Restaurant (The Clermont)",
+      "category": "Sit-Down",
+      "location": "The Clermont Hotel (First Floor directly above Main Concourse)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Elegant Victorian hotel bar and restaurant ideal for pre-theatre supper or cocktails above the concourse"
+    },
+    {
+      "name": "The Ship & Shovell",
+      "category": "Pub",
+      "location": "Craven Passage (1 min from Villiers Street side exit)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Unique split-site traditional London pub tucked right beneath the station arches"
+    },
+    {
+      "name": "Wasabi",
+      "category": "Grab & Go",
+      "location": "34 Villiers Street (1 min from side exit)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "wasabi",
+      "note": "Sushi and hot katsu curry steps from the Embankment/Villiers Street exit"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Hot Pastry / Breakfast Roll (Upper Crust / Costa)",
+      "stationPrice": "£2.75–£5.25",
+      "highStreetPrice": "£2.25–£4.25",
+      "markupNote": "+15–25% central London station markup"
+    },
+    {
+      "item": "Filled Baguette (Upper Crust / Pret)",
+      "stationPrice": "£5.99–£7.49",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "Upper Crust carries a ~20–30% travel-hub premium"
+    },
+    {
+      "item": "Regular Latte (Costa / Pret)",
+      "stationPrice": "£3.75–£4.45",
+      "highStreetPrice": "£3.35–£3.95",
+      "markupNote": "+10–15% station surcharge"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / M&S / WHSmith)",
+      "stationPrice": "£4.99–£6.99",
+      "highStreetPrice": "£3.99–£4.50",
+      "markupNote": "Boots (£4.99 London tier) beats M&S (£6.99) and WHSmith (£5.99–£6.99)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food outlets beyond the ticket gates on Platforms 1–6. Because the concourse is small, every outlet sits within 30 seconds of the barriers.",
+    "quickDash": "For a 2-minute grab, M&S Simply Food, Upper Crust and Pret are directly in front of the gates. If you have 10+ minutes, step out the side exit onto Villiers Street for Wasabi, Five Guys, Gordon's Wine Bar and The Ship & Shovell.",
+    "onboardNote": "Southeastern services departing London Charing Cross (towards Kent and East Sussex) do not carry onboard catering trolleys, so buy food and drinks before boarding."
+  },
+  "onboardOperators": [],
+  "faqs": [
+    {
+      "question": "What food options are inside London Charing Cross?",
+      "answer": "Inside the compact Charing Cross concourse you'll find Pret A Manger, Costa Coffee, Upper Crust, M&S Simply Food, Boots and WHSmith, plus Platform 7 Bar & Restaurant in The Clermont hotel directly upstairs. Villiers Street right outside adds dozens of casual restaurants and pubs."
+    },
+    {
+      "question": "Are Costa, Pret or Upper Crust prices higher at London Charing Cross?",
+      "answer": "Yes. Concourse units at Charing Cross charge central London travel-hub pricing, adding roughly 10–25% over suburban high streets. Boots (£4.99 meal deal) is the best budget pick inside the station."
+    },
+    {
+      "question": "Is there a pub inside London Charing Cross?",
+      "answer": "There is no standalone pub on the main concourse, though Platform 7 Bar sits upstairs in The Clermont hotel and The Ship & Shovell pub is tucked into Craven Passage just 1 minute from the Villiers Street exit."
+    },
+    {
+      "question": "Is there a supermarket meal deal at London Charing Cross?",
+      "answer": "Yes. Boots on the concourse offers the £4.99 London meal deal, beating WHSmith (£5.99–£6.99) and M&S Simply Food's £6.99 London travel lunch deal."
+    }
+  ]
+}

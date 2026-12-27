@@ -1,0 +1,215 @@
+{
+  "slug": "london-victoria",
+  "name": "London Victoria",
+  "shortName": "London Victoria",
+  "city": "London",
+  "group": "london",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "London Victoria's dual concourse and adjoining Victoria Place Shopping Centre give Southern, Southeastern and Gatwick Express passengers huge choice, from an on-site JD Wetherspoon (open 6am) and Market Place Food Hall to LEON, Pret A Manger, Wasabi, McDonald's, KFC, Prezzo and Sainsbury's. Concourse coffee and bakery outlets add a 15–25% travel-hub markup, while Sainsbury's and Wetherspoon offer the keenest value.",
+  "quickFacts": {
+    "cheapestCoffee": "Wetherspoon / Pret A Manger · from £1.99–£3.60",
+    "cheapestCoffeeNum": 1.99,
+    "cheapestBreakfast": "Sainsbury's / Wetherspoon · from £2.20–£5.50",
+    "cheapestBreakfastNum": 2.20,
+    "cheapestMealDealNum": 3.95,
+    "bestSitDown": "Market Place Food Hall Victoria / Prezzo / Wetherspoons (Victoria Island)",
+    "lateEarlyNotes": "Wetherspoons opens 6:00am–12:00am Mon–Sat; Pret & McDonald's open early for Gatwick Express passengers"
+  },
+  "outlets": [
+    {
+      "name": "Wetherspoons (Victoria Station)",
+      "category": "Pub",
+      "location": "Unit 5, 1st Floor above WHSmith (Victoria Island, Brighton Side)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Opens at 6am Mon–Sat for cheap refillable coffee, cooked breakfasts and pints overlooking the concourse"
+    },
+    {
+      "name": "The Beer House",
+      "category": "Pub",
+      "location": "Main Concourse (near Platforms 1–7, Buckingham Palace Road side)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Two-level station pub with mezzanine seating, charging points and quick draught pints"
+    },
+    {
+      "name": "Market Place Food Hall Victoria",
+      "category": "Sit-Down",
+      "location": "Units 15–16, Victoria Place Shopping Centre (above concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Lively indoor street-food hall and bar with multiple global kitchens directly above the platforms"
+    },
+    {
+      "name": "Prezzo",
+      "category": "Sit-Down",
+      "location": "Victoria Place Shopping Centre",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "prezzo",
+      "note": "Sit-down Italian pasta, pizza and prosecco inside the station shopping centre"
+    },
+    {
+      "name": "LEON",
+      "category": "Fast Food",
+      "location": "Unit 25 Main Concourse & Victoria Place Shopping Centre",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "leon",
+      "note": "Two branches serving hot rice boxes, grilled wraps and breakfast muffins"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Concourse & Victoria Place",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Fastest pre-Gatwick Express coffee, baguettes and salads"
+    },
+    {
+      "name": "Wasabi",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "wasabi",
+      "note": "Freshly packed sushi sets and hot katsu curry bowls"
+    },
+    {
+      "name": "McDonald's",
+      "category": "Fast Food",
+      "location": "Victoria Place Shopping Centre (Upper Level)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "mcdonalds",
+      "note": "High-capacity kiosks for budget breakfasts, burgers and McCafé coffee"
+    },
+    {
+      "name": "KFC",
+      "category": "Fast Food",
+      "location": "Victoria Place Shopping Centre",
+      "priceTier": "£",
+      "dietary": ["V"],
+      "restaurantSlug": "kfc",
+      "note": "Fried chicken boxes, wraps and hot wings directly above the concourse"
+    },
+    {
+      "name": "Tortilla",
+      "category": "Fast Food",
+      "location": "Victoria Place Shopping Centre",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "tortilla",
+      "note": "Custom Californian burritos, tacos and naked burrito bowls"
+    },
+    {
+      "name": "Subway",
+      "category": "Fast Food",
+      "location": "Victoria Place Shopping Centre",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "subway",
+      "note": "Toasted footlong subs and breakfast melts for commuters"
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "Victoria Place (115 Buckingham Palace Road) & Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian espresso, pastries and toasted paninis"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse & Victoria Place",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Espresso drinks, iced teas and bakery bites"
+    },
+    {
+      "name": "Sainsbury's Local",
+      "category": "Grab & Go",
+      "location": "Main Concourse (near Victoria Place escalators)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Cheapest £3.95 standard meal deal (£5.50 Premium) at Victoria"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Wide range of sandwiches, salads, bakery treats and chilled drinks"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "London meal deal from £4.99 plus pharmacy and airport travel minis"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Hot Pastry / Breakfast Roll (Concourse Cafés / McDonald's)",
+      "stationPrice": "£2.20–£4.75",
+      "highStreetPrice": "£1.80–£3.95",
+      "markupNote": "+15–25% at concourse units; Victoria Place McDonald's stays close to central London pricing"
+    },
+    {
+      "item": "Filled Baguette / Sub (Pret / Subway)",
+      "stationPrice": "£5.25–£6.95",
+      "highStreetPrice": "£4.50–£5.75",
+      "markupNote": "+15–20% station premium on concourse grab-and-go"
+    },
+    {
+      "item": "Regular Latte (Caffè Nero / Starbucks / Pret)",
+      "stationPrice": "£3.75–£4.45",
+      "highStreetPrice": "£3.35–£3.95",
+      "markupNote": "+10–15% travel-hub surcharge; Wetherspoon refillable coffee from ~£1.99"
+    },
+    {
+      "item": "Supermarket Meal Deal (Sainsbury's / Boots / WHSmith)",
+      "stationPrice": "£3.95–£6.99",
+      "highStreetPrice": "£3.95–£4.50",
+      "markupNote": "Sainsbury's (£3.95) and Boots (£4.99) easily beat WHSmith (£5.99–£6.99)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food outlets beyond the ticket gates on either the Brighton side (Platforms 9–19) or the Kent side (Platforms 1–8). Buy all food before scanning through.",
+    "quickDash": "For a 3-minute dash to Gatwick Express (Platforms 13–14) or Southern trains, use Pret, Sainsbury's or M&S on the ground concourse. If you have 20+ minutes, head upstairs to Victoria Place (Market Place Food Hall) or cross the road to Nova Place (Wagamama, Nando's, Market Halls Victoria).",
+    "onboardNote": "Southern, Southeastern and Gatwick Express trains do not offer onboard catering trolleys or café bars, so grab your coffee and snacks before boarding."
+  },
+  "onboardOperators": [],
+  "faqs": [
+    {
+      "question": "What food options are inside London Victoria?",
+      "answer": "Victoria combines concourse staples (LEON, Pret A Manger, Wasabi, Sainsbury's Local, M&S Simply Food, Boots, WHSmith, Wetherspoons and The Beer House) with Victoria Place Shopping Centre directly upstairs (Market Place Food Hall, McDonald's, KFC, Prezzo, Tortilla, Subway, Caffè Nero and Starbucks). Nova Place (Wagamama, Nando's, Market Halls) is also 2 minutes outside."
+    },
+    {
+      "question": "Are Pret, Starbucks or Caffè Nero prices higher at London Victoria?",
+      "answer": "Yes. Concourse branches charge London travel-hub pricing, adding roughly 10–20% compared with suburban high streets. Sainsbury's Local (£3.95 meal deal) and Wetherspoon's upstairs pub offer the best value inside the station."
+    },
+    {
+      "question": "Is there a pub inside London Victoria?",
+      "answer": "Yes — there are two pubs inside the station. JD Wetherspoon sits on the first floor of Victoria Island above WHSmith (opening at 6am Mon–Sat), and The Beer House is on the main concourse near Platforms 1–7."
+    },
+    {
+      "question": "Is there a supermarket meal deal at London Victoria?",
+      "answer": "Yes. Sainsbury's Local on the concourse offers the £3.95 standard meal deal (£5.50 Premium), and Boots has its £4.99 London meal deal — both far cheaper than WHSmith."
+    }
+  ]
+}

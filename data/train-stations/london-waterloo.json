@@ -1,0 +1,215 @@
+{
+  "slug": "london-waterloo",
+  "name": "London Waterloo",
+  "shortName": "London Waterloo",
+  "city": "London",
+  "group": "london",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Britain's busiest railway station combines a packed main concourse and balcony (Greggs, Pret, LEON, Wasabi, Upper Crust, M&S Simply Food, Boots) with The Sidings beneath Platforms 20–24, home to the world's largest BrewDog bar, Wetherspoon's The Lion & the Unicorn, Nando's and Sainsbury's Local. Budget travellers can skip station markups via Sainsbury's Local or the early-opening Greggs on the lower concourse.",
+  "quickFacts": {
+    "cheapestCoffee": "Greggs / Pret A Manger · from £2.55–£3.60",
+    "cheapestCoffeeNum": 2.55,
+    "cheapestBreakfast": "Greggs / Sainsbury's · from £1.70–£3.95",
+    "cheapestBreakfastNum": 1.70,
+    "cheapestMealDealNum": 3.95,
+    "bestSitDown": "BrewDog Waterloo / Nando's / Wetherspoon The Lion & the Unicorn",
+    "lateEarlyNotes": "Greggs opens 5:00am Mon–Wed; Pret opens 6:00am–10:00pm; BrewDog & Wetherspoon open late"
+  },
+  "outlets": [
+    {
+      "name": "BrewDog Waterloo",
+      "category": "Pub",
+      "location": "The Sidings (Lower Level, beneath Platforms 20–24)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "brewdog",
+      "note": "Flagship two-floor craft beer hall with burgers, wings, Grind coffee counter, bowling and slide"
+    },
+    {
+      "name": "The Lion & the Unicorn (Wetherspoon)",
+      "category": "Pub",
+      "location": "The Sidings (beneath Platforms 20–24)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Large Wetherspoon pub in the former Eurostar terminal offering value breakfasts, curries and pints"
+    },
+    {
+      "name": "BrewDog Waterloo Arms",
+      "category": "Pub",
+      "location": "Main Concourse (opposite Platforms 2 & 3)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "brewdog",
+      "note": "Convenient concourse-level craft beer bar for a quicker pint without heading down to The Sidings"
+    },
+    {
+      "name": "Nando's",
+      "category": "Sit-Down",
+      "location": "The Sidings (beneath Platforms 20–24)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "nandos",
+      "note": "Sit-down and collect PERi-PERi chicken open 11am–10pm (10:30pm Thu–Sat)"
+    },
+    {
+      "name": "Black Sheep Coffee",
+      "category": "Coffee",
+      "location": "The Sidings",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "black-sheep-coffee",
+      "note": "Robusta specialty espresso, iced matcha and Norwegian waffles"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Unit GO1A) & Balcony",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Fast commuter coffee, baguettes and hot porridge open from 6am on weekdays"
+    },
+    {
+      "name": "LEON",
+      "category": "Fast Food",
+      "location": "The Balcony (Upper Concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "leon",
+      "note": "Naturally fast rice boxes, wraps and baked fries overlooking the main concourse"
+    },
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Unit 43B, Lower Concourse (near Waterloo Road exit)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Cheapest sausage rolls, bakes and breakfast deals in Waterloo, opening as early as 5am"
+    },
+    {
+      "name": "Wasabi",
+      "category": "Grab & Go",
+      "location": "The Balcony (Upper Concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "wasabi",
+      "note": "Fresh sushi and hot bento boxes ideal for South Western Railway journeys"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Main Concourse (near Platforms 6 & 7)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Warm filled baguettes right beside the mainline barriers, open 7am–10pm"
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "The Balcony (Upper Concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Quick hot burgers and fries above the concourse"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Classic commuter coffee and pastries right off the platform gates"
+    },
+    {
+      "name": "Sainsbury's Local",
+      "category": "Grab & Go",
+      "location": "The Sidings (Lower Level)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Standard £3.95 meal deal (£5.50 Premium) — best-value lunch stop at Waterloo"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "High-capacity food hall for sandwiches, salads, bakery and evening dine-in boxes"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "London meal deal from £4.99 right on the concourse level"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Convenient for late-night drinks and snacks, though meal deals cost more than Sainsbury's or Boots"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll (Greggs)",
+      "stationPrice": "£1.70",
+      "highStreetPrice": "£1.35",
+      "markupNote": "+26% travel-hub tier (Lower Marsh high-street Greggs is a 3-min walk away)"
+    },
+    {
+      "item": "Filled Baguette (Upper Crust / Pret)",
+      "stationPrice": "£5.99–£7.49",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "Upper Crust beside Platforms 6–7 carries a ~20–30% station premium"
+    },
+    {
+      "item": "Regular Latte (Costa / Pret / Black Sheep)",
+      "stationPrice": "£3.75–£4.45",
+      "highStreetPrice": "£3.35–£3.95",
+      "markupNote": "+10–15% station surcharge; Greggs ~£2.55"
+    },
+    {
+      "item": "Supermarket Meal Deal (Sainsbury's / Boots / WHSmith)",
+      "stationPrice": "£3.95–£6.99",
+      "highStreetPrice": "£3.95–£4.50",
+      "markupNote": "Sainsbury's in The Sidings (£3.95) and Boots (£4.99) easily beat WHSmith"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food outlets beyond the South Western Railway ticket gates on Platforms 1–24. Buy everything on the main concourse, Balcony or in The Sidings before scanning your ticket.",
+    "quickDash": "For a 3-minute dash to Platforms 1–19, stick to Upper Crust (Platforms 6–7), Pret, M&S Simply Food or Boots on the main concourse. Allow 5–8 minutes if heading down the escalators to The Sidings for Sainsbury's or BrewDog.",
+    "onboardNote": "South Western Railway services out of Waterloo do not run a buffet car or trolley service, so even on 2-hour Weymouth or Exeter trips you should stock up at the station before boarding."
+  },
+  "onboardOperators": [],
+  "faqs": [
+    {
+      "question": "What food options are inside London Waterloo?",
+      "answer": "Waterloo offers concourse and balcony outlets including Pret A Manger, LEON, Greggs, Wasabi, Upper Crust, Burger King, Costa Coffee, M&S Simply Food, Boots and WHSmith — plus The Sidings beneath Platforms 20–24 with BrewDog Waterloo, Wetherspoon's The Lion & the Unicorn, Nando's, Black Sheep Coffee and Sainsbury's Local."
+    },
+    {
+      "question": "Are Greggs, Costa or Pret prices higher at London Waterloo?",
+      "answer": "Yes. Station outlets charge London travel-hub pricing — around £1.70 for a Greggs sausage roll (vs £1.35 standard) and 10–25% more at Pret, Costa and Upper Crust. Lower Marsh right outside the station has standard high-street pricing if you have 5 minutes to spare."
+    },
+    {
+      "question": "Is there a pub inside London Waterloo?",
+      "answer": "Yes — Waterloo has several pubs inside the complex: BrewDog Waterloo (the world's largest BrewDog) and Wetherspoon's The Lion & the Unicorn in The Sidings, plus BrewDog Waterloo Arms right opposite Platforms 2–3 on the main concourse."
+    },
+    {
+      "question": "Is there a supermarket meal deal at London Waterloo?",
+      "answer": "Yes. Sainsbury's Local in The Sidings stocks the £3.95 standard meal deal (£5.50 Premium), while Boots on the main concourse offers its £4.99 London meal deal — both much cheaper than WHSmith."
+    }
+  ]
+}

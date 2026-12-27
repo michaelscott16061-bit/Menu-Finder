@@ -1,0 +1,197 @@
+{
+  "slug": "manchester-piccadilly",
+  "name": "Manchester Piccadilly",
+  "shortName": "Manchester Piccadilly",
+  "city": "Manchester",
+  "group": "regional-hub",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Manchester Piccadilly packs a strong concourse and mezzanine dining line-up for Avanti West Coast, TransPennine Express and CrossCountry travellers, led by Sainsbury's Local, Boots, M&S Simply Food, Pret A Manger, Tortilla, Carluccio's, Burger King and The Mill pub overlooking the trains. Just outside the main doors on Station Approach sits The Piccadilly Tap, one of Britain's best station craft-beer pubs.",
+  "quickFacts": {
+    "cheapestCoffee": "Sainsbury's Local / Costa / Caffè Nero · from £2.50–£3.95",
+    "cheapestCoffeeNum": 2.50,
+    "cheapestBreakfast": "Sainsbury's Local / Upper Crust / Pret · from £3.25–£4.95",
+    "cheapestBreakfastNum": 3.25,
+    "cheapestMealDealNum": 3.60,
+    "bestSitDown": "Carluccio's (Mezzanine) / The Mill / The Piccadilly Tap (Station Approach)",
+    "lateEarlyNotes": "Upper Crust opens 05:30–22:00 (06:30 Sun); Sainsbury's Local and Pret open early for first Euston departures; The Mill opens 09:00–22:00/23:00 and Piccadilly Tap runs until 23:00–00:00"
+  },
+  "outlets": [
+    {
+      "name": "Sainsbury's Local",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "High-street £3.95 standard meal deal (£5.50 Premium) including hot bakery items and Costa Express coffee"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Concourse (near Station Approach doors)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Cheapest meal deal inside Piccadilly at £3.60 with Advantage Card (£3.99 regular)"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Large M&S food hall with fresh sandwiches, salads, sushi and tinned cocktails for long-distance journeys"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Fast baguettes, wraps, hot porridge and organic coffee right beside the main departure boards"
+    },
+    {
+      "name": "Tortilla",
+      "category": "Fast Food",
+      "location": "Main Concourse / Mezzanine",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "tortilla",
+      "note": "Californian-style burritos, naked bowls and tacos made to order in under 5 minutes"
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Upper Mezzanine / Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Flame-grilled Whoppers, plant-based burgers and late-evening hot food"
+    },
+    {
+      "name": "Carluccio's",
+      "category": "Sit-Down",
+      "location": "Upper Mezzanine (overlooking concourse)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "carluccios",
+      "note": "Full sit-down Italian breakfast, fresh pasta, focaccia and deli counter with views over the station"
+    },
+    {
+      "name": "The Mill",
+      "category": "Pub",
+      "location": "Upper Mezzanine (above Main Concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Full-service station pub upstairs with draught beers, pub classics, breakfast and live departure screens (09:00–22:00/23:00)"
+    },
+    {
+      "name": "The Piccadilly Tap",
+      "category": "Pub",
+      "location": "Gateway House, Station Approach (steps outside main entrance)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Cult craft-beer and cask-ale taproom with 20+ taps, an outdoor terrace and stone-baked pizzas (open until 23:00–00:00)"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Unit 14, Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Early-opening (05:30 Mon–Sat, 06:30 Sun) hot baguettes and coffee right by the platform gates"
+    },
+    {
+      "name": "The Pasty Shop",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Hot Cornish pasties, cheese & onion bakes and sausage rolls for cold platform waits"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse & Platforms 13/14 Satellite Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Multiple units including a vital outlet inside the Platforms 13/14 waiting lounge"
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian espresso, toasties and pastries with quick takeaway service"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse & Fairfield Street Mezzanine",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Early-to-late cold drinks, snacks and travel meal deals across concourse and mezzanine levels"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Filled Baguette (Upper Crust / Pret)",
+      "stationPrice": "£5.49–£6.99",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "+15–25% station premium on concourse baguettes"
+    },
+    {
+      "item": "Regular Latte (Costa / Caffè Nero / Starbucks)",
+      "stationPrice": "£3.85–£4.55",
+      "highStreetPrice": "£3.40–£4.05",
+      "markupNote": "+10–15% station markup; Sainsbury's Costa Express is ~£2.50–£3.00"
+    },
+    {
+      "item": "Draught Pint (The Mill / Piccadilly Tap)",
+      "stationPrice": "£5.60–£6.90",
+      "highStreetPrice": "£4.80–£6.20",
+      "markupNote": "Piccadilly Tap offers far better craft and cask beer value right outside the doors"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / Sainsbury's / WHSmith)",
+      "stationPrice": "£3.60–£6.49",
+      "highStreetPrice": "£3.60–£3.95",
+      "markupNote": "Boots (£3.60 Advantage Card) and Sainsbury's Local (£3.95) easily beat WHSmith (£5.49–£6.49)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Ticket gates cover Platforms 1–12 with no food outlets past those barriers. However, Platforms 13 and 14 (the busy through platforms for Manchester Airport, TransPennine Express and East Midlands trains) have a dedicated satellite waiting lounge with a Costa Coffee and free water refill point.",
+    "quickDash": "Allow an extra 5–7 minutes if your train leaves from Platforms 13 or 14 — they are a long walk along the travelator beyond Platform 12. For a 3-minute grab before Platforms 1–12, hit Sainsbury's Local, Pret or Upper Crust on the main concourse. Outside on Station Approach, Moose Coffee and Chopstix sit right beside Piccadilly Tap.",
+    "onboardNote": "Avanti West Coast Pendolinos offer an onboard Shop in Coach C and complimentary First Class dining, TransPennine Express runs a trolley/cafe service on intercity routes, and CrossCountry has limited trolley availability — grabbing a Sainsbury's or M&S meal before boarding saves £4–£7."
+  },
+  "onboardOperators": ["avanti-west-coast", "transpennine-express", "crosscountry"],
+  "faqs": [
+    {
+      "question": "Is there food at Platforms 13 and 14 at Manchester Piccadilly?",
+      "answer": "Yes. While Platforms 1–12 have no outlets past the ticket gates, the satellite lounge serving Platforms 13 and 14 has a Costa Coffee and a free drinking-water fountain. For full meals or meal deals, buy on the main concourse before walking down."
+    },
+    {
+      "question": "Where is The Piccadilly Tap at Manchester Piccadilly?",
+      "answer": "The Piccadilly Tap sits in Gateway House on Station Approach, literally 1 minute outside the main station entrance. It is widely rated as one of the best station craft-beer and cask-ale pubs in the UK and serves stone-baked pizzas."
+    },
+    {
+      "question": "Is there a supermarket inside Manchester Piccadilly station?",
+      "answer": "Yes — Manchester Piccadilly has both a Sainsbury's Local (£3.95 standard meal deal) and an M&S Simply Food on the main concourse, plus a Boots (£3.60 Advantage Card meal deal) right by the front doors."
+    },
+    {
+      "question": "What is the best sit-down restaurant inside Manchester Piccadilly?",
+      "answer": "Carluccio's on the upper mezzanine is the best sit-down restaurant inside the station for Italian breakfasts, pasta and coffee, while The Mill pub next door serves classic pub meals overlooking the concourse."
+    }
+  ]
+}

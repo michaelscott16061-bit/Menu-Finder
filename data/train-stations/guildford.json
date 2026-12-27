@@ -1,0 +1,125 @@
+{
+  "slug": "guildford",
+  "name": "Guildford Station",
+  "shortName": "Guildford",
+  "city": "Guildford",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "Guildford Station is Surrey's key commuter and cross-country interchange, serving fast South Western Railway trains to London Waterloo and Portsmouth alongside GWR North Downs Line services between Reading and Gatwick Airport. Station dining is compact and commuter-focused: Costa Coffee, Upper Crust, M&S Simply Food, and WHSmith cover the main concourse, while Cafe Xpress sits past the ticket barriers on Platform 4. There is no pub inside the station, so sit-down diners walk 4 minutes across the River Wey to Bridge Street and The Rodboro Buildings Wetherspoon.",
+  "quickFacts": {
+    "cheapestCoffee": "£3.10–£3.60 at Cafe Xpress (Platform 4) or £3.80–£4.25 at Costa",
+    "cheapestCoffeeNum": 3.10,
+    "cheapestBreakfast": "£4.50–£5.95 at Upper Crust or M&S Simply Food (pastry/roll + drink)",
+    "cheapestBreakfastNum": 4.50,
+    "cheapestMealDealNum": 5.49,
+    "bestSitDown": "Costa Coffee (concourse seating) or The Rodboro Buildings Wetherspoon (4 mins walk on Bridge St)",
+    "lateEarlyNotes": "Costa opens from 05:00 weekdays; WHSmith 06:00–20:00; M&S Simply Food 07:00–22:00 Mon–Sat (10:00–20:00 Sun)"
+  },
+  "outlets": [
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse, Station Approach (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Open 07:00–22:00 Monday to Saturday (10:00–20:00 Sunday); best cold grab-and-go choice at Guildford Station for sandwiches, salads, fruit, bakery items, and evening ready meals."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Open 06:00–20:00 Mon–Sat (08:00–20:00 Sun); stocks travel meal deals (£5.49–£6.99), chilled drinks, snacks, and newspapers."
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse, Station View (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Primary concourse coffee shop with indoor seating; opens from 05:00 on weekdays (until ~20:30) for early London Waterloo commuters, serving espresso drinks, breakfast wraps, and toasties."
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Main Concourse / Platform 2 Side (Near Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "upper-crust",
+      "note": "SSP baguette kiosk baking crusty breakfast rolls and filled lunch baguettes on-site alongside pastries and hot drinks; carries standard station-hub markups."
+    },
+    {
+      "name": "Cafe Xpress",
+      "category": "Coffee",
+      "location": "Platform 4 (Beyond Ticket Barriers)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Independent platform-side coffee and refreshment kiosk past the ticket gates on Platform 4 (replacing older Caffè Ritazza-style concessions) for quick coffees, teas, and snacks while changing trains."
+    },
+    {
+      "name": "The Rodboro Buildings (Wetherspoon)",
+      "category": "Pub",
+      "location": "1–10 Bridge Street (4 mins walk from Station Exit)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "With no pub inside Guildford Station, this spacious JD Wetherspoon across the River Wey opens from 08:00 daily for budget cooked breakfasts, pub mains, and cheap pints."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Regular Coffee (Americano / Latte)",
+      "stationPrice": "£3.10–£4.45",
+      "highStreetPrice": "£2.90–£3.95",
+      "markupNote": "Guildford Station has no Greggs; Costa Coffee sits around £4.25+ for a regular Americano/latte on station-tier pricing, while Platform 4's Cafe Xpress is cheaper."
+    },
+    {
+      "item": "Filled Baguette / Toastie",
+      "stationPrice": "£5.99–£7.50",
+      "highStreetPrice": "£4.25–£5.75",
+      "markupNote": "Upper Crust baguettes and Costa toasties carry a ~20–25% rail-hub premium over Guildford High Street bakeries and cafés."
+    },
+    {
+      "item": "Station Meal Deal",
+      "stationPrice": "£5.49–£6.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "WHSmith is the only meal-deal retailer inside the station; for a £3.60–£4.00 supermarket meal deal, walk 5 minutes into town towards Friary Street."
+    },
+    {
+      "item": "Cooked Breakfast (Nearby Pub)",
+      "stationPrice": "£5.95–£9.50",
+      "highStreetPrice": "£5.95–£9.50",
+      "markupNote": "The Rodboro Buildings (Wetherspoon) on Bridge Street is a 4-minute walk and offers full cooked breakfasts from 08:00 at standard town prices."
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Most retail (M&S Simply Food, WHSmith, Costa Coffee) sits on the main concourse before the ticket barriers, though Cafe Xpress on Platform 4 gives interchanging passengers a quick coffee and snack option past the gates.",
+    "quickDash": "With 2 minutes before a Waterloo or Reading train, grab a pastry or sandwich via M&S Simply Food self-checkout on the concourse, or use Cafe Xpress directly on Platform 4 if you are already past the barriers.",
+    "onboardNote": "South Western Railway trains and GWR North Downs Line services (Reading–Guildford–Gatwick Airport) generally do not carry onboard trolleys or buffet cars. If you are connecting at Reading onto a long-distance GWR intercity train, onboard catering starts there—otherwise buy everything at Guildford concourse first."
+  },
+  "onboardOperators": ["gwr"],
+  "faqs": [
+    {
+      "question": "Is there a Greggs or Pret inside Guildford Station?",
+      "answer": "No. Guildford Station's concourse dining is anchored by Costa Coffee, Upper Crust, M&S Simply Food, and WHSmith, plus Cafe Xpress on Platform 4. For Greggs, Pret, or cheaper supermarket meal deals, walk 5 minutes into Guildford town centre around the Friary Centre and North Street."
+    },
+    {
+      "question": "What food and coffee is open early at Guildford Station?",
+      "answer": "Costa Coffee on the main concourse typically opens from 05:00 Monday to Saturday for early London Waterloo commuters, followed by WHSmith from 06:00 and M&S Simply Food from 07:00."
+    },
+    {
+      "question": "Can you buy coffee past the ticket barriers at Guildford Station?",
+      "answer": "Yes. Cafe Xpress operates a platform kiosk on Platform 4 past the ticket barriers, serving hot drinks and grab-and-go snacks for passengers changing trains without leaving the gateline."
+    },
+    {
+      "question": "Where is the nearest pub to Guildford Station?",
+      "answer": "There is no pub inside Guildford Station itself. The closest major sit-down pub is The Rodboro Buildings (JD Wetherspoon) on Bridge Street, a 4-minute walk towards the town centre, open daily from 08:00."
+    }
+  ]
+}

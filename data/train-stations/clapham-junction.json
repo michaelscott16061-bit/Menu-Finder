@@ -1,0 +1,170 @@
+{
+  "slug": "clapham-junction",
+  "name": "Clapham Junction Station",
+  "shortName": "Clapham Junction",
+  "city": "London",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "Clapham Junction is Britain's busiest rail interchange by train movements, with 17 platforms connecting South Western Railway, Southern, Gatwick Express, and London Overground. Unlike most UK interchanges, its attached Shopstop arcade at the St John's Hill entrance hosts a full Sainsbury's Local, M&S Simply Food, Greggs, Pret A Manger, Costa, Wasabi, and Bagel Factory, while Starbucks (Platforms 5–6) and Costa (Platforms 9–10) serve passengers changing trains without leaving the ticket barriers.",
+  "quickFacts": {
+    "cheapestCoffee": "£2.45–£2.75 at Greggs (Shopstop) or £2.50–£3.20 at Pret filter",
+    "cheapestCoffeeNum": 2.45,
+    "cheapestBreakfast": "£3.15–£3.65 at Greggs (Shopstop breakfast roll + coffee)",
+    "cheapestBreakfastNum": 3.15,
+    "cheapestMealDealNum": 3.95,
+    "bestSitDown": "The Falcon (1 min outside St John's Hill exit) or The London & South Western Wetherspoon (2 mins walk)",
+    "lateEarlyNotes": "Sainsbury's Local opens from 06:00; M&S Simply Food runs 07:00–23:00 Mon–Sat; Shopstop passage stays open late"
+  },
+  "outlets": [
+    {
+      "name": "Sainsbury's Local",
+      "category": "Grab & Go",
+      "location": "Shopstop Concourse, St John's Hill Entrance (Before Barriers)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Open from 06:00 until 21:00+ daily inside Shopstop; delivers the cheapest supermarket meal deal at the station (~£3.95–£4.25) and standard-priced bottled drinks."
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Shopstop Concourse, St John's Hill Entrance (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "High-volume commuter foodhall typically open 07:00–23:00 Monday to Saturday; strong selection of chilled sandwiches, salads, sushi, and dinner-for-tonight ready meals."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Brighton Yard Entrance (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Located by the Brighton Yard entrance for newspapers, magazines, travel snacks, and WHSmith meal deals (£5.49–£6.99)."
+    },
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Unit 8, Shopstop Concourse (Before Barriers)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Fastest budget hot food and coffee inside the station complex (breakfast roll + coffee from ~£3.15–£3.65, sausage rolls, pizza slices, and bakes); another high-street Greggs sits 2 minutes away on St John's Road."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Coffee",
+      "location": "Shopstop Concourse, St John's Hill Entrance (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Freshly prepared baguettes, salads, hot wraps, porridge, and organic coffee right inside the main St John's Hill station approach."
+    },
+    {
+      "name": "Costa Coffee (Shopstop & Platforms 9–10)",
+      "category": "Coffee",
+      "location": "Unit 4A Shopstop (Before Barriers) & Kiosk on Platforms 9–10 (Beyond Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Two locations: a main Shopstop branch before the ticket gates and a dedicated platform kiosk on Platforms 9–10 for passengers changing trains."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Platforms 5–6 (Beyond Ticket Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Convenient platform-level coffee shop past the ticket barriers on Platforms 5–6, ideal for South Western Railway interchanges without tapping out."
+    },
+    {
+      "name": "Wasabi",
+      "category": "Fast Food",
+      "location": "Shopstop Concourse, St John's Hill Entrance (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "wasabi",
+      "note": "Grab-and-go sushi sets, gyoza, and hot katsu curry or noodle pots right on the Shopstop concourse."
+    },
+    {
+      "name": "Bagel Factory",
+      "category": "Bakery",
+      "location": "Unit 1, Shopstop, 20 St John's Hill (Before Barriers)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "bagel-factory",
+      "note": "Freshly filled hot and cold bagels (salt beef, smoked salmon, vegan cream cheese) with extended evening service until midnight Wednesday to Saturday."
+    },
+    {
+      "name": "The Falcon",
+      "category": "Pub",
+      "location": "2 St John's Hill (1 min outside Main Exit)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Iconic Victorian corner pub directly outside the St John's Hill / Falcon Road exit offering traditional pub food, cask ales, and outdoor seating."
+    },
+    {
+      "name": "The London & South Western (Wetherspoon)",
+      "category": "Pub",
+      "location": "276–288 Lavender Hill (2 mins walk from Exit)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Large JD Wetherspoon two minutes from the station entrance serving all-day breakfasts from 08:00, burgers, curries, and London's cheapest pre-train pints."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Regular Coffee (Latte / Americano)",
+      "stationPrice": "£2.45–£4.35",
+      "highStreetPrice": "£2.10–£3.85",
+      "markupNote": "Greggs in Shopstop (~£2.45–£2.75) is the cheapest hot coffee; platform kiosks (Starbucks Platforms 5–6, Costa Platforms 9–10) carry standard London travel-hub pricing."
+    },
+    {
+      "item": "Supermarket Meal Deal",
+      "stationPrice": "£3.95–£4.25",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Sainsbury's Local inside Shopstop keeps standard London Local meal-deal pricing, easily beating WHSmith (£5.49–£6.99) and M&S à la carte lunch costs."
+    },
+    {
+      "item": "Hot Breakfast Roll + Coffee",
+      "stationPrice": "£3.15–£7.50",
+      "highStreetPrice": "£2.85–£6.50",
+      "markupNote": "Greggs Shopstop (~£3.15–£3.65) and Bagel Factory (~£5.50–£6.50) beat Pret and Costa breakfast bundles for speed and value."
+    },
+    {
+      "item": "Pre-Train Pint (Nearby Pub)",
+      "stationPrice": "£4.20–£6.80",
+      "highStreetPrice": "£4.20–£6.80",
+      "markupNote": "No pub sits inside the station gates, but The London & South Western (Wetherspoon) is a 2-minute walk for ~£4.20–£5.20 pints versus ~£6.20–£6.80 at The Falcon."
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Unlike many London interchanges, Clapham Junction has coffee stops past the ticket barriers: Starbucks on Platforms 5–6 and a Costa Coffee kiosk on Platforms 9–10. For full supermarkets, hot food, or bakery picks (Sainsbury's Local, M&S, Greggs, Pret, Wasabi), you must exit through the St John's Hill barriers into Shopstop.",
+    "quickDash": "Changing trains with 3 minutes? Use the Starbucks on Platforms 5–6 or the Costa kiosk on Platforms 9–10 without leaving the gateline. Entering from St John's Hill, Greggs (Unit 8) and Sainsbury's Local self-checkouts are the fastest grabs.",
+    "onboardNote": "South Western Railway, Southern, Gatwick Express, and London Overground trains calling at Clapham Junction do not carry buffet cars or regular catering trolleys. Always buy drinks and food in Shopstop or on Platforms 5–6 / 9–10 before boarding longer trips to Portsmouth, Southampton, Bournemouth, or Brighton."
+  },
+  "onboardOperators": [],
+  "faqs": [
+    {
+      "question": "Is there food and coffee past the ticket barriers at Clapham Junction?",
+      "answer": "Yes. You can buy coffee and pastries without exiting the barriers at Starbucks on Platforms 5–6 and the Costa Coffee kiosk on Platforms 9–10. All supermarkets and hot-food outlets (Sainsbury's Local, M&S Simply Food, Greggs, Pret, Wasabi, and Bagel Factory) are in the Shopstop arcade before the St John's Hill barriers."
+    },
+    {
+      "question": "Where is the cheapest meal deal at Clapham Junction Station?",
+      "answer": "Sainsbury's Local inside the Shopstop arcade (St John's Hill entrance) offers the cheapest meal deal at around £3.95–£4.25, significantly undercutting WHSmith (£5.49–£6.99) and individual M&S Simply Food items."
+    },
+    {
+      "question": "Is there a pub inside Clapham Junction Station?",
+      "answer": "There is no pub inside the station concourse or on the platforms, but The Falcon sits 1 minute outside the St John's Hill exit and The London & South Western (JD Wetherspoon) is a 2-minute walk on Lavender Hill."
+    },
+    {
+      "question": "What is open late at Clapham Junction Station?",
+      "answer": "M&S Simply Food in Shopstop typically stays open until 23:00 Monday to Saturday, Sainsbury's Local runs until 21:00+, and Bagel Factory at Unit 1 Shopstop operates late-evening hours until midnight Wednesday to Saturday."
+    }
+  ]
+}

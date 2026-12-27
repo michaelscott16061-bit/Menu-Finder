@@ -1,0 +1,116 @@
+{
+  "slug": "glasgow-queen-street",
+  "name": "Glasgow Queen Street Station",
+  "shortName": "Glasgow Queen Street",
+  "city": "Glasgow",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "Following its £120m glass-fronted redevelopment opening straight onto George Square, Glasgow Queen Street—the ScotRail hub for Edinburgh, Stirling, Perth, Aberdeen, Inverness and the West Highland Line, plus LNER connections—focuses on fast specialty coffee and grab-and-go rather than sit-down dining. Inside you'll find M&S Simply Food (co-located with WHSmith), independent coffee carts Tinderbox and Allez Allez Allez, plus 92 Degrees Coffee positioned directly behind the ticket barriers.",
+  "quickFacts": {
+    "cheapestCoffee": "M&S Simply Food coffee machine / 92 Degrees Coffee · from £3.10–£3.60",
+    "cheapestCoffeeNum": 3.10,
+    "cheapestBreakfast": "M&S Simply Food bakery / 92 Degrees pastries · from £2.60–£4.50",
+    "cheapestBreakfastNum": 2.60,
+    "cheapestMealDealNum": 5.49,
+    "bestSitDown": "No full sit-down restaurant inside; The Counting House (Wetherspoon) & George Square cafés are 1 min outside",
+    "lateEarlyNotes": "92 Degrees Coffee (behind barriers) opens 6:30am–7:00pm Mon–Sat (8:30am–6:00pm Sun); M&S/WHSmith covers early morning to evening commuters, while late-night travellers should use nearby George Square/Queen Street venues"
+  },
+  "outlets": [
+    {
+      "name": "M&S Simply Food (WHSmith Rail)",
+      "category": "Grab & Go",
+      "location": "Main Concourse (George Square / North Hanover Street)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Primary food store on the modernised concourse stocking M&S sandwiches, salads, bakery snacks, chilled drinks and a self-serve coffee machine"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Concourse travel essentials, books, snacks and standard WHSmith rail meal deals (£5.49–£6.49)"
+    },
+    {
+      "name": "92 Degrees Coffee",
+      "category": "Coffee",
+      "location": "Behind Ticket Barriers (By Stairs to Low Level Platforms 8 & 9, beside Platform 2)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Specialty roaster kiosk past the ticket gates serving espresso, matcha lattes and fresh pastries; open 6:30am–7:00pm Mon–Sat, 8:30am–6:00pm Sun"
+    },
+    {
+      "name": "Tinderbox Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse (Coffee Cart)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Beloved Glasgow specialty coffee roaster operating a fast concourse coffee cart with baked treats"
+    },
+    {
+      "name": "Allez, Allez, Allez",
+      "category": "Coffee",
+      "location": "Main Concourse (Coffee Cart)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Independent ScotRail-partnered coffee cart serving espresso drinks and pastries for Edinburgh and Highland commuters"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Specialty Coffee (92 Degrees / Tinderbox / Allez)",
+      "stationPrice": "£3.40–£4.20",
+      "highStreetPrice": "£3.30–£3.95",
+      "markupNote": "Independent carts keep prices close to Glasgow city-centre specialty cafés; M&S coffee machine is cheaper from ~£3.10"
+    },
+    {
+      "item": "Rail Meal Deal (WHSmith / M&S Simply Food)",
+      "stationPrice": "£5.49–£6.99",
+      "highStreetPrice": "£3.75–£4.50",
+      "markupNote": "No Greggs, Boots or Sainsbury's inside the concourse—step 2 minutes outside onto Queen Street or George Square for high-street meal deals"
+    },
+    {
+      "item": "Pastry & Coffee Combo (92 Degrees / M&S)",
+      "stationPrice": "£5.80–£6.80",
+      "highStreetPrice": "£5.00–£6.00",
+      "markupNote": "+10–15% station convenience premium; 92 Degrees also offers a commuter subscription"
+    },
+    {
+      "item": "Pre-Train Pint (Adjacent George Square / Counting House)",
+      "stationPrice": "£3.80–£5.80",
+      "highStreetPrice": "£3.80–£5.80",
+      "markupNote": "No pub inside the station itself, but Wetherspoon's The Counting House sits directly across George Square (~90 seconds walk)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Unlike many UK stations, Glasgow Queen Street DOES have specialty coffee past the ticket barriers: 92 Degrees Coffee sits directly behind the gates by the stairs to Low Level Platforms 8 & 9 (beside Platform 2), selling espresso, matcha and pastries until 7pm Mon–Sat (6pm Sun).",
+    "quickDash": "If you have already scanned through the gates, hit 92 Degrees Coffee beside Platform 2. Before the barriers, grab sandwiches and Highland-train supplies from M&S Simply Food or a fast flat white from Tinderbox or Allez Allez Allez. For sit-down food or Pret A Manger (144–146 Queen Street) and Wetherspoon's The Counting House, step straight out onto George Square.",
+    "onboardNote": "ScotRail runs a trolley service on longer Inter7City (Aberdeen/Inverness) and West Highland Line trains, while Glasgow–Edinburgh shuttles have no catering. Note that alcohol consumption is banned on ScotRail services, whereas LNER services connecting via Edinburgh offer a full Café Bar and First Class dining."
+  },
+  "onboardOperators": ["lner"],
+  "faqs": [
+    {
+      "question": "What shops and cafes are inside Glasgow Queen Street Station?",
+      "answer": "Inside the redeveloped station you will find M&S Simply Food (co-located with WHSmith), two independent concourse coffee carts (Tinderbox Coffee and Allez, Allez, Allez), and 92 Degrees Coffee located behind the ticket barriers beside Platform 2."
+    },
+    {
+      "question": "Is there anything to buy past the ticket barriers at Glasgow Queen Street?",
+      "answer": "Yes — 92 Degrees Coffee sits directly behind the electronic ticket gates near Platform 2 and the stairs down to Low Level Platforms 8 & 9, serving coffee, matcha and pastries from 6:30am–7:00pm Mon–Sat and 8:30am–6:00pm Sun."
+    },
+    {
+      "question": "Is there a pub or sit-down restaurant inside Glasgow Queen Street?",
+      "answer": "No — the station concourse is designed for fast grab-and-go dining. However, Wetherspoon's flagship The Counting House is directly across George Square (under 2 minutes' walk), and Pret A Manger, Caffè Nero and dozens of Merchant City restaurants sit right outside."
+    },
+    {
+      "question": "Should I buy food at Queen Street before taking the West Highland Line?",
+      "answer": "Yes. While ScotRail runs a trolley on West Highland Line services, stock can be limited on busy summer departures—M&S Simply Food on the main concourse is the best place to pack lunch and snacks before boarding."
+    }
+  ]
+}

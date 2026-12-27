@@ -1,0 +1,152 @@
+{
+  "slug": "liverpool-lime-street",
+  "name": "Liverpool Lime Street",
+  "shortName": "Liverpool Lime Street",
+  "city": "Liverpool",
+  "group": "regional-hub",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Liverpool Lime Street is a compact, grand Victorian terminus anchored by one of Britain's most impressive station pubs — JD Wetherspoon's The North Western, set inside the Grade II-listed former railway hotel right beside the concourse. Inside the station, Liverpool roaster 92 Degrees, Costa Coffee, Starbucks, Upper Crust, Krispy Kreme, Boots, M&S Simply Food and WHSmith cover quick coffee and grab-and-go needs, with Queen Square's restaurants 3 minutes outside.",
+  "quickFacts": {
+    "cheapestCoffee": "The North Western Wetherspoon (free refills) / 92 Degrees · from £1.56–£3.60",
+    "cheapestCoffeeNum": 1.56,
+    "cheapestBreakfast": "The North Western (Wetherspoon) / Boots · from £3.60–£5.99",
+    "cheapestBreakfastNum": 3.60,
+    "cheapestMealDealNum": 3.60,
+    "bestSitDown": "The North Western (JD Wetherspoon) / Five Guys & Nando's (Queen Square, 3 min walk)",
+    "lateEarlyNotes": "Station opens ~04:35 Mon–Fri (04:45 Sat, 07:45 Sun); The North Western Wetherspoon opens 07:00–00:00 Mon–Sat (08:00–00:00 Sun); Boots, M&S and coffee kiosks open from ~06:00–07:00"
+  },
+  "outlets": [
+    {
+      "name": "The North Western (JD Wetherspoon)",
+      "category": "Pub",
+      "location": "7 Lime Street (attached to main concourse, former North Western Hotel)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Grand Grade II-listed Wetherspoon directly connected to the station; opens 07:00–00:00 Mon–Sat (08:00 Sun) with cheap breakfasts, free-refill coffee and pints"
+    },
+    {
+      "name": "92 Degrees",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Home-grown Liverpool speciality coffee roaster serving flat whites, cold brew and local pastries right on the concourse"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Best-value meal deal inside Lime Street at £3.60 with Advantage Card (£3.99 regular)"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Quality sandwiches, salads, sushi and bakery snacks for Avanti West Coast and TransPennine Express journeys"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Hot filled baguettes and breakfast rolls steps from the main platform gates"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Familiar espresso drinks, toasted sandwiches and pastries on the main concourse"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Full Starbucks menu and iced drinks near the main concourse seating"
+    },
+    {
+      "name": "Krispy Kreme",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "krispy-kreme",
+      "note": "Freshly glazed doughnuts, sharer boxes and coffee kiosk on the concourse"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Early-to-late newsagent with drinks, snacks and travel meal deals (pricier than Boots)"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Regular Coffee (Wetherspoon / 92 Degrees / Costa)",
+      "stationPrice": "£1.56–£4.35",
+      "highStreetPrice": "£1.56–£3.95",
+      "markupNote": "The North Western free-refill coffee (~£1.56) is cheapest; 92 Degrees (~£3.60–£3.90) beats chain markups on quality"
+    },
+    {
+      "item": "Filled Baguette (Upper Crust)",
+      "stationPrice": "£5.49–£6.99",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "+15–25% station premium at Upper Crust vs city-centre bakeries on Lime Street"
+    },
+    {
+      "item": "Full Cooked Breakfast (The North Western)",
+      "stationPrice": "£5.99–£7.99",
+      "highStreetPrice": "£5.99–£7.50",
+      "markupNote": "Near high-street Wetherspoon pricing in a Grade II-listed Victorian railway hotel"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / M&S / WHSmith)",
+      "stationPrice": "£3.60–£6.50",
+      "highStreetPrice": "£3.60–£4.50",
+      "markupNote": "Boots (£3.60 Advantage Card / £3.99 regular) beats WHSmith (£5.49–£6.49) and M&S travel deal (£6.50)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food outlets beyond the ticket barriers on Platforms 1–10 (or down on the Merseyrail underground Wirral Line platform). All dining is on the main concourse or in The North Western on the Lime Street frontage.",
+    "quickDash": "Everything on the main concourse (Boots, M&S, 92 Degrees, Upper Crust) is within a 2-minute walk of every platform. If you have 15–20 minutes, cross Lime Street into Queen Square and St Johns Precinct for Five Guys, Nando's, ASK Italian and McDonald's.",
+    "onboardNote": "Avanti West Coast hourly Pendolino trains to London Euston feature an onboard Shop in Coach C and complimentary First Class dining, while TransPennine Express services across the Pennines carry a smaller trolley — pick up a Boots meal deal or 92 Degrees coffee before boarding."
+  },
+  "onboardOperators": ["avanti-west-coast", "transpennine-express"],
+  "faqs": [
+    {
+      "question": "Is The North Western Wetherspoon inside Liverpool Lime Street station?",
+      "answer": "Yes — The North Western occupies the ground floor of the historic Grade II-listed North Western Hotel directly attached to Liverpool Lime Street station (7 Lime Street), opening at 7am Monday to Saturday and 8am Sunday until midnight."
+    },
+    {
+      "question": "Is there a Greggs inside Liverpool Lime Street station?",
+      "answer": "No — Greggs is at nearby Liverpool Central station (and on the surrounding city-centre streets), not inside Lime Street's concourse. Inside Lime Street, the cheapest food options are Boots (£3.60 Advantage Card meal deal) and The North Western Wetherspoon."
+    },
+    {
+      "question": "Where can I get the best coffee at Liverpool Lime Street?",
+      "answer": "Liverpool-born roaster 92 Degrees has a kiosk right on the main concourse serving speciality espresso and pastries, alongside Costa Coffee, Starbucks and £1.56 free-refill coffee inside The North Western."
+    },
+    {
+      "question": "Are there restaurants near Liverpool Lime Street for a sit-down meal?",
+      "answer": "Yes. Beyond The North Western pub at the station, Queen Square (a 3-minute walk across Lime Street) has Five Guys, Nando's and ASK Italian, with Bold Street's independent restaurants 8 minutes away."
+    }
+  ]
+}

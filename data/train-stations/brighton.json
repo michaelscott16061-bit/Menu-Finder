@@ -1,0 +1,161 @@
+{
+  "slug": "brighton",
+  "name": "Brighton Station",
+  "shortName": "Brighton",
+  "city": "Brighton",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "Brighton Station is the south coast's busiest rail terminus, linking London Victoria, London Bridge, Gatwick Airport, and coastal GWR/Southern routes. Its bright Victorian concourse packs strong grab-and-go value—led by Greggs, Pret A Manger, M&S Simply Food, Costa, Starbucks, WHSmith, West Cornwall Pasty Co., and Auntie Anne's—all located before the ticket barriers. The former concourse pub (The Cyclist Refreshment Room) permanently closed in 2017, making The Grand Central and The Railway Bell directly across Queens Road on Surrey Street the go-to station pubs.",
+  "quickFacts": {
+    "cheapestCoffee": "£2.45–£2.75 at Greggs (regular) or £2.50–£3.20 at Pret filter",
+    "cheapestCoffeeNum": 2.45,
+    "cheapestBreakfast": "£3.15–£3.65 at Greggs (breakfast roll + hot drink)",
+    "cheapestBreakfastNum": 3.15,
+    "cheapestMealDealNum": 5.49,
+    "bestSitDown": "The Grand Central (Fuller's pub directly opposite exit) or Costa Coffee (concourse seating)",
+    "lateEarlyNotes": "Greggs, Starbucks & Pret open from ~05:30–06:00 for London commuters; M&S Simply Food runs until ~22:00 Mon–Sat"
+  },
+  "outlets": [
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Large concourse foodhall stocking chilled sandwiches, salads, sushi, bakery snacks, and evening ready meals; open early until ~22:00 Mon–Sat (shorter Sunday hours)."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Concourse travel store offering meal deals (£5.49–£6.99), bottled drinks, snacks, and magazines; opens early for London Victoria and Thameslink commuters."
+    },
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Main Concourse (Before Barriers)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Cheapest hot breakfast and coffee inside Brighton Station (breakfast roll + coffee from ~£3.15–£3.65, regular coffee ~£2.45–£2.75, plus bakes and vegan sausage rolls)."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Coffee",
+      "location": "Units 2 & 3, Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Occupying Units 2 & 3 on the concourse (the former site of The Cyclist Refreshment Room), serving freshly made baguettes, wraps, hot breakfast rolls, and organic coffee."
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Spacious main concourse branch with indoor seating, barista coffees, toasties, breakfast baps, and pastries."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse near Ticket Barriers (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Fast grab-and-go coffee shop positioned near the platform gates with mobile order-ahead for tight London commuter connections."
+    },
+    {
+      "name": "West Cornwall Pasty Co.",
+      "category": "Bakery",
+      "location": "Main Concourse (Before Barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "west-cornwall-pasty-co",
+      "note": "Hot traditional Cornish pasties, vegan vegetable pasties, and sausage rolls baked throughout the day on the concourse."
+    },
+    {
+      "name": "Auntie Anne's",
+      "category": "Bakery",
+      "location": "Main Concourse (Before Barriers)",
+      "priceTier": "£",
+      "dietary": ["V"],
+      "restaurantSlug": "auntie-annes",
+      "note": "Freshly baked sweet and savoury soft pretzels, pretzel dogs, and cold lemonades for a quick snack before boarding."
+    },
+    {
+      "name": "The Grand Central",
+      "category": "Pub",
+      "location": "29–30 Surrey Street (Directly Opposite Station Exit)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Fuller's pub built in the 1840s directly opposite the Queens Road exit; serves pub mains, Fuller's cask ales, and weekday breakfasts, with an upstairs terrace and gin bar."
+    },
+    {
+      "name": "The Railway Bell",
+      "category": "Pub",
+      "location": "26–27 Surrey Street (1 min from Station Exit)",
+      "priceTier": "£",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Traditional community pub right beside the station forecourt with lower pint prices than seafront venues and live sport daily."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Regular Coffee (Latte / Americano)",
+      "stationPrice": "£2.45–£4.35",
+      "highStreetPrice": "£2.10–£3.85",
+      "markupNote": "Greggs (£2.45–£2.75) and Pret filter coffee are the cheapest inside; Costa and Starbucks sit ~10–15% above standard high-street tiers."
+    },
+    {
+      "item": "Hot Breakfast Roll + Coffee",
+      "stationPrice": "£3.15–£7.50",
+      "highStreetPrice": "£2.85–£6.50",
+      "markupNote": "Greggs breakfast deals (~£3.15–£3.65) easily undercut Pret and Costa breakfast bap combos (£6.50–£7.50)."
+    },
+    {
+      "item": "Concourse Meal Deal (Sandwich + Snack + Drink)",
+      "stationPrice": "£5.49–£6.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "WHSmith travel meal deals start around £5.49; there is no Tesco Express or Sainsbury's inside the concourse, though a Sainsbury's Local sits 3 minutes down Queens Road."
+    },
+    {
+      "item": "Pre-Train Pint (Station Pub)",
+      "stationPrice": "£5.50–£6.90",
+      "highStreetPrice": "£4.80–£6.50",
+      "markupNote": "With no concourse bar inside Brighton Station, stepping across to The Railway Bell or The Grand Central on Surrey Street avoids captive station pub pricing."
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Brighton is a terminus (Platforms 1–8) with all food, coffee, and retail located on the main concourse before the ticket barriers. Once you scan through the gates, there are no cafés or shops on the platforms, so buy everything before crossing.",
+    "quickDash": "With 2 minutes to spare, hit Starbucks right beside the ticket barriers or Greggs on the main concourse; M&S Simply Food self-checkouts are also very fast outside peak rush hour.",
+    "onboardNote": "Southern, Thameslink, and Gatwick Express trains departing Brighton do not have onboard buffet cars or catering trolleys. GWR services towards Bristol and Great Malvern occasionally carry limited trolley catering, so stocking up at Greggs, Pret, or M&S before boarding is strongly recommended."
+  },
+  "onboardOperators": ["gwr"],
+  "faqs": [
+    {
+      "question": "Is The Cyclist Refreshment Room at Brighton Station still open?",
+      "answer": "No. The Cyclist Refreshment Room inside Brighton Station permanently closed in January 2017. Pret A Manger now trades from Units 2 & 3 on the concourse, while The Grand Central (Fuller's) and The Railway Bell directly opposite the station exit on Surrey Street serve as the nearest station pubs."
+    },
+    {
+      "question": "Are there any food shops past the ticket barriers at Brighton Station?",
+      "answer": "No. All food and drink outlets—including Greggs, Pret A Manger, Costa, Starbucks, M&S Simply Food, WHSmith, West Cornwall Pasty Co., and Auntie Anne's—are on the main concourse before the ticket barriers."
+    },
+    {
+      "question": "Where is the cheapest coffee and breakfast at Brighton Station?",
+      "answer": "Greggs on the main concourse offers the lowest prices inside the station, with regular coffees from around £2.45–£2.75 and hot breakfast roll + drink deals from £3.15–£3.65."
+    },
+    {
+      "question": "What food is open early or late at Brighton Station?",
+      "answer": "Greggs, Starbucks, and Pret A Manger typically open around 05:30–06:00 on weekdays for early London commuters, while M&S Simply Food stays open until around 22:00 Monday to Saturday for evening arrivals."
+    }
+  ]
+}

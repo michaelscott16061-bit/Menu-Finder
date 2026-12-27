@@ -1,0 +1,179 @@
+{
+  "slug": "london-liverpool-street",
+  "name": "London Liverpool Street",
+  "shortName": "London Liverpool Street",
+  "city": "London",
+  "group": "london",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "London Liverpool Street is a high-speed City commuter powerhouse built around the palatial Victorian ballroom of Wetherspoon's Hamilton Hall alongside LEON, Pret A Manger, Wasabi, Coco di Mama, Costa Coffee, Caffè Nero, M&S Simply Food and Boots. Travel-hub markups apply across concourse bakeries and coffee bars, while Hamilton Hall, Boots and nearby Broadgate Circle expand the budget and sit-down choice.",
+  "quickFacts": {
+    "cheapestCoffee": "Hamilton Hall (Wetherspoon) / Pret A Manger · from £1.99–£3.60",
+    "cheapestCoffeeNum": 1.99,
+    "cheapestBreakfast": "Hamilton Hall / Pret A Manger · from £2.50–£4.99",
+    "cheapestBreakfastNum": 2.50,
+    "cheapestMealDealNum": 4.99,
+    "bestSitDown": "Hamilton Hall (Wetherspoon) / Broadgate Circle (2 mins)",
+    "lateEarlyNotes": "Pret, Costa & M&S open from ~5:30am–6:00am for Stansted Express; Polo Bar outside Bishopsgate exit is open 24 hours"
+  },
+  "outlets": [
+    {
+      "name": "Hamilton Hall (Wetherspoon)",
+      "category": "Pub",
+      "location": "Upper Concourse (Broadgate / Bishopsgate exit, former Great Eastern Hotel ballroom)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Ornate 1884 Victorian ballroom with chandeliers serving cheap Wetherspoon breakfasts, pints and curries"
+    },
+    {
+      "name": "LEON",
+      "category": "Fast Food",
+      "location": "Upper Concourse Arcade",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "leon",
+      "note": "Fast hot rice boxes, wraps and breakfast muffins en route to Greater Anglia or Elizabeth line platforms"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Concourse & 100 Liverpool Street",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Rapid commuter service for organic coffee, baguettes, wraps and hot soups"
+    },
+    {
+      "name": "Wasabi",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "wasabi",
+      "note": "Freshly packed sushi sets and hot katsu curry bowls for East Anglian journeys"
+    },
+    {
+      "name": "Coco di Mama",
+      "category": "Fast Food",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "coco-di-mama",
+      "note": "Quick hot pasta pots, garlic bread and Italian coffee"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Early-opening espresso bar, paninis and pastries right near the main departure screens"
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "Main Concourse (near Central Line entrance)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian-style coffee and toasted paninis for fast platform dashes"
+    },
+    {
+      "name": "Krispy Kreme",
+      "category": "Bakery",
+      "location": "Upper Concourse",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "krispy-kreme",
+      "note": "Glazed doughnuts and sharing boxes near the Broadgate escalators"
+    },
+    {
+      "name": "Moshi Moshi",
+      "category": "Sit-Down",
+      "location": "Unit 24, Upper Concourse (above Platform 1)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Long-running independent conveyor-belt sushi bar tucked above the concourse"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Busy commuter food hall for sandwiches, salads, bakery snacks and chilled drinks"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Upper Concourse Arcade",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "London meal deal from £4.99 — cheapest three-item lunch combo inside the station"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Open early to late for Stansted Express passengers, though meal deals carry a station markup"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Hot Pastry / Breakfast Roll (Concourse Cafés)",
+      "stationPrice": "£2.25–£4.95",
+      "highStreetPrice": "£1.85–£3.95",
+      "markupNote": "+15–25% City travel-hub markup"
+    },
+    {
+      "item": "Filled Baguette / Pasta Pot (Pret / Coco di Mama)",
+      "stationPrice": "£5.50–£7.95",
+      "highStreetPrice": "£4.75–£6.95",
+      "markupNote": "+10–20% station premium"
+    },
+    {
+      "item": "Regular Latte (Costa / Caffè Nero / Pret)",
+      "stationPrice": "£3.75–£4.45",
+      "highStreetPrice": "£3.35–£3.95",
+      "markupNote": "+10–15% surcharge; Hamilton Hall refillable coffee from ~£1.99"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / M&S / WHSmith)",
+      "stationPrice": "£4.99–£6.99",
+      "highStreetPrice": "£3.99–£4.50",
+      "markupNote": "Boots (£4.99 London tier) beats M&S (£6.99) and WHSmith (£5.99–£6.99)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food outlets beyond the Greater Anglia, Stansted Express, London Overground or Elizabeth line ticket barriers. Buy everything on the main or upper concourse first.",
+    "quickDash": "For a 3-minute dash to Platforms 1–18, grab from Pret, Costa, M&S Simply Food or Wasabi on the ground concourse. If you arrive after midnight, Polo Bar directly outside the Bishopsgate exit serves full breakfasts and burgers 24 hours a day.",
+    "onboardNote": "Greater Anglia Intercity trains to Norwich run an onboard Café Bar, while Stansted Express and suburban services have no onboard food service — stock up at Liverpool Street before boarding."
+  },
+  "onboardOperators": [],
+  "faqs": [
+    {
+      "question": "What food options are inside London Liverpool Street?",
+      "answer": "Inside the concourse and upper arcade you'll find Wetherspoon's Hamilton Hall pub, Moshi Moshi sushi bar, LEON, Pret A Manger, Wasabi, Coco di Mama, Costa Coffee, Caffè Nero, Krispy Kreme, M&S Simply Food, Boots and WHSmith — plus dozens of restaurants steps away in Broadgate Circle and 100 Liverpool Street."
+    },
+    {
+      "question": "Are Costa, Pret or Caffè Nero prices higher at London Liverpool Street?",
+      "answer": "Yes. Liverpool Street charges London travel-hub rates, typically 10–20% above suburban high-street branches. Hamilton Hall (Wetherspoon) and Boots offer the best value inside the station."
+    },
+    {
+      "question": "Is there a pub inside London Liverpool Street?",
+      "answer": "Yes. Hamilton Hall is a famous JD Wetherspoon pub set inside the grand 1884 Victorian ballroom of the former Great Eastern Hotel right off the upper concourse, serving affordable pints and cooked breakfasts."
+    },
+    {
+      "question": "Is there a supermarket meal deal at London Liverpool Street?",
+      "answer": "Yes. Boots on the upper concourse arcade offers its £4.99 London meal deal, beating WHSmith (£5.99–£6.99) and M&S Simply Food's £6.99 London travel deal."
+    }
+  ]
+}

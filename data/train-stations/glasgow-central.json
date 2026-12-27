@@ -1,0 +1,179 @@
+{
+  "slug": "glasgow-central",
+  "name": "Glasgow Central",
+  "shortName": "Glasgow Central",
+  "city": "Glasgow",
+  "group": "regional-hub",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Glasgow Central is Scotland's busiest railway station and a standout coffee and dining hub under its grand Victorian glass roof. On the concourse, Greggs, Boots, M&S Simply Food, Pret A Manger, Black Sheep Coffee, Costa, Starbucks and beloved local roaster Gordon St Coffee cover quick grabs, while Alston Bar & Beef (under the station) and glamorous Champagne Central (overlooking the concourse from the voco Grand Central Hotel) deliver memorable sit-down stops before Avanti, TPE or Caledonian Sleeper trains.",
+  "quickFacts": {
+    "cheapestCoffee": "Greggs / Gordon St Coffee · from £2.45–£3.60",
+    "cheapestCoffeeNum": 2.45,
+    "cheapestBreakfast": "Greggs / Boots · from £1.45–£3.60",
+    "cheapestBreakfastNum": 1.45,
+    "cheapestMealDealNum": 3.60,
+    "bestSitDown": "Champagne Central (overlooking concourse) / Alston Bar & Beef / The Smokin' Fox (Waterloo St)",
+    "lateEarlyNotes": "Station staffed 04:00–00:30 Mon–Sat (08:00–00:30 Sun); Greggs and Gordon St Coffee open early for morning London departures; Champagne Central opens 10:00–00:00 daily; Avanti/Caledonian Sleeper First Class Lounge opens 07:00–19:00 and from 20:30 for Sleeper guests"
+  },
+  "outlets": [
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Main Concourse (near Gordon Street)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Cheapest hot breakfast rolls, sausage rolls, vegan bakes and coffee inside Glasgow Central, with small seating area"
+    },
+    {
+      "name": "Gordon St Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse (by Gordon Street entrance)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Glasgow institution roasting small-batch beans on-site right inside the station, plus fresh Scottish bakery treats"
+    },
+    {
+      "name": "Black Sheep Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "black-sheep-coffee",
+      "note": "Robusta-blend espresso, matcha lattes, Norwegian waffles and toasted bagels for fast concourse grabs"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Best-value meal deal inside Glasgow Central at £3.60 with Advantage Card (£3.99 regular)"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse (near station tour green doors)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Large travel-hub food hall with fresh sandwiches, salads, sushi and tinned drinks for West Coast Main Line journeys"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Quick-service baguettes, hot porridge, soups and organic coffee facing the main departure boards"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Espresso drinks, toasties and pastries right beside the main platforms"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Full Starbucks hot and iced coffee range with quick mobile-order pickup"
+    },
+    {
+      "name": "Krispy Kreme",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "krispy-kreme",
+      "note": "Glazed doughnuts, gift boxes and coffee kiosk on the concourse"
+    },
+    {
+      "name": "Champagne Central (voco Grand Central Hotel)",
+      "category": "Sit-Down",
+      "location": "First Floor, 99 Gordon Street (overlooking the station concourse)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Glamorous Victorian champagne bar and lounge (10:00–00:00 daily) serving afternoon tea, Scottish light plates and cocktails with views over the trains"
+    },
+    {
+      "name": "Alston Bar & Beef",
+      "category": "Sit-Down",
+      "location": "79 Gordon Street (beneath Glasgow Central concourse)",
+      "priceTier": "£££",
+      "dietary": ["V", "GF"],
+      "restaurantSlug": null,
+      "note": "Hidden subterranean steakhouse and gin bar tucked directly under Glasgow Central (check current opening hours before travelling)"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Early-to-late cold drinks, crisps and travel meal deals (pricier than Boots)"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll (Greggs)",
+      "stationPrice": "£1.45–£1.55",
+      "highStreetPrice": "£1.35",
+      "markupNote": "Small ~10–15% travel-hub tier; far cheaper than every other hot snack in the station"
+    },
+    {
+      "item": "Regular Coffee (Greggs / Gordon St Coffee / Costa)",
+      "stationPrice": "£2.45–£4.45",
+      "highStreetPrice": "£2.40–£3.95",
+      "markupNote": "Greggs (~£2.45) is cheapest; local favourite Gordon St Coffee (~£3.60–£3.95) beats chain markups on quality"
+    },
+    {
+      "item": "Sandwich / Baguette (Pret / M&S)",
+      "stationPrice": "£4.50–£6.25",
+      "highStreetPrice": "£3.95–£5.25",
+      "markupNote": "+10–20% concourse uplift vs Argyle Street high-street branches outside"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / M&S / WHSmith)",
+      "stationPrice": "£3.60–£6.50",
+      "highStreetPrice": "£3.60–£4.50",
+      "markupNote": "Boots (£3.60 Advantage Card / £3.99 regular) beats WHSmith (£5.49–£6.49) and M&S regional travel deal (£6.50)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Ticket gates cover Platforms 3–15 (High Level) and Low Level Platforms 16–17, with no food outlets past the barriers. Buy all food and drinks on the main High Level concourse before scanning through — note there is a free water refill point on Platform 9.",
+    "quickDash": "Greggs, Gordon St Coffee, Pret, Boots and M&S Simply Food are all on the flat main concourse within 2 minutes of Platforms 1–15. For a proper pub pint or cheap Wetherspoon meal, The Smokin' Fox sits directly opposite on Waterloo Street, and JD Wetherspoon's The Crystal Palace (Jamaica St) and The Sir John Moore (Argyle St) are a 3-minute walk.",
+    "onboardNote": "Avanti West Coast hourly Pendolino trains to London Euston feature an onboard Shop in Coach C and complimentary First Class dining, TransPennine Express runs a trolley on Manchester/Liverpool services, and Caledonian Sleeper serves Scottish dinners and breakfasts in the Club Car (with First Class Lounge access from 20:30)."
+  },
+  "onboardOperators": ["avanti-west-coast", "transpennine-express", "caledonian-sleeper"],
+  "faqs": [
+    {
+      "question": "Is there a Greggs inside Glasgow Central station?",
+      "answer": "Yes — Greggs sits directly on the main concourse near the Gordon Street entrance, making it the cheapest stop inside Glasgow Central for breakfast rolls, sausage rolls, vegan bakes and coffee (~£2.45)."
+    },
+    {
+      "question": "What is the best coffee shop at Glasgow Central?",
+      "answer": "Gordon St Coffee on the main concourse is a celebrated Glasgow institution that roasts beans on-site inside the station. You'll also find Black Sheep Coffee, Pret A Manger, Costa Coffee, Starbucks and Greggs."
+    },
+    {
+      "question": "Is there a pub or bar inside Glasgow Central?",
+      "answer": "Glamorous Champagne Central (in the voco Grand Central Hotel) overlooks the concourse from the first floor (10am–midnight daily) and Alston Bar & Beef sits beneath the station. For traditional pub prices, The Smokin' Fox (Waterloo Street) and Wetherspoon's The Crystal Palace (Jamaica Street) are a 2–3 minute walk outside."
+    },
+    {
+      "question": "Where is the cheapest meal deal at Glasgow Central?",
+      "answer": "Boots on the main concourse has the cheapest meal deal inside the station at £3.60 with an Advantage Card (£3.99 without), undercutting WHSmith (£5.49–£6.49) and M&S Simply Food (£6.50 travel-hub deal)."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "slug": "york",
+  "name": "York Station",
+  "shortName": "York",
+  "city": "York",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "A grand Grade II* listed East Coast Main Line interchange where LNER, TransPennine Express and CrossCountry converge, anchored by the iconic York Tap pub in the restored Edwardian tea rooms alongside Sainsbury's Local, Pret A Manger, Costa Coffee, Starbucks, Upper Crust and West Cornwall Pasty Co. Because York has no automatic ticket barriers, passengers can move freely between concourse and platform outlets, and Sainsbury's Local keeps meal deal costs far lower than WHSmith.",
+  "quickFacts": {
+    "cheapestCoffee": "Sainsbury's Local (Costa Express) / Coffee Room · from £3.10–£3.65",
+    "cheapestCoffeeNum": 3.10,
+    "cheapestBreakfast": "Sainsbury's Local / Upper Crust · from £2.50–£4.95",
+    "cheapestBreakfastNum": 2.50,
+    "cheapestMealDealNum": 3.95,
+    "bestSitDown": "York Tap (craft beer & bar snacks) / Pret A Manger / The Milner York (adjacent)",
+    "lateEarlyNotes": "Bar Hashery (Platform 10/11) & LNER First Class Lounge open from 6:00am Mon–Sat; York Tap serves until 11:00pm daily (note LNER's Saturday 6pm–1am station alcohol ban on concourse/platforms)"
+  },
+  "outlets": [
+    {
+      "name": "York Tap",
+      "category": "Pub",
+      "location": "Platform 3 / Main Concourse Side (Former Edwardian Tea Rooms)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Famous Pivovar railway pub with 20+ cask and craft taps, ornate Victorian tiling, live departure boards and pork pies/bar snacks; open 10am–11pm Mon–Sat, 11am–11pm Sun"
+    },
+    {
+      "name": "Sainsbury's Local",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Best-value stop in York Station for a £3.95 Nectar meal deal, bakery pastries, fruit and cold drinks before long LNER or CrossCountry journeys"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Unit 2, Main Concourse (Station Road Entrance)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Freshly made baguettes, salads, hot toasties, breakfast rolls and organic coffee right inside the main entrance"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "High-volume station Costa with seating, hot breakfast baps, toasties and seasonal lattes"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse (Right of Main Entrance)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Convenient espresso, cold brews and warm breakfast wraps next to the main concourse facilities"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Freshly baked filled baguettes, hot bacon rolls and pastries; open from 7:30am weekdays and 8am Saturdays"
+    },
+    {
+      "name": "West Cornwall Pasty Co.",
+      "category": "Bakery",
+      "location": "Main Concourse (Right of Ticket Area)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "west-cornwall-pasty-co",
+      "note": "Hot hand-crimped Cornish pasties, sausage rolls and meal bundles ideal for eating on board"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse & Middle Platform Island",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Two branches covering both the main concourse and island platforms; convenient for late snacks and meal deals (£5.49–£6.49)"
+    },
+    {
+      "name": "Bar Hashery",
+      "category": "Coffee",
+      "location": "Platforms 10 & 11",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Highly rated platform café serving specialty coffee, breakfast items and snacks from 6:00am–8:30pm Mon–Sat (8:00am–7:30pm Sun)"
+    },
+    {
+      "name": "Coffee Room",
+      "category": "Coffee",
+      "location": "Station Road / Platform Access",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Independent-style station espresso bar open 8:00am–7:00pm daily for quick flat whites and cakes"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Supermarket Meal Deal (Sainsbury's vs WHSmith)",
+      "stationPrice": "£3.95–£6.49",
+      "highStreetPrice": "£3.75–£4.25",
+      "markupNote": "Sainsbury's Local (£3.95 with Nectar) beats WHSmith (£5.49–£6.49) by £1.50+"
+    },
+    {
+      "item": "Regular Latte (Costa / Starbucks / Pret)",
+      "stationPrice": "£3.95–£4.55",
+      "highStreetPrice": "£3.50–£4.05",
+      "markupNote": "+10–15% regional rail-hub markup on high-street coffee chains"
+    },
+    {
+      "item": "Filled Baguette (Upper Crust / Pret)",
+      "stationPrice": "£5.45–£6.75",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "+15–20% station premium; hot pasties at West Cornwall Pasty Co. run £5.25–£6.50"
+    },
+    {
+      "item": "Draught Pint (York Tap)",
+      "stationPrice": "£5.00–£6.60",
+      "highStreetPrice": "£4.50–£6.00",
+      "markupNote": "Cask ales are fairly priced for central York; craft kegs carry a modest station premium"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "York Station has no automatic ticket barriers—revenue inspectors carry out manual ticket checks instead—so every concourse and platform outlet is freely accessible. On the far side, Bar Hashery on Platforms 10/11 and the island-platform WHSmith save a walk back through the subway.",
+    "quickDash": "For a 2-minute grab-and-go before an LNER Azuma or CrossCountry Voyager, hit Sainsbury's Local on the main concourse for a £3.95 meal deal or Pret A Manger right beside the entrance. If you are already on Platforms 9–11, Bar Hashery is much faster than crossing back.",
+    "onboardNote": "LNER Azuma trains run a Café Bar and at-seat QR ordering in Standard (plus complimentary hot dishes in First Class), while TransPennine Express and CrossCountry carry trolley catering that can sell out on busy weekend services. Note that York enforces a Saturday evening alcohol ban (18:00–01:00) on the concourse and platforms."
+  },
+  "onboardOperators": ["lner", "transpennine-express", "crosscountry"],
+  "faqs": [
+    {
+      "question": "Is there a pub inside York railway station?",
+      "answer": "Yes — the York Tap sits directly on the platform side of the station in the restored Grade II* listed Edwardian tea rooms. It pours 20+ cask ales and craft beers with live train departure boards, open 10am–11pm Mon–Sat and 11am–11pm Sun."
+    },
+    {
+      "question": "Where is the cheapest place to buy food at York Station?",
+      "answer": "Sainsbury's Local on the main concourse is the cheapest option for sandwiches, snacks and drinks, with a Nectar meal deal around £3.95 compared with £5.49–£6.49 at WHSmith."
+    },
+    {
+      "question": "Are there food outlets past the ticket barriers at York Station?",
+      "answer": "York Station does not have automatic ticket barriers, so you can walk between all concourse shops and platform outlets (including Bar Hashery on Platforms 10/11 and the middle-island WHSmith) freely, though ticket inspectors conduct manual checks."
+    },
+    {
+      "question": "Can I buy food or coffee early in the morning at York Station?",
+      "answer": "Yes. Bar Hashery on Platforms 10/11 opens from 6:00am Monday to Saturday (8:00am Sunday), alongside early openings at Starbucks, Costa Coffee and the LNER First Class Lounge (6:00am Mon–Sat)."
+    }
+  ]
+}

@@ -796,4 +796,32 @@
     if (sortSel) sortSel.addEventListener('change', applyVenues);
     if (searchIn) searchIn.addEventListener('input', applyVenues);
   }
+
+  // UK Train Stations Price Index Table (Filter + Sort on /train-stations/)
+  const stRoot = document.querySelector('[data-station-index]');
+  if (stRoot) {
+    const tbody = stRoot.querySelector('[data-st-tbody]');
+    const sortSel = stRoot.querySelector('[data-st-sort]');
+    const searchIn = stRoot.querySelector('[data-st-search]');
+
+    const applyStations = () => {
+      if (!tbody) return;
+      const rows = [...tbody.querySelectorAll('[data-st-row]')];
+      const sortKey = sortSel?.value || 'coffee';
+      const q = (searchIn?.value || '').trim().toLowerCase();
+      rows.sort((a, b) => {
+        const av = parseFloat(a.dataset[sortKey] || '99');
+        const bv = parseFloat(b.dataset[sortKey] || '99');
+        return av - bv;
+      });
+      for (const row of rows) {
+        const hay = (row.dataset.text || '').toLowerCase();
+        row.style.display = !q || hay.includes(q) ? '' : 'none';
+        tbody.appendChild(row);
+      }
+    };
+
+    if (sortSel) sortSel.addEventListener('change', applyStations);
+    if (searchIn) searchIn.addEventListener('input', applyStations);
+  }
 })();

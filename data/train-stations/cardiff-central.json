@@ -1,0 +1,134 @@
+{
+  "slug": "cardiff-central",
+  "name": "Cardiff Central Station",
+  "shortName": "Cardiff Central",
+  "city": "Cardiff",
+  "group": "interchange",
+  "phase": 2,
+  "lastVerified": "2026-12-27",
+  "summary": "Wales's busiest railway hub—connecting GWR Intercity Express trains to London Paddington, CrossCountry services to Birmingham and Nottingham, and Transport for Wales Valley Lines—packs a compact but dependable concourse line-up: M&S Simply Food, WHSmith, Upper Crust (both concourse and a Platform 1/2 stall), Warrens Bakery, Costa Coffee, Pumpkin Café and a Starbucks right on Central Square. There is no pub inside the station, though St Mary Street and the Principality Stadium are a 2-minute walk outside.",
+  "quickFacts": {
+    "cheapestCoffee": "Warrens Bakery / Pumpkin Café · from £3.15–£3.65",
+    "cheapestCoffeeNum": 3.15,
+    "cheapestBreakfast": "Warrens Bakery / Upper Crust · from £3.25–£4.95",
+    "cheapestBreakfastNum": 3.25,
+    "cheapestMealDealNum": 5.49,
+    "bestSitDown": "Costa Coffee (concourse) / Starbucks (Central Square) — full restaurants 3 mins away on St Mary Street",
+    "lateEarlyNotes": "Starbucks (Central Square) opens from 5:30am Mon–Wed and Upper Crust from 6:00am Mon–Sat (closing 9:00pm); on Principality Stadium match days, expect queue management systems and buy food before entering the station"
+  },
+  "outlets": [
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Front Concourse (Central Square)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Go-to concourse store for sandwiches, salads, picnic snacks and drinks before 2-hour GWR runs to London Paddington"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Front Concourse (Unit 2) & Platform 1/2 Stall (Past Barriers)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Freshly baked filled baguettes, breakfast rolls and coffee with a rare second trolley/stall on Platform 1/2; open 6am–9pm Mon–Sat, 10am–6pm Sun"
+    },
+    {
+      "name": "Warrens Bakery",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "warrens-bakery",
+      "note": "Cornish pasties, sausage rolls, Welsh cakes, sweet bakes and affordable coffee right on the front concourse"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Main concourse coffee stop with hot toasties, breakfast baps and limited seating before the ticket gates"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Newsagent and travel essentials with standard WHSmith rail meal deals (£5.49–£6.49) and bottled drinks"
+    },
+    {
+      "name": "Pumpkin Café",
+      "category": "Coffee",
+      "location": "Main Concourse / Platform Access",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "pumpkin-cafe",
+      "note": "SSP railway café serving hot breakfast baps, pastries, sandwiches and barista coffee"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Central Square (Adjacent to Main Entrance & Bus Interchange)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Steps from the front doors on Central Square with early 5:30am weekday openings and seating until 8:30pm"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Cornish Pasty / Bakery Bake (Warrens Bakery)",
+      "stationPrice": "£4.50–£5.75",
+      "highStreetPrice": "£3.95–£4.95",
+      "markupNote": "+12–16% station markup; one of the best-value hot snacks inside Cardiff Central"
+    },
+    {
+      "item": "Filled Baguette (Upper Crust)",
+      "stationPrice": "£5.45–£6.75",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "+15–20% rail-hub surcharge, available both on the concourse and on Platform 1/2"
+    },
+    {
+      "item": "Regular Latte (Costa / Starbucks / Pumpkin)",
+      "stationPrice": "£3.85–£4.45",
+      "highStreetPrice": "£3.45–£4.00",
+      "markupNote": "+10–15% station premium; Warrens Bakery coffee is cheaper from ~£3.15"
+    },
+    {
+      "item": "Rail Meal Deal (WHSmith / M&S Simply Food)",
+      "stationPrice": "£5.49–£6.99",
+      "highStreetPrice": "£3.75–£4.50",
+      "markupNote": "No Tesco or Boots inside the station; step 3 minutes onto St Mary Street or Wood Street for cheaper supermarket deals"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Cardiff Central uses automatic ticket barriers separating the ground-level concourse from the elevated Platforms 0–8. Past the barriers, food options narrow to the Upper Crust stall on Platform 1/2, vending machines on Platforms 1/2, 3/4, 6/7 and 8, and the GWR/TfW First Class Lounge on Platform 1 (Mon–Fri 06:00–18:30).",
+    "quickDash": "For a 2-minute grab before passing the gates, Warrens Bakery (pasties/coffee) and M&S Simply Food sit right on the front concourse. If you are already on Platform 1/2 for a London GWR train, the Upper Crust platform stall saves heading back downstairs. On Six Nations or Principality Stadium concert days, eat before arriving as crowd-control queuing bypasses parts of the concourse.",
+    "onboardNote": "GWR Intercity Express trains to London Paddington run a trolley service in Standard (plus complimentary refreshments in First Class and Pullman Dining on select Swansea–London services). CrossCountry trains offer lighter trolley catering, while Transport for Wales local Valley Lines have no onboard food."
+  },
+  "onboardOperators": ["gwr", "crosscountry"],
+  "faqs": [
+    {
+      "question": "What food shops are inside Cardiff Central Station?",
+      "answer": "Cardiff Central's front concourse has M&S Simply Food, WHSmith, Upper Crust, Warrens Bakery, Costa Coffee and Pumpkin Café, with a Starbucks immediately outside on Central Square and an Upper Crust stall on Platform 1/2."
+    },
+    {
+      "question": "Is there food available past the ticket barriers at Cardiff Central?",
+      "answer": "Yes, though choices are limited: there is an Upper Crust baguette and coffee stall on Platform 1/2, hot/cold vending machines across the platforms, and a First Class Lounge on Platform 1 (Mon–Fri 06:00–18:30)."
+    },
+    {
+      "question": "Is there a pub inside Cardiff Central Station?",
+      "answer": "No — Cardiff Central does not have a pub inside the station building. However, several pubs and restaurants sit just 2–5 minutes away on Wood Street, St Mary Street and the Brewery Quarter."
+    },
+    {
+      "question": "How do Principality Stadium match days affect food at Cardiff Central?",
+      "answer": "On major rugby and concert days, Cardiff Central activates a crowd-control queuing system outside Central Square that restricts access to concourse shops, so it is best to buy food and drinks in the city centre before joining the station queue."
+    }
+  ]
+}

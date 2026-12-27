@@ -1,0 +1,179 @@
+{
+  "slug": "reading",
+  "name": "Reading",
+  "shortName": "Reading",
+  "city": "Reading",
+  "group": "regional-hub",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Reading is Britain's second-busiest rail interchange outside London, linking GWR expresses, CrossCountry long-distance trains, South Western Railway and the Elizabeth line. Its modernised transfer deck and Brunel Arcade feature Boots, Burger King, Subway, Costa Coffee, Starbucks, Caffe Ritazza, Upper Crust, The Pasty Shop, Café Local, Krispy Kreme and WHSmith, while Brunel's original Grade II-listed station entrance right outside houses The Three Guineas Fuller's pub.",
+  "quickFacts": {
+    "cheapestCoffee": "Subway / Caffe Ritazza / Café Local · from £2.60–£3.95",
+    "cheapestCoffeeNum": 2.60,
+    "cheapestBreakfast": "Boots / Subway / Upper Crust · from £3.60–£4.95",
+    "cheapestBreakfastNum": 3.60,
+    "cheapestMealDealNum": 3.60,
+    "bestSitDown": "The Three Guineas (Fuller's pub, Station Approach) / The Hope Tap Wetherspoon (Friar St, 4 min walk)",
+    "lateEarlyNotes": "Station staffed 24 hours; Costa (Brunel Arcade) opens from 05:00 Tue–Thu (07:00 Mon/Sun); Boots, WHSmith, Upper Crust and Café Local open early for Heathrow RailAir and London commuters; The Three Guineas serves lunch through late evening"
+  },
+  "outlets": [
+    {
+      "name": "The Three Guineas (Fuller's Pub)",
+      "category": "Pub",
+      "location": "Station Approach (Grade II-listed original Brunel station entrance)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Historic Brunel-designed Victorian Fuller's pub steps from the main gateline serving cask ales, freshly cooked pies, fish & chips, burgers and commuter coffees"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Brunel Arcade / Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Cheapest meal deal inside Reading station at £3.60 with Advantage Card (£3.99 regular)"
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Main Concourse / Station Approach",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Quick hot Whoppers, chicken burgers, fries and plant-based options for interchange passengers"
+    },
+    {
+      "name": "Subway",
+      "category": "Fast Food",
+      "location": "Brunel Arcade / Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "subway",
+      "note": "Custom 6-inch and footlong subs, toasted melts and budget breakfast rolls & coffee"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Upper Transfer Deck (beyond ticket barriers)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Hot filled baguettes and coffee right on the paid transfer deck between Platforms 1–15"
+    },
+    {
+      "name": "The Pasty Shop",
+      "category": "Bakery",
+      "location": "Main Concourse / Transfer Deck",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Warm Cornish pasties, sausage rolls and vegetarian bakes"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Unit 11, Brunel Arcade (Main Concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "High-volume concourse Costa serving espresso drinks, breakfast wraps and toasted sandwiches"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse / Transfer Deck",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Full espresso bar, iced drinks and pastries convenient for GWR and Elizabeth line riders"
+    },
+    {
+      "name": "Caffe Ritazza",
+      "category": "Coffee",
+      "location": "Upper Transfer Deck (beyond ticket barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-ritazza",
+      "note": "Italian-style coffee bar, paninis and pastries inside the paid interchange deck"
+    },
+    {
+      "name": "Café Local",
+      "category": "Coffee",
+      "location": "Platform Level / Transfer Deck (beyond ticket barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Fast platform-side barista coffee, sandwiches and snacks without needing to exit the ticket barriers"
+    },
+    {
+      "name": "Krispy Kreme",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "krispy-kreme",
+      "note": "Fresh glazed doughnuts and coffee kiosk in the main concourse"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Brunel Arcade & Upper Transfer Deck (beyond barriers)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Multiple units both before and after the ticket barriers for cold drinks, snacks and travel meal deals"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Regular Coffee (Costa / Starbucks / Caffe Ritazza)",
+      "stationPrice": "£4.15–£4.75",
+      "highStreetPrice": "£3.50–£4.10",
+      "markupNote": "Reading station Costa latte sits around £4.45–£4.75 (+12–18% station uplift vs Broad Street)"
+    },
+    {
+      "item": "Filled Baguette / Sub (Subway / Upper Crust)",
+      "stationPrice": "£4.75–£6.99",
+      "highStreetPrice": "£4.25–£5.50",
+      "markupNote": "Subway in Brunel Arcade is noticeably cheaper than Upper Crust on the upper transfer deck"
+    },
+    {
+      "item": "Pub Pint & Main (The Three Guineas)",
+      "stationPrice": "£6.20–£6.95 (pint) / £14–£18 (main)",
+      "highStreetPrice": "£5.50–£6.50 / £12–£16",
+      "markupNote": "Fuller's quality in Brunel's original station building; Wetherspoon The Hope Tap on Friar Street is cheaper"
+    },
+    {
+      "item": "Station Meal Deal (Boots / WHSmith)",
+      "stationPrice": "£3.60–£6.49",
+      "highStreetPrice": "£3.60–£4.50",
+      "markupNote": "Boots (£3.60 Advantage Card / £3.99 regular) strongly beats WHSmith (£5.49–£6.49)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Reading's wide elevated Transfer Deck (connecting all 15 platforms) sits inside the ticket barriers and has solid interchange catering — including Upper Crust, Caffe Ritazza, Café Local and WHSmith — so passengers changing between GWR and CrossCountry don't need to exit the gateline to grab food or coffee.",
+    "quickDash": "If you have a tight 5-minute interchange, stay on the upper transfer deck for Upper Crust, Caffe Ritazza or WHSmith. With 10–15 minutes, pop down into Brunel Arcade for Boots (£3.60 Advantage Card meal deal) or Subway, or step 3–4 minutes onto Friar Street for The Hope Tap Wetherspoon and town-centre supermarkets.",
+    "onboardNote": "GWR IET expresses to London Paddington, Bristol and South Wales run a limited trolley service, and CrossCountry trains to Birmingham, Manchester and the South Coast often have minimal trolley stock — picking up a Boots meal deal or Subway before boarding at Reading is the smartest play."
+  },
+  "onboardOperators": ["gwr", "crosscountry"],
+  "faqs": [
+    {
+      "question": "Is there food past the ticket barriers at Reading station?",
+      "answer": "Yes. Reading's wide upper Transfer Deck sits inside the ticket barriers and links all 15 platforms, with Upper Crust, Caffe Ritazza, Café Local and WHSmith available without exiting the gateline."
+    },
+    {
+      "question": "What is the pub at Reading station?",
+      "answer": "The Three Guineas is a Grade II-listed Fuller's pub occupying Isambard Kingdom Brunel's original Reading station entrance right on Station Approach, serving cask ales, pies, burgers and coffee. For budget pub prices, Wetherspoon's The Hope Tap is a 4-minute walk on Friar Street."
+    },
+    {
+      "question": "Where is the cheapest meal deal at Reading station?",
+      "answer": "Boots in Brunel Arcade offers the cheapest inside-station meal deal at £3.60 with an Advantage Card (£3.99 without), significantly cheaper than WHSmith (£5.49–£6.49) on the concourse and transfer deck."
+    },
+    {
+      "question": "Does Reading station have a Greggs or M&S Simply Food?",
+      "answer": "Neither Greggs nor M&S Simply Food is inside Reading station's main concourse (though Mavi's Food & Wine, Boots, Subway, Burger King, Costa, Starbucks and WHSmith are on-site). High-street Greggs, Pret and supermarkets are a 3–5 minute walk away on Friar Street and Broad Street."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "slug": "london-euston",
+  "name": "London Euston",
+  "shortName": "London Euston",
+  "city": "London",
+  "group": "london",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "London Euston's compact concourse and mezzanine balcony deliver high-speed grab-and-go dining for West Coast Main Line and Caledonian Sleeper passengers, boosted by a brand-new Greggs (opened December 2026) alongside Nando's, LEON, Pret A Manger, Itsu, Burger King, M&S Simply Food and Sainsbury's. Station surcharges apply at most concourse units, making Sainsbury's and Greggs the smartest budget stops.",
+  "quickFacts": {
+    "cheapestCoffee": "Greggs / Pret A Manger · from £2.55–£3.60",
+    "cheapestCoffeeNum": 2.55,
+    "cheapestBreakfast": "Greggs / Sainsbury's · from £1.70–£3.95",
+    "cheapestBreakfastNum": 1.70,
+    "cheapestMealDealNum": 3.95,
+    "bestSitDown": "Nando's (Mezzanine) / The Signal Box / The Euston Tap",
+    "lateEarlyNotes": "Greggs opens 5:30am–11:30pm (Mon–Sat); Pret & Sainsbury's open early for first Avanti departures; Euston Tap open late"
+  },
+  "outlets": [
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Unit 45, Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Opened December 2026 with long hours (5:30am–11:30pm) for cheap sausage rolls, bakes and breakfast rolls"
+    },
+    {
+      "name": "Nando's",
+      "category": "Sit-Down",
+      "location": "Mezzanine Balcony (above Main Concourse)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "nandos",
+      "note": "Full sit-down and takeaway PERi-PERi chicken with clear sightlines to the main departure boards"
+    },
+    {
+      "name": "LEON",
+      "category": "Fast Food",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "leon",
+      "note": "Fast hot rice boxes, grilled wraps and breakfast muffins with strong vegan and gluten-free choices"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "High-speed sandwich, salad and coffee stop right opposite the platform ramps"
+    },
+    {
+      "name": "Itsu",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "itsu",
+      "note": "Sushi boxes, gyoza and hot noodle broths that pack neatly for long West Coast journeys"
+    },
+    {
+      "name": "Wasabi",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "wasabi",
+      "note": "Hot katsu curry, yakisoba and individually wrapped sushi"
+    },
+    {
+      "name": "Tortilla",
+      "category": "Fast Food",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "tortilla",
+      "note": "Made-to-order burritos, bowls and tacos for a filling pre-train meal"
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Flame-grilled burgers and breakfast rolls with extended evening hours"
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery",
+      "location": "Unit 23, Barrier Line Concourse",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Warm filled baguettes right next to the platform gates, open 6am–10pm"
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Full espresso bar and cold brew menu near the main seating area"
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian-style coffee, paninis and pastries with a quick takeaway counter"
+    },
+    {
+      "name": "The Signal Box",
+      "category": "Pub",
+      "location": "Mezzanine Balcony (First Floor)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Full-service station pub overlooking the concourse with breakfast, burgers and draught beer"
+    },
+    {
+      "name": "The Euston Tap",
+      "category": "Pub",
+      "location": "190 Euston Road (Victorian Gatehouse outside station piazza)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Iconic craft beer and cask ale pub in the historic gatehouse steps from the concourse (drinks-focused)"
+    },
+    {
+      "name": "Sainsbury's Local",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Best-value £3.95 standard meal deal (and £5.50 Premium tier) inside Euston"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Upgraded food-to-go chillers, salads, bakery and wine cans for Avanti or Sleeper trips"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Open early to late for drinks and snacks, though pricier than Sainsbury's next door"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Sausage Roll (Greggs)",
+      "stationPrice": "£1.70",
+      "highStreetPrice": "£1.35",
+      "markupNote": "+26% travel-hub tier at the new Unit 45 branch"
+    },
+    {
+      "item": "Filled Baguette (Upper Crust / Pret)",
+      "stationPrice": "£5.99–£7.49",
+      "highStreetPrice": "£4.50–£5.50",
+      "markupNote": "Barrier-line Upper Crust carries a ~20–30% station premium"
+    },
+    {
+      "item": "Regular Latte (Starbucks / Caffè Nero / Pret)",
+      "stationPrice": "£3.75–£4.45",
+      "highStreetPrice": "£3.35–£3.95",
+      "markupNote": "+10–15% station surcharge; Greggs ~£2.55"
+    },
+    {
+      "item": "Supermarket Meal Deal (Sainsbury's / M&S / WHSmith)",
+      "stationPrice": "£3.95–£6.99",
+      "highStreetPrice": "£3.95–£4.50",
+      "markupNote": "Sainsbury's £3.95 standard meal deal easily beats WHSmith (£5.99–£6.99)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "There are no food outlets down the Euston platform ramps past the ticket barriers. Because Euston announces platforms late (often 10–15 minutes before departure), buy everything before the platform sprint begins.",
+    "quickDash": "Upper Crust, Pret and Sainsbury's sit directly along the barrier line for a 3-minute grab before boarding. If you have 20+ minutes, Drummond Street right outside the west side is famous for authentic South Asian restaurants and dosas.",
+    "onboardNote": "Avanti West Coast Pendolino trains run an onboard Shop in Coach C (plus complimentary First Class dining), while Caledonian Sleeper Club Cars serve hot Scottish dinners and breakfasts for overnight passengers — check both menus on MenuFinder before boarding."
+  },
+  "onboardOperators": ["avanti-west-coast", "caledonian-sleeper"],
+  "faqs": [
+    {
+      "question": "What food options are inside London Euston?",
+      "answer": "Euston's concourse and mezzanine balcony include Greggs (opened December 2026), Nando's, LEON, Pret A Manger, Itsu, Wasabi, Tortilla, Burger King, Upper Crust, Starbucks, Caffè Nero, The Signal Box pub, Sainsbury's Local, M&S Simply Food and WHSmith."
+    },
+    {
+      "question": "Are Greggs, Costa or Pret prices higher at London Euston?",
+      "answer": "Yes. Greggs charges its London travel-hub tier (around £1.70 for a sausage roll vs £1.35 standard), and Pret, Starbucks, Caffè Nero and Upper Crust apply roughly 10–25% station markups. Sainsbury's Local is the main exception for value."
+    },
+    {
+      "question": "Is there a pub inside London Euston?",
+      "answer": "Yes. The Signal Box sits on the mezzanine balcony inside the station with full food service and draught beers, while The Euston Tap (famous for craft beer and cask ales) and The Doric Arch sit just steps outside the main concourse entrance."
+    },
+    {
+      "question": "Is there a supermarket meal deal at London Euston?",
+      "answer": "Yes. Sainsbury's Local on the main concourse stocks the £3.95 standard meal deal (£5.50 Premium), making it the cheapest lunch combo in Euston compared with M&S Simply Food and WHSmith (£5.99+)."
+    }
+  ]
+}

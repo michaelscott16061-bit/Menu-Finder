@@ -1,0 +1,170 @@
+{
+  "slug": "edinburgh-waverley",
+  "name": "Edinburgh Waverley",
+  "shortName": "Edinburgh Waverley",
+  "city": "Edinburgh",
+  "group": "regional-hub",
+  "phase": 1,
+  "lastVerified": "2026-12-27",
+  "summary": "Edinburgh Waverley sits in the heart of the city between the Old Town and Princes Street, serving LNER, Avanti West Coast, TransPennine Express, CrossCountry and the Caledonian Sleeper. Dining highlights include a dedicated BrewDog bar nestled inside the ticket hall and JD Wetherspoon's The Booking Office on Waverley Bridge, backed up by Pret A Manger, M&S Simply Food, Boots, Burger King, Bagel Factory, Caffè Nero, Costa Coffee and The Pasty Shop.",
+  "quickFacts": {
+    "cheapestCoffee": "The Booking Office Wetherspoon (free refills) / Pret · from £1.56–£3.65",
+    "cheapestCoffeeNum": 1.56,
+    "cheapestBreakfast": "Boots / The Booking Office (Wetherspoon) · from £3.60–£5.99",
+    "cheapestBreakfastNum": 3.60,
+    "cheapestMealDealNum": 3.60,
+    "bestSitDown": "BrewDog Edinburgh Waverley (Ticket Hall) / The Booking Office (Wetherspoon)",
+    "lateEarlyNotes": "Station open ~04:00–00:45 Mon–Sat (06:00–00:45 Sun); The Booking Office Wetherspoon opens 07:00–01:00 daily; BrewDog stays open late for Caledonian Sleeper departures (note Scotland's alcohol licensing hours)"
+  },
+  "outlets": [
+    {
+      "name": "BrewDog Edinburgh Waverley",
+      "category": "Pub",
+      "location": "Main Ticket Hall / Concourse",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "brewdog",
+      "note": "Craft beer taproom right inside the ticket hall serving Scottish draught beers, burgers, wings and loaded hot dogs before LNER or Sleeper departures"
+    },
+    {
+      "name": "The Booking Office (JD Wetherspoon)",
+      "category": "Pub",
+      "location": "17 Waverley Bridge (former 19th-century station booking office)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Historic Wetherspoon pub opening 07:00–01:00 daily for cheapest cooked breakfasts, free-refill coffee and pints right beside the Waverley Bridge ramp"
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Best-value meal deal inside Waverley at £3.60 with Advantage Card (£3.99 regular), with strong vegan and gluten-free choices"
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Well-stocked travel food hall for upgraded sandwiches, salads, snacks and Scottish treats for long East Coast journeys"
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Unit 2b, Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Fast sandwiches, hot porridge, soups and organic coffee centrally placed for Platforms 1–20"
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Hot flame-grilled burgers, fries and plant-based options with extended evening trading"
+    },
+    {
+      "name": "Bagel Factory",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "bagel-factory",
+      "note": "Freshly toasted filled bagels and breakfast rolls ideal for eating on the move"
+    },
+    {
+      "name": "The Pasty Shop",
+      "category": "Bakery",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Hot Cornish pasties, sausage rolls and vegetarian bakes for chilly Edinburgh platform waits"
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian espresso, toasties and pastries with seating overlooking the concourse"
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Popular concourse coffee stop for early LNER and ScotRail commuters"
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Early-to-late newsagent stocking drinks, crisps and travel meal deals (pricier than Boots)"
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Regular Coffee (Wetherspoon / Caffè Nero / Costa / Pret)",
+      "stationPrice": "£1.56–£4.45",
+      "highStreetPrice": "£1.56–£3.95",
+      "markupNote": "The Booking Office free-refill coffee (~£1.56) beats concourse chains carrying a 10–15% station markup"
+    },
+    {
+      "item": "Hot Bagel / Pasty (Bagel Factory / The Pasty Shop)",
+      "stationPrice": "£4.95–£6.75",
+      "highStreetPrice": "£4.25–£5.50",
+      "markupNote": "+15–20% station uplift compared with Princes Street and Waverley Market bakeries"
+    },
+    {
+      "item": "Draught Pint (The Booking Office / BrewDog)",
+      "stationPrice": "£3.99–£6.95",
+      "highStreetPrice": "£3.99–£6.50",
+      "markupNote": "The Booking Office Wetherspoon keeps pints budget-friendly; BrewDog craft pints sit at £6.20–£6.95+"
+    },
+    {
+      "item": "Supermarket Meal Deal (Boots / M&S / WHSmith)",
+      "stationPrice": "£3.60–£6.50",
+      "highStreetPrice": "£3.60–£4.50",
+      "markupNote": "Boots (£3.60 Advantage Card / £3.99 regular) beats WHSmith (£5.49–£6.49) and M&S regional travel deal (£6.50)"
+    }
+  ],
+  "practicalNotes": {
+    "beyondBarriers": "Automatic ticket gates cover Platforms 6, 7, 11, 12 and 13–18, with no full food shops past those barriers. Buy all food and drinks on the central concourse (or at Waverley Market / The Booking Office) before heading through the gates — Waverley's platforms are unusually long.",
+    "quickDash": "For a 3-minute grab, Pret, Boots, M&S Simply Food and Bagel Factory sit right in the main concourse. With 15+ minutes, ride the escalator up to Waverley Market (food court and cafés) or walk 4 minutes up to Princes Street and St James Quarter.",
+    "onboardNote": "Waverley is a five-operator intercity crossroads: LNER runs a Café Bar in Coach C (plus First Class complimentary dining and lounge opposite Platform 4), Avanti West Coast has its Shop, TransPennine Express and CrossCountry run trolleys, and Caledonian Sleeper serves hot Scottish dinners and breakfasts in its Club Car — check all five menus on MenuFinder."
+  },
+  "onboardOperators": ["lner", "avanti-west-coast", "transpennine-express", "crosscountry", "caledonian-sleeper"],
+  "faqs": [
+    {
+      "question": "Is there a Wetherspoon or BrewDog at Edinburgh Waverley?",
+      "answer": "Both. BrewDog Edinburgh Waverley sits right inside the main ticket hall serving craft beer, burgers and wings, while JD Wetherspoon's The Booking Office occupies the historic former station booking office at 17 Waverley Bridge (open 7am–1am daily)."
+    },
+    {
+      "question": "Where is the cheapest meal deal at Edinburgh Waverley?",
+      "answer": "Boots on the main concourse offers the cheapest meal deal inside Waverley at £3.60 with an Advantage Card (£3.99 without), well below WHSmith (£5.49–£6.49) and M&S Simply Food (£6.50 regional travel deal)."
+    },
+    {
+      "question": "What is open late for the Caledonian Sleeper at Edinburgh Waverley?",
+      "answer": "Waverley station stays open until 00:45 daily. The Booking Office Wetherspoon on Waverley Bridge trades until 1am, BrewDog and Burger King serve evening travellers, and Caledonian Sleeper First Class / Club Room guests can also use the LNER First Class Lounge opposite Platform 4 before boarding."
+    },
+    {
+      "question": "Is there food past the ticket barriers at Edinburgh Waverley?",
+      "answer": "No — there are no cafés or shops beyond the ticket gates at Platforms 6–7 or 11–18. Pick up everything on the central concourse before heading to your platform."
+    }
+  ]
+}
