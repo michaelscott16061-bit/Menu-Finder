@@ -611,4 +611,119 @@
       });
     }
   }
+
+  // UK Supermarket Meal Deal Tracker (Calculator + Filter + Sort)
+  const mdRoot = document.querySelector('[data-meal-deal-tracker]');
+  if (mdRoot) {
+    const dataEl = document.getElementById('mf-meal-deal-data');
+    let chains = [];
+    try {
+      chains = JSON.parse(dataEl?.textContent || '[]');
+    } catch {
+      chains = [];
+    }
+    const chainMap = new Map(chains.map((c) => [c.slug, c]));
+
+    const chainSel = mdRoot.querySelector('[data-md-chain]');
+    const tierSel = mdRoot.querySelector('[data-md-tier]');
+    const daysInput = mdRoot.querySelector('[data-md-days]');
+    const loyaltyChk = mdRoot.querySelector('[data-md-loyalty]');
+    const loyaltyLbl = mdRoot.querySelector('[data-md-loyalty-label]');
+    const priceOut = mdRoot.querySelector('[data-md-price]');
+    const saveOut = mdRoot.querySelector('[data-md-saving]');
+    const saveSub = mdRoot.querySelector('[data-md-saving-sub]');
+    const annualOut = mdRoot.querySelector('[data-md-annual]');
+    const annualSaveOut = mdRoot.querySelector('[data-md-annual-save]');
+    const comboOut = mdRoot.querySelector('[data-md-combo]');
+    const linkOut = mdRoot.querySelector('[data-md-link]');
+
+    const updateCalc = () => {
+      const c = chainMap.get(chainSel?.value) || chains[0];
+      if (!c) return;
+      const hasPremium = typeof c.premiumMemberPrice === 'number' && c.premiumMemberPrice !== c.memberPrice;
+      const premOpt = tierSel?.querySelector('option[value="premium"]');
+      if (premOpt) {
+        premOpt.disabled = !hasPremium;
+        premOpt.textContent = hasPremium
+          ? `Premium Tier (£${c.premiumMemberPrice.toFixed(2)})`
+          : 'Premium Tier (N/A)';
+        if (!hasPremium && tierSel.value === 'premium') tierSel.value = 'standard';
+      }
+      if (loyaltyLbl) {
+        loyaltyLbl.textContent = c.loyaltyRequiredForBest
+          ? `I scan my ${c.loyaltyName} (saves £${(c.nonMemberPrice - c.memberPrice).toFixed(2)})`
+          : `${c.loyaltyName} — same price for everyone`;
+      }
+
+      const isPrem = tierSel?.value === 'premium' && hasPremium;
+      const hasCard = Boolean(loyaltyChk?.checked);
+      const price = isPrem
+        ? hasCard
+          ? c.premiumMemberPrice
+          : c.premiumNonMemberPrice
+        : hasCard
+          ? c.memberPrice
+          : c.nonMemberPrice;
+
+      const separateTotal = isPrem ? Math.max(c.maxSeparateTotal + 1.5, price + 3.5) : c.maxSeparateTotal;
+      const saving = Math.max(0, +(separateTotal - price).toFixed(2));
+      const pct = separateTotal > 0 ? Math.round((saving / separateTotal) * 100) : 0;
+      const days = Math.max(1, Math.min(7, Number(daysInput?.value || 5)));
+      const lunchesPerYear = days * 46;
+      const annualSpend = price * lunchesPerYear;
+      const annualSave = saving * lunchesPerYear;
+
+      if (priceOut) priceOut.textContent = `£${price.toFixed(2)}`;
+      if (saveOut) saveOut.textContent = `£${saving.toFixed(2)}`;
+      if (saveSub) saveSub.textContent = `Max Saving (${pct}% off £${separateTotal.toFixed(2)})`;
+      if (annualOut) annualOut.textContent = `£${Math.round(annualSpend).toLocaleString('en-GB')}`;
+      if (annualSaveOut) annualSaveOut.textContent = `£${Math.round(annualSave).toLocaleString('en-GB')}`;
+      if (comboOut) comboOut.textContent = c.topCombo;
+      if (linkOut) {
+        linkOut.href = `/restaurants/${c.slug}/`;
+        linkOut.textContent = `View Full ${c.name} Breakdown →`;
+      }
+    };
+
+    [chainSel, tierSel, daysInput, loyaltyChk].forEach((el) => {
+      if (el) el.addEventListener('change', updateCalc);
+      if (el && el.tagName === 'INPUT') el.addEventListener('input', updateCalc);
+    });
+    updateCalc();
+
+    // Table filter + sort
+    const tbody = mdRoot.querySelector('[data-md-tbody]');
+    const filterBtns = [...mdRoot.querySelectorAll('[data-md-filter]')];
+    const sortSel = mdRoot.querySelector('[data-md-sort]');
+    let activeFilter = 'all';
+
+    const applyTable = () => {
+      if (!tbody) return;
+      const rows = [...tbody.querySelectorAll('[data-md-row]')];
+      const sortKey = sortSel?.value || 'member';
+      rows.sort((a, b) => {
+        const av = parseFloat(a.dataset[sortKey] || '99');
+        const bv = parseFloat(b.dataset[sortKey] || '99');
+        return sortKey === 'saving' ? bv - av : av - bv;
+      });
+      for (const row of rows) {
+        let show = true;
+        if (activeFilter === 'under4') show = parseFloat(row.dataset.member || '99') < 4;
+        else if (activeFilter === 'nocard') show = row.dataset.nocard === '1';
+        else if (activeFilter === 'premium') show = row.dataset.haspremium === '1';
+        else if (activeFilter === 'coffee') show = row.dataset.coffee === '1';
+        row.style.display = show ? '' : 'none';
+        tbody.appendChild(row);
+      }
+    };
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.dataset.mdFilter || 'all';
+        filterBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        applyTable();
+      });
+    });
+    if (sortSel) sortSel.addEventListener('change', applyTable);
+  }
 })();

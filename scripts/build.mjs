@@ -7,6 +7,7 @@ const SITE_URL = 'https://menufinder.co.uk';
 const DATA_DIR = path.resolve('data/restaurants');
 const GUIDES_PATH = path.resolve('data/guides.json');
 const SUBPAGES_PATH = path.resolve('data/subpages.json');
+const MEAL_DEAL_TRACKER_PATH = path.resolve('data/meal-deal-tracker.json');
 const PUBLIC_DIR = path.resolve('public');
 const DIST_DIR = path.resolve('dist');
 
@@ -78,6 +79,9 @@ const restaurants = fs
 const restaurantBySlug = new Map(restaurants.map((r) => [r.slug, r]));
 const rawGuides = JSON.parse(fs.readFileSync(GUIDES_PATH, 'utf8'));
 const subpagesData = fs.existsSync(SUBPAGES_PATH) ? JSON.parse(fs.readFileSync(SUBPAGES_PATH, 'utf8')) : {};
+const mealDealTracker = fs.existsSync(MEAL_DEAL_TRACKER_PATH)
+  ? JSON.parse(fs.readFileSync(MEAL_DEAL_TRACKER_PATH, 'utf8'))
+  : null;
 const subpageSitemapEntries = [];
 
 // Group cuisines
@@ -122,7 +126,7 @@ const VENUE_LABELS = {
   'holiday-parks': 'Holiday Parks',
   entertainment: 'Bowling & Entertainment',
   'service-stations': 'Service Stations',
-  'meal-deals': 'Supermarket Meal Deals',
+  'meal-deals': 'Meal Deal Tracker',
 };
 function categoryUrl(slug) {
   return VENUE_CATEGORY_SLUGS.has(slug) ? `/${slug}/` : `/cuisines/${slug}/`;
@@ -2590,13 +2594,13 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
       colLabel: 'Operator',
     },
     'meal-deals': {
-      crumb: 'Supermarket Meal Deals',
-      h1: 'UK Supermarket Meal Deal Prices & Best-Value Combos',
-      title: 'UK Supermarket Meal Deal Prices & Tiers (2026) | MenuFinder',
+      crumb: 'Meal Deal Tracker',
+      h1: 'UK Supermarket Meal Deal Tracker (2026)',
+      title: 'UK Supermarket Meal Deal Tracker & Prices (2026) | MenuFinder',
       lead: (v) =>
-        `Compare standard vs. premium meal deal tiers, Clubcard/Nectar/member discounts, and maximum potential savings across ${v.count} UK supermarkets and high-street grab-and-go chains.`,
+        `Live 2026 price tracker comparing Standard vs. Premium meal deals, Clubcard/More Card/Member discounts, Costa Express inclusion, and maximum savings across ${v.count} UK supermarkets & high-street chains.`,
       desc: (v) =>
-        `Compare 2026 UK supermarket meal deal prices, standard vs. premium tiers & loyalty savings at Tesco, Sainsbury's, Morrisons, Asda, Co-op, Boots, Waitrose & WHSmith.`,
+        `Live 2026 UK Supermarket Meal Deal Tracker: compare prices, loyalty card discounts, premium tiers & max savings across Tesco, Sainsbury's, Morrisons, Asda, Co-op, Boots, Waitrose & WHSmith.`,
       colLabel: 'Supermarket / Chain',
     },
   };
@@ -2605,6 +2609,299 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     const meta = VENUE_META[v.slug];
     if (!meta) continue;
     const canonicalPath = `/${v.slug}/`;
+
+    if (v.slug === 'meal-deals' && mealDealTracker) {
+      const chains = mealDealTracker.chains || [];
+      const cheapestMember = [...chains].sort((a, b) => a.memberPrice - b.memberPrice)[0];
+      const cheapestNoCard = [...chains].sort((a, b) => a.nonMemberPrice - b.nonMemberPrice)[0];
+      const biggestSaving = [...chains].sort((a, b) => b.maxSaving - a.maxSaving)[0];
+      const avgStd = (chains.reduce((acc, c) => acc + c.memberPrice, 0) / chains.length).toFixed(2);
+      const trackerJson = JSON.stringify(chains).replace(/</g, '\\u003c');
+
+      const mdBody = `
+      <section class="page-band">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/">MenuFinder</a><span>/</span><span>Meal Deal Tracker</span>
+          </nav>
+          <div class="badges" style="margin-bottom:12px">
+            <span class="badge badge--tier">Live Price Tracker · ${chains.length} UK Chains</span>
+            <time class="badge badge--verified" datetime="${esc(mealDealTracker.lastUpdated)}">Prices verified ${formatMonthYear(mealDealTracker.lastUpdated)}</time>
+          </div>
+          <h1 class="page-band__title">${esc(meta.h1)}</h1>
+          <p class="page-band__lead">${esc(meta.lead(v))}</p>
+
+          <div class="kpi-strip">
+            <div class="kpi-card">
+              <div class="kpi-card__label">Cheapest Member Deal</div>
+              <div class="kpi-card__val">£${cheapestMember.memberPrice.toFixed(2)}</div>
+              <div class="kpi-card__sub">${esc(cheapestMember.name)} (${esc(cheapestMember.loyaltyName)})</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-card__label">Cheapest No-Card Deal</div>
+              <div class="kpi-card__val">£${cheapestNoCard.nonMemberPrice.toFixed(2)}</div>
+              <div class="kpi-card__sub">${esc(cheapestNoCard.name)} (flat price)</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-card__label">Biggest Max Saving</div>
+              <div class="kpi-card__val">£${biggestSaving.maxSaving.toFixed(2)}</div>
+              <div class="kpi-card__sub">${esc(biggestSaving.name)} (${biggestSaving.maxSavingPct}% off £${biggestSaving.maxSeparateTotal.toFixed(2)})</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-card__label">UK Avg Standard Deal</div>
+              <div class="kpi-card__val">£${avgStd}</div>
+              <div class="kpi-card__sub">Member baseline across ${chains.length} chains</div>
+            </div>
+          </div>
+
+          <div class="disclaimer-callout" role="note" aria-label="Meal deal price and allergy disclaimer">
+            <svg class="disclaimer-callout__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+            <div>
+              <span class="disclaimer-callout__label">Price, Store Format &amp; Allergy Disclaimer</span>
+              <p class="disclaimer-callout__text">
+                Meal deal prices, loyalty discounts, and included items are verified for UK reference and may vary across Express, Local, Central London, motorway service station, rail, and airport stores. Always check product packaging directly for allergens, calories, and dietary suitability before purchasing.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" data-meal-deal-tracker>
+        <div class="container">
+          <script type="application/json" id="mf-meal-deal-data">${trackerJson}</script>
+
+          <div class="spotlight" style="margin-bottom:40px">
+            <div>
+              <span class="eyebrow" style="color:var(--brand-sage)">Interactive Calculator</span>
+              <h2 class="spotlight__title" style="font-size:clamp(24px,3vw,32px)">Meal Deal Savings &amp; Work-Lunch Calculator</h2>
+              <p class="spotlight__desc">Pick your supermarket, tier, loyalty card status, and how many days a week you grab lunch to see your instant saving and annual work-lunch spend (46 working weeks/year).</p>
+              <div style="display:grid;gap:12px;margin-top:18px;max-width:460px">
+                <label style="font-size:13px;color:var(--ink-on-dark-muted)">
+                  Supermarket / Chain
+                  <select data-md-chain style="width:100%;margin-top:6px;padding:10px 14px;border-radius:10px;border:0;font-weight:600">
+                    ${chains
+                      .map(
+                        (c) =>
+                          `<option value="${esc(c.slug)}">${esc(c.name)} (from £${c.memberPrice.toFixed(2)})</option>`
+                      )
+                      .join('')}
+                  </select>
+                </label>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+                  <label style="font-size:13px;color:var(--ink-on-dark-muted)">
+                    Tier
+                    <select data-md-tier style="width:100%;margin-top:6px;padding:10px 14px;border-radius:10px;border:0;font-weight:600">
+                      <option value="standard" selected>Standard Meal Deal</option>
+                      <option value="premium">Premium Tier</option>
+                    </select>
+                  </label>
+                  <label style="font-size:13px;color:var(--ink-on-dark-muted)">
+                    Lunches / Week
+                    <input type="number" min="1" max="7" value="5" data-md-days style="width:100%;margin-top:6px;padding:10px 14px;border-radius:10px;border:0;font-weight:600">
+                  </label>
+                </div>
+                <label style="display:flex;align-items:center;gap:10px;font-size:13.5px;color:#fff;cursor:pointer;margin-top:2px">
+                  <input type="checkbox" data-md-loyalty checked style="width:18px;height:18px;accent-color:var(--brand-sage)">
+                  <span data-md-loyalty-label>I scan a loyalty / member card</span>
+                </label>
+              </div>
+            </div>
+            <div class="spotlight__stats">
+              <div class="spotlight__stat">
+                <div class="spotlight__stat-val" data-md-price>£3.60</div>
+                <div class="spotlight__stat-label">Deal Price / Lunch</div>
+              </div>
+              <div class="spotlight__stat">
+                <div class="spotlight__stat-val" data-md-saving>£5.40</div>
+                <div class="spotlight__stat-label" data-md-saving-sub>Max Saving (60% off)</div>
+              </div>
+              <div class="spotlight__stat">
+                <div class="spotlight__stat-val" data-md-annual>£828</div>
+                <div class="spotlight__stat-label">Annual Spend (46 wks)</div>
+              </div>
+              <div class="spotlight__stat">
+                <div class="spotlight__stat-val" data-md-annual-save>£1,242</div>
+                <div class="spotlight__stat-label">Annual Max Saving</div>
+              </div>
+              <div class="spotlight__stat" style="grid-column:span 2;text-align:left">
+                <div style="font-size:11.5px;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand-sage);font-weight:700;margin-bottom:4px">Verified Max-Value Combo</div>
+                <div style="font-size:13.5px;color:#fff;line-height:1.45" data-md-combo>${esc(chains[0].topCombo)}</div>
+                <a class="btn btn--sage btn--sm" data-md-link href="/restaurants/${esc(chains[0].slug)}/" style="margin-top:12px">View Full ${esc(chains[0].name)} Breakdown →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="section__head" style="margin-bottom:16px">
+            <div>
+              <span class="eyebrow">Live Comparison Matrix</span>
+              <h2 class="section__title">2026 UK Meal Deal Price Table</h2>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+              <label style="font-size:13px;font-weight:600;color:var(--ink-secondary)">
+                Sort by:
+                <select data-md-sort style="margin-left:6px;padding:8px 12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-card);font-weight:600">
+                  <option value="member">Cheapest Member Price</option>
+                  <option value="nonmember">Cheapest No-Card Price</option>
+                  <option value="saving">Biggest Max Saving</option>
+                  <option value="premium">Cheapest Premium Tier</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="filter-bar" style="margin-bottom:18px">
+            <div class="filter-pills">
+              <button class="filter-pill is-active" type="button" data-md-filter="all">All (${chains.length})</button>
+              <button class="filter-pill" type="button" data-md-filter="under4">Under £4</button>
+              <button class="filter-pill" type="button" data-md-filter="nocard">No Loyalty Card Needed</button>
+              <button class="filter-pill" type="button" data-md-filter="premium">Has Premium Tier</button>
+              <button class="filter-pill" type="button" data-md-filter="coffee">Includes Hot Coffee</button>
+            </div>
+          </div>
+
+          <div class="data-table-wrap" style="margin-bottom:40px">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Supermarket</th>
+                  <th>Member Price</th>
+                  <th>No-Card Price</th>
+                  <th>Premium / Tiers</th>
+                  <th>Hot Coffee?</th>
+                  <th>Max Saving</th>
+                  <th>2025–2026 Status</th>
+                </tr>
+              </thead>
+              <tbody data-md-tbody>
+                ${chains
+                  .map(
+                    (c) => `<tr
+                      data-md-row
+                      data-member="${c.memberPrice}"
+                      data-nonmember="${c.nonMemberPrice}"
+                      data-saving="${c.maxSaving}"
+                      data-premium="${c.premiumMemberPrice ?? 99}"
+                      data-nocard="${c.loyaltyRequiredForBest ? '0' : '1'}"
+                      data-haspremium="${c.premiumMemberPrice ? '1' : '0'}"
+                      data-coffee="${c.hotCoffeeIncluded ? '1' : '0'}">
+                      <td>
+                        <a href="/restaurants/${esc(c.slug)}/" style="font-weight:700;color:var(--brand-emerald)">${esc(c.name)}</a>
+                        <div style="font-size:12px;color:var(--ink-muted)">${esc(c.loyaltyName)}</div>
+                      </td>
+                      <td class="mono"><strong>£${c.memberPrice.toFixed(2)}</strong></td>
+                      <td class="mono">£${c.nonMemberPrice.toFixed(2)}</td>
+                      <td style="font-size:13px">${esc(c.premiumLabel)}</td>
+                      <td><span class="badge ${c.hotCoffeeIncluded ? 'badge--vg' : 'badge--tag'}">${c.hotCoffeeIncluded ? 'Yes' : 'No'}</span></td>
+                      <td class="mono"><strong>£${c.maxSaving.toFixed(2)}</strong> <span style="color:var(--ink-muted);font-size:12px">(${c.maxSavingPct}%)</span></td>
+                      <td style="font-size:13px;color:var(--ink-secondary)">${esc(c.latestMove)}</td>
+                    </tr>`
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+
+          <div class="editorial-box" id="price-history" style="margin-bottom:40px">
+            <h2>2022–2026 UK Meal Deal Price History &amp; Inflation Tracker</h2>
+            <p>How UK supermarket meal deal prices have shifted since the end of the £3.00 era — including Morrisons' surprise September 2026 More Card cut and Waitrose's June 2026 10% rise:</p>
+            <div class="data-table-wrap" style="margin-top:16px">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Chain</th><th>2022–2026 Price Timeline</th><th>Best-Value Max Combo</th></tr>
+                </thead>
+                <tbody>
+                  ${chains
+                    .map(
+                      (c) => `<tr>
+                        <td><a href="/restaurants/${esc(c.slug)}/" style="font-weight:700;color:var(--brand-emerald)">${esc(c.name)}</a></td>
+                        <td style="font-size:13.5px">${esc(c.priceHistory)}</td>
+                        <td style="font-size:13.5px;color:var(--ink-secondary)">${esc(c.topCombo)}</td>
+                      </tr>`
+                    )
+                    .join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="section__head" style="margin-bottom:20px">
+            <div>
+              <span class="eyebrow">Full Chain Breakdowns</span>
+              <h2 class="section__title">Browse All ${v.count} UK Meal Deal Menus</h2>
+            </div>
+          </div>
+          <div class="cards-grid" style="margin-bottom:36px">
+            ${v.restaurants.map(renderRestaurantCard).join('')}
+          </div>
+
+          <div class="editorial-box" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;margin-bottom:36px">
+            <div>
+              <strong style="color:var(--ink-primary)">Spotted a 2027 supermarket meal deal price change?</strong>
+              <span style="color:var(--ink-secondary);font-size:14px"> Verified ${formatDate(mealDealTracker.lastUpdated)} — flag a price rise or cut in 5 seconds.</span>
+            </div>
+            <a class="btn btn--outline btn--sm" href="/submit/?chain=tesco-meal-deal&amp;name=UK%20Supermarket%20Meal%20Deal%20Tracker">Flag a Price Change →</a>
+          </div>
+
+          <section class="menu-section" id="faqs">
+            <div class="menu-section__head">
+              <h2 class="menu-section__title">UK Supermarket Meal Deal FAQs</h2>
+              <span class="menu-section__count">${mealDealTracker.faqs.length} questions</span>
+            </div>
+            <div class="faq-list">
+              ${mealDealTracker.faqs
+                .map(
+                  (f, idx) => `<details class="faq-item"${idx === 0 ? ' open' : ''}>
+                    <summary>${esc(f.question)}</summary>
+                    <p>${esc(f.answer)}</p>
+                  </details>`
+                )
+                .join('')}
+            </div>
+          </section>
+        </div>
+      </section>`;
+
+      writePage(
+        `${v.slug}/index.html`,
+        renderLayout({
+          title: meta.title,
+          description: meta.desc(v),
+          canonicalPath,
+          activeNav: v.slug,
+          modifiedTime: mealDealTracker.lastUpdated,
+          jsonLd: [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'WebPage',
+              name: meta.title,
+              url: `${SITE_URL}${canonicalPath}`,
+              inLanguage: 'en-GB',
+              dateModified: mealDealTracker.lastUpdated,
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+                { '@type': 'ListItem', position: 2, name: 'Meal Deal Tracker', item: `${SITE_URL}${canonicalPath}` },
+              ],
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: mealDealTracker.faqs.map((f) => ({
+                '@type': 'Question',
+                name: f.question,
+                acceptedAnswer: { '@type': 'Answer', text: f.answer },
+              })),
+            },
+          ],
+          bodyHtml: mdBody,
+        })
+      );
+      continue;
+    }
+
     const vBody = `
     <section class="page-band">
       <div class="container">
