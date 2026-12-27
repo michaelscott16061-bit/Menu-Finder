@@ -11,6 +11,7 @@ const MEAL_DEAL_TRACKER_PATH = path.resolve('data/meal-deal-tracker.json');
 const AIRPORTS_DIR = path.resolve('data/airports');
 const VENUES_DIR = path.resolve('data/venues');
 const TRAIN_STATIONS_DIR = path.resolve('data/train-stations');
+const AIRLINES_PATH = path.resolve('data/airlines.json');
 const PUBLIC_DIR = path.resolve('public');
 const DIST_DIR = path.resolve('dist');
 
@@ -109,10 +110,14 @@ const trainStations = fs.existsSync(TRAIN_STATIONS_DIR)
       .map((f) => JSON.parse(fs.readFileSync(path.join(TRAIN_STATIONS_DIR, f), 'utf8')))
       .sort((a, b) => (a.phase || 9) - (b.phase || 9) || a.name.localeCompare(b.name))
   : [];
+const airlines = fs.existsSync(AIRLINES_PATH)
+  ? JSON.parse(fs.readFileSync(AIRLINES_PATH, 'utf8'))
+  : [];
 const subpageSitemapEntries = [];
 const airportSitemapEntries = [];
 const venueSitemapEntries = [];
 const stationSitemapEntries = [];
+const airlineSitemapEntries = [];
 
 // Group cuisines
 const cuisineMap = new Map();
@@ -452,9 +457,14 @@ const LOGO_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" st
 
 function renderLayout({ title, description, canonicalPath, activeNav = '', jsonLd = [], bodyHtml, modifiedTime = latestVerified }) {
   const canonical = `${SITE_URL}${canonicalPath}`;
-  const isVenueNavActive = VENUE_CATEGORY_SLUGS.has(activeNav) || activeNav === 'airports' || activeNav === 'train-stations';
+  const isVenueNavActive =
+    VENUE_CATEGORY_SLUGS.has(activeNav) ||
+    activeNav === 'airports' ||
+    activeNav === 'train-stations' ||
+    activeNav === 'airlines';
   const venueDropdownItems = [
     ...(airports.length ? [{ href: '/airports/', label: 'Airports', key: 'airports', count: airports.length }] : []),
+    ...(airlines.length ? [{ href: '/airlines/', label: 'Airlines', key: 'airlines', count: airlines.length }] : []),
     ...(trainStations.length ? [{ href: '/train-stations/', label: 'Train Stations', key: 'train-stations', count: trainStations.length }] : []),
     ...venueCategories.map((v) => ({
       href: `/${v.slug}/`,
@@ -806,6 +816,20 @@ function renderRestaurantCard(r) {
               <div class="cuisine-card__meta">Terminal guides · airside &amp; landside pint &amp; breakfast prices</div>
             </div>
             <span class="cuisine-card__arrow">Explore UK Airports →</span>
+          </a>`
+            : ''
+        }
+        ${
+          airlines.length
+            ? `<a class="cuisine-card" href="/airlines/">
+            <div class="cuisine-card__top">
+              <span class="cuisine-card__count">${airlines.length} airlines</span>
+            </div>
+            <div>
+              <h3 class="cuisine-card__title">UK Airlines (In-Flight)</h3>
+              <div class="cuisine-card__meta">Buy-on-board cafés, meal deals &amp; complimentary cabin guides</div>
+            </div>
+            <span class="cuisine-card__arrow">Explore In-Flight Menus →</span>
           </a>`
             : ''
         }
@@ -4851,6 +4875,698 @@ if (trainStations.length > 0) {
 }
 
 // =========================================================================
+// 6F. UK AIRLINES IN-FLIGHT MENUS (/airlines/, /airlines/<slug>/, BA short/long-haul)
+// =========================================================================
+if (airlines.length > 0) {
+  const airportBySlug = new Map(airports.map((a) => [a.slug, a]));
+
+  const REGION_META = [
+    { key: 'uk-flagship', title: 'UK Flagship Airlines', desc: 'British Airways (Short-Haul & Long-Haul) and Virgin Atlantic in-flight menus and cabin guides.' },
+    { key: 'uk-short-haul', title: 'UK Budget & Leisure Airlines', desc: 'Buy-on-board cafés, meal deals, and pre-order options on easyJet, Ryanair, Jet2, TUI, and Wizz Air UK.' },
+    { key: 'europe-regional', title: 'European & UK Regional Carriers', desc: 'Short-haul buy-on-board cafés and hybrid European carriers flying from UK airports.' },
+    { key: 'transatlantic', title: 'Transatlantic Airlines', desc: 'North American carriers flying between the UK, US, and Canada with complimentary long-haul dining.' },
+    { key: 'middle-east-africa', title: 'Middle East & Africa Airlines', desc: 'Full-service Gulf, Middle East, and African carriers operating long-haul routes from UK hubs.' },
+    { key: 'asia-pacific', title: 'Asia-Pacific Airlines', desc: 'Complimentary multi-course long-haul dining on UK flights to Asia and Australia.' },
+    { key: 'latin-caribbean', title: 'Caribbean & Latin America Airlines', desc: 'Full-service long-haul catering on direct flights from London to Latin America and the Caribbean.' },
+  ];
+
+  function cateringBadgeStyle(type) {
+    if (type === 'Complimentary') return 'background:#ecfdf5;color:#065f46;border-color:#a7f3d0';
+    if (type === 'Hybrid') return 'background:#eff6ff;color:#1e40af;border-color:#bfdbfe';
+    return 'background:#fffbeb;color:#92400e;border-color:#fde68a';
+  }
+
+  function renderAirlineDisclaimer(airlineName) {
+    return `<div class="disclaimer-callout" role="note" aria-label="In-flight pricing, dietary and allergy disclaimer">
+      <div class="disclaimer-callout__label">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        In-Flight Pricing, Dietary &amp; Allergy Disclaimer
+      </div>
+      <p><strong><em>${esc(airlineName)} in-flight menus, buy-on-board prices, Avios rates, and cabin inclusions vary by route, aircraft, and season and may sell out onboard. Dietary tags (V / VE / GF) are for guidance only — always check onboard packaging and confirm allergens directly with cabin crew before eating, and pre-order special meals at least 24–48 hours before departure.</em></strong></p>
+    </div>`;
+  }
+
+  function renderAirportLinksSection(airlineName, airportSlugs, extraTerminalLinks = []) {
+    const links = [];
+    for (const tl of extraTerminalLinks) {
+      links.push(`<a class="tag-pill" href="${tl.href}" style="text-decoration:none">${esc(tl.label)} →</a>`);
+    }
+    const seen = new Set(extraTerminalLinks.map((t) => t.airportSlug).filter(Boolean));
+    for (const slug of airportSlugs || []) {
+      if (seen.has(slug)) continue;
+      const ap = airportBySlug.get(slug);
+      if (!ap) continue;
+      links.push(`<a class="tag-pill" href="/airports/${ap.slug}/" style="text-decoration:none">${esc(ap.shortName || ap.name)} (${esc(ap.iata || '')}) →</a>`);
+    }
+    if (!links.length) return '';
+    return `<div class="editorial-box" style="margin-top:28px">
+      <h2>Compare UK Airport Food Before You Fly ${esc(airlineName)}</h2>
+      <p>Deciding whether to eat in the terminal or buy onboard? Compare airside pint, breakfast, and meal deal prices at ${esc(airlineName)}'s main UK departure airports, or check the full <a class="inline-link" href="/airlines/">UK Airlines In-Flight Price Index</a>.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px">
+        ${links.join('\n        ')}
+      </div>
+    </div>`;
+  }
+
+  function renderMenuTables(tables = []) {
+    if (!tables || !tables.length) return '';
+    return tables
+      .map((t, idx) => {
+        const hasDietaryTags = (t.rows || []).some((row) =>
+          row.some((cell) => /\b(V|VE|GF)\b/.test(String(cell || '')))
+        );
+        return `<div style="margin-bottom:32px" id="table-${idx + 1}">
+          <h2 style="font-size:21px;margin-bottom:12px">${esc(t.title)}</h2>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>${(t.headers || []).map((h) => `<th>${esc(h)}</th>`).join('')}</tr>
+              </thead>
+              <tbody>
+                ${(t.rows || [])
+                  .map(
+                    (row) => `<tr>${row
+                      .map((cell, ci) =>
+                        ci === 0
+                          ? `<td><strong>${esc(cell)}</strong></td>`
+                          : ci === 1
+                            ? `<td class="mono"><strong>${esc(cell)}</strong></td>`
+                            : `<td style="font-size:13.5px;color:var(--ink-secondary)">${esc(cell)}</td>`
+                      )
+                      .join('')}</tr>`
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+          ${
+            hasDietaryTags
+              ? `<p style="font-size:12.5px;color:var(--ink-muted);margin-top:8px"><em>Dietary note: V = Vegetarian, VE = Vegan, GF = Gluten-Free as listed on the airline menu. Always verify ingredients and allergens on onboard packaging or with cabin crew before consuming.</em></p>`
+              : ''
+          }
+        </div>`;
+      })
+      .join('\n');
+  }
+
+  function renderCabinTable(cabins = []) {
+    if (!cabins || !cabins.length) return '';
+    return `<div style="margin-bottom:32px" id="cabin-guide">
+      <h2 style="font-size:21px;margin-bottom:12px">In-Flight Dining by Cabin Class</h2>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width:28%">Cabin Class</th>
+              <th>What's Included</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${cabins
+              .map(
+                (c) => `<tr>
+                  <td><strong>${esc(c.cabin)}</strong></td>
+                  <td style="font-size:14px;color:var(--ink-secondary);line-height:1.55">${esc(c.included)}</td>
+                </tr>`
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:12.5px;color:var(--ink-muted);margin-top:8px"><em>Menu dishes rotate by route and season. Special dietary meals (Vegetarian, Vegan, Halal, Kosher, Gluten Intolerant, Child) should be requested via Manage My Booking at least 24–48 hours before departure.</em></p>
+    </div>`;
+  }
+
+  function renderAirlineFaqs(faqs = []) {
+    if (!faqs || !faqs.length) return '';
+    return `<section style="margin-top:32px" id="faqs">
+      <h2 style="font-size:21px;margin-bottom:14px">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        ${faqs
+          .map(
+            (f) => `<details class="faq-item">
+              <summary>${esc(f.q)}</summary>
+              <div class="faq-item__body">${esc(f.a)}</div>
+            </details>`
+          )
+          .join('')}
+      </div>
+    </section>`;
+  }
+
+  function trimMeta(str, maxLen = 158) {
+    let s = String(str || '').replace(/\s+/g, ' ').trim();
+    if (esc(s).length <= maxLen) return s;
+    while (s.length > 40 && esc(`${s}…`).length > maxLen) {
+      s = s.slice(0, s.lastIndexOf(' ') > 30 ? s.lastIndexOf(' ') : s.length - 1);
+    }
+    return `${s.replace(/[.,;:\-–]+$/, '')}…`;
+  }
+
+  const BA_TERMINAL_LINKS = [
+    { href: '/airports/heathrow/terminal-5/', label: 'Heathrow Terminal 5 (BA Main Hub)', airportSlug: 'heathrow' },
+    { href: '/airports/heathrow/terminal-3/', label: 'Heathrow Terminal 3', airportSlug: 'heathrow' },
+    { href: '/airports/gatwick/south-terminal/', label: 'Gatwick South Terminal', airportSlug: 'gatwick' },
+    { href: '/airports/london-city/', label: 'London City Airport (LCY)', airportSlug: 'london-city' },
+  ];
+
+  // Build each airline page
+  for (const al of airlines) {
+    const verifiedMonth = formatMonthYear(al.lastVerified || latestVerified);
+
+    if (al.isParentHub && al.slug === 'british-airways') {
+      // British Airways Parent Hub (/airlines/british-airways/)
+      const baBody = `
+      <section class="page-band">
+        <div class="container">
+          <nav class="breadcrumb">
+            <a href="/">MenuFinder</a><span>/</span><a href="/airlines/">Airlines</a><span>/</span><span>${esc(al.name)}</span>
+          </nav>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px">
+            <span class="tag-pill" style="${cateringBadgeStyle(al.cateringType)};font-weight:700">${esc(al.cateringType)}</span>
+            <span class="verified-badge">Prices verified ${esc(verifiedMonth)}</span>
+          </div>
+          <h1 class="page-band__title">${esc(al.name)} In-Flight Menu &amp; Prices (2026)</h1>
+          <p class="page-band__lead">${esc(al.summary)}</p>
+
+          <div class="subpage-tabs" role="navigation" aria-label="British Airways menu sections" style="margin:18px 0 22px">
+            <a class="subpage-tab is-active" href="/airlines/british-airways/">Overview</a>
+            <a class="subpage-tab" href="/airlines/british-airways/short-haul/">Short-Haul (High Life Café)</a>
+            <a class="subpage-tab" href="/airlines/british-airways/long-haul/">Long-Haul Cabin Dining</a>
+          </div>
+
+          ${renderAirlineDisclaimer(al.name)}
+
+          <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-bottom:32px">
+            ${(al.children || [])
+              .map(
+                (ch) => `<a class="cuisine-card" href="/airlines/british-airways/${ch.slug}/">
+                <div class="cuisine-card__top">
+                  <span class="cuisine-card__count">${esc(ch.cateringType)}</span>
+                </div>
+                <div>
+                  <h2 class="cuisine-card__title" style="font-size:20px">${esc(ch.name)}</h2>
+                  <p class="cuisine-card__meta" style="margin-top:8px;line-height:1.5">${esc(ch.cardSummary)}</p>
+                </div>
+                <span class="cuisine-card__arrow">View ${esc(ch.shortName)} Menu &amp; Prices →</span>
+              </a>`
+              )
+              .join('')}
+          </div>
+
+          ${
+            al.routeExceptions?.length
+              ? `<div class="editorial-box" style="margin-bottom:24px;border-left:4px solid #d97706">
+                  <h2>Key Route Exceptions to Know</h2>
+                  <ul style="margin:10px 0 0 18px;line-height:1.65;color:var(--ink-secondary)">
+                    ${al.routeExceptions.map((ex) => `<li>${esc(ex)}</li>`).join('')}
+                  </ul>
+                </div>`
+              : ''
+          }
+
+          ${
+            al.specialMeals
+              ? `<div class="editorial-box" style="margin-bottom:24px">
+                  <h2>Special &amp; Dietary Meals Pre-Order</h2>
+                  <p>${esc(al.specialMeals)}</p>
+                </div>`
+              : ''
+          }
+
+          ${renderAirportLinksSection(al.name, al.ukAirports, BA_TERMINAL_LINKS)}
+          ${renderAirlineFaqs(al.faqs)}
+
+          <div class="editorial-box" style="margin-top:28px">
+            <h2>Spotted an Updated In-Flight Price?</h2>
+            <p>Airline buy-on-board menus rotate seasonally. <a class="inline-link" href="/submit/?chain=airlines&amp;name=${encodeURIComponent(al.name)}">Flag a price or menu update in 5 seconds →</a></p>
+          </div>
+        </div>
+      </section>`;
+
+      writePage(
+        `airlines/${al.slug}/index.html`,
+        renderLayout({
+          title: `${al.name} In-Flight Menu & High Life Café Prices (2026) | MenuFinder`,
+          description: trimMeta(`${al.name} UK in-flight menu guide for 2026: compare Short-Haul High Life Café GBP & Avios prices, Long-Haul cabin meals, route exceptions & special meals.`),
+          canonicalPath: `/airlines/${al.slug}/`,
+          activeNav: 'airlines',
+          modifiedTime: al.lastVerified || latestVerified,
+          jsonLd: [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'WebPage',
+              name: `${al.name} In-Flight Menu & Prices (2026)`,
+              url: `${SITE_URL}/airlines/${al.slug}/`,
+              dateModified: al.lastVerified || latestVerified,
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+                { '@type': 'ListItem', position: 2, name: 'Airlines', item: `${SITE_URL}/airlines/` },
+                { '@type': 'ListItem', position: 3, name: al.name, item: `${SITE_URL}/airlines/${al.slug}/` },
+              ],
+            },
+            ...(al.faqs?.length
+              ? [
+                  {
+                    '@context': 'https://schema.org',
+                    '@type': 'FAQPage',
+                    mainEntity: al.faqs.map((f) => ({
+                      '@type': 'Question',
+                      name: f.q,
+                      acceptedAnswer: { '@type': 'Answer', text: f.a },
+                    })),
+                  },
+                ]
+              : []),
+          ],
+          bodyHtml: baBody,
+        })
+      );
+      airlineSitemapEntries.push({ url: `/airlines/${al.slug}/`, lastmod: al.lastVerified || latestVerified });
+
+      // Build BA Child Pages (short-haul & long-haul)
+      for (const ch of al.children || []) {
+        const chPath = `/airlines/${al.slug}/${ch.slug}/`;
+        const chBody = `
+        <section class="page-band">
+          <div class="container">
+            <nav class="breadcrumb">
+              <a href="/">MenuFinder</a><span>/</span><a href="/airlines/">Airlines</a><span>/</span><a href="/airlines/british-airways/">British Airways</a><span>/</span><span>${esc(ch.shortName)}</span>
+            </nav>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px">
+              <span class="tag-pill" style="${cateringBadgeStyle(ch.cateringType)};font-weight:700">${esc(ch.cateringType)}</span>
+              <span class="verified-badge">Prices verified ${esc(verifiedMonth)}</span>
+            </div>
+            <h1 class="page-band__title">${esc(ch.name)} Menu &amp; Prices (2026)</h1>
+            <p class="page-band__lead">${esc(ch.summary)}</p>
+
+            <div class="subpage-tabs" role="navigation" aria-label="British Airways menu sections" style="margin:18px 0 22px">
+              <a class="subpage-tab" href="/airlines/british-airways/">Overview</a>
+              <a class="subpage-tab${ch.slug === 'short-haul' ? ' is-active' : ''}" href="/airlines/british-airways/short-haul/">Short-Haul (High Life Café)</a>
+              <a class="subpage-tab${ch.slug === 'long-haul' ? ' is-active' : ''}" href="/airlines/british-airways/long-haul/">Long-Haul Cabin Dining</a>
+            </div>
+
+            ${renderAirlineDisclaimer(ch.name)}
+
+            ${
+              ch.policyNote
+                ? `<div class="editorial-box" style="margin-bottom:28px">
+                    <h2>Payment, Pre-Order &amp; Service Notes</h2>
+                    <p>${esc(ch.policyNote)}</p>
+                  </div>`
+                : ''
+            }
+
+            ${renderMenuTables(ch.tables)}
+            ${renderCabinTable(ch.cabins)}
+
+            ${
+              al.specialMeals
+                ? `<div class="editorial-box" style="margin-bottom:24px">
+                    <h2>Special &amp; Dietary Meals Pre-Order</h2>
+                    <p>${esc(al.specialMeals)}</p>
+                  </div>`
+                : ''
+            }
+
+            ${renderAirportLinksSection(al.name, al.ukAirports, BA_TERMINAL_LINKS)}
+            ${renderAirlineFaqs(ch.faqs)}
+
+            <div class="editorial-box" style="margin-top:28px">
+              <h2>Spotted an Updated In-Flight Price?</h2>
+              <p>High Life Café items and seasonal menus change through the year. <a class="inline-link" href="/submit/?chain=airlines&amp;name=${encodeURIComponent(ch.name)}">Flag a price or menu update in 5 seconds →</a></p>
+            </div>
+          </div>
+        </section>`;
+
+        writePage(
+          `airlines/${al.slug}/${ch.slug}/index.html`,
+          renderLayout({
+            title: `${ch.name} Menu & Prices (2026) | MenuFinder`,
+            description: trimMeta(`${ch.name} 2026 menu guide: ${ch.cardSummary}`),
+            canonicalPath: chPath,
+            activeNav: 'airlines',
+            modifiedTime: al.lastVerified || latestVerified,
+            jsonLd: [
+              {
+                '@context': 'https://schema.org',
+                '@type': 'WebPage',
+                name: `${ch.name} Menu & Prices (2026)`,
+                url: `${SITE_URL}${chPath}`,
+                dateModified: al.lastVerified || latestVerified,
+              },
+              {
+                '@context': 'https://schema.org',
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+                  { '@type': 'ListItem', position: 2, name: 'Airlines', item: `${SITE_URL}/airlines/` },
+                  { '@type': 'ListItem', position: 3, name: al.name, item: `${SITE_URL}/airlines/${al.slug}/` },
+                  { '@type': 'ListItem', position: 4, name: ch.shortName, item: `${SITE_URL}${chPath}` },
+                ],
+              },
+              ...(ch.faqs?.length
+                ? [
+                    {
+                      '@context': 'https://schema.org',
+                      '@type': 'FAQPage',
+                      mainEntity: ch.faqs.map((f) => ({
+                        '@type': 'Question',
+                        name: f.q,
+                        acceptedAnswer: { '@type': 'Answer', text: f.a },
+                      })),
+                    },
+                  ]
+                : []),
+            ],
+            bodyHtml: chBody,
+          })
+        );
+        airlineSitemapEntries.push({ url: chPath, lastmod: al.lastVerified || latestVerified });
+      }
+      continue;
+    }
+
+    // Standard Airline Page (/airlines/<slug>/)
+    const extraTerminals = [];
+    if (al.slug === 'virgin-atlantic') {
+      extraTerminals.push(
+        { href: '/airports/heathrow/terminal-3/', label: 'Heathrow Terminal 3 (Virgin Hub)', airportSlug: 'heathrow' },
+        { href: '/airports/manchester/terminal-2/', label: 'Manchester Terminal 2', airportSlug: 'manchester' }
+      );
+    } else if (al.slug === 'easyjet') {
+      extraTerminals.push(
+        { href: '/airports/gatwick/north-terminal/', label: 'Gatwick North Terminal', airportSlug: 'gatwick' },
+        { href: '/airports/gatwick/south-terminal/', label: 'Gatwick South Terminal', airportSlug: 'gatwick' }
+      );
+    } else if (al.slug === 'emirates') {
+      extraTerminals.push(
+        { href: '/airports/heathrow/terminal-3/', label: 'Heathrow Terminal 3', airportSlug: 'heathrow' },
+        { href: '/airports/gatwick/north-terminal/', label: 'Gatwick North Terminal', airportSlug: 'gatwick' }
+      );
+    }
+
+    const alBody = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb">
+          <a href="/">MenuFinder</a><span>/</span><a href="/airlines/">Airlines</a><span>/</span><span>${esc(al.name)}</span>
+        </nav>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px">
+          <span class="tag-pill" style="${cateringBadgeStyle(al.cateringType)};font-weight:700">${esc(al.cateringType)}</span>
+          ${al.currency ? `<span class="tag-pill">Currency: ${esc(al.currency)}</span>` : ''}
+          <span class="verified-badge">Prices verified ${esc(verifiedMonth)}</span>
+        </div>
+        <h1 class="page-band__title">${esc(al.name)} In-Flight Menu &amp; Prices (2026)</h1>
+        <p class="page-band__lead">${esc(al.summary)}</p>
+
+        <div class="kpi-strip" style="margin:20px 0 24px">
+          <div class="kpi-card">
+            <div class="kpi-card__label">Catering Type</div>
+            <div class="kpi-card__val" style="font-size:20px">${esc(al.cateringType)}</div>
+            <div class="kpi-card__sub">${esc(al.currency || 'Included / Card')}</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Meal Deal / Meals</div>
+            <div class="kpi-card__val" style="font-size:20px">${esc(al.mealDealText || 'See Menu')}</div>
+            <div class="kpi-card__sub">Onboard benchmark</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Coffee / Hot Drink</div>
+            <div class="kpi-card__val" style="font-size:20px">${esc(al.coffeeText || 'See Menu')}</div>
+            <div class="kpi-card__sub">Standard cup</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">UK Departure Hubs</div>
+            <div class="kpi-card__val" style="font-size:20px">${(al.ukAirports || []).length || 'UK'}</div>
+            <div class="kpi-card__sub">Linked to terminal guides</div>
+          </div>
+        </div>
+
+        ${renderAirlineDisclaimer(al.name)}
+
+        ${
+          al.policyNote
+            ? `<div class="editorial-box" style="margin-bottom:28px">
+                <h2>Onboard Policy, Payment &amp; Pre-Order Notes</h2>
+                <p>${esc(al.policyNote)}</p>
+              </div>`
+            : ''
+        }
+
+        ${renderMenuTables(al.tables)}
+        ${renderCabinTable(al.cabins)}
+
+        ${
+          al.specialMeals
+            ? `<div class="editorial-box" style="margin-bottom:24px">
+                <h2>Special &amp; Dietary Meals</h2>
+                <p>${esc(al.specialMeals)}</p>
+              </div>`
+            : ''
+        }
+
+        ${renderAirportLinksSection(al.name, al.ukAirports, extraTerminals)}
+        ${renderAirlineFaqs(al.faqs)}
+
+        <div class="editorial-box" style="margin-top:28px">
+          <h2>Spotted an Updated In-Flight Price?</h2>
+          <p>Airline onboard cafés and bar lists change seasonally. <a class="inline-link" href="/submit/?chain=airlines&amp;name=${encodeURIComponent(al.name)}">Flag a price or menu update in 5 seconds →</a></p>
+        </div>
+      </div>
+    </section>`;
+
+    writePage(
+      `airlines/${al.slug}/index.html`,
+      renderLayout({
+        title: `${al.name} In-Flight Menu & Prices (2026) | MenuFinder`,
+        description: trimMeta(`${al.name} 2026 in-flight menu & prices (${al.cateringType}): ${al.mealDealText ? `meal deal ${al.mealDealText}, ` : ''}${al.summary}`),
+        canonicalPath: `/airlines/${al.slug}/`,
+        activeNav: 'airlines',
+        modifiedTime: al.lastVerified || latestVerified,
+        jsonLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            name: `${al.name} In-Flight Menu & Prices (2026)`,
+            url: `${SITE_URL}/airlines/${al.slug}/`,
+            dateModified: al.lastVerified || latestVerified,
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Airlines', item: `${SITE_URL}/airlines/` },
+              { '@type': 'ListItem', position: 3, name: al.name, item: `${SITE_URL}/airlines/${al.slug}/` },
+            ],
+          },
+          ...(al.faqs?.length
+            ? [
+                {
+                  '@context': 'https://schema.org',
+                  '@type': 'FAQPage',
+                  mainEntity: al.faqs.map((f) => ({
+                    '@type': 'Question',
+                    name: f.q,
+                    acceptedAnswer: { '@type': 'Answer', text: f.a },
+                  })),
+                },
+              ]
+            : []),
+        ],
+        bodyHtml: alBody,
+      })
+    );
+    airlineSitemapEntries.push({ url: `/airlines/${al.slug}/`, lastmod: al.lastVerified || latestVerified });
+  }
+
+  // Master /airlines/ Hub Page
+  const bobCount = airlines.filter((a) => a.cateringType === 'Buy-on-Board').length;
+  const hybridCount = airlines.filter((a) => a.cateringType === 'Hybrid').length;
+  const compCount = airlines.filter((a) => a.cateringType === 'Complimentary').length;
+  const gbpDeals = airlines.filter((a) => typeof a.mealDealNum === 'number' && String(a.mealDealText || '').startsWith('£'));
+  const cheapestGbpDeal = gbpDeals.sort((a, b) => a.mealDealNum - b.mealDealNum)[0];
+
+  const hubAirlinesBody = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>Airlines</span></nav>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px">
+        <span class="eyebrow" style="margin-bottom:0">In-Flight Dining &amp; Buy-on-Board Price Index</span>
+        <span class="verified-badge">Prices verified ${esc(formatMonthYear(latestVerified))}</span>
+      </div>
+      <h1 class="page-band__title">UK Airlines In-Flight Menus &amp; Prices (2026)</h1>
+      <p class="page-band__lead">Compare buy-on-board cafés, meal deal prices, coffee &amp; bar lists, and complimentary long-haul cabin dining across ${airlines.length} airlines flying from UK airports.</p>
+
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-card__label">UK-Departing Airlines</div>
+          <div class="kpi-card__val">${airlines.length}</div>
+          <div class="kpi-card__sub">${airlineSitemapEntries.length + 1} total in-flight guides</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Buy-on-Board / Hybrid</div>
+          <div class="kpi-card__val">${bobCount + hybridCount}</div>
+          <div class="kpi-card__sub">${bobCount} BoB · ${hybridCount} Hybrid</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Complimentary Long-Haul</div>
+          <div class="kpi-card__val">${compCount}</div>
+          <div class="kpi-card__sub">Meals &amp; drinks included</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Cheapest UK Meal Deal</div>
+          <div class="kpi-card__val">${cheapestGbpDeal ? esc(cheapestGbpDeal.mealDealText) : '£9.50'}</div>
+          <div class="kpi-card__sub">${cheapestGbpDeal ? esc(cheapestGbpDeal.name) : 'TUI & Wizz Air UK'}</div>
+        </div>
+      </div>
+
+      ${renderAirlineDisclaimer('UK Airlines')}
+
+      <div data-airline-index style="margin-top:28px">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:16px">
+          <div>
+            <h2 style="font-size:22px;margin-bottom:4px">UK Airline In-Flight Price Index</h2>
+            <p style="font-size:14px;color:var(--ink-secondary);margin:0">Filter by catering policy, search by airline or UK airport, and sort by meal deal or coffee price.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+            <input type="search" data-al-search placeholder="Search airline or airport…" aria-label="Search airlines" style="padding:8px 12px;border:1px solid var(--border);border-radius:8px;font-size:14px;min-width:210px">
+            <select data-al-sort aria-label="Sort airlines" style="padding:8px 12px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff">
+              <option value="featured">Sort: Featured</option>
+              <option value="mealdeal">Sort: Cheapest Meal Deal</option>
+              <option value="coffee">Sort: Cheapest Coffee</option>
+              <option value="name">Sort: A–Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-bar" style="margin-bottom:16px;display:flex;flex-wrap:wrap;gap:8px">
+          <button type="button" class="filter-pill is-active" data-al-type="all">All (${airlines.length})</button>
+          <button type="button" class="filter-pill" data-al-type="Buy-on-Board">Buy-on-Board (${bobCount})</button>
+          <button type="button" class="filter-pill" data-al-type="Hybrid">Hybrid (${hybridCount})</button>
+          <button type="button" class="filter-pill" data-al-type="Complimentary">Complimentary (${compCount})</button>
+        </div>
+
+        <div class="data-table-wrap" style="margin-bottom:40px">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Airline</th>
+                <th>Catering</th>
+                <th>Meal Deal / Meals</th>
+                <th>Coffee / Tea</th>
+                <th>Currency</th>
+                <th>Main UK Departure Hubs</th>
+              </tr>
+            </thead>
+            <tbody data-al-tbody>
+              ${airlines
+                .map((al, idx) => {
+                  const apLinks = (al.ukAirports || [])
+                    .slice(0, 3)
+                    .map((slug) => {
+                      const ap = airportBySlug.get(slug);
+                      return ap ? `<a href="/airports/${ap.slug}/" style="color:var(--ink-secondary);text-decoration:underline">${esc(ap.shortName || ap.name)}</a>` : '';
+                    })
+                    .filter(Boolean)
+                    .join(', ');
+                  const apSearch = (al.ukAirports || [])
+                    .map((slug) => {
+                      const ap = airportBySlug.get(slug);
+                      return ap ? `${ap.name} ${ap.iata || ''}` : slug;
+                    })
+                    .join(' ');
+                  return `<tr
+                    data-al-row
+                    data-order="${idx}"
+                    data-type="${esc(al.cateringType)}"
+                    data-name="${esc(al.name.toLowerCase())}"
+                    data-text="${esc(`${al.name} ${al.cateringType} ${apSearch}`)}"
+                    data-mealdeal="${typeof al.mealDealNum === 'number' ? al.mealDealNum : 99}"
+                    data-coffee="${typeof al.coffeeNum === 'number' ? al.coffeeNum : 99}">
+                    <td><a href="/airlines/${al.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(al.name)}</a></td>
+                    <td><span class="tag-pill" style="${cateringBadgeStyle(al.cateringType)};font-size:12px">${esc(al.cateringType)}</span></td>
+                    <td class="mono"><strong>${esc(al.mealDealText || '—')}</strong></td>
+                    <td class="mono">${esc(al.coffeeText || '—')}</td>
+                    <td class="mono" style="font-size:13px">${esc(al.currency || '—')}</td>
+                    <td style="font-size:13px">${apLinks || 'UK Airports'}</td>
+                  </tr>`;
+                })
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      ${REGION_META.map((reg) => {
+        const items = airlines.filter((a) => a.region === reg.key);
+        if (!items.length) return '';
+        return `<section style="margin-bottom:36px">
+          <h2 style="font-size:22px;margin-bottom:4px">${esc(reg.title)}</h2>
+          <p style="font-size:14px;color:var(--ink-secondary);margin-bottom:16px">${esc(reg.desc)}</p>
+          <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr))">
+            ${items
+              .map(
+                (al) => `<a class="cuisine-card" href="/airlines/${al.slug}/">
+                <div class="cuisine-card__top">
+                  <span class="cuisine-card__count">${esc(al.cateringType)}</span>
+                </div>
+                <div>
+                  <h3 class="cuisine-card__title">${esc(al.name)}</h3>
+                  <div class="cuisine-card__meta">${esc(al.mealDealText || 'In-flight menu')} · ${esc(al.coffeeText || 'Drinks')}</div>
+                </div>
+                <span class="cuisine-card__arrow">View ${esc(al.name)} Menu →</span>
+              </a>`
+              )
+              .join('')}
+          </div>
+        </section>`;
+      }).join('\n')}
+
+      <div class="editorial-box">
+        <h2>Eat in the Terminal or Buy Onboard?</h2>
+        <p>Compare onboard buy-on-board cafés against airside terminal dining in our <a class="inline-link" href="/airports/">UK Airports Dining Guide</a>, check <a class="inline-link" href="/meal-deals/">UK Supermarket &amp; Boots/WHSmith Meal Deals</a> before boarding, or compare rail &amp; ferry menus in our <a class="inline-link" href="/travel/">UK Trains &amp; Ferries Hub</a>.</p>
+      </div>
+    </div>
+  </section>`;
+
+  writePage(
+    'airlines/index.html',
+    renderLayout({
+      title: 'UK Airlines In-Flight Menus, Buy-on-Board Prices & Cabin Guides (2026) | MenuFinder',
+      description: `Compare 2026 in-flight menus, buy-on-board meal deals, coffee & bar prices, and complimentary cabin dining across ${airlines.length} UK-departing airlines.`,
+      canonicalPath: '/airlines/',
+      activeNav: 'airlines',
+      modifiedTime: latestVerified,
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          name: 'UK Airlines In-Flight Menus & Prices (2026)',
+          url: `${SITE_URL}/airlines/`,
+          dateModified: latestVerified,
+        },
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Airlines', item: `${SITE_URL}/airlines/` },
+          ],
+        },
+      ],
+      bodyHtml: hubAirlinesBody,
+    })
+  );
+  airlineSitemapEntries.unshift({ url: '/airlines/', lastmod: latestVerified });
+}
+
+// =========================================================================
 // 7. UK MENU PRICE & CALORIE INDEX (/uk-menu-price-index/)
 // =========================================================================
 {
@@ -5524,6 +6240,7 @@ const sitemapEntries = [
   ...airportSitemapEntries,
   ...venueSitemapEntries,
   ...stationSitemapEntries,
+  ...airlineSitemapEntries,
   ...restaurants.map((r) => ({ url: `/restaurants/${r.slug}/`, lastmod: r.lastVerified || latestVerified })),
   ...subpageSitemapEntries,
   ...guides.map((g) => ({ url: `/guides/${g.slug}/`, lastmod: g.published || latestVerified })),
@@ -5564,9 +6281,18 @@ ${stationSitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmo
   writePage('train-stations-sitemap.xml', stationSitemapXml);
 }
 
+if (airlineSitemapEntries.length) {
+  const airlineSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${airlineSitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmod>${e.lastmod}</lastmod></url>`).join('\n')}
+</urlset>
+`;
+  writePage('airlines-sitemap.xml', airlineSitemapXml);
+}
+
 writePage(
   'robots.txt',
-  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n${airportSitemapEntries.length ? `Sitemap: ${SITE_URL}/airport-sitemap.xml\n` : ''}${venueSitemapEntries.length ? `Sitemap: ${SITE_URL}/venues-sitemap.xml\n` : ''}${stationSitemapEntries.length ? `Sitemap: ${SITE_URL}/train-stations-sitemap.xml\n` : ''}`
+  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n${airportSitemapEntries.length ? `Sitemap: ${SITE_URL}/airport-sitemap.xml\n` : ''}${venueSitemapEntries.length ? `Sitemap: ${SITE_URL}/venues-sitemap.xml\n` : ''}${stationSitemapEntries.length ? `Sitemap: ${SITE_URL}/train-stations-sitemap.xml\n` : ''}${airlineSitemapEntries.length ? `Sitemap: ${SITE_URL}/airlines-sitemap.xml\n` : ''}`
 );
 
 // Cloudflare Pages _redirects (preserve SEO for legacy long slugs, aliases + old cuisine hubs)

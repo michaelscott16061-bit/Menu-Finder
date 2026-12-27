@@ -824,4 +824,49 @@
     if (sortSel) sortSel.addEventListener('change', applyStations);
     if (searchIn) searchIn.addEventListener('input', applyStations);
   }
+
+  // UK Airlines In-Flight Price Index Table (Filter + Search + Sort on /airlines/)
+  const alRoot = document.querySelector('[data-airline-index]');
+  if (alRoot) {
+    const tbody = alRoot.querySelector('[data-al-tbody]');
+    const sortSel = alRoot.querySelector('[data-al-sort]');
+    const searchIn = alRoot.querySelector('[data-al-search]');
+    const typeBtns = [...alRoot.querySelectorAll('[data-al-type]')];
+    let activeType = 'all';
+
+    const applyAirlines = () => {
+      if (!tbody) return;
+      const rows = [...tbody.querySelectorAll('[data-al-row]')];
+      const sortKey = sortSel?.value || 'featured';
+      const q = (searchIn?.value || '').trim().toLowerCase();
+      rows.sort((a, b) => {
+        if (sortKey === 'name') {
+          return (a.dataset.name || '').localeCompare(b.dataset.name || '');
+        }
+        if (sortKey === 'featured') {
+          return parseInt(a.dataset.order || '999', 10) - parseInt(b.dataset.order || '999', 10);
+        }
+        const av = parseFloat(a.dataset[sortKey] || '99');
+        const bv = parseFloat(b.dataset[sortKey] || '99');
+        return av - bv || (a.dataset.name || '').localeCompare(b.dataset.name || '');
+      });
+      for (const row of rows) {
+        const hay = (row.dataset.text || '').toLowerCase();
+        const matchQ = !q || hay.includes(q);
+        const matchT = activeType === 'all' || row.dataset.type === activeType;
+        row.style.display = matchQ && matchT ? '' : 'none';
+        tbody.appendChild(row);
+      }
+    };
+
+    typeBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeType = btn.dataset.alType || 'all';
+        typeBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        applyAirlines();
+      });
+    });
+    if (sortSel) sortSel.addEventListener('change', applyAirlines);
+    if (searchIn) searchIn.addEventListener('input', applyAirlines);
+  }
 })();
