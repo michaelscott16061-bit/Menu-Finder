@@ -1,0 +1,486 @@
+{
+  "slug": "red-funnel",
+  "legacySlug": null,
+  "name": "Red Funnel",
+  "cuisine": "Trains & Ferries",
+  "cuisineSlug": "travel",
+  "subCuisines": [
+    "Ferry Dining",
+    "Full English & Hot Meals",
+    "Signature Lounge & Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£9–£18",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Red Funnel Isle of Wight Ferry Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Red Funnel onboard dining menu with verified GBP prices on Southampton–East Cowes ferries: ReFuel Café Full English breakfast, burgers, fish & chips, Steam Café Bar and Signature Lounge (£13.50).",
+  "summary": "Red Funnel links Southampton with East Cowes (55–60 minute Raptor-class vehicle ferries: Red Falcon, Red Eagle, and Red Osprey) and West Cowes (25-minute Red Jet Hi-Speed foot-passenger catamarans). On vehicle ferries, B Deck houses the flagship ReFuel Café — famous across the Solent for its cooked Full English breakfasts (served until 11:30am), fish & chips, burgers, and kids' meals (from 11:30am) — alongside the licensed Steam Café Bar serving Isle of Wight tea & coffee, Costa Coffee, pastries, and drinks. Passengers aged 12+ can upgrade to the tranquil Signature Lounge for £13.50 each way (£13.95 from Jan 2027), which includes complimentary pastries or cream tea, unlimited hot/soft drinks, and 20% off bar drinks.",
+  "sections": [
+    {
+      "id": "refuel-cafe-breakfast",
+      "title": "ReFuel Café Breakfast Menu (Until 11:30am)",
+      "description": "Served on B Deck of Red Falcon, Red Eagle, and Red Osprey vehicle ferries until approx. 11:30am — renowned among Solent commuters and holidaymakers for cooked-to-order breakfasts.",
+      "items": [
+        {
+          "name": "Red Funnel Full English Breakfast",
+          "description": "Signature cooked breakfast with grilled bacon, pork sausages, fried or scrambled egg, hash brown, baked beans, grilled tomato, and toast.",
+          "priceText": "£9.95–£11.50",
+          "priceMin": 9.95,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Vegetarian / Vegan Cooked Breakfast",
+          "description": "Meat-free breakfast with vegetarian or plant-based sausages, hash browns, mushrooms, baked beans, grilled tomato, toast, and optional egg.",
+          "priceText": "£9.50–£10.95",
+          "priceMin": 9.5,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Bacon or Sausage Breakfast Bap / Ciabatta",
+          "description": "Hot back bacon or butcher's pork sausages served in a warm floured bap or ciabatta roll.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Porridge with Honey or Jam",
+          "description": "Warm oat porridge served with optional honey, berry compote, or jam.",
+          "priceText": "£3.50–£4.25",
+          "priceMin": 3.5,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Kids' Mini Breakfast",
+          "description": "Child-sized cooked breakfast with sausage, egg, hash brown, baked beans, and toast.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refuel-cafe-hot-mains",
+      "title": "ReFuel Café Hot Food Menu (From 11:30am)",
+      "description": "Freshly prepared lunch and evening hot mains served on B Deck across all Southampton–East Cowes vehicle ferries from approx. 11:30am.",
+      "items": [
+        {
+          "name": "Battered Fish & Chips",
+          "description": "Crisp battered white fish fillet served with chunky chips, garden or mushy peas, and tartare sauce.",
+          "priceText": "£11.95–£13.50",
+          "priceMin": 11.95,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Classic Beef Burger & Chips",
+          "description": "Grilled beef burger in a toasted bun with melted cheese, salad garnish, burger relish, and chips.",
+          "priceText": "£10.95–£12.50",
+          "priceMin": 10.95,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Plant-Based Burger & Chips",
+          "description": "Vegan burger patty served in a bun with salad and golden chips.",
+          "priceText": "£10.50–£11.95",
+          "priceMin": 10.5,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Freshly Baked Pasty or Pie with Chips",
+          "description": "Hot savoury pasty or traditional pie served solo or as a meal with chips and beans or peas.",
+          "priceText": "£5.25–£9.95",
+          "priceMin": 5.25,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Toasted Panini or Melt",
+          "description": "Freshly pressed hot paninis and toasted sandwiches including Tuna Melt, Ham & Cheese, or Vegan Cheese & Tomato.",
+          "priceText": "£5.50–£6.75",
+          "priceMin": 5.5,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Portion of Chips / Cheesy Chips",
+          "description": "Hot golden chips served plain or topped with melted mature cheddar.",
+          "priceText": "£3.50–£4.75",
+          "priceMin": 3.5,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Children's Hot Meal",
+          "description": "Kid-sized chicken nuggets, fish fingers, or sausage served with chips and baked beans or peas.",
+          "priceText": "£5.95–£6.95",
+          "priceMin": 5.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signature-lounge-experience",
+      "title": "Signature Lounge Upgrade (Ages 12+)",
+      "description": "Quiet panoramic lounge on Southampton–East Cowes vehicle ferries (capped at ~40 guests, ages 12+ only) with complimentary snacks, drinks, table service, enhanced Wi-Fi, and 20% off bar drinks.",
+      "items": [
+        {
+          "name": "Signature Lounge Upgrade (Per Person, Each Way)",
+          "description": "Includes complimentary morning pastries/muffins/fruit (until 11am) or afternoon cream tea with scones, clotted cream & jam, shortbread, flapjacks & olives (after 11am), all-day Isle of Wight tea, coffee, hot chocolate, juices & soft drinks, enhanced Wi-Fi, and 20% bar discount (£13.50 in 2026; £13.95 from 1 Jan 2027).",
+          "priceText": "£13.50–£13.95",
+          "priceMin": 13.5,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "All-Inclusive"
+          ]
+        },
+        {
+          "name": "Signature Lounge Paid Hot Breakfast Ciabatta / Filled Croissant",
+          "description": "Optional freshly prepared warm bacon or sausage ciabatta, filled croissant, or porridge delivered with table service inside the Signature Lounge.",
+          "priceText": "£4.95–£6.50",
+          "priceMin": 4.95,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Table Service",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Signature Lounge Paid Lunch Panini or Salad",
+          "description": "Freshly prepared toasted sandwiches, hot paninis, or seasonal salads served to your table in the Signature Lounge.",
+          "priceText": "£5.95–£7.95",
+          "priceMin": 5.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Table Service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steam-cafe-coffee-and-bakery",
+      "title": "Steam Café Bar, Coffee & Pastries",
+      "description": "Locally roasted Isle of Wight coffee and tea alongside Costa Coffee counters, muffins, cookies, sandwiches, and Island ice cream in summer.",
+      "items": [
+        {
+          "name": "Isle of Wight / Costa Americano",
+          "description": "Freshly brewed black coffee served hot or over ice.",
+          "priceText": "£3.35–£3.95",
+          "priceMin": 3.35,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Isle of Wight / Costa Latte, Cappuccino or Flat White",
+          "description": "Barista espresso with steamed dairy or plant-based milk.",
+          "priceText": "£3.75–£4.35",
+          "priceMin": 3.75,
+          "priceMax": 4.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Isle of Wight Tea or Hot Chocolate",
+          "description": "Pot or mug of Isle of Wight breakfast tea or rich hot chocolate.",
+          "priceText": "£2.85–£4.15",
+          "priceMin": 2.85,
+          "priceMax": 4.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Muffin, Cookie or Croissant",
+          "description": "Freshly baked pastry, chocolate chip cookie, fruit muffin, or cake slice.",
+          "priceText": "£2.75–£3.65",
+          "priceMin": 2.75,
+          "priceMax": 3.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Grab-and-Go Sandwich & Crisp Snack",
+          "description": "Pre-packed sandwiches, wraps, and crisps available at Steam Café Bar and Southampton Terminal 1 shop.",
+          "priceText": "£4.25–£5.50",
+          "priceMin": 4.25,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "licensed-bar-and-soft-drinks",
+      "title": "Licensed Bar & Soft Drinks",
+      "description": "Craft beers, local ciders, wines, premium spirits, and soft drinks served at Steam Café Bar on B Deck (Signature Lounge guests receive 20% off bar drinks; 18+ for alcohol).",
+      "items": [
+        {
+          "name": "Craft Beer, Bottled Lager or Local Cider",
+          "description": "Chilled bottled beers, ales, and Hampshire/Isle of Wight ciders.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "House Wine (187ml Bottle / Glass)",
+          "description": "Red, white, or rosé wine served chilled from the licensed bar.",
+          "priceText": "£5.75–£6.95",
+          "priceMin": 5.75,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Single Spirit & Mixer",
+          "description": "House or Isle of Wight premium gin, vodka, or rum with tonic or soft drink mixer.",
+          "priceText": "£6.25–£7.95",
+          "priceMin": 6.25,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Soft Drinks, Juices & Bottled Water",
+          "description": "Coca-Cola, Diet Coke, fruit juices, and chilled still or sparkling water.",
+          "priceText": "£2.40–£3.25",
+          "priceMin": 2.4,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "signature-lounge-value-breakdown",
+      "title": "Red Funnel Signature Lounge (£13.50): Best-Value UK Ferry Lounge?",
+      "paragraphs": [
+        "At £13.50 per person each way (£13.95 from 1 January 2027), Red Funnel's Signature Lounge on the 1-hour Southampton–East Cowes crossing is the most affordable premium ferry lounge in the UK. Capped at around 40 guests (ages 12+ only, assistance dogs only), it delivers quiet panoramic views over the Solent, faster Wi-Fi, table service, and 20% off bar drinks.",
+        "The complimentary menu alone easily covers the upgrade cost: before 11am you get fresh pastries, muffins, fruit, nuts, crisps, and unlimited Isle of Wight tea, coffee, hot chocolate, and juices; after 11am it switches to a full afternoon cream tea (fruit or plain scones with clotted cream and jam), cookies, shortbread, flapjacks, olives, and cheese & biscuits."
+      ],
+      "bullets": [
+        "Signature Lounge costs £13.50pp each way in 2026 (£13.95 from 1 Jan 2027) — occasionally discounted by 1/3 in seasonal sales.",
+        "Strictly ages 12+ and not available on the 25-minute Red Jet Hi-Speed foot-passenger service.",
+        "Red Funnel My Rewards members earn up to 4% savings when buying tickets or food & drinks at Steam Coffee Co. and ReFuel Café."
+      ]
+    },
+    {
+      "id": "refuel-breakfast-and-red-jet-tips",
+      "title": "ReFuel Café Timings & Red Jet Foot-Passenger Notes",
+      "paragraphs": [
+        "Red Funnel's ReFuel Café on B Deck switches menus at approximately 11:30am — so if you want a cooked Full English Breakfast on a morning sailing, head straight to B Deck as soon as you leave the car deck to avoid queues during the 55-minute crossing. From 11:30am onwards, the hot counter serves battered fish & chips, burgers, pasties, and kids' meals.",
+        "Foot passengers taking the 25-minute Red Jet Hi-Speed catamaran between Southampton Terminal 2 and West Cowes do not have a full onboard hot kitchen, so grab coffee and snacks at the terminal café before boarding. Red Funnel does not publish official UK calorie counts online for onboard menus, so calorie values are left blank."
+      ],
+      "bullets": [
+        "ReFuel Café Breakfast Menu runs until ~11:30am; Hot Food Menu (fish & chips, burgers) runs from ~11:30am.",
+        "Vegetarian, vegan, and gluten-free choices are available across ReFuel Café and grab-and-go shops — speak to B Deck crew for allergen info.",
+        "Dogs are welcome in the dedicated pet-friendly areas on vehicle ferries (though not inside the Signature Lounge, except assistance dogs)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is the Red Funnel Signature Lounge in 2026?",
+      "answer": "Red Funnel's Signature Lounge costs £13.50 per person each way in 2026 (increasing to £13.95 from 1 January 2027) on Southampton–East Cowes vehicle ferries. It is strictly for guests aged 12+ and includes complimentary pastries or cream tea, unlimited hot and soft drinks, enhanced Wi-Fi, and 20% off bar drinks."
+    },
+    {
+      "question": "What time does Red Funnel stop serving breakfast?",
+      "answer": "Red Funnel's ReFuel Café on B Deck serves its Breakfast Menu (including Full English breakfasts and breakfast baps) until approximately 11:30am, switching to the Hot Food Menu (fish & chips, burgers, pasties) from 11:30am."
+    },
+    {
+      "question": "Does Red Funnel serve food on the Red Jet Hi-Speed ferry?",
+      "answer": "No — the 25-minute Red Jet Hi-Speed catamaran does not have an onboard ReFuel Café or Signature Lounge. Full hot meals, Steam Café Bar, and the Signature Lounge are on the Southampton–East Cowes vehicle ferries (Red Falcon, Red Eagle, and Red Osprey)."
+    },
+    {
+      "question": "Does Red Funnel have Costa Coffee onboard?",
+      "answer": "Yes. Red Funnel vehicle ferries serve both locally roasted Isle of Wight tea and coffee at Steam Café Bar and Costa Coffee hot and cold beverages."
+    },
+    {
+      "question": "Are there vegetarian, vegan, and gluten-free options on Red Funnel?",
+      "answer": "Yes. ReFuel Café and onboard grab-and-go outlets offer vegetarian and vegan breakfasts, plant-based burgers, vegan toasties, and gluten-free options. Speak to the B Deck catering crew for the full allergen folder."
+    }
+  ],
+  "locations": {
+    "summary": "Red Funnel operates vehicle and high-speed foot-passenger ferry crossings between Southampton and Cowes on the Isle of Wight.",
+    "branches": [
+      "Southampton Terminal 1 (Town Quay, Southampton, SO14 2AL) — Vehicle ferries to East Cowes (55–60 mins; Red Falcon, Red Eagle, Red Osprey)",
+      "East Cowes Ferry Terminal (Dover Road, East Cowes, PO32 6RA) — Isle of Wight vehicle ferry port",
+      "Southampton Terminal 2 (Town Quay, Southampton, SO14 2AQ) — Red Jet Hi-Speed foot-passenger terminal to West Cowes (25 mins)",
+      "West Cowes Red Jet Terminal (Fountain Quay, Cowes, PO31 7AS) — Isle of Wight Hi-Speed terminal"
+    ]
+  },
+  "relatedSlugs": [
+    "wightlink",
+    "brittany-ferries",
+    "po-ferries",
+    "dfds",
+    "stena-line",
+    "costa-coffee"
+  ],
+  "sources": [
+    "https://www.redfunnel.co.uk/isle-of-wight-ferry/facilities/food-and-drink",
+    "https://www.redfunnel.co.uk/isle-of-wight-ferry/facilities/food-and-drink/onboard-menu",
+    "https://www.redfunnel.co.uk/isle-of-wight-ferry/facilities/signature-lounge",
+    "https://www.redfunnel.co.uk/isle-of-wight-ferry/facilities/onboard"
+  ],
+  "stats": {
+    "totalItems": 24,
+    "totalSections": 5,
+    "minPrice": 2.4,
+    "maxPrice": 13.5,
+    "avgMainPrice": 8.93,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 11,
+    "veganCount": 3,
+    "gfCount": 6
+  }
+}

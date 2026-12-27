@@ -1,0 +1,658 @@
+{
+  "slug": "lner",
+  "legacySlug": null,
+  "name": "LNER",
+  "cuisine": "Trains & Ferries",
+  "cuisineSlug": "travel",
+  "subCuisines": [
+    "UK Rail Dining",
+    "Café Bar & At-Seat",
+    "First Class Dining"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£6.50–£14",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "LNER Train Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "View the 2026 LNER Let's Eat Café Bar & At Your Seat menu with verified GBP prices, calories, £6.50 meal deals, alcohol offers, and First Class Dine/Dish/Deli menus.",
+  "summary": "London North Eastern Railway (LNER) runs Azuma and Intercity 225 trains along the East Coast Main Line between London King's Cross, Leeds, York, Newcastle, Edinburgh, and Aberdeen. In Standard Class, passengers can visit the Let's Eat Café Bar or scan their seat QR code for Let's Eat At Your Seat delivery, featuring Bacon Rolls (£4.60), Cheeseburgers (£5.50), £6.50 Meal Deals, £4.50 Bakery Deals, and LNER Perks 10% onboard discounts. First Class passengers enjoy complimentary Dine, Dish, or Deli menus sourced along the route, including Brodies coffee and Hop on Board Ale.",
+  "sections": [
+    {
+      "id": "cafe-bar-hot-food-and-sandwiches",
+      "title": "Let's Eat Café Bar: Hot Food & Sandwiches",
+      "description": "Available from the Let's Eat Café Bar (Coach G on 9-car Azumas, Coach B on 5/10-car Azumas, Coach H on Intercity 225s) or delivered via Let's Eat At Your Seat QR ordering.",
+      "items": [
+        {
+          "name": "Bacon Roll",
+          "description": "Hot smoked bacon in a soft roll.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "246 kcal",
+          "calories": 246,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Cheeseburger",
+          "description": "Hot beef cheeseburger from the Café Bar (Cheeseburger Meal Deal £7.00 with soft drink or £9.00 with Carlsberg/Thatchers).",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "558 kcal",
+          "calories": 558,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Caprese Melt Ciabatta",
+          "description": "Warm mozzarella, tomato, and pesto ciabatta melt.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "463 kcal",
+          "calories": 463,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Salad Sandwich",
+          "description": "Roast chicken and crisp salad sandwich, included in the £6.50 Meal Deal.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "355 kcal",
+          "calories": 355,
+          "dietary": [],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Double Egg & Cress Sandwich",
+          "description": "Free-range egg mayonnaise and cress sandwich.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "516 kcal",
+          "calories": 516,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Itsu Chick'n Ramen Noodle Pot",
+          "description": "Hot plant-based ramen noodle pot, vegan and gluten-free.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "206 kcal",
+          "calories": 206,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Seasonal Special Melt (e.g. Chicken, Brie & Cranberry)",
+          "description": "Rotating seasonal toasted melt sandwich from the Let's Eat Café Bar.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "557 kcal",
+          "calories": 557,
+          "dietary": [],
+          "tags": [
+            "Seasonal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meal-deals-and-snacks",
+      "title": "Meal Deals, Cakes & Snacks",
+      "description": "Great-value bundles and locally sourced sweet and savoury snacks available onboard.",
+      "items": [
+        {
+          "name": "Standard Meal Deal",
+          "description": "Sandwich, crisps, and a soft or hot drink for £6.50 (upgrade to an alcoholic drink from +£2.50).",
+          "priceText": "£6.50–£9.00",
+          "priceMin": 6.5,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Cheeseburger Meal Deal",
+          "description": "Hot cheeseburger with a soft drink (£7.00) or upgraded to Carlsberg lager or Thatchers cider (£9.00).",
+          "priceText": "£7.00–£9.00",
+          "priceMin": 7,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Bakery Deal",
+          "description": "Any hot drink paired with a bakery item (save 25p with your own reusable cup).",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Brown Owl Gluten-Free Brownie",
+          "description": "Rich gluten-free chocolate brownie.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "333 kcal",
+          "calories": 333,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Seed & Berry Bar",
+          "description": "Plant-based fruit and seed flapjack bar.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "212 kcal",
+          "calories": 212,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Caramel Crispie Bar / Fruit Cake",
+          "description": "Individual bakery treats: Caramel Crispie Bar (504 kcal) or Fruit Cake (237 kcal).",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "504 kcal",
+          "calories": 504,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Walkers Crisps / Proper Salted Lentil Chips",
+          "description": "Walkers Cheese & Onion or Salt & Vinegar (230 kcal), Doritos Chilli Heatwave (230 kcal), or vegan GF Proper Salted Lentil Chips (96 kcal).",
+          "priceText": "£1.70",
+          "priceMin": 1.7,
+          "priceMax": 1.7,
+          "caloriesText": "96 kcal",
+          "calories": 96,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cadbury Dairy Milk / KitKat",
+          "description": "Standard chocolate bars: Dairy Milk (240 kcal) or KitKat (208 kcal).",
+          "priceText": "£1.40",
+          "priceMin": 1.4,
+          "priceMax": 1.4,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-and-cold-drinks",
+      "title": "Hot & Soft Drinks",
+      "description": "Yorkshire Tea, barista coffees (Oatly oat milk available), and chilled soft drinks. Save 25p on hot drinks when bringing a reusable cup.",
+      "items": [
+        {
+          "name": "Yorkshire Tea / Speciality Teas",
+          "description": "Yorkshire Tea, Decaf Yorkshire Tea, Earl Grey, Mint, or Green Tea (0 kcal before milk).",
+          "priceText": "£2.90",
+          "priceMin": 2.9,
+          "priceMax": 2.9,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Americano",
+          "description": "Freshly brewed Americano (Oatly oat milk available).",
+          "priceText": "£3.20",
+          "priceMin": 3.2,
+          "priceMax": 3.2,
+          "caloriesText": "4 kcal",
+          "calories": 4,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White / Latte / Cappuccino",
+          "description": "Flat White £3.30 (54 kcal), Latte or Cappuccino £3.40 (54 kcal).",
+          "priceText": "£3.30–£3.40",
+          "priceMin": 3.3,
+          "priceMax": 3.4,
+          "caloriesText": "54 kcal",
+          "calories": 54,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mocha / Hot Chocolate",
+          "description": "Mocha (78 kcal) or Hot Chocolate (104 kcal).",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "104 kcal",
+          "calories": 104,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Highland Spring Still / Harrogate Sparkling Water",
+          "description": "Chilled British spring water.",
+          "priceText": "£1.90",
+          "priceMin": 1.9,
+          "priceMax": 1.9,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pepsi Max / 7UP / Orange Tango / Lipton Peach Iced Tea",
+          "description": "Chilled soft drinks (Pepsi Max 2 kcal, 7UP 6 kcal, Lipton Peach Iced Tea 13 kcal, Orange Tango 95 kcal).",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "2 kcal",
+          "calories": 2,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tropicana Orange Juice",
+          "description": "Chilled pure orange juice.",
+          "priceText": "£2.30",
+          "priceMin": 2.3,
+          "priceMax": 2.3,
+          "caloriesText": "100 kcal",
+          "calories": 100,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cafe-bar-alcohol",
+      "title": "Beer, Cider, Wine & Cocktails (18+)",
+      "description": "Mix-and-match offers include any 2 lagers/ciders for £8.00, any 2 wines for £9.50, or 2 mini Proseccos for £10.00.",
+      "items": [
+        {
+          "name": "Carlsberg Lager / Thatchers Cider",
+          "description": "Carlsberg (185 kcal) or Thatchers Cider (207 kcal) — any 2 lagers/ciders for £8.00.",
+          "priceText": "£4.65",
+          "priceMin": 4.65,
+          "priceMax": 4.65,
+          "caloriesText": "185 kcal",
+          "calories": 185,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+",
+            "2 for £8"
+          ]
+        },
+        {
+          "name": "Madrí Excepcional / Hop On Board Ale",
+          "description": "Madrí Lager (158 kcal) or LNER's exclusive Rudgate Brewery Hop On Board Ale (250 kcal) — 2 for £8.00.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "250 kcal",
+          "calories": 250,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "2 for £8"
+          ]
+        },
+        {
+          "name": "Red, White or Rosé Wine (187ml)",
+          "description": "Single-serve wine (113–135 kcal) — mix and match any 2 wines for £9.50.",
+          "priceText": "£5.20",
+          "priceMin": 5.2,
+          "priceMax": 5.2,
+          "caloriesText": "125 kcal",
+          "calories": 125,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "18+",
+            "2 for £9.50"
+          ]
+        },
+        {
+          "name": "Edinburgh Gin & Tonic / Bacardi & Coke / MOTH Mojito",
+          "description": "Ready-to-drink spirit cans and craft cocktails (158–205 kcal).",
+          "priceText": "£5.20",
+          "priceMin": 5.2,
+          "priceMax": 5.2,
+          "caloriesText": "158 kcal",
+          "calories": 158,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Mini Prosecco (200ml)",
+          "description": "Single-serve sparkling Prosecco (2 for £10.00 deal).",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "18+",
+            "2 for £10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-class-complimentary-menus",
+      "title": "First Class Complimentary Dining (Dine, Dish & Deli)",
+      "description": "LNER serves three complimentary First Class menu tiers depending on the train — Dine (chef-cooked full hot meals), Dish (hot & cold dishes), and Deli (sandwiches, salads & snacks) — plus complimentary drinks all day.",
+      "items": [
+        {
+          "name": "Full Veggie LNER Breakfast (Dine Menu)",
+          "description": "THIS plant-based gluten-free sausages, roasted tomato, mushroom, rosti potato, baked beans, and free-range fried or poached egg (vegan without egg; Full LNER meat breakfast also served).",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "543 kcal",
+          "calories": 543,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "First Class",
+            "Dine Menu",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Eggs Royale (Dine Menu)",
+          "description": "Poached egg with smoked salmon on a toasted muffin with smooth hollandaise sauce (vegetarian without salmon).",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "431 kcal",
+          "calories": 431,
+          "dietary": [],
+          "tags": [
+            "First Class",
+            "Dine Menu",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Taste Tradition Bacon Roll / Plant-Based Sausage Sandwich",
+          "description": "Smoked bacon roll (297 kcal) or THIS plant-based sausage roll (316 kcal); gluten-free panini available on request.",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "297 kcal",
+          "calories": 297,
+          "dietary": [],
+          "tags": [
+            "First Class",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Apple, Sultana & Cinnamon Overnight Oats",
+          "description": "Jumbo gluten-free oats soaked in vegan yoghurt with apple, sultanas, and cinnamon.",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "268 kcal",
+          "calories": 268,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "First Class",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Seasonal Hot Mains & Deli Plates (Lunch & Evening)",
+          "description": "Rotating route-sourced hot mains on Dine & Dish services (such as Aloo Gobi Channa Masala curry, salmon fillet, steak, or festive wraps) plus sandwiches and grazing boxes on Deli services.",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "First Class",
+            "Dine Menu"
+          ]
+        },
+        {
+          "name": "First Class Complimentary Bar & Route-Sourced Drinks",
+          "description": "Brodies Edinburgh coffee and teas (with Oatly oat milk), Harrogate Spring water, soft drinks, plus 7-day-a-week lunch/evening alcohol including Rudgate Hop on Board Ale, Cold Bath gluten-free lager, Ellers Farm York gin, Dutch Barn vodka, and wines.",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "First Class",
+            "18+"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dine-dish-deli-explained",
+      "title": "Understanding LNER First Class: Dine, Dish & Deli Menus",
+      "paragraphs": [
+        "Unlike operators with a single First Class menu, LNER allocates one of three complimentary menus — Dine, Dish, or Deli — to each East Coast Main Line departure, and displays which tier applies when you book on the LNER website or app. 'Dine' is the flagship chef-cooked service on key long-distance trains, featuring full cooked breakfasts, Eggs Royale, and hot plated lunches and dinners.",
+        "'Dish' offers a mix of hot and cold dishes alongside sandwiches, while 'Deli' focuses on cold sandwiches, wraps, salads, and sweet treats. Across all three tiers, hot drinks (from Brodies of Edinburgh), soft drinks, and — from lunchtime onwards, seven days a week — alcoholic drinks including York-brewed Hop on Board Ale and wine are complimentary."
+      ],
+      "bullets": [
+        "Check your train's menu tier (Dine, Dish, or Deli) on the LNER app before booking First Class.",
+        "Alcohol in LNER First Class is served 7 days a week on lunch and evening services.",
+        "First Class passengers also get complimentary access to LNER lounges at London King's Cross, Leeds, York, Newcastle, Edinburgh Waverley, and Leuchars."
+      ]
+    },
+    {
+      "id": "lets-eat-and-lner-perks",
+      "title": "Saving Money in Standard Class with Let's Eat & LNER Perks",
+      "paragraphs": [
+        "Standard Class passengers do not need to leave their luggage unattended to buy food: scanning the QR code on the seatback opens Let's Eat At Your Seat, allowing you to order and pay by card for delivery directly from the Café Bar. The £6.50 Standard Meal Deal, £4.50 Bakery Deal, and £7.00 Cheeseburger Meal Deal offer substantial savings over buying items individually.",
+        "Joining the free LNER Perks loyalty scheme gives you 10% off onboard Café Bar purchases (with occasional seasonal boosts, such as 20% off in December) plus 2% credit back on LNER train tickets, and bringing a reusable cup knocks 25p off any hot drink."
+      ],
+      "bullets": [
+        "Scan the seatback QR code for Let's Eat At Your Seat delivery in Standard Class.",
+        "LNER Perks members save 10% on Café Bar food and drink year-round.",
+        "Bring a reusable cup for 25p off Yorkshire Tea, coffee, or hot chocolate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does LNER Let's Eat At Your Seat work?",
+      "answer": "In Standard Class, scan the QR code on the seatback or window table, enter your coach and seat number, choose from the Café Bar menu, and pay online. An onboard host checks stock and delivers your order straight to your seat."
+    },
+    {
+      "question": "How much is the LNER Café Bar meal deal?",
+      "answer": "The LNER Standard Meal Deal costs £6.50 for a sandwich, crisps, and a soft or hot drink (upgrade to an alcoholic drink from +£2.50). LNER also offers a £4.50 Bakery Deal and a £7.00 Cheeseburger Meal Deal (£9.00 with Carlsberg or Thatchers)."
+    },
+    {
+      "question": "What is the difference between LNER Dine, Dish, and Deli menus?",
+      "answer": "Dine is LNER's fullest First Class service with chef-cooked hot breakfasts and plated mains; Dish offers a blend of hot and cold items; and Deli serves sandwiches, salads, and snacks. All three include complimentary hot, cold, and (from lunch) alcoholic drinks."
+    },
+    {
+      "question": "Is alcohol free in LNER First Class on weekends?",
+      "answer": "Yes. LNER serves complimentary alcoholic drinks — including wines, Hop on Board Ale, Cold Bath gluten-free lager, and local spirits — seven days a week with the lunch and evening First Class menus."
+    },
+    {
+      "question": "Does LNER have vegan and gluten-free food onboard?",
+      "answer": "Yes. The Café Bar stocks vegan and gluten-free options including the Itsu Chick'n Ramen Noodle Pot (£3.50, 206 kcal), Brown Owl GF Brownie (£3.00), Seed & Berry Bar (£3.00), Proper Salted Lentil Chips (£1.70), and Oatly oat milk. First Class menus also include vegan and gluten-free dishes."
+    }
+  ],
+  "locations": {
+    "summary": "LNER operates high-speed Azuma and Intercity 225 trains along the East Coast Main Line connecting London King's Cross with Yorkshire, North East England, and Scotland.",
+    "branches": [
+      "London King's Cross — Southern terminus with LNER First Class Lounge",
+      "York — Historic East Coast interchange with LNER First Class Lounge",
+      "Leeds — West Yorkshire hub with LNER First Class Lounge",
+      "Newcastle — North East hub with LNER First Class Lounge",
+      "Edinburgh Waverley — Scottish capital hub with LNER First Class Lounge",
+      "Aberdeen, Inverness & Leuchars — Northern Scottish extensions (First Class Lounge at Leuchars)"
+    ]
+  },
+  "relatedSlugs": [
+    "avanti-west-coast",
+    "gwr",
+    "transpennine-express",
+    "crosscountry",
+    "caledonian-sleeper",
+    "eurostar"
+  ],
+  "sources": [
+    "https://www.lner.co.uk/our-trains/catering/",
+    "https://www.lner.co.uk/first-class-travel/menu/",
+    "https://www.lner.co.uk/first-class-travel/menu/first-class-dine-menu/",
+    "https://www.lner.co.uk/news/lner-champions-collaborative-catering-with-new-summer-menu/"
+  ],
+  "stats": {
+    "totalItems": 33,
+    "totalSections": 5,
+    "minPrice": 1.4,
+    "maxPrice": 7,
+    "avgMainPrice": 6.25,
+    "avgCalories": 364,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 24,
+    "veganCount": 14,
+    "gfCount": 15
+  }
+}

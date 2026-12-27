@@ -1,0 +1,486 @@
+{
+  "slug": "first-direct-arena",
+  "legacySlug": null,
+  "name": "First Direct Arena",
+  "cuisine": "Arenas & Stadiums",
+  "cuisineSlug": "venues",
+  "subCuisines": [
+    "Music Arena",
+    "Concourse Bars",
+    "Event Food & Drink"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£20–£35",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "First Direct Arena Leeds Menu, Pint & Food Prices (2026) | MenuFinder",
+  "metaDescription": "Check 2026 First Direct Arena Leeds bar and food prices: draught pints (£7.50–£9.25), BrewDog bar, Primo's Gourmet Hot Dogs, loaded fries, Yorvale ice cream, and Arena Quarter tips.",
+  "summary": "Leeds' 13,781-capacity First Direct Arena (now also styled first direct bank arena) sits in the heart of Leeds' Arena Quarter on Arena Way, surrounded by Merrion Way and Woodhouse Lane restaurants. Inside the concourse, standard draught pints run £8.50–£9.25 (with double pints up to £19.50 and double spirits £14.00–£17.00), while an in-venue BrewDog bar pours craft pints around £6.50–£8.50. Standout local concessions include Primo's Gourmet Hot Dogs (£8.00–£10.00), Yorvale Yorkshire dairy ice cream (£4.00–£5.00), loaded fries, and free tap water from concession stands.",
+  "sections": [
+    {
+      "id": "draught-pints-beer-and-cider",
+      "title": "Draught Pints, Beer & Cider",
+      "description": "Baseline concourse draught pints, double pints, and BrewDog in-arena craft pints across First Direct Arena Leeds' cashless bars.",
+      "items": [
+        {
+          "name": "Concourse Draught Lager or Cider (Pint)",
+          "description": "Standard 1-pint pour of house draught lager or cider at main concourse bars (typically £8.50–£9.25, averaging ~£8.88).",
+          "priceText": "£8.50–£9.25",
+          "priceMin": 8.5,
+          "priceMax": 9.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "BrewDog Arena Bar Craft Beer (Pint)",
+          "description": "Craft draught pints (such as Punk IPA or Hazy Jane) from the in-venue BrewDog bar inside First Direct Arena.",
+          "priceText": "£6.50–£8.50",
+          "priceMin": 6.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+",
+            "Craft"
+          ]
+        },
+        {
+          "name": "Draught Lager or Cider (Half Pint)",
+          "description": "Half-pint pour of house draught lager or cider.",
+          "priceText": "£4.25–£4.95",
+          "priceMin": 4.25,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Double Pint (Two-Pint Cup)",
+          "description": "Two-pint carry cup of draught lager or cider for skipping interval queues.",
+          "priceText": "£17.50–£19.50",
+          "priceMin": 17.5,
+          "priceMax": 19.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Alcohol-Free Beer or Cider (0.0%)",
+          "description": "Chilled 0.0% lager or alcohol-free craft beer.",
+          "priceText": "£4.80–£5.80",
+          "priceMin": 4.8,
+          "priceMax": 5.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wine-spirits-and-cocktails",
+      "title": "Wine, Spirits & Cocktails",
+      "description": "Single-serve wines, Prosecco, single and double spirits with mixers, and pre-mixed cocktails (Challenge 25 enforced; bars typically close 15–30 minutes before the headliner ends).",
+      "items": [
+        {
+          "name": "House Wine — White, Red or Rosé (187ml)",
+          "description": "Single-serve 187ml glass of white, red, or rosé wine.",
+          "priceText": "£8.50–£9.50",
+          "priceMin": 8.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Prosecco (200ml)",
+          "description": "Chilled 200ml single-serve Italian Prosecco.",
+          "priceText": "£9.50–£11.00",
+          "priceMin": 9.5,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Single Spirit & Mixer (25ml)",
+          "description": "House vodka, gin, rum, or whisky with a draught cola, lemonade, or tonic mixer.",
+          "priceText": "£8.00–£9.50",
+          "priceMin": 8,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Double Spirit & Mixer (50ml)",
+          "description": "Double 50ml measure of house or premium spirit with a draught mixer (fans report £14.00–£17.00 depending on spirit tier).",
+          "priceText": "£14.00–£17.00",
+          "priceMin": 14,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pre-Mixed & Bar Cocktails",
+          "description": "Chilled canned cocktails and house arena cocktail pours.",
+          "priceText": "£9.50–£11.50",
+          "priceMin": 9.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks-and-water",
+      "title": "Soft Drinks & Water",
+      "description": "Bottled water, dispensed soft drinks, Smoothies & Co fruit smoothies, and hot drinks. Free tap water is available on request from concession stands.",
+      "items": [
+        {
+          "name": "Bottled Still or Sparkling Water (500ml)",
+          "description": "Chilled 500ml water bottle (free tap water is also available on request at concession stands).",
+          "priceText": "£2.95–£3.50",
+          "priceMin": 2.95,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dispensed or Bottled Soft Drink",
+          "description": "Chilled cola, diet/zero cola, lemonade, or fruit fizz.",
+          "priceText": "£3.50–£4.80",
+          "priceMin": 3.5,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smoothies & Co Fruit Smoothie",
+          "description": "Blended fruit smoothie from the in-arena Smoothies & Co stand — popular for family shows and non-drinkers.",
+          "priceText": "£4.00–£6.00",
+          "priceMin": 4,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Hot Tea or Coffee",
+          "description": "Freshly brewed tea, Americano, latte, or hot chocolate.",
+          "priceText": "£3.20–£4.20",
+          "priceMin": 3.2,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers-hot-dogs-pies-and-loaded-chips",
+      "title": "Burgers, Hot Dogs, Pies & Loaded Chips",
+      "description": "Baseline concourse hot food including Primo's Gourmet Hot Dogs, spicy chicken fillet burgers, loaded fries, and Chicago Town personal pizzas.",
+      "items": [
+        {
+          "name": "Spicy Chicken Fillet or Classic Beef Burger",
+          "description": "Crispy spicy chicken fillet burger, classic beef cheeseburger, or plant-based burger in a soft bun.",
+          "priceText": "£10.00–£12.00",
+          "priceMin": 10,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Primo's Gourmet Hot Dog",
+          "description": "Leeds-born Primo's gourmet pork or vegan hot dog loaded with classic toppings.",
+          "priceText": "£8.00–£10.00",
+          "priceMin": 8,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Local",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Loaded Fries",
+          "description": "Generous portion of skin-on fries topped with melted cheese sauce, jalapeños, and smoky BBQ toppings.",
+          "priceText": "£8.50–£10.00",
+          "priceMin": 8.5,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicago Town Personal Pizza",
+          "description": "Hot deep-dish or stonebaked Margherita or Pepperoni personal pizza.",
+          "priceText": "£8.00–£10.00",
+          "priceMin": 8,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Regular Chips",
+          "description": "Hot salted concourse chips.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "snacks-sweets-and-sharing",
+      "title": "Snacks, Sweets & Sharing",
+      "description": "Yorkshire-made Yorvale ice cream, popcorn, Kettle Chips, and sweet sharing bags.",
+      "items": [
+        {
+          "name": "Yorvale Yorkshire Dairy Ice Cream Tub",
+          "description": "Local Yorkshire dairy ice cream tub — a fan-favourite interval treat at First Direct Arena.",
+          "priceText": "£4.00–£5.00",
+          "priceMin": 4,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Local",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sweet or Salted Popcorn",
+          "description": "Concourse tub of sweet or salted popcorn.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kettle Chips (Grab Bag)",
+          "description": "Single-serve bag of hand-cooked Kettle Chips.",
+          "priceText": "£2.50–£3.20",
+          "priceMin": 2.5,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate & Sweet Sharing Bags",
+          "description": "Sharing pouches of popular UK sweets and chocolates.",
+          "priceText": "£3.80–£4.80",
+          "priceMin": 3.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "arena-quarter-and-local-concessions",
+      "title": "Leeds Arena Quarter Dining & Local Concessions",
+      "paragraphs": [
+        "First Direct Arena sits right on the edge of Leeds' Merrion Way and Woodhouse Lane dining strip, with over 20 restaurants and pubs within a 2-to-5-minute walk — including Pizza Express, Boojum, Fuji Hiro, Blue Sakura, MyThai, The Merchant, and Northern Market food hall.",
+        "If you do eat or drink inside, skip generic lager stands and head for the in-venue BrewDog bar (around £6.50–£8.50 a pint), Primo's Gourmet Hot Dogs (£8.00–£10.00), or Yorvale Yorkshire ice cream (£4.00–£5.00) at the interval."
+      ],
+      "bullets": [
+        "Merrion Way & Woodhouse Lane (Pizza Express, Boojum, Fuji Hiro, The Merchant) are 2–4 minutes on foot.",
+        "The in-venue BrewDog bar often beats generic concourse lager on both quality and price.",
+        "Free tap water is available on request from concession stands inside the arena."
+      ]
+    },
+    {
+      "id": "cashless-bars-and-last-orders",
+      "title": "Cashless Policy, Outside Food Rules & Bar Closing Times",
+      "paragraphs": [
+        "First Direct Arena is cashless across all concourse bars and food stands, accepting card and contactless payments only. Outside food and drink are not permitted past security, though free water from concession stands helps keep hydration costs down.",
+        "Note that arena bars typically stop serving 15–30 minutes before the end of the headline set, and Challenge 25 photo ID checks are enforced."
+      ],
+      "bullets": [
+        "Cashless payments across all bars and food kiosks.",
+        "No outside food or drink allowed past security (free tap water available inside).",
+        "Bars typically call last orders 15–30 minutes before the headliner finishes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a pint at First Direct Arena Leeds in 2026?",
+      "answer": "Main concourse draught pints typically cost £8.50–£9.25 (averaging £8.88), with double pints running £17.50–£19.50. The in-venue BrewDog bar pours craft pints around £6.50–£8.50."
+    },
+    {
+      "question": "Can you get free water at First Direct Arena Leeds?",
+      "answer": "Yes. While outside food and drink are not permitted through security, First Direct Arena provides free tap water on request from concession stands."
+    },
+    {
+      "question": "What are the best food options inside First Direct Arena?",
+      "answer": "Fan favourites include Leeds-born Primo's Gourmet Hot Dogs (£8.00–£10.00), loaded fries (£8.50–£10.00), Smoothies & Co (£4.00–£6.00), and local Yorvale Yorkshire ice cream (£4.00–£5.00)."
+    },
+    {
+      "question": "Is First Direct Arena Leeds cashless?",
+      "answer": "Yes. All concourse bars and food kiosks operate cashless card and contactless payments."
+    },
+    {
+      "question": "Where can you eat near First Direct Arena before a concert?",
+      "answer": "Merrion Way and Woodhouse Lane are immediately outside the arena, offering Pizza Express, Boojum, Fuji Hiro, Blue Sakura, The Merchant, and Northern Market within a 5-minute walk."
+    }
+  ],
+  "locations": {
+    "summary": "First Direct Arena is located on Arena Way in Leeds' Arena Quarter, a 10–15 minute walk north of Leeds railway station and right beside Merrion Way and Woodhouse Lane.",
+    "branches": [
+      "First Direct Arena — Arena Way, Leeds, LS2 8BY (13,781-capacity arena; concourse bars, BrewDog bar & Black & White Lounge)"
+    ]
+  },
+  "relatedSlugs": [
+    "ao-arena",
+    "co-op-live",
+    "utilita-arena-newcastle",
+    "ms-bank-arena",
+    "utilita-arena-birmingham",
+    "the-o2"
+  ],
+  "sources": [
+    "https://www.firstdirectbankarena.com/your-visit/restaurants-bars",
+    "https://concertsremembered.app/venues/first-direct-arena",
+    "https://thedailybrit.co.uk/londons-o2-arena-tops-list-of-uk-venues-with-most-expensive-pints-at-nearly-10-each/",
+    "https://www.midlifechic.com/midlife-lately-leeds-newcastle-winter-outfits/"
+  ],
+  "stats": {
+    "totalItems": 23,
+    "totalSections": 5,
+    "minPrice": 2.5,
+    "maxPrice": 17.5,
+    "avgMainPrice": 8.63,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 14,
+    "veganCount": 7,
+    "gfCount": 11
+  }
+}

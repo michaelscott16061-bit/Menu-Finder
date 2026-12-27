@@ -103,12 +103,34 @@ const cuisines = [...cuisineMap.values()].map((c) => {
   };
 }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 
-const VENUE_CATEGORY_SLUGS = new Set(['cinemas', 'attractions', 'service-stations']);
+const VENUE_CATEGORY_ORDER = [
+  'attractions',
+  'cinemas',
+  'venues',
+  'travel',
+  'holiday-parks',
+  'entertainment',
+  'service-stations',
+  'meal-deals',
+];
+const VENUE_CATEGORY_SLUGS = new Set(VENUE_CATEGORY_ORDER);
+const VENUE_LABELS = {
+  attractions: 'Attractions',
+  cinemas: 'Cinemas',
+  venues: 'Arenas & Stadiums',
+  travel: 'Trains & Ferries',
+  'holiday-parks': 'Holiday Parks',
+  entertainment: 'Bowling & Entertainment',
+  'service-stations': 'Service Stations',
+  'meal-deals': 'Supermarket Meal Deals',
+};
 function categoryUrl(slug) {
   return VENUE_CATEGORY_SLUGS.has(slug) ? `/${slug}/` : `/cuisines/${slug}/`;
 }
 const foodCuisines = cuisines.filter((c) => !VENUE_CATEGORY_SLUGS.has(c.slug));
-const venueCategories = cuisines.filter((c) => VENUE_CATEGORY_SLUGS.has(c.slug));
+const venueCategories = VENUE_CATEGORY_ORDER
+  .map((slug) => cuisines.find((c) => c.slug === slug))
+  .filter(Boolean);
 
 // Global computed stats
 const NON_MEAL_CUISINES = new Set([
@@ -116,6 +138,8 @@ const NON_MEAL_CUISINES = new Set([
   'bakeries-pastries-and-doughnuts',
   'desserts-gelato-and-shakes',
   'bubble-tea',
+  'cinemas',
+  'meal-deals',
 ]);
 const totalDishes = restaurants.reduce((acc, r) => acc + (r.stats?.totalItems || 0), 0);
 const diningMains = restaurants
@@ -235,6 +259,7 @@ const CUISINE_KEYWORDS = {
   'pubs-bars-and-casual-dining': ['casual dining', 'pub chains', 'pub chain', 'carvery', 'sports bar'],
   'french-brasseries-and-brunch': ['French brasserie', 'French bistro', 'all-day brunch', 'brasserie'],
   'supermarket-cafes': ['supermarket café', 'supermarket cafe', 'supermarket cafés', 'supermarket cafes'],
+  'retail-and-in-store-cafes': ['in-store café', 'in-store cafe', 'department store café', 'garden centre café', 'garden centre cafe', 'food court'],
   'coffee-shops-and-cafes': ['coffee shops', 'coffee shop', 'coffee chains', 'coffee chain', 'coffeehouse', 'coffeehouses'],
   'bakeries-pastries-and-doughnuts': ['artisan bakery', 'bakery cafés', 'bakery café', 'bakery cafes', 'bakery cafe', 'bakery chain', 'Cornish pasty', 'doughnuts'],
   'sandwiches-and-grab-and-go': ['sandwich chains', 'sandwich chain', 'grab-and-go', 'lunch bowls', 'bagel'],
@@ -242,7 +267,12 @@ const CUISINE_KEYWORDS = {
   'bubble-tea': ['bubble tea', 'boba tea', 'milk tea'],
   'cinemas': ['cinema concessions', 'cinema snacks', 'cinema popcorn', 'cinema food'],
   'attractions': ['theme park dining', 'theme park food', 'theme park', 'UK attractions', 'attraction dining'],
+  'venues': ['stadium food', 'stadium pints', 'music arena', 'arena concourse', 'matchday food'],
+  'travel': ['onboard train', 'train dining', 'ferry dining', 'rail catering', 'Café Métropole', 'Pullman Dining'],
+  'holiday-parks': ['holiday park', 'holiday parks', 'family resort dining'],
+  'entertainment': ['bowling alley food', 'crazy golf', 'competitive socialising'],
   'service-stations': ['motorway services', 'service station', 'service stations', 'motorway markup'],
+  'meal-deals': ['supermarket meal deal', 'supermarket meal deals', 'meal deal'],
 };
 
 const SKIP_AUTO_BRAND_SLUGS = new Set(['pure', 'pho', 'tossed', 'bills', 'leon', 'salsa', 'munch', 'tapi', 'sides', 'grind', 'caravan', 'hagen', 'pasture', 'banyan', 'simmons', 'vue', 'moto']);
@@ -388,15 +418,13 @@ const LOGO_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" st
 
 function renderLayout({ title, description, canonicalPath, activeNav = '', jsonLd = [], bodyHtml, modifiedTime = latestVerified }) {
   const canonical = `${SITE_URL}${canonicalPath}`;
-  const navItems = [
-    { href: '/restaurants/', label: 'All Menus', key: 'restaurants' },
-    { href: '/cuisines/', label: 'Cuisines', key: 'cuisines' },
-    { href: '/cinemas/', label: 'Cinemas', key: 'cinemas' },
-    { href: '/attractions/', label: 'Attractions', key: 'attractions' },
-    { href: '/service-stations/', label: 'Service Stations', key: 'service-stations' },
-    { href: '/uk-menu-price-index/', label: 'Price Index', key: 'index' },
-    { href: '/guides/', label: 'Guides', key: 'guides' },
-  ];
+  const isVenueNavActive = VENUE_CATEGORY_SLUGS.has(activeNav);
+  const venueDropdownItems = venueCategories.map((v) => ({
+    href: `/${v.slug}/`,
+    label: VENUE_LABELS[v.slug] || v.name,
+    key: v.slug,
+    count: v.count,
+  }));
 
   const ldScripts = jsonLd
     .map((obj) => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`)
@@ -436,12 +464,24 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
         </span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
-        ${navItems
-          .map(
-            (n) =>
-              `<a class="site-nav__link${activeNav === n.key ? ' is-active' : ''}" href="${n.href}">${n.label}</a>`
-          )
-          .join('')}
+        <a class="site-nav__link${activeNav === 'restaurants' ? ' is-active' : ''}" href="/restaurants/">All Menus</a>
+        <a class="site-nav__link${activeNav === 'cuisines' ? ' is-active' : ''}" href="/cuisines/">Cuisines</a>
+        <div class="nav-dropdown" data-nav-dropdown>
+          <button class="site-nav__link nav-dropdown__trigger${isVenueNavActive ? ' is-active' : ''}" type="button" data-nav-dropdown-trigger aria-expanded="false" aria-haspopup="true">
+            Venues &amp; Travel
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            ${venueDropdownItems
+              .map(
+                (v) =>
+                  `<a class="nav-dropdown__item${activeNav === v.key ? ' is-active' : ''}" role="menuitem" href="${v.href}"><span>${esc(v.label)}</span><span class="nav-dropdown__count">${v.count}</span></a>`
+              )
+              .join('')}
+          </div>
+        </div>
+        <a class="site-nav__link${activeNav === 'index' ? ' is-active' : ''}" href="/uk-menu-price-index/">Price Index</a>
+        <a class="site-nav__link${activeNav === 'guides' ? ' is-active' : ''}" href="/guides/">Guides</a>
       </nav>
       <div class="header-actions">
         <a class="btn btn--dark btn--sm" href="/submit/">Request a Menu</a>
@@ -452,12 +492,18 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
     </div>
     <div class="mobile-drawer" data-mobile-drawer>
       <div class="mobile-drawer__links">
-        ${navItems
+        <a class="${activeNav === 'restaurants' ? 'is-active' : ''}" href="/restaurants/">All Menus</a>
+        <a class="${activeNav === 'cuisines' ? 'is-active' : ''}" href="/cuisines/">Cuisines</a>
+        <a class="${activeNav === 'index' ? 'is-active' : ''}" href="/uk-menu-price-index/">Price Index</a>
+        <a class="${activeNav === 'guides' ? 'is-active' : ''}" href="/guides/">Guides</a>
+        <div class="mobile-drawer__group">Venues &amp; Travel</div>
+        ${venueDropdownItems
           .map(
-            (n) =>
-              `<a class="${activeNav === n.key ? 'is-active' : ''}" href="${n.href}">${n.label}</a>`
+            (v) =>
+              `<a class="${activeNav === v.key ? 'is-active' : ''}" href="${v.href}">${esc(v.label)} (${v.count})</a>`
           )
           .join('')}
+        <div class="mobile-drawer__group">MenuFinder</div>
         <a href="/about/">About MenuFinder</a>
         <a href="/contact/">Contact Us</a>
         <a href="/submit/">Request a Menu Update</a>
@@ -492,9 +538,9 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
           </ul>
         </div>
         <div class="footer-col">
-          <div class="footer-col__title">Venues &amp; Guides</div>
+          <div class="footer-col__title">Venues &amp; Travel</div>
           <ul>
-            ${venueCategories.map((v) => `<li><a href="/${v.slug}/">${esc(v.slug === 'cinemas' ? 'Cinemas' : v.slug === 'attractions' ? 'Attractions' : 'Service Stations')} (${v.count})</a></li>`).join('')}
+            ${venueDropdownItems.map((v) => `<li><a href="${v.href}">${esc(v.label)} (${v.count})</a></li>`).join('')}
             <li><a href="/uk-menu-price-index/">UK Menu Price Index</a></li>
             ${guides.map((g) => `<li><a href="/guides/${g.slug}/">${esc(g.title.split(':')[0])}</a></li>`).join('')}
           </ul>
@@ -706,17 +752,17 @@ function renderRestaurantCard(r) {
 
       <div class="section__head" style="margin-top:44px">
         <div>
-          <span class="eyebrow">Days Out &amp; Travel Dining</span>
-          <h2 class="section__title">Cinemas, Attractions &amp; Service Stations</h2>
+          <span class="eyebrow">Venues, Travel &amp; Days Out</span>
+          <h2 class="section__title">Arenas, Attractions, Travel &amp; Meal Deals</h2>
         </div>
       </div>
-      <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+      <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))">
         ${venueCategories
           .map((v) => {
-            const label = v.slug === 'cinemas' ? 'Cinemas' : v.slug === 'attractions' ? 'Attractions' : 'Service Stations';
+            const label = VENUE_LABELS[v.slug] || v.name;
             return `<a class="cuisine-card" href="/${v.slug}/">
             <div class="cuisine-card__top">
-              <span class="cuisine-card__count">${v.count} UK venues</span>
+              <span class="cuisine-card__count">${v.count} UK ${v.slug === 'meal-deals' ? 'chains' : 'venues'}</span>
             </div>
             <div>
               <h3 class="cuisine-card__title">${esc(label)}</h3>
@@ -2473,6 +2519,16 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
 // =========================================================================
 {
   const VENUE_META = {
+    attractions: {
+      crumb: 'Attractions',
+      h1: 'UK Attractions Dining Menus & Prices',
+      title: 'UK Attractions Dining Menus & Prices (2026) | MenuFinder',
+      lead: (v) =>
+        `Plan your family day out with verified food outlets, kids' meal prices, and picnic policies across ${v.count} major UK attractions covering ${v.totalDishes} dishes and snack items.`,
+      desc: (v) =>
+        `Compare UK attraction dining menus, GBP prices, kids' meals & picnic rules across ${v.count} UK days out including Alton Towers, Warwick Castle, Chester Zoo, National Trust & SEA LIFE.`,
+      colLabel: 'Attraction',
+    },
     cinemas: {
       crumb: 'Cinemas',
       h1: 'UK Cinema Concessions Menus & Prices',
@@ -2483,15 +2539,45 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
         `Compare UK cinema concession menus, popcorn & combo prices, and calories across ${v.count} UK cinema chains including Odeon, Cineworld, Vue & Everyman.`,
       colLabel: 'Cinema Chain',
     },
-    attractions: {
-      crumb: 'Attractions',
-      h1: 'UK Attractions Dining Menus & Prices',
-      title: 'UK Attractions Dining Menus & Prices (2026) | MenuFinder',
+    venues: {
+      crumb: 'Arenas & Stadiums',
+      h1: 'UK Music Arena & Sports Stadium Food & Pint Prices',
+      title: 'UK Arena & Stadium Pint, Food & Drink Prices (2026) | MenuFinder',
       lead: (v) =>
-        `Plan your family day out with verified food, café, and restaurant menus across ${v.count} major UK attractions covering ${v.totalDishes} dishes and snack items.`,
+        `Baseline concourse pint, soft drink, pie, burger, chips, and wine prices across ${v.count} major UK music arenas and sports stadiums (${v.totalDishes} verified items).`,
       desc: (v) =>
-        `Compare UK attraction dining menus, GBP prices, and calories across ${v.count} major UK days out including Alton Towers, Legoland, Thorpe Park, Chester Zoo & Eden Project.`,
-      colLabel: 'Attraction',
+        `Compare UK arena & stadium pint, pie, burger & soft drink prices across ${v.count} major venues including The O2, Co-op Live, Wembley, Anfield, Old Trafford & Twickenham.`,
+      colLabel: 'Venue',
+    },
+    travel: {
+      crumb: 'Trains & Ferries',
+      h1: 'UK Train & Ferry Onboard Menus & Prices',
+      title: 'UK Train & Ferry Onboard Food & Drink Menus (2026) | MenuFinder',
+      lead: (v) =>
+        `Compare onboard buffet shops, hot food, café bars, First Class dining, and ferry restaurants across ${v.count} UK rail and ferry operators (${v.totalDishes} verified items).`,
+      desc: (v) =>
+        `Compare UK train & ferry onboard menus and prices across ${v.count} operators: Avanti West Coast, LNER, GWR, Eurostar, Caledonian Sleeper, P&O Ferries, DFDS & Stena Line.`,
+      colLabel: 'Operator',
+    },
+    'holiday-parks': {
+      crumb: 'Holiday Parks',
+      h1: 'UK Holiday Park Dining Menus, Prices & Meal Plans',
+      title: 'UK Holiday Park Dining Menus & Prices (2026) | MenuFinder',
+      lead: (v) =>
+        `Budget your family break with verified on-site restaurant menus, takeaway costs, kids' deals, and dining passes across ${v.count} major UK holiday park brands (${v.totalDishes} items).`,
+      desc: (v) =>
+        `Compare UK holiday park food prices, on-site restaurants & dining passes across ${v.count} brands: Center Parcs, Haven, Butlin's, Parkdean Resorts & Hoseasons.`,
+      colLabel: 'Holiday Park',
+    },
+    entertainment: {
+      crumb: 'Bowling & Entertainment',
+      h1: 'UK Bowling, Crazy Golf & Competitive Socialising Menus',
+      title: 'UK Bowling, Crazy Golf & Bar Venue Menus (2026) | MenuFinder',
+      lead: (v) =>
+        `Compare sharing platters, food & drink packages, kids' deals, and cocktail/bar pricing across ${v.count} UK bowling, darts, crazy golf, and entertainment chains (${v.totalDishes} items).`,
+      desc: (v) =>
+        `Compare UK bowling, crazy golf & social venue menus and bar prices across ${v.count} chains including Hollywood Bowl, Tenpin, Flight Club, Puttshack, Boom Battle Bar & Topgolf.`,
+      colLabel: 'Venue Brand',
     },
     'service-stations': {
       crumb: 'Service Stations',
@@ -2502,6 +2588,16 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
       desc: (v) =>
         `Compare UK motorway service station food prices & markups across ${v.count} operators: Moto, Welcome Break, Roadchef, Extra MSA & Westmorland Family.`,
       colLabel: 'Operator',
+    },
+    'meal-deals': {
+      crumb: 'Supermarket Meal Deals',
+      h1: 'UK Supermarket Meal Deal Prices & Best-Value Combos',
+      title: 'UK Supermarket Meal Deal Prices & Tiers (2026) | MenuFinder',
+      lead: (v) =>
+        `Compare standard vs. premium meal deal tiers, Clubcard/Nectar/member discounts, and maximum potential savings across ${v.count} UK supermarkets and high-street grab-and-go chains.`,
+      desc: (v) =>
+        `Compare 2026 UK supermarket meal deal prices, standard vs. premium tiers & loyalty savings at Tesco, Sainsbury's, Morrisons, Asda, Co-op, Boots, Waitrose & WHSmith.`,
+      colLabel: 'Supermarket / Chain',
     },
   };
 
@@ -2675,6 +2771,34 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
             <div class="spotlight__stat-val" data-calc-kcal>~650 kcal</div>
             <div class="spotlight__stat-label">Typical Calorie Estimate / Person (varies by dish)</div>
           </div>
+        </div>
+      </div>
+
+      <div class="editorial-box" id="low-cost-benchmarks" style="margin-bottom:28px">
+        <h2>UK Low-Cost Meal Benchmarks (Under £6)</h2>
+        <p>Before comparing full high-street restaurant chains below, benchmark them against the UK's lowest-cost everyday meal anchors — from £1.50 warehouse hot dogs to £3.60–£5.50 supermarket meal deals:</p>
+        <div class="deal-grid" style="margin-top:16px;margin-bottom:0;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+          <a class="deal-card" href="/restaurants/costco-uk-food-court/">
+            <div class="deal-card__head">
+              <h3 class="deal-card__title">Costco UK Food Court</h3>
+              <span class="deal-card__price">£1.50 combo</span>
+            </div>
+            <p class="deal-card__desc">Iconic all-beef hot dog &amp; refillable soft drink (£1.50), giant pizza slices, chicken bakes, and Deli party platters.</p>
+          </a>
+          <a class="deal-card" href="/restaurants/ikea-uk-restaurant/">
+            <div class="deal-card__head">
+              <h3 class="deal-card__title">IKEA UK Restaurant &amp; Bistro</h3>
+              <span class="deal-card__price">From £0.85</span>
+            </div>
+            <p class="deal-card__desc">Bistro hot dogs, £1.50 kids' pasta &amp; soft drink meals, and Swedish meatballs or plant balls in-store.</p>
+          </a>
+          <a class="deal-card" href="/meal-deals/">
+            <div class="deal-card__head">
+              <h3 class="deal-card__title">UK Supermarket Meal Deals</h3>
+              <span class="deal-card__price">£3.50 – £5.50</span>
+            </div>
+            <p class="deal-card__desc">Compare Standard vs. Premium tiers, Clubcard/Nectar member discounts, and max savings at Tesco, Sainsbury's, Morrisons, Asda, Co-op, Boots, Waitrose &amp; WHSmith.</p>
+          </a>
         </div>
       </div>
 
@@ -3290,6 +3414,16 @@ const redirectLines = [
   '/theme-parks/ /attractions/ 301',
   '/cuisines/service-stations /service-stations/ 301',
   '/cuisines/service-stations/ /service-stations/ 301',
+  '/cuisines/venues /venues/ 301',
+  '/cuisines/venues/ /venues/ 301',
+  '/cuisines/travel /travel/ 301',
+  '/cuisines/travel/ /travel/ 301',
+  '/cuisines/holiday-parks /holiday-parks/ 301',
+  '/cuisines/holiday-parks/ /holiday-parks/ 301',
+  '/cuisines/entertainment /entertainment/ 301',
+  '/cuisines/entertainment/ /entertainment/ 301',
+  '/cuisines/meal-deals /meal-deals/ 301',
+  '/cuisines/meal-deals/ /meal-deals/ 301',
   '# WordPress sitemap redirects',
   '/sitemap_index.xml /sitemap.xml 301',
   '/wp-sitemap.xml /sitemap.xml 301',

@@ -9,6 +9,23 @@
     });
   }
 
+  // Desktop nav dropdown toggle (touch & keyboard friendly)
+  document.querySelectorAll('[data-nav-dropdown]').forEach((dd) => {
+    const trigger = dd.querySelector('[data-nav-dropdown-trigger]');
+    if (!trigger) return;
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = dd.classList.toggle('is-open');
+      trigger.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', (e) => {
+      if (!dd.contains(e.target)) {
+        dd.classList.remove('is-open');
+        trigger.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+
   // Homepage live autocomplete search (restaurants + cuisines + dishes)
   const searchInput = document.querySelector('[data-hero-search]');
   const searchClear = document.querySelector('[data-hero-clear]');
@@ -256,7 +273,8 @@
         }
         if (moreEl) {
           const isSpecial = filter === 'vegan' || filter === 'gf' || filter === 'value';
-          const isVenue = filter === 'cinemas' || filter === 'attractions' || filter === 'service-stations';
+          const VENUE_SET = new Set(['attractions', 'cinemas', 'venues', 'travel', 'holiday-parks', 'entertainment', 'service-stations', 'meal-deals']);
+          const isVenue = VENUE_SET.has(filter);
           const href = isSpecial
             ? filter === 'vegan'
               ? '/restaurants/?diet=vegan'

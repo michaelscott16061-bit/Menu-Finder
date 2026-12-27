@@ -1,0 +1,511 @@
+{
+  "slug": "brittany-ferries",
+  "legacySlug": null,
+  "name": "Brittany Ferries",
+  "cuisine": "Trains & Ferries",
+  "cuisineSlug": "travel",
+  "subCuisines": [
+    "Ferry Dining",
+    "French & Spanish Cuisine",
+    "Fine Dining & Self-Service"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£15–£38",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Brittany Ferries UK Onboard Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Brittany Ferries onboard dining menu with verified GBP/EUR prices across France and Spain routes: Le Marché, Azul & Le Restaurant fine dining, cafés, kids' meals, C-Club Lounge and Food Passes.",
+  "summary": "Brittany Ferries is widely regarded as the benchmark for UK ferry dining, employing French and Spanish chefs across its Portsmouth, Plymouth, and Poole routes to Normandy, Brittany, Bilbao, and Santander. Onboard venues include table-service restaurants (Azul, Le Flora, Le Littoral, and Le Restaurant) famed for their starter and dessert buffets (€26–€45 / £22.10–£38.25), counter-service restaurants (Le Marché, Le Jardin, and La Taberna de Tapas, mains from €14.50 / £12.35), cafés, bars, and C-Club Lounges. Pre-booked Food Passes (£25–£80) add 5%–25% free bonus dining credit.",
+  "sections": [
+    {
+      "id": "table-service-restaurants",
+      "title": "Azul, Le Flora, Le Littoral & Le Restaurant (Table Service)",
+      "description": "Flagship waiter-service dining rooms serving regional French and Spanish dishes plus Brittany Ferries' signature hors d'oeuvres and dessert buffets. Onboard prices are billed in Euros (converted at Brittany Ferries' €1 = £0.85 reference rate).",
+      "items": [
+        {
+          "name": "Table-Service Main Course (À la Carte)",
+          "description": "Freshly cooked French or Spanish main course such as Breton fish, duck confit, steak, or seasonal vegetarian dish (from €17.50).",
+          "priceText": "£14.90–£21.25",
+          "priceMin": 14.9,
+          "priceMax": 21.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Fine Dining"
+          ]
+        },
+        {
+          "name": "2-Course Dinner (Starter Buffet + Main or Main + Dessert Buffet)",
+          "description": "Choice of starter buffet and main course, or main course and patisserie/cheese dessert buffet (€26.00–€36.00 depending on ship and route).",
+          "priceText": "£22.10–£30.60",
+          "priceMin": 22.1,
+          "priceMax": 30.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Fine Dining"
+          ]
+        },
+        {
+          "name": "3-Course Dinner (Starter Buffet, Main & Dessert Buffet)",
+          "description": "Full three-course dining experience with unlimited hors d'oeuvres buffet, table-served main course, and French cheese & dessert buffet (€32.00–€45.00).",
+          "priceText": "£27.20–£38.25",
+          "priceMin": 27.2,
+          "priceMax": 38.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Fine Dining"
+          ]
+        },
+        {
+          "name": "Full Cooked Breakfast (Restaurant)",
+          "description": "Hearty cooked breakfast with bacon, sausages, eggs, hash browns, grilled tomato, pastries, fruit, juice, and hot drinks (€18.50–€22.50).",
+          "priceText": "£15.75–£19.15",
+          "priceMin": 15.75,
+          "priceMax": 19.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Continental Breakfast Buffet",
+          "description": "French croissants, pains au chocolat, baguettes, jams, cheeses, cold meats, yoghurts, fruit juice, and hot drinks (€12.50).",
+          "priceText": "£10.65",
+          "priceMin": 10.65,
+          "priceMax": 10.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-service-le-marche-and-le-jardin",
+      "title": "Le Marché, Le Jardin & La Taberna (Self-Service & Tapas)",
+      "description": "Relaxed counter-service restaurants serving freshly prepared hot mains, Breton and Spanish tapas, salads, and great-value two-course lunches.",
+      "items": [
+        {
+          "name": "Self-Service Hot Main Course",
+          "description": "Choice of daily hot mains including fish & chips, roast chicken, grilled meats, Spanish tapas plates, or plant-focused dishes at Le Jardin (from €14.50).",
+          "priceText": "£12.35–£15.30",
+          "priceMin": 12.35,
+          "priceMax": 15.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Self-Service 2-Course Lunch",
+          "description": "Main course paired with either a starter salad/soup or a French patisserie dessert (€17.50).",
+          "priceText": "£14.90",
+          "priceMin": 14.9,
+          "priceMax": 14.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Plant-Focused Market Bowl (Le Jardin)",
+          "description": "Contemporary counter-service dish built around seasonal Breton vegetables (within 160km of home ports), grains, and herbs.",
+          "priceText": "£11.90–£13.60",
+          "priceMin": 11.9,
+          "priceMax": 13.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Spanish Tapas Plates (La Taberna de Tapas)",
+          "description": "Selection of Iberian tapas including patatas bravas, albóndigas, tortilla española, and cured meats on Spain-route vessels.",
+          "priceText": "£5.95–£11.50",
+          "priceMin": 5.95,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Kids' Explorer Menu (Under 12)",
+          "description": "Child's main dish, dessert, and soft drink, presented with an eco-responsible activity rucksack (from €8.90).",
+          "priceText": "£7.55–£8.95",
+          "priceMin": 7.55,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe-and-snack-offers",
+      "title": "Onboard Café, Patisserie & Express Snacks",
+      "description": "Freshly baked French viennoiserie, express breakfasts, hot café snacks, and barista coffee across all Brittany Ferries vessels.",
+      "items": [
+        {
+          "name": "Express Breakfast",
+          "description": "Fresh French croissant or pain au chocolat paired with a hot drink and orange juice (€6.95).",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Value"
+          ]
+        },
+        {
+          "name": "Hot Snack & Soft Drink Combo",
+          "description": "Choice of stonebaked pizza slice, French quiche, or toasted croque/sandwich served with a soft drink (€11.50).",
+          "priceText": "£9.80",
+          "priceMin": 9.8,
+          "priceMax": 9.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Combo"
+          ]
+        },
+        {
+          "name": "French Baguette Sandwich",
+          "description": "Crusty demi-baguette filled with jambon-beurre, brie & salad, or tuna mayonnaise.",
+          "priceText": "£5.10–£6.40",
+          "priceMin": 5.1,
+          "priceMax": 6.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Artisan Patisserie or Tartlet",
+          "description": "Individual French lemon tart, chocolate éclair, fruit tartlet, or almond croissant.",
+          "priceText": "£3.40–£4.65",
+          "priceMin": 3.4,
+          "priceMax": 4.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Barista Coffee (Americano / Latte / Cappuccino)",
+          "description": "Freshly pulled espresso drinks, café au lait, or hot chocolate.",
+          "priceText": "£3.20–£4.25",
+          "priceMin": 3.2,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "food-passes-and-c-club-lounge",
+      "title": "Pre-Paid Food Passes & C-Club Lounge",
+      "description": "Pre-booked dining credit passes offering up to 25% extra free spend, plus C-Club Lounge dining upgrades on E-Flexer and hybrid vessels.",
+      "items": [
+        {
+          "name": "Small Food Pass (+5% Free Credit)",
+          "description": "Pay £25 in advance and receive +5% extra dining credit loaded onto your boarding pass for restaurants and cafés.",
+          "priceText": "£25.00",
+          "priceMin": 25,
+          "priceMax": 25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pre-book & Save"
+          ]
+        },
+        {
+          "name": "Medium Food Pass (+10% Free Credit)",
+          "description": "Pay £40 in advance and receive +10% extra dining credit for onboard restaurants and cafés.",
+          "priceText": "£40.00",
+          "priceMin": 40,
+          "priceMax": 40,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pre-book & Save",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Food Pass (+15% Free Credit)",
+          "description": "Pay £50 in advance and receive +15% bonus credit — ideal for families or couples dining in table-service restaurants.",
+          "priceText": "£50.00",
+          "priceMin": 50,
+          "priceMax": 50,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pre-book & Save",
+            "Value"
+          ]
+        },
+        {
+          "name": "Extra Large Food Pass (+25% Free Credit — Spain Routes)",
+          "description": "Pay £80 in advance on UK–Spain sailings and receive +25% bonus credit (£100 equivalent value in Euros) across restaurants and cafés.",
+          "priceText": "£80.00",
+          "priceMin": 80,
+          "priceMax": 80,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pre-book & Save",
+            "Value"
+          ]
+        },
+        {
+          "name": "C-Club Lounge Breakfast / Dinner (MV Saint-Malo)",
+          "description": "Pre-booked C-Club dining on Portsmouth–St Malo: English & continental breakfast (£16 adult) or overnight Breton seafood & oyster dinner buffet (£47 adult).",
+          "priceText": "£16.00–£47.00",
+          "priceMin": 16,
+          "priceMax": 47,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Fine Dining"
+          ]
+        },
+        {
+          "name": "C-Club Lounge All-Inclusive Access (Spain Routes)",
+          "description": "Panoramic lounge access on Galicia, Salamanca, and Santoña with hot buffet dishes, snacks, and drinks included throughout the voyage (free with Commodore & Club cabins).",
+          "priceText": "£79.00",
+          "priceMin": 79,
+          "priceMax": 79,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "All-Inclusive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar-wine-and-drinks",
+      "title": "Onboard Bars, French Wines & Soft Drinks",
+      "description": "Curated French and Spanish wines, draught beers, cocktails, and soft drinks served in the piano bars and main lounges (18+ for alcohol).",
+      "items": [
+        {
+          "name": "Draught Beer or Breton Cider (50cl / Pint)",
+          "description": "Chilled French, Spanish, or international lager or traditional Breton cider.",
+          "priceText": "£5.50–£6.80",
+          "priceMin": 5.5,
+          "priceMax": 6.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Glass of French or Spanish Wine (150ml–175ml)",
+          "description": "Curated Muscadet, Bordeaux, Rioja, or Provence rosé served by the glass.",
+          "priceText": "£5.50–£7.65",
+          "priceMin": 5.5,
+          "priceMax": 7.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Bottle of Wine (Restaurant & Bar)",
+          "description": "75cl bottle of French or Spanish table and regional wine to accompany dinner.",
+          "priceText": "£19.50–£34.00",
+          "priceMin": 19.5,
+          "priceMax": 34,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Cocktail or Apéritif (Kir / Gin & Tonic)",
+          "description": "Classic French Kir, G&T, or bar cocktail poured in the main lounge or piano bar.",
+          "priceText": "£7.25–£9.75",
+          "priceMin": 7.25,
+          "priceMax": 9.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Soft Drink or Mineral Water",
+          "description": "Chilled Coca-Cola, Orangina, fruit juice, or Evian/Perrier mineral water.",
+          "priceText": "£2.95–£3.80",
+          "priceMin": 2.95,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "food-pass-savings-guide",
+      "title": "How Brittany Ferries Food Passes Save Up to 25%",
+      "paragraphs": [
+        "Because Brittany Ferries crossings range from 5 hours (Portsmouth–Caen) to over 30 hours (Portsmouth–Santander), onboard food spend can quickly mount for couples and families. Pre-buying a Food Pass online before sailing loads bonus dining credit directly onto your boarding pass: Small (£25, +5%), Medium (£40, +10%), Large (£50, +15%), and Extra Large (£80, +25% on Spain crossings).",
+        "Food Passes can be spent across multiple visits in all onboard restaurants and cafés (including the bar during breakfast hours 05:00–10:00 UK time), and are converted into Euros at Brittany Ferries' fixed reference rate (€1 = £0.85). Unused credit is non-refundable, so choose a pass slightly below your expected total spend and pay any remaining balance by card."
+      ],
+      "bullets": [
+        "Extra Large Food Pass (£80) on Spain routes gives £100 equivalent credit (+25% free).",
+        "Food Passes work in Azul, Le Flora, Le Littoral, Le Marché, Le Jardin, La Taberna, and onboard cafés.",
+        "Not valid at onboard bars outside breakfast hours (05:00–10:00) and non-refundable if unused."
+      ]
+    },
+    {
+      "id": "c-club-and-cabin-inclusions",
+      "title": "C-Club Lounge, New Hybrid Ships & Dietary Notes",
+      "paragraphs": [
+        "Passengers booking Commodore or 2-berth Club cabins on Spain-route vessels (Galicia, Salamanca, Santoña) receive complimentary access to the C-Club Lounge, which otherwise costs from £79 per person each way and covers all-day food and drinks. On the newer LNG-hybrid vessels Saint-Malo and Guillaume de Normandie, Le Jardin introduces fresher, lower-salt, plant-forward counter-service dishes sourced within 160km of the ships' home ports.",
+        "All onboard menus are priced in Euros and accept contactless GBP/EUR cards. Brittany Ferries does not publish calorie counts for its French/Spanish ship menus, though full EU allergen information is available at every restaurant and servery."
+      ],
+      "bullets": [
+        "Commodore and Club cabin guests on Spain routes get free C-Club Lounge access; Commodore/Admiral guests on Saint-Malo get complimentary breakfast.",
+        "Kids' Explorer Menus (from €8.90 / ~£7.55) include a main, dessert, drink, and eco-friendly activity rucksack.",
+        "Onboard prices are billed in Euros; paying with a fee-free travel card avoids UK bank FX charges."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does dinner cost on Brittany Ferries in 2026?",
+      "answer": "In Brittany Ferries' table-service restaurants (such as Azul, Le Flora, and Le Littoral), a 2-course dinner with starter or dessert buffet costs €26–€36 (approx. £22.10–£30.60) and a 3-course meal costs €32–€45 (approx. £27.20–£38.25). Self-service mains in Le Marché, Le Jardin, or La Taberna start from €14.50 (£12.35), or €17.50 (£14.90) for two courses."
+    },
+    {
+      "question": "How much is breakfast on Brittany Ferries?",
+      "answer": "Brittany Ferries offers an Express Breakfast (pastry, hot drink, juice) for €6.95 (approx. £5.90), a Continental Breakfast for €12.50 (£10.65), and a full cooked breakfast for €18.50–€22.50 (£15.75–£19.15)."
+    },
+    {
+      "question": "Is the Brittany Ferries Food Pass worth buying?",
+      "answer": "Yes, if you plan to eat at least one full meal onboard. Pre-buying a Small (£25, +5%), Medium (£40, +10%), Large (£50, +15%), or Spain-route Extra Large (£80, +25%) Food Pass gives instant free bonus credit at all onboard restaurants and cafés. Just be sure to spend the full balance, as unused credit is non-refundable."
+    },
+    {
+      "question": "How much is the C-Club Lounge on Brittany Ferries?",
+      "answer": "On Spain crossings (Galicia, Salamanca, Santoña), C-Club Lounge access costs from £79 per person each way (or is included free with Commodore and 2-berth Club cabins). On MV Saint-Malo (Portsmouth–St Malo), C-Club breakfast is £16 and dinner buffet is £47 per adult."
+    },
+    {
+      "question": "What is the Brittany Ferries kids' meal price?",
+      "answer": "Brittany Ferries' Kids' Explorer Menu starts from €8.90 (approx. £7.55) and includes a main dish, dessert, drink, and an eco-responsible rucksack filled with activities."
+    }
+  ],
+  "locations": {
+    "summary": "Brittany Ferries sails from South Coast UK ports to Western France (Caen, Cherbourg, St Malo, Roscoff) and Northern Spain (Bilbao, Santander).",
+    "branches": [
+      "Portsmouth International Port (George Byng Way, Portsmouth, PO2 8SP) — Sailings to Caen, St Malo, Cherbourg, Bilbao & Santander",
+      "Plymouth Millbay Ferry Port (Millbay Docks, Plymouth, PL1 3EW) — Sailings to Roscoff & Santander",
+      "Poole Ferry Port (New Harbour Road, Hamworthy, Poole, BH15 4AJ) — Seasonal/selected Cherbourg sailings"
+    ]
+  },
+  "relatedSlugs": [
+    "po-ferries",
+    "dfds",
+    "stena-line",
+    "wightlink",
+    "red-funnel",
+    "paul-uk"
+  ],
+  "sources": [
+    "https://www.brittany-ferries.co.uk/information/travel-extras/food-pass",
+    "https://www.brittany-ferries.co.uk/ships/onboard/dining-and-bars",
+    "https://portsmouthtostmalo.co.uk/portsmouth-to-st-malo-ferry-information/portsmouth-st-malo-ferry-facilities/",
+    "https://portsmouthtosantander.co.uk/brittany-ferries/"
+  ],
+  "stats": {
+    "totalItems": 26,
+    "totalSections": 5,
+    "minPrice": 2.95,
+    "maxPrice": 80,
+    "avgMainPrice": 14.28,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 9,
+    "veganCount": 3,
+    "gfCount": 5
+  }
+}

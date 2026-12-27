@@ -1,0 +1,513 @@
+{
+  "slug": "tenpin",
+  "legacySlug": null,
+  "name": "Tenpin",
+  "cuisine": "Bowling & Entertainment",
+  "cuisineSlug": "entertainment",
+  "subCuisines": [
+    "Bowling Alley Diner",
+    "Burgers & Pizza",
+    "Cocktails & Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£21",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Tenpin UK Menu, Prices & Bowling Deals (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Tenpin UK bowling food & drink menu with GBP prices for burgers, pizzas, sharing combos, Eat & Play deals, Kids Eat Free Mondays & cocktails.",
+  "summary": "Tenpin operates nearly 60 UK bowling and multi-activity entertainment centres featuring neon lanes, laser tag, karaoke rooms, escape rooms, and a casual diner and fully licensed bar. Tenpin is best known for its bundled value deals — including £10 Thursdays (2 games + burger meal), Eat & Play (from £11.00 junior / £13.50 adult), Bowl & Pizza packages (from £40), Tenpin Tuesdays (50% off bowling and selected drinks), and term-time Kids Eat Free Mondays — alongside burgers, stonebaked pizzas, loaded fries, sharing combos, cocktails (£6.25–£10.95), and £14.75 cocktail pitchers.",
+  "sections": [
+    {
+      "id": "bowling-and-food-deals",
+      "title": "Bowling & Food Bundles",
+      "description": "Pre-bookable bowling-plus-food offers available online across most UK Tenpin centres (prices vary slightly by site; 50p online booking fee may apply).",
+      "items": [
+        {
+          "name": "£10 Thursdays (2 Games + Burger Meal)",
+          "description": "Two games of tenpin bowling plus a Champion Burger, Champion Cheeseburger, or Vegetable Burger with chips. Online pre-booking only (min 2 players).",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Value",
+            "Popular",
+            "Thursday deal"
+          ]
+        },
+        {
+          "name": "Eat & Play — 1 Game + Burger Meal",
+          "description": "One game of bowling plus a burger and crispy fries (or kids' chicken nuggets) from the Tenpin food menu. Junior £11.00, Adult £13.50 (varies by centre).",
+          "priceText": "£11.00–£13.50",
+          "priceMin": 11,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Combo",
+            "Value",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Eat & Play — 2 Games + Burger Meal",
+          "description": "Two games of bowling plus a burger and crispy fries (or kids' chicken nuggets). Junior £17.00, Adult £20.80.",
+          "priceText": "£17.00–£20.80",
+          "priceMin": 17,
+          "priceMax": 20.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Combo",
+            "Value"
+          ]
+        },
+        {
+          "name": "Bowl & Pizza Package",
+          "description": "One hour of lane bowling paired with a sharing pizza for the lane (available at selected centres; pricing varies by peak/off-peak slot).",
+          "priceText": "£40.00",
+          "priceMin": 40,
+          "priceMax": 40,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Combo"
+          ]
+        },
+        {
+          "name": "Kids Eat Free Mondays (With 2 Junior Games)",
+          "description": "All day Monday (term-time, excluding bank holidays and Manchester Printworks): juniors aged 16 and under get a free Champion Burger or 5-inch Margherita Pizza with fries when booking 2 junior games.",
+          "priceText": "Free with 2 games",
+          "priceMin": 0,
+          "priceMax": 0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Value",
+            "Monday deal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgers-and-pizzas",
+      "title": "Burgers, Hot Dogs & Pizzas",
+      "description": "Diner mains ordered at the bar or via lane-side QR ordering, served with crispy fries on burger meals.",
+      "items": [
+        {
+          "name": "Champion Beef Burger & Fries",
+          "description": "Classic Tenpin grilled beef burger in a soft bun with lettuce and burger sauce, served with fries (upgradeable with cheese or bacon).",
+          "priceText": "£7.95–£9.50",
+          "priceMin": 7.95,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Burger & Fries",
+          "description": "Southern-fried crispy chicken breast burger with lettuce and mayo in a toasted bun, served with fries.",
+          "priceText": "£8.50–£9.95",
+          "priceMin": 8.5,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegetable / Plant-Based Burger & Fries",
+          "description": "Crispy vegetable or plant-based patty with salad in a toasted bun, served with fries.",
+          "priceText": "£7.95–£9.50",
+          "priceMin": 7.95,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Classic Hot Dog & Fries",
+          "description": "Frankfurter hot dog in a soft roll topped with crispy onions, ketchup, and mustard, served with fries.",
+          "priceText": "£7.50–£8.95",
+          "priceMin": 7.5,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Margherita Pizza",
+          "description": "Stonebaked sharing pizza topped with tomato sauce and melted mozzarella.",
+          "priceText": "£8.95–£10.95",
+          "priceMin": 8.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "description": "Stonebaked pizza with tomato sauce, melted mozzarella, and sliced pepperoni (Halal pepperoni available at selected sites).",
+          "priceText": "£9.95–£11.95",
+          "priceMin": 9.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sharing-combos-and-sides",
+      "title": "Sharing Combos, Wings & Loaded Fries",
+      "description": "Lane-friendly finger food, loaded nachos, wings, and combo platters built for groups.",
+      "items": [
+        {
+          "name": "Loaded Sharing Nachos",
+          "description": "Warm salted tortilla chips piled with melted cheese sauce, salsa, sour cream, guacamole, and jalapeños.",
+          "priceText": "£7.50–£9.50",
+          "priceMin": 7.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tenpin Sharing Combo Platter",
+          "description": "Group platter combining crispy chicken wings, chicken strips, onion rings, mozzarella sticks, fries, and dips.",
+          "priceText": "£15.95–£18.95",
+          "priceMin": 15.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Wings",
+          "description": "Golden fried chicken wings tossed in BBQ or hot buffalo sauce.",
+          "priceText": "£6.50–£7.95",
+          "priceMin": 6.5,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Loaded Fries",
+          "description": "Crispy fries topped with melted cheese sauce, BBQ or buffalo glaze, and crispy onions.",
+          "priceText": "£5.50–£6.95",
+          "priceMin": 5.5,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Seasoned Fries / Onion Rings",
+          "description": "Classic crispy fries or battered onion rings for the lane.",
+          "priceText": "£3.25–£4.25",
+          "priceMin": 3.25,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-meals-and-parties",
+      "title": "Kids' Meals & Party Packages",
+      "description": "Junior meals for under-16s and all-inclusive kids' bowling party packages.",
+      "items": [
+        {
+          "name": "Kids' Champion Burger & Fries",
+          "description": "Single 2oz Champion Burger in a soft bun served with fries.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids' 5-Inch Margherita Pizza & Fries",
+          "description": "Personal 5-inch cheese and tomato pizza served with fries (or tater tots at selected Scottish sites).",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids' Chicken Nuggets & Fries",
+          "description": "Crispy breaded chicken nuggets served with fries.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids' Bowling Birthday Party Package",
+          "description": "2-hour party for ages 4–13 (min 6 children) including bowling, Margherita or pepperoni pizza and fries, unlimited squash, cake presentation, and birthday child goody bag.",
+          "priceText": "£12.00–£13.99",
+          "priceMin": 12,
+          "priceMax": 13.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Party"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cocktails-pitchers-and-bar",
+      "title": "Cocktails, Pitchers & Licensed Bar",
+      "description": "Full Tenpin bar serving draught pints, signature cocktails, sharing pitchers, mocktails, and shots (50% off selected drinks on Tenpin Tuesdays).",
+      "items": [
+        {
+          "name": "Signature Cocktails (Mojito / Espresso Martini / Blue Storm / Woo Woo)",
+          "description": "House cocktails including Mojito, Piña Colada, Espresso Martini, Raspberry Woo Woo, Solero, and Blue Storm.",
+          "priceText": "£6.25–£10.95",
+          "priceMin": 6.25,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cocktail Pitchers (Serves 4)",
+          "description": "Sharing cocktail pitchers across Honolulu, Raspberry Gin Sparkle, Mojito, Piña Colada, Sun on the Beach, and Blue Storm.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Cuddles on the Beach (Mocktail)",
+          "description": "Alcohol-free blend of cranberry, orange, and peach juice (106 kcal single; 424 kcal pitcher).",
+          "priceText": "£3.95–£4.75",
+          "priceMin": 3.95,
+          "priceMax": 4.75,
+          "caloriesText": "106 kcal",
+          "calories": 106,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Virgin Raspberry Woo Woo (Mocktail)",
+          "description": "Raspberry, cranberry, orange, and peach juice topped with soda (127 kcal single; 506 kcal pitcher).",
+          "priceText": "£3.95–£4.75",
+          "priceMin": 3.95,
+          "priceMax": 4.75,
+          "caloriesText": "127 kcal",
+          "calories": 127,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Draught Pints (Lager & Cider)",
+          "description": "Chilled pints of draught lager, bitter, and cider at the Tenpin bar (50% off selected drinks every Tenpin Tuesday).",
+          "priceText": "£4.50–£6.20",
+          "priceMin": 4.5,
+          "priceMax": 6.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+",
+            "Tuesday 50% off"
+          ]
+        },
+        {
+          "name": "Bar Shots (Tequila / Jägermeister / Fireball)",
+          "description": "Single 25ml bar shots starting from £3.55 each.",
+          "priceText": "£3.55–£4.50",
+          "priceMin": 3.55,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "tenpin-weekly-deals",
+      "title": "How to Save with Tenpin's Weekly Food & Bowling Deals",
+      "paragraphs": [
+        "Tenpin stands out among UK bowling chains for its predictable midweek food-and-drink promotions. On Mondays (during term time), Kids Eat Free lets every junior aged 16 and under claim a free Champion Burger or 5-inch Margherita Pizza with fries when two junior games are booked. On Tuesdays, Tenpin Tuesday slashes 50% off both bowling and selected bar drinks across participating UK sites.",
+        "Later in the week, £10 Thursdays bundles two games of bowling with a burger and chips meal for £10 per person when booked online in advance, while the everyday Eat & Play deal (from £11.00 for juniors and £13.50 for adults) combines bowling and a burger meal seven days a week."
+      ],
+      "bullets": [
+        "Mondays (term time): Kids Eat Free with 2 junior games (Champion Burger or 5-inch Margherita Pizza + fries).",
+        "Tuesdays: Tenpin Tuesday gives 50% off bowling and selected drinks.",
+        "Thursdays: £10 Thursdays includes 2 games of bowling + burger meal (online booking required, min 2 players).",
+        "Everyday: Eat & Play (1 game + burger meal from £11 junior / £13.50 adult) and £14.75 sharing cocktail pitchers."
+      ]
+    },
+    {
+      "id": "multi-activity-venues",
+      "title": "Dining Alongside Bowling, Karaoke & Escape Rooms",
+      "paragraphs": [
+        "Modern Tenpin sites — including newer openings such as Peterborough Queensgate, Blackpool, and Milton Keynes — combine 20–30 LED bowling lanes with Houdini's Escape Rooms, laser tag arenas, private karaoke booths, and sports bars. Food and drink can be enjoyed in booth seating around the bar or delivered to your lane.",
+        "Some centres also run crossover food deals with in-house Houdini's Escape Rooms (such as Sunday Pizza + Escape Room bundles from £17.50 per player), and selected venues offer Halal pepperoni pizza on party menus."
+      ],
+      "bullets": [
+        "Nearly 60 UK centres across England, Scotland, and Wales.",
+        "Cocktail pitchers (£14.75) serve four and publish calorie counts per glass and per pitcher.",
+        "Note that Manchester Printworks is excluded from the Monday Kids Eat Free offer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is the Eat & Play deal at Tenpin UK?",
+      "answer": "Tenpin's Eat & Play deal typically costs around £11.00 for juniors and £13.50 for adults for 1 game of bowling plus a burger and fries meal (or kids' chicken nuggets), or £17.00 junior / £20.80 adult for 2 games and a meal. Exact prices vary slightly by centre."
+    },
+    {
+      "question": "What is Tenpin's £10 Thursday bowling and burger deal?",
+      "answer": "Available on Thursdays via online pre-booking (minimum 2 players), £10 Thursdays includes 2 games of bowling and a single Champion Burger, Champion Cheeseburger, or Vegetable Burger with chips for £10 per person."
+    },
+    {
+      "question": "Do kids eat free at Tenpin?",
+      "answer": "Yes — every Monday during term time (excluding school holidays, bank holidays, and Manchester Printworks), juniors aged 16 and under get a free Champion Burger or 5-inch Margherita Pizza with fries when booking two junior games of bowling."
+    },
+    {
+      "question": "How much are cocktails and pitchers at Tenpin?",
+      "answer": "Individual cocktails at Tenpin typically range from £6.25 to £10.95, sharing cocktail pitchers (serving 4) are £14.75, and shots start from £3.55. On Tenpin Tuesdays, selected drinks are 50% off."
+    },
+    {
+      "question": "Does Tenpin serve vegan or Halal food?",
+      "answer": "Tenpin serves vegetarian options including the Vegetable Burger, Margherita Pizza, Loaded Nachos, and fries, while selected centres also offer Halal pepperoni pizza on party menus. Always confirm current allergen and Halal availability with your local centre."
+    }
+  ],
+  "locations": {
+    "summary": "Tenpin operates around 59 entertainment centres across England, Scotland, and Wales, typically open daily from 9am–10am until midnight (and 1am–2:30am on Fridays and Saturdays at major city sites).",
+    "branches": [
+      "Tenpin Kingston — The Rotunda, Clarence Street, Kingston upon Thames, KT1 1QJ",
+      "Tenpin Manchester Printworks — 27 Withy Grove, Manchester, M4 2BS",
+      "Tenpin Birmingham Star City — Watson Road, Birmingham, B7 5SA",
+      "Tenpin Edinburgh Fountain Park — 130 Dundee Street, Edinburgh, EH11 1AF",
+      "Tenpin Milton Keynes — 1 Grafton Gate East, Milton Keynes, MK9 1AD",
+      "Tenpin Cardiff Nantgarw — Parc Nantgarw, Cardiff, CF15 7QX"
+    ]
+  },
+  "relatedSlugs": [
+    "hollywood-bowl",
+    "lane7",
+    "gravity-active",
+    "boom-battle-bar",
+    "odeon",
+    "vue"
+  ],
+  "sources": [
+    "https://rotundakingston.co.uk/offers/eat-play-at-tenpin",
+    "https://my-mk.co.uk/offers/bowling-burger-tp",
+    "https://kidseatfree.co.uk/chains/tenpin",
+    "https://www.dayoutwiththekids.co.uk/attractions/tenpin-bexleyheath-9d4cb620",
+    "https://www.scribd.com/document/707449433/tenpin-cocktail-menu"
+  ],
+  "stats": {
+    "totalItems": 26,
+    "totalSections": 5,
+    "minPrice": 3.25,
+    "maxPrice": 40,
+    "avgMainPrice": 9.87,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 11,
+    "veganCount": 2,
+    "gfCount": 3
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "slug": "old-trafford",
+  "legacySlug": null,
+  "name": "Old Trafford",
+  "cuisine": "Arenas & Stadiums",
+  "cuisineSlug": "venues",
+  "subCuisines": [
+    "Stadium Food & Drink",
+    "Matchday Bars",
+    "Concourse Kiosks"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£19",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Old Trafford (Man Utd) Food & Drink Prices (2026) | MenuFinder",
+  "metaDescription": "View 2026 Old Trafford concourse food and drink prices in GBP, including £5.75–£5.80 Madrí pints, £4.95 bottled Carling, £4.90 pies, £10.70 meal deals, and hot drinks.",
+  "summary": "Old Trafford, the 74,000-capacity home of Manchester United, offers mid-table Premier League baseline pricing across its cashless concourse kiosks. Following the club's 2025/26 kiosk price review, a draught pint of Madrí Excepcional costs £5.75–£5.80, a 500ml bottle of Carling is £4.95, classic matchday pies sit around £4.90, and value-focused 3-item (£10.70) and 6-item (£20.00) meal deals remain available.",
+  "sections": [
+    {
+      "id": "draught-pints-beer-and-cider",
+      "title": "Draught Pints, Beer & Cider",
+      "description": "Concourse draught and bottled beers and ciders served across Old Trafford's stands (18+ only; alcohol restricted to concourses during men's matches).",
+      "items": [
+        {
+          "name": "Madrí Excepcional Draught Pint",
+          "description": "Chilled pint of Madrí Excepcional lager served on draught across Old Trafford concourse bars.",
+          "priceText": "£5.75–£5.80",
+          "priceMin": 5.75,
+          "priceMax": 5.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Carling Lager (500ml Bottle)",
+          "description": "Chilled 500ml plastic bottle of Carling lager — the lowest-priced beer at Old Trafford kiosks.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+",
+            "Value"
+          ]
+        },
+        {
+          "name": "Draught Cider Pint",
+          "description": "Chilled apple or dark fruit cider pint served at concourse bars.",
+          "priceText": "£5.50–£5.80",
+          "priceMin": 5.5,
+          "priceMax": 5.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Guinness / Alcohol-Free Beer",
+          "description": "Chilled stout or 0.0% alcohol-free lager stocked at stadium concourse bars.",
+          "priceText": "£5.00–£6.20",
+          "priceMin": 5,
+          "priceMax": 6.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wine-spirits-and-cocktails",
+      "title": "Wine, Spirits & Cocktails",
+      "description": "Single-serve wines and ready-to-drink spirit cans stocked at Old Trafford concourse kiosks (18+ only).",
+      "items": [
+        {
+          "name": "House Wine (187ml Single Serve)",
+          "description": "Single-serve bottle or cup of red, white, or rosé wine.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Pre-Mixed Spirit & Mixer Can",
+          "description": "Chilled ready-to-drink gin and tonic, vodka and lemonade, or rum and cola can.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks-water-and-hot-drinks",
+      "title": "Soft Drinks, Water & Hot Drinks",
+      "description": "Bottled soft drinks, still water, and hot matchday teas, coffees, and Bovril.",
+      "items": [
+        {
+          "name": "Bottled Soft Drinks (500ml)",
+          "description": "Chilled 500ml bottle of cola, diet cola, lemonade, or orange soda.",
+          "priceText": "£3.50–£4.20",
+          "priceMin": 3.5,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bottled Water (500ml)",
+          "description": "Chilled bottle of still or sparkling mineral water.",
+          "priceText": "£2.50–£3.00",
+          "priceMin": 2.5,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tea, Coffee & Hot Chocolate",
+          "description": "Freshly brewed tea, black or white coffee, or hot chocolate.",
+          "priceText": "£3.00–£3.50",
+          "priceMin": 3,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bovril",
+          "description": "Classic hot savoury beef drink for cold Manchester matchdays.",
+          "priceText": "£3.00–£3.50",
+          "priceMin": 3,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Matchday classic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pies-burgers-hot-dogs-and-chips",
+      "title": "Pies, Burgers, Hot Dogs & Chips",
+      "description": "Classic Old Trafford pies, hot dogs, burgers, chips, and the popular 3-item and 6-item matchday meal deals.",
+      "items": [
+        {
+          "name": "Classic Matchday Pie",
+          "description": "Hot shortcrust pie in classic fillings including meat and potato, steak, chicken balti, or vegetarian cheese and onion.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Old Trafford 3-Item Meal Deal",
+          "description": "Includes 1 hot food item (pie or hot dog), 1 drink (beer, wine, or soft drink), and 1 snack (chips, crisps, or confectionery).",
+          "priceText": "£10.70",
+          "priceMin": 10.7,
+          "priceMax": 10.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Value",
+            "Combo"
+          ]
+        },
+        {
+          "name": "Old Trafford 6-Item Sharing Meal Deal",
+          "description": "Group bundle for two including 2 hot food items, 2 drinks (beer, wine, or soft drinks), and 2 snacks.",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value",
+            "Combo"
+          ]
+        },
+        {
+          "name": "Concourse Beef Burger",
+          "description": "Hot grilled beef burger or cheeseburger served in a soft bun.",
+          "priceText": "£6.50–£8.00",
+          "priceMin": 6.5,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Jumbo Hot Dog",
+          "description": "Classic stadium hot dog served in a soft roll with onions and sauces.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Portion of Chips",
+          "description": "Hot salted concourse chips available at grill kiosks.",
+          "priceText": "£3.50–£4.50",
+          "priceMin": 3.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "snacks-and-matchday-treats",
+      "title": "Snacks & Matchday Treats",
+      "description": "Grab-and-go crisps, sausage rolls, chocolate bars, and confectionery sharing bags.",
+      "items": [
+        {
+          "name": "Sausage Roll / Savoury Pastry",
+          "description": "Warm flaky pastry sausage roll or savoury bake.",
+          "priceText": "£4.00–£4.50",
+          "priceMin": 4,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Grab-Bag Crisps",
+          "description": "Individual packet of salted, cheese and onion, or salt and vinegar crisps.",
+          "priceText": "£2.20–£2.80",
+          "priceMin": 2.2,
+          "priceMax": 2.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Bar",
+          "description": "Standard branded chocolate bar at concourse kiosks.",
+          "priceText": "£2.50–£3.20",
+          "priceMin": 2.5,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Confectionery Sharing Bag",
+          "description": "Sharing pouch of branded chocolate bites or jelly sweets.",
+          "priceText": "£3.80–£4.50",
+          "priceMin": 3.8,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "old-trafford-meal-deals-and-pricing",
+      "title": "Old Trafford Meal Deals & Concourse Value",
+      "paragraphs": [
+        "Even after Manchester United ended its previous discounted beer trial ahead of the 2025/26 season — moving bottled Carling to £4.95 and a pint of Madrí to £5.75–£5.80 — Old Trafford still sits below the £6.00+ mark charged at London Premier League stadiums. Classic matchday pies remain competitively priced at £4.90.",
+        "The standout value inside the stadium is the kiosk meal deal structure: the 3-item bundle (£10.70) pairs a pie or hot dog with a beer, wine, or soft drink plus a snack (chips, crisps, or sweets), while two supporters can split the 6-item bundle for £20.00 (£10.00 per person)."
+      ],
+      "bullets": [
+        "3-Item Meal Deal (£10.70) and 6-Item Meal Deal (£20.00) beat buying a pie, pint, and snack separately.",
+        "500ml bottled Carling (£4.95) is 80p–85p cheaper than a draught pint of Madrí (£5.75–£5.80).",
+        "All concourse kiosks are cashless and accept contactless cards and mobile wallets.",
+        "Alcohol must be consumed on the concourse and cannot be taken to seats in sight of the pitch."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a pint of beer at Old Trafford in 2026?",
+      "answer": "A draught pint of Madrí Excepcional at Old Trafford costs £5.75–£5.80, while a 500ml bottle of Carling is priced at £4.95."
+    },
+    {
+      "question": "How much is a pie at Old Trafford?",
+      "answer": "A classic matchday pie at Old Trafford kiosks costs £4.90, ranking among the most affordable pies in the Premier League."
+    },
+    {
+      "question": "What is included in the Old Trafford meal deal?",
+      "answer": "The Old Trafford 3-item meal deal costs £10.70 and includes 1 hot food item (such as a pie or hot dog), 1 drink (beer, wine, or soft drink), and 1 snack (chips, crisps, or confectionery). A 6-item sharing bundle for two costs £20.00."
+    },
+    {
+      "question": "Is Old Trafford cashless for food and drink?",
+      "answer": "Yes. Old Trafford concourse kiosks operate cashlessly using contactless cards, Apple Pay, and Google Pay."
+    }
+  ],
+  "locations": {
+    "summary": "Old Trafford is Manchester United's 74,197-capacity stadium in Stretford, Greater Manchester, easily reached via the Metrolink tram from Manchester city centre.",
+    "branches": [
+      "Old Trafford — Sir Matt Busby Way, Old Trafford, Stretford, Manchester, M16 0RA (Nearest Metrolink stops: Old Trafford, Wharfside, and Exchange Quay)"
+    ]
+  },
+  "relatedSlugs": [
+    "anfield",
+    "wembley-stadium",
+    "emirates-stadium",
+    "tottenham-hotspur-stadium",
+    "allianz-stadium-twickenham",
+    "principality-stadium"
+  ],
+  "sources": [
+    "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-issue-statement-after-32236309",
+    "https://seatpick.com/blog/how-much-is-a-beer-at-every-premier-league-ground",
+    "https://zable.co.uk/money-academy/cost-of-a-pint",
+    "https://matchmarathon.com/en/catering/premier-league/pie-preise/"
+  ],
+  "stats": {
+    "totalItems": 20,
+    "totalSections": 5,
+    "minPrice": 2.2,
+    "maxPrice": 20,
+    "avgMainPrice": 7.57,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 8,
+    "gfCount": 7
+  }
+}

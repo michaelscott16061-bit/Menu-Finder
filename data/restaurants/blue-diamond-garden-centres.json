@@ -1,0 +1,559 @@
+{
+  "slug": "blue-diamond-garden-centres",
+  "legacySlug": null,
+  "name": "Blue Diamond Garden Centres",
+  "cuisine": "Retail & In-Store Cafés",
+  "cuisineSlug": "retail-and-in-store-cafes",
+  "subCuisines": [
+    "Garden Centre Restaurant",
+    "British Café & Sunday Roast",
+    "Patisserie & Afternoon Tea"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£14–£22",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Blue Diamond Garden Centres Restaurant Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Browse the 2026 Blue Diamond Garden Centres restaurant menu with verified GBP prices and calorie counts for Full English breakfast, Sunday roasts, Fish & Chips, Origins Pâtisserie cakes, and Afternoon Tea.",
+  "summary": "One of the UK's premier garden centre groups with over 45 destinations across England, Wales, and the Channel Islands, Blue Diamond Garden Centres operates elevated chef-led restaurants, cafés, and Origins Pâtisserie counters. Menus feature Full English breakfasts (£11.95, 1,467 kcal), sustainably sourced gluten-free battered Fish & Chips (£15.95–£16.95, 1,356 kcal), Blue Diamond Club Sandwiches (£12.95, 1,062 kcal), traditional Sunday Roasts (£15.95–£18.95), Savoury & Classic Afternoon Teas (£22.95), and house-roasted 100% Arabica Blue Diamond coffee.",
+  "sections": [
+    {
+      "id": "breakfast-specials",
+      "title": "Breakfast Specials (Served 9:00 AM – 11:30 AM)",
+      "description": "Cooked to order with locally sourced sausages, dry-cured bacon, and free-range eggs until 11:30 AM.",
+      "items": [
+        {
+          "name": "Full English Breakfast",
+          "description": "Two free-range eggs, two rashers of smoked bacon, two breakfast sausages, two hash browns, black pudding, roasted tomatoes, flat mushroom, baked beans, and toast.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "1,467 kcal",
+          "calories": 1467,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Light English Breakfast",
+          "description": "One free-range egg, one rasher of bacon, one breakfast sausage, hash brown, roasted tomato, flat mushroom, baked beans, and toast.",
+          "priceText": "£9.45",
+          "priceMin": 9.45,
+          "priceMax": 9.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegetarian Breakfast",
+          "description": "Free-range egg, grilled halloumi, crushed avocado, hash brown, roasted tomato, flat mushroom, baked beans, and toast.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Two-Item Breakfast Cob",
+          "description": "Choice of any two from sausage, bacon, fried egg, or grilled halloumi served in a warm buttered cob.",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Eggs on Toast",
+          "description": "Free-range poached, fried, or scrambled eggs served on white, brown, or sourdough toast (add smoked salmon 94 kcal for +£2.95).",
+          "priceText": "£6.45",
+          "priceMin": 6.45,
+          "priceMax": 6.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunch-mains-and-deli",
+      "title": "Lunch Mains, Sandwiches & Deli (11:30 AM – 3:30 PM)",
+      "description": "Freshly prepared British mains, hearty club sandwiches served with gourmet chips and deli salads, and daily soups.",
+      "items": [
+        {
+          "name": "Traditional Hand-Battered Fish & Chips",
+          "description": "Sustainably sourced fresh fish in crispy gluten-free batter served with gourmet chips, garden or mushy peas, tartare sauce, and lemon.",
+          "priceText": "£15.95–£16.95",
+          "priceMin": 15.95,
+          "priceMax": 16.95,
+          "caloriesText": "1,356 kcal",
+          "calories": 1356,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Blue Diamond Club Sandwich",
+          "description": "Roast chicken, grilled back bacon, baby gem, tomato, fried egg, and lemon & tarragon mayonnaise served with gourmet chips and deli salad.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "1,062 kcal",
+          "calories": 1062,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Blue Diamond Fish Butty",
+          "description": "Hand-battered fish fillet with baby gem, tartare sauce, and gherkins on a soft bun, served with gourmet chips.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "906 kcal",
+          "calories": 906,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Croque Madame",
+          "description": "Layers of thinly sliced ham, béchamel sauce, and melted cheese on toasted bread topped with a fried egg, served with chips and coleslaw.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Honey-Glazed Ham, Eggs & Chips",
+          "description": "Carved honey-glazed ham served with two free-range fried eggs, gourmet chips, piccalilli, and homemade pickled cabbage.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Ploughman's Lunch",
+          "description": "Honey-glazed ham, mature cheddar cheese, pickled onion, gherkins, piccalilli, boiled egg, apple, and a warm sourdough roll.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Soup of the Day with Warm Bread",
+          "description": "Freshly prepared daily seasonal soup served with warm white, brown, or gluten-free bread.",
+          "priceText": "£7.45",
+          "priceMin": 7.45,
+          "priceMax": 7.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lighter",
+            "Gluten-free option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sunday-roast-lunch",
+      "title": "Traditional Sunday Roasts (Sundays 12:00 PM – 3:30 PM)",
+      "description": "All Sunday roasts are served with thyme roast potatoes, seasonal mixed vegetables, Yorkshire pudding, and rich red wine gravy.",
+      "items": [
+        {
+          "name": "Three Meats Sunday Roast",
+          "description": "Roast topside of beef, garlic & thyme roast chicken, and roast gammon with all the trimmings.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "1,558 kcal",
+          "calories": 1558,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Roast Topside of Beef",
+          "description": "Slow-roasted British topside of beef with thyme roast potatoes, seasonal veg, Yorkshire pudding, and red wine gravy.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "1,260 kcal",
+          "calories": 1260,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Garlic & Thyme Roast Chicken",
+          "description": "Herb-roasted chicken served with thyme roast potatoes, seasonal vegetables, Yorkshire pudding, and gravy.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "1,037 kcal",
+          "calories": 1037,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Roast Gammon",
+          "description": "Tender roasted gammon served with thyme roast potatoes, seasonal vegetables, Yorkshire pudding, and gravy.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "987 kcal",
+          "calories": 987,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Squash, Spinach & Vegan Feta Pie",
+          "description": "Plant-based seasonal roast pie served with thyme roast potatoes, seasonal vegetables, and vegan gravy.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "958 kcal",
+          "calories": 958,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Children's Sunday Roast (Beef / Chicken / Gammon)",
+          "description": "Child-sized roast dinner with roast potatoes, veg, Yorkshire pudding, and gravy (Beef 826 kcal; Chicken 727 kcal; Gammon 650 kcal).",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "727 kcal",
+          "calories": 727,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Roast Dinner Sides (Thyme Roast Potatoes / Seasonal Veg / Yorkshire Pudding & Gravy)",
+          "description": "Extra sides to share (Seasonal Veg 255 kcal; Thyme Roast Potatoes 304 kcal; Yorkshire Pudding & Gravy 253 kcal).",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "304 kcal",
+          "calories": 304,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "afternoon-tea-scones-and-patisserie",
+      "title": "Afternoon Tea, Scones & Origins Pâtisserie",
+      "description": "Handcrafted cakes, vegan & gluten-free bakes, Rodda's clotted cream scones, and bookable Afternoon Teas.",
+      "items": [
+        {
+          "name": "Savoury Afternoon Tea (Per Person)",
+          "description": "Cheese scone with smoked chilli jam and cream cheese, homemade sausage roll, mini quiche, mature cheddar, apple, piccalilli, finger sandwiches, and speciality tea or coffee.",
+          "priceText": "£22.95",
+          "priceMin": 22.95,
+          "priceMax": 22.95,
+          "caloriesText": "2,396 kcal",
+          "calories": 2396,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Classic Afternoon Tea (Per Person)",
+          "description": "Delicate finger sandwiches, homemade Origins Pâtisserie cakes, freshly baked scones with Rodda's Cornish clotted cream and preserve, plus loose-leaf tea or coffee.",
+          "priceText": "£22.95",
+          "priceMin": 22.95,
+          "priceMax": 22.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegan Scone",
+          "description": "Freshly baked plant-based scone served with spread and preserve.",
+          "priceText": "£3.35",
+          "priceMin": 3.35,
+          "priceMax": 3.35,
+          "caloriesText": "449 kcal",
+          "calories": 449,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dark Chocolate Brownie / Vegan Bakewell Slice / Fruit & Nut Tiffin",
+          "description": "Indulgent counter traybakes (Dark Chocolate Brownie 528 kcal; Fruit & Nut Tiffin 697 kcal; Vegan Bakewell Slice 713 kcal).",
+          "priceText": "£4.55",
+          "priceMin": 4.55,
+          "priceMax": 4.55,
+          "caloriesText": "528 kcal",
+          "calories": 528,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Victoria Sponge / Coffee & Walnut / Carrot Cake",
+          "description": "Deep layered traditional sponge cakes (Carrot Cake 614 kcal; Coffee & Walnut 740 kcal; Victoria Sponge 757 kcal).",
+          "priceText": "£4.55–£4.95",
+          "priceMin": 4.55,
+          "priceMax": 4.95,
+          "caloriesText": "757 kcal",
+          "calories": 757,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lemon Blueberry Cake (GF) or Hummingbird Slice (GF/VG)",
+          "description": "Dedicated gluten-free patisserie slices (Lemon Blueberry 657 kcal; Vegan & Gluten-Free Hummingbird Slice 480 kcal).",
+          "priceText": "£4.55",
+          "priceMin": 4.55,
+          "priceMax": 4.55,
+          "caloriesText": "480 kcal",
+          "calories": 480,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sticky Toffee Salted Caramel Cupcake",
+          "description": "Hand-iced sticky toffee cupcake finished with salted caramel buttercream.",
+          "priceText": "£3.65",
+          "priceMin": 3.65,
+          "priceMax": 3.65,
+          "caloriesText": "439 kcal",
+          "calories": 439,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "coffee-tea-and-milkshakes",
+      "title": "Blue Diamond Blend Coffee, Tea & Milkshakes",
+      "description": "Bespoke 100% South & Central American Arabica coffee blend, fine Ceylon/Assam/Kenyan teas, and Jude's milkshakes.",
+      "items": [
+        {
+          "name": "Blue Diamond Latte (Regular / Large)",
+          "description": "100% Arabica Blue Diamond espresso with steamed milk (dairy-free soya or oat milk available for +30p–40p).",
+          "priceText": "£3.25–£3.75",
+          "priceMin": 3.25,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "Blue Diamond espresso blended with rich steamed hot chocolate.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pot of Blue Diamond Blend or Speciality Tea",
+          "description": "Loose-leaf or pyramid Ceylon, Kenyan & Assam blend, Earl Grey, Darjeeling, Japanese Sencha, or fruit infusions.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jude's Strawberry Milkshake",
+          "description": "Thick, creamy milkshake blended with Jude's British dairy ice cream.",
+          "priceText": "£5.45",
+          "priceMin": 5.45,
+          "priceMax": 5.45,
+          "caloriesText": "385 kcal",
+          "calories": 385,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "destination-dining-and-origins-patisserie",
+      "title": "Destination Garden Centre Dining, Sunday Roasts & Origins Pâtisserie",
+      "paragraphs": [
+        "Blue Diamond Garden Centres—which operates famous regional centres including Trentham, Bridgemere, East Bridgford, Wilton House, Van Hage Great Amwell, and Cadbury—treats dining as a centerpiece of the visit. Many centres feature conservatory-style Greenhouse restaurants alongside dedicated Origins Pâtisserie theatres.",
+        "Unlike quick counter cafés, Blue Diamond restaurants are full table-service or chef-led venues known for generous traditional Sunday Roasts (12:00 PM–3:30 PM), both Sweet and Savoury Afternoon Teas (£22.95 per person), and their own exclusive 100% Arabica coffee and Ceylon/Assam tea blends."
+      ],
+      "bullets": [
+        "Diamond Club Loyalty: Join the free Diamond Club for seasonal vouchers, member events, and restaurant promotions.",
+        "Calorie Transparency: Full calorie-counted Breakfast, Lunch, and Sunday Lunch menus are published online at bluediamond.gg/our-restaurant-menus-calorie-counts.",
+        "Afternoon Tea Bookings: Both Classic and Savoury Afternoon Teas (with optional Prosecco upgrade) can be pre-booked via events.bluediamond.gg."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Gluten-Free, Vegan & Allergen Information",
+      "paragraphs": [
+        "Blue Diamond's menus cater strongly to coeliac and plant-based guests. Hand-battered Traditional Fish & Chips (£15.95–£16.95, 1,356 kcal) is prepared gluten-free, gluten-free bread is available for sandwiches and soups, and the cake counter stocks dedicated gluten-free and vegan treats including Lemon Blueberry Cake (GF, 657 kcal), Hummingbird Slice (GF/VG, 480 kcal), Gluten-Free Brownie (843 kcal), and Vegan Scones (£3.35, 449 kcal).",
+        "On Sundays, plant-based diners can order the Squash, Spinach & Vegan Feta Pie (£15.95, 958 kcal) with full roast trimmings."
+      ],
+      "bullets": [
+        "Dairy-free milk: Soya and oat milk are available for barista coffees (+30p–40p surcharge depending on centre).",
+        "Branch variation: Each Blue Diamond centre tailors its restaurant name (e.g., Carriages at Trelawney, The Parlour at Springfields, The Park at Cadbury) and minor pricing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Blue Diamond Garden Centres serve Sunday Roast?",
+      "answer": "Yes. Blue Diamond restaurants serve traditional Sunday Roasts every Sunday from 12:00 PM to 3:30 PM, including Roast Topside of Beef, Garlic & Thyme Roast Chicken, Roast Gammon, or Squash, Spinach & Vegan Feta Pie for £15.95 (or Three Meats Roast for £18.95; Children's Roasts £9.95)."
+    },
+    {
+      "question": "How much is Afternoon Tea at Blue Diamond Garden Centres?",
+      "answer": "Both Classic Afternoon Tea and Savoury Afternoon Tea cost around £22.95 per person (including speciality tea or coffee), with an option to add a glass of Prosecco when booking online."
+    },
+    {
+      "question": "What time is breakfast served at Blue Diamond restaurants?",
+      "answer": "Breakfast is typically served from 9:00 AM until 11:30 AM, with lunch dishes starting at 11:30 AM and hot mains from 12:00 PM."
+    },
+    {
+      "question": "Are Blue Diamond Garden Centre menus calorie-counted?",
+      "answer": "Yes. Blue Diamond publishes full calorie counts across its Breakfast, Lunch, Sunday Roast, and Cake menus both in-store and online at bluediamond.gg."
+    },
+    {
+      "question": "Does Blue Diamond have gluten-free and vegan options?",
+      "answer": "Yes. Gluten-free options include hand-battered Fish & Chips, GF bread for soups/sandwiches, and GF cakes (Lemon Blueberry, Brownie, Bakewell). Vegan options include the Squash, Spinach & Vegan Feta Sunday Pie, Vegan Scones, Hummingbird Slice, and Vegan Bakewell."
+    }
+  ],
+  "locations": {
+    "summary": "Blue Diamond operates over 45 destination garden centres across England, Wales, and the Channel Islands, each with its own full-service restaurant, café, or Origins Pâtisserie. Centres typically open 8:30 AM or 9:00 AM–5:30 PM or 6:00 PM Monday–Saturday and 10:30 AM–4:30 PM Sundays (closed Christmas Day, Boxing Day, and Easter Sunday).",
+    "branches": [
+      "Trentham Garden Centre — Stone Road, Trentham, Stoke-on-Trent, ST4 8JG",
+      "Bridgemere Garden Centre — Bridgemere, Nantwich, Cheshire, CW5 7QB",
+      "East Bridgford Garden & Home — Fosse Way, East Bridgford, Nottingham, NG13 8LA",
+      "Van Hage Great Amwell — Pepper Hill, Great Amwell, Ware, Hertfordshire, SG12 9RP",
+      "Cadbury Garden Centre — Smallway, Congresbury, Bristol, BS49 5AA",
+      "Bicester Avenue Garden Centre — Oxford Road, Bicester, Oxfordshire, OX25 2NY",
+      "Redfields Garden Centre — Redfields Lane, Church Crookham, Fleet, GU52 0AB"
+    ]
+  },
+  "relatedSlugs": [
+    "dobbies-garden-centres",
+    "john-lewis-place-to-eat",
+    "fenwick-cafe",
+    "dunelm-pausa-cafe",
+    "ms-cafe"
+  ],
+  "sources": [
+    "https://www.bluediamond.gg/restaurants",
+    "https://www.bluediamond.gg/our-restaurant-menus-calorie-counts",
+    "https://www.bluediamond.gg/files/files/Menus/willington-menu-6835c2b55cbb9.pdf",
+    "https://www.bluediamond.gg/files/files/Menus/summer-2025-68417c43d36bb.pdf",
+    "https://www.bluediamond.gg/files/files/Menus/the-parlour-springfields-springsummer-a4-menu-webversion-68307e82eeb9d.pdf"
+  ],
+  "stats": {
+    "totalItems": 30,
+    "totalSections": 5,
+    "minPrice": 3.25,
+    "maxPrice": 22.95,
+    "avgMainPrice": 12.62,
+    "avgCalories": 1001,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 15,
+    "veganCount": 4,
+    "gfCount": 6
+  }
+}

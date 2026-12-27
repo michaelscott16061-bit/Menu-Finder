@@ -1,0 +1,455 @@
+{
+  "slug": "stena-line",
+  "legacySlug": null,
+  "name": "Stena Line",
+  "cuisine": "Trains & Ferries",
+  "cuisineSlug": "travel",
+  "subCuisines": [
+    "Ferry Dining",
+    "Scandinavian & British Kitchen",
+    "Lounge & Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£30",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Stena Line UK Onboard Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Stena Line onboard dining menu with verified GBP prices across Irish Sea and Harwich–Hook of Holland routes: Taste Restaurant, Stena Plus & Hygge Lounges, Barista Coffee House and bars.",
+  "summary": "Stena Line is one of Europe's largest ferry operators, running UK routes across the Irish Sea (Cairnryan–Belfast, Liverpool–Belfast, Holyhead–Dublin, Fishguard–Rosslare) and the North Sea (Harwich–Hook of Holland). Onboard dining centres on Taste Restaurant (serving Full Irish/English breakfasts, Swedish meatballs, fish & chips, burgers, and salads), Barista Coffee House, licensed bars, and two signature lounge upgrades: Hygge Recline Lounge (from £28 on overnight Liverpool–Belfast crossings) and the all-inclusive Stena Plus Lounge (from £20–£30pp, or complimentary for Extra Gold/Platinum loyalty members and Premium ticket holders).",
+  "sections": [
+    {
+      "id": "taste-restaurant-hot-meals",
+      "title": "Taste Restaurant (Hot Meals & Breakfast)",
+      "description": "Self-service onboard restaurant on Irish Sea and Harwich–Hook of Holland vessels serving freshly cooked breakfasts, Scandinavian classics like Swedish meatballs, British pub favourites, and kids' meals.",
+      "items": [
+        {
+          "name": "Full Cooked Breakfast (English / Irish)",
+          "description": "Bacon, pork sausages, fried or scrambled egg, hash brown, baked beans, grilled tomato, and toast (plus soda/potato bread on Irish Sea routes).",
+          "priceText": "£11.50–£13.50",
+          "priceMin": 11.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Vegetarian Cooked Breakfast",
+          "description": "Meat-free sausages, eggs, hash browns, mushrooms, grilled tomato, baked beans, and toast.",
+          "priceText": "£10.95–£12.95",
+          "priceMin": 10.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Breakfast to Go (Liverpool–Belfast Pre-Order)",
+          "description": "Pre-ordered takeaway breakfast roll or pastry paired with your choice of hot drink, collected from Taste Restaurant between 06:00 and 06:15 before disembarking.",
+          "priceText": "£6.50–£7.95",
+          "priceMin": 6.5,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pre-book & Save",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Pancakes with Fruit & Maple Syrup",
+          "description": "Stack of warm buttermilk-style pancakes topped with seasonal fruit and maple syrup.",
+          "priceText": "£7.50–£8.95",
+          "priceMin": 7.5,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Stena Signature Swedish Meatballs",
+          "description": "Classic Scandinavian pork and beef meatballs served with creamy mash, rich gravy, and lingonberry jam.",
+          "priceText": "£12.95–£14.95",
+          "priceMin": 12.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Battered Fish & Chips",
+          "description": "Crisp battered cod or haddock fillet served with chunky chips, garden or mushy peas, and tartare sauce.",
+          "priceText": "£13.95–£15.95",
+          "priceMin": 13.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Gourmet Beef Burger & Fries",
+          "description": "Grilled beef burger in a brioche bun with cheddar, lettuce, tomato, burger sauce, and fries.",
+          "priceText": "£12.95–£14.95",
+          "priceMin": 12.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Curry or Vegan Burger",
+          "description": "Rotating plant-based hot main such as spiced vegetable curry with rice or meat-free burger with fries.",
+          "priceText": "£11.95–£13.95",
+          "priceMin": 11.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Children's Hot Meal",
+          "description": "Choice of mini meatballs, chicken tenders, fish fingers, or tomato pasta with fries or peas and a kids' drink.",
+          "priceText": "£6.50–£7.95",
+          "priceMin": 6.5,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stena-plus-and-hygge-lounges",
+      "title": "Stena Plus & Hygge Recline Lounges",
+      "description": "Upgraded quiet lounges available across Stena Line's UK Irish Sea and North Sea fleets. Stena Plus includes complimentary food and drinks; Hygge Recline focuses on quiet reclining rest.",
+      "items": [
+        {
+          "name": "Stena Plus Lounge Access (Irish Sea / North Sea)",
+          "description": "Quiet upgraded lounge (ages 8+) with complimentary hot and cold drinks, house wine, snacks, pastries/light breakfast, free Wi-Fi, and dedicated waiter service for optional paid hot dishes (from £20 on short crossings up to £30 on Liverpool–Belfast).",
+          "priceText": "£20.00–£30.00",
+          "priceMin": 20,
+          "priceMax": 30,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "All-Inclusive"
+          ]
+        },
+        {
+          "name": "Hygge Recline Lounge Access",
+          "description": "Scandinavian-inspired silent lounge with deep reclining armchairs, soft lighting, and muted TVs — popular for overnight Liverpool–Belfast crossings without a cabin (from £15 on short routes; £28 on overnight Liverpool–Belfast).",
+          "priceText": "£15.00–£28.00",
+          "priceMin": 15,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Overnight"
+          ]
+        },
+        {
+          "name": "Stena Plus Paid Hot Dish (Waiter Service)",
+          "description": "Optional freshly cooked hot main course ordered to your seat from the Stena Plus menu (e.g. gourmet burger, salmon, or curry).",
+          "priceText": "£12.50–£16.50",
+          "priceMin": 12.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Table Service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barista-coffee-house-and-snacks",
+      "title": "Barista Coffee House & Bakery",
+      "description": "Freshly brewed espresso coffee, teas, Scandinavian pastries, filled rolls, and cakes served at Barista Coffee House on Irish Sea and North Sea ships.",
+      "items": [
+        {
+          "name": "Americano / Filter Coffee",
+          "description": "Freshly brewed black coffee (refills available on selected breakfast deals).",
+          "priceText": "£3.40–£3.95",
+          "priceMin": 3.4,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte / Cappuccino / Flat White",
+          "description": "Barista espresso with steamed dairy or plant-based milk.",
+          "priceText": "£3.85–£4.45",
+          "priceMin": 3.85,
+          "priceMax": 4.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tea or Hot Chocolate",
+          "description": "English Breakfast tea, herbal infusions, or creamy hot chocolate.",
+          "priceText": "£2.95–£4.10",
+          "priceMin": 2.95,
+          "priceMax": 4.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cinnamon Bun (Kanelbulle) or Croissant",
+          "description": "Swedish-style spiced cinnamon swirl, Danish pastry, or butter croissant.",
+          "priceText": "£2.95–£3.60",
+          "priceMin": 2.95,
+          "priceMax": 3.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Filled Baguette, Sandwich or Toastie",
+          "description": "Chilled grab-and-go sandwiches or hot toasted paninis and wraps.",
+          "priceText": "£4.95–£6.75",
+          "priceMin": 4.95,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar-and-soft-drinks",
+      "title": "Onboard Bar, Draught Beer & Soft Drinks",
+      "description": "Draught beers, Irish stouts, wines, spirits, and chilled soft drinks served in Stena Line's deck bars and lounges (18+ for alcohol).",
+      "items": [
+        {
+          "name": "Draught Pint of Lager, Cider or Guinness",
+          "description": "Chilled pint of Guinness, Heineken, Carlsberg, or cider poured at the onboard bar.",
+          "priceText": "£5.95–£6.95",
+          "priceMin": 5.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "House Wine (175ml Glass)",
+          "description": "Red, white, or rosé wine served by the glass.",
+          "priceText": "£6.25–£7.50",
+          "priceMin": 6.25,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Prosecco (125ml Glass / Mini Bottle)",
+          "description": "Chilled sparkling Prosecco served in the main bar or Stena Plus.",
+          "priceText": "£7.25–£8.50",
+          "priceMin": 7.25,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Single Spirit & Mixer",
+          "description": "House gin, vodka, rum, or Irish whiskey with tonic or soft drink mixer.",
+          "priceText": "£6.50–£8.25",
+          "priceMin": 6.5,
+          "priceMax": 8.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Soft Drink or Bottled Water",
+          "description": "Coca-Cola, Diet Coke, Fanta, Sprite, fruit juice, or mineral water.",
+          "priceText": "£2.75–£3.60",
+          "priceMin": 2.75,
+          "priceMax": 3.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "stena-plus-vs-hygge-recline",
+      "title": "Stena Plus Lounge vs Hygge Recline Lounge: Which Upgrade to Pick?",
+      "paragraphs": [
+        "Stena Line offers two distinct lounge upgrades across its E-Flexer and Superfast UK ships. The Stena Plus Lounge (from £20 on shorter Irish Sea crossings to £30 on Liverpool–Belfast) is built around food and drink value: it includes unlimited tea, barista coffee, soft drinks, house wine, snacks, and a light breakfast or pastries, plus waiter service if you want to order a paid hot meal. Note that Stena Plus has a minimum age of 8.",
+        "The Hygge Recline Lounge (£15–£28 depending on route and sailing length) is designed purely for quiet rest in deep reclining armchairs with dim lighting and muted TVs — ideal on 8-hour Liverpool–Belfast night sailings if cabins are sold out, though food and drinks are not included."
+      ],
+      "bullets": [
+        "Stena Plus Lounge (£20–£30pp): best value if you want complimentary wine, hot drinks, snacks, and light breakfast.",
+        "Extra Gold loyalty members receive 1 free Stena Plus seat + 1 half-price seat; Extra Platinum members get 2 free seats on all UK Irish Sea & North Sea routes.",
+        "Premium fare tickets automatically include Stena Plus Lounge access and breakfast on eligible UK sailings."
+      ]
+    },
+    {
+      "id": "stena-loyalty-and-sail-rail",
+      "title": "Extra Loyalty Points, Tesco Clubcard & Dining Tips",
+      "paragraphs": [
+        "Joining Stena Line's free Extra loyalty scheme earns 5 points per £1 spent (Extra Blue) or 10 points per £1 (Extra Gold), which can be redeemed against future crossings and onboard upgrades. UK travellers can also exchange Tesco Clubcard vouchers toward Stena Line vehicle crossings on Cairnryan–Belfast and Harwich–Hook of Holland.",
+        "On Liverpool–Belfast overnight crossings, pre-ordering Breakfast to Go lets you sleep longer and collect a hot breakfast item and drink from Taste Restaurant between 06:00 and 06:15 before disembarking. Official calorie counts are not published online for Stena Line's ship menus, so calorie values are left blank."
+      ],
+      "bullets": [
+        "Pre-order Breakfast to Go on Liverpool–Belfast overnight sailings for quick 06:00–06:15 pickup.",
+        "Contactless cards are accepted across all restaurants and bars; Harwich–Hook of Holland uses EUR/GBP pricing.",
+        "Look out for Swedish meatballs with lingonberry jam in Taste Restaurant — a Stena Line signature dish."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is the Stena Plus Lounge on Stena Line in 2026?",
+      "answer": "Stena Plus Lounge upgrades start from £20 per person on shorter Irish Sea crossings and cost around £30 per person on the 8-hour Liverpool–Belfast route. Entry includes complimentary hot and cold drinks, house wine, snacks, pastries/light breakfast, and free Wi-Fi (minimum age 8)."
+    },
+    {
+      "question": "How much does the Hygge Recline Lounge cost on Stena Line?",
+      "answer": "Pre-booked access to the Hygge Recline Lounge costs around £15–£28 per passenger depending on the route (for example, £28 per person on overnight Liverpool–Belfast crossings). Food and drink are not included."
+    },
+    {
+      "question": "What food is served in Stena Line's Taste Restaurant?",
+      "answer": "Taste Restaurant serves Full English/Irish breakfasts, pancakes, Stena's signature Swedish meatballs with mash and lingonberry jam, battered fish & chips, burgers, plant-based curries, and children's meals."
+    },
+    {
+      "question": "Do Stena Line Extra Gold or Platinum members get free lounge access?",
+      "answer": "Yes. Extra Gold members get 1 free Stena Plus Lounge seat plus 1 half-price seat, and Extra Platinum members get 2 free Stena Plus seats on Cairnryan–Belfast, Liverpool–Belfast, Holyhead–Dublin, Fishguard–Rosslare, and Harwich–Hook of Holland."
+    },
+    {
+      "question": "Is breakfast included with Stena Line Premium tickets?",
+      "answer": "Yes. Booking a Premium fare on Stena Line's Irish Sea or Harwich–Hook of Holland routes includes Stena Plus Lounge access and breakfast (subject to route terms)."
+    }
+  ],
+  "locations": {
+    "summary": "Stena Line operates four UK–Ireland routes across the Irish Sea plus the Harwich–Hook of Holland North Sea crossing to the Netherlands.",
+    "branches": [
+      "Loch Ryan Port, Cairnryan (Stranraer, DG9 8RG) — Cairnryan–Belfast (2 hrs 15 mins; Stena Superfast VII & VIII)",
+      "12 Quays Terminal, Birkenhead / Liverpool (Tower Road, CH41 1FE) — Liverpool–Belfast (8 hrs; Stena Edda & Stena Embla)",
+      "Holyhead Port (Anglesey, LL65 1DQ) — Holyhead–Dublin (3 hrs 15 mins; Stena Estrid & Stena Adventurer)",
+      "Fishguard Harbour (Goodwick, SA64 0BU) — Fishguard–Rosslare (3 hrs 30 mins; Stena Nordica)",
+      "Harwich International Port (Parkeston, CO12 4SR) — Harwich–Hook of Holland (6.5–8 hrs; Stena Britannica & Stena Hollandica)"
+    ]
+  },
+  "relatedSlugs": [
+    "po-ferries",
+    "dfds",
+    "brittany-ferries",
+    "wightlink",
+    "red-funnel",
+    "upper-crust"
+  ],
+  "sources": [
+    "https://www.stenaline.co.uk/our-fares",
+    "https://www.stenaline.co.uk/onboard/breakfast-to-go",
+    "https://www.stenaline.co.uk/my-pages/my-benefits/stena-plus-lounge",
+    "https://thingshelenloves.com/stena-line-lounge-2026-liverpool-belfast/",
+    "https://www.culturalwednesday.co.uk/overnight-harwich-to-hook-of-holland-stena-line-ferry-review/"
+  ],
+  "stats": {
+    "totalItems": 22,
+    "totalSections": 4,
+    "minPrice": 2.75,
+    "maxPrice": 20,
+    "avgMainPrice": 11.85,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 11,
+    "veganCount": 4,
+    "gfCount": 7
+  }
+}

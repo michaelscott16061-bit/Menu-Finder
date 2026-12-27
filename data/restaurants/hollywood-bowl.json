@@ -1,0 +1,596 @@
+{
+  "slug": "hollywood-bowl",
+  "legacySlug": null,
+  "name": "Hollywood Bowl",
+  "cuisine": "Bowling & Entertainment",
+  "cuisineSlug": "entertainment",
+  "subCuisines": [
+    "American Diner",
+    "Bowling Alley Bar",
+    "Family Sharing Platters"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£20",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Hollywood Bowl UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "View the 2026 Hollywood Bowl UK Hollywood Diner food & drink menu with verified GBP prices, calories, burgers, hot dogs, sharing platters, Family Feast & bar.",
+  "summary": "Hollywood Bowl is the UK's largest tenpin bowling operator with over 75 centres nationwide, pairing American-style Hollywood Diner food with a full licensed bar delivered directly to your lane or diner table. Highlights include brioche burgers and hot dogs with fries (£7.19–£9.59), Any 3 Snacks & Sharers for £13.50–£13.99, £4.39–£4.99 under-10s kids' meals, the Family Feast bundle (£30–£31), Slushy Jack's jugs, cocktails (£5.95–£6.45), and four-pint beer pitchers. Selected centres also offer a dedicated Halal menu.",
+  "sections": [
+    {
+      "id": "burgers-and-hot-dogs",
+      "title": "Hollywood Diner Burgers & Hot Dogs",
+      "description": "Served in brioche-style buns or soft rolls with a side of fries. Double up any burger for £2.50 or add bacon/cheese from £1.00.",
+      "items": [
+        {
+          "name": "Beef Burger & Fries",
+          "description": "Beef burger in a brioche-style bun with crisp lettuce and tomato, served with fries (Halal version 895 kcal at selected sites).",
+          "priceText": "£7.19–£7.39",
+          "priceMin": 7.19,
+          "priceMax": 7.39,
+          "caloriesText": "1140 kcal",
+          "calories": 1140,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Cheese & Bacon Burger & Fries",
+          "description": "Beef burger topped with Monterey Jack cheese and crispy bacon in a brioche-style bun with lettuce, tomato, and fries.",
+          "priceText": "£9.19–£9.59",
+          "priceMin": 9.19,
+          "priceMax": 9.59,
+          "caloriesText": "1307 kcal",
+          "calories": 1307,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Burger & Fries",
+          "description": "Breaded chicken breast burger in a brioche-style bun with mayonnaise, crisp lettuce, and tomato, served with fries.",
+          "priceText": "£7.19–£7.39",
+          "priceMin": 7.19,
+          "priceMax": 7.39,
+          "caloriesText": "995 kcal",
+          "calories": 995,
+          "dietary": [],
+          "tags": [
+            "Halal option"
+          ]
+        },
+        {
+          "name": "Plant-Based Moving Mountains Burger & Fries",
+          "description": "Moving Mountains plant-based patty in a brioche-style bun with crisp lettuce and tomato, served with fries (swap fries for tortilla chips for vegan).",
+          "priceText": "£7.19–£7.39",
+          "priceMin": 7.19,
+          "priceMax": 7.39,
+          "caloriesText": "950 kcal",
+          "calories": 950,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Pork Hot Dog & Fries",
+          "description": "Pork frankfurter in a soft roll topped with crispy onions, mustard, and ketchup, served with a side of fries.",
+          "priceText": "£7.19–£7.39",
+          "priceMin": 7.19,
+          "priceMax": 7.39,
+          "caloriesText": "1002 kcal",
+          "calories": 1002,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "snacks-and-sharers",
+      "title": "Snacks, Loaded Fries & Sharing Platters",
+      "description": "Mix and match any 3 snacks or sharers for £13.50–£13.99 (maximum one Nacho Sharer per offer). Add regular fries to any snack for £2.20–£2.39.",
+      "items": [
+        {
+          "name": "Any 3 Snacks & Sharers Deal",
+          "description": "Choose any three dishes from the Snacks & Sharers menu to share across your lane (maximum one Nacho Sharer per deal).",
+          "priceText": "£13.50–£13.99",
+          "priceMin": 13.5,
+          "priceMax": 13.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Nacho Sharer (Serves 2)",
+          "description": "Tortilla chips topped with melted cheese, salsa, sour cream, guacamole, and sliced jalapeños (795 kcal per serving).",
+          "priceText": "£7.79–£7.99",
+          "priceMin": 7.79,
+          "priceMax": 7.99,
+          "caloriesText": "1590 kcal",
+          "calories": 1590,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Loaded Fries (BBQ or Frank's RedHot)",
+          "description": "Seasoned fries stacked with melted cheese, crispy onions, and BBQ sauce (951 kcal) or Frank's RedHot sauce (903 kcal). Add chicken tenders for £2.00.",
+          "priceText": "£5.89",
+          "priceMin": 5.89,
+          "priceMax": 5.89,
+          "caloriesText": "951 kcal",
+          "calories": 951,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Tenders",
+          "description": "Breaded chicken breast fillets served with Frank's RedHot (+6 kcal) or BBQ dip (+54 kcal).",
+          "priceText": "£5.29–£5.49",
+          "priceMin": 5.29,
+          "priceMax": 5.49,
+          "caloriesText": "328 kcal",
+          "calories": 328,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kickin' Chicken Bites",
+          "description": "Spicy popcorn chicken bites ideal for sharing, served with Frank's RedHot or BBQ dip.",
+          "priceText": "£5.29–£5.59",
+          "priceMin": 5.29,
+          "priceMax": 5.59,
+          "caloriesText": "563 kcal",
+          "calories": 563,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Mac 'n' Cheese Bites",
+          "description": "Finger-friendly creamy macaroni cheese bites in a crisp golden breadcrumb coating.",
+          "priceText": "£5.09–£5.29",
+          "priceMin": 5.09,
+          "priceMax": 5.29,
+          "caloriesText": "777 kcal",
+          "calories": 777,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mozzarella Sticks",
+          "description": "Breaded mozzarella cheese sticks served hot with a salsa dip.",
+          "priceText": "£5.09–£5.29",
+          "priceMin": 5.09,
+          "priceMax": 5.29,
+          "caloriesText": "486 kcal",
+          "calories": 486,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Onion Rings",
+          "description": "Golden crispy breaded onion rings.",
+          "priceText": "£3.70–£3.99",
+          "priceMin": 3.7,
+          "priceMax": 3.99,
+          "caloriesText": "410 kcal",
+          "calories": 410,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Regular / Large Fries",
+          "description": "Classic skin-on fries — Regular £2.59–£2.89 (335 kcal) or Large £3.59–£3.89 (533 kcal); add cheese for £1.00.",
+          "priceText": "£2.59–£3.89",
+          "priceMin": 2.59,
+          "priceMax": 3.89,
+          "caloriesText": "335 kcal",
+          "calories": 335,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "family-deals-and-kids",
+      "title": "Family Feast & Kids' Menu (Under 10s)",
+      "description": "Value bundles for families plus under-10s diner mains served with fries.",
+      "items": [
+        {
+          "name": "Family Feast Bundle",
+          "description": "2 adult meals (plain single beef, chicken, or plant-based burger or hot dog with fries), 2 kids' meals, onion rings to share, and 4 soft drinks. Upgrade adult drinks to alcohol for £1 each.",
+          "priceText": "£30.00–£31.00",
+          "priceMin": 30,
+          "priceMax": 31,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Value",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kids' Beef Burger & Fries",
+          "description": "Junior beef burger in a sesame seed bun with fries (add cheese 50p–60p or bacon 50p–65p).",
+          "priceText": "£4.39–£4.99",
+          "priceMin": 4.39,
+          "priceMax": 4.99,
+          "caloriesText": "469 kcal",
+          "calories": 469,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids' Chicken Nuggets & Fries",
+          "description": "Crispy battered chicken nuggets served with a side of fries.",
+          "priceText": "£4.39–£4.99",
+          "priceMin": 4.39,
+          "priceMax": 4.99,
+          "caloriesText": "350 kcal",
+          "calories": 350,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kids' Hot Dog & Fries",
+          "description": "Pork hot dog in a soft roll served with fries.",
+          "priceText": "£4.39–£4.99",
+          "priceMin": 4.39,
+          "priceMax": 4.99,
+          "caloriesText": "460 kcal",
+          "calories": 460,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Kids' Veggie Burger or Plant-Based Nuggets & Fries",
+          "description": "Breaded veggie burger (424 kcal) or Birds Eye Green Cuisine chickenless dippers (490 kcal) with fries.",
+          "priceText": "£4.39–£4.99",
+          "priceMin": 4.39,
+          "priceMax": 4.99,
+          "caloriesText": "424 kcal",
+          "calories": 424,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shakes-slush-and-soft-drinks",
+      "title": "Shakes, Slushy Jack's & Soft Drinks",
+      "description": "Freshly spun milkshakes, Slushy Jack's cups and kids' jugs, Tango Ice Blast, soft drink sharer jugs, and hot coffees.",
+      "items": [
+        {
+          "name": "Freshly Made Milkshake",
+          "description": "Hand-spun Vanilla (316 kcal), Chocolate (339 kcal), Strawberry (269 kcal), or Banana (297 kcal) milkshake; add a chocolate bar from £1.30.",
+          "priceText": "£3.99–£4.19",
+          "priceMin": 3.99,
+          "priceMax": 4.19,
+          "caloriesText": "316 kcal",
+          "calories": 316,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Slushy Jack's (Regular / Large)",
+          "description": "Frozen slush cup — Regular £2.59–£2.75 (68 kcal) or Large £2.99–£3.15 (91 kcal). Contains glycerol (not for under 4s).",
+          "priceText": "£2.59–£3.15",
+          "priceMin": 2.59,
+          "priceMax": 3.15,
+          "caloriesText": "68 kcal",
+          "calories": 68,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Slushy Jack's Jug (Serves 4 Children)",
+          "description": "Sharing jug of Slushy Jack's serving four children (85 kcal per serving).",
+          "priceText": "£7.75–£7.95",
+          "priceMin": 7.75,
+          "priceMax": 7.95,
+          "caloriesText": "340 kcal",
+          "calories": 340,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing",
+            "Kids"
+          ]
+        },
+        {
+          "name": "Tango Ice Blast (Regular / Large)",
+          "description": "Frozen carbonated slush at selected centres — Regular £3.65–£3.80 (39–71 kcal) or Large £4.45–£4.60 (65–104 kcal).",
+          "priceText": "£3.65–£4.60",
+          "priceMin": 3.65,
+          "priceMax": 4.6,
+          "caloriesText": "39 kcal",
+          "calories": 39,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Soft Drink Sharer Jug",
+          "description": "Pitcher of Diet Coke, Coca-Cola Zero Sugar, Coca-Cola Classic, Fanta, Sprite Zero, or Lemonade for the lane.",
+          "priceText": "£5.35–£5.85",
+          "priceMin": 5.35,
+          "priceMax": 5.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Latte / Cappuccino",
+          "description": "Freshly brewed espresso coffee — small/primo £3.05–£3.30 or medium/medio £3.35–£3.60.",
+          "priceText": "£3.05–£3.60",
+          "priceMin": 3.05,
+          "priceMax": 3.6,
+          "caloriesText": "151 kcal",
+          "calories": 151,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bar-drinks-and-packages",
+      "title": "Hollywood Bar (Draught, Pitchers, Cocktails & Deals)",
+      "description": "Licensed lane-side bar serving draught lagers, 4-pint pitchers, bottled beer buckets, cocktails, mocktails, and wine (18+).",
+      "items": [
+        {
+          "name": "Draught Pint (Carling / Coors / Madrí / Corona)",
+          "description": "Pint of draught lager or cider: Carling (£4.05–£4.85), Coors (£4.25–£5.05), Madrí (£4.65–£5.45), Guinness (£4.30–£5.30), or Corona (£5.10–£6.15).",
+          "priceText": "£4.05–£6.15",
+          "priceMin": 4.05,
+          "priceMax": 6.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Four-Pint Beer Pitcher (Carling or Coors)",
+          "description": "Sharing 4-pint pitcher of Carling or Coors for the bowling lane.",
+          "priceText": "£15.00–£18.00",
+          "priceMin": 15,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+",
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "Any 4 Bottled Beers Deal",
+          "description": "Mix and match four 330ml bottles of Corona, Budweiser, Camden Hells, Camden Pale, or Stella Unfiltered.",
+          "priceText": "£13.50–£16.50",
+          "priceMin": 13.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+",
+            "Sharing",
+            "Value"
+          ]
+        },
+        {
+          "name": "House Cocktails (Movie Star Martini / Holly-Woo! / Strike! / Mojito)",
+          "description": "Single cocktail (£5.95–£6.45) or upgrade to a sharing pitcher/large serve (£9.50–£9.70) across Movie Star Martini, Classic Mojito, Bowled Over, Cherry Bakewell, Holly-Woo!, and Strike!.",
+          "priceText": "£5.95–£6.45",
+          "priceMin": 5.95,
+          "priceMax": 6.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mocktails (Mock-jito / Strawberry Mock-jito / Mango & Passion Punch)",
+          "description": "Alcohol-free lane mocktails: Mock-jito (60 kcal), Strawberry Mock-jito (71 kcal), or Mango & Passion Fruit Punch (83 kcal).",
+          "priceText": "£4.15–£4.55",
+          "priceMin": 4.15,
+          "priceMax": 4.55,
+          "caloriesText": "71 kcal",
+          "calories": 71,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Wine (175ml / Bottle) & Prosecco",
+          "description": "Mountain Range Sauvignon Blanc, Merlot, or Barefoot Rosé (£4.20–£4.75 for 175ml; £15.65–£16.70 bottle) or Freixenet Prosecco (£7.65–£8.15 20cl; £23.60–£25.25 bottle).",
+          "priceText": "£4.20–£25.25",
+          "priceMin": 4.2,
+          "priceMax": 25.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "family-feast-and-lane-value",
+      "title": "Best Value Food & Drink Bundles at Hollywood Bowl",
+      "paragraphs": [
+        "Ordering individually at the Hollywood Diner can add up quickly for a group, so the Family Feast (£30–£31 depending on regional pricing tier) is the standout deal for two adults and two under-10s. It bundles two adult burgers or hot dogs with fries, two kids' meals, a sharing portion of onion rings, and four regular soft drinks — and adults can upgrade to a pint, house wine, or single spirit and mixer for just £1 each.",
+        "For groups of friends playing two games, the Any 3 Snacks & Sharers deal (£13.50–£13.99) pairs neatly with a four-pint pitcher of Carling or Coors (from £15.00) or the Any 4 Bottles bucket (from £13.50). You can order and pay straight from your lane by scanning the lane QR code or visiting order.hollywoodbowl.co.uk."
+      ],
+      "bullets": [
+        "Family Feast (£30–£31) saves around £8–£10 versus buying 2 adult meals, 2 kids' meals, onion rings, and 4 drinks separately.",
+        "Any 3 Snacks & Sharers (£13.50–£13.99) allows one Nacho Sharer plus two other sides like Chicken Tenders or Mac 'n' Cheese Bites.",
+        "Cocktails can be upgraded to a sharing serve for £9.50–£9.70, and selected shots run 4 for £12 (outside Scotland).",
+        "Regional centres (e.g. Bradford, York, Carlisle) sit on lower price bands than Lakeside or London O2."
+      ]
+    },
+    {
+      "id": "dietary-and-halal-options",
+      "title": "Plant-Based, Halal & Allergen Information",
+      "paragraphs": [
+        "Hollywood Bowl clearly labels calories across its UK diner menus and offers a Moving Mountains Plant-Based Burger (950 kcal with fries, or vegan when swapping fries for tortilla chips) plus plant-based kids' dippers at participating sites.",
+        "Selected centres — including Bradford and several major urban venues — also run a dedicated Halal Diner Menu featuring Halal Beef Burgers, Cheeseburgers, Chicken Burgers, Bockwurst Hot Dogs, and kids' meals. Note that Hollywood Bowl advises Halal and vegetarian items may share fryers or cooking equipment with standard items."
+      ],
+      "bullets": [
+        "Selected centres offer a dedicated Halal menu (beef burger, cheeseburger, chicken burger, hot dog, and kids' meals).",
+        "Moving Mountains plant-based burger is priced identically to the standard beef and chicken burgers (£7.19–£7.39).",
+        "Slushy Jack's and Tango Ice Blast contain glycerol and are not recommended for children aged 4 and under."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is the Family Feast at Hollywood Bowl in 2026?",
+      "answer": "The Hollywood Bowl Family Feast costs £30.00 at standard regional centres (such as Bradford) and £31.00 at higher-tier centres (such as Lakeside). It includes 2 adult burger or hot dog meals with fries, 2 under-10s kids' meals, onion rings, and 4 soft drinks, with an optional £1 alcoholic drink upgrade per adult."
+    },
+    {
+      "question": "Can you order food and drinks directly to your bowling lane?",
+      "answer": "Yes. Every lane has a QR code linking to order.hollywoodbowl.co.uk so you can order burgers, sharing platters, shakes, and bar drinks straight to your lane without leaving the game."
+    },
+    {
+      "question": "Does Hollywood Bowl have a Halal menu?",
+      "answer": "Selected Hollywood Bowl centres in the UK offer a separate Halal menu covering beef burgers, cheeseburgers, chicken burgers, bockwurst hot dogs, and kids' meals. Hollywood Bowl notes that Halal items may not be cooked on separate equipment from non-Halal items."
+    },
+    {
+      "question": "How much are cocktails and pints at Hollywood Bowl?",
+      "answer": "House cocktails such as the Movie Star Martini, Classic Mojito, and Strike! cost £5.95–£6.45 (or £9.50–£9.70 for a sharing serve). Draught pints range from £4.05–£4.85 for Carling up to £5.10–£6.15 for Corona, and 4-pint pitchers start around £15.00."
+    },
+    {
+      "question": "Are calories listed on the Hollywood Bowl UK menu?",
+      "answer": "Yes. Hollywood Bowl publishes full UK calorie counts on its diner menus — for example, the Beef Burger & Fries is 1,140 kcal, Chicken Burger & Fries is 995 kcal, Plant-Based Burger & Fries is 950 kcal, and Kids' Chicken Nuggets & Fries is 350 kcal."
+    }
+  ],
+  "locations": {
+    "summary": "Hollywood Bowl operates over 75 tenpin bowling centres across England, Scotland, and Wales, typically located in major leisure parks and shopping centres such as The O2, Lakeside, Trafford, and Cardiff Red Dragon Centre. Most sites open from 9am–10am until 11pm–midnight.",
+    "branches": [
+      "Hollywood Bowl at The O2 — Peninsula Square, Greenwich, London, SE10 0DX",
+      "Hollywood Bowl Lakeside — The Quay, Intu Lakeside, West Thurrock, RM20 2AD",
+      "Hollywood Bowl Birmingham Resorts World — Pendigo Way, Birmingham, B40 1PU",
+      "Hollywood Bowl Cardiff Red Dragon — Hemingway Road, Cardiff, CF10 4JY",
+      "Hollywood Bowl Bradford — Leisure Exchange, Vicar Lane, Bradford, BD1 5LD",
+      "Hollywood Bowl Glasgow Springfield Quay — Paisley Road, Glasgow, G5 8NP"
+    ]
+  },
+  "relatedSlugs": [
+    "tenpin",
+    "lane7",
+    "gravity-active",
+    "puttshack",
+    "odeon",
+    "five-guys"
+  ],
+  "sources": [
+    "https://assets.hollywoodbowlgroup.co.uk/m/52d330b651cd3c45/original/HWB-Menu_Lakeside_WEB.pdf",
+    "https://assets.hollywoodbowlgroup.co.uk/m/7b902d1965fd09ee/original/HWB-Diner-Menu-A4-BRADFORD.pdf",
+    "https://www.hollywoodbowl.co.uk/offers"
+  ],
+  "stats": {
+    "totalItems": 31,
+    "totalSections": 5,
+    "minPrice": 2.59,
+    "maxPrice": 30,
+    "avgMainPrice": 7.59,
+    "avgCalories": 1079,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 17,
+    "veganCount": 7,
+    "gfCount": 6
+  }
+}

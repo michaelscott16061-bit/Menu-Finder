@@ -1,0 +1,519 @@
+{
+  "slug": "flight-club",
+  "legacySlug": null,
+  "name": "Flight Club",
+  "cuisine": "Bowling & Entertainment",
+  "cuisineSlug": "entertainment",
+  "subCuisines": [
+    "Social Darts Bar",
+    "Sourdough Pizza Paddles",
+    "Bottomless Brunch & Cocktails"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£28–£48",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Flight Club UK Menu, Prices & Brunch Social (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Flight Club UK menu with verified GBP prices for sourdough pizza paddles, sharing plates, Brunch Social bottomless packages, cocktails & trophies.",
+  "summary": "Flight Club is the UK's original Social Darts® bar group, blending vintage fairground decor with semi-private oches and full table service delivered straight to your playing area. The 2026 kitchen menu centres on sourdough sharing pizza paddles (£17–£19 for two), sliders, tacos, skewers, boneless wings (£9–£11), and the £50 Social Platter for four. At weekends, the two-hour Brunch Social (from £33 regional / £38 London) pairs bottomless pizza with a bottle of Prosecco or four beers per guest and an hour of darts, backed by £10.75–£12.75 cocktails and £45 sharing Trophy Cocktails.",
+  "sections": [
+    {
+      "id": "brunch-social-and-group-packages",
+      "title": "Brunch Social & Food/Drink Packages",
+      "description": "All-in weekend Brunch Social tickets plus pre-orderable sharing packages for groups of 2+ and 10+ (a 12.5% discretionary service charge applies).",
+      "items": [
+        {
+          "name": "Brunch Social (2 Hours: Bottomless Pizza, Fizz/Beer & Darts)",
+          "description": "Weekend 2-hour session (1 hour Social Darts + 1 hour bar table) with bottomless sourdough pizza paddles and a bottle of Prosecco, 4 beers, or 0% alternative per guest (from £33 regional / £38 London).",
+          "priceText": "£33.00–£38.00",
+          "priceMin": 33,
+          "priceMax": 38,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Bottomless",
+            "Weekend"
+          ]
+        },
+        {
+          "name": "Wine & Pizza / Beer & Pizza Package (For 2)",
+          "description": "One bottle of house wine or bucket of 6 beers (Heineken, Madrí, or Heineken 0.0) paired with a sharing sourdough pizza paddle (Social Darts booked separately).",
+          "priceText": "£40.00",
+          "priceMin": 40,
+          "priceMax": 40,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Combo"
+          ]
+        },
+        {
+          "name": "The Rookie Group Package (10+ Guests, per person)",
+          "description": "2 beers, half a bottle of house wine, or 2 soft drinks per guest, plus 5 canapés (wings, sticks, tacos, sliders, corn ribs), sharing pizzas, and desserts (vegan version available).",
+          "priceText": "£40.00",
+          "priceMin": 40,
+          "priceMax": 40,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Group package",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "The Pro Group Package (10+ Guests, per person)",
+          "description": "Prosecco reception plus 4 beers, 1 bottle of house wine, or 4 soft drinks per guest, 8 canapés, sharing pizzas, and trio of desserts.",
+          "priceText": "£60.00",
+          "priceMin": 60,
+          "priceMax": 60,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Group package"
+          ]
+        },
+        {
+          "name": "The Champion Group Package (10+ Guests, per person)",
+          "description": "Champagne reception, 4 beers or 1 bottle of premium wine per guest, a Trophy Cocktail for the winner(s), 8 canapés, sharing pizzas, and trio of desserts.",
+          "priceText": "£75.00",
+          "priceMin": 75,
+          "priceMax": 75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Group package",
+            "Premium"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sourdough-pizza-paddles",
+      "title": "Sourdough Sharing Pizza Paddles",
+      "description": "Served on wooden paddles designed for 2 people to share; non-gluten-containing bases and plant-based cheese available on request. Add crust dips (£2 each or 3 for £5).",
+      "items": [
+        {
+          "name": "Margherita Pizza Paddle",
+          "description": "Tomato sauce, mozzarella, and basil oil (vegan cheese available on request).",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Veggie Feast Pizza Paddle",
+          "description": "Mushrooms, courgettes, peppers, onions, sweetcorn, and pesto.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Pepperoni Pizza Paddle",
+          "description": "Tomato sauce, mozzarella, and generous pepperoni slices.",
+          "priceText": "£19.00",
+          "priceMin": 19,
+          "priceMax": 19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Meat Feast Pizza Paddle",
+          "description": "Spicy beef, bacon, pepperoni, peppers, onions, and jalapeños.",
+          "priceText": "£19.00",
+          "priceMin": 19,
+          "priceMax": 19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Three Piggies Pizza Paddle",
+          "description": "Pulled pork, bacon, crispy pork belly, onions, and smoky BBQ sauce.",
+          "priceText": "£19.00",
+          "priceMin": 19,
+          "priceMax": 19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Tandoori Chicken Pizza Paddle",
+          "description": "Spiced tandoori chicken, red onions, tamarind, mint yoghurt, and crushed poppadom (25p donated to the Yellow Ball Foundation).",
+          "priceText": "£19.00",
+          "priceMin": 19,
+          "priceMax": 19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sharing-plates-and-small-bites",
+      "title": "Sharing Platters, Sliders, Tacos & Wings",
+      "description": "Oche-friendly finger food (2 per portion on sliders, tacos, and sticks; 6 per portion on boneless chicken or cauliflower wings).",
+      "items": [
+        {
+          "name": "Social Platter (For 4 to Share)",
+          "description": "Cheesy garlic bread bites, peri-peri chicken sticks, Korean chicken sliders, crispy cod tacos, and Padrón peppers.",
+          "priceText": "£50.00",
+          "priceMin": 50,
+          "priceMax": 50,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Smashed Beef or BBQ Pulled Pork Sliders (2)",
+          "description": "Two mini brioche sliders: smashed beef with cheese, pickles, and burger sauce, or BBQ pulled pork with house slaw (Korean Chicken £10; Halloumi V £9).",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tacos (Crispy Cod / Spicy Chicken / Corn & Mushroom)",
+          "description": "Two filled tacos: Corn & Mushroom (VG, GF £9), Crispy Cod or Spicy Chicken (GF £10), or Chipotle Steak with chimichurri (GF £11).",
+          "priceText": "£9.00–£11.00",
+          "priceMin": 9,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Boneless Chicken or Cauliflower Wings (6)",
+          "description": "Six crispy boneless chicken or vegetarian cauliflower wings tossed in Buffalo, Korean BBQ, Garlic & Herb, or Sweet Chilli.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sharing Nachos",
+          "description": "Tortilla chips topped with melted cheese, guacamole, tomato salsa, candied jalapeños, and sour cream.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Loaded Tandoori Fries / Truffle Fries",
+          "description": "Truffle fries with truffle mayo, Parmesan, and chives (£8.00) or Loaded Tandoori Chicken Fries with tamarind and mint yoghurt (£10.00).",
+          "priceText": "£8.00–£10.00",
+          "priceMin": 8,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Padrón Peppers / Corn Ribs / Skin-On Fries",
+          "description": "Vegan non-gluten-containing sides: Skin-On or Waffle Fries (£5.00), Sea Salt Padrón Peppers (£8.00), or Spicy Mayo Corn Ribs (£8.00).",
+          "priceText": "£5.00–£8.00",
+          "priceMin": 5,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Warm Sugar Doughnuts / Rocky Road Brownies",
+          "description": "Warm mini sugar doughnuts with toffee apple sauce (6 for £7 / 12 for £12) or non-gluten Rocky Road Brownies (£7.00).",
+          "priceText": "£7.00–£12.00",
+          "priceMin": 7,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sweet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cocktails-trophies-and-bar",
+      "title": "Signature Cocktails, Trophy Cups & Bar Drinks",
+      "description": "Regional UK September 2026 bar pricing (London City venues are typically £0.50–£1.50 higher per drink).",
+      "items": [
+        {
+          "name": "Signature Cocktails (Salted Caramel Espresso Martini / Fairground Old Fashioned / Lady Luck)",
+          "description": "House serves including Bakewell Sour and Salted Caramel Espresso Martini (£11.25), Fairground Old Fashioned, Lady Luck, and A Little Bit Lychee (£11.75), or Raspberry Rose with Champagne (£12.75).",
+          "priceText": "£11.25–£12.75",
+          "priceMin": 11.25,
+          "priceMax": 12.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Signature Margaritas (Passion Fruit Picante / Hot Tropic / Coco-Rita)",
+          "description": "Tequila margaritas with Casamigos or Patrón: Coco-Rita and Matilda's (£11.75), Passion Fruit Picante (£12.00), or Hot Tropic and Cactus Flower (£12.75).",
+          "priceText": "£11.75–£12.75",
+          "priceMin": 11.75,
+          "priceMax": 12.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cocktail Slushies (Paradise Margarita / Watermelon Crush)",
+          "description": "Frozen fairground slushie cocktails made with Casamigos/Mezcal or Ketel One and rosé.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Sharing Trophy Cocktails (Serves 4)",
+          "description": "Served in Flight Club's signature gleaming trophy cup to toast the oche winner: Triumphant Trophy (vodka, Chambord, Old Mout) or Champions' Cup (rum, passion fruit, Prosecco).",
+          "priceText": "£45.00",
+          "priceMin": 45,
+          "priceMax": 45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Draught Pints (Amstel / Inch's / Moretti / Beavertown Neck Oil / Guinness)",
+          "description": "Amstel (£5.90), Inch's Cider (£6.30), Heineken (£6.60), or Birra Moretti, Brixton Reliance, Beavertown Neck Oil, and Guinness (£6.95).",
+          "priceText": "£5.90–£6.95",
+          "priceMin": 5.9,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "House Wine & Prosecco",
+          "description": "175ml house wine from £6.20 (£24.50 bottle) and La Cavea Prosecco Spumante Brut (£7.60 for 125ml / £34.00 bottle).",
+          "priceText": "£6.20–£34.00",
+          "priceMin": 6.2,
+          "priceMax": 34,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Mocktails & 0% Spritzes",
+          "description": "Spring Passion (£7.00), Seedlip/Three Spirit/Trip CBD mocktails (£8.00), Vita 0.5% Spritz (£9.00), or Lucky Saint / Guinness 0.0% (£5.50–£6.10).",
+          "priceText": "£5.50–£9.00",
+          "priceMin": 5.5,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Zero alcohol"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "brunch-social-value",
+      "title": "Is Flight Club's Brunch Social Worth It?",
+      "paragraphs": [
+        "Flight Club's weekend Brunch Social (from £33pp in regional cities like Liverpool, Manchester, and Birmingham, and from £38pp in London venues like Victoria and Shoreditch) is widely considered one of the strongest-value bottomless packages in the UK competitive socialising market. Each guest gets a full bottle of Prosecco (or four bottles of beer, or 0% equivalents), continuous sourdough pizza paddles throughout the two-hour session, and an hour of Social Darts®.",
+        "If you visit outside brunch hours, ordering à la carte is straightforward: as a rule of thumb, Flight Club recommends one £17–£19 pizza paddle between two guests and one £50 Social Platter between four, alongside a £45 Trophy Cocktail for the winning team. Keep in mind that a 12.5% discretionary service charge is added to bills and pre-booked packages."
+      ],
+      "bullets": [
+        "Brunch Social runs every weekend (12pm and 2:30pm sessions) from £33 regional / £38 London.",
+        "Each brunch guest chooses a full bottle of Prosecco, 4 beers, or 0% Prosecco/beer alongside bottomless pizza.",
+        "For pairs visiting midweek, the £40 Wine & Pizza or Beer & Pizza bundle beats à la carte pricing.",
+        "Strictly 18+ venue policy; outside food and drink are not permitted."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegan, Gluten-Free & Low/No Alcohol Options",
+      "paragraphs": [
+        "Flight Club is notably accommodating for mixed dietary groups. Almost all tacos, wings, and sides carry NGC (non-gluten-containing) options, gluten-free pizza bases and vegan cheese are available on request (including during Brunch Social), and every 10+ group package has a dedicated vegan equivalent.",
+        "The bar also stocks one of the deepest low-and-no lists in the sector, including Oddbird 0.5% Prosecco (£6.50 glass / £32 bottle), Trip CBD-infused mocktails, Athletic Brewing 0.5% IPA, Lucky Saint, and Guinness 0.0%."
+      ],
+      "bullets": [
+        "Dedicated vegan group packages (The Rookie £40pp, The Pro £60pp, The Champion £75pp) mirror standard tiers.",
+        "Non-gluten-containing pizza bases and plant-based cheese available on all sharing pizzas.",
+        "Over a dozen 0% beers, ciders, spirits, and botanical mocktails."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is Flight Club Brunch Social in the UK in 2026?",
+      "answer": "Flight Club's 2-hour weekend Brunch Social starts from £33 per person at regional UK venues (such as Liverpool, Manchester, Cardiff, and Birmingham) and from £38 per person in London (Victoria, Shoreditch, Bloomsbury, Islington). It includes 1 hour of Social Darts, bottomless pizza paddles, and a bottle of Prosecco or 4 beers per guest."
+    },
+    {
+      "question": "How much are sourdough pizza paddles at Flight Club?",
+      "answer": "Sharing sourdough pizza paddles (designed for 2 people) cost £17.00 for Margherita, £18.00 for Veggie Feast, and £19.00 for Pepperoni, Meat Feast, Three Piggies, Tandoori Chicken, or Carbonara. Crust dips are £2 each or 3 for £5."
+    },
+    {
+      "question": "How much are cocktails and Trophy Cocktails at Flight Club?",
+      "answer": "Regional UK signature cocktails and margaritas cost £11.25–£12.75, spritzes are £10.75–£11.25, cocktail slushies are £11.00, and sharing Trophy Cocktails (serving 4 people) cost £45.00. London City venues are typically £0.50–£1.50 more per drink."
+    },
+    {
+      "question": "Does Flight Club add a service charge?",
+      "answer": "Yes. Flight Club adds a discretionary 12.5% service charge to food and drink bills and pre-booked group packages."
+    },
+    {
+      "question": "Are under-18s allowed in Flight Club?",
+      "answer": "No — Flight Club UK venues operate a strict 18+ policy at all times and ID may be required on entry."
+    }
+  ],
+  "locations": {
+    "summary": "Flight Club operates over a dozen UK venues across London (Shoreditch, Bloomsbury, Victoria, Islington), Manchester, Birmingham, Bristol, Leeds, Cardiff, Liverpool, Edinburgh, Glasgow, and Oxford.",
+    "branches": [
+      "Flight Club Shoreditch (Original) — 2A Worship Street, London, EC2A 2AH",
+      "Flight Club Victoria — 6 Sir Simon Milton Square, London, SW1E 5DJ",
+      "Flight Club Manchester — Ship Canal House, 98 King Street, Manchester, M2 4WU",
+      "Flight Club Birmingham — 13 Temple Street, Birmingham, B2 5BN",
+      "Flight Club Bristol — 41 Corn Street, Bristol, BS1 1HT",
+      "Flight Club Liverpool — 5 Kenyons Steps, Chavasse Park, Liverpool ONE, L1 3DF"
+    ]
+  },
+  "relatedSlugs": [
+    "boom-battle-bar",
+    "puttshack",
+    "lane7",
+    "junkyard-golf-club",
+    "topgolf",
+    "hollywood-bowl"
+  ],
+  "sources": [
+    "https://static.designmynight.com/uploads/2026/04/FC-Food-Menu-April-20267.pdf",
+    "https://static.designmynight.com/uploads/2026/10/flight-club-regional-drinks-menu-sept2026a1.pdf",
+    "https://media.flightclubdarts.com/media/flight-club-packages-menu.pdf",
+    "https://flightclubdarts.com/uk/brunch/"
+  ],
+  "stats": {
+    "totalItems": 26,
+    "totalSections": 4,
+    "minPrice": 5,
+    "maxPrice": 75,
+    "avgMainPrice": 21.79,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 11,
+    "veganCount": 3,
+    "gfCount": 5
+  }
+}

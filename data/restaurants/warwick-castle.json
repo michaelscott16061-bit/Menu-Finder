@@ -1,0 +1,620 @@
+{
+  "slug": "warwick-castle",
+  "legacySlug": null,
+  "name": "Warwick Castle",
+  "cuisine": "Attractions",
+  "cuisineSlug": "attractions",
+  "subCuisines": [
+    "Castle & Heritage Dining",
+    "Afternoon Tea",
+    "British Café",
+    "Family Buffet"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£22",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Warwick Castle Menu, Prices & Picnic Guide UK (2026) | MenuFinder",
+  "metaDescription": "Explore Warwick Castle 2026 dining outlets and GBP prices across The Undercroft Café, Conservatory Tea House, Coach House kiosks, Knight's Table buffet & picnic rules.",
+  "summary": "Warwick Castle offers historic and family-friendly dining across its 64-acre Warwickshire estate, including the vaulted 14th-century Undercroft Café for grab-and-go sandwiches, Cornish pasties, and hot snacks, the 1786 Conservatory Tea House overlooking the Peacock Garden for pre-booked Afternoon Tea (£19.95pp) and loose-leaf teas (£3.95), plus seasonal Courtyard Refreshments, Coach House Fish & Chips, jacket potato and hot dog kiosks (£5.00–£7.50), and The Knight's Table buffet (£26.75 adult / £15.75 child) for overnight guests. Outside picnics are warmly welcomed across the castle grounds, with free water refill stations on site.",
+  "sections": [
+    {
+      "id": "undercroft-cafe",
+      "title": "The Undercroft Café (Sandwiches, Pasties & Light Bites)",
+      "description": "Hidden in the castle's 14th-century vaulted lower level (note: stairs only, not wheelchair accessible), serving takeaway and sit-in sandwiches, hot pasties, pastries, and Costa Coffee.",
+      "items": [
+        {
+          "name": "Traditional Cornish Pasty",
+          "description": "Baked shortcrust pastry filled with seasoned beef, potato, swede, and onion, served hot from the Undercroft counter.",
+          "priceText": "£5.95–£6.50",
+          "priceMin": 5.95,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Undercroft Café",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese & Onion Pasty",
+          "description": "Warm vegetarian pastry filled with mature cheddar, potato, and caramelised onion.",
+          "priceText": "£5.75–£6.25",
+          "priceMin": 5.75,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Undercroft Café"
+          ]
+        },
+        {
+          "name": "Deli Sandwiches & Baguettes",
+          "description": "Pre-packed and fresh grab-and-go sandwiches and baguettes including mature cheddar, Wiltshire ham, tuna mayonnaise, and vegan fillings (pre-packaged gluten-free options available).",
+          "priceText": "£6.00–£7.00",
+          "priceMin": 6,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Undercroft Café",
+            "Vegetarian option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Jumbo Pork Sausage Roll",
+          "description": "Flaky puff pastry sausage roll served warm or ambient for exploring the castle courtyard.",
+          "priceText": "£4.50–£4.95",
+          "priceMin": 4.5,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Undercroft Café"
+          ]
+        },
+        {
+          "name": "Vegan Sausage Roll",
+          "description": "Plant-based seasoned roll wrapped in golden puff pastry.",
+          "priceText": "£4.50–£4.95",
+          "priceMin": 4.5,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "Undercroft Café"
+          ]
+        },
+        {
+          "name": "Soup of the Day with Bread Roll",
+          "description": "Seasonal hot soup served with a warm crusty roll and butter.",
+          "priceText": "£6.50–£6.95",
+          "priceMin": 6.5,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Undercroft Café"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coach-house-courtyard-and-kiosks",
+      "title": "Coach House, Courtyard & Seasonal Hot Food Outlets",
+      "description": "Seasonal hot food stalls, Courtyard Refreshments, Strips & Wings, and the Fish & Chips takeaway across the central courtyard and castle grounds (availability varies by season and peak dates).",
+      "items": [
+        {
+          "name": "Traditional Cod & Chips",
+          "description": "Freshly cooked battered cod fillet served with chunky chips and tartare sauce from the seasonal Fish & Chips outlet.",
+          "priceText": "£12.95–£14.50",
+          "priceMin": 12.95,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Fish & Chips",
+            "Seasonal",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Burger",
+          "description": "Breaded chicken fillet burger in a soft bun with lettuce and mayo, available at seasonal courtyard outlets.",
+          "priceText": "£11.50–£12.50",
+          "priceMin": 11.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Strips & Wings",
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Chicken Strips & Fries",
+          "description": "Crispy chicken breast strips served with skin-on fries and dipping sauce.",
+          "priceText": "£11.50–£12.95",
+          "priceMin": 11.5,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Strips & Wings",
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Baked Jacket Potato (Plain or with Topping)",
+          "description": "Oven-baked jacket potato (£5.50 plain; add £2.00 per topping such as grated cheddar, baked beans, or tuna mayo).",
+          "priceText": "£5.50–£7.50",
+          "priceMin": 5.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Courtyard Kiosk",
+            "Value"
+          ]
+        },
+        {
+          "name": "Castle Hot Dog",
+          "description": "Classic hot dog served in a soft roll with ketchup or mustard from the outdoor food stalls.",
+          "priceText": "£5.00–£5.95",
+          "priceMin": 5,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Courtyard Kiosk",
+            "Value"
+          ]
+        },
+        {
+          "name": "All-You-Can-Eat Pizza & Pasta Buffet (Adult)",
+          "description": "Seasonal family buffet offering freshly baked pizzas, pasta dishes, and salad (availability varies on peak/event dates).",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Coach House",
+            "Buffet",
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Loaded Courtyard Chips",
+          "description": "Portion of crispy chips topped with melted cheese or curry sauce.",
+          "priceText": "£4.50–£5.95",
+          "priceMin": 4.5,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Courtyard Refreshments"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conservatory-tea-house",
+      "title": "The Conservatory Tea House (Afternoon Tea & Cakes)",
+      "description": "Built in 1786 in the Peacock Garden with step-free ramp access, indoor and outdoor tables, loose-leaf teas, cream teas, and pre-bookable three-tier Afternoon Tea.",
+      "items": [
+        {
+          "name": "Traditional Afternoon Tea (Per Person)",
+          "description": "Pre-bookable three-tier tea with cucumber, Wiltshire ham, egg mayo, and Coronation chicken finger sandwiches, handmade fruit scone with clotted cream and Tiptree strawberry jam, sweet treats, and loose-leaf tea. Requires castle entry ticket (combined entry + Afternoon Tea package £59.00pp).",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Conservatory Tea House",
+            "Pre-bookable",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Conservatory Cream Tea",
+          "description": "Handmade sultana scone served with Cornish clotted cream, Tiptree strawberry jam, and a pot of loose-leaf tea.",
+          "priceText": "£8.50–£9.50",
+          "priceMin": 8.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Conservatory Tea House",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Earl Grey Lemon Drizzle Cake",
+          "description": "Zingy lemon sponge infused with floral Earl Grey tea notes and drizzled with lemon curd.",
+          "priceText": "£4.25–£4.75",
+          "priceMin": 4.25,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Conservatory Tea House"
+          ]
+        },
+        {
+          "name": "Three-Layer Red Velvet or Chocolate Fudge Cake",
+          "description": "Indulgent three-layer sponge layered with chocolate fudge buttercream or white chocolate frosting.",
+          "priceText": "£4.50–£4.95",
+          "priceMin": 4.5,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Conservatory Tea House"
+          ]
+        },
+        {
+          "name": "Cherry & Almond Layer Cake",
+          "description": "Three layers of almond sponge with cherry filling, almond fudge icing, chocolate crumb, and flaked almonds.",
+          "priceText": "£4.50–£4.95",
+          "priceMin": 4.5,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Conservatory Tea House"
+          ]
+        },
+        {
+          "name": "Pot of Loose-Leaf Tea (10 Blends)",
+          "description": "Choice of 10 loose-leaf blends including English Breakfast, Earl Grey, French Earl Grey, Chai, Morning Sunrise, Lemongrass & Ginger, Green Rose, Peppermint, or Chamomile.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Conservatory Tea House",
+            "Hot drink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knights-table-and-tavern",
+      "title": "Knight's Village: The Knight's Table & Knight's Tavern",
+      "description": "Evening and overnight dining at the Warwick Castle Hotel and Knight's Village (lodges & glamping). Breakfast is included with overnight stays; dinner is booked separately.",
+      "items": [
+        {
+          "name": "The Knight's Table Carvery Dinner Buffet (Adult)",
+          "description": "All-you-can-eat evening carvery buffet featuring roast meats, vegetarian mains, seasonal sides, salads, and desserts with roaming castle knights (1-hour table slot; advance booking recommended).",
+          "priceText": "£26.75",
+          "priceMin": 26.75,
+          "priceMax": 26.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Knight's Table",
+            "Buffet",
+            "Short Breaks"
+          ]
+        },
+        {
+          "name": "The Knight's Table Carvery Dinner Buffet (Child 3–12)",
+          "description": "All-you-can-eat evening buffet for children aged 3–12 with child-friendly favourites and desserts (children under 3 eat free).",
+          "priceText": "£15.75",
+          "priceMin": 15.75,
+          "priceMax": 15.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Knight's Table",
+            "Kids",
+            "Short Breaks"
+          ]
+        },
+        {
+          "name": "Knight's Tavern Pub Mains",
+          "description": "Lower-cost pub-style evening dining alternative at the Knight's Tavern serving burgers, pies, and comfort classics.",
+          "priceText": "£6.00–£12.00",
+          "priceMin": 6,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Knight's Tavern",
+            "Short Breaks",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-meals",
+      "title": "Kids' Meals & Lunch Boxes",
+      "description": "Family-friendly children's options available across castle cafés, seasonal buffets, and the Knight's Tavern.",
+      "items": [
+        {
+          "name": "Kids' Picnic Lunch Box",
+          "description": "Child-sized sandwich (ham or cheese), crisps, sweet treat or fruit, and a juice carton or water.",
+          "priceText": "£5.95–£6.95",
+          "priceMin": 5.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Undercroft Café"
+          ]
+        },
+        {
+          "name": "Kids' Pizza & Pasta Buffet",
+          "description": "All-you-can-eat pizza and pasta buffet portion for children when the seasonal buffet is open.",
+          "priceText": "£7.00–£7.50",
+          "priceMin": 7,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Buffet"
+          ]
+        },
+        {
+          "name": "Kids' Chicken Nuggets or Mini Fish & Chips",
+          "description": "Child-sized portion of crispy chicken nuggets or battered fish bites with chips.",
+          "priceText": "£6.50–£7.95",
+          "priceMin": 6.5,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Seasonal"
+          ]
+        },
+        {
+          "name": "Knight's Tavern Kids' Meal",
+          "description": "Pub-style children's main served in the Knight's Tavern for overnight guests.",
+          "priceText": "£5.20–£6.50",
+          "priceMin": 5.2,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Knight's Tavern",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-snacks-and-drinks",
+      "title": "Costa Coffee, Drinks & Treats",
+      "description": "Hot drinks, bottled soft drinks, and ice creams served across castle cafés and Courtyard Refreshments.",
+      "items": [
+        {
+          "name": "Costa Coffee Americano",
+          "description": "Freshly brewed Costa Coffee Americano served in the Undercroft Café and Courtyard outlets.",
+          "priceText": "£3.80–£4.20",
+          "priceMin": 3.8,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Costa Coffee",
+            "Hot drink"
+          ]
+        },
+        {
+          "name": "Costa Coffee Latte or Cappuccino",
+          "description": "Barista-made Costa Coffee latte or cappuccino (oat/soya milk alternatives available on request).",
+          "priceText": "£4.20–£4.75",
+          "priceMin": 4.2,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Costa Coffee",
+            "Hot drink"
+          ]
+        },
+        {
+          "name": "Costa Hot Chocolate",
+          "description": "Rich hot chocolate, with optional whipped cream and marshmallows.",
+          "priceText": "£4.25–£4.95",
+          "priceMin": 4.25,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Costa Coffee",
+            "Hot drink"
+          ]
+        },
+        {
+          "name": "Bottled Soft Drinks & Water",
+          "description": "500ml Coca-Cola, Diet Coke, Fanta, Sprite, or still/sparkling spring water.",
+          "priceText": "£2.75–£3.60",
+          "priceMin": 2.75,
+          "priceMax": 3.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Cold drink"
+          ]
+        },
+        {
+          "name": "Scooped Ice Cream or Wall's Lolly",
+          "description": "Ice cream cones, tubs, and lollies from the Conservatory Tea House and seasonal grounds kiosks.",
+          "priceText": "£3.00–£4.50",
+          "priceMin": 3,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Treat"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "warwick-castle-outlets-overview",
+      "title": "On-Site Dining Outlets at Warwick Castle",
+      "paragraphs": [
+        "Because Warwick Castle is operated by Merlin Entertainments across a historic 64-acre estate, food options shift slightly between quiet winter weekdays and peak school holiday weekends. Year-round anchors include The Undercroft Café (tucked beneath the castle in the 14th-century vaulted cellars) and The Conservatory Tea House in the Peacock Garden, which offers step-free ramp access, indoor/outdoor seating, and pre-bookable Afternoon Tea.",
+        "During peak periods and summer shows, Courtyard Refreshments, the Fish & Chips takeaway, Strips & Wings, and outdoor jacket potato and hot dog kiosks open around the central courtyard and Pageant Field. Overnight guests staying in the Warwick Castle Hotel, Woodland Lodges, or Medieval Glamping dine in The Knight's Table carvery buffet or the lower-priced Knight's Tavern."
+      ],
+      "bullets": [
+        "The Undercroft Café: Historic medieval setting for pasties, sandwiches, soup, and Costa Coffee — note that it is accessed by stairs and is not wheelchair accessible.",
+        "The Conservatory Tea House: Step-free accessible tea house with Peacock Garden views, £3.95 pots of loose-leaf tea, homemade cakes, and £19.95pp pre-booked Afternoon Tea.",
+        "Courtyard & Coach House Kiosks: Best for quick hot bites like £5.50–£7.50 jacket potatoes, £5.00 hot dogs, and seasonal fish and chips."
+      ]
+    },
+    {
+      "id": "picnic-policy-and-saving-tips",
+      "title": "Warwick Castle Picnic Policy, Water Refills & Budget Tips",
+      "paragraphs": [
+        "Warwick Castle explicitly welcomes visitors to bring their own picnics into the 64 acres of castle grounds and gardens. Popular picnic spots include the riverside lawns near the bridge to River Island (with dramatic views up to the Great Hall) and the benches around Pageant Field. However, outside food and drink are not allowed inside the castle's restaurants, indoor cafes, or historic interiors (such as the Great Hall and State Rooms).",
+        "Indoor seating across the castle is relatively limited on rainy days, so packing waterproofs or eating an early lunch before 12:00pm helps you avoid peak queues. Free drinking water bottle refill stations are located next to Strips & Wings and on the bridge leading over to River Island."
+      ],
+      "bullets": [
+        "Bring reusable water bottles and top up for free by Strips & Wings or on the River Island bridge.",
+        "If buying hot food on site, jacket potatoes (£5.50 + £2.00 toppings) and hot dogs (£5.00) are much better value than £6.00–£7.00 pre-packed sandwiches.",
+        "Staying overnight? The Knight's Tavern pub menu (kids from £5.20, adults £6.00–£12.00) costs less than half the £26.75 adult / £15.75 child Knight's Table buffet.",
+        "Merlin Annual Pass holders can check their pass tier for on-site food and beverage discounts (up to 10%–20% depending on pass level)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you bring a picnic to Warwick Castle?",
+      "answer": "Yes. Guests are welcome to bring their own picnics to enjoy across Warwick Castle's 64 acres of grounds, lawns, and outdoor picnic benches (including the scenic riverside area near the bridge). Outside food cannot be eaten inside the castle's restaurants or indoor historic buildings."
+    },
+    {
+      "question": "Are there free water refill stations at Warwick Castle?",
+      "answer": "Yes. Warwick Castle provides free water bottle refill stations next to the Strips & Wings outlet and on the bridge over to River Island during the main season."
+    },
+    {
+      "question": "How much is Afternoon Tea at Warwick Castle's Conservatory Tea House?",
+      "answer": "Traditional Afternoon Tea in The Conservatory Tea House is £19.95 per person (finger sandwiches, fruit scone with clotted cream and Tiptree jam, sweet treats, and loose-leaf tea). You must also hold a valid castle entry ticket — combined Castle Entry + Afternoon Tea packages are around £59 per person and must be pre-booked."
+    },
+    {
+      "question": "How much does dinner at The Knight's Table cost?",
+      "answer": "For overnight guests at Warwick Castle Hotel, Woodland Lodges, and Glamping, breakfast is included in the room rate, while the evening carvery buffet at The Knight's Table costs £26.75 for adults and £15.75 for children aged 3–12 (under 3s eat free). The Knight's Tavern offers a cheaper pub menu with kids' meals from £5.20."
+    },
+    {
+      "question": "Is The Undercroft Café wheelchair accessible?",
+      "answer": "No. Because The Undercroft Café is located in the historic 14th-century lower cellars of the castle, it is not accessible to wheelchairs and can feel crowded at peak times. The Conservatory Tea House (via ramp) and Courtyard Refreshments (step-free) are the best accessible dining options."
+    }
+  ],
+  "locations": {
+    "summary": "Warwick Castle is a single-site Merlin Entertainments historic castle and short-break resort in Warwick, Warwickshire, with paid on-site car parks (Stratford Road Car Park £6.00 all day; Stable Car Park £10.00 all day).",
+    "branches": [
+      "Warwick Castle, Castle Lane, Warwick, Warwickshire, CV34 6AH — Undercroft Café, Conservatory Tea House, Courtyard Refreshments, Coach House & Knight's Village."
+    ]
+  },
+  "relatedSlugs": [
+    "alton-towers",
+    "legoland-windsor",
+    "drayton-manor",
+    "english-heritage-cafes"
+  ],
+  "sources": [
+    "https://www.warwick-castle.com/plan-your-day/before-you-arrive/places-to-eat/",
+    "https://www.warwick-castle.com/media/h1sn4w34/conservatory-tea-house-menu.pdf",
+    "https://support.warwick-castle.com/hc/en-us/articles/360001973291-Can-I-bring-a-picnic",
+    "https://support.warwick-castle.com/hc/en-us/articles/360030695492-Do-you-have-Water-Fountains-available",
+    "https://www.warwick-castle.com/short-breaks/discover/eating-with-us/"
+  ],
+  "stats": {
+    "totalItems": 31,
+    "totalSections": 6,
+    "minPrice": 2.75,
+    "maxPrice": 26.75,
+    "avgMainPrice": 10.59,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 15,
+    "veganCount": 4,
+    "gfCount": 4
+  }
+}

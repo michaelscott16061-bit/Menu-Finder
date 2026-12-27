@@ -1,0 +1,603 @@
+{
+  "slug": "john-lewis-place-to-eat",
+  "legacySlug": null,
+  "name": "John Lewis (The Place to Eat)",
+  "cuisine": "Retail & In-Store Cafés",
+  "cuisineSlug": "retail-and-in-store-cafes",
+  "subCuisines": [
+    "Department Store Restaurant",
+    "British Café",
+    "Afternoon Tea & Coffee"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£11–£18",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "John Lewis The Place to Eat & Platter Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Browse the 2026 John Lewis The Place to Eat (and new Platter by John Lewis) menu with UK GBP prices for Full English breakfast, fish & chips, pies, deli baguettes, cream tea, kids' meals, and barista coffee.",
+  "summary": "Located inside John Lewis & Partners department stores across the UK, The Place to Eat (which began transitioning to the refreshed 'Platter by John Lewis' concept in partnership with Benugo across 32 stores in 2026) offers bright, spacious dining from morning to late afternoon. Expect cooked breakfasts until 11:30 AM, hot British mains like battered cod and chips, pies, and curries from 12:00 PM, plus freshly made deli sandwiches, hand-stretched pizzas in Platter sites, scones, cream teas, and single-origin barista coffee.",
+  "sections": [
+    {
+      "id": "breakfast-and-morning-bites",
+      "title": "Breakfast & Morning Bites (Until 11:30 AM)",
+      "description": "Served daily until 11:30 AM (timings vary slightly by store). Ingredients feature British free-range eggs, dry-cured bacon, and Waitrose-quality produce.",
+      "items": [
+        {
+          "name": "Full English Breakfast",
+          "description": "British pork sausages, dry-cured smoked bacon, free-range egg, grilled tomato, flat mushroom, hash brown, baked beans, and toast.",
+          "priceText": "£10.95–£11.95",
+          "priceMin": 10.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Vegetarian Full Breakfast",
+          "description": "Vegetarian sausages, free-range egg, grilled tomato, field mushroom, hash brown, baked beans, and buttered toast.",
+          "priceText": "£10.50–£11.50",
+          "priceMin": 10.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Smoked Bacon or Sausage Breakfast Brioche Roll",
+          "description": "Warm glazed brioche roll filled with dry-cured bacon or British pork sausage (add a free-range egg for +£1.25).",
+          "priceText": "£5.50–£6.25",
+          "priceMin": 5.5,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Eggs Benedict / Eggs Royale",
+          "description": "Two free-range poached eggs on a toasted English muffin with hollandaise sauce and honey-roast ham or smoked salmon (selected stores).",
+          "priceText": "£9.50–£10.95",
+          "priceMin": 9.5,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Overnight Oats & Berry Compote",
+          "description": "Creamy chilled oats layered with fruit compote and seeds.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        },
+        {
+          "name": "Toasted Teacake or Two Slices of Toast",
+          "description": "Served warm with butter and fruit preserve.",
+          "priceText": "£3.25–£3.75",
+          "priceMin": 3.25,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-lunch-mains-and-pizzas",
+      "title": "Hot Lunch Mains & Platter Pizzas (From 12:00 PM)",
+      "description": "Freshly prepared British classics and seasonal hot dishes served from noon, alongside 12-inch hand-stretched pizzas at newly refurbished Platter by John Lewis sites.",
+      "items": [
+        {
+          "name": "Battered Cod & Chips",
+          "description": "Crisp battered sustainably sourced cod fillet served with chunky chips, minted or mushy peas, tartare sauce, and lemon.",
+          "priceText": "£13.50–£14.95",
+          "priceMin": 13.5,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Signature"
+          ]
+        },
+        {
+          "name": "Coronation Chicken or Steak & Ale Pie",
+          "description": "All-butter pastry pie served with creamy mashed potato, seasonal greens, and rich gravy.",
+          "priceText": "£12.50–£13.50",
+          "priceMin": 12.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Butternut Squash & Chickpea Tagine",
+          "description": "Fragrant spiced roasted butternut squash and chickpea tagine served with couscous and flatbread.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Lighter"
+          ]
+        },
+        {
+          "name": "Seasonal Curry of the Day",
+          "description": "Chef-prepared aromatic chicken or vegetable curry served with steamed basmati rice and naan.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "12-Inch Hand-Stretched Margherita Pizza (Platter)",
+          "description": "Stone-baked tomato, mozzarella, and fresh basil pizza prepared in the open kitchen at Platter by John Lewis branches.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "12-Inch Pepperoni or Nduja Pizza (Platter)",
+          "description": "Stone-baked hand-stretched pizza topped with cured Italian meats, mozzarella, and rocket at Platter branches.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "deli-sandwiches-toasties-and-soup",
+      "title": "Deli Sandwiches, Toasties, Soup & Salads",
+      "description": "Freshly prepared artisan baguettes, toasted paninis, seasonal soups, and deli salad bowls available all day.",
+      "items": [
+        {
+          "name": "Soup of the Day with Artisan Roll",
+          "description": "Daily freshly made seasonal soup served with a warm bread roll and butter (gluten-free roll available).",
+          "priceText": "£6.25–£6.75",
+          "priceMin": 6.25,
+          "priceMax": 6.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lighter",
+            "Vegan option",
+            "Gluten-free option"
+          ]
+        },
+        {
+          "name": "Ham, Pesto & Mozzarella Ciabatta",
+          "description": "Warm toasted ciabatta with sliced Wiltshire ham, basil pesto, and melted mozzarella, served with slaw.",
+          "priceText": "£7.95–£8.50",
+          "priceMin": 7.95,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mature Cheddar & Tomato Toastie",
+          "description": "Melted mature British cheddar and vine tomato on thick toasted bloomer bread.",
+          "priceText": "£6.95–£7.50",
+          "priceMin": 6.95,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Freshly Filled Deli Baguette",
+          "description": "Rotating fillings such as Prawn Marie Rose, Coronation Chicken, or Brie & Cranberry served with salad leaves.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fresh Deli Salad Plate",
+          "description": "Choice of three seasonal deli salads (such as roasted squash, grain salad, and Mediterranean vegetables).",
+          "priceText": "£8.50–£9.50",
+          "priceMin": 8.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Lighter",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Jacket Potato with Filling",
+          "description": "Oven-baked jacket potato with mature cheddar, baked beans, or tuna mayonnaise and dressed side salad.",
+          "priceText": "£7.95–£8.95",
+          "priceMin": 7.95,
+          "priceMax": 8.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-menu-and-hampers",
+      "title": "Children's Menu & Kids' Hampers",
+      "description": "Kid-friendly hot favourites and pick-and-mix lunch hampers served across every counter.",
+      "items": [
+        {
+          "name": "Children's Sausage & Mash",
+          "description": "Pork or vegetarian sausage served with creamy mashed potato, peas, and gravy.",
+          "priceText": "£5.50–£6.25",
+          "priceMin": 5.5,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Children's Chicken Goujons & Chips",
+          "description": "Crispy chicken breast goujons served with chips and garden peas or baked beans.",
+          "priceText": "£5.50–£6.25",
+          "priceMin": 5.5,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Children's Lunch Hamper",
+          "description": "Pick-and-mix hamper with a child's sandwich, two snacks (fruit, crisps, or mini bake), and a juice carton.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cakes-scones-and-cream-tea",
+      "title": "Cakes, Scones & Cream Tea",
+      "description": "Freshly baked scones, patisserie slices, and classic British cream teas.",
+      "items": [
+        {
+          "name": "John Lewis Cream Tea for One",
+          "description": "Freshly baked plain or fruit scone served with Cornish clotted cream, strawberry preserve, and a pot of tea or regular barista coffee.",
+          "priceText": "£7.25–£7.95",
+          "priceMin": 7.25,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fruit or Plain Scone with Butter & Jam",
+          "description": "Warm freshly baked scone served with butter and jam (add clotted cream for +£1.00).",
+          "priceText": "£3.50–£3.95",
+          "priceMin": 3.5,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Carrot Cake with Pistachio Cream",
+          "description": "Spiced carrot cake topped with cream cheese icing and crushed pistachio.",
+          "priceText": "£4.50–£4.95",
+          "priceMin": 4.5,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lemon Drizzle or Victoria Sponge Cake",
+          "description": "Classic British sponge slice from the daily cake counter.",
+          "priceText": "£4.25–£4.75",
+          "priceMin": 4.25,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Brownie Sundae (Platter)",
+          "description": "Warm chocolate brownie with vanilla ice cream and chocolate sauce from the Platter dessert parlour.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "barista-coffee-tea-and-wine",
+      "title": "Barista Coffee, Tea & Wine",
+      "description": "Freshly ground single-origin Arabica coffee, loose-leaf teas, soft drinks, plus wine, Prosecco, and beer.",
+      "items": [
+        {
+          "name": "Latte / Cappuccino",
+          "description": "Double-shot barista espresso topped with steamed milk or dairy-free alternative.",
+          "priceText": "£3.85–£4.25",
+          "priceMin": 3.85,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Flat White",
+          "description": "Velvety micro-foam poured over a rich double espresso.",
+          "priceText": "£3.85–£4.10",
+          "priceMin": 3.85,
+          "priceMax": 4.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Americano",
+          "description": "Smooth double espresso topped with hot water.",
+          "priceText": "£3.50–£3.80",
+          "priceMin": 3.5,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chai Latte",
+          "description": "Aromatic spiced chai steamed with milk.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pot of English Breakfast or Speciality Tea",
+          "description": "Freshly brewed pot of classic English Breakfast, Earl Grey, or herbal infusion.",
+          "priceText": "£3.25",
+          "priceMin": 3.25,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Glass of House Wine or Prosecco (175ml / 125ml)",
+          "description": "Selected Waitrose-curated white, red, rosé wine, or chilled Italian Prosecco.",
+          "priceText": "£6.50–£8.50",
+          "priceMin": 6.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "place-to-eat-to-platter-2026",
+      "title": "From The Place to Eat to Platter by John Lewis (2026 Rollout)",
+      "paragraphs": [
+        "In 2026, John Lewis & Partners began rolling out its new hospitality concept, Platter by John Lewis (operated in partnership with Benugo), to replace The Place to Eat across 32 UK department stores as part of an £800m store investment programme. Flagship conversions—including Oxford Street, Bluewater, Reading, Nottingham, Norwich, and Chichester—feature open pizza kitchens, made-on-site delis, exclusive John Lewis single-origin coffee, and dessert parlours.",
+        "Stores that have not yet converted continue to operate under the classic The Place to Eat banner with familiar hot counters, Full English breakfasts, fish and chips, scones, and cakes. Many larger John Lewis stores also host separate in-store cafés such as Ori Caffè, Benugo, Huffkins, or Caffè Nero."
+      ],
+      "bullets": [
+        "My John Lewis Perks: Free My John Lewis members periodically receive vouchers for complimentary hot drinks and cake slices in the app.",
+        "Service Times: Breakfast is served until 11:30 AM and hot lunch mains start at 12:00 PM at most locations.",
+        "Licensed Dining: Unlike most supermarket cafés, John Lewis restaurants serve wine, Prosecco, and beer alongside coffee and tea."
+      ]
+    },
+    {
+      "id": "dietary-and-accessibility",
+      "title": "Dietary Options & Family Facilities",
+      "paragraphs": [
+        "John Lewis restaurants are designed for multi-generational shopping trips, offering step-free access, highchairs, baby bottle warming, and dedicated children's menus. Vegetarian, vegan, dairy-free, and gluten-free items are clearly marked on counter signage.",
+        "Note that while John Lewis stores welcome well-behaved dogs in general retail areas, only assistance dogs are permitted inside The Place to Eat and Platter dining rooms."
+      ],
+      "bullets": [
+        "Vegan & Dairy-Free: Plant milks are available for all barista drinks, alongside vegan soups, tagines, and deli salads.",
+        "Allergens: Full allergen matrices are available at every counter before ordering."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is John Lewis replacing The Place to Eat with Platter?",
+      "answer": "Yes. Starting in 2026, John Lewis began refurbishing 32 The Place to Eat restaurants into 'Platter by John Lewis' (run with Benugo), adding hand-stretched pizzas, refreshed deli counters, and a bespoke coffee blend while keeping staples like fish and chips and cream teas."
+    },
+    {
+      "question": "What time does breakfast finish at John Lewis The Place to Eat?",
+      "answer": "Breakfast is typically served from store opening until 11:30 AM, with hot lunch mains starting at 12:00 PM."
+    },
+    {
+      "question": "Can I use My John Lewis free hot drink and cake vouchers here?",
+      "answer": "Yes, My John Lewis rewards for free hot drinks or cake are redeemable at The Place to Eat and Platter restaurants (check individual voucher terms in the John Lewis app, as third-party concessions may be excluded)."
+    },
+    {
+      "question": "Does The Place to Eat serve alcohol?",
+      "answer": "Yes. Most John Lewis restaurants are licensed and serve wine, Prosecco, and beer alongside barista coffee, speciality teas, and soft drinks."
+    },
+    {
+      "question": "Are dogs allowed in John Lewis The Place to Eat?",
+      "answer": "No. While dogs are welcome in John Lewis retail departments, only assistance dogs are permitted inside The Place to Eat and Platter restaurants."
+    }
+  ],
+  "locations": {
+    "summary": "John Lewis & Partners operates The Place to Eat or Platter restaurants inside over 30 UK department stores, typically open 9:30 AM–5:30 PM Monday–Saturday (later on Thursdays at flagship sites) and 10:30 AM–4:30 PM on Sundays.",
+    "branches": [
+      "London Oxford Street — 300 Oxford Street, London, W1C 1DX (Platter Flagship)",
+      "London Peter Jones — Sloane Square, Chelsea, London, SW1W 8EL",
+      "Bluewater — Bluewater Parkway, Greenhithe, Kent, DA9 9SA",
+      "Edinburgh — St James Quarter, 60 Leith Street, Edinburgh, EH1 3SP",
+      "Leeds — Victoria Gate, Harewood Street, Leeds, LS2 7AR",
+      "Southampton — Westquay Shopping Centre, Harbour Parade, Southampton, SO15 1QA",
+      "Nottingham — Victoria Centre, 109 Milton Street, Nottingham, NG1 3QA"
+    ]
+  },
+  "relatedSlugs": [
+    "fenwick-cafe",
+    "ms-cafe",
+    "benugo",
+    "dobbies-garden-centres",
+    "blue-diamond-garden-centres"
+  ],
+  "sources": [
+    "https://www.johnlewis.com/our-services/restaurants",
+    "https://www.johnlewispartnership.co.uk/media-centre/latest-news/2026/23892",
+    "https://www.johnlewis.com/our-shops/nottingham/platter",
+    "https://www.westquay.co.uk/eat-and-drink/john-lewis"
+  ],
+  "stats": {
+    "totalItems": 32,
+    "totalSections": 6,
+    "minPrice": 3.25,
+    "maxPrice": 13.5,
+    "avgMainPrice": 7.98,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 19,
+    "veganCount": 3,
+    "gfCount": 7
+  }
+}

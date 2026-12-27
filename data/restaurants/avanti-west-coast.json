@@ -1,0 +1,705 @@
+{
+  "slug": "avanti-west-coast",
+  "legacySlug": null,
+  "name": "Avanti West Coast",
+  "cuisine": "Trains & Ferries",
+  "cuisineSlug": "travel",
+  "subCuisines": [
+    "UK Rail Dining",
+    "Onboard Shop",
+    "First Class Dining"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£7–£15",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Avanti West Coast Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Avanti West Coast onboard shop menu with verified GBP prices, calories, £6.80 meal deals, drinks, plus the complimentary First Class dining menu.",
+  "summary": "Avanti West Coast operates high-speed Pendolino and Evero intercity trains along the West Coast Main Line linking London Euston with Birmingham, Manchester, Liverpool, North Wales, Glasgow, and Edinburgh. Standard Class passengers can visit the Onboard Shop for hot bacon rolls (£4.30), Classic Cheeseburgers (£4.70), sandwiches (£4.20–£4.30), £6.80 meal deals (£8.80 with alcohol), barista coffees, and craft beers. First Class passengers receive complimentary at-seat dining sourced from producers along the route, including the Great West Coast Breakfast, Beef Stew, Grazing Plates, and exclusive Titanic Brewery First Class IPA.",
+  "sections": [
+    {
+      "id": "onboard-shop-hot-and-cold-food",
+      "title": "Onboard Shop: Hot Food & Sandwiches",
+      "description": "Hot rolls, burgers, stonebaked pizza, porridge, and freshly packed sandwiches sold at the Avanti West Coast Onboard Shop (subject to availability).",
+      "items": [
+        {
+          "name": "Bacon Roll",
+          "description": "Hot smoked British bacon roll served from the Onboard Shop.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "373 kcal",
+          "calories": 373,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Gluten Free Bacon Roll",
+          "description": "Hot smoked bacon served in a gluten-free breakfast roll.",
+          "priceText": "£4.40",
+          "priceMin": 4.4,
+          "priceMax": 4.4,
+          "caloriesText": "315 kcal",
+          "calories": 315,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Porridge (Golden Syrup or No Added Sugar)",
+          "description": "Hot porridge pot available in Golden Syrup (254 kcal) or No Added Sugar (233 kcal).",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "254 kcal",
+          "calories": 254,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Classic Cheeseburger",
+          "description": "Hot beef cheeseburger served in a soft bun from the Onboard Shop.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "615 kcal",
+          "calories": 615,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Stone Baked Pizza",
+          "description": "Individual hot stonebaked pizza served from the Onboard Shop.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "284 kcal",
+          "calories": 284,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Falafel Flatbread",
+          "description": "Plant-based spiced falafel flatbread.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "418 kcal",
+          "calories": 418,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "BLT Sandwich",
+          "description": "Classic bacon, lettuce, and tomato sandwich.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "479 kcal",
+          "calories": 479,
+          "dietary": [],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Ham Hock & Smoked Cheddar Sandwich",
+          "description": "Pulled ham hock and smoked mature Cheddar sandwich.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "594 kcal",
+          "calories": 594,
+          "dietary": [],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Chicken Caesar Salad Sandwich",
+          "description": "Chicken breast with Caesar dressing and salad leaves.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "323 kcal",
+          "calories": 323,
+          "dietary": [],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Cheddar Cheese Ploughman's Sandwich",
+          "description": "Mature Cheddar cheese with ploughman's chutney and salad.",
+          "priceText": "£4.30",
+          "priceMin": 4.3,
+          "priceMax": 4.3,
+          "caloriesText": "417 kcal",
+          "calories": 417,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Free Range Egg & Tomato Sandwich",
+          "description": "Free-range egg mayonnaise and tomato sandwich.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "447 kcal",
+          "calories": 447,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Tuna Crunch Sandwich",
+          "description": "Tuna mayonnaise with crunchy pepper and sweetcorn.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "330 kcal",
+          "calories": 330,
+          "dietary": [],
+          "tags": [
+            "Meal Deal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meal-deals-snacks-and-bakery",
+      "title": "Meal Deals, Bakery & Snacks",
+      "description": "Onboard Shop combo deals, freshly baked treats, crisps, and confectionery.",
+      "items": [
+        {
+          "name": "Standard Meal Deal",
+          "description": "Selected sandwich or main, snack, and soft or hot drink (upgrade to an alcoholic drink excluding Prosecco for £8.80).",
+          "priceText": "£6.80–£8.80",
+          "priceMin": 6.8,
+          "priceMax": 8.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Hot Drink & Cake Deal",
+          "description": "Any regular hot drink paired with a bakery cake or sweet treat.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Pain au Chocolat",
+          "description": "Flaky all-butter pastry filled with dark chocolate.",
+          "priceText": "£2.40",
+          "priceMin": 2.4,
+          "priceMax": 2.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Bakery"
+          ]
+        },
+        {
+          "name": "Chocolate Brownie / Fruit Cake / Lemon Drizzle Flapjack",
+          "description": "Individual bakery slice; gluten-free and vegan options available in the bakery range.",
+          "priceText": "£2.60",
+          "priceMin": 2.6,
+          "priceMax": 2.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Bakery"
+          ]
+        },
+        {
+          "name": "Tyrrells Hand-Cooked Crisps",
+          "description": "Choice of Lightly Sea Salted, Mature Cheddar & Chive, or Sea Salt & Cider Vinegar.",
+          "priceText": "£1.60",
+          "priceMin": 1.6,
+          "priceMax": 1.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tony's Chocolonely Bar",
+          "description": "Fairtrade Belgian chocolate bar (also stocked: Twix, KitKat, and Cadbury Dairy Milk at £1.30).",
+          "priceText": "£1.70",
+          "priceMin": 1.7,
+          "priceMax": 1.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hot-and-cold-drinks",
+      "title": "Hot & Cold Drinks",
+      "description": "Freshly brewed coffee, teas, hot chocolate, spring water, juices, and soft drinks. Bring a reusable cup with a fitted lid for a discount on hot drinks.",
+      "items": [
+        {
+          "name": "Breakfast Tea",
+          "description": "Freshly brewed Breakfast Tea (Decaf, Earl Grey, Green, and Peppermint Tea £3.00; 1 kcal before milk).",
+          "priceText": "£2.90–£3.00",
+          "priceMin": 2.9,
+          "priceMax": 3,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Americano",
+          "description": "Freshly brewed black Americano (11 kcal; semi-skimmed milk adds 5 kcal per 10ml).",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "11 kcal",
+          "calories": 11,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Latte / Cappuccino / Flat White",
+          "description": "Barista-style milk coffee: Flat White (106 kcal), Cappuccino (114 kcal), or Latte (123 kcal).",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "123 kcal",
+          "calories": 123,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Chocolate / Mocha",
+          "description": "Rich Hot Chocolate (£3.50, 194 kcal) or Mocha (£3.80, 208 kcal).",
+          "priceText": "£3.50–£3.80",
+          "priceMin": 3.5,
+          "priceMax": 3.8,
+          "caloriesText": "194 kcal",
+          "calories": 194,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wenlock Spring Water (Still or Sparkling 500ml)",
+          "description": "Chilled 500ml Shropshire spring water.",
+          "priceText": "£2.10",
+          "priceMin": 2.1,
+          "priceMax": 2.1,
+          "caloriesText": "0 kcal",
+          "calories": 0,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coke / Coke Zero / Sprite (330ml)",
+          "description": "Chilled 330ml cans: Coke £2.20, Coke Zero or Sprite £2.10.",
+          "priceText": "£2.10–£2.20",
+          "priceMin": 2.1,
+          "priceMax": 2.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tropicana Orange Juice (250ml)",
+          "description": "Chilled 100% pure pressed orange juice.",
+          "priceText": "£2.60",
+          "priceMin": 2.6,
+          "priceMax": 2.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "onboard-shop-alcohol",
+      "title": "Beer, Cider, Wine & Spirits (18+)",
+      "description": "Alcoholic and alcohol-free drinks sold at the Onboard Shop to passengers aged 18+ (Challenge 25 applies).",
+      "items": [
+        {
+          "name": "Grolsch Lager (440ml) / Cornish Orchards Cider (440ml)",
+          "description": "Chilled 440ml can: Grolsch £4.40, Cornish Orchards Cider £4.50 (4 for £14.00 multibuy deal).",
+          "priceText": "£4.40–£4.50",
+          "priceMin": 4.4,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+",
+            "4 for £14"
+          ]
+        },
+        {
+          "name": "Peroni Nastro Azzurro / Meantime IPA / Tilting Ale",
+          "description": "Chilled Peroni (330ml), Meantime IPA (330ml), or Tilting Ale (440ml).",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Estrella Damm 0.0% (330ml)",
+          "description": "Alcohol-free Spanish lager.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol-free"
+          ]
+        },
+        {
+          "name": "Wine (187ml) & Pre-Mixed Spirits (250ml)",
+          "description": "Single-serve 187ml red, white, or rosé wine (2 for £9.50) or 250ml pre-mixed spirit cans.",
+          "priceText": "£5.10",
+          "priceMin": 5.1,
+          "priceMax": 5.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "2 for £9.50"
+          ]
+        },
+        {
+          "name": "Prosecco (200ml)",
+          "description": "Single-serve 200ml bottle of Italian Prosecco (2 for £11.50 deal).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "2 for £11.50"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-class-complimentary-dining",
+      "title": "First Class Complimentary Dining (Weekday Menu)",
+      "description": "Complimentary at-seat food and drinks served in First Class on Pendolino and Evero services (menu rotates seasonally and varies on weekends and short journeys).",
+      "items": [
+        {
+          "name": "Great West Coast Breakfast",
+          "description": "Smoked British bacon, pork and parsley sausage, sautéed mushrooms, potato bites, grilled tomato, and a free-range fried egg.",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "544 kcal",
+          "calories": 544,
+          "dietary": [],
+          "tags": [
+            "First Class",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Smoked Salmon with Scrambled Eggs",
+          "description": "Oak-smoked salmon with free-range scrambled eggs, mizuna leaves, and a lemon wedge.",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "323 kcal",
+          "calories": 323,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "First Class",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Vegan Breakfast Hash",
+          "description": "Pan-fried potato and sweet potato with vegan nduja, onions, spinach, smoked paprika, and chilli (293 kcal VG; 362 kcal V with poached egg).",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "293 kcal",
+          "calories": 293,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "First Class",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Beef Stew",
+          "description": "Tender British beef braised in rich red wine gravy with onions, carrots, and roasted potatoes (Rest of Day menu).",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "228 kcal",
+          "calories": 228,
+          "dietary": [],
+          "tags": [
+            "First Class",
+            "Rest of Day"
+          ]
+        },
+        {
+          "name": "West Coast Grazing Plate",
+          "description": "Smoky BBQ pulled pork sausage roll, Blackstone Vintage Cheddar, Red Fox aged Red Leicester, grapes, cherry tomatoes, roasted tomato chutney, and oatcakes.",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "729 kcal",
+          "calories": 729,
+          "dietary": [],
+          "tags": [
+            "First Class",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mini Brioche Sliders (Vegan)",
+          "description": "Smoked Applewood ploughman's and beetroot falafel sliders with roast tomato chutney and rocket.",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "305 kcal",
+          "calories": 305,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "First Class",
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "First Class Bar & Drinks (Forest to First Gin, Titanic IPA & Prosecco)",
+          "description": "Complimentary Change Please coffee, Brew Tea Co. teas, Wenlock Spring water, wines, Bottega Poeti Prosecco, Titanic Brewery First Class IPA, and exclusive Macclesfield Forest to First Gin.",
+          "priceText": "Complimentary (First Class)",
+          "priceMin": null,
+          "priceMax": null,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "First Class",
+            "18+"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "standard-vs-standard-premium-vs-first-class",
+      "title": "Standard, Standard Premium & First Class Dining Explained",
+      "paragraphs": [
+        "Avanti West Coast offers three travel classes, and knowing which includes food can save you a surprise on board. Standard and Standard Premium passengers both buy refreshments from the Onboard Shop (located in Coach C on 9-car and 11-car Pendolinos, or Coach B/C on Evero trains). Standard Premium gives you wider First Class-style seats and extra legroom, but does not include complimentary food or lounge access.",
+        "First Class passengers enjoy complimentary at-seat food and drink throughout the journey, plus access to First Class Lounges at London Euston, Birmingham New Street, Manchester Piccadilly, Liverpool Lime Street, Crewe, and Glasgow Central. Weekday First Class menus feature full hot dishes like the Great West Coast Breakfast and braised Beef Stew, while weekend First Class menus focus on lighter hot rolls, pastries, sandwiches, and full complimentary drinks."
+      ],
+      "bullets": [
+        "Onboard Shop Standard Meal Deal is £6.80 (or £8.80 with an alcoholic drink, excluding Prosecco).",
+        "Hot Drink + Cake Deal is £4.20; bring a reusable cup with a secure lid for a discount on hot drinks.",
+        "First Class exclusive drinks include Titanic Brewery First Class IPA and Forest Distillery's Macclesfield Forest to First Gin.",
+        "Standard Premium tickets offer First Class seating without complimentary catering."
+      ]
+    },
+    {
+      "id": "dietary-and-allergens",
+      "title": "Vegan, Vegetarian & Gluten-Free Options Onboard",
+      "paragraphs": [
+        "Avanti West Coast clearly labels calories, vegan (VG), vegetarian (V), and gluten-free (GF) items on both its Onboard Shop and First Class menus. In the Onboard Shop, passengers can order a Gluten Free Bacon Roll (£4.40, 315 kcal), vegan Falafel Flatbread (£4.60, 418 kcal), gluten-free bakery slices, and Tyrrells crisps.",
+        "In First Class, plant-based travellers have dedicated dishes including the Vegan Breakfast Hash, Pumpkin Spice Granola with coconut yoghurt, Mini Brioche Sliders, and Grilled Vegetable & Grain Salad, alongside oat milk for Change Please coffee and Brew Tea Co. teas."
+      ],
+      "bullets": [
+        "Onboard Shop stocks a dedicated Gluten Free Bacon Roll (£4.40) and vegan Falafel Flatbread (£4.60).",
+        "Oat milk is available for hot drinks in First Class on request.",
+        "Nuts are sold onboard, so Avanti cannot guarantee any product is 100% nut-free."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is the Avanti West Coast Onboard Shop meal deal in 2026?",
+      "answer": "Avanti West Coast's Onboard Shop Meal Deal costs £6.80 for a sandwich or qualifying main, snack, and soft or hot drink, or £8.80 when upgraded to an alcoholic drink (excluding Prosecco). There is also a £4.20 Hot Drink and Cake deal."
+    },
+    {
+      "question": "Is food and drink free in Avanti West Coast First Class?",
+      "answer": "Yes. First Class passengers receive complimentary at-seat food and drink, including hot dishes on weekday services, pastries, snacks, tea, Change Please coffee, soft drinks, wine, beer, Prosecco, and spirits (subject to journey length and availability)."
+    },
+    {
+      "question": "Does Avanti West Coast Standard Premium include free food?",
+      "answer": "No. Standard Premium gives you larger seats and more table space in a quieter carriage, but food and drink are not included — passengers purchase items from the Onboard Shop."
+    },
+    {
+      "question": "Where is the Onboard Shop on Avanti West Coast trains?",
+      "answer": "On Pendolino trains, the Onboard Shop is located in Coach C. On Class 805 and 807 Evero trains, the shop is located near the middle of the train. You can also bring your own food and drink onboard."
+    },
+    {
+      "question": "What hot food can you buy in Avanti West Coast Standard Class?",
+      "answer": "Hot items at the Onboard Shop include Bacon Rolls (£4.30), Gluten Free Bacon Rolls (£4.40), Porridge (£3.00), Classic Cheeseburgers (£4.70), and Stone Baked Pizza (£4.70), subject to availability."
+    }
+  ],
+  "locations": {
+    "summary": "Avanti West Coast operates intercity rail services across the West Coast Main Line connecting London Euston with the West Midlands, North West England, North Wales, and Scotland.",
+    "branches": [
+      "London Euston — Southern terminus with First Class Lounge and full Pendolino & Evero departures",
+      "Birmingham New Street — Major West Midlands hub with First Class Lounge",
+      "Manchester Piccadilly — Direct London Euston high-speed corridor with First Class Lounge",
+      "Liverpool Lime Street — Merseyside terminus with First Class Lounge",
+      "Glasgow Central — Scottish West Coast terminus with First Class Lounge",
+      "Edinburgh Waverley & Holyhead — Direct Evero and Pendolino intercity routes via Crewe and Chester"
+    ]
+  },
+  "relatedSlugs": [
+    "lner",
+    "gwr",
+    "transpennine-express",
+    "crosscountry",
+    "caledonian-sleeper",
+    "eurostar"
+  ],
+  "sources": [
+    "https://www.avantiwestcoast.co.uk/-/media/avanti-pdfs/avanti-menus/onboard-shop/onboard-shop---menu-nov-2026.pdf",
+    "https://www.avantiwestcoast.co.uk/-/media/avanti-pdfs/avanti-menus/aw-menus-2026/weekdays/pendolino/winter-fc-menu-pendo-evero-weekday.pdf",
+    "https://www.avantiwestcoast.co.uk/onboard/onboard-shop",
+    "https://www.avantiwestcoast.co.uk/classes-of-travel/first-class/first-class-service"
+  ],
+  "stats": {
+    "totalItems": 37,
+    "totalSections": 5,
+    "minPrice": 1.6,
+    "maxPrice": 6.8,
+    "avgMainPrice": 6.8,
+    "avgCalories": 404,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 25,
+    "veganCount": 11,
+    "gfCount": 10
+  }
+}

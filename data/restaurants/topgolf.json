@@ -1,0 +1,493 @@
+{
+  "slug": "topgolf",
+  "legacySlug": null,
+  "name": "Topgolf",
+  "cuisine": "Bowling & Entertainment",
+  "cuisineSlug": "entertainment",
+  "subCuisines": [
+    "Driving Range Sports Bar",
+    "American Grill & Platters",
+    "Burgers, Wings & Flatbreads"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£18–£32",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "Topgolf UK Menu, Prices & Bay Platters (2026) | MenuFinder",
+  "metaDescription": "Browse the 2026 Topgolf UK menu (Watford, Chigwell, Surrey & Glasgow) with verified GBP prices for bay-side sharing platters, smash burgers, flatbreads, wings & kids' meals.",
+  "summary": "Topgolf operates four UK climate-controlled driving range venues (Watford, Chigwell, Surrey, and Glasgow) with full waiter and mobile-app food and drink delivery straight to your hitting bay. The 2026 UK kitchen leans into generous American sports-bar comfort food: bay-side sharing platters like the Fan Faves Platter (£30.00) and BBQ Stack (£32.50), smash burgers and fried chicken burgers with house fries (£11.50–£18.00), stonebaked flatbreads (£10.00–£10.75), crispy wings and tenders (£10.30–£18.00), loaded tater totts (£8.00–£9.00), and £6.95 kids' meals with fries and a Capri-Sun.",
+  "sections": [
+    {
+      "id": "bay-side-sharing-platters",
+      "title": "Bay-Side Sharing Platters & Nachos",
+      "description": "Large-format sharing stacks built for 2–3 players to graze between swings in your Topgolf bay.",
+      "items": [
+        {
+          "name": "Fan Faves Platter (Serves 2–3)",
+          "description": "14 Frank's Buffalo chicken wings, Signature Nachos, and crispy tater totts to share.",
+          "priceText": "£30.00",
+          "priceMin": 30,
+          "priceMax": 30,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "BBQ Stack (Serves 2–3)",
+          "description": "Slow-cooked long-cut pork ribs, beef brisket, crispy chicken wings, mac 'n' cheese jalapeño bites, onion rings, house fries, grilled corn, Buffalo sauce, and BBQ sauce.",
+          "priceText": "£32.50",
+          "priceMin": 32.5,
+          "priceMax": 32.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Signature Nachos",
+          "description": "Baked tortilla chips with warm queso sauce, grated cheese, tomato, jalapeños, sour cream, and salsa (add beef brisket +£3.50; add guac +£1.00).",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hummus Stack (Plant-Based)",
+          "description": "Smoked harissa hummus with sun-blazed peppers, Inca tomatoes, artichokes, celery, baked sourdough, and warm pitta.",
+          "priceText": "£18.25",
+          "priceMin": 18.25,
+          "priceMax": 18.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Sharing",
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgers-and-dogs",
+      "title": "Smash Burgers & Hot Dogs",
+      "description": "All burgers and dogs include a choice of house fries or house salad (upgrade to Waffle Fries or Tater Totts for £1.95).",
+      "items": [
+        {
+          "name": "Signature Smash Burger",
+          "description": "Beef smash patty, smoked streaky bacon, double Monterey Jack cheese, pickles, lettuce, tomato, and burger sauce with fries or salad.",
+          "priceText": "£13.70",
+          "priceMin": 13.7,
+          "priceMax": 13.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Double Smokehouse Burger",
+          "description": "Double beef smash patty, double smoked streaky bacon, Monterey Jack cheese, lettuce, crispy onions, smoky BBQ sauce, and burger sauce with fries or salad.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Honey Chicken Burger",
+          "description": "Topgolf fried chicken glazed with hot honey, smoked streaky bacon, Mexicana cheese, slaw, pickles, and smoky honey mayo with fries or salad.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Poutine Dip N Dunk Burger",
+          "description": "Beef smash patty, melted cheese, house fries, garlic mayo, and crispy onions served ready to dunk in rich gravy.",
+          "priceText": "£13.90",
+          "priceMin": 13.9,
+          "priceMax": 13.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Fiesta Crunch (V) / Redefine Meat Vegan Burger (VG)",
+          "description": "Crispy chickpea, red pepper, and sweetcorn burger (£11.50, V) or Redefine Meat plant-based burger with sweet & sour onions (£12.75, VG), with fries or salad.",
+          "priceText": "£11.50–£12.75",
+          "priceMin": 11.5,
+          "priceMax": 12.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Signature Dog / Yum Dog / Hot Not Dog (VG)",
+          "description": "Signature Dog with Coney Island mustard (£10.50), Yum Dog with crispy bacon and Monterey Jack (£10.75), or Redefine Meat plant-based Hot Not Dog (£10.50), with fries or salad.",
+          "priceText": "£10.50–£10.75",
+          "priceMin": 10.5,
+          "priceMax": 10.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flatbreads-wings-and-loaded-sides",
+      "title": "Flatbreads, Wings & Loaded Fixings",
+      "description": "Crisp oven-baked flatbreads, sauced wings or tenders, and loaded tater totts.",
+      "items": [
+        {
+          "name": "Hot Honey Pepperoni / Topgolf Meat Feast Flatbread",
+          "description": "Hot Honey Pepperoni with marinara, oregano, and hot honey (£10.25) or Topgolf Meat Feast with beef brisket and pepperoni (£10.75).",
+          "priceText": "£10.25–£10.75",
+          "priceMin": 10.25,
+          "priceMax": 10.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Three-Cheese (V) / BBQ Chicken Flatbread",
+          "description": "Cheddar, mozzarella, and Monterey Jack marinara flatbread (£10.00, V) or Bull's-Eye BBQ Chicken flatbread with sun-blazed peppers (£10.50).",
+          "priceText": "£10.00–£10.50",
+          "priceMin": 10,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wings or Tenders — Classic (8 Wings / 6 Tenders)",
+          "description": "Crispy-coated wings or chicken tenders served with ranch dip and tossed in Bull's-Eye BBQ, Frank's Buffalo, or Korean BBQ & Sesame.",
+          "priceText": "£10.30",
+          "priceMin": 10.3,
+          "priceMax": 10.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wings or Tenders — Go Big (14 Wings / 12 Tenders)",
+          "description": "Sharing portion of 14 wings or 12 tenders tossed in BBQ, Frank's Buffalo, or Korean BBQ & Sesame with ranch dip.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Queso & Bacon Totts / Buffalo & Blue Totts",
+          "description": "Crispy tater totts loaded with Frank's Buffalo and blue cheese (£8.00, V) or crispy bacon, Monterey Jack, and queso (£9.00).",
+          "priceText": "£8.00–£9.00",
+          "priceMin": 8,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Poutine Fries / Chicken & Waffles",
+          "description": "Waffle fries topped with fried chicken, bacon, and ranch (£9.00) or Poutine Fries with beef brisket, Monterey Jack, and gravy (£9.80).",
+          "priceText": "£9.00–£9.80",
+          "priceMin": 9,
+          "priceMax": 9.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Loaded Halloumi Fries / Mac 'n' Cheese Jalapeño Bites",
+          "description": "Panko-crumbed mac 'n' cheese jalapeño bites with BBQ sauce (£7.25) or fried halloumi with yoghurt, pomegranate, mint, and cranberry (£8.50).",
+          "priceText": "£7.25–£8.50",
+          "priceMin": 7.25,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "kids-meals-and-desserts",
+      "title": "Kids' Meals & Sweet Finish",
+      "description": "All kids' meals include house fries or house salad plus a Capri-Sun (Orange or Jungle Drink).",
+      "items": [
+        {
+          "name": "Kids' Beef Burger or Chicken Goujons Meal",
+          "description": "Junior beef burger or crispy chicken goujons served with house fries or salad and a Capri-Sun.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kids' Mac 'n' Cheese (V) or Quorn Nuggets (VG) Meal",
+          "description": "Vegetarian Mac 'n' Cheese or plant-based Quorn Nuggets served with fries or salad and a Capri-Sun (Kids' Fish Goujons also £6.95).",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Sharing Cookie Skillet",
+          "description": "Warm freshly baked chocolate-chip cookie skillet topped with vanilla bean ice cream.",
+          "priceText": "£10.35",
+          "priceMin": 10.35,
+          "priceMax": 10.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Sweet",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mini Filled Churros / The Crookie / Vegan Sticky Toffee Pudding",
+          "description": "Plant-based Sticky Toffee Pudding with Jude's vegan ice cream (£6.50), caramel & chocolate filled churros (£6.90), or cookie-stuffed croissant Crookie (£7.25).",
+          "priceText": "£6.50–£7.25",
+          "priceMin": 6.5,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sweet",
+            "Vegan option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar-drinks-and-golf-balls",
+      "title": "Sports Bar Drinks, Cocktails & Softs",
+      "description": "Delivered directly to your hitting bay or served in the sports bar and rooftop terrace (18+ for alcohol; Topgolf Glasgow is 18+ after 10pm).",
+      "items": [
+        {
+          "name": "Draught Pints (Lager, IPA & Cider)",
+          "description": "Full draught lineup of lagers, craft IPAs, and ciders served to your bay or in the sports bar.",
+          "priceText": "£5.50–£7.25",
+          "priceMin": 5.5,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Signature Cocktails & Topgolf Margaritas",
+          "description": "House cocktails, Topgolf Margs, and sharing Golfbag cocktail serves for groups.",
+          "priceText": "£9.50–£12.50",
+          "priceMin": 9.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "House Wine & Prosecco",
+          "description": "White, red, and rosé wines by the 175ml/250ml glass or bottle, plus Prosecco.",
+          "priceText": "£6.50–£32.00",
+          "priceMin": 6.5,
+          "priceMax": 32,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Soft Drinks, Mocktails & Hot Drinks",
+          "description": "Dispensed soft drinks, juices, alcohol-free mocktails, and barista coffees served all day (breakfast served until 12pm).",
+          "priceText": "£3.00–£5.50",
+          "priceMin": 3,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "bay-dining-and-budgeting",
+      "title": "How Bay-Side Dining Works at Topgolf UK",
+      "paragraphs": [
+        "Every Topgolf bay seats up to six players with dedicated lounge tables and heaters, and you can order food and drinks directly from the Topgolf mobile app or via your bay host without pausing your game. For groups of three to six, splitting the Fan Faves Platter (£30.00) or BBQ Stack (£32.50) alongside a couple of £10.00–£10.75 flatbreads works out far better value than individual starters and mains.",
+        "Keep in mind that Topgolf UK also serves breakfast daily until 12pm (such as Avocado Smash £8.00 and Big Breakfast Baps £7.75, plus regional specials like the £10.00 Scottish Breakfast and £7.25 Haggis Pakora at Topgolf Glasgow). Bay hire is priced separately per hour per bay (plus a one-off £3–£5 player account activation fee)."
+      ],
+      "bullets": [
+        "Use the Topgolf UK mobile app to order food and drinks straight to your hitting bay.",
+        "Fan Faves Platter (£30) and BBQ Stack (£32.50) comfortably feed 2–3 hungry players.",
+        "Kids' meals (£6.95) include a main, fries or salad, and a Capri-Sun.",
+        "London-area venues (Watford, Chigwell, Surrey) occasionally run Topgolf Nights and school-holiday value promos."
+      ]
+    },
+    {
+      "id": "plant-based-and-regional-specials",
+      "title": "Plant-Based & Regional UK Menu Highlights",
+      "paragraphs": [
+        "Topgolf UK has expanded its plant-based offering significantly, featuring Redefine Meat vegan burgers (£12.75) and Hot Not Dogs (£10.50), the sharing Hummus Stack (£18.25), Kids' Quorn Nuggets (£6.95), and vegan Sticky Toffee Pudding with Jude's vegan vanilla ice cream (£6.50).",
+        "Regional touches also appear on venue menus — Topgolf Glasgow adds Scottish favourites like Haggis Pakora and a Scottish Breakfast, while London venues (Watford, Chigwell, Surrey) feature seasonal limited-time burgers and desserts."
+      ],
+      "bullets": [
+        "Redefine Meat plant-based burger and bratwurst dog are served with fries or salad.",
+        "Vegetarian options include Signature Nachos, Three-Cheese Flatbread, Fiesta Crunch Burger, and Loaded Halloumi Fries.",
+        "Topgolf Glasgow becomes 18+ from 10pm onwards."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much are sharing platters at Topgolf UK in 2026?",
+      "answer": "Bay-side sharing platters cost £30.00 for the Fan Faves Platter (14 Buffalo wings, Signature Nachos, and tater totts) and £32.50 for the BBQ Stack (pork ribs, beef brisket, wings, mac 'n' cheese bites, onion rings, fries, and corn). Signature Nachos are £11.00 and the plant-based Hummus Stack is £18.25."
+    },
+    {
+      "question": "How much are burgers and flatbreads at Topgolf UK?",
+      "answer": "Burgers served with house fries or salad cost £11.50–£18.00 (e.g. Signature Smash £13.70, Hot Honey Chicken £13.50, Double Smokehouse £18.00), while stonebaked flatbreads cost £10.00–£10.75."
+    },
+    {
+      "question": "Does Topgolf UK have a kids' menu?",
+      "answer": "Yes. Kids' meals cost £6.95 and include a choice of Beef Burger, Chicken Goujons, Fish Goujons, Mac 'n' Cheese (V), or Quorn Nuggets (VG) served with house fries or salad and a Capri-Sun."
+    },
+    {
+      "question": "Can you eat at Topgolf UK without playing golf?",
+      "answer": "Yes. All four UK Topgolf venues (Watford, Chigwell, Surrey, and Glasgow) have a full sports bar and restaurant area where you can dine and watch live sport without hiring a hitting bay."
+    },
+    {
+      "question": "Where are Topgolf's UK locations?",
+      "answer": "Topgolf operates four UK venues: Watford (Hertfordshire), Chigwell (Essex), Addlestone (Surrey), and Rutherglen (Glasgow)."
+    }
+  ],
+  "locations": {
+    "summary": "Topgolf operates four UK driving-range entertainment complexes — three around Greater London (Watford, Chigwell, and Surrey) plus a flagship three-tier venue in Glasgow.",
+    "branches": [
+      "Topgolf Watford — Bushey Mill Lane, Watford, WD24 7AB",
+      "Topgolf Chigwell — Abridge Road, Chigwell, Essex, IG7 6BX",
+      "Topgolf Surrey — Moated Farm Drive, Addlestone, Surrey, KT15 2DW",
+      "Topgolf Glasgow — 10 Duchess Place, Rutherglen, Glasgow, G73 1DR"
+    ]
+  },
+  "relatedSlugs": [
+    "puttshack",
+    "junkyard-golf-club",
+    "flight-club",
+    "hollywood-bowl",
+    "boom-battle-bar",
+    "gravity-active"
+  ],
+  "sources": [
+    "https://topgolf.com/uk/menu/",
+    "https://www.bestrestaurantsinglasgow.com/restaurants/topgolf-glasgow/menu",
+    "https://topgolf.com/uk/glasgow/"
+  ],
+  "stats": {
+    "totalItems": 25,
+    "totalSections": 5,
+    "minPrice": 3,
+    "maxPrice": 32.5,
+    "avgMainPrice": 11.97,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 12,
+    "veganCount": 2,
+    "gfCount": 0
+  }
+}

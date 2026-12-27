@@ -1,0 +1,485 @@
+{
+  "slug": "dfds",
+  "legacySlug": null,
+  "name": "DFDS",
+  "cuisine": "Trains & Ferries",
+  "cuisineSlug": "travel",
+  "subCuisines": [
+    "Ferry Dining",
+    "Buffet & Bistro",
+    "Lounge & Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£13–£38",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "DFDS Ferry UK Onboard Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 DFDS onboard dining menu with verified GBP prices across Dover–Calais, Dover–Dunkirk and Newcastle–Amsterdam: 7 Seas, Explorer's Kitchen buffet, Lighthouse Café, Premium Lounge and bars.",
+  "summary": "DFDS operates UK crossings from Dover to Calais and Dunkirk, Newhaven to Dieppe, and overnight cruise ferries from Newcastle to Amsterdam (IJmuiden). Short-sea Dover routes feature the 24-hour 7 Seas Restaurant (serving Harry Ramsden's Fish & Chips, Full English breakfasts, and curries), Lighthouse Café, and the all-inclusive Premium Lounge (from £18pp pre-booked). On Newcastle–Amsterdam, Explorer's Kitchen serves an extensive international buffet (€15.50/£13.20 pre-booked breakfast, €30.50/£25.95 pre-booked dinner, or £38 dinner & breakfast combo), alongside North Sea Bistro à la carte dining and Coffee Crew (Starbucks).",
+  "sections": [
+    {
+      "id": "explorers-kitchen-buffet-newcastle-amsterdam",
+      "title": "Explorer's Kitchen Buffet (Newcastle–Amsterdam)",
+      "description": "All-you-can-eat international dinner and 40-item breakfast buffet on King Seaways and Princess Seaways. Pre-booking online saves over 15–20% versus walk-in onboard Euro pricing.",
+      "items": [
+        {
+          "name": "Explorer's Kitchen Buffet Breakfast (Adult 12+)",
+          "description": "All-you-can-eat hot English and continental breakfast buffet with around 40 options including bacon, sausages, eggs, pastries, fruit, juices, and coffee (€15.50 pre-booked / €18.50 walk-in).",
+          "priceText": "£13.20–£15.75",
+          "priceMin": 13.2,
+          "priceMax": 15.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pre-book & Save",
+            "Buffet"
+          ]
+        },
+        {
+          "name": "Explorer's Kitchen Buffet Breakfast (Child 4–11)",
+          "description": "Children's morning buffet access (€9.70 pre-booked / €10.95 walk-in; infants 0–3 eat free).",
+          "priceText": "£8.25–£9.30",
+          "priceMin": 8.25,
+          "priceMax": 9.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Buffet"
+          ]
+        },
+        {
+          "name": "Explorer's Kitchen International Dinner Buffet (Adult 12+)",
+          "description": "Extensive evening buffet featuring grilled specialities, burgers, tapas, sushi, Mediterranean pasta, Far Eastern dishes, salads, vegetarian/vegan options, and desserts (€30.50 pre-booked / €36.00 walk-in).",
+          "priceText": "£25.95–£30.60",
+          "priceMin": 25.95,
+          "priceMax": 30.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Buffet"
+          ]
+        },
+        {
+          "name": "Explorer's Kitchen International Dinner Buffet (Child 4–11)",
+          "description": "Children's evening dinner buffet access (€14.95 pre-booked / €17.50 walk-in; infants 0–3 eat free).",
+          "priceText": "£12.70–£14.90",
+          "priceMin": 12.7,
+          "priceMax": 14.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Buffet"
+          ]
+        },
+        {
+          "name": "Explorer's Kitchen Dinner & Breakfast Combo Deal (Adult)",
+          "description": "Pre-booked bundle combining the evening International Buffet Dinner and next-morning Buffet Breakfast — saves over 20% versus walk-in.",
+          "priceText": "£38.00",
+          "priceMin": 38,
+          "priceMax": 38,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Pre-book & Save",
+            "Value"
+          ]
+        },
+        {
+          "name": "Explorer's Kitchen Dinner & Breakfast Combo Deal (Child 4–11)",
+          "description": "Pre-booked children's bundle for both evening dinner and morning breakfast buffets.",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7-seas-restaurant-dover-routes",
+      "title": "7 Seas Restaurant (Dover–Calais & Dover–Dunkirk)",
+      "description": "Open 24 hours a day on DFDS Dover–France vessels with panoramic sea views, serving Harry Ramsden's Fish & Chips, cooked breakfasts, curries, and family favourites.",
+      "items": [
+        {
+          "name": "Harry Ramsden's Fish & Chips",
+          "description": "DFDS signature battered cod fillet served with chunky chips, mushy or garden peas, and tartare sauce.",
+          "priceText": "£13.95–£15.50",
+          "priceMin": 13.95,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Harry Ramsden's Chicken Goujons & Chips",
+          "description": "Crispy breaded chicken breast goujons served with chips and dipping sauce.",
+          "priceText": "£11.95–£13.50",
+          "priceMin": 11.95,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Full English Breakfast",
+          "description": "Hot cooked breakfast with bacon, sausages, egg, hash brown, baked beans, grilled tomato, and toast.",
+          "priceText": "£10.95–£12.95",
+          "priceMin": 10.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Malaysian Vegetable Curry",
+          "description": "Aromatic plant-based Malaysian vegetable curry served with steamed rice.",
+          "priceText": "£11.50–£12.95",
+          "priceMin": 11.5,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Stonebaked Pizza / Pasta Dish",
+          "description": "Freshly baked Margherita or Pepperoni pizza, or lasagne and pasta dishes served on Dover–Dunkirk and Dover–Calais ships.",
+          "priceText": "£11.50–£13.50",
+          "priceMin": 11.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Children's Hot Meal",
+          "description": "Kid-sized hot main (fish fingers, chicken goujons, or tomato pasta) with chips or vegetables and a soft drink.",
+          "priceText": "£6.50–£7.50",
+          "priceMin": 6.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "premium-lounge-and-bistro",
+      "title": "Premium Lounge & North Sea Bistro",
+      "description": "Upgraded quiet lounge access on Dover–Calais and Dover–Dunkirk, plus fine dining à la carte options on Newcastle–Amsterdam.",
+      "items": [
+        {
+          "name": "Premium Lounge Upgrade (Dover–Calais / Dunkirk)",
+          "description": "Private sea-view lounge booked in advance from £18pp each way, including a welcome glass of Prosecco, red/white wine, coffee, teas, soft drinks, juices, sandwiches, baguettes, hot rolls, pastries, macarons, and free Wi-Fi.",
+          "priceText": "£18.00–£22.00",
+          "priceMin": 18,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "All-Inclusive"
+          ]
+        },
+        {
+          "name": "North Sea Bistro 2-Course Set Dinner (Newcastle–Amsterdam)",
+          "description": "À la carte table-service dinner featuring seasonal starters and mains such as steak, seared fish, or vegetarian risotto.",
+          "priceText": "£34.00–£42.00",
+          "priceMin": 34,
+          "priceMax": 42,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Fine Dining"
+          ]
+        },
+        {
+          "name": "North Sea Bistro 3-Course Set Dinner (Newcastle–Amsterdam)",
+          "description": "Full three-course à la carte dining experience in the quiet bistro dining room.",
+          "priceText": "£42.00–£50.00",
+          "priceMin": 42,
+          "priceMax": 50,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Fine Dining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lighthouse-cafe-and-coffee-crew",
+      "title": "Lighthouse Café & Coffee Crew (Starbucks)",
+      "description": "Light bites, wraps, pastries, cakes, and barista coffee at Lighthouse Café (Dover routes) and Coffee Crew serving Starbucks® (Newcastle–Amsterdam).",
+      "items": [
+        {
+          "name": "Americano / Filter Coffee",
+          "description": "Freshly brewed black coffee or Starbucks® Americano.",
+          "priceText": "£3.40–£4.10",
+          "priceMin": 3.4,
+          "priceMax": 4.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Latte / Cappuccino / Flat White",
+          "description": "Barista espresso with steamed dairy or oat/soya milk.",
+          "priceText": "£3.85–£4.60",
+          "priceMin": 3.85,
+          "priceMax": 4.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Savoury Wrap or Deli Sandwich",
+          "description": "Chilled wraps and filled baguettes available at Lighthouse Café for quick crossings.",
+          "priceText": "£4.95–£6.25",
+          "priceMin": 4.95,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Vegetarian option"
+          ]
+        },
+        {
+          "name": "Sweet Scioche, Croissant or Cake Slice",
+          "description": "Freshly baked pastry, sweet brioche/scioche, muffin, or slice of cake.",
+          "priceText": "£2.95–£4.25",
+          "priceMin": 2.95,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "compass-and-columbus-bar-drinks",
+      "title": "Compass Bar, Columbus Club & Soft Drinks",
+      "description": "Draught beers, cocktails, wines, spirits, and non-alcoholic options served in DFDS onboard bars (18+ for alcohol).",
+      "items": [
+        {
+          "name": "Draught Pint of Lager or Cider",
+          "description": "Chilled draught Carlsberg, Heineken, or cider served in the onboard bars.",
+          "priceText": "£5.80–£6.95",
+          "priceMin": 5.8,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "House Wine (175ml Glass)",
+          "description": "Red, white, or rosé wine by the glass.",
+          "priceText": "£6.25–£7.50",
+          "priceMin": 6.25,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Signature Cocktail or Aperol Spritz",
+          "description": "Bar-mixed cocktails available in Compass Bar and Columbus Club on Newcastle–Amsterdam crossings.",
+          "priceText": "£8.50–£10.50",
+          "priceMin": 8.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Single Spirit & Mixer",
+          "description": "House gin, vodka, rum, or whisky with soft drink or tonic mixer.",
+          "priceText": "£6.50–£8.00",
+          "priceMin": 6.5,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Soft Drink / Fruit Juice / Mineral Water",
+          "description": "Chilled Coca-Cola, Diet Coke, Fanta, orange juice, or bottled water.",
+          "priceText": "£2.75–£3.60",
+          "priceMin": 2.75,
+          "priceMax": 3.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dfds-premium-lounge-vs-7-seas",
+      "title": "DFDS Premium Lounge (£18) vs 7 Seas Restaurant on Dover Crossings",
+      "paragraphs": [
+        "At £18 per person when pre-booked online, the DFDS Premium Lounge on Dover–Calais and Dover–Dunkirk is one of the best-value ferry upgrades on the English Channel — £11 cheaper than P&O Ferries' £29 Club Lounge. Entry includes a welcome glass of Prosecco, red and white wine, bean-to-cup coffee, soft drinks, freshly squeezed juices, sandwiches, hot rolls, pastries, macarons, and free Wi-Fi.",
+        "If you prefer a full hot meal such as Harry Ramsden's Fish & Chips or a cooked Full English Breakfast, head to the 24-hour 7 Seas Restaurant instead, where main courses cost around £11.50–£15.50. Note that layout varies by vessel, with older Dover ships offering enclosed private lounges with dedicated toilets, while the newer Côte d'Opale has a more open-plan lounge."
+      ],
+      "bullets": [
+        "Pre-book the Dover–Calais/Dunkirk Premium Lounge from £18pp each way for inclusive Prosecco, wine, hot drinks, and light bites.",
+        "7 Seas Restaurant is open 24 hours on Dover crossings and partners with Harry Ramsden's for fish & chips.",
+        "On Newcastle–Amsterdam, pre-booking the Explorer's Kitchen Dinner & Breakfast Combo (£38 adult / £20 child) saves over 20% versus walk-in Euro rates."
+      ]
+    },
+    {
+      "id": "currency-and-dietary-info",
+      "title": "Onboard Currency, Pre-Booking & Dietary Options",
+      "paragraphs": [
+        "On Newcastle–Amsterdam ships, onboard walk-in prices are charged in Euros (e.g. €18.50 breakfast, €36.00 dinner at Explorer's Kitchen), whereas pre-booking online through dfds.com/en-gb locks in lower GBP rates and guarantees a restaurant sitting during busy mini-cruise weekends. Dover–France ferries accept both GBP and EUR by contactless card.",
+        "Vegetarian, vegan, and gluten-free travellers are well catered for across Explorer's Kitchen's international buffet and 7 Seas' Malaysian Vegetable Curry and salad selections. Because DFDS does not publish UK calorie tables for onboard ship menus, calorie fields are left blank."
+      ],
+      "bullets": [
+        "Infants aged 0–3 eat free at Explorer's Kitchen on Newcastle–Amsterdam sailings.",
+        "Use a fee-free travel card when paying onboard in Euros on North Sea crossings.",
+        "Speak with restaurant staff on boarding for full allergen matrices and gluten-free bread/meal requests."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is the DFDS Premium Lounge on Dover to Calais and Dunkirk?",
+      "answer": "Pre-booked access to the DFDS Premium Lounge starts from £18 per person each way on Dover–Calais and Dover–Dunkirk crossings. It includes a welcome glass of Prosecco, wine, hot and cold drinks, sandwiches, hot rolls, pastries, macarons, and free Wi-Fi."
+    },
+    {
+      "question": "How much is Explorer's Kitchen buffet on DFDS Newcastle to Amsterdam?",
+      "answer": "In 2026, Explorer's Kitchen Buffet Breakfast costs €15.50 pre-booked (€18.50 walk-in) for adults and €9.70 pre-booked for children 4–11. The International Buffet Dinner is €30.50 pre-booked (€36.00 walk-in) for adults and €14.95 pre-booked for children. A pre-booked Dinner & Breakfast Combo Deal is £38 for adults and £20 for children, and under-4s eat free."
+    },
+    {
+      "question": "What food is served in DFDS 7 Seas Restaurant on Dover to Calais?",
+      "answer": "The 24-hour 7 Seas Restaurant on Dover–Calais and Dover–Dunkirk ferries serves Harry Ramsden's Fish & Chips, Harry Ramsden's Chicken Goujons, Full English Breakfasts, Malaysian Vegetable Curry, pizzas, pasta, and children's meals."
+    },
+    {
+      "question": "Does DFDS have Starbucks or coffee shops onboard?",
+      "answer": "Yes. Newcastle–Amsterdam ships feature Coffee Crew serving Starbucks® coffee and pastries, while Dover–Calais and Dover–Dunkirk vessels have the Lighthouse Café for barista coffee, wraps, and cakes."
+    },
+    {
+      "question": "Can you bring your own food and drink onto a DFDS ferry?",
+      "answer": "You may bring cold snacks and non-alcoholic drinks for personal consumption, though DFDS does not allow passengers to consume their own alcohol or duty-free purchases in public lounges and bars."
+    }
+  ],
+  "locations": {
+    "summary": "DFDS operates key UK passenger ferry crossings from Dover, Newhaven, and Newcastle (North Shields) to France and the Netherlands, plus Jersey services from Portsmouth and Poole.",
+    "branches": [
+      "Port of Dover (Eastern Docks, Dover, CT16 1JA) — Dover–Calais (90 mins) & Dover–Dunkirk (2 hrs)",
+      "Port of Tyne International Passenger Terminal (Royal Quays, North Shields, NE29 6EE) — Newcastle–Amsterdam overnight route (~16 hrs)",
+      "Newhaven Ferry Port (Beach Road, Newhaven, BN9 0DF) — Newhaven–Dieppe route (4 hrs)",
+      "Portsmouth & Poole Terminals — DFDS Jersey sailings"
+    ]
+  },
+  "relatedSlugs": [
+    "po-ferries",
+    "brittany-ferries",
+    "stena-line",
+    "wightlink",
+    "red-funnel",
+    "harry-ramsdens"
+  ],
+  "sources": [
+    "https://www.dfds.com/en-gb/passenger-ferries/onboard/newcastle-amsterdam/restaurants/explorers-kitchen",
+    "https://www.dfds.com/en-gb/passenger-ferries/onboard/dover-calais/restaurants/7-seas",
+    "https://www.dfds.com/en-gb/passenger-ferries/ferry-extras/extras-onboard/premium-lounge",
+    "https://www.emilyluxton.co.uk/dfds-premium-lounge-review/"
+  ],
+  "stats": {
+    "totalItems": 24,
+    "totalSections": 5,
+    "minPrice": 2.75,
+    "maxPrice": 42,
+    "avgMainPrice": 13.7,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 8,
+    "veganCount": 4,
+    "gfCount": 6
+  }
+}

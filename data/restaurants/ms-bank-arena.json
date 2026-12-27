@@ -1,0 +1,457 @@
+{
+  "slug": "ms-bank-arena",
+  "legacySlug": null,
+  "name": "M&S Bank Arena",
+  "cuisine": "Arenas & Stadiums",
+  "cuisineSlug": "venues",
+  "subCuisines": [
+    "Music Arena",
+    "Concourse Bars",
+    "Event Food & Drink"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£16–£30",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "M&S Bank Arena Liverpool Menu, Pint & Food Prices (2026) | MenuFinder",
+  "metaDescription": "Explore 2026 M&S Bank Arena Liverpool bar and concourse food prices: draught pints (£6.95–£7.95), wine, spirits, Victoria Grill burgers, hot dogs, Clarence Fries, and nachos.",
+  "summary": "Located on Liverpool's iconic King's Dock waterfront next to the Royal Albert Dock, the 11,000-capacity M&S Bank Arena is consistently one of the more fairly priced major UK arenas. Concourse pints typically run £6.95–£7.95 (noticeably below London and Manchester arenas), while Liverpool dockland-themed food outlets — including Victoria Grill, Clarence Fries, George's Melts, Princes Chicken, and Hornby's Pizza — serve flame-grilled burgers, hot dogs, loaded dirty fries, mac & cheese, and wood-fired pizza from £6.00 to £12.00.",
+  "sections": [
+    {
+      "id": "draught-pints-beer-and-cider",
+      "title": "Draught Pints, Beer & Cider",
+      "description": "Baseline draught beer, cider, and alcohol-free drinks served at Albert Tavern and concourse bars inside M&S Bank Arena Liverpool.",
+      "items": [
+        {
+          "name": "Draught Lager or Cider (Pint)",
+          "description": "Standard 1-pint pour of house draught lager or apple/fruit cider at concourse bars and Albert Tavern.",
+          "priceText": "£6.95–£7.95",
+          "priceMin": 6.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Draught Lager or Cider (Half Pint)",
+          "description": "Half-pint pour of concourse draught beer or cider.",
+          "priceText": "£3.75–£4.25",
+          "priceMin": 3.75,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Bottled / Canned Beer & Cider",
+          "description": "Chilled lager, pale ale, or fruit cider served in an arena cup.",
+          "priceText": "£6.00–£7.00",
+          "priceMin": 6,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Alcohol-Free Beer or Cider (0.0%)",
+          "description": "Chilled 0.0% lager or alcohol-free cider.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Alcohol-free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wine-spirits-and-cocktails",
+      "title": "Wine, Spirits & Cocktails",
+      "description": "Single-serve wines, Prosecco, house spirits with mixers, and bar cocktails (Challenge 25 enforced).",
+      "items": [
+        {
+          "name": "House Wine — White, Red or Rosé (187ml)",
+          "description": "Single-serve 187ml glass of house white, red, or rosé wine.",
+          "priceText": "£7.50–£8.50",
+          "priceMin": 7.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Prosecco (200ml)",
+          "description": "Chilled single-serve 200ml bottle of Italian Prosecco.",
+          "priceText": "£8.50–£9.50",
+          "priceMin": 8.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Single Spirit & Mixer (25ml)",
+          "description": "House gin, vodka, rum, or whisky served with a draught cola, lemonade, or tonic mixer.",
+          "priceText": "£7.00–£8.00",
+          "priceMin": 7,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Double Spirit & Mixer (50ml)",
+          "description": "Double 50ml measure of house spirit with a draught mixer.",
+          "priceText": "£10.50–£12.50",
+          "priceMin": 10.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pre-Mixed & Bar Cocktails",
+          "description": "Ready-to-drink canned cocktails and classic bar mixes.",
+          "priceText": "£8.50–£10.50",
+          "priceMin": 8.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "18+"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks-and-water",
+      "title": "Soft Drinks & Water",
+      "description": "Bottled water, dispensed and bottled soft drinks, and hot beverages across the arena concourse.",
+      "items": [
+        {
+          "name": "Bottled Still or Sparkling Water (500ml)",
+          "description": "Chilled 500ml water bottle (caps removed on service).",
+          "priceText": "£2.50–£3.20",
+          "priceMin": 2.5,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dispensed or Bottled Soft Drink",
+          "description": "Chilled cola, diet/zero cola, lemonade, or fruit fizz.",
+          "priceText": "£3.50–£4.50",
+          "priceMin": 3.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Tea or Coffee",
+          "description": "Freshly brewed tea, Americano, latte, or hot chocolate.",
+          "priceText": "£3.20–£4.00",
+          "priceMin": 3.2,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers-hot-dogs-pies-and-loaded-chips",
+      "title": "Burgers, Hot Dogs, Pies & Loaded Chips",
+      "description": "Dockland-inspired arena concessions including Victoria Grill, Clarence Fries, George's Melts, Princes Chicken, and Hornby's Pizza (open outlets vary by event size).",
+      "items": [
+        {
+          "name": "Victoria Grill Flame-Grilled Burger",
+          "description": "Flame-grilled beef or plant-based cheeseburger in a soft bun served at Victoria Grill.",
+          "priceText": "£10.00–£12.00",
+          "priceMin": 10,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Vegan option"
+          ]
+        },
+        {
+          "name": "Victoria Grill Premium Hot Dog",
+          "description": "Classic arena frankfurter in a soft roll topped with ketchup, mustard, and onions.",
+          "priceText": "£8.00–£9.50",
+          "priceMin": 8,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Clarence Fries Loaded Dirty Fries",
+          "description": "Skin-on fries loaded with burger pieces, cheese sauce, gherkins, and mustard, or Mexican/pulled-pork toppings.",
+          "priceText": "£8.00–£9.50",
+          "priceMin": 8,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "George's Melts Cheese Toastie or Mac & Cheese",
+          "description": "Doorstop toasted cheese sandwich or hot macaroni cheese from George's Melts.",
+          "priceText": "£8.00–£9.50",
+          "priceMin": 8,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Princes Chicken Tenders, Wings or BBQ Burger",
+          "description": "Southern fried chicken strips, chilli-and-lime wings, or spicy BBQ chicken burger.",
+          "priceText": "£9.50–£11.50",
+          "priceMin": 9.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Regular Skin-On Fries",
+          "description": "Hot salted portion of skin-on fries.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "snacks-sweets-and-sharing",
+      "title": "Snacks, Sweets & Sharing",
+      "description": "Nachos, popcorn, crisps, and sweet sharing bags available across concourse bars and kiosks.",
+      "items": [
+        {
+          "name": "Nachos with Cheese Sauce & Salsa",
+          "description": "Salted tortilla chips served with warm cheese sauce, salsa, and jalapeños.",
+          "priceText": "£6.00–£7.00",
+          "priceMin": 6,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Sweet or Salted Popcorn",
+          "description": "Concourse tub of sweet or salted popcorn.",
+          "priceText": "£4.50–£5.50",
+          "priceMin": 4.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crisps (Grab Bag)",
+          "description": "Single-serve bag of classic crisps.",
+          "priceText": "£2.20–£2.80",
+          "priceMin": 2.2,
+          "priceMax": 2.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chocolate & Sweet Sharing Bags",
+          "description": "Sharing pouches of popular UK sweets and chocolate.",
+          "priceText": "£3.50–£4.50",
+          "priceMin": 3.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "waterfront-dining-and-value",
+      "title": "Waterfront Dining & Fairer Concourse Pricing",
+      "paragraphs": [
+        "Compared with £9+ pints in London and Manchester, M&S Bank Arena Liverpool remains noticeably kinder on the wallet, with baseline draught pints sitting around £6.95–£7.95 and cheese nachos at £6.00–£7.00. Its in-house dockland food concepts (Victoria Grill, Clarence Fries, George's Melts, Princes Chicken, and Hornby's Pizza) rotate by event size, so pre-show emails confirm which kitchens are open on the night.",
+        "For a full sit-down meal before doors open, Royal Albert Dock is a 3-minute walk along the waterfront (Maray, Gusto, Miller & Carter, Revolution, Madre), while Liverpool ONE's full chain dining terrace (Nando's, Wagamama, Five Guys, Las Iguanas) is roughly 8–10 minutes on foot."
+      ],
+      "bullets": [
+        "Royal Albert Dock restaurants sit 3 minutes from the arena entrance.",
+        "Liverpool ONE dining terrace is an 8–10 minute walk for high-street chains.",
+        "Concourse food outlets are tailored to each event — check pre-show emails for open kitchens."
+      ]
+    },
+    {
+      "id": "cashless-and-entry-policies",
+      "title": "Cashless Bars & Outside Food Rules",
+      "paragraphs": [
+        "M&S Bank Arena operates cashless bars and food stands across the concourse, accepting contactless and card payments only. Outside food and alcohol are not permitted through security, though visitors with medical requirements or baby food can notify staff on arrival.",
+        "If you want to avoid interval bar queues, use the Albert Tavern bar on arrival or check whether mobile ordering is active for your event."
+      ],
+      "bullets": [
+        "Cashless payments across all concourse bars and food outlets.",
+        "No outside alcohol or hot food allowed inside the arena.",
+        "Challenge 25 ID policy applies at all bars."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a pint at M&S Bank Arena Liverpool in 2026?",
+      "answer": "A draught pint of lager or cider at M&S Bank Arena typically costs £6.95–£7.95, making it roughly £1.50–£2.00 cheaper per pint than London and Manchester arenas."
+    },
+    {
+      "question": "What food is served inside M&S Bank Arena?",
+      "answer": "Concourse eateries inspired by Liverpool's historic docks serve flame-grilled burgers and hot dogs (Victoria Grill), loaded dirty fries (Clarence Fries), cheese toasties and mac & cheese (George's Melts), fried chicken (Princes Chicken), and wood-fired pizza (Hornby's Pizza). Exact open units vary by event."
+    },
+    {
+      "question": "Can you bring food or drink into M&S Bank Arena?",
+      "answer": "Outside food and alcohol are generally not permitted inside the arena, though medical dietary requirements are accommodated. Check your event's pre-show email for water bottle rules on the night."
+    },
+    {
+      "question": "Is M&S Bank Arena cashless?",
+      "answer": "Yes. Bars and food kiosks across M&S Bank Arena operate cashless card and contactless payment systems."
+    },
+    {
+      "question": "Where can you eat near M&S Bank Arena before a show?",
+      "answer": "Royal Albert Dock is 3 minutes away with restaurants including Madre, Maray, Gusto, and Miller & Carter, while Liverpool ONE (Nando's, Wagamama, Five Guys, Cosy Club) is an 8–10 minute walk."
+    }
+  ],
+  "locations": {
+    "summary": "M&S Bank Arena sits on Liverpool's King's Dock waterfront as part of the ACC Liverpool campus, a 10-minute walk from James Street Merseyrail station and 20 minutes from Liverpool Lime Street.",
+    "branches": [
+      "M&S Bank Arena — King's Dock, Port of Liverpool, 16 Monarchs Quay, Liverpool, L3 4FP (11,000-capacity waterfront arena; Albert Tavern & concourse eateries)"
+    ]
+  },
+  "relatedSlugs": [
+    "ao-arena",
+    "co-op-live",
+    "first-direct-arena",
+    "ovo-hydro",
+    "utilita-arena-birmingham",
+    "the-o2"
+  ],
+  "sources": [
+    "https://www.mandsbankarena.com/visiting-us/the-venue/food-and-drink/",
+    "https://www.mandsbankarena.com/visiting-us/customer-service/faqs/food-and-drink/",
+    "https://theriffreport.co.uk/%F0%9F%8E%AA-biggest-arenas-in-the-uk-sound-size-snack-price-smackdowns-%F0%9F%8D%95%F0%9F%92%B7/"
+  ],
+  "stats": {
+    "totalItems": 22,
+    "totalSections": 5,
+    "minPrice": 2.2,
+    "maxPrice": 10.5,
+    "avgMainPrice": 8.7,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 5,
+    "gfCount": 9
+  }
+}

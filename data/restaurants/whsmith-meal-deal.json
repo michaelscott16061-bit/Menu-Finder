@@ -1,0 +1,454 @@
+{
+  "slug": "whsmith-meal-deal",
+  "legacySlug": null,
+  "name": "WHSmith Meal Deal",
+  "cuisine": "Supermarket Meal Deals",
+  "cuisineSlug": "meal-deals",
+  "subCuisines": [
+    "Travel Hub Lunch",
+    "Airport & Rail Food",
+    "Sandwiches & Wraps"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£4.50–£9.49",
+  "lastVerified": "2026-12-27",
+  "metaTitle": "WHSmith Meal Deal Prices: Train Station & Airport Guide (2026) | MenuFinder",
+  "metaDescription": "Verified 2026 WHSmith Travel Meal Deal guide: hospital, railway station (£5.49–£5.99), and airport (£6.49–£9.49) Standard vs Premium tiers & savings tips.",
+  "summary": "WHSmith operates the UK's largest network of travel-hub food-to-go stores across railway stations, airports, hospitals, and motorway service areas—and its Meal Deal is uniquely defined by location-based pricing. While legacy high-street and hospital branches start around £4.50–£4.99, major train stations such as London King's Cross charge £5.49–£5.99 for a Standard Meal Deal, and UK airport airside stores charge £6.49–£7.49 for Standard or £7.99–£9.49 for Premium bundles (with £8.99 verified at Manchester Airport and £9.49 at Heathrow Terminal 3 in 2026).",
+  "sections": [
+    {
+      "id": "meal-deal-tiers",
+      "title": "Meal Deal Tiers & Travel Hub Location Pricing",
+      "description": "WHSmith does not operate a single nationwide meal deal price—costs rise sharply between hospital/high-street stores, mainline railway stations, and airside airport departure lounges.",
+      "items": [
+        {
+          "name": "High Street / Hospital Standard Meal Deal",
+          "description": "1 Standard Main (sandwich, wrap, or pasta pot), 1 Snack, and 1 Drink at NHS hospital concourses and non-travel branches.",
+          "priceText": "£4.50–£4.99",
+          "priceMin": 4.5,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Best Value"
+          ]
+        },
+        {
+          "name": "Mainline Rail Station Standard Meal Deal",
+          "description": "1 Standard Main, 1 Snack, and 1 Drink at major UK railway stations (e.g. £5.99 verified at London King's Cross in 2026).",
+          "priceText": "£5.49–£5.99",
+          "priceMin": 5.49,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Travel Hub",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Airport Airside Standard Meal Deal",
+          "description": "1 Standard Main, 1 Snack, and 1 Drink at UK airport departure lounges (Heathrow, Gatwick, Manchester, Stansted, Luton, Edinburgh).",
+          "priceText": "£6.49–£7.49",
+          "priceMin": 6.49,
+          "priceMax": 7.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Travel Hub"
+          ]
+        },
+        {
+          "name": "Travel Hub / Airport Premium Meal Deal",
+          "description": "Upgrades the main to a premium sandwich, triple pack, or branded sushi/deli wrap—verified at £8.99 at Manchester Airport and £9.49 at Heathrow Terminal 3 in 2026.",
+          "priceText": "£7.99–£9.49",
+          "priceMin": 7.99,
+          "priceMax": 9.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Premium",
+            "Travel Hub"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-mains",
+      "title": "Top Mains Included",
+      "description": "Individual shelf prices at WHSmith travel hubs are marked up significantly above supermarket rates—making the meal deal essential if buying airside or on a station concourse.",
+      "items": [
+        {
+          "name": "WHSmith Triple Sandwich Selection (Premium)",
+          "description": "Three-sandwich pack in classic British meat or cheese assortments—typically placed in the Premium tier at airports and stations.",
+          "priceText": "£4.99–£5.99",
+          "priceMin": 4.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Premium",
+            "Max Value"
+          ]
+        },
+        {
+          "name": "Chicken Club / Chicken & Bacon Sandwich",
+          "description": "Core travel-hub chilled sandwich with roast chicken, smoked bacon, lettuce, tomato, and mayonnaise.",
+          "priceText": "£3.99–£4.99",
+          "priceMin": 3.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Southern Fried Chicken / Chicken Caesar Wrap",
+          "description": "Chilled filled tortilla wrap stocked across station and airport chillers.",
+          "priceText": "£4.25–£5.25",
+          "priceMin": 4.25,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mature Cheddar Ploughman's / Egg Mayo Sandwich",
+          "description": "Classic vegetarian chilled sandwiches widely available even late in the day.",
+          "priceText": "£3.49–£4.49",
+          "priceMin": 3.49,
+          "priceMax": 4.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegan Falafel Wrap / Vegan Cheese Sandwich",
+          "description": "Clearly labelled plant-based chilled wrap or sandwich stocked at major UK airport and rail WHSmith branches.",
+          "priceText": "£3.99–£4.99",
+          "priceMin": 3.99,
+          "priceMax": 4.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "snacks-and-sides",
+      "title": "Best-Value Snacks & Sides Included",
+      "description": "To offset high travel-hub meal deal prices, prioritise protein bars, flapjacks, or grab-bag crisps over small standard confectionery bars.",
+      "items": [
+        {
+          "name": "Grenade / Trek Protein Bar",
+          "description": "High-protein bars typically priced at £2.75–£3.29 individually at UK airports and mainline rail stations.",
+          "priceText": "£2.75–£3.29",
+          "priceMin": 2.75,
+          "priceMax": 3.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Max Value"
+          ]
+        },
+        {
+          "name": "Pringles Mini Tub (40g)",
+          "description": "Compact travel tube of Original, Sour Cream & Onion, or Texas BBQ Pringles—notably one of the few snacks priced consistently across airside and high street.",
+          "priceText": "£1.50–£1.85",
+          "priceMin": 1.5,
+          "priceMax": 1.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Walkers / McCoy's Grab Bag Crisps",
+          "description": "45g grab bag crisps in Ready Salted, Cheese & Onion, or Salt & Vinegar.",
+          "priceText": "£1.69–£2.19",
+          "priceMin": 1.69,
+          "priceMax": 2.19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cadbury / Mars / KitKat Duo Chocolate Bars",
+          "description": "Standard or duo confectionery bars widely eligible in the snack slot.",
+          "priceText": "£1.49–£1.99",
+          "priceMin": 1.49,
+          "priceMax": 1.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Fruit Pot (Selected Travel Stores)",
+          "description": "Chilled prepared fruit pots stocked in larger airport and rail WHSmith Food-to-Go bays.",
+          "priceText": "£2.25–£2.75",
+          "priceMin": 2.25,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Best-Value Drinks Included",
+      "description": "Airside and station drink prices are among the steepest in the UK (£2.50–£3.99 individually), so choosing smoothies, Monster/Red Bull, or Costa Express maximises value.",
+      "items": [
+        {
+          "name": "Innocent / Naked Smoothie (300ml)",
+          "description": "Chilled fruit smoothies that regularly retail for £3.29–£3.89 individually at UK airport WHSmith stores.",
+          "priceText": "£3.29–£3.89",
+          "priceMin": 3.29,
+          "priceMax": 3.89,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Max Value"
+          ]
+        },
+        {
+          "name": "Monster Energy / Monster Ultra Zero (500ml)",
+          "description": "Large 500ml energy drink cans—a favourite airport and rail travel pick.",
+          "priceText": "£2.79–£3.49",
+          "priceMin": 2.79,
+          "priceMax": 3.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular",
+            "Max Value"
+          ]
+        },
+        {
+          "name": "Red Bull Energy Drink (355ml / 473ml)",
+          "description": "Chilled Red Bull cans eligible in travel-hub meal deals.",
+          "priceText": "£2.99–£3.69",
+          "priceMin": 2.99,
+          "priceMax": 3.69,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Max Value"
+          ]
+        },
+        {
+          "name": "Coca-Cola / Coca-Cola Zero Sugar (500ml)",
+          "description": "Chilled 500ml soft drink bottles.",
+          "priceText": "£2.49–£2.99",
+          "priceMin": 2.49,
+          "priceMax": 2.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Still / Sparkling Mineral Water (500ml–750ml)",
+          "description": "Chilled bottled water—lowest value inside a meal deal; travellers at airports can bring an empty bottle through security for free water fountains instead.",
+          "priceText": "£1.99–£2.59",
+          "priceMin": 1.99,
+          "priceMax": 2.59,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "max-savings-combos",
+      "title": "Maximum Savings Combos (Travel Hub)",
+      "description": "Even though WHSmith's headline travel prices are steep, buying the meal deal still saves £3.50–£4.20 compared with paying individual station or airport shelf prices.",
+      "items": [
+        {
+          "name": "Rail Station Max-Value Combo (King's Cross / Mainline): Chicken Wrap + Protein Bar + Smoothie",
+          "description": "Individual station total ~£10.30 (£4.25 + £2.75 + £3.30) vs £5.99 station Standard Meal Deal — saves ~£4.31 (42% off individual station prices).",
+          "priceText": "£5.99 (Save ~£4.31)",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Best Value",
+            "Travel Hub"
+          ]
+        },
+        {
+          "name": "Airport Premium Combo: Triple Sandwich + Grenade Bar + Innocent Smoothie",
+          "description": "Individual airport shelf total ~£13.15 (£5.99 + £3.29 + £3.89) vs £8.99–£9.49 Airport Premium Meal Deal — saves ~£3.70–£4.15 vs buying separately airside.",
+          "priceText": "£8.99–£9.49 (Save ~£3.90)",
+          "priceMin": 8.99,
+          "priceMax": 9.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Premium",
+            "Travel Hub"
+          ]
+        },
+        {
+          "name": "Pre-Flight Airport Hack: Bring Solid Food From a Local Supermarket",
+          "description": "Solid sandwiches and snacks pass UK airport security: bringing a £3.85 Tesco Clubcard Meal Deal (minus liquid) + refillable water bottle saves £5.14 vs an £8.99 airport WHSmith meal deal.",
+          "priceText": "£3.85 (Save £5.14)",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Best Value"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "travel-hub-pricing",
+      "title": "Why WHSmith Meal Deal Prices Vary So Dramatically",
+      "paragraphs": [
+        "Following the sale and rebranding of WHSmith's UK high-street estate, WHSmith's core UK footprint is its 1,100+ Travel stores in railway stations, airports, NHS hospitals, and motorway service stations. Because airport and rail rents are far higher and passengers have limited alternatives, WHSmith uses tiered captive-audience pricing.",
+        "In 2026, a Standard rail station meal deal typically costs £5.49–£5.99 (verified at £5.99 at London King's Cross), while airside airport stores charge £6.49–£7.49 for Standard and £8.99–£9.49 for Premium bundles (verified at £8.99 at Manchester Airport and £9.49 at Heathrow Terminal 3). Even so, picking the Meal Deal saves around 35–42% versus buying the same three items individually at airport shelf prices."
+      ],
+      "bullets": [
+        "No loyalty card is required—WHSmith does not run a loyalty-discounted meal deal tier.",
+        "Always check whether a mainline station has a Boots, Sainsbury's Local, Tesco Express, or M&S Simply Food nearby for a £3.60–£5.50 meal deal instead.",
+        "At UK airports, solid food (sandwiches, wraps, crisps) is allowed through security—only liquids over 100ml are restricted at most terminals."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a WHSmith Meal Deal in 2026?",
+      "answer": "WHSmith Meal Deal prices vary by location: around £4.50–£4.99 at hospitals and non-travel branches, £5.49–£5.99 at major railway stations (such as King's Cross), £6.49–£7.49 for Standard airport deals, and £7.99–£9.49 for Premium airport deals."
+    },
+    {
+      "question": "Why is the WHSmith Meal Deal £8.99–£9.49 at UK airports?",
+      "answer": "Airside UK airport outlets face high terminal rents and captive-audience pricing, with individual sandwiches costing £4.99–£5.99 and drinks £3.00–£3.89. In 2026, TravelSupermarket verified £8.99 at Manchester Airport and passengers reported £9.49 at Heathrow Terminal 3 for Premium meal deals."
+    },
+    {
+      "question": "Does WHSmith have a loyalty card discount on Meal Deals?",
+      "answer": "No. Unlike Tesco Clubcard, Co-op Membership, Morrisons More, or Boots Advantage Card, WHSmith does not offer a loyalty-card discount on meal deals."
+    },
+    {
+      "question": "Are there vegan options in the WHSmith Meal Deal?",
+      "answer": "Yes. Most airport and mainline rail WHSmith chillers stock at least one clearly labelled vegan sandwich or falafel wrap, alongside vegan crisps, fruit pots, and soft drinks or sugar-free energy drinks."
+    },
+    {
+      "question": "Is Boots cheaper than WHSmith at UK airports?",
+      "answer": "Usually yes. Airside Boots stores typically charge £4.99–£5.99 for a Meal Deal, compared with £6.49–£9.49 at airside WHSmith branches."
+    }
+  ],
+  "locations": {
+    "summary": "Available across 1,100+ WHSmith Travel stores at UK railway stations, airside and landside airport terminals, NHS hospitals, and motorway service areas.",
+    "branches": [
+      "Major UK Airports (Heathrow, Gatwick, Manchester, Stansted, Luton, Birmingham, Edinburgh) — £6.49–£9.49 Standard/Premium travel pricing.",
+      "Mainline Railway Stations (King's Cross, Euston, Paddington, Victoria, Waterloo, Birmingham New Street, Manchester Piccadilly) — Typically £5.49–£5.99 Standard.",
+      "NHS Hospital Concourses — Typically £4.50–£4.99 Standard."
+    ]
+  },
+  "relatedSlugs": [
+    "boots-meal-deal",
+    "tesco-meal-deal",
+    "sainsburys-meal-deal",
+    "upper-crust",
+    "pumpkin-cafe",
+    "pret-a-manger"
+  ],
+  "sources": [
+    "https://mealdealer.uk/whsmith/meal-deal/",
+    "https://www.travelsupermarket.com/en-gb/blog/holiday-saving-tips/airport-ripoffs-and-how-to-avoid-them/",
+    "https://ukmenuhub.com/airport-food-prices-uk/",
+    "https://thevegantravelbible.com/en/vegan-restaurants-manchester/"
+  ],
+  "stats": {
+    "totalItems": 22,
+    "totalSections": 5,
+    "minPrice": 1.49,
+    "maxPrice": 8.99,
+    "avgMainPrice": 7.37,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 7,
+    "gfCount": 6
+  }
+}
