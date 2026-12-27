@@ -666,6 +666,41 @@ function renderRestaurantCard(r) {
   </a>`;
 }
 
+function renderFaqSection(heading, faqs = []) {
+  if (!faqs || !faqs.length) return '';
+  return `<section class="menu-section" id="faqs" style="margin-top:36px">
+    <div class="menu-section__head">
+      <h2 class="menu-section__title">${esc(heading)}</h2>
+      <span class="menu-section__count">${faqs.length} questions</span>
+    </div>
+    <div class="faq-list">
+      ${faqs
+        .map(
+          (f, idx) => `<details class="faq-item"${idx === 0 ? ' open' : ''}>
+            <summary>${esc(f.q || f.question)}</summary>
+            <p>${esc(f.a || f.answer)}</p>
+          </details>`
+        )
+        .join('')}
+    </div>
+  </section>`;
+}
+
+function makeFaqSchema(faqs = []) {
+  if (!faqs || !faqs.length) return [];
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q || f.question,
+        acceptedAnswer: { '@type': 'Answer', text: f.a || f.answer },
+      })),
+    },
+  ];
+}
+
 // =========================================================================
 // 3. HOMEPAGE (/)
 // =========================================================================
@@ -1041,8 +1076,37 @@ function renderRestaurantCard(r) {
       <div class="cards-grid" data-dir-grid>
         ${restaurants.map(renderRestaurantCard).join('')}
       </div>
+      ${renderFaqSection('UK Restaurant Menus Directory FAQs', [
+        {
+          q: 'How many UK restaurant chains are listed on MenuFinder?',
+          a: `MenuFinder currently tracks ${restaurants.length} UK restaurant chains, cafés, pubs, and quick-service brands covering ${totalDishes.toLocaleString()} verified dishes with GBP prices and calorie counts.`,
+        },
+        {
+          q: 'How often are UK restaurant menu prices verified?',
+          a: `Menus are reviewed regularly against official UK brand websites, ordering apps, and in-store menus. Every restaurant page displays a "Prices verified" stamp (most recently updated ${formatMonthYear(latestVerified)}).`,
+        },
+        {
+          q: 'Can I filter UK menus by vegan, gluten-free, or price tier?',
+          a: 'Yes — use the search bar, cuisine dropdown, and price-tier selector above to filter chains, or click into any restaurant page to filter individual dishes by Vegetarian (V), Vegan (VG), Gluten-Free (GF), or Halal.',
+        },
+      ])}
     </div>
   </section>`;
+
+  const dirFaqs = [
+    {
+      q: 'How many UK restaurant chains are listed on MenuFinder?',
+      a: `MenuFinder currently tracks ${restaurants.length} UK restaurant chains, cafés, pubs, and quick-service brands covering ${totalDishes.toLocaleString()} verified dishes with GBP prices and calorie counts.`,
+    },
+    {
+      q: 'How often are UK restaurant menu prices verified?',
+      a: `Menus are reviewed regularly against official UK brand websites, ordering apps, and in-store menus. Every restaurant page displays a "Prices verified" stamp (most recently updated ${formatMonthYear(latestVerified)}).`,
+    },
+    {
+      q: 'Can I filter UK menus by vegan, gluten-free, or price tier?',
+      a: 'Yes — use the search bar, cuisine dropdown, and price-tier selector above to filter chains, or click into any restaurant page to filter individual dishes by Vegetarian (V), Vegan (VG), Gluten-Free (GF), or Halal.',
+    },
+  ];
 
   writePage(
     'restaurants/index.html',
@@ -1051,6 +1115,17 @@ function renderRestaurantCard(r) {
       description: `Browse and filter ${restaurants.length} UK restaurant chain menus with verified GBP prices, calories, and dietary filters.`,
       canonicalPath: '/restaurants/',
       activeNav: 'restaurants',
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Restaurants', item: `${SITE_URL}/restaurants/` },
+          ],
+        },
+        ...makeFaqSchema(dirFaqs),
+      ],
       bodyHtml,
     })
   );
@@ -2528,6 +2603,31 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     </div>
   </section>`;
 
+  const cuisinesHubFaqs = [
+    {
+      q: 'How many UK restaurant cuisines does MenuFinder cover?',
+      a: `MenuFinder organises UK high-street dining into ${foodCuisines.length} dedicated cuisine categories covering ${restaurants.length} chains and ${totalDishes.toLocaleString()} verified dishes.`,
+    },
+    {
+      q: 'Which UK restaurant cuisine is cheapest on average?',
+      a: (() => {
+        const sorted = [...foodCuisines].filter((x) => x.avgMainPrice).sort((a, b) => a.avgMainPrice - b.avgMainPrice);
+        return sorted[0]
+          ? `${sorted[0].name} is currently the most affordable category tracked on MenuFinder, with an average main/item price of £${sorted[0].avgMainPrice.toFixed(2)} across ${sorted[0].count} chains.`
+          : 'Grab & Go, bakeries, and fast food chains are typically the lowest-priced UK dining categories.';
+      })(),
+    },
+    {
+      q: 'Do cuisine pages include vegan and gluten-free dish counts?',
+      a: 'Yes — every cuisine hub includes a side-by-side comparison table showing dish counts, average main prices, vegan (VG) options, and gluten-free (GF) dishes across every chain in that category.',
+    },
+  ];
+
+  const cuisinesBodyWithFaq = bodyHtml.replace(
+    '    </div>\n  </section>',
+    `      ${renderFaqSection('UK Restaurant Cuisines FAQs', cuisinesHubFaqs)}\n    </div>\n  </section>`
+  );
+
   writePage(
     'cuisines/index.html',
     renderLayout({
@@ -2535,11 +2635,41 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
       description: `Compare UK chain restaurant menus by cuisine: ${foodCuisines.map((c) => c.name).join(', ')}.`,
       canonicalPath: '/cuisines/',
       activeNav: 'cuisines',
-      bodyHtml,
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Cuisines', item: `${SITE_URL}/cuisines/` },
+          ],
+        },
+        ...makeFaqSchema(cuisinesHubFaqs),
+      ],
+      bodyHtml: cuisinesBodyWithFaq,
     })
   );
 
   for (const c of foodCuisines) {
+    const cheapestC = [...c.restaurants].filter((r) => r.stats?.avgMainPrice).sort((a, b) => a.stats.avgMainPrice - b.stats.avgMainPrice)[0];
+    const mostVeganC = [...c.restaurants].sort((a, b) => (b.stats?.veganCount || 0) - (a.stats?.veganCount || 0))[0];
+    const cFaqs = [
+      {
+        q: `How much does a meal cost at UK ${c.name.toLowerCase()} chains?`,
+        a: `Across the ${c.count} UK ${c.name.toLowerCase()} chains tracked on MenuFinder (${c.totalDishes} dishes), the average main price is £${c.avgMainPrice?.toFixed(2) ?? '—'}${cheapestC ? `, with ${cheapestC.name} offering the lowest average at £${cheapestC.stats.avgMainPrice.toFixed(2)}` : ''}.`,
+      },
+      {
+        q: `Which UK ${c.name.toLowerCase()} chain has the most vegan options?`,
+        a: mostVeganC && (mostVeganC.stats?.veganCount || 0) > 0
+          ? `${mostVeganC.name} leads this category with ${mostVeganC.stats.veganCount} tagged vegan menu items. Always confirm ingredients and cross-contamination procedures in-store.`
+          : `Several chains in our ${c.name} directory offer plant-based and vegetarian choices — click into individual chain pages to filter dishes by dietary tag.`,
+      },
+      {
+        q: `Are calories shown for UK ${c.name.toLowerCase()} restaurant menus?`,
+        a: `Yes — under UK calorie-labelling rules for businesses with 250+ employees, most major ${c.name.toLowerCase()} chains publish kcal counts per dish, which are listed alongside GBP prices on each MenuFinder profile.`,
+      },
+    ];
+
     const cBody = `
     <section class="page-band">
       <div class="container">
@@ -2588,6 +2718,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
             </tbody>
           </table>
         </div>
+        ${renderFaqSection(`${c.name} Menus & Prices FAQs`, cFaqs)}
       </div>
     </section>`;
 
@@ -2598,6 +2729,18 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
         description: `Compare ${c.count} UK ${c.name.toLowerCase()} chain menus, GBP prices, calories, and dietary options on MenuFinder.`,
         canonicalPath: `/cuisines/${c.slug}/`,
         activeNav: 'cuisines',
+        jsonLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Cuisines', item: `${SITE_URL}/cuisines/` },
+              { '@type': 'ListItem', position: 3, name: c.name, item: `${SITE_URL}/cuisines/${c.slug}/` },
+            ],
+          },
+          ...makeFaqSchema(cFaqs),
+        ],
         bodyHtml: cBody,
       })
     );
@@ -2989,6 +3132,22 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
       continue;
     }
 
+    const cheapestV = [...v.restaurants].filter((r) => r.stats?.avgMainPrice).sort((a, b) => a.stats.avgMainPrice - b.stats.avgMainPrice)[0];
+    const vFaqs = [
+      {
+        q: `How much does food and drink cost at UK ${meta.crumb.toLowerCase()}?`,
+        a: `Across the ${v.count} UK ${meta.crumb.toLowerCase()} tracked on MenuFinder (${v.totalDishes} menu items), the average main or combo price is £${v.avgMainPrice?.toFixed(2) ?? '—'}${cheapestV ? `, starting from an average of £${cheapestV.stats.avgMainPrice.toFixed(2)} at ${cheapestV.name}` : ''}.`,
+      },
+      {
+        q: `Why are ${meta.crumb.toLowerCase()} prices higher than the UK high street?`,
+        a: `Captive-audience venues such as ${meta.crumb.toLowerCase()} carry higher site rents and franchise fees, so branded outlets and concessions typically sit 15%–40% above standard town-centre prices.`,
+      },
+      {
+        q: `Are vegetarian, vegan, and kids' options listed for UK ${meta.crumb.toLowerCase()}?`,
+        a: `Yes — click into any venue above to view itemised prices, kids' meal options, and Vegetarian (V), Vegan (VG), or Gluten-Free (GF) tags. Always confirm allergens on-site before ordering.`,
+      },
+    ];
+
     const vBody = `
     <section class="page-band">
       <div class="container">
@@ -3041,6 +3200,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
             </tbody>
           </table>
         </div>
+        ${renderFaqSection(`UK ${meta.crumb} Dining & Prices FAQs`, vFaqs)}
       </div>
     </section>`;
 
@@ -3060,6 +3220,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
               { '@type': 'ListItem', position: 2, name: meta.crumb, item: `${SITE_URL}${canonicalPath}` },
             ],
           },
+          ...makeFaqSchema(vFaqs),
         ],
         bodyHtml: vBody,
       })
@@ -3445,8 +3606,40 @@ if (airports.length > 0) {
               </tbody>
             </table>
           </div>
+          ${(() => {
+            const pFaqs = [
+              {
+                q: `How many terminals does ${ap.shortName} have for dining?`,
+                a: `${ap.shortName} (${ap.code}) has ${ap.terminals.length} active passenger terminals covered in our dining guides: ${ap.terminals.map((t) => t.name).join(', ')}. Choose your departure terminal above for full airside and landside menus.`,
+              },
+              {
+                q: `Are restaurant and pub prices higher at ${ap.shortName} than on the high street?`,
+                a: `Yes — airport concessions at ${ap.shortName} typically carry a 20%–50% surcharge compared with UK town-centre branches. Airport Wetherspoon pubs, Pret, Boots, and Greggs/grab-and-go counters are usually the best-value options.`,
+              },
+              {
+                q: `Can I bring my own food through security at ${ap.shortName}?`,
+                a: `Solid foods (such as sandwiches, crisps, fruit, and bakery items) are allowed through UK airport security, while liquids, yoghurts, sauces, and drinks over 100ml must be bought after security or filled at free airside water fountains.`,
+              },
+            ];
+            return renderFaqSection(`${ap.shortName} Dining & Prices FAQs`, pFaqs);
+          })()}
         </div>
       </section>`;
+
+      const parentFaqs = [
+        {
+          q: `How many terminals does ${ap.shortName} have for dining?`,
+          a: `${ap.shortName} (${ap.code}) has ${ap.terminals.length} active passenger terminals covered in our dining guides: ${ap.terminals.map((t) => t.name).join(', ')}. Choose your departure terminal above for full airside and landside menus.`,
+        },
+        {
+          q: `Are restaurant and pub prices higher at ${ap.shortName} than on the high street?`,
+          a: `Yes — airport concessions at ${ap.shortName} typically carry a 20%–50% surcharge compared with UK town-centre branches. Airport Wetherspoon pubs, Pret, Boots, and Greggs/grab-and-go counters are usually the best-value options.`,
+        },
+        {
+          q: `Can I bring my own food through security at ${ap.shortName}?`,
+          a: `Solid foods (such as sandwiches, crisps, fruit, and bakery items) are allowed through UK airport security, while liquids, yoghurts, sauces, and drinks over 100ml must be bought after security or filled at free airside water fountains.`,
+        },
+      ];
 
       writePage(
         `airports/${ap.slug}/index.html`,
@@ -3466,6 +3659,7 @@ if (airports.length > 0) {
                 { '@type': 'ListItem', position: 3, name: ap.shortName, item: `${SITE_URL}${parentPath}` },
               ],
             },
+            ...makeFaqSchema(parentFaqs),
           ],
           bodyHtml: parentBody,
         })
@@ -3732,10 +3926,42 @@ if (airports.length > 0) {
 
       <div class="editorial-box">
         <h2>Explore More UK Travel &amp; Price Benchmarks</h2>
-        <p>Comparing airport markups against other UK travel and high-street options? Check our <a class="inline-link" href="/travel/">UK Trains &amp; Ferries onboard dining hub</a> (Eurostar, Avanti West Coast, LNER, GWR &amp; ferries), our <a class="inline-link" href="/meal-deals/">UK Supermarket Meal Deal Tracker</a>, and the full <a class="inline-link" href="/uk-menu-price-index/">UK Chain Menu Price Index</a>.</p>
+        <p>Comparing airport markups against other UK travel and high-street options? Check our <a class="inline-link" href="/airlines/">UK Airlines In-Flight Price Index</a>, our <a class="inline-link" href="/travel/">UK Trains &amp; Ferries onboard dining hub</a> (Eurostar, Avanti West Coast, LNER, GWR &amp; ferries), our <a class="inline-link" href="/meal-deals/">UK Supermarket Meal Deal Tracker</a>, and the full <a class="inline-link" href="/uk-menu-price-index/">UK Chain Menu Price Index</a>.</p>
       </div>
+      ${(() => {
+        const apHubFaqs = [
+          {
+            q: 'Which UK airport has the cheapest pint?',
+            a: 'Airport Wetherspoon pubs (such as at Heathrow, Gatwick, Stansted, Edinburgh, and Birmingham) generally offer the cheapest airside pints, with real ales starting around £4.85–£5.95 and standard lagers £6.20–£7.40 compared with £7.50–£8.50+ at independent airside bars.',
+          },
+          {
+            q: 'Are UK airport meal deals more expensive than on the high street?',
+            a: 'Yes — airside WHSmith meal deals can reach £7.99–£8.99 at major terminals, while airside Boots branches are usually cheaper (around £4.99–£5.99 with an Advantage Card) though still above high-street prices.',
+          },
+          {
+            q: 'Can I take my own food through UK airport security?',
+            a: 'Yes — solid foods such as sandwiches, wraps, crisps, pastries, and fruit can be taken through security. Liquids, soups, yoghurts, and drinks over 100ml must be purchased airside or topped up at free post-security water refill stations.',
+          },
+        ];
+        return renderFaqSection('UK Airport Dining & Pint Prices FAQs', apHubFaqs);
+      })()}
     </div>
   </section>`;
+
+  const airportHubFaqs = [
+    {
+      q: 'Which UK airport has the cheapest pint?',
+      a: 'Airport Wetherspoon pubs (such as at Heathrow, Gatwick, Stansted, Edinburgh, and Birmingham) generally offer the cheapest airside pints, with real ales starting around £4.85–£5.95 and standard lagers £6.20–£7.40 compared with £7.50–£8.50+ at independent airside bars.',
+    },
+    {
+      q: 'Are UK airport meal deals more expensive than on the high street?',
+      a: 'Yes — airside WHSmith meal deals can reach £7.99–£8.99 at major terminals, while airside Boots branches are usually cheaper (around £4.99–£5.99 with an Advantage Card) though still above high-street prices.',
+    },
+    {
+      q: 'Can I take my own food through UK airport security?',
+      a: 'Yes — solid foods such as sandwiches, wraps, crisps, pastries, and fruit can be taken through security. Liquids, soups, yoghurts, and drinks over 100ml must be purchased airside or topped up at free post-security water refill stations.',
+    },
+  ];
 
   writePage(
     'airports/index.html',
@@ -3754,6 +3980,7 @@ if (airports.length > 0) {
             { '@type': 'ListItem', position: 2, name: 'Airports', item: `${SITE_URL}/airports/` },
           ],
         },
+        ...makeFaqSchema(airportHubFaqs),
       ],
       bodyHtml: hubBody,
     })
@@ -3986,8 +4213,40 @@ if (sportsVenues.length > 0) {
               .join('')}
           </div>
         </div>
+        ${(() => {
+          const shFaqs = [
+            {
+              q: `How much is a pint at UK ${sh.shortName.toLowerCase()} venues in 2026/27?`,
+              a: `Across the ${list.length} ${sh.shortName.toLowerCase()} venues tracked on MenuFinder, the average concourse pint is ${stats.avgPint ? `£${stats.avgPint.toFixed(2)}` : 'around £6.00–£7.50'}${stats.cheapestPint ? `, starting from £${stats.cheapestPint.quickFacts.pintNum.toFixed(2)} at ${stats.cheapestPint.name}` : ''}${stats.priciestPint ? ` up to £${stats.priciestPint.quickFacts.pintNum.toFixed(2)} at ${stats.priciestPint.name}` : ''}.`,
+            },
+            {
+              q: `Are UK ${sh.shortName.toLowerCase()} venues cashless?`,
+              a: 'Almost all major UK stadiums, racecourses, and national sporting venues operate cashless concourses (contactless card, Apple Pay, and Google Pay only). Check each individual venue page for payment and early-bird deal notes.',
+            },
+            {
+              q: `Can you bring your own food or drink into UK ${sh.shortName.toLowerCase()} grounds?`,
+              a: 'Rules vary by sport and venue: football stadiums generally prohibit bringing outside food and alcohol, while several cricket grounds, racecourse picnic enclosures, and Wimbledon allow picnics and sealed soft drinks. Click any venue above for its specific policy.',
+            },
+          ];
+          return renderFaqSection(`${sh.name} Prices FAQs`, shFaqs);
+        })()}
       </div>
     </section>`;
+
+    const shFaqsSchema = [
+      {
+        q: `How much is a pint at UK ${sh.shortName.toLowerCase()} venues in 2026/27?`,
+        a: `Across the ${list.length} ${sh.shortName.toLowerCase()} venues tracked on MenuFinder, the average concourse pint is ${stats.avgPint ? `£${stats.avgPint.toFixed(2)}` : 'around £6.00–£7.50'}${stats.cheapestPint ? `, starting from £${stats.cheapestPint.quickFacts.pintNum.toFixed(2)} at ${stats.cheapestPint.name}` : ''}${stats.priciestPint ? ` up to £${stats.priciestPint.quickFacts.pintNum.toFixed(2)} at ${stats.priciestPint.name}` : ''}.`,
+      },
+      {
+        q: `Are UK ${sh.shortName.toLowerCase()} venues cashless?`,
+        a: 'Almost all major UK stadiums, racecourses, and national sporting venues operate cashless concourses (contactless card, Apple Pay, and Google Pay only). Check each individual venue page for payment and early-bird deal notes.',
+      },
+      {
+        q: `Can you bring your own food or drink into UK ${sh.shortName.toLowerCase()} grounds?`,
+        a: 'Rules vary by sport and venue: football stadiums generally prohibit bringing outside food and alcohol, while several cricket grounds, racecourse picnic enclosures, and Wimbledon allow picnics and sealed soft drinks. Click any venue above for its specific policy.',
+      },
+    ];
 
     writePage(
       `venues/${sh.slug}/index.html`,
@@ -4007,6 +4266,7 @@ if (sportsVenues.length > 0) {
               { '@type': 'ListItem', position: 3, name: sh.shortName, item: `${SITE_URL}${subPath}` },
             ],
           },
+          ...makeFaqSchema(shFaqsSchema),
         ],
         bodyHtml: subBody,
       })
@@ -4352,8 +4612,40 @@ if (sportsVenues.length > 0) {
             <div class="cards-grid">${musicArenas.map(renderRestaurantCard).join('')}</div>`
           : ''
       }
+      ${(() => {
+        const vnHubFaqs = [
+          {
+            q: 'Which UK sports stadiums and events are covered on MenuFinder?',
+            a: `MenuFinder tracks concourse pint, pie, burger, Guinness, and signature food prices across ${sportsVenues.length} UK football stadiums (all 20 Premier League and 24 EFL Championship clubs), horse racing courses, rugby and national grounds, cricket grounds, and major annual events like Wimbledon, Cheltenham, Ally Pally, and Silverstone — plus ${musicArenas.length} major UK music arenas.`,
+          },
+          {
+            q: 'Where is the cheapest pint at a UK sports stadium?',
+            a: 'Among Premier League and EFL Championship stadiums, early-bird concourse deals (often 30–60 minutes after turnstiles open) and select northern grounds offer pints around £4.50–£5.50, while London stadiums, racecourses, and national venues typically range from £6.80 to £8.50+.',
+          },
+          {
+            q: 'How often are UK stadium and event food prices updated?',
+            a: 'Prices are checked ahead of each football season (2026/27) and before peak annual events such as Cheltenham Festival, the Grand National, Royal Ascot, Wimbledon, and the PDC World Darts Championship.',
+          },
+        ];
+        return renderFaqSection('UK Sports Stadiums & Major Events FAQs', vnHubFaqs);
+      })()}
     </div>
   </section>`;
+
+  const venuesHubFaqs = [
+    {
+      q: 'Which UK sports stadiums and events are covered on MenuFinder?',
+      a: `MenuFinder tracks concourse pint, pie, burger, Guinness, and signature food prices across ${sportsVenues.length} UK football stadiums (all 20 Premier League and 24 EFL Championship clubs), horse racing courses, rugby and national grounds, cricket grounds, and major annual events like Wimbledon, Cheltenham, Ally Pally, and Silverstone — plus ${musicArenas.length} major UK music arenas.`,
+    },
+    {
+      q: 'Where is the cheapest pint at a UK sports stadium?',
+      a: 'Among Premier League and EFL Championship stadiums, early-bird concourse deals (often 30–60 minutes after turnstiles open) and select northern grounds offer pints around £4.50–£5.50, while London stadiums, racecourses, and national venues typically range from £6.80 to £8.50+.',
+    },
+    {
+      q: 'How often are UK stadium and event food prices updated?',
+      a: 'Prices are checked ahead of each football season (2026/27) and before peak annual events such as Cheltenham Festival, the Grand National, Royal Ascot, Wimbledon, and the PDC World Darts Championship.',
+    },
+  ];
 
   writePage(
     'venues/index.html',
@@ -4372,6 +4664,7 @@ if (sportsVenues.length > 0) {
             { '@type': 'ListItem', position: 2, name: 'Sports & Venues', item: `${SITE_URL}/venues/` },
           ],
         },
+        ...makeFaqSchema(venuesHubFaqs),
       ],
       bodyHtml: masterVenuesBody,
     })
@@ -4847,8 +5140,37 @@ if (trainStations.length > 0) {
         <h2>Buying Before You Board vs. Onboard Train Catering</h2>
         <p>Not sure whether to grab food on the concourse or wait for the onboard trolley? Compare station prices against our <a class="inline-link" href="/travel/">UK Trains &amp; Ferries onboard dining hub</a> (Avanti West Coast, LNER, GWR, Eurostar, TransPennine Express, CrossCountry &amp; Caledonian Sleeper) and our <a class="inline-link" href="/meal-deals/">UK Supermarket Meal Deal Tracker</a>.</p>
       </div>
+      ${renderFaqSection('UK Train Station Dining & Prices FAQs', [
+        {
+          q: 'Are Greggs, Costa, and Pret prices higher inside UK train stations?',
+          a: 'Yes — franchised outlets inside Network Rail managed stations typically sit on higher travel-hub pricing tiers, adding roughly 15%–30% compared with standard high-street branches (for example, Greggs sausage rolls and Costa lattes cost more on major London and regional concourses).',
+        },
+        {
+          q: 'Which UK train stations have the best supermarket meal deals?',
+          a: 'Stations with an M&S Simply Food, Sainsbury\'s Local, Tesco Express, or Boots (such as London Euston, Waterloo, Paddington, Victoria, Manchester Piccadilly, and Birmingham New Street) usually offer much better value than airside or travel-hub WHSmith branches.',
+        },
+        {
+          q: 'Are food outlets located before or after the ticket barriers?',
+          a: 'At most major UK railway termini, the widest choice of pubs, coffee shops, and supermarkets sits on the main concourse before the ticket barriers, with only limited coffee kiosks past the gates. Each station guide above flags barrier access and early/late opening hours.',
+        },
+      ])}
     </div>
   </section>`;
+
+  const stationHubFaqs = [
+    {
+      q: 'Are Greggs, Costa, and Pret prices higher inside UK train stations?',
+      a: 'Yes — franchised outlets inside Network Rail managed stations typically sit on higher travel-hub pricing tiers, adding roughly 15%–30% compared with standard high-street branches (for example, Greggs sausage rolls and Costa lattes cost more on major London and regional concourses).',
+    },
+    {
+      q: 'Which UK train stations have the best supermarket meal deals?',
+      a: 'Stations with an M&S Simply Food, Sainsbury\'s Local, Tesco Express, or Boots (such as London Euston, Waterloo, Paddington, Victoria, Manchester Piccadilly, and Birmingham New Street) usually offer much better value than airside or travel-hub WHSmith branches.',
+    },
+    {
+      q: 'Are food outlets located before or after the ticket barriers?',
+      a: 'At most major UK railway termini, the widest choice of pubs, coffee shops, and supermarkets sits on the main concourse before the ticket barriers, with only limited coffee kiosks past the gates. Each station guide above flags barrier access and early/late opening hours.',
+    },
+  ];
 
   writePage(
     'train-stations/index.html',
@@ -4867,6 +5189,7 @@ if (trainStations.length > 0) {
             { '@type': 'ListItem', position: 2, name: 'Train Stations', item: `${SITE_URL}/train-stations/` },
           ],
         },
+        ...makeFaqSchema(stationHubFaqs),
       ],
       bodyHtml: hubStationsBody,
     })
@@ -5072,6 +5395,48 @@ if (airlines.length > 0) {
               </a>`
               )
               .join('')}
+          </div>
+
+          <div style="margin-bottom:28px">
+            <h2 style="font-size:21px;margin-bottom:12px">British Airways Catering at a Glance (2026)</h2>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Route &amp; Cabin</th>
+                    <th>Catering Policy</th>
+                    <th>Typical Cost / Avios</th>
+                    <th>Full Guide</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Short-Haul Euro Traveller (Economy)</strong></td>
+                    <td>Free water + light snack; paid High Life Café</td>
+                    <td class="mono">Rolls £5.50–£6.50 · Spirits £6.50–£7.00 (from 575 Avios)</td>
+                    <td><a class="inline-link" href="/airlines/british-airways/short-haul/">High Life Café Menu →</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Short-Haul Club Europe (Business)</strong></td>
+                    <td>Complimentary breakfast, lunch, afternoon tea or dinner + bar</td>
+                    <td class="mono">Included</td>
+                    <td><a class="inline-link" href="/airlines/british-airways/short-haul/">Short-Haul Guide →</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Long-Haul World Traveller &amp; Plus</strong></td>
+                    <td>Complimentary 3-course meal, second meal/snack &amp; full bar</td>
+                    <td class="mono">Included</td>
+                    <td><a class="inline-link" href="/airlines/british-airways/long-haul/">Long-Haul Guide →</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Long-Haul Club World &amp; First</strong></td>
+                    <td>Multi-course dining, afternoon tea, Champagne &amp; Dine Anytime (First)</td>
+                    <td class="mono">Included</td>
+                    <td><a class="inline-link" href="/airlines/british-airways/long-haul/">Long-Haul Guide →</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
 
           ${
@@ -5532,8 +5897,45 @@ if (airlines.length > 0) {
         <h2>Eat in the Terminal or Buy Onboard?</h2>
         <p>Compare onboard buy-on-board cafés against airside terminal dining in our <a class="inline-link" href="/airports/">UK Airports Dining Guide</a>, check <a class="inline-link" href="/meal-deals/">UK Supermarket &amp; Boots/WHSmith Meal Deals</a> before boarding, or compare rail &amp; ferry menus in our <a class="inline-link" href="/travel/">UK Trains &amp; Ferries Hub</a>.</p>
       </div>
+      ${renderFaqSection('UK Airlines In-Flight Menus & Prices FAQs', [
+        {
+          q: 'Which UK budget airline has the cheapest in-flight meal deal?',
+          a: 'TUI Airways and Wizz Air UK currently tie for the lowest GBP onboard meal deal at £9.50 (sandwich/roll + drink + snack), closely followed by easyJet at £9.75 and Jet2 at £11.00 (which includes both Pringles and a sweet treat). Ryanair prices in euros (€12.50 standard / €14.00 hot meal deal).',
+        },
+        {
+          q: 'Which airlines flying from the UK still include free meals and alcohol?',
+          a: 'Long-haul full-service carriers — including British Airways (long-haul), Virgin Atlantic, Emirates, Qatar Airways, Etihad, Singapore Airlines, Delta, United, American, and JetBlue — still include complimentary meals and drinks in Economy (note Saudia is strictly alcohol-free). On short-haul European flights from the UK, Aegean Airlines and Turkish Airlines still serve full complimentary meals.',
+        },
+        {
+          q: 'Can I pay with cash on UK flights in 2026?',
+          a: 'No — almost all UK-departing airlines (including British Airways, easyJet, Ryanair, Jet2, TUI, Wizz Air, and Aer Lingus) operate cashless cabins accepting contactless card and chip & PIN. Note that some long-haul aircraft (such as TUI flights over 7 hours) require a physical card rather than Apple Pay or Google Pay.',
+        },
+        {
+          q: 'How far in advance must I pre-order special dietary meals on flights?',
+          a: 'Most full-service airlines require at least 24 hours\' notice for standard special meals (Vegetarian, Vegan, Halal, Gluten Intolerant, Child) and 48 hours\' notice for Kosher meals. On buy-on-board airlines, always check onboard packaging and confirm allergens directly with cabin crew.',
+        },
+      ])}
     </div>
   </section>`;
+
+  const airlineHubFaqs = [
+    {
+      q: 'Which UK budget airline has the cheapest in-flight meal deal?',
+      a: 'TUI Airways and Wizz Air UK currently tie for the lowest GBP onboard meal deal at £9.50 (sandwich/roll + drink + snack), closely followed by easyJet at £9.75 and Jet2 at £11.00 (which includes both Pringles and a sweet treat). Ryanair prices in euros (€12.50 standard / €14.00 hot meal deal).',
+    },
+    {
+      q: 'Which airlines flying from the UK still include free meals and alcohol?',
+      a: 'Long-haul full-service carriers — including British Airways (long-haul), Virgin Atlantic, Emirates, Qatar Airways, Etihad, Singapore Airlines, Delta, United, American, and JetBlue — still include complimentary meals and drinks in Economy (note Saudia is strictly alcohol-free). On short-haul European flights from the UK, Aegean Airlines and Turkish Airlines still serve full complimentary meals.',
+    },
+    {
+      q: 'Can I pay with cash on UK flights in 2026?',
+      a: 'No — almost all UK-departing airlines (including British Airways, easyJet, Ryanair, Jet2, TUI, Wizz Air, and Aer Lingus) operate cashless cabins accepting contactless card and chip & PIN. Note that some long-haul aircraft (such as TUI flights over 7 hours) require a physical card rather than Apple Pay or Google Pay.',
+    },
+    {
+      q: 'How far in advance must I pre-order special dietary meals on flights?',
+      a: 'Most full-service airlines require at least 24 hours\' notice for standard special meals (Vegetarian, Vegan, Halal, Gluten Intolerant, Child) and 48 hours\' notice for Kosher meals. On buy-on-board airlines, always check onboard packaging and confirm allergens directly with cabin crew.',
+    },
+  ];
 
   writePage(
     'airlines/index.html',
@@ -5559,6 +5961,7 @@ if (airlines.length > 0) {
             { '@type': 'ListItem', position: 2, name: 'Airlines', item: `${SITE_URL}/airlines/` },
           ],
         },
+        ...makeFaqSchema(airlineHubFaqs),
       ],
       bodyHtml: hubAirlinesBody,
     })
@@ -5726,8 +6129,37 @@ if (airlines.length > 0) {
           </tbody>
         </table>
       </div>
+      ${renderFaqSection('UK Chain Menu Price & Calorie Index FAQs', [
+        {
+          q: 'How is the average main price calculated in the UK Menu Price Index?',
+          a: `Each chain's average main price is computed directly from its core main-course dishes across our live dataset of ${totalDishes.toLocaleString()} verified items (${restaurants.length} UK chains), excluding sharing platters, multi-box packs, and standalone drinks to prevent skewed averages.`,
+        },
+        {
+          q: 'What is the average main course price at a UK restaurant chain in 2026?',
+          a: `Across all ${restaurants.length} UK chains tracked on MenuFinder, the overall average main price is £${ukAvgMain.toFixed(2)}, ranging from budget grab-and-go and supermarket cafés under £5 up to premium steakhouses above £25.`,
+        },
+        {
+          q: 'How are average calories calculated per chain?',
+          a: 'Average calories are calculated strictly from dishes with published kcal values (excluding zero-calorie drinks and missing placeholders), based on mandatory UK calorie labelling for chains with 250+ employees.',
+        },
+      ])}
     </div>
   </section>`;
+
+  const idxFaqs = [
+    {
+      q: 'How is the average main price calculated in the UK Menu Price Index?',
+      a: `Each chain's average main price is computed directly from its core main-course dishes across our live dataset of ${totalDishes.toLocaleString()} verified items (${restaurants.length} UK chains), excluding sharing platters, multi-box packs, and standalone drinks to prevent skewed averages.`,
+    },
+    {
+      q: 'What is the average main course price at a UK restaurant chain in 2026?',
+      a: `Across all ${restaurants.length} UK chains tracked on MenuFinder, the overall average main price is £${ukAvgMain.toFixed(2)}, ranging from budget grab-and-go and supermarket cafés under £5 up to premium steakhouses above £25.`,
+    },
+    {
+      q: 'How are average calories calculated per chain?',
+      a: 'Average calories are calculated strictly from dishes with published kcal values (excluding zero-calorie drinks and missing placeholders), based on mandatory UK calorie labelling for chains with 250+ employees.',
+    },
+  ];
 
   writePage(
     'uk-menu-price-index/index.html',
@@ -5736,6 +6168,17 @@ if (airlines.length > 0) {
       description: `Compare average main prices, calorie counts, and vegan/gluten-free menu depth across ${restaurants.length} UK restaurant chains.`,
       canonicalPath: '/uk-menu-price-index/',
       activeNav: 'index',
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'UK Menu Price Index', item: `${SITE_URL}/uk-menu-price-index/` },
+          ],
+        },
+        ...makeFaqSchema(idxFaqs),
+      ],
       bodyHtml,
     })
   );
@@ -5745,6 +6188,21 @@ if (airlines.length > 0) {
 // 8. EDITORIAL GUIDES (/guides/ and /guides/<slug>/)
 // =========================================================================
 {
+  const guidesHubFaqs = [
+    {
+      q: 'Are MenuFinder dining guides updated automatically when new chains are added?',
+      a: `Yes — our cornerstone value and dietary guides pull live counts and rankings directly from our ${restaurants.length}-chain, ${totalDishes.toLocaleString()}-dish dataset on every build.`,
+    },
+    {
+      q: 'Which UK restaurant chains are best for vegan and gluten-free diners?',
+      a: 'Read our Best UK Chain Menus for Vegan & Gluten-Free Diners guide above for live rankings of the chains with the highest verified VG and GF dish counts.',
+    },
+    {
+      q: 'How do UK calorie-labelling rules work in restaurants?',
+      a: 'In England, large out-of-home food businesses with 250 or more employees must display calorie information (kcal) on menus, online ordering apps, and delivery platforms alongside the adult daily reference intake of 2,000 kcal.',
+    },
+  ];
+
   const guidesIndexHtml = `
   <section class="page-band">
     <div class="container">
@@ -5769,6 +6227,7 @@ if (airlines.length > 0) {
           )
           .join('')}
       </div>
+      ${renderFaqSection('UK Dining & Menu Guides FAQs', guidesHubFaqs)}
     </div>
   </section>`;
 
@@ -5779,6 +6238,17 @@ if (airlines.length > 0) {
       description: 'Independent guides on UK chain menu prices, calorie labelling rules, and vegan & gluten-free dining.',
       canonicalPath: '/guides/',
       activeNav: 'guides',
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Guides', item: `${SITE_URL}/guides/` },
+          ],
+        },
+        ...makeFaqSchema(guidesHubFaqs),
+      ],
       bodyHtml: guidesIndexHtml,
     })
   );
@@ -5920,6 +6390,53 @@ if (airlines.length > 0) {
   for (const g of guides) {
     const guideUsedUrls = new Set([`/guides/${g.slug}/`]);
     const leaderboardHtml = renderGuideLeaderboard(g.leaderboard);
+    const guideFaqs = g.faqs?.length
+      ? g.faqs
+      : g.slug === 'best-value-uk-restaurant-chains'
+        ? [
+            {
+              q: 'Which UK restaurant chain offers the cheapest main meals in 2026?',
+              a: `Based on our live ${restaurants.length}-chain dataset, budget cafés, bakery chains, supermarket cafés, and pubs like JD Wetherspoon consistently sit at the bottom of the price index, with core mains well below the £${ukAvgMain.toFixed(2)} UK average.`,
+            },
+            {
+              q: 'Are kids eat free and weekday meal deals included in this value guide?',
+              a: 'Our core rankings compare standard menu prices for a fair apples-to-apples benchmark, while individual chain /deals/ pages (such as Wetherspoon, Harvester, Toby Carvery, Greggs, and McDonald\'s) highlight weekday clubs, saver menus, and app offers.',
+            },
+            {
+              q: 'How often are the Best-Value UK chain rankings refreshed?',
+              a: `Rankings recompute automatically from MenuFinder's live ${totalDishes.toLocaleString()}-dish dataset whenever chains are added or prices are verified (latest update ${formatMonthYear(latestVerified)}).`,
+            },
+          ]
+        : g.slug === 'vegan-gluten-free-uk-chain-menus'
+          ? [
+              {
+                q: 'Which UK restaurant chains have the most vegan menu options?',
+                a: 'Chains such as Wagamama, PizzaExpress, Zizzi, Las Iguanas, Loungers, and Pret A Manger consistently rank among the UK leaders for dedicated plant-based mains and sides. See the live leaderboard above for current dish counts.',
+              },
+              {
+                q: 'Which UK chains are best for gluten-free dining?',
+                a: 'Several major UK chains hold Coeliac UK accreditation or maintain dedicated gluten-free menus (including Pho, PizzaExpress, Honest Burgers, Loungers, and Côte). Always inform your server about coeliac disease or severe allergies before ordering.',
+              },
+              {
+                q: 'Are vegan and gluten-free tags on MenuFinder guaranteed allergen-free?',
+                a: 'No — dietary tags reflect published brand menus for planning purposes only. Shared fryers, grills, and kitchen prep areas vary by branch, so always verify the restaurant\'s live allergen matrix before eating.',
+              },
+            ]
+          : [
+              {
+                q: 'Which UK restaurants are legally required to show calories on menus?',
+                a: 'In England, out-of-home food businesses with 250 or more employees (including restaurant chains, cafés, pubs, cinemas, and delivery platforms) must display kcal figures alongside the statement that adults need around 2,000 kcal a day.',
+              },
+              {
+                q: 'Can you ask for a calorie-free menu at UK chain restaurants?',
+                a: 'Yes — under the regulations, businesses may provide menus without calorie information on request for diners who prefer not to see kcal counts.',
+              },
+              {
+                q: 'Why do some menu items not show calories?',
+                a: 'Temporary specials on the menu for under 30 days, alcoholic drinks over 1.2% ABV, condiments, and items from smaller independent businesses with fewer than 250 staff are exempt from mandatory calorie labelling.',
+              },
+            ];
+
     const gBody = `
     <section class="page-band">
       <div class="container">
@@ -5943,6 +6460,7 @@ if (airlines.length > 0) {
           )
           .join('')}
         ${leaderboardHtml}
+        ${renderFaqSection(`${g.title} — FAQs`, guideFaqs)}
       </article>
       <aside class="sidebar">
         <div class="sidebar-card">
@@ -5950,6 +6468,7 @@ if (airlines.length > 0) {
           <ul class="toc-list">
             ${g.sections.map((sec, i) => `<li><a href="#sec-${i}">${esc(sec.heading)}</a></li>`).join('')}
             ${leaderboardHtml ? `<li><a href="#live-rankings">Live Top 10 Rankings</a></li>` : ''}
+            <li><a href="#faqs">Frequently Asked Questions</a></li>
           </ul>
         </div>
         <div class="sidebar-card sidebar-card--dark">
@@ -5967,6 +6486,18 @@ if (airlines.length > 0) {
         description: g.excerpt,
         canonicalPath: `/guides/${g.slug}/`,
         activeNav: 'guides',
+        jsonLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Guides', item: `${SITE_URL}/guides/` },
+              { '@type': 'ListItem', position: 3, name: g.title, item: `${SITE_URL}/guides/${g.slug}/` },
+            ],
+          },
+          ...makeFaqSchema(guideFaqs),
+        ],
         bodyHtml: gBody,
       })
     );
