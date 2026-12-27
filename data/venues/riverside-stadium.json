@@ -1,0 +1,49 @@
+{
+  "slug": "riverside-stadium",
+  "name": "Riverside Stadium",
+  "clubOrEvent": "Middlesbrough",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Middlesbrough",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Oct 2025 matchday pie review (Leader Live), Dec 2026 Football Ground Guide 2026/27 price index, and visiting supporter guides",
+  "summary": "The Riverside Stadium is one of the best-value Championship grounds for matchday food and drink. A concourse pie costs £4.20 and a soft drink £3.20 (£7.40 combined, verified in matchday reviews), while surveyed baselines put a standard pint around £3.60 and a cup of tea or coffee at £3.00 — plus external vans famously serve Teesside Parmos outside the ground.",
+  "quickFacts": {
+    "pint": "£3.60 (Surveyed baseline)",
+    "pintNum": 3.6,
+    "pieOrMain": "£4.20 (Matchday Pie verified)",
+    "pieOrMainNum": 4.2,
+    "teaOrSoft": "£3.00 (Tea/Coffee) · £3.20 (Soft Drink)",
+    "teaOrSoftNum": 3.0,
+    "paymentAndRules": "Card / Contactless preferred · No outside food/drink (medical/dietary exceptions)",
+    "earlyBirdDeal": "None published (low baseline pie & pint pricing all matchday)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£3.60", "notes": "Football Ground Guide 2026/27 index baseline £3.60 (surveyed guide figure; premium draught lines may cost more)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider and bitter stocked at concourse kiosks; exact 2026/27 prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at selected kiosks; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wine and pre-mixed cans stocked at concourse bars; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£4.20", "notes": "Matchday pie £4.20 (verified in Oct 2025 Championship review & 2026/27 FGG index); burgers and hot dogs also sold" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Crisps, snacks, and confectionery stocked at kiosks; exact 2026/27 standalone prices not published" },
+    { "item": "Tea / Coffee", "price": "£3.00", "notes": "Surveyed baseline £3.00 for tea and coffee; hot chocolate and Bovril also served" },
+    { "item": "Soft Drink / Bottled Water", "price": "£3.20", "notes": "Soft drink £3.20 (verified Oct 2025 matchday review — £7.40 total with a £4.20 pie)" },
+    { "item": "Venue Special / Bundle", "price": "£7.40 (Pie + Soft Drink)", "notes": "Standard £4.20 pie + £3.20 soft drink totals £7.40; external matchday vans outside the Riverside also serve local Teesside Parmos" }
+  ],
+  "practicalTips": [
+    "Away supporters sit in the South East corner of the East Stand lower tier (Turnstiles 53–61, open 90 minutes before kick-off), with a spacious concourse serving hot food and drinks; Middlesbrough's West Stand Fan Zone near the Ayresome Park Gates also welcomes away fans pre-match.",
+    "Try a Teesside Parmo from the external catering vans outside the Riverside Stadium before heading through the turnstiles — a fan-favourite matchday staple.",
+    "V / VE options: Vegetarian pies, crisps, and snacks are stocked at concourse kiosks, though vegan choices inside are limited (always check ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Isaac Wilson on Wilson Street near Middlesbrough station is a popular pre-match stop before the 15-minute walk to the Riverside." },
+    { "slug": "greggs", "note": "Multiple branches in Middlesbrough town centre and Hillstreet Shopping Centre en route from the station." },
+    { "slug": "mcdonalds", "note": "Linthorpe Road and Middlesbrough Leisure Park branches sit within walking distance of the town centre and stadium." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at the Riverside Stadium?", "answer": "The Football Ground Guide 2026/27 price index lists a surveyed baseline of £3.60 for a pint at the Riverside Stadium, making Middlesbrough one of the most affordable grounds in the Championship." },
+    { "question": "Can you bring your own food and drink into the Riverside Stadium?", "answer": "Outside food and drink are not generally permitted inside the Riverside Stadium, except for essential medical or dietary requirements. Alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is the Riverside Stadium cashless?", "answer": "Contactless and card payments are standard and strongly encouraged across Riverside Stadium kiosks, though Middlesbrough have historically retained limited cash acceptance at selected tills — bring a bank card or mobile wallet to be safe." },
+    { "question": "Are there early-bird drink deals at the Riverside Stadium?", "answer": "Middlesbrough do not publish a timed early-bird concourse drink discount, as baseline prices (around £4.20 for a pie and £3.60 surveyed pint baseline) are already among the lowest in the division." }
+  ]
+}

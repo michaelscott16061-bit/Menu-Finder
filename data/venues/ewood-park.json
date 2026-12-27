@@ -1,0 +1,49 @@
+{
+  "slug": "ewood-park",
+  "name": "Ewood Park",
+  "clubOrEvent": "Blackburn Rovers",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Blackburn",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified 2025/26–2026/27 Football Ground Guide price index (ground-guide surveyed baselines), press affordability surveys, and away-fan guides",
+  "summary": "Ewood Park consistently ranks among the most affordable grounds in the Championship for matchday refreshments. Surveyed baselines put a standard pint around £4.00 (with older press surveys citing £3.50), a matchday pie around £4.50, and a cup of tea or coffee at £2.50, alongside locally popular options such as Chicken Tikka Biryani.",
+  "quickFacts": {
+    "pint": "£4.00 (Surveyed baseline · Cruzcampo / Old Mout stocked)",
+    "pintNum": 4.0,
+    "pieOrMain": "£4.50 (Matchday Pie surveyed baseline)",
+    "pieOrMainNum": 4.5,
+    "teaOrSoft": "£2.50 (Tea/Coffee surveyed baseline)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Only · No outside food/drink (medical/dietary exceptions)",
+    "earlyBirdDeal": "None published (competitive baseline pricing all matchday)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£4.00", "notes": "Football Ground Guide 2026/27 index baseline £4.00 (Cruzcampo stocked as premium draught option; actual concourse price may vary)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Old Mout cider and standard draught ales/bitters stocked at concourse bars; exact 2026/27 prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options available at selected kiosks; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wine and pre-mixed cans stocked at concourse bars; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£4.50", "notes": "Matchday pies ~£4.50 (surveyed baseline); burgers, hot dogs, and Chicken Tikka Biryani also served at kiosks" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Standard concourse snacks, crisps, and confectionery stocked; exact 2026/27 prices not published" },
+    { "item": "Tea / Coffee", "price": "£2.50", "notes": "Ground-guide surveyed baseline for tea and coffee; hot chocolate and Bovril also available" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks and bottled water sold at all kiosks; exact 2026/27 prices not published" },
+    { "item": "Venue Special / Bundle", "price": "TBC", "notes": "Chicken Tikka Biryani is a popular Ewood Park speciality (previously £8.50 with a pint in earlier seasons; 2026/27 bundle price TBC)" }
+  ],
+  "practicalTips": [
+    "Away fans are housed in the Bryan Douglas Darwen End (lower and upper tiers, up to 4,000–7,000 allocation); concourses open around 90 minutes before kick-off, and queues peak in the final 20 minutes and at half-time when both tiers are open.",
+    "Ewood Park is renowned for serving Chicken Tikka Biryani alongside standard pies and burgers — worth checking at the concourse kiosks if you want something beyond a standard pie.",
+    "V / VE options: Vegetarian pies, crisps, and selected meat-free snacks are available on the concourse, though vegan choices can be limited (always check ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Livesey Branch Road / Ewood branch sits just a few minutes' walk from the stadium." },
+    { "slug": "greggs", "note": "Branches in Blackburn town centre and along Darwen Street for quick pre-match pastries." },
+    { "slug": "jd-wetherspoon", "note": "The Postal Order on Darwen Street in Blackburn town centre is a popular pre-match stop." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Ewood Park?", "answer": "The Football Ground Guide 2026/27 price index lists a surveyed baseline of £4.00 for a pint at Ewood Park, making it one of the better-value Championship grounds, though premium lagers such as Cruzcampo may cost more." },
+    { "question": "Can you bring your own food and drink into Ewood Park?", "answer": "Food and drink bought outside the stadium cannot normally be taken through the turnstiles at Ewood Park, except for essential medical or dietary items. Alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is Ewood Park cashless?", "answer": "Yes. Ewood Park operates as a cashless stadium across all concourse kiosks and bars, accepting debit/credit cards, contactless, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Ewood Park?", "answer": "Blackburn Rovers do not publish a permanent early-bird concourse drink discount, as baseline matchday prices are already among the lowest in the Championship." }
+  ]
+}

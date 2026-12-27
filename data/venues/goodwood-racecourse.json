@@ -1,0 +1,50 @@
+{
+  "slug": "goodwood-racecourse",
+  "name": "Goodwood Racecourse",
+  "clubOrEvent": "Glorious Goodwood (Qatar Goodwood Festival)",
+  "category": "horse-racing",
+  "leagueOrType": "UK Racecourse",
+  "city": "Chichester",
+  "peakSeason": "Jul–Aug (Glorious Goodwood)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official Goodwood Racecourse FAQs & Glorious Goodwood guides plus July 2025 Glorious Goodwood raceday price audit (2 Blokes Go Racing); unverified Champagne bottle prices marked TBC",
+  "summary": "Perched high on the South Downs above Chichester, Goodwood Racecourse is a cashless venue with some of the steepest food and drink prices in British racing. At Glorious Goodwood, Amstel and St Simon Lager cost £7.70 a pint, Guinness is £7.80, Moretti and Inch's Cider hit £7.95, Pimm's is £11.00 a glass, and Beach Café fish & chips reach £18.95 — though Lennox Enclosure ticket holders can bring an alcohol-free picnic.",
+  "quickFacts": {
+    "pint": "£7.70 (Amstel / St Simon) · £7.80 (Guinness) · £7.95 (Moretti / Cider)",
+    "pintNum": 7.7,
+    "pieOrMain": "£10.00–£18.95 (Burgers / Street Food / Beach Café Fish & Chips)",
+    "pieOrMainNum": 10.0,
+    "teaOrSoft": "£2.90 (Tea) · £3.00–£3.50 (Soft Drink) · £2.50 (Water)",
+    "teaOrSoftNum": 2.9,
+    "paymentAndRules": "Cashless (no ATMs on-site) · Cash at bookmakers · No alcohol in Lennox picnics",
+    "earlyBirdDeal": "Complimentary small trays of strawberries served after the fourth race on all five days of Glorious Goodwood; 10–20% advance group ticket discounts"
+  },
+  "prices": [
+    { "item": "Draught Lager / Ale (Pint)", "price": "£7.70–£7.95", "notes": "Amstel and Goodwood St Simon Lager £7.70; Birra Moretti and Brixton Reliance Pale Ale £7.95" },
+    { "item": "Guinness / Cider (Pint)", "price": "£7.80–£7.95", "notes": "Draught Guinness £7.80; Inch's Cider £7.95 (note Sussex Stand main bar uses touchscreen order & collect)" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£5.80–£6.95", "notes": "Heineken 0.0% (330ml bottle) £5.80; Guinness 0.0% (440ml can) £6.95" },
+    { "item": "Wine / Pimm's / Prosecco / Champagne", "price": "£11.00 (Pimm's) / £10.50 (Prosecco Flute)", "notes": "Pimm's & lemonade glass £11.00; Prosecco 125ml flute £10.50; wine (175ml) £9.20 white, £9.20–£10.75 red, £14.00 rosé; Ridgeview English sparkling (125ml) £15.75–£16.80; Champagne bottles stocked at Champagne & Seafood Bar (2025/26 bottle prices TBC)" },
+    { "item": "Burger / Fish & Chips / Street Food", "price": "£10.00–£18.95", "notes": "Lennox burger van £10.00–£12.50, hot dogs £10.00; Earl's Lawn vendors: The Duck Shed £12.50–£13.95, Only Jerkin £14.50–£15.00, Beyroots Lebanese £11.00–£14.00; Beach Café 12\" pizzas £13.95–£15.95, fish & chips £18.95" },
+    { "item": "Chips / Side / Sandwich", "price": "£6.00–£7.95", "notes": "Lebanese fries £6.00; sandwiches £6.95–£7.25; bacon/sausage/egg rolls £7.50–£7.95; ice cream £6.50 single / £8.50 double" },
+    { "item": "Tea / Coffee", "price": "£2.90–£4.10", "notes": "March Coffee Shop tea £2.90, espresso/Americano £3.95, latte/cappuccino/hot chocolate £4.10" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.50–£3.50", "notes": "Bottled water £2.50; Diet Coke & Sprite cans £3.00; Coca-Cola can £3.50" },
+    { "item": "Venue Special / Park & Picnic", "price": "£110.00 (Car + 4 Adults)", "notes": "Three Furlong Park & Picnic advance ticket lets you bring a car, picnic, and up to 4 adults trackside (includes Lennox Enclosure access)" }
+  ],
+  "practicalTips": [
+    "Enclosure picnic rules: Picnics are welcome in the Lennox Enclosure only (folding chairs allowed), but NO alcohol and NO glass are permitted (cans and plastic soft-drink bottles are fine). Outside food and drink are not allowed in the Gordon or Richmond Enclosures; free viewing with picnics is also possible from Trundle Hill above the course.",
+    "Goodwood Racecourse is strictly cashless with no cash machines on site — bring cards or contactless for all bars and food kiosks (cash is only accepted by on-course bookmakers).",
+    "During Glorious Goodwood, head to the Earl's Lawn street-food vendors rather than the Sussex Stand Beach Café for better value, and look out for the complimentary strawberry trays served after race four.",
+    "V / VE options: Strong plant-based choice across Earl's Lawn and the Beach Café — including 'vegan-amese duck' wraps/burgers (£12.50 at The Duck Shed), jerk cauliflower nuggets (£13.00 at Only Jerkin), falafel (£11.00) & halloumi (£12.00) at Beyroots, vegan frankfurters (£12.50), vegan pizza (£13.95), and vegan Greek salad (£11.25)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Dolphin & Anchor on West Street in Chichester is the classic pre-racing breakfast and pint stop before boarding the 900 shuttle bus from Chichester station." },
+    { "slug": "bills", "note": "Bill's in Chichester Buttermarket is a popular brunch or post-racing dinner spot in the city centre." },
+    { "slug": "nandos", "note": "Chichester city centre Nando's is an easy post-races meal option near the train station." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Glorious Goodwood?", "answer": "At Glorious Goodwood, Amstel and Goodwood St Simon Lager cost £7.70 a pint, draught Guinness is £7.80, and Birra Moretti, Brixton Pale Ale, and Inch's Cider are £7.95." },
+    { "question": "Can you bring a picnic and alcohol into Goodwood Racecourse?", "answer": "You can bring a picnic into the Lennox Enclosure (and the pre-booked Three Furlong Park & Picnic area), but alcohol and glass are strictly prohibited in Lennox Enclosure picnics. Outside food and drink cannot be taken into the Gordon or Richmond Enclosures." },
+    { "question": "How much is Pimm's and Prosecco at Goodwood Racecourse?", "answer": "A glass of Pimm's & lemonade costs £11.00 and a 125ml flute of Prosecco is £10.50 at Goodwood bars, while 175ml glasses of wine start from £9.20." },
+    { "question": "Is Goodwood Racecourse cashless?", "answer": "Yes. Goodwood Racecourse is a cashless venue with no ATMs on site; all food, drink, and official merchandise require card or contactless payment." }
+  ]
+}

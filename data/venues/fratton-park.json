@@ -1,0 +1,49 @@
+{
+  "slug": "fratton-park",
+  "name": "Fratton Park",
+  "clubOrEvent": "Portsmouth",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Portsmouth",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Nov 2025–Aug 2026 Portsmouth FC / Portsmouth News (Willy's Pies partnership), Leader Live away-day deal report, and Football Ground Guide 2026/27 price index",
+  "summary": "Fratton Park upgraded its matchday pie line-up ahead of 2026/27 with a multi-year partnership bringing London artisan maker Willy's Pies (beef mince & Westcombe cheddar, roast chicken sage & onion, curried potato & pea) to the concourses. Portsmouth also offer one of the Championship's clearest early-bird combos: a pie or sausage roll plus a pint for £9.10 in the first 30 minutes after turnstiles open, or a pie, crisps, and soft drink combo for £8.30 all matchday.",
+  "quickFacts": {
+    "pint": "£3.50+ (Surveyed baseline · £9.10 early-bird Pint + Pie/Sausage Roll)",
+    "pintNum": 3.5,
+    "pieOrMain": "£4.00+ (Surveyed baseline · Willy's Pies from 2026/27)",
+    "pieOrMainNum": 4.0,
+    "teaOrSoft": "£2.00 (Tea/Coffee surveyed baseline)",
+    "teaOrSoftNum": 2.0,
+    "paymentAndRules": "Card Only · No outside food/drink (medical/dietary exceptions)",
+    "earlyBirdDeal": "First 30 mins after turnstiles open: Pie or Sausage Roll + Pint £9.10 · All-day Meal Combo £8.30"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£3.50+", "notes": "Football Ground Guide 2026/27 index lists £3.50 baseline (actual 2026/27 concourse pours may be higher; £9.10 early-bird pint + pie bundle verified)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider and bitter stocked at concourse kiosks and outside bars; exact 2026/27 prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at selected kiosks; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wine and pre-mixed cans available at concourse bars; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£4.00+", "notes": "Willy's Pies (official supplier from 2026/27: beef & cheddar, roast chicken, curried potato & pea) plus sausage rolls; £4.00 FGG surveyed baseline" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Crisps (included in the £8.30 matchday combo) and confectionery stocked across kiosks; exact standalone prices TBC" },
+    { "item": "Tea / Coffee", "price": "£2.00", "notes": "Ground-guide surveyed baseline £2.00 for tea and coffee; hot chocolate and Bovril also served" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks (served with secure lids in the away end) and bottled water stocked; included in the £8.30 meal combo" },
+    { "item": "Venue Special / Bundle", "price": "£9.10 Early Bird / £8.30 Combo", "notes": "Early Bird (first 30 mins after turnstiles open): Pie or Sausage Roll + Pint £9.10; Matchday Combo: Pie or Sausage Roll + Crisps + Soft Drink £8.30" }
+  ],
+  "practicalTips": [
+    "Away supporters sit in the Milton End — the concourse is narrow, but service is well-organised and drinks are served with secure lids; arrive right when turnstiles open to claim the 30-minute £9.10 early-bird pie-and-pint deal.",
+    "The Good Companion pub (a 10-minute walk from Fratton Park) is the designated away pub serving food, drinks, and Sky Sports, while Pompey Centre retail park on Fratton Way sits just 5 minutes from the ground.",
+    "V / VE options: Willy's Pies' curried potato, pea & mango chutney pie plus crisps and selected meat-free snacks are stocked on the concourse (always check ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Fratton Way / Pompey Centre retail park branch is a 5-minute walk from Fratton Park." },
+    { "slug": "kfc", "note": "Located on Fratton Way / Pompey Centre retail park, just minutes from the stadium." },
+    { "slug": "greggs", "note": "Fratton Road branch sits close to Fratton railway station on the 10-minute walk to the ground." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Fratton Park?", "answer": "The Football Ground Guide 2026/27 price index lists a surveyed baseline of £3.50 for a pint at Fratton Park, and supporters arriving in the first 30 minutes after turnstiles open can grab a pint plus a pie or sausage roll for £9.10." },
+    { "question": "Can you bring your own food and drink into Fratton Park?", "answer": "Outside food and drink are not generally permitted through Fratton Park turnstiles, except for essential medical or dietary requirements. Alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is Fratton Park cashless?", "answer": "Yes. Fratton Park is a 100% cashless stadium across all concourse kiosks, FanZone outlets, and bars, accepting debit/credit cards, contactless, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Fratton Park?", "answer": "Yes. During the first 30 minutes after turnstiles open, Portsmouth offer an Early Bird deal of a pie or sausage roll plus a pint for £9.10, alongside an all-matchday combo of a pie or sausage roll, crisps, and a soft drink for £8.30." }
+  ]
+}

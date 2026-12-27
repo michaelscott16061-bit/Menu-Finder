@@ -1,0 +1,49 @@
+{
+  "slug": "pride-park",
+  "name": "Pride Park Stadium",
+  "clubOrEvent": "Derby County",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Derby",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Dec 2025–Dec 2026 Derby County FC matchday guides and Football Ground Guide 2026/27 price index (ground-guide surveyed baselines)",
+  "summary": "Pride Park Stadium pairs modern concourses (complete with live match TVs) with mid-table Championship refreshment pricing: surveyed 2026/27 baselines put a standard pint around £4.20, a matchday pie at £5.20, and a cup of tea or coffee at £2.50. Outside the stadium, The Yard bar and external food units open before kick-off, while Pride Park's business and retail parks offer easy chain dining nearby.",
+  "quickFacts": {
+    "pint": "£4.20 (Surveyed baseline · Carling club partner)",
+    "pintNum": 4.2,
+    "pieOrMain": "£5.20 (Matchday Pie surveyed baseline)",
+    "pieOrMainNum": 5.2,
+    "teaOrSoft": "£2.50 (Tea/Coffee surveyed baseline)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Only inside (some external vendors accept cash) · No outside food/drink",
+    "earlyBirdDeal": "None published (occasional Carling pre-match giveaways outside the ground)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£4.20", "notes": "Football Ground Guide 2026/27 index baseline £4.20 (Carling is Derby County's official beer partner; actual concourse prices may vary)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider and bitter stocked across concourse kiosks and The Yard bar; exact 2026/27 prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at selected kiosks; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wine and pre-mixed cans available at concourse bars; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£5.20", "notes": "Matchday pies £5.20 (FGG 2026/27 index baseline); pasties, burgers, and hot dogs also served across kiosks" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Crisps, snacks, and confectionery stocked across concourse kiosks; exact 2026/27 prices not published" },
+    { "item": "Tea / Coffee", "price": "£2.50", "notes": "Ground-guide surveyed baseline £2.50 for tea and coffee; hot chocolate and Bovril also available" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks and bottled water sold across all kiosks; exact 2026/27 prices not published" },
+    { "item": "Venue Special / Bundle", "price": "TBC", "notes": "The Yard bar and external catering outlets outside Pride Park open pre-match (and post-match for selected games)" }
+  ],
+  "practicalTips": [
+    "Away fans sit in the South East corner (~2,700 league allocation), with modern concourses, live-commentary TVs, and kiosks serving pies, pasties, burgers, hot dogs, and alcoholic drinks from 90 minutes before kick-off.",
+    "Pride Park sits on a business park a 10–15 minute walk from Derby railway station; The Merlin (Hungry Horse) right on Pride Park and Wyvern Retail Park nearby are the easiest spots for sit-down pre-match food.",
+    "V / VE options: Vegetarian pies, pasties, and crisps are stocked at concourse kiosks, while wider vegan menus are easiest to find at nearby chains on Pride Park or Derby city centre (always check ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "hungry-horse", "note": "The Merlin pub restaurant sits right on Pride Park with big screens and budget pub mains." },
+    { "slug": "mcdonalds", "note": "Wyvern Retail Park branch is within walking distance of Pride Park Stadium." },
+    { "slug": "costa-coffee", "note": "Outlets at Pride Park, Wyvern Retail Park, and Derby railway station on the walk to the ground." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Pride Park Stadium?", "answer": "The Football Ground Guide 2026/27 price index lists a surveyed baseline of £4.20 for a pint at Pride Park Stadium, with Carling as Derby County's official beer partner." },
+    { "question": "Can you bring your own food and drink into Pride Park Stadium?", "answer": "Outside food and drink are not generally permitted through Pride Park turnstiles, except for essential medical or dietary requirements. Alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is Pride Park Stadium cashless?", "answer": "Yes. All concourse kiosks and bars inside Pride Park Stadium are strictly cashless (contactless, debit/credit card only), though some external catering vans outside the ground may accept cash." },
+    { "question": "Are there early-bird drink deals at Pride Park Stadium?", "answer": "Derby County do not publish a permanent weekly early-bird concourse drink discount, though club partner Carling occasionally runs pre-match scratch-card giveaways outside the ground." }
+  ]
+}

@@ -3807,6 +3807,9 @@ if (sportsVenues.length > 0) {
 
   const renderVenueIndexTable = (list, pieHeader = 'Pie / Main') => {
     const sorted = [...list].sort((a, b) => (a.quickFacts?.pintNum ?? 99) - (b.quickFacts?.pintNum ?? 99));
+    const plCount = list.filter((v) => v.leagueOrType === 'Premier League').length;
+    const champCount = list.filter((v) => v.leagueOrType === 'EFL Championship').length;
+    const showLeaguePills = plCount > 0 && champCount > 0;
     return `<div data-venue-index>
       <div class="section__head" style="margin-bottom:16px">
         <div>
@@ -3823,6 +3826,17 @@ if (sportsVenues.length > 0) {
           </select>
         </div>
       </div>
+      ${
+        showLeaguePills
+          ? `<div class="filter-bar" style="margin-bottom:16px">
+              <div class="filter-pills">
+                <button class="filter-pill is-active" type="button" data-vn-league="all">All (${list.length})</button>
+                <button class="filter-pill" type="button" data-vn-league="Premier League">Premier League (${plCount})</button>
+                <button class="filter-pill" type="button" data-vn-league="EFL Championship">EFL Championship (${champCount})</button>
+              </div>
+            </div>`
+          : ''
+      }
       <div class="data-table-wrap" style="margin-bottom:40px">
         <table class="data-table">
           <thead>
@@ -3842,6 +3856,7 @@ if (sportsVenues.length > 0) {
                 const href = `/venues/${v.category}/${v.slug}/`;
                 return `<tr
                   data-vn-row
+                  data-league="${esc(v.leagueOrType || '')}"
                   data-text="${esc(`${v.name} ${v.clubOrEvent || ''} ${v.city || ''} ${v.leagueOrType || ''}`)}"
                   data-pint="${qf.pintNum ?? 99}"
                   data-pie="${qf.pieOrMainNum ?? 99}"

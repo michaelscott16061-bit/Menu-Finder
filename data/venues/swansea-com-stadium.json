@@ -1,0 +1,50 @@
+{
+  "slug": "swansea-com-stadium",
+  "name": "Swansea.com Stadium",
+  "clubOrEvent": "Swansea City",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Swansea",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Jul–Dec 2026 Swansea City / Levy matchday feedback updates, FanPark Dec 2026 & Football Ground Guide 2026/27 Matchday Price Index",
+  "summary": "Swansea.com Stadium operates a fully cashless Levy concourse with Self-Order Units (SOUs), a new 2026/27 'grab n go' value range, signature burgers, and loaded fries. Pies sit around £5.00 in 2026, with published ground-guide baselines of £4.00 for a pint and £2.00 for tea or coffee (actual board prices vary), plus periodic early-bird offers on Madrí and Cold River cider.",
+  "quickFacts": {
+    "pint": "£4.00+ (Guide baseline; check board)",
+    "pintNum": 4.0,
+    "pieOrMain": "£5.00 (Matchday Pie)",
+    "pieOrMainNum": 5.0,
+    "teaOrSoft": "£2.00+ (Tea / Coffee baseline)",
+    "teaOrSoftNum": 2.0,
+    "paymentAndRules": "Card Only (Cashless) · No outside food/drink (medical exceptions)",
+    "earlyBirdDeal": "Selected fixtures: reduced Madrí & Cold River (1pm–2.30pm) · Sweet treat + drink combo"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£4.00+", "notes": "Madrí Excepcional on tap; £4.00 published ground-guide baseline (undated — check concourse board for 2026/27 matchday price)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Cold River cider and draught ales stocked at concourse bars; exact 2026/27 price not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Low/no-alcohol options stocked at selected kiosks; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Wine and pre-mixed spirit cans available at concourse bars; exact 2026/27 price not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£5.00+", "notes": "Matchday pies around £5.00 (Dec 2026 guide); Levy added a signature burger and lower-cost 'grab n go' range for 2026/27" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Loaded fries, crisps, and sweet treats stocked at concourse kiosks; exact 2026/27 price not published" },
+    { "item": "Tea / Coffee", "price": "£2.00+", "notes": "Tea and coffee around £2.00 (ground-guide baseline; confirm on concourse board)" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks and bottled water stocked across all kiosks; bundled with sweet treats on matchdays" },
+    { "item": "Venue Special / Bundle", "price": "TBC", "notes": "2024/25 early-bird pie & pint deal was retired; replaced by a sweet treat + hot/cold drink offer and lower-cost 'grab n go' items" }
+  ],
+  "practicalTips": [
+    "Swansea.com Stadium sits directly opposite Morfa Retail Park, giving fans easy access to fast-food chains and supermarkets minutes from the turnstiles.",
+    "Away-end concourse note: Visiting supporters sit in the North Stand, which features cashless concourse kiosks, drop-level accessible counters, and full hot food, soft drinks, and alcohol service.",
+    "Look out for matchday early-bird drinks promos (such as reduced Madrí and Cold River from 1pm–2.30pm on selected 3pm fixtures) announced in Swansea City's pre-match guides.",
+    "V / VE options: Following 2026 fan feedback, Levy expanded vegetarian, healthier 'grab n go', and gluten-free items across concourses alongside veggie pies and loaded fries (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "frankie-and-bennys", "note": "Located on Morfa Retail Park directly across from the Swansea.com Stadium." },
+    { "slug": "kfc", "note": "Morfa Retail Park drive-thru and restaurant sits a 5-minute walk from the turnstiles." },
+    { "slug": "jd-wetherspoon", "note": "The Bank Statement and The Potters Wheel in Swansea city centre (near Swansea railway station) are popular pre-match stops." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Swansea.com Stadium?", "answer": "Published ground-guide baselines list a pint from £4.00, though Swansea City has not published a fixed 2026/27 concourse price list — check kiosk boards on matchday, especially for periodic early-bird discounts on Madrí and Cold River." },
+    { "question": "Can you bring your own food and drink into Swansea.com Stadium?", "answer": "Outside food and drink are generally not permitted into Swansea.com Stadium, except for essential medical, dietary, or baby-feeding items. Alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is Swansea.com Stadium cashless?", "answer": "Yes. Swansea.com Stadium is a 100% cashless venue across all concourse kiosks, bars, and Self-Order Units (SOUs), accepting cards, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Swansea.com Stadium?", "answer": "Swansea City retired its older early-bird pie-and-pint deal due to low take-up, but runs selected fixture early-bird discounts on Madrí and Cold River (1pm–2.30pm for 3pm kick-offs) alongside a sweet treat + drink combo." }
+  ]
+}

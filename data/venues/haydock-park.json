@@ -1,0 +1,50 @@
+{
+  "slug": "haydock-park",
+  "name": "Haydock Park Racecourse",
+  "clubOrEvent": "Sprint Cup & Betfair Chase",
+  "category": "horse-racing",
+  "leagueOrType": "UK Racecourse",
+  "city": "Newton-le-Willows",
+  "peakSeason": "Sep (Sprint Cup) & Nov (Betfair Chase)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official Jockey Club Haydock Park FAQs plus December 2025 raceday audit (Racecourse Advisor); unverified 0.0% beer & Moët Champagne bottle prices marked TBC",
+  "summary": "Set in 127 acres of Merseyside parkland between Manchester and Liverpool, dual-purpose Haydock Park runs cashless Jockey Club bars at top-tier pricing: £7.20 for Worthington and £7.80 for Guinness, Staropramen, Madri, and Aspall Cyder, plus £9.00 house wine and £48.00 Prosecco Brut. On-course food is much better value, led by The Pie Shop's £5.50–£6.50 Lancashire pies, £9.00–£10.00 Crumbs gourmet sandwiches, and £11.00–£12.50 Burger Box street food.",
+  "quickFacts": {
+    "pint": "£7.20 (Worthington) · £7.80 (Guinness / Staropramen / Madri / Aspall)",
+    "pintNum": 7.2,
+    "pieOrMain": "£5.50–£6.50 (Lancashire Pie) · £11.00–£12.50 (Burger Box)",
+    "pieOrMainNum": 5.5,
+    "teaOrSoft": "£2.75 (Tea) · £3.00–£3.60 (Soft Drink) · £3.50–£4.20 (Coffee)",
+    "teaOrSoftNum": 2.75,
+    "paymentAndRules": "Card Only (bars & concessions) · Cash at bookmakers · No outside alcohol in any enclosure",
+    "earlyBirdDeal": "Advance online tickets save vs gate prices (Jockey Club early-bird promotions from £10 on selected fixtures); free general parking"
+  },
+  "prices": [
+    { "item": "Draught Lager / Bitter (Pint)", "price": "£7.20–£7.80", "notes": "Worthington £7.20; Staropramen and Madri £7.80 across Sandon, Horseshoe, Grandstand, and Paddock Club bars" },
+    { "item": "Guinness / Cider (Pint)", "price": "£7.80", "notes": "Draught Guinness and Aspall Cyder both £7.80 a pint in sturdy reusable/recyclable pint cups" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free beers stocked across Jockey Club bars; exact 2025/26 prices not individually published" },
+    { "item": "Wine / Spirits / Prosecco / Champagne", "price": "£9.00 (Wine) / £48.00 (Prosecco)", "notes": "House red/white/rosé wine £9.00 a glass; single spirits (25ml) £6.25; Prosecco Brut bottle £48.00; Moët & Chandon paddock Champagne bar (bottle prices TBC)" },
+    { "item": "Pie / Burger / Sandwich Main", "price": "£5.50–£12.50", "notes": "The Pie Shop: Lancashire pulled lamb hot pot pie £6.50, spiced butternut squash & spinach pie £5.50 (+£1.50 mushy peas & gravy); Crumbs focaccia/Reuben/pulled pork £9.00–£10.00; Burger Box cheeseburger & chips £11.00, 6oz bacon cheeseburger or spiced chicken burger £12.50, vegan burger £12.00" },
+    { "item": "Sausage Roll / Side", "price": "£1.50–£5.00", "notes": "Mature cheddar & onion sausage roll £5.00; mushy peas & gravy side £1.50 at The Pie Shop" },
+    { "item": "Tea / Coffee", "price": "£2.75–£4.50", "notes": "Outside Coffee Shop (by Parade Ring): tea £2.75, Americano £3.50, flat white £4.00, latte/cappuccino £4.20, hot chocolate £4.50" },
+    { "item": "Soft Drink / Bottled Water", "price": "£3.00–£3.60", "notes": "Soft drinks, mixers, and cordials £3.00–£3.60 across bars; complimentary tap water available" },
+    { "item": "Venue Special / Hospitality", "price": "£50.00–£190.00", "notes": "Premier Lounge upgrade £50.00; Kauto Star 2-course carvery hospitality £145.00; Harry's Bistro VIP 4-course with Champagne £190.00" }
+  ],
+  "practicalTips": [
+    "Enclosure picnic rules: Picnics are permitted in the grassed area at the front of the Grandstand (which has ~75 wooden picnic benches) and in the car park on standard racedays, but picnics are NOT permitted on Music Nights. Bringing alcohol into Haydock Park is strictly prohibited in ALL enclosures.",
+    "All food and drink outlets are cashless (card/contactless only), though cash is still accepted by on-course bookmakers. Public bars close at the start of the last race (+30 mins drinking-up time).",
+    "For the best on-course value, head to The Pie Shop on the ground floor of the Grandstand (£5.50–£6.50 pies) rather than the £11.00–£12.50 outdoor burger van, and note that indoor Premier bars are quieter between feature races.",
+    "V / VE options: The Pie Shop serves a spiced butternut squash & spinach pie (£5.50) and cheddar & onion sausage roll (£5.00); Burger Box offers a vegan patty burger (£12.00) with slaw and lettuce on a brioche bun."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Nine Arches on Legh Street in Newton-le-Willows is the main local Wetherspoon stop for pre-racing breakfast and pints near the railway station." },
+    { "slug": "starbucks", "note": "Starbucks Haydock sits right off the A580/M6 J23 approach for a quick coffee before pulling into the free racecourse car park." },
+    { "slug": "costa-coffee", "note": "Costa Coffee in the Newton-le-Willows / Haydock area is handy for hot drinks and snacks on cold Betfair Chase mornings." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint of Guinness or lager at Haydock Park?", "answer": "Worthington bitter is £7.20 a pint, while draught Guinness, Staropramen, Madri, and Aspall Cyder are all £7.80 a pint across Haydock Park's main bars." },
+    { "question": "Can you bring a picnic or alcohol into Haydock Park Racecourse?", "answer": "Picnic food is allowed on the grassed area in front of the Grandstand (and in car parks) on standard racedays, but NOT on Music Nights. Bringing your own alcohol into any enclosure is strictly prohibited." },
+    { "question": "How much is Prosecco and wine at Haydock Park?", "answer": "House red, white, and rosé wines are £9.00 a glass, single spirits (25ml) are £6.25, and a bottle of Prosecco Brut costs £48.00." },
+    { "question": "Is Haydock Park Racecourse cashless?", "answer": "Yes. All bars and food concessions operate strictly cashless (card/contactless only), while on-course bookmakers still accept cash." }
+  ]
+}

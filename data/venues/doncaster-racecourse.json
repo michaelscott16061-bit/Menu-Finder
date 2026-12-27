@@ -1,0 +1,50 @@
+{
+  "slug": "doncaster-racecourse",
+  "name": "Doncaster Racecourse",
+  "clubOrEvent": "St Leger Festival",
+  "category": "horse-racing",
+  "leagueOrType": "UK Racecourse",
+  "city": "Doncaster",
+  "peakSeason": "Sep (St Leger Festival)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official Doncaster Racecourse (ARC) FAQs & promotions plus September 2026 St Leger Festival bar & food court audit (Doncaster Free Press); unverified 0.0% beer prices marked TBC",
+  "summary": "Home of the world's oldest Classic, Doncaster Racecourse (operated by ARC) is a cashless venue where 2026 St Leger Festival pints run £7.10 for Carlsberg, £7.20 for Somersby Cider, £7.75 for Kronenbourg, and £7.90 for Guinness — with savings on two-pint cups (£13.50–£15.00). Food court mains range from £6.00 jacket potatoes to £9.95 Piglet's Pantry pies and £13.50–£14.50 pizzas, while Prosecco is £40.00 and Champagne starts at £49.00.",
+  "quickFacts": {
+    "pint": "£7.10 (Carlsberg) · £7.20 (Somersby) · £7.90 (Guinness)",
+    "pintNum": 7.1,
+    "pieOrMain": "£6.00–£14.50 (Jacket Potato / Piglet's Pantry Pie / Pizza)",
+    "pieOrMainNum": 6.0,
+    "teaOrSoft": "£2.50 (Tea) · £2.80 (Water) · £3.50 (Pepsi Max)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Cashless bars & food (no ATMs on-site) · Cash at bookmakers & Britbet · No outside drinks in any enclosure",
+    "earlyBirdDeal": "Two-pinter bar savings at St Leger (£13.50 Carlsberg/Somersby, £15.00 Guinness); selected standard racedays offer 50% off draught drinks in the first hour after gates open"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£7.10–£7.75", "notes": "Carlsberg £7.10 pint (£13.50 two-pinter); Kronenbourg £7.75 pint (£14.50 two-pinter) at 2026 St Leger bars" },
+    { "item": "Guinness / Cider (Pint)", "price": "£7.20–£7.90", "notes": "Somersby Cider £7.20 (£13.50 two-pinter); draught Guinness £7.90 (£15.00 two-pinter)" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free beers and ciders stocked across ARC main bars; exact 2026 St Leger prices not individually published" },
+    { "item": "Wine / Spirits / Prosecco / Champagne", "price": "£8.00 (Wine Can) / £40.00 (Prosecco)", "notes": "Wine cans £8.00, wine bottle £32.00; spritz & mixer cans (AU Vodka, Hooch) £7.50; Prosecco bottle £40.00; Champagne £49.00–£280.00 (Dom Pérignon)" },
+    { "item": "Pie / Pizza / Chicken / Jacket Potato", "price": "£6.00–£14.50", "notes": "Best Spuddies jacket potatoes £6.00 (+£1.00 fillings); Piglet's Pantry pies with gravy & mushy peas £9.95; Chick 'N' Mix 9-piece chicken meal £9.95; Donna Italia pizzas £13.50 (Margherita) / £14.50 (Pepperoni)" },
+    { "item": "Chips / Wedges / Sandwich", "price": "£4.50–£5.95", "notes": "Sandwiches £4.50; salads £4.75; Best Spuddies potato wedges £5.95" },
+    { "item": "Tea / Coffee", "price": "£2.50–£3.40", "notes": "Tea £2.50; latte and cappuccino £3.40 across food court cafés" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.80–£3.50", "notes": "Bottled water £2.80 (free tap water at all bars); Pepsi Max can £3.50" },
+    { "item": "Venue Special / Two-Pinter Deal", "price": "£13.50–£15.00", "notes": "Two-pint cups save 70p–£1.00 across Carlsberg (£13.50), Somersby (£13.50), Kronenbourg (£14.50), and Guinness (£15.00)" }
+  ],
+  "practicalTips": [
+    "Enclosure picnic rules: Picnics are permitted ONLY in the Family Enclosure, and Doncaster enforces a strict zero-outside-drinks rule — neither alcoholic nor non-alcoholic drinks may be brought into any enclosure (free drinking water is available at all bars; BBQs are banned).",
+    "All bars and food outlets are strictly cashless with no ATMs on site; Britbet offers debit-card cashback and accepts cash alongside on-course bookmakers.",
+    "On selected non-festival summer racedays, arrive when gates open for Doncaster's 50% off draught drinks first-hour offer (plus £10 off wine, Prosecco, Champagne, or Pimm's jugs).",
+    "V / VE options: Donna Italia Margherita pizza (£13.50), Best Spuddies jacket potatoes (£6.00 + fillings) & wedges (£5.95), food-court salads (£4.75), and vegetarian pies/sandwiches are available (check mobile units for vegan allergens)."
+  ],
+  "nearbyChains": [
+    { "slug": "pizza-express", "note": "Doncaster Dome Leisure Point at Lakeside is just minutes from the racecourse — ideal for a post-racing meal." },
+    { "slug": "nandos", "note": "Doncaster Herten Triangle / Lakeside Nando's is a popular post-St Leger dinner stop close to the track." },
+    { "slug": "jd-wetherspoon", "note": "Doncaster city centre Wetherspoon pubs near the railway station are the go-to pre-racing breakfast and pint stops before the shuttle or taxi to Leger Way." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Doncaster Racecourse (St Leger 2026)?", "answer": "At the 2026 St Leger Festival, Carlsberg is £7.10 a pint (£13.50 for two pints), Somersby Cider is £7.20 (£13.50 for two), Kronenbourg is £7.75 (£14.50 for two), and Guinness is £7.90 (£15.00 for two)." },
+    { "question": "Can you bring a picnic or drinks into Doncaster Racecourse?", "answer": "Picnic food is allowed in the Family Enclosure only. No outside drinks — neither alcoholic nor non-alcoholic — may be brought into any enclosure at Doncaster Racecourse, though free tap water is available at every bar." },
+    { "question": "How much is Prosecco and Champagne at Doncaster Racecourse?", "answer": "At the 2026 St Leger Festival, a bottle of wine costs £32.00, Prosecco is £40.00 per bottle, and Champagne starts from £49.00 (up to £280.00 for Dom Pérignon)." },
+    { "question": "Is Doncaster Racecourse cashless?", "answer": "Yes. All bars and food concessions are card/contactless only and there are no cash machines on site, though bookmakers and Britbet still accept cash." }
+  ]
+}

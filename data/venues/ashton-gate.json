@@ -1,0 +1,49 @@
+{
+  "slug": "ashton-gate",
+  "name": "Ashton Gate",
+  "clubOrEvent": "Bristol City",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Bristol",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Dec 2026 Bristol City FC official matchday guide, BristolHub 2026 menu guide, and Football Ground Guide 2026/27 price index",
+  "summary": "Ashton Gate is one of the Championship's best-equipped stadiums for food and drink, sourcing over half of its menu within 12 miles — from Thatchers Cider and Bristol Beer Factory ales to Buxton & Bird Pies and rotating Fan Village street-food trucks. Expect around £5.50–£6.00 for a pint in 2026/27 (with older ground-guide baselines at £4.50), while Bristol City Season Ticket Holders get 10% off and Members get 5% off all concessions.",
+  "quickFacts": {
+    "pint": "£5.50–£6.00 (2026 matchday guide · £4.50 older FGG baseline)",
+    "pintNum": 5.5,
+    "pieOrMain": "£3.60–£5.50 (Buxton & Bird Pies / Pasties)",
+    "pieOrMainNum": 3.6,
+    "teaOrSoft": "£2.20–£3.50 (Tea/Coffee · Copper Coffee barista kiosks)",
+    "teaOrSoftNum": 2.2,
+    "paymentAndRules": "Card Only (incl. Amazon Tap & Go bars) · No outside food/drink",
+    "earlyBirdDeal": "10% off all concessions for 2026/27 Season Ticket Holders · 5% off for Members"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.50–£6.00", "notes": "Pravha and Madrí Excepcional poured across concourses and Independence Sports Bar (2026 matchday guide; older FGG baseline £4.50)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "£5.50–£6.00", "notes": "Thatchers Gold, Haze, and Blood Orange cider plus Bristol Beer Factory local ales widely poured with fast-pour tech" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Madrí Excepcional 0.0% and zero-alcohol options stocked across concessions and Tap & Go bars; exact price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Wines and pre-mixed spirit cans stocked at concourse kiosks and Amazon Tap & Go bars; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£3.60–£5.50", "notes": "Local Buxton & Bird Pies (steak & ale, chicken & tarragon, cheese & onion), Cornish pasties, giant sausage rolls; Fan Village street food priced separately" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Loaded dirty fries in the Fan Village and Independence Sports Bar ('Loaded at Ashton Gate'), plus crisps and snacks on concourses" },
+    { "item": "Tea / Coffee", "price": "£2.20–£3.50", "notes": "FGG baseline £2.20 for standard concourse tea/coffee; Copper Coffee serves barista coffee on the Dolman Concourse" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks and bottled water available at all kiosks and Tap & Go bars; exact 2026/27 prices not published" },
+    { "item": "Venue Special / Bundle", "price": "10% STH / 5% Member Off", "notes": "2026/27 Season Ticket Holders receive 10% off all concessions (auto-applied at Tap & Go bars); Members receive 5% off" }
+  ],
+  "practicalTips": [
+    "Away fans sit in the Atyeo Stand with dedicated concourse kiosks serving Thatchers cider, lagers, pies, and hot drinks; the Fan Village outside the South Stand is primarily aimed at home supporters.",
+    "Home fans can use the Amazon Just Walk Out 'Tap & Go' bars (tap contactless card to enter with a £5 temporary pre-authorisation hold, grab items, and walk out) — note two-pint serves and hot drinks are not sold inside Tap & Go bars.",
+    "V / VE options: Vegan sausage rolls, cheese & onion pies, and dedicated vegan/plant-based Fan Village street-food trucks are regularly available (always check ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "greggs", "note": "Located on North Street / Bedminster, a 10-minute walk from Ashton Gate." },
+    { "slug": "mcdonalds", "note": "Winterstoke Road / Ashton Gate retail area sits a short walk from the ground." },
+    { "slug": "jd-wetherspoon", "note": "The Robert Fitzharding on Cannon Street (Bedminster) is a handy pre-match stop en route from the city centre." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Ashton Gate?", "answer": "In 2026/27, a draught pint of Thatchers Gold/Haze cider, Pravha, or Madrí Excepcional at Ashton Gate typically costs £5.50–£6.00 (compared to an older £4.50 ground-guide baseline), with 10% off for Season Ticket Holders." },
+    { "question": "Can you bring your own food and drink into Ashton Gate?", "answer": "Outside food and drink are not permitted inside Ashton Gate, except for essential medical or dietary requirements. Alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is Ashton Gate cashless?", "answer": "Yes. Ashton Gate is 100% cashless across all concourse kiosks, Fan Village street-food trucks, programme sellers, and Amazon Tap & Go bars." },
+    { "question": "Are there early-bird drink deals at Ashton Gate?", "answer": "Rather than a timed early-bird window, Bristol City offer an all-matchday 10% discount on food and drink concessions for 2026/27 Season Ticket Holders and 5% off for Members." }
+  ]
+}

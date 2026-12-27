@@ -1,0 +1,50 @@
+{
+  "slug": "st-marys-stadium",
+  "name": "St Mary's Stadium",
+  "clubOrEvent": "Southampton",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Southampton",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified 2025/26–2026/27 Southampton FC / Oak View Group (OVG) concourse announcements & Football Ground Guide Dec 2026 index",
+  "summary": "Following Oak View Group (OVG) taking over catering and Asahi UK becoming official beer partner, St Mary's Stadium upgraded its concourses with automated Boxbars ('Saints on Tap'), local Dancing Man Brewery pours, and clear stadium-wide combos: £11.00 for a pie and pint of Asahi, £6.00 for a sausage roll and soft drink, and £12.00 for pizza, chips, and a soft drink in revamped stands.",
+  "quickFacts": {
+    "pint": "£5.50 (Guide baseline) · £11.00 (Pie + Asahi Pint)",
+    "pintNum": 5.5,
+    "pieOrMain": "£4.00+ (Pie baseline) · £12.00 (Pizza + Chips + Soft Drink)",
+    "pieOrMainNum": 4.0,
+    "teaOrSoft": "£2.50 (Tea / Coffee baseline) · £6.00 (Sausage Roll + Soft Drink)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Only (Cashless) · No outside food/drink (medical exceptions)",
+    "earlyBirdDeal": "All-matchday combos: £11 Pie & Asahi Pint · £6 Sausage Roll & Soft Drink"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.50+", "notes": "Asahi Super Dry and Meantime Dial Lager on tap; £5.50 ground-guide baseline (exact 2026/27 single-pint board price varies by brand)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Guinness, Thatchers cider, Meantime IPA, and local Dancing Man Brewery (Northam & Kingsland) stocked; exact 2026/27 prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "0.0% beer options available across all concourses under the Asahi UK partnership; exact price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Wine and spirit mixers stocked at concourse bars and outdoor Fan Bars (Gasworks, Deanery, 8 Bells); exact price not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£4.00+", "notes": "Pies, sausage rolls, hot dogs, chicken nuggets, and pizza (Northam & Itchen North); ground-guide pie baseline £4.00" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Fries and garlic & cheese dough balls available at revamped concourse kiosks; exact standalone price not published" },
+    { "item": "Tea / Coffee", "price": "£2.50+", "notes": "Tea and coffee around £2.50 (ground-guide baseline; confirm on concourse board)" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks and bottled water stocked across all kiosks; bundled with a sausage roll for £6.00 stadium-wide" },
+    { "item": "Venue Special / Bundle", "price": "£11.00 (Pie + Asahi Pint)", "notes": "Stadium-wide £11.00 pie + pint of Asahi; £6.00 sausage roll + soft drink; £12.00 pizza, chips & soft drink (Northam & Itchen North)" }
+  ],
+  "practicalTips": [
+    "Use the £11.00 Pie & Asahi Pint deal (available stadium-wide) or the £6.00 Sausage Roll & Soft Drink combo for guaranteed value without needing an early-bird window.",
+    "Away-end concourse note: Visiting fans are housed in the corner between the Chapel and Kingsland Stands (~3,000 allocation, with safe standing). Cashless kiosks open 2 hours before kick-off and at half-time, though queues build fast for full allocations.",
+    "Home supporters in the Northam and Itchen North concourses can skip bar queues using the 10 automated self-service 'Saints on Tap' Boxbars, or visit The Gasworks outdoor fan bar before kick-off and after full-time.",
+    "V / VE options: Vegetarian pies, garlic & cheese dough balls, fries, and meat-free pizza options are stocked across concourses; 0.0% beers are widely available (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "greggs", "note": "Above Bar Street and Shirley / Southampton city centre branches sit a 15-minute walk from St Mary's." },
+    { "slug": "jd-wetherspoon", "note": "The Standing Order on High Street and The Admiral Sir Lucius Curtis by Ocean Village offer cheap pre-match pints and meals." },
+    { "slug": "mcdonalds", "note": "Above Bar Street and Westquay branches in Southampton city centre are convenient en route from Southampton Central station." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at St Mary's Stadium?", "answer": "Published stadium-guide baselines list a pint around £5.50, while Southampton's OVG catering partnership offers a stadium-wide Pie & Pint of Asahi bundle for £11.00 across all concourses." },
+    { "question": "Can you bring your own food and drink into St Mary's Stadium?", "answer": "Outside food and drink are generally not permitted through St Mary's turnstiles, with exceptions for medical, dietary, or infant needs. Alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is St Mary's Stadium cashless?", "answer": "Yes. St Mary's Stadium is 100% cashless across all concourse kiosks, automated Boxbars, and external fan bars, accepting contactless cards, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at St Mary's Stadium?", "answer": "Rather than a short early-bird window, Southampton runs stadium-wide meal combos including £11.00 for a pie and pint of Asahi and £6.00 for a sausage roll and soft drink." }
+  ]
+}

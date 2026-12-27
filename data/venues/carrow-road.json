@@ -1,0 +1,49 @@
+{
+  "slug": "carrow-road",
+  "name": "Carrow Road",
+  "clubOrEvent": "Norwich City",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Norwich",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Feb–Nov 2026 Norwich City FC matchday guides (Willy's Pies partnership & concourse deals) and Football Ground Guide 2026/27 price index",
+  "summary": "Carrow Road upgraded its pie offering in 2026 with a multi-year deal making Willy's Pies Norwich City's official pie partner until 2029. Surveyed baselines put a standard pint around £4.50, pies around £5.70, and hot drinks from £2.00, while Norwich regularly run matchday concourse bundles such as any pie & soft drink for £8.00 and two cans of Estrella for £8.00.",
+  "quickFacts": {
+    "pint": "£4.50 (Surveyed baseline · 2 cans Estrella £8.00 matchday deal)",
+    "pintNum": 4.5,
+    "pieOrMain": "£5.70 (Willy's Pie surveyed baseline · £8.00 Pie & Soft Drink deal)",
+    "pieOrMainNum": 5.7,
+    "teaOrSoft": "£2.00 (Tea/Coffee surveyed baseline)",
+    "teaOrSoftNum": 2.0,
+    "paymentAndRules": "Card Only · Small bags max 40x35x19cm · No outside food/drink",
+    "earlyBirdDeal": "Selected matchday deals: Any Pie & Soft Drink £8.00 · 2 cans Estrella £8.00 · Kids' lunchbox £4.95"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£4.50", "notes": "Football Ground Guide 2026/27 index baseline £4.50; selected matchdays also feature a Two Cans of Estrella for £8.00 deal" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider and local ales stocked across concourse bars; exact 2026/27 prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free beer stocked at selected concourse bars; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wine and pre-mixed cans stocked at concourse kiosks; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£5.70", "notes": "Willy's Pies (official pie partner until 2029) ~£5.70 surveyed baseline; sausage rolls, vegan pasties, and hot dogs also sold" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Crisps, chocolate bars, and snacks stocked across kiosks; exact 2026/27 prices not published" },
+    { "item": "Tea / Coffee", "price": "£2.00", "notes": "Ground-guide surveyed baseline £2.00 for tea and coffee; hot chocolate and Bovril also served" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks and bottled water stocked at all kiosks (included in the £8.00 Pie & Soft Drink matchday bundle)" },
+    { "item": "Venue Special / Bundle", "price": "£8.00 (Pie & Soft Drink / 2x Estrella)", "notes": "Club matchday promotions include Any Pie & Soft Drink £8.00, Two Cans of Estrella £8.00, Kids' Lunchbox £4.95, and occasional Burger & Beer £13.00" }
+  ],
+  "practicalTips": [
+    "Away fans sit in Blocks F, G, and H of the South Stand (Turnstiles 57–58), with concourse kiosks serving pies, sausage rolls, vegan pasties, hot dogs, and alcohol unless restricted for a specific fixture.",
+    "The Riverside Entertainment Complex sits just a 3–5 minute walk from Carrow Road (and right by Norwich station), offering The Queen of Iceni Wetherspoon, Nando's, and fast-food chains right before the game.",
+    "V / VE options: Vegan pasties, vegetarian pies, and crisps are stocked on the Carrow Road concourses, including in the away end (always check ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Queen of Iceni at Riverside Development (Wherry Road) is 0.3 miles from Carrow Road and a major pre-match hub." },
+    { "slug": "nandos", "note": "Located in the Riverside Entertainment Complex, a 5-minute walk from the stadium." },
+    { "slug": "greggs", "note": "Norwich Station and Riverside area branches sit right on the 10-minute walk to Carrow Road." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Carrow Road?", "answer": "The Football Ground Guide 2026/27 price index lists a surveyed baseline of £4.50 for a pint at Carrow Road, and Norwich City also run selected matchday promotions such as two cans of Estrella for £8.00." },
+    { "question": "Can you bring your own food and drink into Carrow Road?", "answer": "Outside food and drink are not generally permitted into Carrow Road, except for essential medical or dietary needs. Only small bags up to 40cm x 35cm x 19cm are permitted through turnstiles." },
+    { "question": "Is Carrow Road cashless?", "answer": "Yes. Carrow Road is a 100% cashless stadium across all concourse food and drink kiosks, bars, and club outlets, accepting contactless, debit/credit cards, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Carrow Road?", "answer": "Norwich City regularly advertise matchday concourse bundles in their pre-match guides, including Any Pie & Soft Drink for £8.00, Two Cans of Estrella for £8.00, and £4.95 kids' lunchboxes in selected family areas." }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "bet365-stadium",
+  "name": "bet365 Stadium",
+  "clubOrEvent": "Stoke City",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Stoke-on-Trent",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Dec 2026 Football Ground Guide 2026/27 Matchday Price Index, Stoke City 2025/26–2026/27 away-day guides & concourse reports",
+  "summary": "The bet365 Stadium sits on an out-of-town retail and industrial hill south of Stoke-on-Trent, making its concourse food courts and meal deals especially useful. Published ground-guide baselines list pints from £3.60 (undated baseline), pies around £4.70, and tea or coffee around £2.20, alongside concourse meal deals at £6.50 with a soft drink or £8.50 with a pint.",
+  "quickFacts": {
+    "pint": "£3.60+ (Guide baseline) · £8.50 (Meal + Pint deal)",
+    "pintNum": 3.6,
+    "pieOrMain": "£4.70 (Matchday Pie baseline)",
+    "pieOrMainNum": 4.7,
+    "teaOrSoft": "£2.20 (Tea / Coffee baseline)",
+    "teaOrSoftNum": 2.2,
+    "paymentAndRules": "Contactless / Card · No outside food/drink (medical exceptions)",
+    "earlyBirdDeal": "Concourse meal deals: £6.50 (Main + Soft Drink) · £8.50 (Main + Pint)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£3.60+", "notes": "Published ground-guide baseline £3.60 (undated — actual 2026/27 concourse pint prices may be higher; check kiosk boards)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider and bitter stocked at concourse kiosks; also included in £8.50 main + pint meal deals" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at selected kiosks; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Wine and pre-mixed cans available at concourse bars; exact 2026/27 price not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£4.70+", "notes": "Matchday pies around £4.70 (ground-guide baseline); food courts also serve burgers, hot dogs, pie & mash, and curry & rice pots" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Crisps, snacks, and sides stocked at concourse kiosks; exact 2026/27 price not published" },
+    { "item": "Tea / Coffee", "price": "£2.20+", "notes": "Tea and coffee around £2.20 (ground-guide baseline; confirm on concourse board)" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks and water stocked at all kiosks; included in £6.50 main + soft drink meal deal" },
+    { "item": "Venue Special / Bundle", "price": "£6.50 / £8.50 (Meal Deals)", "notes": "Concourse food-court meal deals at £6.50 (main + soft drink) or £8.50 (main + pint of beer or cider)" }
+  ],
+  "practicalTips": [
+    "Because the bet365 Stadium sits away from Stoke city centre with few pubs immediately outside, many fans eat near Stoke-on-Trent station or Trentham Lakes before walking up.",
+    "Away-end concourse note: Visiting fans in the South Stand have a burger/hot-dog van directly outside the away turnstiles plus full concourse kiosks inside serving hot food, soft drinks, and alcohol.",
+    "Look for the £6.50 (soft drink) and £8.50 (pint) meal deals at the concourse food courts, which offer far better value than buying a main and drink separately.",
+    "V / VE options: Vegetarian pies, veggie curry/rice pots (selected kiosks), and crisps are available, though vegan hot mains can be limited in the away end (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "harvester", "note": "Harvester Trentham Lakes sits right next to the stadium retail park — a popular pre-match sit-down stop." },
+    { "slug": "kfc", "note": "Trentham Lakes retail park has a KFC within a 10-minute walk of the bet365 Stadium." },
+    { "slug": "jd-wetherspoon", "note": "The Wheatsheaf in Stoke town centre (near Stoke-on-Trent rail station) is a common pre-match stop before catching the shuttle bus." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at bet365 Stadium?", "answer": "Published ground-guide baselines list a pint from £3.60 (undated), while concourse food-court meal deals bundle a hot main with a pint of beer or cider for £8.50." },
+    { "question": "Can you bring your own food and drink into bet365 Stadium?", "answer": "Outside food and drink are generally not permitted inside the bet365 Stadium, except for essential medical, dietary, or baby-feeding items. Alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is bet365 Stadium cashless?", "answer": "Contactless cards, chip-and-pin, Apple Pay, and Google Pay are standard across bet365 Stadium concourse kiosks." },
+    { "question": "Are there early-bird drink deals at bet365 Stadium?", "answer": "Stoke City does not publish a fixed timed early-bird pint discount for 2026/27, but concourse food courts offer £6.50 (soft drink) and £8.50 (pint) meal deals." }
+  ]
+}

@@ -761,6 +761,8 @@
     const tbody = vnRoot.querySelector('[data-vn-tbody]');
     const sortSel = vnRoot.querySelector('[data-vn-sort]');
     const searchIn = vnRoot.querySelector('[data-vn-search]');
+    const leagueBtns = [...vnRoot.querySelectorAll('[data-vn-league]')];
+    let activeLeague = 'all';
 
     const applyVenues = () => {
       if (!tbody) return;
@@ -777,11 +779,20 @@
       });
       for (const row of rows) {
         const hay = (row.dataset.text || '').toLowerCase();
-        row.style.display = !q || hay.includes(q) ? '' : 'none';
+        const matchQ = !q || hay.includes(q);
+        const matchL = activeLeague === 'all' || row.dataset.league === activeLeague;
+        row.style.display = matchQ && matchL ? '' : 'none';
         tbody.appendChild(row);
       }
     };
 
+    leagueBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeLeague = btn.dataset.vnLeague || 'all';
+        leagueBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        applyVenues();
+      });
+    });
     if (sortSel) sortSel.addEventListener('change', applyVenues);
     if (searchIn) searchIn.addEventListener('input', applyVenues);
   }

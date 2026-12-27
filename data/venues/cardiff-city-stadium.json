@@ -1,0 +1,49 @@
+{
+  "slug": "cardiff-city-stadium",
+  "name": "Cardiff City Stadium",
+  "clubOrEvent": "Cardiff City",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Cardiff",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Cardiff City FC official matchday guides (Molson Coors / Carling concourse offers) and Football Ground Guide 2026/27 price index",
+  "summary": "Cardiff City Stadium offers strong pre-kick-off concourse value through its Carling partnership, with official matchday guides advertising £3.95 pints of Carling, £4.75 pints of Madrí Excepcional, and a £5.00 pie-and-chips combo until kick-off on selected fixtures. Standard surveyed baselines sit around £4.50 for a pint, £4.00 for a pie, and £2.50 for tea or coffee.",
+  "quickFacts": {
+    "pint": "£3.95–£4.75 (Pre-kick-off Carling / Madrí offers · £4.50 baseline)",
+    "pintNum": 3.95,
+    "pieOrMain": "£4.00 (Matchday Pie · £5.00 Pie & Chips pre-kick-off offer)",
+    "pieOrMainNum": 4.0,
+    "teaOrSoft": "£2.50 (Tea/Coffee surveyed baseline)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Only · No outside food/drink (medical/dietary exceptions)",
+    "earlyBirdDeal": "Pre-kick-off concourse deals: Carling £3.95, Madrí £4.75, Pie & Chips £5.00 (selected fixtures/kiosks)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£3.95–£4.75", "notes": "Official pre-kick-off concourse offers: Carling £3.95, Madrí Excepcional £4.75 (Staropramen also poured; FGG index baseline £4.50)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Sharp's Cold River Cider, Carling Black Fruits Cider, and Aspall's poured across kiosks; exact 2026/27 prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at selected concourse bars; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wine and pre-mixed cans stocked at concourse bars; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£4.00", "notes": "Matchday pies £4.00 (FGG 2026/27 index baseline); burgers, hot dogs, and sausage rolls also served across concourse kiosks" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Chips sold standalone and in the £5.00 pre-kick-off Pie & Chips offer; crisps and sweets also stocked" },
+    { "item": "Tea / Coffee", "price": "£2.50", "notes": "Ground-guide surveyed baseline £2.50 for tea and coffee; hot chocolate and Bovril also served" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Carlsberg Britvic range (Pepsi MAX, R. White's Lemonade) and bottled water stocked; exact 2026/27 prices not published" },
+    { "item": "Venue Special / Bundle", "price": "£5.00 (Pie & Chips)", "notes": "Pre-kick-off Pie & Chips combo for £5.00 at selected concourse kiosks (subject to fixture availability)" }
+  ],
+  "practicalTips": [
+    "Away supporters enter via the South East corner / away end concourse, which serves hot food, soft drinks, and alcohol (subject to match categorisation); queues build quickly in the 20 minutes before kick-off.",
+    "Capital Retail Park sits directly across Leckwith Road from Cardiff City Stadium, making it very easy to grab a coffee or quick meal before heading through the turnstiles.",
+    "V / VE options: Vegetarian pies, chips, and crisps are stocked on the concourse, with wider plant-based choices available at Capital Retail Park outside (always check ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "costa-coffee", "note": "Branch on Capital Retail Park sits directly opposite Cardiff City Stadium." },
+    { "slug": "mcdonalds", "note": "Leckwith / Capital Retail Park area has a nearby McDonald's within easy walking distance." },
+    { "slug": "jd-wetherspoon", "note": "The Gatekeeper and The Prince of Wales in Cardiff city centre are popular pre-match stops before walking or catching the train to Ninian Park." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Cardiff City Stadium?", "answer": "Official Cardiff City matchday guides have offered pre-kick-off pints of Carling for £3.95 and Madrí Excepcional for £4.75, while the Football Ground Guide 2026/27 index lists a standard baseline of £4.50." },
+    { "question": "Can you bring your own food and drink into Cardiff City Stadium?", "answer": "Outside food and drink are not generally permitted through the turnstiles at Cardiff City Stadium, except for essential medical or dietary needs. Alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is Cardiff City Stadium cashless?", "answer": "Yes. Concourse food and drink kiosks throughout Cardiff City Stadium operate on a cashless basis, accepting contactless, debit/credit cards, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Cardiff City Stadium?", "answer": "Yes. Cardiff City regularly run pre-kick-off concourse offers until kick-off on selected fixtures, including £3.95 pints of Carling, £4.75 pints of Madrí, and a £5.00 pie-and-chips combo." }
+  ]
+}

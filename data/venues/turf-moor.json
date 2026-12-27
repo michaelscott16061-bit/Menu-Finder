@@ -1,0 +1,49 @@
+{
+  "slug": "turf-moor",
+  "name": "Turf Moor",
+  "clubOrEvent": "Burnley",
+  "category": "football",
+  "leagueOrType": "EFL Championship",
+  "city": "Burnley",
+  "peakSeason": "Aug–May (EFL Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Dec 2026 Football Ground Guide stadium guide & 2026/27 price index, 2026 pie price survey, and fan-reported concourse figures",
+  "summary": "Turf Moor remains one of the best-value northern grounds for matchday drinks, with standard draught lager pints starting from £3.20–£3.90 according to 2026 ground guides. Matchday pies sit around £5.00 following recent price increases, while burgers run £5.00–£7.00 and hot drinks start around £2.00.",
+  "quickFacts": {
+    "pint": "£3.20–£3.90 (Surveyed lager baseline)",
+    "pintNum": 3.2,
+    "pieOrMain": "£5.00 (Matchday Pie · Burgers £5.00–£7.00)",
+    "pieOrMainNum": 5.0,
+    "teaOrSoft": "£2.00 (Tea/Coffee baseline) · £3.00–£4.00 (Soft Drink)",
+    "teaOrSoftNum": 2.0,
+    "paymentAndRules": "Card Only · No outside food/drink (medical/dietary exceptions)",
+    "earlyBirdDeal": "None published (low baseline pint pricing all matchday)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£3.20–£3.90", "notes": "Football Ground Guide 2026/27 index lists £3.20 baseline; Dec 2026 Turf Moor guide cites lager pints starting from £3.90" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider and bitter stocked on concourses (no alcohol in the Family Section); exact 2026/27 prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at selected kiosks; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Selected wine and pre-mixed drinks stocked on concourses; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£5.00–£7.00", "notes": "Matchday pies £5.00 (2026 FGG survey & price index); burgers and hot dogs £5.00–£7.00 (fan-reported)" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Chips, crisps, and confectionery stocked at concourse kiosks; exact 2026/27 prices not published" },
+    { "item": "Tea / Coffee", "price": "£2.00", "notes": "Ground-guide surveyed baseline £2.00 for tea and coffee; hot chocolate and Bovril also served" },
+    { "item": "Soft Drink / Bottled Water", "price": "£3.00–£4.00", "notes": "Fan-reported concourse range for carbonated soft drinks and bottled water" },
+    { "item": "Venue Special / Bundle", "price": "TBC", "notes": "Adjacent Burnley Cricket Club (welcoming home & away fans) is famous for serving local 'Béné & Hot' (Bénédictine & hot water) pre-match" }
+  ],
+  "practicalTips": [
+    "Away supporters sit in the Barnfield Construction Stand (Cricket Field Stand); turnstiles open 90 minutes before kick-off, and half-time concourse queues typically run 10–15 minutes.",
+    "Burnley Cricket Club right next door to Turf Moor welcomes both home and away supporters pre-match for local ales and the traditional Lancashire 'Béné & Hot'.",
+    "V / VE options: Limited vegetarian options (such as cheese & onion pies, chips, and crisps) are stocked on the concourses — vegan fans are best eating in Burnley town centre before kick-off (always check ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "greggs", "note": "Branches in Charter Walk and Burnley town centre, roughly a 10-minute walk from Turf Moor." },
+    { "slug": "mcdonalds", "note": "Active Way branch sits a short 10-minute walk from the stadium." },
+    { "slug": "jd-wetherspoon", "note": "The Boot Inn on St James's Street in Burnley town centre is a popular pre-match stop." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Turf Moor?", "answer": "Surveyed 2026/27 ground guides put standard draught lager pints at Turf Moor starting from £3.20 to £3.90, keeping Burnley among the cheapest Championship grounds for a matchday pint." },
+    { "question": "Can you bring your own food and drink into Turf Moor?", "answer": "Outside food and drink are not permitted inside Turf Moor, except for essential medical or dietary needs. Alcohol is not sold in the Family Section and cannot be consumed in view of the pitch." },
+    { "question": "Is Turf Moor cashless?", "answer": "Yes. Turf Moor operates as a cashless stadium across concourse food and drink kiosks, accepting cards, contactless, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Turf Moor?", "answer": "Burnley do not publish a timed early-bird concourse drink discount, as baseline pint prices are already among the lowest in the EFL." }
+  ]
+}
