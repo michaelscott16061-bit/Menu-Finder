@@ -1,0 +1,262 @@
+{
+  "slug": "birmingham",
+  "name": "Birmingham Airport",
+  "shortName": "Birmingham",
+  "code": "BHX",
+  "city": "Birmingham / West Midlands",
+  "phase": 2,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "Birmingham Airport's single terminal expanded its airside dining significantly in 2026 with the arrival of wagamama and local craft beer favourite Indian Brewery, alongside Peaky Blinders-themed Shelby & Co. Bar + Kitchen, Popeyes, Chaiiwala, All Bar One, and Wetherspoon's The Factory Bar & Kitchen. Before security, 24-hour Greggs, Costa Coffee, and SPAR keep late-night and early-morning costs low.",
+  "quickFacts": {
+    "cheapestPint": "£5.20 (Bud Light at Wetherspoon – The Factory Bar & Kitchen; Bottega Moretti £6.99)",
+    "cheapestPintNum": 5.2,
+    "cheapestBreakfast": "£9.95 (Small Breakfast at Wetherspoon; Traditional £13.20; Greggs landside rolls from ~£3.50)",
+    "cheapestBreakfastNum": 9.95,
+    "cheapestHotMeal": "£6.30 (Beans on Toast at Wetherspoon) / £6.50–£8.50 at Chaiiwala or Popeyes",
+    "cheapestHotMealNum": 6.3,
+    "cheapestMealDeal": "Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.99)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "Greggs, Costa Coffee (Arrivals), and SPAR (all before security, 24h); McDonald's 24h outside terminal on Jetstream Road"
+  },
+  "airside": [
+    {
+      "name": "Wetherspoon – The Factory Bar & Kitchen",
+      "category": "Pub",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Opens 03:00 (from 02:40 in peak summer) until last flight; cheapest airside pints (Bud Light £5.20) and cooked breakfasts (Small £9.95, Traditional £13.20, Large £14.75)."
+    },
+    {
+      "name": "All Bar One",
+      "category": "Bar & Restaurant",
+      "location": "South Lounge (towards Gates 1–20)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "all-bar-one",
+      "note": "Opens 04:00–20:00; stylish brunch, sharing plates, cocktails, and wines with a dedicated airport brunch menu."
+    },
+    {
+      "name": "wagamama",
+      "category": "Asian / Noodles",
+      "location": "After Security (towards Gates 1–20)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "wagamama",
+      "note": "Opened August 2026 with 180 seats (04:00–21:00); serves an Asian-inspired breakfast menu until 11:00 plus ramen, katsu, and extensive vegan options."
+    },
+    {
+      "name": "Indian Brewery",
+      "category": "Craft Beer & Indian Street Food",
+      "location": "International Pier (near Gate 55)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opened February 2026 (05:00–last flight); Birmingham's home-grown brewery serving local craft pints, breakfast naan sandwiches, and Indian-inspired pizzas."
+    },
+    {
+      "name": "Shelby & Co. Bar + Kitchen",
+      "category": "Bar & Grill",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opens 03:30–last flight; Peaky Blinders-themed bar and restaurant offering cooked breakfasts, British mains, and cocktails."
+    },
+    {
+      "name": "Giraffe",
+      "category": "World Kitchen",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Opens 03:30–last flight; family-friendly sit-down dining with cooked breakfasts, burgers, noodles, and a children's menu."
+    },
+    {
+      "name": "Popeyes Louisiana Chicken",
+      "category": "Fast Food",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["H"],
+      "restaurantSlug": "popeyes",
+      "note": "Opens 03:30–21:00; serves halal-certified Louisiana fried chicken sandwiches, tenders, and a breakfast menu until 10:00."
+    },
+    {
+      "name": "Chaiiwala",
+      "category": "Indian Street Food",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "H"],
+      "restaurantSlug": "chaiiwala",
+      "note": "Opens 02:45–last flight (earliest airside food outlet); karak chai, desi breakfast omelettes, roti wraps, and street-food snacks."
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Opens 03:00–21:30; Whoppers, chicken burgers, and fries for quick pre-boarding meals."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Coffee & Sandwiches",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Opens 03:30–21:00; fresh sandwiches, salads, porridge, and barista coffee."
+    },
+    {
+      "name": "Bottega Prosecco Bar",
+      "category": "Wine Bar",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Opens 03:30–21:30; prosecco, Italian antipasti, and Birra Moretti pints (~£6.99)."
+    },
+    {
+      "name": "SOHO Coffee Co.",
+      "category": "Coffee Shop",
+      "location": "Main Departure Lounge (03:00–last flight) & International Pier (05:00–21:00)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "soho-coffee",
+      "note": "Two airside sites serving triple-certified coffee, hot breakfast toasties, and jacket potatoes."
+    },
+    {
+      "name": "Starbucks & Costa Coffee (Airside)",
+      "category": "Coffee Shop",
+      "location": "Starbucks (Main Lounge 03:00–21:30) & Costa (Gates 1–20, 04:00–20:00)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Familiar coffee, pastries, and toasted sandwiches across both sides of the departure concourse."
+    },
+    {
+      "name": "Boots & WHSmith (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Boots offers the cheapest airside meal deal (£4.99–£5.99) compared with WHSmith (£6.49–£8.99)."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Public Terminal Area, Before Security",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Open 24 hours; cheapest hot breakfast rolls, sausage rolls, and coffee at BHX (slightly above high-street prices but far below airside)."
+    },
+    {
+      "name": "Costa Coffee (Arrivals)",
+      "category": "Coffee Shop",
+      "location": "Arrivals Hall, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Open 24 hours; convenient for meeting arrivals or late-night/early-morning coffee."
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee Shop",
+      "location": "Check-in Zone C, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Opens 03:30–22:00; espresso drinks, pastries, and toasties right by check-in."
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Supermarket / Grab-and-Go",
+      "location": "Public Terminal Area, Before Security",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Opens 06:00–22:00; quality sandwiches, salads, and snacks to take through security."
+    },
+    {
+      "name": "SPAR",
+      "category": "Convenience Store",
+      "location": "Ground Floor, Before Security",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Open 24 hours; budget sandwiches, crisps, and drinks before security."
+    },
+    {
+      "name": "McDonald's (Airport Approach)",
+      "category": "Fast Food",
+      "location": "Outside Terminal, Jetstream Road (near Car Park 6)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "mcdonalds",
+      "note": "Open 24 hours, but located outside the main terminal building — allow extra walking or driving time."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£5.20–£7.50",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "Wetherspoon starts at £5.20 for Bud Light; Bottega Moretti is £6.99 and All Bar One / Shelby & Co. run £6.80–£7.50+."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£13.20–£16.50",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Wetherspoon Traditional Breakfast is £13.20 (Small £9.95, Large £14.75); All Bar One and Shelby & Co. sit around £14–£16.50."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.60–£4.65",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Landside Greggs coffee is cheapest; airside Wetherspoon refill coffee is £3.60 and branded cafés charge ~£4.10–£4.65."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.25–£3.25",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "BHX now allows up to 2L liquid containers through CT security scanners (empty insulated flasks), plus free airside fountains."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots airside (£4.99–£5.99) undercuts WHSmith (£6.49–£8.99); landside Greggs or M&S before security is cheaper still."
+    }
+  ],
+  "satelliteWarning": "Birmingham's single terminal splits into Gates 1–20 (South Pier — served by All Bar One, wagamama, and Costa) and the International Pier (Gates 40–68 — served by Indian Brewery near Gate 55 and SOHO Coffee). Allow 10–15 minutes to walk between the Main Departure Lounge and far pier gates.",
+  "practicalNotes": {
+    "waterRefill": "Free drinking-water fountains are located landside opposite SPAR, in the Main Departure Lounge near the Assisted Travel Desk, at the entrance to Gates 1–20, and near the toilets by Gate 49. Airside cafés and bars also refill bottles on request.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits (Birmingham's CT scanners permit liquid containers up to 2 litres loose in cabin bags, though insulated metal flasks must still be completely empty).",
+    "breakfastNotes": "Chaiiwala opens at 02:45 and Wetherspoon, Burger King, Starbucks, and SOHO Coffee open at 03:00; wagamama serves Asian-inspired breakfast from 04:00–11:00 and Popeyes serves breakfast until 10:00. Landside Greggs is open 24 hours."
+  },
+  "faqs": [
+    {
+      "question": "Is there a Greggs or Wetherspoon at Birmingham Airport?",
+      "answer": "Both. Greggs is before security in the public terminal area and is open 24 hours, while JD Wetherspoon (The Factory Bar & Kitchen) is after security in the Main Departure Lounge from 03:00 until the last flight."
+    },
+    {
+      "question": "Where can I find halal food at Birmingham Airport?",
+      "answer": "After security in the Main Departure Lounge, Popeyes Louisiana Chicken serves halal-certified chicken and Chaiiwala offers Indian street food and desi breakfasts from 02:45. Always confirm current branch certification when ordering."
+    },
+    {
+      "question": "Does Birmingham Airport have a wagamama?",
+      "answer": "Yes — wagamama opened at Birmingham Airport in August 2026 after security towards Gates 1–20 (open 04:00–21:00), offering both a breakfast menu until 11:00 and its main ramen and rice dishes."
+    },
+    {
+      "question": "Can I bring my own water and food through Birmingham Airport security?",
+      "answer": "Yes. Solid food is permitted in hand luggage, and Birmingham Airport's upgraded CT scanners allow liquid containers up to 2 litres to stay in your bag (though insulated metal flasks must be empty and refilled at the airside water fountains)."
+    }
+  ]
+}

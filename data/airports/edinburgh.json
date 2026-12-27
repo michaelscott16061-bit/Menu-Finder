@@ -1,0 +1,253 @@
+{
+  "slug": "edinburgh",
+  "name": "Edinburgh Airport",
+  "shortName": "Edinburgh",
+  "code": "EDI",
+  "city": "Edinburgh",
+  "phase": 2,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "Scotland's busiest airport packs a lively single-terminal departure lounge with two All Bar One sites, JD Wetherspoon's The Sir Walter Scott, BrewDog, ICONS Sports Bar, Fever-Tree Bar & Kitchen, and Scotland's first airport Seoul Bird. Before security, a 24-hour Sainsbury's Local and 24-hour Black Sheep Coffee offer easy budget stops before clearing Edinburgh's 2-litre CT security lanes.",
+  "quickFacts": {
+    "cheapestPint": "£5.20 (Bud Light at Wetherspoon – The Sir Walter Scott; All Bar One Tennent's £6.50)",
+    "cheapestPintNum": 5.2,
+    "cheapestBreakfast": "£9.95 (Small Breakfast at The Sir Walter Scott; Traditional £13.20)",
+    "cheapestBreakfastNum": 9.95,
+    "cheapestHotMeal": "£6.30 (Beans on Toast at The Sir Walter Scott) / ~£8–£10 at BarBurrito or Seoul Bird",
+    "cheapestHotMealNum": 6.3,
+    "cheapestMealDeal": "Sainsbury's Local landside (£3.95–£5.00) or Boots airside (£4.99–£5.99) vs WHSmith (£6.49–£8.99)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "Caffè Nero (airside, Gate 7, 24h); Black Sheep Coffee (Check-in Zone D, 24h) & Sainsbury's Local (landside, 24h)"
+  },
+  "airside": [
+    {
+      "name": "JD Wetherspoon – The Sir Walter Scott",
+      "category": "Pub",
+      "location": "Departure Lounge (near Gate 10)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Opens 04:00–19:00; Bud Light starts at £5.20, though premium draughts (e.g. Leffe over £7) make it one of Wetherspoon's pricier UK sites. Still the cheapest sit-down cooked breakfast airside."
+    },
+    {
+      "name": "All Bar One",
+      "category": "Bar & Restaurant",
+      "location": "Two airside sites: next to Gate 6 & at Gate 15",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "all-bar-one",
+      "note": "Full Scottish breakfasts, pancakes, sharing plates, cocktails, and Tennent's pints from ~£6.50."
+    },
+    {
+      "name": "BrewDog",
+      "category": "Craft Beer Bar",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "brewdog",
+      "note": "20 craft beer taps, burgers, wings, and all-day breakfast with a games zone."
+    },
+    {
+      "name": "ICONS Sports Bar",
+      "category": "Sports Bar",
+      "location": "Departure Lounge (next to Gate 12)",
+      "priceTier": "£££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Opens 04:00–22:00 with seven live-sport screens, draught beer, and table delivery directly from neighbouring Seoul Bird."
+    },
+    {
+      "name": "Seoul Bird",
+      "category": "Korean Fried Chicken",
+      "location": "Departure Lounge (near Gate 12)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "The brand's first Scottish and first airport site, serving Korean fried chicken burgers, rice bowls, and spicy sides."
+    },
+    {
+      "name": "Fever-Tree Bar & Kitchen",
+      "category": "Cocktail Bar & Kitchen",
+      "location": "Departure Lounge (between Gates 7 and 9)",
+      "priceTier": "£££",
+      "dietary": ["V", "GF"],
+      "restaurantSlug": null,
+      "note": "Opens 04:00–23:00; Scottish gins, whiskies, and small plates such as whisky-cured salmon and ginger-beer chorizo."
+    },
+    {
+      "name": "Forth & Main Diner & Bar",
+      "category": "All-Day Diner",
+      "location": "Departure Lounge (near Gate 11)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "All-day diner serving cooked breakfasts, coffee, burgers, and cocktails from first flight to last."
+    },
+    {
+      "name": "Giraffe",
+      "category": "World Kitchen",
+      "location": "Departure Lounge (near Gate 6)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Opens 04:00–22:00 (03:15 Thu–Fri); reliable family option for brunch, mezze, burgers, and kids' meals."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Coffee & Sandwiches",
+      "location": "Two airside sites: near Gate 6 & next to Gate 12",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Opens 04:00–20:00; fresh sandwiches, salads, hot wraps, and organic coffee."
+    },
+    {
+      "name": "BarBurrito",
+      "category": "Mexican",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "barburrito",
+      "note": "Quick made-to-order burritos, bowls, and nachos with solid vegan and gluten-free choices."
+    },
+    {
+      "name": "Caffè Nero (Airside)",
+      "category": "Coffee Shop",
+      "location": "Departure Lounge (near Gate 7)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Open 24 hours; best airside option for very early or delayed late-night flights."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee Shop",
+      "location": "Departure Lounge (near Gate 10)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Spacious seating area near Gate 10 serving coffee, croissants, and toasted sandwiches."
+    },
+    {
+      "name": "Boots (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Cheapest airside meal deal (£4.99–£5.99) plus pharmacy essentials."
+    },
+    {
+      "name": "WHSmith (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Departure Lounge & near Gate 16",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Multiple airside units including a café area with charging points near Gate 16; meal deals run £6.49–£8.99."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Sainsbury's Local",
+      "category": "Supermarket / Grab-and-Go",
+      "location": "Arrivals / Public Concourse, Before Security",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Open 24 hours; best landside value for supermarket meal deals, pastries, and fruit to carry through security."
+    },
+    {
+      "name": "Black Sheep Coffee",
+      "category": "Coffee Shop",
+      "location": "Check-in Zone D, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "black-sheep-coffee",
+      "note": "Open 24 hours; speciality Robusta coffee, Norwegian waffles, bagels, and toasties."
+    },
+    {
+      "name": "Caffè Nero (Landside)",
+      "category": "Coffee Shop",
+      "location": "First Floor, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian coffee, pastries, and charging points before heading into security."
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee Shop",
+      "location": "Arrivals / Check-in, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Familiar hot drinks, paninis, and cakes for arriving passengers and meeters."
+    },
+    {
+      "name": "The Bridge & Castle Bar and Kitchen",
+      "category": "Pub",
+      "location": "Before Security",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "All-day landside pub serving cooked breakfasts, fish and chips, and draught beers without needing a boarding pass."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£5.20–£7.50",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "The Sir Walter Scott starts at £5.20 (Bud Light) and All Bar One serves Tennent's from £6.50, while craft pints at BrewDog and premium lagers reach £7.10–£7.50+."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£13.20–£16.50",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Full Scottish / Traditional breakfasts sit at £13.20 at Wetherspoon (Small £9.95) and £14.50–£16.50 at All Bar One and Forth & Main."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.60–£4.70",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Wetherspoon filter coffee is £3.60; Pret, Starbucks, Caffè Nero, and Black Sheep Coffee sit around £4.00–£4.70."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.25–£3.25",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Edinburgh's CT scanners allow liquid containers up to 2 litres through security, and two free fountains sit right after World Duty Free."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots airside (£4.99–£5.99) beats WHSmith (£6.49–£8.99); landside 24h Sainsbury's Local is even cheaper."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "Two free water refill fountains are located immediately after the World Duty Free exit in the Main Departure Lounge, with additional drinking-water points near toilet corridors. Insulated or metal bottles must pass through security empty.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits (Edinburgh's CT scanners permit liquid containers up to 2 litres to stay inside cabin bags, though metal/insulated flasks must be emptied).",
+    "breakfastNotes": "The Sir Walter Scott (04:00–19:00), All Bar One, Giraffe (03:15 Thu–Fri, 04:00 Sat–Wed), Fever-Tree, and Pret all open by 04:00. Note that Wetherspoon closes relatively early at 19:00, while Fever-Tree (23:00), Giraffe (22:00), and ICONS (22:00) cover evening flights."
+  },
+  "faqs": [
+    {
+      "question": "Is there a Wetherspoon at Edinburgh Airport and what are its hours?",
+      "answer": "Yes — JD Wetherspoon's The Sir Walter Scott is after security near Gate 10. It opens 04:00–19:00 daily, so evening flyers after 19:00 should head to All Bar One, ICONS Sports Bar, Giraffe, or Fever-Tree instead."
+    },
+    {
+      "question": "What food is open 24 hours at Edinburgh Airport?",
+      "answer": "Before security, both Sainsbury's Local and Black Sheep Coffee (Check-in Zone D) are open 24 hours. After security, Caffè Nero near Gate 7 operates 24 hours."
+    },
+    {
+      "question": "Can I take food and a full water bottle through Edinburgh Airport security?",
+      "answer": "Solid food is always allowed, and Edinburgh Airport's upgraded CT scanners allow liquid containers up to 2 litres to stay inside your hand luggage. However, metal or double-walled insulated flasks must still go through empty and be refilled at the airside fountains."
+    },
+    {
+      "question": "Is Burger King open at Edinburgh Airport?",
+      "answer": "Burger King near Gate 11 has undergone periodic refurbishment closures; if it is closed when you travel, Seoul Bird (Gate 12), Forth & Main (Gate 11), and BarBurrito offer fast hot meals nearby."
+    }
+  ]
+}

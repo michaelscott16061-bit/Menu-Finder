@@ -1,0 +1,172 @@
+{
+  "slug": "east-midlands",
+  "name": "East Midlands Airport",
+  "shortName": "East Midlands",
+  "code": "EMA",
+  "city": "Castle Donington (Derby / Nottingham / Leicester)",
+  "phase": 3,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "East Midlands Airport refreshed its single-terminal dining and retail offer in 2026, introducing Terracotta Italian Kitchen (replacing Frankie & Benny's), Alembic Mediterranean bar, a revamped Pork & Pickle deli, and an expanded WHSmith one-stop shop replacing Boots. Local Nottingham brewer Castle Rock Tap Room & Kitchen remains the standout pub airside, while landside Greggs is the go-to budget stop before security.",
+  "quickFacts": {
+    "cheapestPint": "£6.50–£7.50 at Castle Rock Tap Room & Kitchen",
+    "cheapestPintNum": 6.50,
+    "cheapestBreakfast": "£12.99–£14.99 airside at Castle Rock Tap Room & Kitchen (or £3.50–£4.20 landside at Greggs)",
+    "cheapestBreakfastNum": 12.99,
+    "cheapestHotMeal": "£2.20–£4.50 landside at Greggs (airside £8.49–£10.99 at Burger King)",
+    "cheapestHotMealNum": 8.49,
+    "cheapestMealDeal": "WHSmith one-stop shop (£6.49–£8.49; Boots closed in 2026 refresh)",
+    "cheapestMealDealNum": 6.49,
+    "open24h": "Castle Rock Tap Room & Kitchen and airside outlets align with early-morning holiday flights (typically from 03:30–04:00); no guaranteed 24h full-service landside dining"
+  },
+  "airside": [
+    {
+      "name": "Castle Rock Tap Room & Kitchen",
+      "category": "Pub",
+      "location": "Upper Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Flagship airside pub showcasing Nottingham's Castle Rock Brewery ales alongside lagers, full English breakfasts, breakfast baps, and hearty pub classics."
+    },
+    {
+      "name": "Terracotta Italian Kitchen",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Opened in spring 2026 replacing Frankie & Benny's; serves Italian-inspired breakfasts, pizzas, pasta dishes, and children's menus."
+    },
+    {
+      "name": "Alembic",
+      "category": "Bar",
+      "location": "Upper Departure Lounge (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Stylish airside bar and kitchen offering Mediterranean small plates, wines, cocktails, and draught beers."
+    },
+    {
+      "name": "Pork & Pickle",
+      "category": "Grab & Go",
+      "location": "Lower Departure Lounge, near Gates (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Refurbished in 2026 with an expanded grab-and-go counter serving artisan sandwiches, paninis, cakes, pastries, and hot drinks close to the boarding gates."
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Upper Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Quick-service flame-grilled burgers, fries, chicken options, and plant-based Whoppers at typical UK airport prices."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Departure Lounge, near Gates (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Airside coffeehouse serving barista espresso drinks, cold brews, breakfast rolls, and bakery snacks."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Expanded 2026 one-stop shop combining books, tech, health & beauty (replacing Boots and InMotion), and WHSmith meal deals (£6.49–£8.49)."
+    },
+    {
+      "name": "Escape Lounge",
+      "category": "Lounge",
+      "location": "Upper Departure Lounge (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "MAG-operated pay-per-use lounge serving freshly prepared hot buffet food, pastries, barista coffee, and inclusive alcoholic drinks."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Arrivals Hall (Before Security)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Cheapest food and coffee at East Midlands Airport; popular for breakfast deals, sausage rolls, and sandwiches before heading to security."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Pre-security convenience store for snacks, drinks, and travel essentials."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£6.50–£7.50",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "Castle Rock Tap Room & Kitchen offers local ales and lagers at ~30–40% above East Midlands high-street pubs."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£12.99–£15.95",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Castle Rock Tap Room & Kitchen is the main full-English stop; Terracotta Italian Kitchen also serves sit-down morning plates."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.95–£4.70",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Airside Starbucks and Pork & Pickle sit ~15–20% above high-street prices; landside Greggs is much cheaper."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.49–£3.29",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Following Boots' closure in 2026, WHSmith is the main airside retail water seller; use the post-security refill point instead."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£6.49–£8.49",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "WHSmith's expanded one-stop store is the primary airside meal-deal retailer after Boots closed in 2026."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "East Midlands Airport provides a free drinking-water refill point shortly after exiting security before entering the main departure lounge. If terminal refurbishments move the station, staff at airside outlets can direct you or provide free tap water.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits.",
+    "breakfastNotes": "East Midlands handles heavy waves of early-morning Ryanair and Jet2 departures (05:30–08:00). Grab a cheap breakfast roll at landside Greggs in Arrivals if arriving early, or head straight to Castle Rock Tap Room & Kitchen or Burger King airside."
+  },
+  "faqs": [
+    {
+      "question": "Is Frankie & Benny's still open at East Midlands Airport?",
+      "answer": "No. Frankie & Benny's closed and was replaced by Terracotta Italian Kitchen in spring 2026 as part of East Midlands Airport's £120m terminal improvement programme."
+    },
+    {
+      "question": "Is there a Boots at East Midlands Airport?",
+      "answer": "The standalone airside Boots and InMotion stores closed in 2026 and were replaced by a larger WHSmith one-stop shop stocking health and beauty essentials, tech, books, and WHSmith meal deals."
+    },
+    {
+      "question": "Where is the best place for a pint at East Midlands Airport?",
+      "answer": "Castle Rock Tap Room & Kitchen in the upper departure lounge is the flagship pub, pouring local Nottingham Castle Rock ales alongside standard lagers and serving hot pub food."
+    },
+    {
+      "question": "Where can I refill my water bottle at East Midlands Airport?",
+      "answer": "Bring an empty reusable bottle through security and look for the free drinking-water refill station immediately after the security exit before walking into the main departure lounge."
+    }
+  ]
+}

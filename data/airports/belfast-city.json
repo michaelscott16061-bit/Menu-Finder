@@ -1,0 +1,163 @@
+{
+  "slug": "belfast-city",
+  "name": "George Best Belfast City Airport",
+  "shortName": "Belfast City",
+  "code": "BHD",
+  "city": "Belfast",
+  "phase": 3,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "George Best Belfast City Airport is a fast, compact city-edge terminal just five minutes from central Belfast with security times often under six minutes. Airside dining is curated around Samson's Kitchen & Bar, The Artisan, Starbucks, and Caffè Nero, plus Boots and WHSmith for meal deals, while Caffè Nero also serves the landside concourse.",
+  "quickFacts": {
+    "cheapestPint": "£6.50–£7.50 at Samson's Kitchen & Bar / The Artisan",
+    "cheapestPintNum": 6.50,
+    "cheapestBreakfast": "£13.95–£15.95 for an Ulster Fry / Goliath Ulster Brunch at Samson's Kitchen & Bar",
+    "cheapestBreakfastNum": 13.95,
+    "cheapestHotMeal": "£6.50–£8.95 for paninis/wraps at Caffè Nero / Starbucks",
+    "cheapestHotMealNum": 6.50,
+    "cheapestMealDeal": "Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.49)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "No — terminal opens 04:00–22:00 (security from 05:00); Samson's Kitchen & Bar opens from 04:30, others from 05:00"
+  },
+  "airside": [
+    {
+      "name": "Samson's Kitchen & Bar",
+      "category": "Pub",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Main sit-down bar and kitchen inspired by Belfast's shipyard cranes, serving the 'Goliath' Ulster Brunch, Two Cranes Club Sandwich, sharing platters, and draught pints. Opens from 04:30 until last flight is called."
+    },
+    {
+      "name": "The Artisan",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "All-day café-bar offering breakfast plates, lunch, dinner, small plates, prosecco, and cocktails with vegetarian and vegan choices. Open 05:00 until last flight."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Barista coffees, cold brews, pastries, and toasted sandwiches; open from 05:00 until last flight is called."
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Expanded airside Italian coffeehouse serving espresso drinks, paninis, wraps, and pastries from 05:00 until last flight is called."
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Best-value airside lunch option at BHD with meal deals around £4.99–£5.99 alongside pharmacy and travel essentials."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Sandwiches, snacks, drinks, books, and travel meal deals (£6.49–£8.49)."
+    },
+    {
+      "name": "Aspire Lounge",
+      "category": "Lounge",
+      "location": "Departure Lounge, Upper Level opposite Gate 4 (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Runway-view executive lounge open 05:00–20:30 (20:00 Mon–Wed, 18:30 Sat) with complimentary hot breakfast/buffet, barista coffee, and bar drinks; pay-at-door around £36."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "Main Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Sole dedicated sit-down café before security, open 06:30–21:00 daily for coffee, paninis, wraps, and sweet treats."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Landside newsagent stocking snacks, bottled drinks, and last-minute travel items."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£6.50–£7.75",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "Slightly cheaper than Belfast International, though still ~25–35% above Belfast city-centre pubs."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£13.95–£15.95",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Ulster Fry / 'Goliath' Ulster Brunch served at Samson's Kitchen & Bar and breakfast plates at The Artisan."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.90–£4.65",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Available at both airside Starbucks and airside/landside Caffè Nero at ~15% above high street."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.20–£3.20",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Free drinking-water dispenser is located airside opposite Nero Express, avoiding bottled water markups."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.49",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots (£4.99–£5.99) undercuts WHSmith (£6.49–£8.49) after security."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "Belfast City Airport provides a free drinking-water bottle refill dispenser in the Departures Lounge directly opposite Nero Express / Caffè Nero after security.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits.",
+    "breakfastNotes": "Belfast City Airport operates between 04:00 and 22:00 (flights scheduled 06:30–21:30; closed Christmas Day). Security opens at 05:00, Samson's Kitchen & Bar opens from 04:30, and The Artisan, Starbucks, and airside Caffè Nero open from 05:00. Landside Caffè Nero does not open until 06:30."
+  },
+  "faqs": [
+    {
+      "question": "Where is the free water fountain at Belfast City Airport?",
+      "answer": "Belfast City Airport has a free drinking-water dispenser in the Departures Lounge (airside) directly opposite Nero Express / Caffè Nero."
+    },
+    {
+      "question": "What time do restaurants open at Belfast City Airport?",
+      "answer": "The terminal opens at 04:00 and security opens at 05:00. Airside, Samson's Kitchen & Bar opens from 04:30, while The Artisan, Starbucks, and airside Caffè Nero open from 05:00 until the last flight is called. Landside Caffè Nero opens at 06:30."
+    },
+    {
+      "question": "Does Belfast City Airport have Boots and WHSmith?",
+      "answer": "Yes. Both Boots and WHSmith are located in the Departures Lounge after security, with Boots offering the better-value airside meal deal (£4.99–£5.99 vs £6.49–£8.49 at WHSmith)."
+    },
+    {
+      "question": "Is there a Wetherspoon or fast-food chain at Belfast City Airport?",
+      "answer": "No. Belfast City Airport has no Wetherspoon, McDonald's, Greggs, or Burger King; sit-down dining is anchored by Samson's Kitchen & Bar and The Artisan alongside Starbucks, Caffè Nero, and the Aspire Lounge."
+    }
+  ]
+}

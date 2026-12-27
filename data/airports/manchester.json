@@ -1,0 +1,387 @@
+{
+  "slug": "manchester",
+  "name": "Manchester Airport",
+  "shortName": "Manchester",
+  "code": "MAN",
+  "city": "Manchester",
+  "phase": 1,
+  "multiTerminal": true,
+  "lastVerified": "2026-12-27",
+  "summary": "Manchester Airport's dining scene is centred on its £1.3bn expanded Terminal 2 super-terminal, featuring Manchester favourites like Archie's, San Carlo, Pot Kettle Black, the Great Northern Market street-food hall, and Manchester Airport's first-ever JD Wetherspoon (The Belle Vue, opened September 2026). Terminal 3 is smaller and focuses on short-haul departures, newly upgraded in 2026 with Sporting Chance and Terracotta Italian Kitchen.",
+  "overviewNote": "Terminal 1 closed in November 2025 as part of Manchester Airport's transformation programme, with its remaining gates and concourse areas rebranded into an expanded Terminal 3 in March 2026. All flights now operate from Terminal 2 or Terminal 3; there is no airside connection between the two terminals.",
+  "terminals": [
+    {
+      "slug": "terminal-2",
+      "name": "Terminal 2",
+      "fullName": "Manchester Airport Terminal 2",
+      "summary": "Manchester's expanded Terminal 2 super-terminal handles the vast majority of the airport's flights and offers the North of England's biggest airport dining line-up. Highlights include The Belle Vue (Wetherspoon, opened September 2026), the six-kitchen Great Northern Market food hall, San Carlo, Archie's, Amber Alehouse (with Seven Bro7hers), and Joseph Holt's Bridgewater Exchange.",
+      "quickFacts": {
+        "cheapestPint": "The Belle Vue (Wetherspoon) · from £6.20 draught pint",
+        "cheapestPintNum": 6.2,
+        "cheapestBreakfast": "The Belle Vue / Bridgewater Exchange · £10.95–£14.75",
+        "cheapestBreakfastNum": 10.95,
+        "cheapestHotMeal": "Greggs (Landside) £3.50+ / Great Northern Market & Barburrito (Airside) from £8.50",
+        "cheapestHotMealNum": 8.5,
+        "cheapestMealDeal": "Boots (£5.50–£5.99) vs WHSmith (£6.99–£9.49)",
+        "cheapestMealDealNum": 5.5,
+        "open24h": "No 24h airside venues; Landside Starbucks opens 3:00am and Airside opens 3:00am–4:00am"
+      },
+      "airside": [
+        {
+          "name": "The Belle Vue (JD Wetherspoon)",
+          "category": "Pub",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "jd-wetherspoon",
+          "note": "Opened September 2026; 300-seat pub open 4:00am–11:00pm with pints from £6.20 and £3.60 unlimited filter coffee"
+        },
+        {
+          "name": "Great Northern Market",
+          "category": "Street Food Hall",
+          "location": "Departure Lounge (Lower Level, After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Six diverse street-food kitchens under one roof (pizza, burgers, Mexican, Greek, and more); open 4:00am–8:00pm"
+        },
+        {
+          "name": "The Bridgewater Exchange (Joseph Holt)",
+          "category": "Pub & Microbrewery",
+          "location": "Departure Lounge (Near Lounges)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Manchester brewer Joseph Holt's traditional pub with cask ales, full English breakfasts, and pub classics"
+        },
+        {
+          "name": "Amber Alehouse (Seven Bro7hers)",
+          "category": "Craft Beer Bar",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Salford craft brewer Seven Bro7hers bar open 3:30am–8:00pm with keg ales, DJ decks, and bar grub"
+        },
+        {
+          "name": "Archie's",
+          "category": "Burgers & Shakes",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "Halal"],
+          "restaurantSlug": "archies",
+          "note": "Manchester's cult pink burger and milkshake joint; halal-friendly smashed burgers, waffles, and shakes"
+        },
+        {
+          "name": "San Carlo",
+          "category": "Italian",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "san-carlo",
+          "note": "Upscale Manchester Italian institution serving cicchetti small plates, pasta, seafood, and prosecco"
+        },
+        {
+          "name": "Giraffe",
+          "category": "Casual Dining",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Family-friendly sit-down restaurant with breakfasts, burgers, and a dedicated children's menu"
+        },
+        {
+          "name": "The Evergreen Bar & Brasserie",
+          "category": "Brasserie & Bar",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "All-day British brasserie serving cooked breakfasts, salads, burgers, and cocktails"
+        },
+        {
+          "name": "The Apiary",
+          "category": "Cocktail Bar & Bistro",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Stylish Manchester-bee-themed cocktail bar and bistro serving brunch and small plates"
+        },
+        {
+          "name": "Pot Kettle Black",
+          "category": "Specialty Coffee & Brunch",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Local Manchester specialty coffee roasters with Antipodean brunch plates and artisan bakes"
+        },
+        {
+          "name": "Barburrito",
+          "category": "Mexican",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "barburrito",
+          "note": "Quick made-to-order burritos, bowls, nachos, and breakfast wraps"
+        },
+        {
+          "name": "Joe & The Juice",
+          "category": "Juices & Sandwiches",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "joe-and-the-juice",
+          "note": "Fresh smoothies, juices, coffee, and toasted flatbreads"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Fresh baguettes, wraps, porridge, and barista coffee"
+        },
+        {
+          "name": "Boots",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "£",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "boots-meal-deal",
+          "note": "Cheapest airside meal deal (~£5.50–£5.99)"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge & Gate Piers",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Convenient near gates, but meal deals cost £6.99–£9.49"
+        }
+      ],
+      "landside": [
+        {
+          "name": "Greggs",
+          "category": "Bakery",
+          "location": "Arrivals / Check-in Landside (Before Security)",
+          "priceTier": "£",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "greggs",
+          "note": "Best budget breakfast and hot bakes at Manchester Airport; take solid food through security"
+        },
+        {
+          "name": "Starbucks",
+          "category": "Coffee",
+          "location": "Check-in Hall (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "starbucks",
+          "note": "Opens at 3:00am for early-morning check-in waves"
+        },
+        {
+          "name": "Costa Coffee",
+          "category": "Coffee",
+          "location": "Arrivals Hall (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "costa-coffee",
+          "note": "Coffee, toasties, and pastries for arriving passengers and meeters"
+        },
+        {
+          "name": "Upper Crust",
+          "category": "Bakery & Grab & Go",
+          "location": "Check-in Concourse (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V"],
+          "restaurantSlug": "upper-crust",
+          "note": "Freshly baked filled baguettes and hot drinks before security"
+        },
+        {
+          "name": "M&S Simply Food",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Sandwiches, salads, and snacks at near-high-street prices"
+        }
+      ],
+      "benchmarks": [
+        { "item": "Draught Pint (Pub/Bar)", "airportPrice": "£6.20–£7.95", "highStreetPrice": "£4.20–£5.90", "markupNote": "+30–45%; The Belle Vue Wetherspoon starts at £6.20" },
+        { "item": "Full English Breakfast", "airportPrice": "£13.50–£16.75", "highStreetPrice": "£6.50–£10.50", "markupNote": "+45–75% airport surcharge (toast often extra)" },
+        { "item": "Regular Coffee (Latte/Americano)", "airportPrice": "£3.60–£4.75", "highStreetPrice": "£3.30–£4.10", "markupNote": "Wetherspoon unlimited filter coffee £3.60" },
+        { "item": "500ml Bottled Water", "airportPrice": "£2.20–£3.20", "highStreetPrice": "£0.85–£1.20", "markupNote": "Free refill fountains available airside" },
+        { "item": "Airside Meal Deal", "airportPrice": "£5.50–£9.49", "highStreetPrice": "£3.60–£4.25", "markupNote": "Boots cheapest (~£5.50–£5.99); WHSmith up to £9.49" }
+      ],
+      "practicalNotes": {
+        "waterRefill": "Free water refill fountains are located after security in the main T2 departure lounge and shopping concourse; bring an empty reusable bottle through security.",
+        "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit — including Greggs bakes bought landside) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits.",
+        "breakfastNotes": "Amber Alehouse opens at 3:30am, and The Belle Vue Wetherspoon and Great Northern Market open at 4:00am. For the cheapest breakfast, grab a roll from Greggs landside before clearing security."
+      },
+      "faqs": [
+        {
+          "question": "Does Manchester Airport Terminal 2 have a Wetherspoon?",
+          "answer": "Yes. The Belle Vue (JD Wetherspoon) opened airside in Terminal 2 in September 2026 as Manchester Airport's first-ever Wetherspoon pub. It seats 300 people, opens 4:00am–11:00pm, and serves pints from £6.20 and unlimited filter coffee for £3.60."
+        },
+        {
+          "question": "What happened to Manchester Airport Terminal 1?",
+          "answer": "Terminal 1 closed in November 2025, with its remaining areas integrated and rebranded into Terminal 3 in March 2026. Most airlines that previously used T1 now fly from the expanded Terminal 2 or Terminal 3."
+        },
+        {
+          "question": "What is the best place for families or groups in Manchester Terminal 2?",
+          "answer": "Great Northern Market (a 6-kitchen street-food hall) is ideal when a group wants different cuisines in one seating area, while Giraffe, Archie's, and The Belle Vue Wetherspoon are all spacious family-friendly choices."
+        }
+      ]
+    },
+    {
+      "slug": "terminal-3",
+      "name": "Terminal 3",
+      "fullName": "Manchester Airport Terminal 3",
+      "summary": "Manchester Airport Terminal 3 is a compact short-haul terminal (heavily used by Ryanair and regional carriers) that absorbed parts of the former Terminal 1 in March 2026. It received major 2026 dining upgrades including the 469-seat Sporting Chance sports bar and Terracotta Italian Kitchen alongside KFC, The Nook, Brew'd, and Costa Coffee.",
+      "quickFacts": {
+        "cheapestPint": "Sporting Chance Sports Bar · ~£6.50–£7.25 draught pint",
+        "cheapestPintNum": 6.5,
+        "cheapestBreakfast": "Sporting Chance / Brew'd · £7.50–£14.50",
+        "cheapestBreakfastNum": 7.5,
+        "cheapestHotMeal": "KFC / Brew'd hot wraps · from £6.99",
+        "cheapestHotMealNum": 6.99,
+        "cheapestMealDeal": "Boots (£5.50–£5.99) vs WHSmith (£6.99–£9.49)",
+        "cheapestMealDealNum": 5.5,
+        "open24h": "No 24h venues; Security opens ~3:30am (closes ~11:00pm), Airside dining opens 3:00am–4:00am"
+      },
+      "airside": [
+        {
+          "name": "Sporting Chance Sports Bar",
+          "category": "Sports Bar & Pub",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Opened March 2026; massive 469-seat sports bar open 3:00am–10:00pm+ serving breakfasts, burgers, pies, and draught pints"
+        },
+        {
+          "name": "Terracotta Italian Kitchen",
+          "category": "Italian",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Opened December 2026; 180-seat sit-down Italian serving sourdough pizza, pasta, arancini, and breakfast from ~3:30am"
+        },
+        {
+          "name": "KFC",
+          "category": "Fast Food",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V"],
+          "restaurantSlug": "kfc",
+          "note": "Open 4:00am–10:00pm; fried chicken buckets, Zinger burgers, wraps, and fries (not halal-certified)"
+        },
+        {
+          "name": "The Nook",
+          "category": "Bar & Light Bites",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Open 4:00am–9:00pm; relaxed pre-flight wine, beer, and fresh light bites"
+        },
+        {
+          "name": "Brew'd",
+          "category": "Café & Bakery",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Open 4:00am–9:00pm; coffee, bakery pastries, and grab-and-go sandwiches"
+        },
+        {
+          "name": "Costa Coffee",
+          "category": "Coffee",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "costa-coffee",
+          "note": "Full Costa espresso menu, bacon rolls, and toasties; queues build quickly before 7:00am"
+        },
+        {
+          "name": "Boots",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "£",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "boots-meal-deal",
+          "note": "Open ~4:00am–7:00pm; cheapest airside meal deal (~£5.50–£5.99)"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge (After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Sandwiches, snacks, drinks, and meal deals (£6.99–£9.49)"
+        }
+      ],
+      "landside": [
+        {
+          "name": "Caffè Nero",
+          "category": "Coffee",
+          "location": "Check-in Area (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "caffe-nero",
+          "note": "Main coffee and pastry stop before security in T3"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Fresh sandwiches, salads, and hot drinks in Arrivals"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Travel snacks, sandwiches, and bottled drinks before security"
+        }
+      ],
+      "benchmarks": [
+        { "item": "Draught Pint (Pub/Bar)", "airportPrice": "£6.50–£7.85", "highStreetPrice": "£4.20–£5.90", "markupNote": "+35–50%; no Wetherspoon in T3" },
+        { "item": "Full English Breakfast", "airportPrice": "£13.95–£16.50", "highStreetPrice": "£6.50–£10.50", "markupNote": "+50–75% airport surcharge" },
+        { "item": "Regular Coffee (Latte/Americano)", "airportPrice": "£3.85–£4.75", "highStreetPrice": "£3.30–£4.10", "markupNote": "+15–20% travel hub markup" },
+        { "item": "500ml Bottled Water", "airportPrice": "£2.20–£3.20", "highStreetPrice": "£0.85–£1.20", "markupNote": "Free refill fountains available airside" },
+        { "item": "Airside Meal Deal", "airportPrice": "£5.50–£9.49", "highStreetPrice": "£3.60–£4.25", "markupNote": "Boots cheapest (closes ~7:00pm); WHSmith up to £9.49" }
+      ],
+      "practicalNotes": {
+        "waterRefill": "Free drinking-water fountains are located airside after security and in the T3 baggage reclaim hall; carry an empty reusable bottle through security.",
+        "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits.",
+        "breakfastNotes": "There are no 24-hour food outlets in Terminal 3 and security closes around 11:00pm until ~3:30am. Sporting Chance and Terracotta open from 3:00am–3:30am for the first Ryanair/short-haul wave."
+      },
+      "faqs": [
+        {
+          "question": "Is there a Wetherspoon or Greggs in Manchester Airport Terminal 3?",
+          "answer": "No. Both The Belle Vue (Wetherspoon) and Greggs are located in Terminal 2, which is not accessible airside from Terminal 3. In T3, the main pub/bar is the new 469-seat Sporting Chance Sports Bar (opened March 2026)."
+        },
+        {
+          "question": "What happened to The Lion & Antelope and Pork & Pickle in Terminal 3?",
+          "answer": "The Lion & Antelope, Pork & Pickle, and Trattoria Milano closed as part of Terminal 3's 2026 redevelopment. They have been replaced by newer, larger venues including Sporting Chance Sports Bar and Terracotta Italian Kitchen."
+        },
+        {
+          "question": "Are there 24-hour food options in Manchester Airport Terminal 3?",
+          "answer": "No. Terminal 3 security typically closes around 11:00pm and reopens at ~3:30am. Most airside venues open between 3:00am and 4:00am and close around 9:00pm–10:00pm (Boots closes earlier around 7:00pm)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "slug": "bristol",
+  "name": "Bristol Airport",
+  "shortName": "Bristol",
+  "code": "BRS",
+  "city": "Bristol / South West",
+  "phase": 2,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "Bristol Airport's single terminal focuses most of its dining after security across the main departure lounge and mezzanine, with Brigg & Stow Bar and Kitchen, Cabin Bar, Frankie & Benny's, Tortilla, and 2025/2026 addition Alembic tapas bar (plus no Wetherspoon, keeping pint prices on the higher side). Landside has a compact check-in concourse selection plus an expanded M&S Food in the Transport Interchange.",
+  "quickFacts": {
+    "cheapestPint": "£6.50–£7.20 (Brigg & Stow Bar and Kitchen & Cabin Bar; average ~£6.67+)",
+    "cheapestPintNum": 6.5,
+    "cheapestBreakfast": "£13.50–£15.95 (Full English at Brigg & Stow / Frankie & Benny's; pastries & toasties from ~£4.50 at SOHO Coffee/Soul + Grain)",
+    "cheapestBreakfastNum": 13.5,
+    "cheapestHotMeal": "£7.95 (Burger King value meal / Tortilla burrito)",
+    "cheapestHotMealNum": 7.95,
+    "cheapestMealDeal": "Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.99)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "No guaranteed 24-hour sit-down restaurants; airside outlets trade from first flight (~03:30–04:00) to last flight"
+  },
+  "airside": [
+    {
+      "name": "Brigg & Stow Bar and Kitchen",
+      "category": "Pub & Kitchen",
+      "location": "Departure Lounge (Mezzanine Floor)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Bristol's main airside pub and kitchen serving full English breakfasts, West Country ales, ciders, burgers, and fish and chips from first to last flight."
+    },
+    {
+      "name": "Cabin Bar",
+      "category": "Bar & Kitchen",
+      "location": "Departure Lounge (Mezzanine Floor, by Escape Lounge)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Relaxed wine, craft beer, and locally sourced food bar overlooking the concourse; open from early morning departures."
+    },
+    {
+      "name": "Alembic",
+      "category": "Tapas & Cocktail Bar",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opened in July 2025; serves world tapas small plates, light bites, and locally sourced South West spirits."
+    },
+    {
+      "name": "Frankie & Benny's",
+      "category": "Italian-American",
+      "location": "Departure Lounge (Mezzanine Floor)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "frankie-and-bennys",
+      "note": "Popular family sit-down option for cooked breakfasts, pancakes, pizzas, and pasta with a children's menu."
+    },
+    {
+      "name": "Tortilla",
+      "category": "Mexican",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "tortilla",
+      "note": "Fast, filling California-style burritos, tacos, and naked bowls made to order — one of the best value hot meals airside."
+    },
+    {
+      "name": "Burger King (Airside)",
+      "category": "Fast Food",
+      "location": "Departure Lounge (Mezzanine Floor)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Opens from first to last flight. Note: Burger King's breakfast menu is only served at the landside branch before security."
+    },
+    {
+      "name": "Soul + Grain",
+      "category": "Bakery & Coffee",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Artisan bakery-café serving freshly baked pastries, sourdough toasties, salads, and barista coffee."
+    },
+    {
+      "name": "SOHO Coffee Co.",
+      "category": "Coffee Shop",
+      "location": "Departure Lounge (Mezzanine Floor)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "soho-coffee",
+      "note": "Coffee, hot toasties, porridge, and jacket potatoes right beside one of the free water refill stations."
+    },
+    {
+      "name": "Caffè Nero (Airside)",
+      "category": "Coffee Shop",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian espresso coffee, pastries, and paninis after security."
+    },
+    {
+      "name": "Starbucks (Airside)",
+      "category": "Coffee Shop",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Hot drinks, breakfast wraps, and sweet treats in the departure lounge."
+    },
+    {
+      "name": "Boots (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Best-value airside meal deal (£4.99–£5.99) for sandwiches, snacks, and drinks."
+    },
+    {
+      "name": "WHSmith (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Grab-and-go sandwiches, drinks, and snacks; meal deals (£6.49–£8.99) cost noticeably more than Boots."
+    }
+  ],
+  "landside": [
+    {
+      "name": "M&S Food",
+      "category": "Supermarket / Grab-and-Go",
+      "location": "Public Transport Interchange, Before Security",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Relocated into a larger Transport Interchange unit in July 2025; best landside stop for sandwiches, salads, and snacks before security."
+    },
+    {
+      "name": "Burger King (Landside)",
+      "category": "Fast Food",
+      "location": "Check-in Concourse, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "The only Bristol Airport Burger King serving the morning breakfast menu."
+    },
+    {
+      "name": "Caffè Nero (Landside)",
+      "category": "Coffee Shop",
+      "location": "Check-in Concourse, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Coffee, pastries, and light bites accessible without a boarding pass."
+    },
+    {
+      "name": "Starbucks (Landside)",
+      "category": "Coffee Shop",
+      "location": "Check-in Concourse & Arrivals, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Convenient for arriving passengers and meeters as well as early check-in queues."
+    },
+    {
+      "name": "WHSmith (Landside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Ground Floor Arrivals / Check-in, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Travel essentials, snacks, and drinks right beside the Arrivals free water refill station."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£6.50–£7.50",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "Bristol has no Wetherspoon; draught pints at Brigg & Stow and Cabin Bar typically cost £6.50–£7.50."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£13.50–£16.50",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Sit-down cooked breakfasts at Brigg & Stow and Frankie & Benny's run ~£13.50–£16.50 before hot drinks."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.85–£4.75",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "SOHO Coffee, Soul + Grain, Caffè Nero, and Starbucks carry a ~15–20% airport uplift."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.20–£3.25",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Bristol officially operates six free water refill stations across the terminal and allows up to 2L liquid containers through security."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots airside (£4.99–£5.99) undercuts WHSmith (£6.49–£8.99), while landside M&S Food offers strong grab-and-go value."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "Bristol Airport officially confirms six free tap-water refill stations: opposite the World Duty Free exit, on the departure mezzanine next to SOHO Coffee (en route to Gates 7–16), in Arrivals near WHSmith, along the Immigration route, in Baggage Reclaim opposite Carousel 5, and in the Transport Interchange near M&S Food.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits (Bristol's CT scanners allow liquid containers up to 2 litres in cabin bags, though metal/insulated flasks must still go through empty).",
+    "breakfastNotes": "Bristol's heaviest departure wave runs 05:00–08:00; airside outlets open from first flight (~03:30–04:00) and the Escape Lounge opens at 03:30. Remember that Burger King only serves its breakfast menu at the landside branch before security."
+  },
+  "faqs": [
+    {
+      "question": "Is there a Wetherspoon at Bristol Airport?",
+      "answer": "No. Bristol Airport does not have a JD Wetherspoon. The main airside pub is Brigg & Stow Bar and Kitchen on the mezzanine floor, alongside Cabin Bar and Alembic tapas bar."
+    },
+    {
+      "question": "Where are the free water refill stations at Bristol Airport?",
+      "answer": "After security, you will find free refill stations opposite the World Duty Free exit and on the mezzanine next to SOHO Coffee towards Gates 7–16. Before security, stations sit near WHSmith in Arrivals and near M&S Food in the Transport Interchange."
+    },
+    {
+      "question": "Can I take liquids and my own food through Bristol Airport security?",
+      "answer": "Yes — solid food is always allowed, and Bristol Airport's upgraded CT scanners permit liquid containers of up to 2 litres inside hand luggage (insulated metal bottles must still be empty when scanned)."
+    },
+    {
+      "question": "Where is the best place to eat before security at Bristol Airport?",
+      "answer": "Before security, the expanded M&S Food in the Transport Interchange is best for grab-and-go sandwiches and snacks, while Burger King (the only Bristol branch serving BK breakfast), Caffè Nero, and Starbucks sit in the check-in concourse."
+    }
+  ]
+}

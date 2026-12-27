@@ -1,0 +1,181 @@
+{
+  "slug": "london-city",
+  "name": "London City Airport",
+  "shortName": "London City",
+  "code": "LCY",
+  "city": "London",
+  "phase": 3,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "London City Airport punches well above its compact Royal Docks footprint, pairing fast CT-scanner security with an East London-inspired dining scene led by Juniper & Co, Hithes London Bar and Eatery, and Big Penny Brews alongside Pret A Manger, Soul & Grain, and Caffè Nero. Expect central-London airport pricing (£7.25–£8.50 pints and £15–£19 sit-down breakfasts), with Boots meal deals and Pret providing the best-value quick bites.",
+  "quickFacts": {
+    "cheapestPint": "£7.25–£8.25 at Big Penny Brews / Hithes London Bar and Eatery",
+    "cheapestPintNum": 7.25,
+    "cheapestBreakfast": "£15.50–£18.50 sit-down at Juniper & Co / Hithes (or £4.50–£6.50 at Pret / Soul & Grain)",
+    "cheapestBreakfastNum": 15.50,
+    "cheapestHotMeal": "£6.25–£7.95 for hot toasties/wraps at Pret A Manger / Soul & Grain",
+    "cheapestHotMealNum": 6.25,
+    "cheapestMealDeal": "Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.49)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "No — terminal closes overnight (Mon–Fri 04:45–22:00, Sat 04:45–13:00, Sun 10:30–22:00; mandatory weekend curfew)"
+  },
+  "airside": [
+    {
+      "name": "Juniper & Co",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Upscale brasserie and gin bar showcasing London suppliers including Paul Rhodes bakery, Forman's smoked salmon, local cheeses, craft beers, and Jeroboams wines. Open 05:00–21:00 Mon–Fri, 05:00–12:00 Sat, 11:00–21:00 Sun."
+    },
+    {
+      "name": "Hithes London Bar and Eatery",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "London street-food-inspired bar and eatery serving breakfast and all-day plates from across the capital; open Mon–Fri 05:00–21:30, Sun 11:30–21:30 (closed Saturdays)."
+    },
+    {
+      "name": "Big Penny Brews",
+      "category": "Bar",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "East London craft-beer café bar (Walthamstow's Big Penny Social) serving draught pints, artisanal local snacks, and light bites from 05:00 (11:00 Sundays)."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Departure Lounge, near Gate 3 (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Airside branch serving handmade baguettes, salads, hot toasties, breakfast rolls, and organic coffee; open 05:00–21:00 Mon–Fri, 05:00–12:00 Sat, 11:00–21:00 Sun."
+    },
+    {
+      "name": "Soul & Grain",
+      "category": "Cafe",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Freshly baked pastries, high-protein salads, sandwiches, plant-based options, and Extract Coffee Roasters coffee with carbon-footprint dish labelling."
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Italian barista coffee, pastries, paninis, and hot snacks in the main airside lounge."
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Best-value airside meal deal (£4.99–£5.99) plus travel toiletries, medicines, and pre-order baby essentials."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Books, magazines, snacks, cold drinks, and meal deals (£6.49–£8.49)."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Soul & Grain",
+      "category": "Cafe",
+      "location": "Check-in Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Bright landside café serving Extract Coffee Roasters espresso, breakfasts, salads, and grab-and-go sandwiches from 05:00 Mon–Sat (11:00 Sun)."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Main Terminal Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Landside Pret handy for arriving DLR passengers or grabbing breakfast before heading upstairs to security."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Ground Floor Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Pre-security convenience store for snacks, drinks, and newspapers."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£7.25–£8.50",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "Reflects Canary Wharf / East London airport positioning at Big Penny Brews, Hithes, and Juniper & Co."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£15.50–£18.95",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Sit-down breakfasts at Juniper & Co and Hithes carry a premium; Pret and Soul & Grain offer cheaper hot breakfast rolls."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£4.05–£4.85",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Caffè Nero, Pret, and Soul & Grain sit ~10–15% above central London high-street prices."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.20–£3.30",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Use the free airside water fountain by Gate 7 or ask any restaurant for a complimentary refill."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.49",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots (£4.99–£5.99) is notably cheaper than WHSmith (£6.49–£8.49) after security."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "A free drinking-water bottle refill fountain is located airside near Gate 7, and all airside food and drink outlets will also refill reusable bottles on request.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits.",
+    "breakfastNotes": "London City Airport has strict curfew hours (closed overnight, and closed Saturday 13:00 to Sunday 10:30). On weekdays and Saturday mornings, most airside cafés and bars open at 05:00; on Sundays they open at 11:00–11:30. There is no traditional airline lounge yet (the new 09:LDN Suite is scheduled to open in early 2027), so Juniper & Co and Hithes serve as the main sit-down spaces."
+  },
+  "faqs": [
+    {
+      "question": "Does London City Airport have a lounge?",
+      "answer": "London City Airport has historically operated without a public departure lounge because of its rapid 20-minute check-in-to-gate flow, though a new pay-per-use lounge (09:LDN Suite) is planned to open in early 2027. Until then, Juniper & Co and Hithes are the main sit-down dining options."
+    },
+    {
+      "question": "What are London City Airport's weekend opening hours for food and drink?",
+      "answer": "Because of LCY's 24-hour weekend flight curfew, the terminal closes at 13:00 on Saturday and reopens at 10:30 on Sunday. Airside restaurants open from 05:00 Mon–Sat and from 11:00–11:30 on Sundays (Hithes is closed on Saturdays)."
+    },
+    {
+      "question": "Where is the free water fountain at London City Airport?",
+      "answer": "There is a free drinking-water fountain airside near Gate 7, and staff at any airside restaurant or café will also refill your reusable bottle free of charge."
+    },
+    {
+      "question": "What is open before security at London City Airport?",
+      "answer": "Landside options include Soul & Grain, Pret A Manger, and WHSmith on the ground-floor concourse, convenient if you are arriving off the DLR or meeting passengers."
+    }
+  ]
+}

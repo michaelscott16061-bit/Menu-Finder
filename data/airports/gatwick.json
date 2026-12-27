@@ -1,0 +1,459 @@
+{
+  "slug": "gatwick",
+  "name": "London Gatwick Airport",
+  "shortName": "Gatwick",
+  "code": "LGW",
+  "city": "London",
+  "phase": 1,
+  "multiTerminal": true,
+  "lastVerified": "2026-12-27",
+  "summary": "London Gatwick's North and South Terminals together offer over 30 airside and landside venues, including three JD Wetherspoon pubs (more than any other UK airport), popular high-street chains like Shake Shack, Nando's, GAIL's, and wagamama, and strong 24-hour landside cafés. Expect 20–50% airport markups on food and drink, with Wetherspoon pints from ~£5.20 and Boots meal deals offering the best airside value.",
+  "overviewNote": "North and South Terminals are linked landside by a free 2-minute automated shuttle train running 24/7, but they have completely separate airside departure lounges. Check your terminal before planning a meal: The Breakfast Club, Shake Shack, and BrewDog are North-only, while Nando's, GAIL's, itsu, and PizzaExpress are South-only.",
+  "terminals": [
+    {
+      "slug": "north-terminal",
+      "name": "North Terminal",
+      "fullName": "Gatwick North Terminal",
+      "summary": "Gatwick North Terminal (hub for easyJet and major long-haul carriers) concentrates almost all of its dining airside across Levels 3 and 4, led by The Red Lion (Wetherspoon), The Breakfast Club, Shake Shack, BrewDog, wagamama, and Tortilla. Landside dining is deliberately minimal, anchored by Sussex House Kitchen & Bar and 24-hour grab-and-go counters.",
+      "quickFacts": {
+        "cheapestPint": "The Red Lion (Wetherspoon) · ~£5.20 real ale / £6.40 lager",
+        "cheapestPintNum": 5.2,
+        "cheapestBreakfast": "The Red Lion (Wetherspoon) · £9.95 small / £13.20 traditional",
+        "cheapestBreakfastNum": 9.95,
+        "cheapestHotMeal": "Pure / Tortilla burritos & bowls · from £7.50",
+        "cheapestHotMealNum": 7.5,
+        "cheapestMealDeal": "Boots (£5.50–£5.99) vs WHSmith (£6.99–£9.49)",
+        "cheapestMealDealNum": 5.5,
+        "open24h": "Starbucks (Check-in Landside, 24h) & Pret A Manger / M&S Simply Food (Arrivals, 24h); Airside opens 3:00am–4:00am"
+      },
+      "airside": [
+        {
+          "name": "The Red Lion (JD Wetherspoon)",
+          "category": "Pub",
+          "location": "Departure Lounge (Upper Level, After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "jd-wetherspoon",
+          "note": "Opens 3:00am–9:00pm+ (to last flight); cheapest pints (~£5.20+) and full breakfasts in North Terminal"
+        },
+        {
+          "name": "The Breakfast Club",
+          "category": "All-Day Brunch",
+          "location": "Departure Lounge (Upper Level)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "the-breakfast-club",
+          "note": "Spacious North Terminal exclusive serving pancakes, fry-ups, and brunch classics from early morning to last departures"
+        },
+        {
+          "name": "Shake Shack",
+          "category": "Burgers",
+          "location": "Departure Lounge (Upper Level)",
+          "priceTier": "££",
+          "dietary": ["V"],
+          "restaurantSlug": "shake-shack",
+          "note": "Cooked-to-order Angus burgers, crinkle-cut fries, breakfast sandwiches, and shakes with Click & Collect"
+        },
+        {
+          "name": "BrewDog",
+          "category": "Craft Beer Bar",
+          "location": "Departure Lounge (Upper Level)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "brewdog",
+          "note": "Craft beer taps, burgers, wings, and plant-based pub dishes"
+        },
+        {
+          "name": "wagamama",
+          "category": "Asian",
+          "location": "Departure Lounge (Upper Level)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "wagamama",
+          "note": "Fast family-friendly ramen, katsu curry, teppanyaki, and morning breakfast menu"
+        },
+        {
+          "name": "Tortilla",
+          "category": "Mexican",
+          "location": "Departure Lounge (Upper Level)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "tortilla",
+          "note": "Custom burritos, naked bowls, tacos, and breakfast burritos"
+        },
+        {
+          "name": "Pure",
+          "category": "Healthy Grab & Go",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "pure",
+          "note": "Fast queues during morning rush; hot breakfast pots, wraps, salads, and specialty coffee"
+        },
+        {
+          "name": "Tossed",
+          "category": "Healthy Fast Casual",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "tossed",
+          "note": "Freshly made salads, warm grain bowls, wraps, and smoothies"
+        },
+        {
+          "name": "Juniper & Co",
+          "category": "Bar & Kitchen",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Opens 4:00am–11:00pm; locally sourced British dining, craft gins, and sharing platters"
+        },
+        {
+          "name": "Sonoma",
+          "category": "Casual Dining",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Californian-inspired all-day dining, wines, and lighter brunch plates"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Departure Lounge (2 Airside Outlets)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Quickest grab-and-go sandwiches, pastries, and coffee across both airside levels"
+        },
+        {
+          "name": "Black Sheep Coffee",
+          "category": "Coffee",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "black-sheep-coffee",
+          "note": "Specialty robusta espresso, iced lattes, and waffles"
+        },
+        {
+          "name": "Krispy Kreme",
+          "category": "Bakery & Coffee",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "£",
+          "dietary": ["V"],
+          "restaurantSlug": "krispy-kreme",
+          "note": "Doughnuts and coffee counter for quick sweet snacks"
+        },
+        {
+          "name": "Boots",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge (Lower Level)",
+          "priceTier": "£",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "boots-meal-deal",
+          "note": "Cheapest airside meal deal (~£5.50–£5.99); pre-order baby milk Click & Collect available"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge & Gate Piers",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Convenient near gates, but meal deals cost £6.99–£9.49"
+        }
+      ],
+      "landside": [
+        {
+          "name": "Sussex House Kitchen & Bar",
+          "category": "Pub & Kitchen",
+          "location": "Check-in Concourse (Before Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Open 4:00am–11:00pm; the sole sit-down restaurant before security in North Terminal, featuring local Sussex produce"
+        },
+        {
+          "name": "Starbucks",
+          "category": "Coffee",
+          "location": "Check-in Hall (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "starbucks",
+          "note": "Open 24 hours before security for overnight waits and pre-dawn departures"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (Ground Floor)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Open 24 hours in Arrivals; ideal for late-night landings"
+        },
+        {
+          "name": "M&S Simply Food",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (Ground Floor)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Open 24 hours; best landside value for sandwiches, salads, and meal deals"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Grab & Go",
+          "location": "Check-in Level 1 (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Travel snacks, sandwiches, and drinks before security"
+        }
+      ],
+      "benchmarks": [
+        { "item": "Draught Pint (Pub/Bar)", "airportPrice": "£5.20–£7.80", "highStreetPrice": "£3.50–£5.80", "markupNote": "+25–40%; The Red Lion Wetherspoon cheapest" },
+        { "item": "Full English Breakfast", "airportPrice": "£13.20–£17.50", "highStreetPrice": "£6.50–£10.50", "markupNote": "+45–75% airport surcharge" },
+        { "item": "Regular Coffee (Latte/Americano)", "airportPrice": "£3.85–£4.75", "highStreetPrice": "£3.40–£4.15", "markupNote": "+10–20% travel hub markup" },
+        { "item": "500ml Bottled Water", "airportPrice": "£2.20–£3.10", "highStreetPrice": "£0.85–£1.20", "markupNote": "Free refill fountains just after security" },
+        { "item": "Airside Meal Deal", "airportPrice": "£5.50–£9.49", "highStreetPrice": "£3.60–£4.25", "markupNote": "Boots cheapest (~£5.50–£5.99); WHSmith up to £9.49" }
+      ],
+      "practicalNotes": {
+        "waterRefill": "Free drinking-water bottle refill fountains are located just after security and near toilet blocks in the North Terminal departure lounge.",
+        "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow Gatwick's terminal security liquid scanner limits.",
+        "breakfastNotes": "The Red Lion opens at 3:00am and most sit-down venues open by 4:00am. Morning departure banks (4:30am–8:00am) get very busy — use Pure, Pret, or Shake Shack Click & Collect if short on time."
+      },
+      "faqs": [
+        {
+          "question": "Which restaurants stay open late in Gatwick North Terminal?",
+          "answer": "Airside, The Red Lion (Wetherspoon), The Breakfast Club, and Juniper & Co stay open until the last departures, while most other airside venues close around 8:30pm. Landside, Sussex House serves until 11:00pm, and Starbucks, Pret (Arrivals), and M&S Simply Food are open 24 hours."
+        },
+        {
+          "question": "Is there a Nando's or GAIL's in Gatwick North Terminal?",
+          "answer": "No — Nando's and GAIL's are in Gatwick South Terminal only. North Terminal's exclusives include Shake Shack, The Breakfast Club, BrewDog, and Tortilla."
+        },
+        {
+          "question": "What happened to The Nicholas Culpeper in Gatwick North Terminal?",
+          "answer": "The Nicholas Culpeper has closed; Sussex House Kitchen & Bar is now the main landside sit-down pub and restaurant before security in North Terminal (open 4:00am–11:00pm)."
+        }
+      ]
+    },
+    {
+      "slug": "south-terminal",
+      "name": "South Terminal",
+      "fullName": "Gatwick South Terminal",
+      "summary": "Gatwick South Terminal (linked directly to Gatwick Airport railway station) offers both a lively airside lounge and the strongest 24-hour landside dining cluster at the airport. Airside highlights include Gatwick's only Nando's, GAIL's Bakery (new for 2026), itsu, PizzaExpress, wagamama, and The Flying Horse Wetherspoon, with a second Wetherspoon (The Beehive) before security.",
+      "quickFacts": {
+        "cheapestPint": "The Flying Horse / The Beehive (Wetherspoon) · ~£5.20 real ale / £6.40 lager",
+        "cheapestPintNum": 5.2,
+        "cheapestBreakfast": "The Flying Horse (Wetherspoon) · £9.95 small / £13.20 traditional",
+        "cheapestBreakfastNum": 9.95,
+        "cheapestHotMeal": "itsu rice & noodle bowls · from £6.95",
+        "cheapestHotMealNum": 6.95,
+        "cheapestMealDeal": "Boots (£5.50–£5.99) vs WHSmith (£6.99–£9.49)",
+        "cheapestMealDealNum": 5.5,
+        "open24h": "Caffè Nero, Black Sheep Coffee, Greggs, Pret A Manger & M&S Simply Food (Landside, 24h)"
+      },
+      "airside": [
+        {
+          "name": "The Flying Horse (JD Wetherspoon)",
+          "category": "Pub",
+          "location": "Departure Lounge (Upper Level, After Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "jd-wetherspoon",
+          "note": "Opens ~3:00am–3:30am until last flights; cheapest airside pints (~£5.20+) and full English breakfasts"
+        },
+        {
+          "name": "Nando's",
+          "category": "Chicken & Grill",
+          "location": "Departure Lounge (Upper Level)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF", "Halal"],
+          "restaurantSlug": "nandos",
+          "note": "Gatwick's only Nando's; opens 4:00am with a special Nando's breakfast menu plus peri-peri chicken all day"
+        },
+        {
+          "name": "GAIL's Bakery",
+          "category": "Bakery & Coffee",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "gails-bakery",
+          "note": "Opened in 2026; artisan sourdough, cinnamon buns, pastries, and specialty espresso"
+        },
+        {
+          "name": "wagamama",
+          "category": "Asian",
+          "location": "Departure Lounge (Upper Level)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "wagamama",
+          "note": "Spacious family-friendly ramen, katsu curry, and morning breakfast menu"
+        },
+        {
+          "name": "PizzaExpress",
+          "category": "Italian",
+          "location": "Departure Lounge (Upper Level)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "pizza-express",
+          "note": "Classic Romana pizzas, dough balls, and a dedicated morning breakfast menu"
+        },
+        {
+          "name": "itsu",
+          "category": "Asian",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "itsu",
+          "note": "Opens 4:00am; fast healthy sushi, gyoza, and hot rice/noodle bowls with plenty under £8"
+        },
+        {
+          "name": "Big Smoke Taphouse & Kitchen",
+          "category": "Craft Beer Pub",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Surrey brewer's taproom open from 3:00am to last departures with fresh craft beers and pub classics"
+        },
+        {
+          "name": "Wondertree",
+          "category": "Casual Dining",
+          "location": "Departure Lounge (Upper Level)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Opens 3:00am to last departures; global dishes, hearty breakfasts, and strong dietary labelling"
+        },
+        {
+          "name": "Joe & The Juice",
+          "category": "Juices & Sandwiches",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "joe-and-the-juice",
+          "note": "Freshly pressed juices, shakes, flat whites, and toasted flatbread sandwiches"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Fastest counter for sandwiches, wraps, salads, and hot drinks"
+        },
+        {
+          "name": "South Downs Bar",
+          "category": "Wine & Cocktail Bar",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "English sparkling wines, Sussex spirits, and cocktails from 4:00am–9:00pm"
+        },
+        {
+          "name": "Boots",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge (Lower Level)",
+          "priceTier": "£",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "boots-meal-deal",
+          "note": "Cheapest airside meal deal in South Terminal (~£5.50–£5.99)"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge & Gate Piers",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Multiple airside stores; meal deals run £6.99–£9.49"
+        }
+      ],
+      "landside": [
+        {
+          "name": "The Beehive (JD Wetherspoon)",
+          "category": "Pub",
+          "location": "Upper Concourse (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "jd-wetherspoon",
+          "note": "Open 4:00am–11:00pm; landside Wetherspoon overlooking Arrivals, great for farewell pints or train waits"
+        },
+        {
+          "name": "Giraffe",
+          "category": "Casual Dining",
+          "location": "Mezzanine Level (Before Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Open 4:00am–11:00pm; easiest family sit-down restaurant before security"
+        },
+        {
+          "name": "Greggs",
+          "category": "Bakery",
+          "location": "Arrivals Hall (Before Security)",
+          "priceTier": "£",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "greggs",
+          "note": "Open 24 hours; cheapest hot breakfast rolls, sausage rolls, and bakes at Gatwick"
+        },
+        {
+          "name": "Caffè Nero",
+          "category": "Coffee",
+          "location": "Concourse (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "caffe-nero",
+          "note": "Open 24 hours for overnight coffee, pastries, and toasties"
+        },
+        {
+          "name": "Black Sheep Coffee",
+          "category": "Coffee",
+          "location": "Concourse (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "black-sheep-coffee",
+          "note": "Open 24 hours near the station link"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Open 24 hours alongside a 24-hour M&S Simply Food in Arrivals"
+        }
+      ],
+      "benchmarks": [
+        { "item": "Draught Pint (Pub/Bar)", "airportPrice": "£5.20–£7.80", "highStreetPrice": "£3.50–£5.80", "markupNote": "+25–40%; Wetherspoon pubs cheapest both sides of security" },
+        { "item": "Full English Breakfast", "airportPrice": "£13.20–£17.25", "highStreetPrice": "£6.50–£10.50", "markupNote": "+45–75% airport surcharge" },
+        { "item": "Regular Coffee (Latte/Americano)", "airportPrice": "£3.80–£4.75", "highStreetPrice": "£3.40–£4.15", "markupNote": "+10–20% travel hub markup" },
+        { "item": "500ml Bottled Water", "airportPrice": "£2.20–£3.10", "highStreetPrice": "£0.85–£1.20", "markupNote": "Free refill fountains just after security" },
+        { "item": "Airside Meal Deal", "airportPrice": "£5.50–£9.49", "highStreetPrice": "£3.60–£4.25", "markupNote": "Boots cheapest (~£5.50–£5.99); WHSmith up to £9.49" }
+      ],
+      "practicalNotes": {
+        "waterRefill": "Free drinking-water refill fountains are situated just after security and near toilet blocks across the South Terminal departure lounge.",
+        "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit — including Greggs bakes bought landside) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow Gatwick's security scanner limits.",
+        "breakfastNotes": "The Flying Horse, Big Smoke, and Wondertree open from 3:00am airside; Nando's and itsu open at 4:00am. For budget breakfasts, grab a bacon roll and coffee from 24-hour Greggs landside before clearing security."
+      },
+      "faqs": [
+        {
+          "question": "Does Gatwick South Terminal have two Wetherspoon pubs?",
+          "answer": "Yes. The Beehive is landside (before security, open 4:00am–11:00pm) and The Flying Horse is airside (after security, open from ~3:00am until late evening). Both offer pints from ~£5.20 and full breakfasts."
+        },
+        {
+          "question": "Can I buy Greggs before security and take it onto my flight?",
+          "answer": "Yes. Greggs in South Terminal Arrivals is open 24 hours, and solid food like sausage rolls, pasties, and breakfast rolls is permitted through airport security in your hand luggage."
+        },
+        {
+          "question": "What is open 24 hours at Gatwick South Terminal?",
+          "answer": "Landside, Greggs, Pret A Manger, M&S Simply Food, Caffè Nero, and Black Sheep Coffee all operate 24 hours, making South Terminal the easiest place at Gatwick for overnight waits or late-night landings."
+        }
+      ]
+    }
+  ]
+}

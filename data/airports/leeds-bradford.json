@@ -1,0 +1,154 @@
+{
+  "slug": "leeds-bradford",
+  "name": "Leeds Bradford Airport",
+  "shortName": "Leeds Bradford",
+  "code": "LBA",
+  "city": "Leeds",
+  "phase": 3,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "Leeds Bradford Airport has reshaped its compact single-terminal dining lineup during its ongoing terminal redevelopment, focusing airside on Tap & Brew, Monty's Diner, Burger King, Starbucks, and WHSmith. There is no Boots airside, so passengers looking for budget food should stock up at the 24-hour landside Greggs near Check-in Hall A before clearing security.",
+  "quickFacts": {
+    "cheapestPint": "£6.50–£7.50 at Tap & Brew (Salt Beer Factory & draught lagers)",
+    "cheapestPintNum": 6.50,
+    "cheapestBreakfast": "£13.95–£15.95 airside at Tap & Brew / Monty's Diner (or £3.50–£4.20 landside at Greggs)",
+    "cheapestBreakfastNum": 13.95,
+    "cheapestHotMeal": "£2.20–£4.50 landside at Greggs (airside £8.49–£10.99 at Burger King)",
+    "cheapestHotMealNum": 8.49,
+    "cheapestMealDeal": "WHSmith only (£6.49–£8.49; no Boots airside)",
+    "cheapestMealDealNum": 6.49,
+    "open24h": "Greggs (Landside, near Check-in Hall A) is open 24 hours; airside outlets open 3 hours before the first departure"
+  },
+  "airside": [
+    {
+      "name": "Tap & Brew",
+      "category": "Pub",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Yorkshire-themed craft beer pub featuring local beers from Salt Beer Factory alongside mainstream lagers, cooked breakfasts, and pub meals. Opens 3 hours before first departure until last flight boards."
+    },
+    {
+      "name": "Monty's Diner",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "American-style sit-down diner serving breakfasts until 11:00, burgers, loaded fries, shakes, and a dedicated children's menu. Open from first flight (around 03:00) until evening departures."
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Self-service touchscreen ordering for Whoppers, chicken burgers, plant-based options, and fries; open 3 hours before first flight until last departure."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Main airside coffee stop serving barista coffees, iced drinks, toasted paninis, sandwiches, and pastries from 3 hours before first departure."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Only airside grab-and-go retail store at LBA (no Boots branch), offering sandwiches, snacks, drinks, and meal deals (£6.49–£8.49)."
+    },
+    {
+      "name": "The Yorkshire Lounge",
+      "category": "Lounge",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Pay-per-use airport lounge offering runway views, complimentary hot breakfast or light buffet, barista coffee, and alcoholic drinks; pre-booking strongly advised in summer."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Near Check-in Hall A (Before Security)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Open 24 hours daily before security; best budget option at Leeds Bradford for breakfast rolls, pasties, sandwiches, and coffee before flying."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Pre-security newsagent stocking bottled drinks, snacks, sandwiches, and travel essentials."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£6.50–£7.50",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "Local Salt Beer Factory craft pints and standard lagers at Tap & Brew sit around £6.50–£7.50."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£13.95–£16.50",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Available airside at Tap & Brew and Monty's Diner (served until 11:00 at Monty's)."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.95–£4.70",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Starbucks airside carries typical ~15–20% airport markup; landside Greggs is substantially cheaper."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.49–£3.29",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "With no Boots airside, WHSmith is the main retail bottled water seller; bring a reusable bottle to refill."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£6.49–£8.49",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "WHSmith is the sole airside meal deal retailer at Leeds Bradford (no Boots branch)."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "Leeds Bradford Airport has previously provided a free drinking-water refill point in the departure lounge (historically near the ground-floor route towards the outdoor smoking area), though terminal redevelopment works can shift facilities; ask staff for the current fountain location or request a free tap-water refill at airside outlets.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits.",
+    "breakfastNotes": "Early-morning holiday departures are busy at LBA. Landside Greggs operates 24 hours for cheap breakfast rolls before security. Airside, Tap & Brew, Burger King, and Starbucks open 3 hours before the first scheduled flight, while Monty's Diner serves breakfast from around 03:00 until 11:00."
+  },
+  "faqs": [
+    {
+      "question": "Does Leeds Bradford Airport have a Boots after security?",
+      "answer": "No. Leeds Bradford Airport does not have a Boots store airside; WHSmith (both before and after security) is the main shop for snacks, drinks, and meal deals, alongside World Duty Free."
+    },
+    {
+      "question": "What happened to Saltaire Bar and Beer House at Leeds Bradford Airport?",
+      "answer": "As part of Leeds Bradford Airport's terminal redevelopment, the airside dining lineup has been updated to five main outlets: Tap & Brew (serving local Salt Beer Factory beers), Monty's Diner, Burger King, Starbucks, and landside Greggs."
+    },
+    {
+      "question": "Where is the cheapest place to eat at Leeds Bradford Airport?",
+      "answer": "Greggs before security near Check-in Hall A is by far the cheapest option and is open 24 hours. You can buy pastries, sandwiches, or breakfast rolls there and carry solid food through security."
+    },
+    {
+      "question": "What time do restaurants open at Leeds Bradford Airport?",
+      "answer": "Landside Greggs is open 24 hours. Airside outlets (Tap & Brew, Burger King, Starbucks, and Monty's Diner) open around 3 hours before the first scheduled flight—typically from 03:00 during peak holiday seasons."
+    }
+  ]
+}

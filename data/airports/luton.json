@@ -1,0 +1,262 @@
+{
+  "slug": "luton",
+  "name": "London Luton Airport",
+  "shortName": "Luton",
+  "code": "LTN",
+  "city": "London / Bedfordshire",
+  "phase": 2,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "London Luton's compact single terminal packs around 40 shops and eateries onto Level 2 after security, with no airside Wetherspoon — which is a key reason Luton consistently ranks among the UK's priciest airports for a pre-flight pint (averaging over £7). Before security, a 24-hour Sainsbury's Local and The Fletton Pub & Kitchen offer practical alternatives before heading upstairs.",
+  "quickFacts": {
+    "cheapestPint": "£6.80–£7.15 (Nolito Stella Artois £7.15; Big Smoke & The Smithfield ~£6.80–£7.50)",
+    "cheapestPintNum": 6.8,
+    "cheapestBreakfast": "£7.95–£13.95 (Breakfast Box baps from ~£6.50; full English £13.95–£15.95 at The Smithfield/Sanfords)",
+    "cheapestBreakfastNum": 7.95,
+    "cheapestHotMeal": "£7.49 (Chopstix medium box / Burger King value meal)",
+    "cheapestHotMealNum": 7.49,
+    "cheapestMealDeal": "Sainsbury's Local (24h, £3.95–£5.00) or Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.99)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "Sainsbury's Local (landside & airside listings, 24h); The Smithfield & Big Smoke open from 04:00"
+  },
+  "airside": [
+    {
+      "name": "The Smithfield Pub & Kitchen",
+      "category": "Pub",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opens from 04:00 until last flight; British pub classics, cooked breakfasts, and draught beers. Note: Luton does not have an airside Wetherspoon."
+    },
+    {
+      "name": "The Big Smoke Taphouse & Kitchen",
+      "category": "Craft Beer Pub",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opens 04:00–21:30; highly rated for craft beers from Big Smoke Brew Co., burgers, and cooked breakfasts."
+    },
+    {
+      "name": "Sanfords",
+      "category": "All-Day Diner",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Modern American-style sit-down restaurant serving cooked breakfasts, brunches, burgers, and pizzas all day."
+    },
+    {
+      "name": "Nolito",
+      "category": "Italian",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Sit-down Italian pizza, pasta, and antipasti with Stella Artois pints around £7.15."
+    },
+    {
+      "name": "Benito's",
+      "category": "Mexican",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "benitos",
+      "note": "Family-owned Mexican kitchen serving breakfast burritos, tacos, nachos, beers, and margaritas."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Coffee & Sandwiches",
+      "location": "Main Departure Lounge (2 airside branches)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Two airside locations serving organic coffee, hot breakfast rolls, freshly made baguettes, and salads."
+    },
+    {
+      "name": "Wasabi Sushi & Bento",
+      "category": "Asian / Sushi",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "wasabi",
+      "note": "Grab-and-go sushi sets, katsu curry bowls, and hot bento boxes that are easy to carry onto easyJet or Wizz Air flights."
+    },
+    {
+      "name": "Chopstix",
+      "category": "Asian Fast Food",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "chopstix",
+      "note": "Quick noodle and rice boxes with wok-fried toppings — one of the fastest hot meals airside."
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Flame-grilled burgers, fries, and kids' meals; expect airport pricing ~20–30% above high street."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee Shop",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Hot drinks, toasted paninis, and breakfast pastries in the departure lounge."
+    },
+    {
+      "name": "Breakfast Box",
+      "category": "Bakery & Coffee",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Quick counter for hot bacon and sausage baps, pastries, and takeaway coffee during peak morning waves."
+    },
+    {
+      "name": "Krispy Kreme",
+      "category": "Bakery & Coffee",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "krispy-kreme",
+      "note": "Doughnuts and coffee kiosk for quick sweet snacks before boarding."
+    },
+    {
+      "name": "Boots (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge (Level 2)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Cheapest airside meal deal (£4.99–£5.99) alongside travel toiletries and bottled drinks."
+    },
+    {
+      "name": "WHSmith (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge & Gate Areas",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Multiple airside units convenient near gates, though meal deals (£6.49–£8.99) and snacks carry high markups."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Sainsbury's Local",
+      "category": "Supermarket / Grab-and-Go",
+      "location": "Main Terminal, Before Security",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "sainsburys-meal-deal",
+      "note": "Open 24 hours with an in-store bakery, hot counter, and supermarket-style meal deals — the cheapest way to pack solid food before security."
+    },
+    {
+      "name": "The Fletton Pub & Kitchen",
+      "category": "Pub",
+      "location": "Main Terminal, Before Security",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opens 06:00–22:00; the only sit-down pub and restaurant before security, useful for arriving passengers or those with long waits before bag drop."
+    },
+    {
+      "name": "Pret A Manger (Landside)",
+      "category": "Coffee & Sandwiches",
+      "location": "Check-in / Arrivals, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Quick coffee, pastries, and fresh sandwiches accessible without a boarding pass."
+    },
+    {
+      "name": "Bagel Factory",
+      "category": "Bakery & Sandwiches",
+      "location": "Main Terminal, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "bagel-factory",
+      "note": "Freshly baked filled bagels for breakfast or lunch before heading to security."
+    },
+    {
+      "name": "Burger King (Landside)",
+      "category": "Fast Food",
+      "location": "Main Terminal, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Fast-food burgers and fries available before security."
+    },
+    {
+      "name": "Caffè Nero & Starbucks (Landside)",
+      "category": "Coffee Shop",
+      "location": "Check-in / Arrivals, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Both Caffè Nero and Starbucks operate landside coffee counters for early departures and arrivals."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£6.80–£7.95",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "With no Wetherspoon at Luton, pints average over £7 across The Smithfield, Big Smoke, and Nolito (£7.15 for Stella)."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£13.95–£16.50",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Sit-down breakfasts at The Smithfield and Sanfords cost ~£14–£16.50 before adding coffee."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.75–£4.75",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Pret, Starbucks, and Caffè Nero charge roughly 15–20% above standard UK high-street prices."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.20–£3.29",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Avoid paying £3+ at WHSmith by filling a reusable bottle at the free fountains behind security."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots airside (£4.99–£5.99) is significantly cheaper than WHSmith (£6.49–£8.99); landside Sainsbury's Local is cheaper still for solid food."
+    }
+  ],
+  "satelliteWarning": "Luton has a single terminal with walk-to piers (Gates 1–39, up to 12–15 minutes' walk to the farthest gates). Gate piers only have basic coffee stations (near Gates 22 and 30) and small WHSmith kiosks, so finish sit-down meals in the Level 2 Main Departure Lounge before your gate is called.",
+  "practicalNotes": {
+    "waterRefill": "Free drinking-water fountains are located at the back of the security hall (immediately after screening, near the lifts) and next to toilet facilities in the Level 2 departure lounge. Airside retailers will also refill reusable bottles on request.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits (Luton still enforces the 100ml container limit, though CT scanners let liquids remain inside bags).",
+    "breakfastNotes": "The Smithfield and Big Smoke Taphouse open from 04:00 for early easyJet, Wizz Air, and Jet2 waves. For overnight or pre-04:00 arrivals, Sainsbury's Local is open 24 hours."
+  },
+  "faqs": [
+    {
+      "question": "Is there a Wetherspoon at London Luton Airport?",
+      "answer": "No. London Luton Airport does not have a JD Wetherspoon. The main airside pubs are The Smithfield Pub & Kitchen and The Big Smoke Taphouse & Kitchen, with The Fletton Pub & Kitchen located before security."
+    },
+    {
+      "question": "Why are pints more expensive at Luton Airport than Stansted?",
+      "answer": "Because Luton lacks a Wetherspoon value anchor, draught pints across airside pubs and restaurants typically start around £6.80–£7.15, making Luton one of the most expensive UK airports for a pre-flight beer."
+    },
+    {
+      "question": "What is the cheapest way to eat at Luton Airport?",
+      "answer": "Buy sandwiches, pastries, or snacks from the 24-hour Sainsbury's Local before security and carry solid food through in hand luggage, or pick up a Boots airside meal deal (£4.99–£5.99) once through security."
+    },
+    {
+      "question": "Where can I refill my water bottle at Luton Airport?",
+      "answer": "Free water refill fountains sit right at the back of the security hall (near the lifts) and beside the toilets in the Level 2 departure lounge."
+    }
+  ]
+}

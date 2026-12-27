@@ -1,0 +1,208 @@
+{
+  "slug": "newcastle",
+  "name": "Newcastle International Airport",
+  "shortName": "Newcastle",
+  "code": "NCL",
+  "city": "Newcastle upon Tyne",
+  "phase": 3,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "Newcastle International Airport offers one of the stronger regional UK dining lineups in a single compact terminal, anchored by four airside bars and restaurants (Aster & Thyme, Tap + Brew, Bar 11, and Quaystone) alongside familiar high-street chains. Expect typical regional airport markups of 25–45% on pints and cooked breakfasts airside, though a 24-hour landside Greggs provides unbeatable budget value before security.",
+  "quickFacts": {
+    "cheapestPint": "£6.50–£7.69 at Tap + Brew / Quaystone",
+    "cheapestPintNum": 6.50,
+    "cheapestBreakfast": "£15.69 at Quaystone (All Day Breakfast) or £3.50–£4.20 landside at Greggs",
+    "cheapestBreakfastNum": 15.69,
+    "cheapestHotMeal": "£2.20–£4.50 landside at Greggs (airside £6.99–£8.99 at Upper Crust / Burger King)",
+    "cheapestHotMealNum": 6.99,
+    "cheapestMealDeal": "Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.49)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "Greggs (Landside, Main Check-in Hall) is open 24 hours; airside outlets open from 03:00–03:30 for early departures"
+  },
+  "airside": [
+    {
+      "name": "Tap + Brew",
+      "category": "Pub",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Lively sports bar featuring Sky Sports and North East craft beers including Full Circle Brewery (pints around £6.50–£7.69), plus traditional stotties and pizzas. Opens from 03:00 until last flight."
+    },
+    {
+      "name": "Quaystone",
+      "category": "Pub",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Large family-friendly bar and restaurant serving breakfast stotties, full English breakfasts (£15.69), pizza, pasta, and burgers. Typically open 03:30–19:00."
+    },
+    {
+      "name": "Bar 11",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Refurbished dine-in bar and restaurant with runway views, serving full English breakfasts (around £16.99), burgers, pub classics, and a dedicated children's menu from first flight until late."
+    },
+    {
+      "name": "Aster & Thyme",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Newcastle's upscale brasserie and bar with floor-to-ceiling runway views and locally sourced menus (full breakfast £18.50). Table reservations available online."
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Flame-grilled Whoppers, chicken burgers, plant-based options, and kids' meals with airport pricing roughly 20–30% above UK high-street branches."
+    },
+    {
+      "name": "Soul + Grain",
+      "category": "Cafe",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Freshly prepared grab-and-go sandwiches, salads, bakery treats, and artisan coffee with strong vegetarian, vegan, and gluten-free choices."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Airside branch serving espresso drinks, Frappuccinos, toasties, and pastries. Typically open 03:30–19:00 (17:00 Saturdays)."
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": "upper-crust",
+      "note": "Freshly baked filled baguettes alongside Millie's Cookies; opens from 03:00 for early-morning holiday flights."
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Best-value airside lunch option with airport meal deals around £4.99–£5.99, plus bottled drinks and travel essentials."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Sandwiches, snacks, confectionery, and meal deals (£6.49–£8.49) alongside books and travel supplies."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Main Check-in Hall (Before Security)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Refurbished 24-hour North East favourite offering sausage rolls, bakes, breakfast rolls, and coffee with Greggs App Click + Collect and only minimal airport markup."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Check-in Area (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Convenient pre-security coffee and pastries for departing passengers and meeters/greeters; typically open 05:00–18:00 (17:00 Saturdays)."
+    },
+    {
+      "name": "M&S Food to Go",
+      "category": "Grab & Go",
+      "location": "Arrivals / Main Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Sandwiches, salads, snacks, and cold drinks ideal for arriving passengers or picking up solid food to carry through security."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Pre-security snacks, drinks, sandwiches, and magazines."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£6.50–£7.75",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "Tap + Brew local Full Circle craft pints around £7.69; standard lagers £6.50–£7.40 across airside bars."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£15.69–£18.50",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "£15.69 at Quaystone, around £16.99 at Bar 11, and £18.50 at Aster & Thyme."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.95–£4.75",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Airside Starbucks and Soul + Grain charge ~15–20% above high street; landside Greggs coffee is significantly cheaper."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.20–£3.25",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Cheapest inside a Boots meal deal; ask any airside catering outlet for a free tap-water bottle refill."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.49",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots (£4.99–£5.99) consistently beats WHSmith (£6.49–£8.49) after security."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "Newcastle Airport does not have a dedicated public drinking-water fountain in the departure lounge, but airport guidance confirms all airside cafés, bars, and restaurants will refill empty reusable water bottles with tap water free of charge on request.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits.",
+    "breakfastNotes": "For very early departures (05:00–06:30), landside Greggs is open 24 hours for cheap bacon rolls and coffee before security. Airside, Tap + Brew and Upper Crust open from 03:00, with Quaystone and Starbucks opening from 03:30; table booking is recommended for Quaystone, Bar 11, and Aster & Thyme during peak summer mornings."
+  },
+  "faqs": [
+    {
+      "question": "Is there anywhere open 24 hours to eat at Newcastle Airport?",
+      "answer": "Yes. Greggs in the main check-in hall before security is open 24 hours a day, seven days a week. Airside outlets open in line with early departures, starting from 03:00 at Tap + Brew and Upper Crust."
+    },
+    {
+      "question": "How much is a pint at Newcastle Airport?",
+      "answer": "Expect to pay £6.50 to £7.75 for a draught pint airside at Tap + Brew, Quaystone, Bar 11, or Aster & Thyme, with local North East craft beers like Full Circle Brewery at Tap + Brew priced around £7.69."
+    },
+    {
+      "question": "Can I refill my water bottle for free at Newcastle Airport?",
+      "answer": "Yes. Although there is no standalone water fountain in the departure lounge, Newcastle Airport confirms that staff at any airside café, bar, or restaurant will refill your empty reusable bottle with tap water for free."
+    },
+    {
+      "question": "Is Boots or WHSmith cheaper for an airside meal deal at Newcastle Airport?",
+      "answer": "Boots after security is the cheaper choice at around £4.99–£5.99 for a main, snack, and drink, compared with £6.49–£8.49 at WHSmith. Buying solid food at landside Greggs before security is even cheaper."
+    }
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "slug": "heathrow",
+  "name": "London Heathrow Airport",
+  "shortName": "Heathrow",
+  "code": "LHR",
+  "city": "London",
+  "phase": 1,
+  "multiTerminal": true,
+  "lastVerified": "2026-12-27",
+  "summary": "London Heathrow's four active terminals (T2, T3, T4, and T5) offer over 60 airside and landside restaurants, pubs, coffee shops, and grab-and-go counters. Expect a 20–55% airport markup on pints, sit-down breakfasts, and travel-hub meal deals compared with UK high streets, with JD Wetherspoon pubs in T2, T4, and T5 and Boots airside meal deals delivering the best value.",
+  "overviewNote": "Heathrow's four terminals are not connected airside for casual dining; you can only use the restaurants in the terminal your flight departs from. Free landside transfers between terminals operate via the Heathrow Express, Elizabeth line, and Piccadilly line (with an Oyster/contactless card), and Heathrow's upgraded security scanners allow liquids up to 2 litres in hand luggage across all terminals.",
+  "terminals": [
+    {
+      "slug": "terminal-2",
+      "name": "Terminal 2",
+      "fullName": "Heathrow Terminal 2 (The Queen's Terminal)",
+      "summary": "Heathrow Terminal 2 serves Star Alliance and European/transatlantic carriers and boasts the widest restaurant line-up at the airport. Airside highlights include JD Wetherspoon's newest Heathrow pub, The Sir Frank Whittle (opened July 2026), alongside Bill's, Shan Shui, LEON, and Fuller's London's Pride.",
+      "quickFacts": {
+        "cheapestPint": "The Sir Frank Whittle (Wetherspoon) · ~£4.85 real ale / £6.45 lager",
+        "cheapestPintNum": 4.85,
+        "cheapestBreakfast": "The Sir Frank Whittle (Wetherspoon) · £9.95 small / £13.20 traditional",
+        "cheapestBreakfastNum": 9.95,
+        "cheapestHotMeal": "LEON hot boxes & wraps · from £7.45",
+        "cheapestHotMealNum": 7.45,
+        "cheapestMealDeal": "Boots (£5.50–£5.99) vs WHSmith (£6.99–£9.49)",
+        "cheapestMealDealNum": 5.5,
+        "open24h": "Caffè Nero (Check-in & Arrivals Landside, 24h); Airside opens 4:00am–5:00am"
+      },
+      "airside": [
+        {
+          "name": "The Sir Frank Whittle (JD Wetherspoon)",
+          "category": "Pub",
+          "location": "Main Departure Lounge (T2A, Upper Level)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "jd-wetherspoon",
+          "note": "Opened July 2026; open 4:00am–11:00pm with the cheapest pints and cooked breakfasts in T2"
+        },
+        {
+          "name": "The London's Pride by Fuller's",
+          "category": "Pub",
+          "location": "Main Departure Lounge (T2A, Level 5)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Fuller's flagship airport pub with runway views, cask ales from ~£5.50, and hearty breakfasts"
+        },
+        {
+          "name": "Bill's",
+          "category": "Casual Dining",
+          "location": "Main Departure Lounge (T2A, Upper Level)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "bills",
+          "note": "All-day British brasserie serving pancakes, brunch plates, burgers, and a children's menu"
+        },
+        {
+          "name": "LEON",
+          "category": "Fast Casual",
+          "location": "Main Departure Lounge (Near Gate A16)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "leon",
+          "note": "Opens 4:45am; fast hot rice boxes, breakfast muffins, and strong gluten-free and vegan choices"
+        },
+        {
+          "name": "Shan Shui",
+          "category": "Asian",
+          "location": "Main Departure Lounge (T2A, Upper Level)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "1920s Shanghai-inspired Chinese and Southeast Asian dim sum, noodles, and rice dishes"
+        },
+        {
+          "name": "YO! Sushi",
+          "category": "Japanese",
+          "location": "Main Departure Lounge (T2A)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "yo-sushi",
+          "note": "Quick sushi plates, katsu curry, and grab-and-go bento boxes before boarding"
+        },
+        {
+          "name": "Jones the Grocer",
+          "category": "Café & Deli",
+          "location": "Main Departure Lounge (T2A, Upper Level)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Artisan bakery, specialty coffee, cooked breakfasts, and gourmet charcuterie from 5:00am"
+        },
+        {
+          "name": "The Vinery",
+          "category": "Wine Bar & Dining",
+          "location": "Main Departure Lounge (T2A)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Relaxed wine bar and modern European kitchen with sharing plates and runway seating"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Main Departure Lounge (T2A & T2B Satellite)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Freshly made baguettes, wraps, hot porridge, and coffee; one of the few T2B satellite options"
+        },
+        {
+          "name": "Starbucks",
+          "category": "Coffee",
+          "location": "Departure Lounge (Near Gate A20)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "starbucks",
+          "note": "Full espresso bar, cold brews, toasties, and pastries for quick boarding"
+        },
+        {
+          "name": "Le Café Louis Vuitton",
+          "category": "Luxury Café",
+          "location": "Main Departure Lounge (T2A)",
+          "priceTier": "££££",
+          "dietary": ["V"],
+          "restaurantSlug": null,
+          "note": "Designer café offering patisserie, champagne, and light luxury dishes"
+        },
+        {
+          "name": "Boots",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Main Departure Lounge (T2A)",
+          "priceTier": "£",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "boots-meal-deal",
+          "note": "Cheapest airside meal deal in T2 (~£5.50–£5.99); saves up to £3.50 vs WHSmith"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Main Departure Lounge (T2A & T2B Gates)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Convenient near gates, but airport meal deals run £6.99–£9.49"
+        }
+      ],
+      "landside": [
+        {
+          "name": "The Queen's Arms (Fuller's)",
+          "category": "Pub",
+          "location": "Check-in Hall (Level 5, Before Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Spacious two-floor Fuller's pub before security; ideal for farewell meals with non-flyers"
+        },
+        {
+          "name": "Caffè Nero",
+          "category": "Coffee",
+          "location": "Arrivals Hall & Check-in Concourse (2 Branches)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "caffe-nero",
+          "note": "Open 24 hours in both Check-in and Arrivals for overnight or pre-dawn coffee and paninis"
+        },
+        {
+          "name": "M&S Simply Food",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (Ground Floor)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Supermarket-grade sandwiches, salads, fruit, and snacks at lower markups than airside counters"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Grab & Go",
+          "location": "Check-in & Arrivals Concourse",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Sandwiches, drinks, and travel snacks before security"
+        }
+      ],
+      "benchmarks": [
+        { "item": "Draught Pint (Pub/Bar)", "airportPrice": "£4.85–£7.75", "highStreetPrice": "£3.50–£5.80", "markupNote": "+25–40%; Wetherspoon & Fuller's best value" },
+        { "item": "Full English Breakfast", "airportPrice": "£13.20–£17.50", "highStreetPrice": "£6.50–£10.50", "markupNote": "+45–80% airport surcharge" },
+        { "item": "Regular Coffee (Latte/Americano)", "airportPrice": "£3.85–£4.80", "highStreetPrice": "£3.40–£4.15", "markupNote": "+10–20% travel hub markup" },
+        { "item": "500ml Bottled Water", "airportPrice": "£2.20–£3.20", "highStreetPrice": "£0.85–£1.20", "markupNote": "Free refill fountains near toilets airside" },
+        { "item": "Airside Meal Deal", "airportPrice": "£5.50–£9.49", "highStreetPrice": "£3.60–£4.25", "markupNote": "Boots cheapest (~£5.50–£5.99); WHSmith up to £9.49" }
+      ],
+      "satelliteWarning": "Long-haul flights often depart from the T2B satellite building, which is a 10–15 minute walk via underground travelators. Eat in the main T2A departure lounge first — T2B has far fewer options (mainly Pret A Manger, a small bar, and WHSmith).",
+      "practicalNotes": {
+        "waterRefill": "Heathrow provides over 100 free drinking-water fountains across all four terminals; in T2, look for clearly signposted bottle refill points beside the main toilet blocks in T2A and T2B.",
+        "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; Heathrow's upgraded CT scanners allow liquids up to 2 litres in carry-on bags, though check return-airport rules.",
+        "breakfastNotes": "The Sir Frank Whittle Wetherspoon opens at 4:00am (breakfast served until 11:00am), LEON opens at 4:45am, and Jones the Grocer and London's Pride open at 5:00am."
+      },
+      "faqs": [
+        {
+          "question": "Is there a Wetherspoon in Heathrow Terminal 2?",
+          "answer": "Yes. The Sir Frank Whittle (JD Wetherspoon) opened airside in Terminal 2 in July 2026. It opens from 4:00am to 11:00pm daily and offers the cheapest pints (real ale from ~£4.85, lagers from ~£6.45) and cooked breakfasts in the terminal."
+        },
+        {
+          "question": "Where can I eat 24 hours a day at Heathrow Terminal 2?",
+          "answer": "Two landside Caffè Nero branches (one in Arrivals and one in the Check-in hall) operate 24 hours a day. Airside dining opens from 4:00am."
+        },
+        {
+          "question": "Should I eat in T2A or T2B?",
+          "answer": "Eat in the main T2A departure lounge before walking to the T2B satellite gates. Almost all sit-down restaurants and pubs are in T2A, while T2B only has limited grab-and-go outlets."
+        }
+      ]
+    },
+    {
+      "slug": "terminal-3",
+      "name": "Terminal 3",
+      "fullName": "Heathrow Terminal 3",
+      "summary": "Heathrow Terminal 3 handles major long-haul airlines including Virgin Atlantic, Delta, American Airlines, Emirates, and Qantas. There is no Wetherspoon in T3, so The Curator, The Evergreen, and Slim Chickens carry the main sit-down and breakfast trade alongside Pret, YO!, and Spuntino.",
+      "quickFacts": {
+        "cheapestPint": "The Curator / The Evergreen · ~£6.50–£7.25 draught pint",
+        "cheapestPintNum": 6.5,
+        "cheapestBreakfast": "Slim Chickens / Pret hot breakfast · £6.95–£13.95",
+        "cheapestBreakfastNum": 6.95,
+        "cheapestHotMeal": "Slim Chickens tenders / Pret hot wraps · from £7.50",
+        "cheapestHotMealNum": 7.5,
+        "cheapestMealDeal": "Boots (£5.50–£5.99) vs WHSmith (£6.99–£9.49)",
+        "cheapestMealDealNum": 5.5,
+        "open24h": "No 24h airside outlets; Landside Black Sheep Coffee & Caffè Nero open early (~4:30am–5:00am)"
+      },
+      "airside": [
+        {
+          "name": "The Curator",
+          "category": "Pub & Kitchen",
+          "location": "Main Departure Lounge (Airside, Upper Level)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Seasonal British bar and restaurant; participates in Heathrow's school-holiday Kids Eat Free scheme"
+        },
+        {
+          "name": "The Evergreen Bar & Restaurant",
+          "category": "Pub & Kitchen",
+          "location": "Departure Lounge (Towards Gates 23–42)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Opens ~5:30am for sit-down British breakfasts, burgers, and pints before long-haul flights"
+        },
+        {
+          "name": "Slim Chickens",
+          "category": "Fast Casual",
+          "location": "Main Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V"],
+          "restaurantSlug": "slim-chickens",
+          "note": "Opens ~5:00am with breakfast rolls, cooked-to-order chicken tenders, wings, and shakes"
+        },
+        {
+          "name": "Spuntino",
+          "category": "Italian-American",
+          "location": "Main Departure Lounge (Airside)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Relaxed Soho-inspired Italian-American comfort food, sliders, and cocktails"
+        },
+        {
+          "name": "Giraffe",
+          "category": "Casual Dining",
+          "location": "Main Departure Lounge (Airside)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Family-friendly world kitchen with breakfasts, burgers, and kids' meals"
+        },
+        {
+          "name": "YO! Sushi",
+          "category": "Japanese",
+          "location": "Main Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "yo-sushi",
+          "note": "Fast sushi, gyoza, and katsu curry from ~6:00am"
+        },
+        {
+          "name": "Aura Bar",
+          "category": "Bar",
+          "location": "Main Departure Lounge (Airside)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Pre-flight cocktails, wine, draught beers, and small plates"
+        },
+        {
+          "name": "Caviar House & Prunier",
+          "category": "Luxury Seafood",
+          "location": "Main Departure Lounge (Airside)",
+          "priceTier": "££££",
+          "dietary": ["GF"],
+          "restaurantSlug": null,
+          "note": "Premium smoked salmon, caviar, and champagne bar"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Main Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Quickest stop for sandwiches, salads, pastries, and coffee; clearly labelled halal-friendly veggie options"
+        },
+        {
+          "name": "Caffè Nero",
+          "category": "Coffee",
+          "location": "Main Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "caffe-nero",
+          "note": "Italian-style espresso, paninis, and pastries"
+        },
+        {
+          "name": "Boots",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Main Departure Lounge (Airside)",
+          "priceTier": "£",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "boots-meal-deal",
+          "note": "Best-value airside meal deal in T3 (~£5.50–£5.99)"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge & Gate Piers",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Multiple airside shops; meal deals priced £6.99–£9.49"
+        }
+      ],
+      "landside": [
+        {
+          "name": "The Oceanic",
+          "category": "Pub & Kitchen",
+          "location": "Check-in Area (Before Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Main sit-down pub and casual dining spot before security; participates in Kids Eat Free"
+        },
+        {
+          "name": "Black Sheep Coffee",
+          "category": "Coffee",
+          "location": "Check-in Concourse (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "black-sheep-coffee",
+          "note": "Specialty robusta coffee, Norwegian waffles, and grab-and-go bakes"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Check-in / Arrivals (Before Security)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Convenient for sandwiches and hot drinks before security or after landing"
+        },
+        {
+          "name": "Caffè Nero",
+          "category": "Coffee",
+          "location": "Arrivals Hall (Ground Floor)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "caffe-nero",
+          "note": "Reliable early-opening seating area in Arrivals"
+        },
+        {
+          "name": "M&S Simply Food",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (Ground Floor)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Fresh sandwiches, salads, and snacks at near-high-street prices"
+        }
+      ],
+      "benchmarks": [
+        { "item": "Draught Pint (Pub/Bar)", "airportPrice": "£6.50–£8.10", "highStreetPrice": "£4.50–£6.20", "markupNote": "+30–45%; no Wetherspoon in T3" },
+        { "item": "Full English Breakfast", "airportPrice": "£14.50–£18.50", "highStreetPrice": "£7.50–£11.50", "markupNote": "+50–80% airport surcharge" },
+        { "item": "Regular Coffee (Latte/Americano)", "airportPrice": "£3.90–£4.85", "highStreetPrice": "£3.40–£4.15", "markupNote": "+15–20% travel hub markup" },
+        { "item": "500ml Bottled Water", "airportPrice": "£2.20–£3.20", "highStreetPrice": "£0.85–£1.20", "markupNote": "Free refill fountains near toilets airside" },
+        { "item": "Airside Meal Deal", "airportPrice": "£5.50–£9.49", "highStreetPrice": "£3.60–£4.25", "markupNote": "Boots cheapest (~£5.50–£5.99); WHSmith up to £9.49" }
+      ],
+      "practicalNotes": {
+        "waterRefill": "Free water bottle refill fountains are signposted beside toilet facilities both before security and in the airside departure lounge and gate piers.",
+        "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; Heathrow's upgraded CT scanners allow liquids up to 2 litres in carry-on bags.",
+        "breakfastNotes": "Slim Chickens opens from ~5:00am and The Evergreen from ~5:30am airside; for earlier departures, grab coffee and pastries from landside cafés or Pret."
+      },
+      "faqs": [
+        {
+          "question": "Is there a Wetherspoon in Heathrow Terminal 3?",
+          "answer": "No. Heathrow's Wetherspoon pubs are in Terminal 2 (The Sir Frank Whittle), Terminal 4 (Star Light), and Terminal 5 (The Crown Rivers). In Terminal 3, the main pubs are The Curator and The Evergreen airside, and The Oceanic landside."
+        },
+        {
+          "question": "What is the best place to eat before security at Heathrow Terminal 3?",
+          "answer": "The Oceanic is the only full sit-down pub and restaurant before security in T3. For quicker bites, Black Sheep Coffee, Pret A Manger, Caffè Nero, and M&S Simply Food are all landside."
+        },
+        {
+          "question": "Where is the cheapest place to eat in Heathrow Terminal 3?",
+          "answer": "Boots airside offers the cheapest meal deal (~£5.50–£5.99), while Pret A Manger and Slim Chickens offer the most affordable quick hot meals without full table-service prices."
+        }
+      ]
+    },
+    {
+      "slug": "terminal-4",
+      "name": "Terminal 4",
+      "fullName": "Heathrow Terminal 4",
+      "summary": "Heathrow Terminal 4 is the smallest of Heathrow's active terminals, serving SkyTeam, Middle Eastern, and Asian airlines. While it has fewer total venues than T2 or T5, it features Star Light (JD Wetherspoon), halal-friendly Mediterranean dining at Wild Olive, and 24-hour Costa Coffee both landside and airside.",
+      "quickFacts": {
+        "cheapestPint": "Star Light (Wetherspoon) · ~£4.85 real ale / £6.45 lager",
+        "cheapestPintNum": 4.85,
+        "cheapestBreakfast": "Star Light (Wetherspoon) · £9.95 small / £13.20 traditional",
+        "cheapestBreakfastNum": 9.95,
+        "cheapestHotMeal": "Pret hot wraps / YO! hot bowls · from £6.95",
+        "cheapestHotMealNum": 6.95,
+        "cheapestMealDeal": "Boots (£5.50–£5.99) vs WHSmith (£6.99–£9.49)",
+        "cheapestMealDealNum": 5.5,
+        "open24h": "Costa Coffee (Arrivals Landside & Gate 8 Airside, both 24h)"
+      },
+      "airside": [
+        {
+          "name": "Star Light (JD Wetherspoon)",
+          "category": "Pub",
+          "location": "Departure Lounge (Near Gate 20)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "jd-wetherspoon",
+          "note": "Open 5:30am–9:30pm; cheapest pints and full English breakfasts in T4 with Wetherspoon app ordering"
+        },
+        {
+          "name": "Wild Olive",
+          "category": "Mediterranean & Middle Eastern",
+          "location": "Departure Lounge (Near Gate 7)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "Halal"],
+          "restaurantSlug": null,
+          "note": "Open 5:30am–9:30pm; mezze, flatbreads, grilled halloumi, and halal-friendly dishes"
+        },
+        {
+          "name": "The Commission",
+          "category": "Bar & Kitchen",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "All-day British dining, cocktails, and wines from ~6:00am"
+        },
+        {
+          "name": "YO! Sushi",
+          "category": "Japanese",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "yo-sushi",
+          "note": "Quick sushi rolls, gyoza, and hot katsu curry bowls"
+        },
+        {
+          "name": "Costa Coffee",
+          "category": "Coffee",
+          "location": "Departure Lounge (Near Gate 8)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "costa-coffee",
+          "note": "Open 24 hours airside — rare overnight hot coffee and toasties option at Heathrow"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Opens ~6:00am for fresh sandwiches, salads, soups, and barista coffee"
+        },
+        {
+          "name": "Harris + Hoole",
+          "category": "Coffee",
+          "location": "Departure Lounge (Near Gate 21)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": null,
+          "note": "Artisan coffee, pastries, and light bites near the far gates"
+        },
+        {
+          "name": "Wafflemeister",
+          "category": "Desserts & Café",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V"],
+          "restaurantSlug": null,
+          "note": "Freshly baked Belgian waffles, gelato, thick shakes, and coffee"
+        },
+        {
+          "name": "Boots",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "£",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "boots-meal-deal",
+          "note": "Cheapest airside meal deal (~£5.50–£5.99)"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Departure Lounge (Airside)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Snacks, bottled drinks, and meal deals (£6.99–£9.49)"
+        }
+      ],
+      "landside": [
+        {
+          "name": "Co-Pilots Bar & Kitchen",
+          "category": "Brasserie & Bar",
+          "location": "Check-in Hall (Before Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "Halal"],
+          "restaurantSlug": null,
+          "note": "Main landside sit-down restaurant in T4 with halal-friendly dishes and a children's menu"
+        },
+        {
+          "name": "Costa Coffee",
+          "category": "Coffee",
+          "location": "Arrivals Hall (Ground Floor)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "costa-coffee",
+          "note": "Open 24 hours in Arrivals for late-night landings and early check-ins"
+        },
+        {
+          "name": "M&S Simply Food",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (Ground Floor)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Good-value sandwiches, salads, and snacks before security"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Grab & Go",
+          "location": "Arrivals & Check-in Concourse",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Grab-and-go sandwiches, crisps, and drinks before security"
+        }
+      ],
+      "benchmarks": [
+        { "item": "Draught Pint (Pub/Bar)", "airportPrice": "£4.85–£7.50", "highStreetPrice": "£3.50–£5.80", "markupNote": "+25–40%; Star Light Wetherspoon cheapest" },
+        { "item": "Full English Breakfast", "airportPrice": "£13.20–£16.95", "highStreetPrice": "£6.50–£10.50", "markupNote": "+45–75% airport surcharge" },
+        { "item": "Regular Coffee (Latte/Americano)", "airportPrice": "£3.85–£4.75", "highStreetPrice": "£3.40–£4.15", "markupNote": "+10–20% travel hub markup" },
+        { "item": "500ml Bottled Water", "airportPrice": "£2.20–£3.20", "highStreetPrice": "£0.85–£1.20", "markupNote": "Free refill fountains available airside" },
+        { "item": "Airside Meal Deal", "airportPrice": "£5.50–£9.49", "highStreetPrice": "£3.60–£4.25", "markupNote": "Boots cheapest; WHSmith up to £9.49" }
+      ],
+      "practicalNotes": {
+        "waterRefill": "Follow signs for drinking-water fountains located beside the toilet blocks in the T4 departures lounge and gate areas.",
+        "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; Heathrow's upgraded CT scanners allow liquids up to 2 litres in carry-on bags.",
+        "breakfastNotes": "Costa Coffee at Gate 8 is open 24 hours; Star Light Wetherspoon and Wild Olive both open at 5:30am airside (Wetherspoon breakfast served until 11:00am)."
+      },
+      "faqs": [
+        {
+          "question": "Are there halal dining options at Heathrow Terminal 4?",
+          "answer": "Yes. Wild Olive (airside near Gate 7) offers Mediterranean and Middle Eastern dishes with halal options, and Co-Pilots Bar & Kitchen (landside) also lists halal-friendly items. Always confirm current certification with staff."
+        },
+        {
+          "question": "Is anything open 24 hours in Heathrow Terminal 4?",
+          "answer": "Yes — Costa Coffee operates 24 hours both landside in Arrivals and airside near Gate 8, making T4 one of the easiest Heathrow terminals for overnight coffee and snacks."
+        },
+        {
+          "question": "Where is the Wetherspoon in Heathrow Terminal 4?",
+          "answer": "Star Light (JD Wetherspoon) is airside near Gate 20, open 5:30am–9:30pm daily, with the cheapest pints and cooked breakfasts in the terminal."
+        }
+      ]
+    },
+    {
+      "slug": "terminal-5",
+      "name": "Terminal 5",
+      "fullName": "Heathrow Terminal 5",
+      "summary": "British Airways' flagship hub at Heathrow Terminal 5 has a strong main departure lounge (T5A) featuring The Crown Rivers (Wetherspoon), Gordon Ramsay Plane Food Market, wagamama, Five Guys, itsu, and Giraffe. However, dining drops off sharply once you board the transit train to the B and C satellite gates.",
+      "quickFacts": {
+        "cheapestPint": "The Crown Rivers (Wetherspoon) · ~£4.85 real ale / £6.45 lager",
+        "cheapestPintNum": 4.85,
+        "cheapestBreakfast": "The Crown Rivers (Wetherspoon) · £9.95 small / £13.20 traditional / £14.75 large",
+        "cheapestBreakfastNum": 9.95,
+        "cheapestHotMeal": "itsu / Pret hot food · from £6.95",
+        "cheapestHotMealNum": 6.95,
+        "cheapestMealDeal": "Boots (£5.50–£5.99) vs WHSmith (£6.99–£9.49)",
+        "cheapestMealDealNum": 5.5,
+        "open24h": "Pret A Manger (Arrivals Landside, 24h); Airside opens 4:45am–5:00am"
+      },
+      "airside": [
+        {
+          "name": "The Crown Rivers (JD Wetherspoon)",
+          "category": "Pub",
+          "location": "Main Departure Lounge (T5A, Near Gate A5)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "jd-wetherspoon",
+          "note": "Opens 4:45am; cheapest pints (real ale from ~£4.85) and full breakfasts in T5"
+        },
+        {
+          "name": "Gordon Ramsay Plane Food Market",
+          "category": "Food Hall & Dining",
+          "location": "Main Departure Lounge (T5A, Upper Level)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Reimagined market-style venue open 5:00am–9:30pm serving breakfast, burgers, sushi, pizza, and grab-and-go plane picnics"
+        },
+        {
+          "name": "wagamama",
+          "category": "Asian",
+          "location": "Main Departure Lounge (T5A, Upper Level)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "wagamama",
+          "note": "Fast communal ramen, katsu curry, and breakfast menu (6:00am–11:00am), plus a takeaway counter"
+        },
+        {
+          "name": "Five Guys",
+          "category": "Burgers",
+          "location": "Main Departure Lounge (T5A)",
+          "priceTier": "££",
+          "dietary": ["V"],
+          "restaurantSlug": "five-guys",
+          "note": "Open 5:00am–10:00pm; cooked-to-order burgers, fries, shakes, and breakfast sandwiches"
+        },
+        {
+          "name": "itsu",
+          "category": "Asian",
+          "location": "Main Departure Lounge (Near Gate A15)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "itsu",
+          "note": "Open 5:00am–11:00pm; sushi, gyoza, miso soup, and hot rice/noodle bowls"
+        },
+        {
+          "name": "Giraffe",
+          "category": "Casual Dining",
+          "location": "Main Departure Lounge (T5A, Upper Level)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Open 5:00am–10:00pm; family booths, global menu, and Kids Eat Free in school holidays"
+        },
+        {
+          "name": "Pilots Bar & Kitchen",
+          "category": "Brasserie & Bar",
+          "location": "Main Departure Lounge (Near Gate A19)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Open 6:00am–9:00pm; all-day brasserie with runway views and Kids Eat Free in school holidays"
+        },
+        {
+          "name": "Fortnum & Mason Bar",
+          "category": "Luxury Bar",
+          "location": "Main Departure Lounge (Near Gate A17)",
+          "priceTier": "££££",
+          "dietary": ["V", "GF"],
+          "restaurantSlug": null,
+          "note": "Open 5:30am–10:00pm; champagne, afternoon tea plates, and luxury British dining"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Main Departure Lounge (T5A & T5B Satellite)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Opens 5:00am airside; sandwiches, salads, hot wraps, and coffee"
+        },
+        {
+          "name": "Starbucks",
+          "category": "Coffee",
+          "location": "Gates A10, B35 (T5B) & C55 (T5C)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "starbucks",
+          "note": "Three airside branches; the Gate C55 branch is the only café at T5C satellite gates"
+        },
+        {
+          "name": "Boots",
+          "category": "Meal Deal & Grab & Go",
+          "location": "Main Departure Lounge (T5A & T5B)",
+          "priceTier": "£",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": "boots-meal-deal",
+          "note": "Cheapest airside meal deal in T5 (~£5.50–£5.99)"
+        },
+        {
+          "name": "WHSmith",
+          "category": "Meal Deal & Grab & Go",
+          "location": "T5A, T5B & T5C Gates",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "whsmith-meal-deal",
+          "note": "Convenient at satellite gates, but meal deals cost £6.99–£9.49"
+        }
+      ],
+      "landside": [
+        {
+          "name": "The Globe",
+          "category": "Pub",
+          "location": "Check-in Hall (Level 5, Before Security)",
+          "priceTier": "£££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Open 6:30am–9:30pm; the only landside pub in T5, pouring Big Smoke Brew Co beers with Kids Eat Free in holidays"
+        },
+        {
+          "name": "Pret A Manger",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (24h) & Check-in Hall (4:00am–9:00pm)",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "pret-a-manger",
+          "note": "Arrivals branch is the only 24-hour food outlet in T5; Check-in branch is the earliest opener at 4:00am"
+        },
+        {
+          "name": "Caffè Nero",
+          "category": "Coffee",
+          "location": "Arrivals (2 Branches) & Zone A Check-in",
+          "priceTier": "££",
+          "dietary": ["V", "VE"],
+          "restaurantSlug": "caffe-nero",
+          "note": "Three landside branches opening from 5:00am–5:15am for coffee, pastries, and toasties"
+        },
+        {
+          "name": "M&S Food",
+          "category": "Grab & Go",
+          "location": "Arrivals Hall (Ground Floor)",
+          "priceTier": "££",
+          "dietary": ["V", "VE", "GF"],
+          "restaurantSlug": null,
+          "note": "Open 6:00am–11:00pm; best landside stop for sandwiches, fruit, and snacks to carry through security"
+        }
+      ],
+      "benchmarks": [
+        { "item": "Draught Pint (Pub/Bar)", "airportPrice": "£4.85–£7.95", "highStreetPrice": "£3.50–£5.80", "markupNote": "+25–40%; The Crown Rivers Wetherspoon cheapest" },
+        { "item": "Full English Breakfast", "airportPrice": "£13.20–£18.00", "highStreetPrice": "£6.50–£10.50", "markupNote": "+45–80% airport surcharge" },
+        { "item": "Regular Coffee (Latte/Americano)", "airportPrice": "£3.85–£4.85", "highStreetPrice": "£3.40–£4.15", "markupNote": "+10–20% travel hub markup" },
+        { "item": "500ml Bottled Water", "airportPrice": "£2.20–£3.20", "highStreetPrice": "£0.85–£1.20", "markupNote": "Free refill fountains near toilets in T5A, T5B & T5C" },
+        { "item": "Airside Meal Deal", "airportPrice": "£5.50–£9.49", "highStreetPrice": "£3.60–£4.25", "markupNote": "Boots cheapest (~£5.50–£5.99); WHSmith up to £9.49" }
+      ],
+      "satelliteWarning": "Eat in the main T5A departure lounge before taking the transit train to B or C gates — T5B has only a Starbucks (Gate B35), Pret, Boots, and WHSmith, and T5C is effectively coffee-only with a single Starbucks (Gate C55) and WHSmith.",
+      "practicalNotes": {
+        "waterRefill": "Free water refill fountains are located beside toilet blocks in T5A, T5B, and T5C as well as before security in the check-in hall. Bring a reusable bottle to avoid £2.50+ bottled water.",
+        "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; Heathrow's upgraded CT scanners allow liquids up to 2 litres in carry-on bags.",
+        "breakfastNotes": "Pret in the check-in hall opens at 4:00am; airside, The Crown Rivers Wetherspoon opens at 4:45am and Giraffe, Five Guys, itsu, and Gordon Ramsay Plane Food Market open at 5:00am. There is no Costa Coffee or McDonald's in T5."
+      },
+      "faqs": [
+        {
+          "question": "Should I eat before heading to Terminal 5 B or C gates?",
+          "answer": "Yes — always eat in the main T5A departure lounge first. All sit-down restaurants and pubs (Wetherspoon, wagamama, Five Guys, Giraffe, Gordon Ramsay Plane Food Market) are in T5A. T5B has only limited grab-and-go options, and T5C has only a Starbucks and WHSmith."
+        },
+        {
+          "question": "Is there a 24-hour restaurant or café in Heathrow Terminal 5?",
+          "answer": "Yes, Pret A Manger in T5 Arrivals (landside) is open 24 hours a day. All other outlets close between 9:00pm and 11:30pm and reopen from 4:00am–6:30am."
+        },
+        {
+          "question": "How much is a pint and breakfast at The Crown Rivers Wetherspoon in T5?",
+          "answer": "Real ales start from around £4.85 and draught lagers run ~£6.20–£7.25. Breakfasts are around £9.95 (small), £13.20 (traditional), and £14.75 (large) — higher than high-street Wetherspoons but still the cheapest sit-down option in T5."
+        },
+        {
+          "question": "Is there a Costa Coffee or McDonald's in Heathrow Terminal 5?",
+          "answer": "No. Heathrow only has Costa Coffee in Terminal 4, and there is no McDonald's in any Heathrow terminal. For coffee in T5, use Caffè Nero (landside), Pret, or Starbucks (airside); for burgers, Five Guys is airside in T5A."
+        }
+      ]
+    }
+  ]
+}

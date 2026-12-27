@@ -1,0 +1,163 @@
+{
+  "slug": "cardiff",
+  "name": "Cardiff Airport",
+  "shortName": "Cardiff",
+  "code": "CWL",
+  "city": "Cardiff (Rhoose)",
+  "phase": 3,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "Cardiff Airport's single compact terminal received a welcome airside dining overhaul with SSP's Y Castell bar and restaurant and Tap & Brew Craft Beer & Kitchen (pouring Welsh favourite Tiny Rebel), alongside Costa Coffee, WHSmith, and the 51° Executive Lounge. With no Boots airside, budget-conscious travellers should grab pastries, sandwiches, or breakfast rolls at landside Greggs just before security.",
+  "quickFacts": {
+    "cheapestPint": "£6.50–£7.50 at Tap & Brew / Y Castell (including Welsh Tiny Rebel beers)",
+    "cheapestPintNum": 6.50,
+    "cheapestBreakfast": "£13.50–£15.50 airside at Y Castell (or £3.50–£4.20 landside at Greggs)",
+    "cheapestBreakfastNum": 13.50,
+    "cheapestHotMeal": "£2.20–£4.50 landside at Greggs (airside £7.95–£9.95 for hot dogs at Tap & Brew)",
+    "cheapestHotMealNum": 7.95,
+    "cheapestMealDeal": "WHSmith only (£6.49–£8.49; no Boots airside)",
+    "cheapestMealDealNum": 6.49,
+    "open24h": "No 24-hour dining; outlets open in line with the first scheduled morning departures (typically 04:00–04:30)"
+  },
+  "airside": [
+    {
+      "name": "Y Castell",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Cardiff's main airside bar and restaurant serving cooked breakfasts, burgers, salads, pub classics, and alcoholic drinks with runway views."
+    },
+    {
+      "name": "Tap & Brew",
+      "category": "Pub",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Craft beer bar and kitchen adjacent to Y Castell pouring Welsh Tiny Rebel beers alongside standard draught lagers, loaded hot dogs, and vegan options."
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Airside coffeehouse serving barista hot and iced drinks, toasted sandwiches, wraps, and sweet treats."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Sole airside convenience retailer at Cardiff (no Boots branch), offering sandwiches, snacks, drinks, and meal deals (£6.49–£8.49)."
+    },
+    {
+      "name": "51° Executive Lounge",
+      "category": "Lounge",
+      "location": "International Departure Lounge (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Cardiff Airport's pay-per-use executive lounge with runway views, complimentary hot and cold drinks, snacks, and light hot dishes."
+    },
+    {
+      "name": "World Duty Free (Confectionery & Snacks)",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Walk-through duty-free store stocking travel confectionery, Welsh gifts, and snacks alongside spirits and fragrances."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Just Before Security (Landside)",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Located right before security; the best-value food and coffee option at Cardiff Airport for breakfast rolls, sausage rolls, pasties, and sweet treats."
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Arrivals Hall (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Landside Costa in Arrivals serving hot drinks, cold drinks, and light bites for arriving passengers and people waiting."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Pre-security newsagent for snacks, bottled drinks, and travel essentials."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£6.50–£7.50",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "Welsh Tiny Rebel craft pints and draught lagers at Tap & Brew and Y Castell carry a ~30–40% airport markup."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£13.50–£15.50",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Served sit-down airside at Y Castell; landside Greggs bacon/sausage rolls are a fraction of the price."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.90–£4.65",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Costa Coffee operates both landside (Arrivals) and airside at ~15% above UK high-street prices."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.49–£3.29",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "With no Boots airside, WHSmith is the main bottled water retailer; use Cardiff's free water fountains or Refill scheme."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£6.49–£8.49",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "WHSmith is the only airside meal-deal retailer at Cardiff Airport (no Boots branch)."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "Cardiff Airport participates in the Refill Wales scheme and provides free drinking-water fountains in the terminal (including in the departure lounge and arrivals baggage hall). All airside food and drink outlets also refill reusable water bottles free on request.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits.",
+    "breakfastNotes": "Cardiff Airport is quieter than major English hubs, so queues at Y Castell, Tap & Brew, and Costa are generally manageable outside peak TUI/Ryanair summer morning waves. Stopping at landside Greggs right before security is the easiest way to save money on breakfast."
+  },
+  "faqs": [
+    {
+      "question": "What restaurants are after security at Cardiff Airport?",
+      "answer": "After security, Cardiff Airport has Y Castell (sit-down bar and restaurant), Tap & Brew (craft beer bar serving Welsh Tiny Rebel beers and hot dogs), Costa Coffee, WHSmith, and the 51° Executive Lounge."
+    },
+    {
+      "question": "Is there a Greggs at Cardiff Airport?",
+      "answer": "Yes. Greggs is located landside just before security, making it easy to pick up affordable pastries, sandwiches, or breakfast rolls to eat before security or carry through in hand luggage."
+    },
+    {
+      "question": "Does Cardiff Airport have a Boots store?",
+      "answer": "No. Cardiff Airport does not have a Boots store; WHSmith (both before and after security) is the main shop for meal deals, snacks, and travel essentials."
+    },
+    {
+      "question": "Can I refill my water bottle for free at Cardiff Airport?",
+      "answer": "Yes. Cardiff Airport has free drinking-water fountains (including in the departure lounge and baggage hall) and participates in Refill Wales, so all food and drink outlets will refill empty bottles on request."
+    }
+  ]
+}

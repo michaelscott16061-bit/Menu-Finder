@@ -1,0 +1,163 @@
+{
+  "slug": "aberdeen",
+  "name": "Aberdeen International Airport",
+  "shortName": "Aberdeen",
+  "code": "ABZ",
+  "city": "Aberdeen",
+  "phase": 3,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "Aberdeen International Airport serves north-east Scotland and North Sea energy travellers from a single compact terminal, with airside dining anchored by The Distilling House (serving pub meals and house gin/whisky) and Bocco Italian kitchen alongside Costa Coffee, Boots, WHSmith, and the Northern Lights Executive Lounge. Landside features The Granite City—one of the few UK airport pubs with an outdoor beer garden—while a phased £2.5m ABZ Reimagined retail upgrade runs into 2027.",
+  "quickFacts": {
+    "cheapestPint": "£6.50–£7.50 at The Distilling House (airside) or The Granite City (landside)",
+    "cheapestPintNum": 6.50,
+    "cheapestBreakfast": "£13.95–£15.95 at The Distilling House (airside) or The Granite City (landside)",
+    "cheapestBreakfastNum": 13.95,
+    "cheapestHotMeal": "£7.95–£10.50 for toasties/paninis/light mains at The Granite City / Costa / Bocco",
+    "cheapestHotMealNum": 7.95,
+    "cheapestMealDeal": "Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.49)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "No 24-hour dining; The Distilling House opens from 04:00 (05:00 on some schedules) and Costa Coffee from 04:30"
+  },
+  "airside": [
+    {
+      "name": "The Distilling House",
+      "category": "Pub",
+      "location": "Departure Lounge, opposite Boots (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Aberdeen's flagship airside bar and restaurant serving all-day breakfasts, burgers, pizzas, fish suppers, craft beers, and house gin and whisky; typically open 04:00–21:00."
+    },
+    {
+      "name": "Bocco",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Italian bar and restaurant specialising in sourdough pizza, pasta dishes, spritzes, and morning coffee/breakfast bites; typically open 06:00–21:00."
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee",
+      "location": "Departure Lounge, near Gates (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Airside coffee stop by the gates (scheduled for replacement by a larger new airside coffee shop in early spring 2027 under ABZ Reimagined; hot drinks also available at Bocco and The Distilling House)."
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Expanded airside Boots offering the cheapest lunch meal deals (£4.99–£5.99) plus drinks, snacks, and pharmacy essentials."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Being combined with InMotion into a larger airside store ahead of summer 2027; stocks meal deals (£6.49–£8.49), snacks, drinks, and books."
+    },
+    {
+      "name": "Northern Lights Executive Lounge",
+      "category": "Lounge",
+      "location": "First Floor, near Gate 1 (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Aberdeen's pay-per-use VIP lounge (Priority Pass, DragonPass, and walk-up entry) with runway views, hot breakfast/buffet, and complimentary Scottish spirits and bar drinks."
+    }
+  ],
+  "landside": [
+    {
+      "name": "The Granite City",
+      "category": "Pub",
+      "location": "Main Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "TRG Concessions pub and kitchen (formerly a JD Wetherspoon) with a rare outdoor airport beer garden; the only sit-down dining before security, typically open 05:00/06:00–21:00."
+    },
+    {
+      "name": "WHSmith Costa Hybrid",
+      "category": "Coffee",
+      "location": "Main Concourse, opposite Security Entrance (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Combined WHSmith and Costa Coffee unit directly opposite security for barista coffee, pastries, snacks, and last-minute travel essentials."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Extended and refitted main landside store stocking sandwiches, snacks, drinks, and books."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£6.50–£7.50",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "The Granite City is no longer a Wetherspoon (operated by TRG Concessions), so both landside and airside pints carry full airport markups."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£13.95–£16.50",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Full Scottish/English cooked breakfasts served at The Distilling House airside and The Granite City landside."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.90–£4.65",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Costa Coffee airside and the landside WHSmith Costa Hybrid sit ~15% above UK high-street prices."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.20–£3.25",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Cheapest inside a Boots meal deal; bring a reusable bottle for the airside water fountain near Gates 5–6."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.49",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots (£4.99–£5.99) beats WHSmith (£6.49–£8.49) after security."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "A free drinking-water fountain / bottle refill station has been reported airside in departures near Gates 5–6; if relocated during the ABZ Reimagined refurbishment works, ask staff at airside venues for directions or a free tap-water refill.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits.",
+    "breakfastNotes": "Aberdeen handles early-morning commuter flights to London, Amsterdam, and domestic hubs from 06:00. The Distilling House opens from 04:00 (05:00 on some days) and Costa Coffee from 04:30, while Bocco opens from 06:00. Aberdeen has no Greggs or fast-food burger chain inside the terminal."
+  },
+  "faqs": [
+    {
+      "question": "Is The Granite City at Aberdeen Airport still a Wetherspoon?",
+      "answer": "No. TRG Concessions took over The Granite City from JD Wetherspoon and operates it as a landside airport pub and kitchen, though it still features its famous outdoor beer garden."
+    },
+    {
+      "question": "What restaurants are after security at Aberdeen Airport?",
+      "answer": "Airside options are The Distilling House (bar and restaurant), Bocco (Italian sourdough pizza and pasta), Costa Coffee, Boots, WHSmith, and the Northern Lights Executive Lounge. A new larger airside coffee shop and premium drinks bar are also planned for 2027 under the ABZ Reimagined upgrade."
+    },
+    {
+      "question": "Where is the water refill fountain at Aberdeen Airport?",
+      "answer": "Look for the free drinking-water refill fountain in the airside departure lounge near Gates 5–6, or ask airside catering staff for a tap-water refill if works temporarily move it."
+    },
+    {
+      "question": "Which lounge is open to all passengers at Aberdeen Airport?",
+      "answer": "The Northern Lights Executive Lounge (first floor near Gate 1) is open to all passengers via pay-at-door, pre-booking, Priority Pass, or DragonPass. The British Airways Lounge is restricted to BA/oneworld status holders and Club passengers."
+    }
+  ]
+}

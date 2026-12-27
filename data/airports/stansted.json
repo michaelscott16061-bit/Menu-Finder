@@ -1,0 +1,262 @@
+{
+  "slug": "stansted",
+  "name": "London Stansted Airport",
+  "shortName": "Stansted",
+  "code": "STN",
+  "city": "London / Essex",
+  "phase": 2,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "London Stansted operates from a single main terminal connected to three satellite gate piers, with nearly all sit-down restaurants clustered in the main airside departure lounge. JD Wetherspoon's The Windmill sets the value floor for pints (from £5.20) and breakfasts, while airside chains and WHSmith apply typical 25–60% airport markups over high-street prices.",
+  "quickFacts": {
+    "cheapestPint": "£5.20 (Bud Light at JD Wetherspoon – The Windmill; real ale from ~£4.85)",
+    "cheapestPintNum": 5.2,
+    "cheapestBreakfast": "£9.95 (Small Breakfast at The Windmill; Traditional £13.20; porridge £4.70)",
+    "cheapestBreakfastNum": 9.95,
+    "cheapestHotMeal": "£6.30 (Beans on Toast at The Windmill) / ~£7.50–£9.50 at LEON or Tortilla",
+    "cheapestHotMealNum": 6.3,
+    "cheapestMealDeal": "Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.99)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "Pret A Manger (airside main branch) & Caffè Nero (airside); Costa Coffee, Caffè Nero & M&S Simply Food (landside)"
+  },
+  "airside": [
+    {
+      "name": "JD Wetherspoon – The Windmill",
+      "category": "Pub",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "jd-wetherspoon",
+      "note": "Opens 03:00–22:00; cheapest airside pints (Bud Light £5.20, lagers £6.20–£7.25) and cooked breakfasts (Small £9.95, Traditional £13.20, Large £14.75). Order via the Wetherspoon app to beat bar queues."
+    },
+    {
+      "name": "The Camden Bar & Kitchen",
+      "category": "Bar & Grill",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opens 03:30–21:30 serving Camden Town Brewery draught beers, full breakfasts, pub classics, and street-food plates with a children's menu."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Coffee & Sandwiches",
+      "location": "Main Departure Lounge (24h) & Little Pret (02:00–21:00)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Main airside branch operates 24 hours for overnight and 04:00 Ryanair waves; hot porridge, breakfast baguettes, and grab-and-go salads."
+    },
+    {
+      "name": "LEON",
+      "category": "Fast Casual",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "leon",
+      "note": "Opens 04:00–21:30; one of the best airside options for gluten-free and plant-based travellers, serving breakfast muffins, rice boxes, and wraps."
+    },
+    {
+      "name": "itsu",
+      "category": "Asian / Sushi",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "itsu",
+      "note": "Fresh sushi boxes, hot rice bowls, gyoza, and miso noodle soups that travel well in cabin bags for short-haul flights."
+    },
+    {
+      "name": "Tortilla",
+      "category": "Mexican",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "tortilla",
+      "note": "Opens 04:00–21:30; California-style breakfast burritos, naked burrito bowls, and tacos made to order."
+    },
+    {
+      "name": "Comptoir Libanais",
+      "category": "Middle Eastern",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "H"],
+      "restaurantSlug": "comptoir-libanais",
+      "note": "Sit-down Lebanese mezze, flatbreads, wraps, and grilled dishes with strong vegetarian, vegan, and halal-friendly choices."
+    },
+    {
+      "name": "Terracotta Italian Kitchen",
+      "category": "Italian",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opens 04:00–21:30; sourdough pizzas, pasta dishes, and cooked breakfasts in a sit-down dining space."
+    },
+    {
+      "name": "Sunny Side Cafe",
+      "category": "All-Day Brunch",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opens 04:00–21:30; all-day breakfast and brunch favourites including eggs Benedict, avocado on toast, and family options."
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Standard Whopper and chicken meals with airport pricing uplift; popular with families heading to satellite gates."
+    },
+    {
+      "name": "Bottega Prosecco Bar and Caffè",
+      "category": "Wine Bar",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Opens 04:00–22:00; prosecco, Italian wines, draught Birra Moretti (~£7.00), and cicchetti small plates."
+    },
+    {
+      "name": "Joe & The Juice",
+      "category": "Juice & Coffee",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "joe-and-the-juice",
+      "note": "Opens 04:00–21:30; made-to-order juices, smoothies, toasted flatbread sandwiches, and speciality coffee."
+    },
+    {
+      "name": "Boots (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Cheapest airside meal deal (typically £4.99–£5.99 for sandwich, snack, and drink) and lower bottled water prices than WHSmith."
+    },
+    {
+      "name": "WHSmith (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge & Satellite Piers",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Convenient for last-minute drinks and snacks near gates, though meal deals (£6.49–£8.99) and bottled drinks carry steep airport markups."
+    }
+  ],
+  "landside": [
+    {
+      "name": "M&S Simply Food",
+      "category": "Supermarket / Grab-and-Go",
+      "location": "International Arrivals, Before Security",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Open 24 hours; best landside value for fresh sandwiches, salads, and fruit to carry through security in hand luggage."
+    },
+    {
+      "name": "Costa Coffee",
+      "category": "Coffee Shop",
+      "location": "International Arrivals, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Open 24 hours; ideal for late-night arrivals or pre-check-in coffee and pastries."
+    },
+    {
+      "name": "Caffè Nero",
+      "category": "Coffee Shop",
+      "location": "Near Bus & Coach Station, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "caffe-nero",
+      "note": "Open 24 hours; convenient for coach travellers and early check-in."
+    },
+    {
+      "name": "LEON (Landside)",
+      "category": "Fast Casual",
+      "location": "Arrivals Concourse, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "leon",
+      "note": "Quick hot rice boxes, breakfast muffins, and wraps before heading to security."
+    },
+    {
+      "name": "Burger King (Landside)",
+      "category": "Fast Food",
+      "location": "Arrivals Concourse, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Hot burgers and fries accessible without a boarding pass."
+    },
+    {
+      "name": "AN&",
+      "category": "Street Food",
+      "location": "Bus & Coach Station, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opens 04:00–21:30; Punjabi-inspired hot food and takeaway snacks by the coach bays."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£5.20–£7.40",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "The Windmill (Wetherspoon) starts at £5.20 for Bud Light and ~£6.20–£7.25 for lagers; Bottega and other bars run £6.55–£7.40+."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£13.20–£16.95",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Wetherspoon Traditional Breakfast is £13.20 (Large £14.75, Small £9.95) — roughly 70–90% above town-centre Wetherspoon menus."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.60–£4.75",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Wetherspoon unlimited filter coffee is £3.60; branded cafés add ~15–20% over high-street pricing."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.25–£3.29",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Up to 200% markup at WHSmith; use free airside water refill fountains or buy from Boots."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots airside (£4.99–£5.99) beats WHSmith (£6.49–£8.99) by £1.50–£3.00 per traveller."
+    }
+  ],
+  "satelliteWarning": "Eat and buy food in the Main Departure Lounge BEFORE heading to Satellite 1 (Gates 1–19, 4 min transit train), Satellite 2 (Gates 20–39 / 81–88, 7 min train or 10 min walk), or Satellite 3 (Gates 40–59, 15 min walk only). Satellite piers have very limited food (mainly WHSmith kiosks, small coffee counters, and Selecta vending) and you cannot easily return to the main lounge from Satellite 1 once you board the transit train.",
+  "practicalNotes": {
+    "waterRefill": "Free drinking-water refill fountains are located in the Main Departure Lounge (near toilet corridors and food outlets), near Gates 1–19 (Satellite 1), and near Gates 40–59 (Satellite 3), plus Passport Control and Baggage Reclaim. Bring an empty bottle through security (vacuum flasks must be empty for CT scanners).",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits (Stansted still enforces the 100ml container limit even though CT scanners let liquids stay inside bags).",
+    "breakfastNotes": "The Windmill opens at 03:00 and serves breakfast until 11:00; The Camden opens at 03:30; LEON, Tortilla, Sunny Side Cafe, and Terracotta open at 04:00. For departures before 03:30, main airside Pret A Manger and Caffè Nero operate 24 hours."
+  },
+  "faqs": [
+    {
+      "question": "Where is the cheapest place to eat and drink at Stansted Airport?",
+      "answer": "For a sit-down meal or pint after security, JD Wetherspoon's The Windmill is the cheapest option (pints from £5.20, Small Breakfast £9.95, Beans on Toast £6.30). For grab-and-go, Boots airside meal deals (£4.99–£5.99) or buying solid food at landside M&S Simply Food before security save the most."
+    },
+    {
+      "question": "Are there restaurants at Stansted Satellite Gates 1–59?",
+      "answer": "Very few. Almost all full restaurants and bars are in the Main Departure Lounge. Satellites 1, 2, and 3 only have small grab-and-go kiosks (such as WHSmith, coffee stands, and Selecta self-service machines), so eat before taking the transit train or walkway to your gate."
+    },
+    {
+      "question": "What food outlets are open 24 hours at Stansted Airport?",
+      "answer": "After security, the main Pret A Manger and Caffè Nero operate 24 hours. Before security, M&S Simply Food, Costa Coffee (International Arrivals), and Caffè Nero (bus station) are open 24 hours."
+    },
+    {
+      "question": "Can I bring my own food and water bottle through Stansted security?",
+      "answer": "Yes — solid food such as sandwiches, crisps, and fruit can go through security in hand luggage. Liquids remain capped at 100ml per container at Stansted, so bring an empty reusable water bottle and refill it for free at the airside fountains."
+    }
+  ]
+}

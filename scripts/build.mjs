@@ -8,6 +8,7 @@ const DATA_DIR = path.resolve('data/restaurants');
 const GUIDES_PATH = path.resolve('data/guides.json');
 const SUBPAGES_PATH = path.resolve('data/subpages.json');
 const MEAL_DEAL_TRACKER_PATH = path.resolve('data/meal-deal-tracker.json');
+const AIRPORTS_DIR = path.resolve('data/airports');
 const PUBLIC_DIR = path.resolve('public');
 const DIST_DIR = path.resolve('dist');
 
@@ -82,7 +83,16 @@ const subpagesData = fs.existsSync(SUBPAGES_PATH) ? JSON.parse(fs.readFileSync(S
 const mealDealTracker = fs.existsSync(MEAL_DEAL_TRACKER_PATH)
   ? JSON.parse(fs.readFileSync(MEAL_DEAL_TRACKER_PATH, 'utf8'))
   : null;
+const airports = fs.existsSync(AIRPORTS_DIR)
+  ? fs
+      .readdirSync(AIRPORTS_DIR)
+      .filter((f) => f.endsWith('.json'))
+      .sort()
+      .map((f) => JSON.parse(fs.readFileSync(path.join(AIRPORTS_DIR, f), 'utf8')))
+      .sort((a, b) => (a.phase || 9) - (b.phase || 9) || a.name.localeCompare(b.name))
+  : [];
 const subpageSitemapEntries = [];
+const airportSitemapEntries = [];
 
 // Group cuisines
 const cuisineMap = new Map();
@@ -422,13 +432,16 @@ const LOGO_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" st
 
 function renderLayout({ title, description, canonicalPath, activeNav = '', jsonLd = [], bodyHtml, modifiedTime = latestVerified }) {
   const canonical = `${SITE_URL}${canonicalPath}`;
-  const isVenueNavActive = VENUE_CATEGORY_SLUGS.has(activeNav);
-  const venueDropdownItems = venueCategories.map((v) => ({
-    href: `/${v.slug}/`,
-    label: VENUE_LABELS[v.slug] || v.name,
-    key: v.slug,
-    count: v.count,
-  }));
+  const isVenueNavActive = VENUE_CATEGORY_SLUGS.has(activeNav) || activeNav === 'airports';
+  const venueDropdownItems = [
+    ...(airports.length ? [{ href: '/airports/', label: 'Airports', key: 'airports', count: airports.length }] : []),
+    ...venueCategories.map((v) => ({
+      href: `/${v.slug}/`,
+      label: VENUE_LABELS[v.slug] || v.name,
+      key: v.slug,
+      count: v.count,
+    })),
+  ];
 
   const ldScripts = jsonLd
     .map((obj) => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`)
@@ -761,6 +774,20 @@ function renderRestaurantCard(r) {
         </div>
       </div>
       <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))">
+        ${
+          airports.length
+            ? `<a class="cuisine-card" href="/airports/">
+            <div class="cuisine-card__top">
+              <span class="cuisine-card__count">${airports.length} UK airports</span>
+            </div>
+            <div>
+              <h3 class="cuisine-card__title">UK Airports</h3>
+              <div class="cuisine-card__meta">Terminal guides · airside &amp; landside pint &amp; breakfast prices</div>
+            </div>
+            <span class="cuisine-card__arrow">Explore UK Airports →</span>
+          </a>`
+            : ''
+        }
         ${venueCategories
           .map((v) => {
             const label = VENUE_LABELS[v.slug] || v.name;
@@ -2981,6 +3008,700 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
 }
 
 // =========================================================================
+// 6C. UK AIRPORTS HUB & TERMINAL PAGES (/airports/, /airports/<slug>/, /airports/<slug>/<terminal>/)
+// =========================================================================
+if (airports.length > 0) {
+  const renderOutletTable = (outlets, emptyText) => {
+    if (!outlets || !outlets.length) {
+      return `<p style="color:var(--ink-secondary)">${esc(emptyText)}</p>`;
+    }
+    return `<div class="data-table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Outlet Name</th>
+            <th>Category</th>
+            <th>Location / Gate Area</th>
+            <th>Dietary</th>
+            <th>Tier</th>
+            <th>Menu Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${outlets
+            .map((o) => {
+              const linkedChain = o.restaurantSlug && restaurantBySlug.has(o.restaurantSlug)
+                ? restaurantBySlug.get(o.restaurantSlug)
+                : null;
+              const dietHtml = (o.dietary || [])
+                .filter((d) => d === 'V' || d === 'VE' || d === 'VG')
+                .map((d) => {
+                  const lbl = d === 'VG' ? 'VE' : d;
+                  return `<span class="badge ${lbl === 'VE' ? 'badge--vg' : 'badge--v'}">${lbl}</span>`;
+                })
+                .join(' ');
+              const menuCell = linkedChain
+                ? `<a href="/restaurants/${esc(linkedChain.slug)}/" style="font-weight:700;color:var(--brand-emerald)">View Menu →</a><div style="font-size:11.5px;color:var(--ink-muted)">Airport surcharge applies</div>`
+                : `<span style="font-size:12.5px;color:var(--ink-muted)">Airport venue</span>`;
+              return `<tr>
+                <td>
+                  <strong>${esc(o.name)}</strong>
+                  ${o.note ? `<div style="font-size:12.5px;color:var(--ink-secondary);margin-top:2px">${esc(o.note)}</div>` : ''}
+                </td>
+                <td><span class="badge badge--tag">${esc(o.category)}</span></td>
+                <td style="font-size:13.5px">${esc(o.location)}</td>
+                <td>${dietHtml || '<span style="color:var(--ink-muted);font-size:12px">Ask in-store</span>'}</td>
+                <td class="mono">${esc(o.priceTier || '££')}</td>
+                <td>${menuCell}</td>
+              </tr>`;
+            })
+            .join('')}
+        </tbody>
+      </table>
+    </div>`;
+  };
+
+  const renderAirportDiningPage = ({
+    pageTitle,
+    pageDesc,
+    h1,
+    canonicalPath,
+    breadcrumbs,
+    badgeLabel,
+    lead,
+    lastVerified,
+    quickFacts,
+    airside,
+    landside,
+    benchmarks,
+    satelliteWarning,
+    practicalNotes,
+    faqs,
+    terminalTabsHtml = '',
+    flagName,
+  }) => {
+    const qf = quickFacts || {};
+    const verified = lastVerified || latestVerified;
+    const bodyHtml = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          ${breadcrumbs
+            .map((b, i) =>
+              i < breadcrumbs.length - 1
+                ? `<a href="${b.href}">${esc(b.name)}</a><span>/</span>`
+                : `<span>${esc(b.name)}</span>`
+            )
+            .join('')}
+        </nav>
+        <div class="badges" style="margin-bottom:12px">
+          <span class="badge badge--tier">${esc(badgeLabel)}</span>
+          <time class="badge badge--verified" datetime="${esc(verified)}">Prices verified ${formatMonthYear(verified)}</time>
+        </div>
+        <h1 class="page-band__title">${esc(h1)}</h1>
+        <p class="page-band__lead">${esc(lead)}</p>
+        ${terminalTabsHtml}
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-card__label">Cheapest Pint</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(qf.cheapestPint || 'Check bar boards')}</div>
+            <div class="kpi-card__sub">Airport pub/bar baseline</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Cheapest Full Breakfast</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(qf.cheapestBreakfast || 'Check in-terminal')}</div>
+            <div class="kpi-card__sub">Hot cooked breakfast</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Cheapest Meal Deal</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(qf.cheapestMealDeal || 'Boots / WHSmith')}</div>
+            <div class="kpi-card__sub"><a class="inline-link" href="/meal-deals/">Compare high-street deals</a></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">24-Hour / Early Options</div>
+            <div class="kpi-card__val kpi-card__val--sm">${esc(qf.open24h || 'Opens ~4:00am')}</div>
+            <div class="kpi-card__sub">First-wave departures</div>
+          </div>
+        </div>
+
+        <div class="disclaimer-callout" role="note" aria-label="Dietary, allergy and airport pricing disclaimer">
+          <svg class="disclaimer-callout__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+          <div>
+            <span class="disclaimer-callout__label">Airport Pricing, Dietary &amp; Allergy Disclaimer</span>
+            <p class="disclaimer-callout__text">
+              UK airport branches of high-street chains typically carry a 15–50% surcharge compared with town-centre menus, and outlet line-ups can change at short notice. V (Vegetarian) and VE (Vegan) indicators are for guidance only — we cannot guarantee gluten-free or allergen-free preparation in busy airport kitchens; always verify ingredients directly with staff before ordering.
+            </p>
+          </div>
+        </div>
+
+        <nav class="subpage-tabs" aria-label="Jump to terminal sections">
+          <a class="subpage-tab" href="#airside">After Security (Airside)</a>
+          <a class="subpage-tab" href="#landside">Before Security (Landside)</a>
+          <a class="subpage-tab" href="#benchmarks">Price Benchmarks</a>
+          <a class="subpage-tab" href="#practical-notes">Breakfast &amp; Early Flights</a>
+          ${satelliteWarning ? `<a class="subpage-tab" href="#satellite-warning">Satellite Gate Warning</a>` : ''}
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        ${
+          satelliteWarning
+            ? `<div class="caveat-callout" id="satellite-warning" role="note" style="margin-bottom:32px">
+                <h2 class="caveat-callout__title">Satellite Gate Warning</h2>
+                <p class="caveat-callout__text">${esc(satelliteWarning)}</p>
+              </div>`
+            : ''
+        }
+
+        <section class="menu-section" id="airside" style="margin-bottom:40px">
+          <div class="menu-section__head">
+            <h2 class="menu-section__title">After Security (Airside) Restaurants, Pubs &amp; Cafés</h2>
+            <span class="menu-section__count">${(airside || []).length} outlets</span>
+          </div>
+          <p class="menu-section__desc">Food and drink available once you clear security. Linked MenuFinder brand pages show standard UK menus — expect an airport surcharge airside.</p>
+          ${renderOutletTable(airside, 'Check terminal departure boards for current airside outlets.')}
+        </section>
+
+        <section class="menu-section" id="landside" style="margin-bottom:40px">
+          <div class="menu-section__head">
+            <h2 class="menu-section__title">Before Security (Landside) Dining &amp; Arrivals</h2>
+            <span class="menu-section__count">${(landside || []).length} outlets</span>
+          </div>
+          <p class="menu-section__desc">Ideal if you arrive before bag-drop opens or are meeting friends and family in Arrivals.</p>
+          ${renderOutletTable(landside, 'Limited landside dining — most outlets sit after security.')}
+        </section>
+
+        <section class="menu-section" id="benchmarks" style="margin-bottom:40px">
+          <div class="menu-section__head">
+            <h2 class="menu-section__title">Sample Price Benchmarks (Airport Markup vs. High Street)</h2>
+            <span class="menu-section__count">${(benchmarks || []).length} benchmarks</span>
+          </div>
+          <p class="menu-section__desc">Typical terminal prices compared against our <a class="inline-link" href="/uk-menu-price-index/">UK Menu Price Index</a> and <a class="inline-link" href="/meal-deals/">UK Supermarket Meal Deal Tracker</a>.</p>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Item</th><th>Airport Price</th><th>High-Street Baseline</th><th>Markup / Tip</th></tr>
+              </thead>
+              <tbody>
+                ${(benchmarks || [])
+                  .map(
+                    (b) => `<tr>
+                      <td><strong>${esc(b.item)}</strong></td>
+                      <td class="mono"><strong>${esc(b.airportPrice)}</strong></td>
+                      <td class="mono">${esc(b.highStreetPrice)}</td>
+                      <td style="font-size:13.5px;color:var(--ink-secondary)">${esc(b.markupNote)}</td>
+                    </tr>`
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="editorial-box" id="practical-notes" style="margin-bottom:36px">
+          <h2>Practical Terminal Tips, Early Breakfast &amp; Water Refills</h2>
+          <ul>
+            ${practicalNotes?.breakfastNotes ? `<li><strong>Breakfast &amp; Early Flights:</strong> ${esc(practicalNotes.breakfastNotes)}</li>` : ''}
+            ${practicalNotes?.waterRefill ? `<li><strong>Free Water Refill Fountains:</strong> ${esc(practicalNotes.waterRefill)}</li>` : ''}
+            ${practicalNotes?.securityFoodRule ? `<li><strong>Bringing Your Own Food Through Security:</strong> ${esc(practicalNotes.securityFoodRule)}</li>` : ''}
+          </ul>
+        </section>
+
+        <div class="editorial-box" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;margin-bottom:36px">
+          <div>
+            <strong style="color:var(--ink-primary)">Spotted a new outlet or pint price change at ${esc(flagName)}?</strong>
+            <span style="color:var(--ink-secondary);font-size:14px"> Verified ${formatDate(verified)} — flag an update in 5 seconds.</span>
+          </div>
+          <a class="btn btn--outline btn--sm" href="/submit/?chain=airports&amp;name=${encodeURIComponent(flagName)}">Flag a Price Change →</a>
+        </div>
+
+        ${
+          faqs?.length
+            ? `<section class="menu-section" id="faqs">
+                <div class="menu-section__head">
+                  <h2 class="menu-section__title">${esc(flagName)} Dining FAQs</h2>
+                  <span class="menu-section__count">${faqs.length} questions</span>
+                </div>
+                <div class="faq-list">
+                  ${faqs
+                    .map(
+                      (f, idx) => `<details class="faq-item"${idx === 0 ? ' open' : ''}>
+                        <summary>${esc(f.question)}</summary>
+                        <p>${esc(f.answer)}</p>
+                      </details>`
+                    )
+                    .join('')}
+                </div>
+              </section>`
+            : ''
+        }
+      </div>
+    </section>`;
+
+    const jsonLd = [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: pageTitle,
+        url: `${SITE_URL}${canonicalPath}`,
+        inLanguage: 'en-GB',
+        dateModified: verified,
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: breadcrumbs.map((b, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: b.name,
+          item: `${SITE_URL}${b.href}`,
+        })),
+      },
+      ...(faqs?.length
+        ? [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: faqs.map((f) => ({
+                '@type': 'Question',
+                name: f.question,
+                acceptedAnswer: { '@type': 'Answer', text: f.answer },
+              })),
+            },
+          ]
+        : []),
+    ];
+
+    writePage(
+      `${canonicalPath.replace(/^\/|\/$/g, '')}/index.html`,
+      renderLayout({
+        title: pageTitle,
+        description: pageDesc,
+        canonicalPath,
+        activeNav: 'airports',
+        jsonLd,
+        bodyHtml,
+        modifiedTime: verified,
+      })
+    );
+    airportSitemapEntries.push({ url: canonicalPath, lastmod: verified });
+  };
+
+  // Build index rows for the master /airports/ hub Price Index table
+  const airportIndexRows = [];
+
+  for (const ap of airports) {
+    const verified = ap.lastVerified || latestVerified;
+    if (ap.multiTerminal && Array.isArray(ap.terminals)) {
+      const parentPath = `/airports/${ap.slug}/`;
+      const termTabs = (activeSlug) => `
+        <nav class="subpage-tabs" aria-label="${esc(ap.shortName)} terminals">
+          <a class="subpage-tab${activeSlug === 'overview' ? ' is-active' : ''}" href="${parentPath}">All Terminals</a>
+          ${ap.terminals
+            .map(
+              (t) =>
+                `<a class="subpage-tab${activeSlug === t.slug ? ' is-active' : ''}" href="/airports/${ap.slug}/${t.slug}/">${esc(t.name)}</a>`
+            )
+            .join('')}
+        </nav>`;
+
+      // Parent overview page (/airports/<slug>/)
+      const parentTitle = `${ap.name} (${ap.code}) Restaurants, Bars & Food Prices (2026) | MenuFinder`;
+      const parentDesc = `Compare ${ap.shortName} (${ap.code}) airside & landside restaurants, pint prices, breakfast costs & meal deals across ${ap.terminals.map((t) => t.name).join(', ')}.`;
+      const parentBody = `
+      <section class="page-band">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/">MenuFinder</a><span>/</span><a href="/airports/">Airports</a><span>/</span><span>${esc(ap.shortName)} (${esc(ap.code)})</span>
+          </nav>
+          <div class="badges" style="margin-bottom:12px">
+            <span class="badge badge--tier">${esc(ap.code)} · ${ap.terminals.length} Terminals</span>
+            <time class="badge badge--verified" datetime="${esc(verified)}">Prices verified ${formatMonthYear(verified)}</time>
+          </div>
+          <h1 class="page-band__title">${esc(ap.name)} (${esc(ap.code)}) Food, Pubs &amp; Dining Guide</h1>
+          <p class="page-band__lead">${esc(ap.summary)}</p>
+          ${termTabs('overview')}
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          ${
+            ap.overviewNote
+              ? `<div class="caveat-callout" style="margin-bottom:28px">
+                  <h2 class="caveat-callout__title">${esc(ap.shortName)} Terminal Note</h2>
+                  <p class="caveat-callout__text">${esc(ap.overviewNote)}</p>
+                </div>`
+              : ''
+          }
+          <h2 class="section__title" style="margin-bottom:20px">Choose Your ${esc(ap.shortName)} Departure Terminal</h2>
+          <div class="cards-grid" style="margin-bottom:40px">
+            ${ap.terminals
+              .map(
+                (t) => `<a class="restaurant-card" href="/airports/${ap.slug}/${t.slug}/">
+                  <div class="restaurant-card__top">
+                    <span class="badge badge--tier">${esc(ap.code)} · ${esc(t.name)}</span>
+                    <span class="mono" style="font-size:12.5px;color:var(--ink-muted)">${(t.airside || []).length + (t.landside || []).length} outlets</span>
+                  </div>
+                  <h3 class="restaurant-card__title">${esc(t.fullName || `${ap.shortName} ${t.name}`)}</h3>
+                  <p class="restaurant-card__desc">${esc(t.summary)}</p>
+                  <div class="restaurant-card__meta">
+                    <span>Pint: <strong>${t.quickFacts?.cheapestPintNum ? `from £${t.quickFacts.cheapestPintNum.toFixed(2)}` : 'Varies'}</strong></span>
+                    <span>Breakfast: <strong>${t.quickFacts?.cheapestBreakfastNum ? `from £${t.quickFacts.cheapestBreakfastNum.toFixed(2)}` : 'Varies'}</strong></span>
+                  </div>
+                  <span class="restaurant-card__cta">View ${esc(t.name)} Dining Guide →</span>
+                </a>`
+              )
+              .join('')}
+          </div>
+
+          <h2 class="section__title" style="margin-bottom:18px">${esc(ap.shortName)} Terminal Price Comparison</h2>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Terminal</th>
+                  <th>Airside Outlets</th>
+                  <th>Cheapest Pint</th>
+                  <th>Cheapest Breakfast</th>
+                  <th>Cheapest Meal Deal</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${ap.terminals
+                  .map(
+                    (t) => `<tr>
+                      <td><a href="/airports/${ap.slug}/${t.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(t.name)}</a></td>
+                      <td class="mono">${(t.airside || []).length}</td>
+                      <td style="font-size:13.5px">${esc(t.quickFacts?.cheapestPint || '—')}</td>
+                      <td style="font-size:13.5px">${esc(t.quickFacts?.cheapestBreakfast || '—')}</td>
+                      <td style="font-size:13.5px">${esc(t.quickFacts?.cheapestMealDeal || '—')}</td>
+                    </tr>`
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>`;
+
+      writePage(
+        `airports/${ap.slug}/index.html`,
+        renderLayout({
+          title: parentTitle.length <= 68 ? parentTitle : `${ap.shortName} (${ap.code}) Restaurants & Food Prices (2026)`,
+          description: parentDesc.slice(0, 160),
+          canonicalPath: parentPath,
+          activeNav: 'airports',
+          modifiedTime: verified,
+          jsonLd: [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+                { '@type': 'ListItem', position: 2, name: 'Airports', item: `${SITE_URL}/airports/` },
+                { '@type': 'ListItem', position: 3, name: ap.shortName, item: `${SITE_URL}${parentPath}` },
+              ],
+            },
+          ],
+          bodyHtml: parentBody,
+        })
+      );
+      airportSitemapEntries.push({ url: parentPath, lastmod: verified });
+
+      // Child terminal pages (/airports/<slug>/<terminal>/)
+      for (const t of ap.terminals) {
+        const termPath = `/airports/${ap.slug}/${t.slug}/`;
+        const fullName = t.fullName || `${ap.shortName} ${t.name}`;
+        const tTitleFull = `${fullName} Restaurants, Pubs & Food Prices (2026) | MenuFinder`;
+        const tTitle = tTitleFull.length <= 68 ? tTitleFull : `${fullName} Restaurants & Food Prices (2026)`;
+        const tDesc = `${fullName} (${ap.code}) airside & landside restaurants, cheapest pint (${t.quickFacts?.cheapestPintNum ? `from £${t.quickFacts.cheapestPintNum.toFixed(2)}` : 'verified'}), breakfast & meal deal prices.`;
+
+        renderAirportDiningPage({
+          pageTitle: tTitle,
+          pageDesc: tDesc.slice(0, 160),
+          h1: `${fullName} Restaurants, Bars & Food Prices`,
+          canonicalPath: termPath,
+          breadcrumbs: [
+            { name: 'MenuFinder', href: '/' },
+            { name: 'Airports', href: '/airports/' },
+            { name: ap.shortName, href: parentPath },
+            { name: t.name, href: termPath },
+          ],
+          badgeLabel: `${ap.code} · ${t.name}`,
+          lead: t.summary,
+          lastVerified: verified,
+          quickFacts: t.quickFacts,
+          airside: t.airside,
+          landside: t.landside,
+          benchmarks: t.benchmarks,
+          satelliteWarning: t.satelliteWarning,
+          practicalNotes: t.practicalNotes,
+          faqs: t.faqs,
+          terminalTabsHtml: termTabs(t.slug),
+          flagName: fullName,
+        });
+
+        airportIndexRows.push({
+          label: `${ap.shortName} ${t.name}`,
+          code: ap.code,
+          href: termPath,
+          pint: t.quickFacts?.cheapestPintNum ?? 99,
+          pintText: t.quickFacts?.cheapestPintNum ? `£${t.quickFacts.cheapestPintNum.toFixed(2)}` : '—',
+          breakfast: t.quickFacts?.cheapestBreakfastNum ?? 99,
+          breakfastText: t.quickFacts?.cheapestBreakfastNum ? `£${t.quickFacts.cheapestBreakfastNum.toFixed(2)}` : '—',
+          hotMeal: t.quickFacts?.cheapestHotMealNum ?? 99,
+          hotMealText: t.quickFacts?.cheapestHotMealNum ? `£${t.quickFacts.cheapestHotMealNum.toFixed(2)}` : '—',
+          mealDeal: t.quickFacts?.cheapestMealDealNum ?? 99,
+          mealDealText: t.quickFacts?.cheapestMealDealNum ? `£${t.quickFacts.cheapestMealDealNum.toFixed(2)}` : '—',
+          outlets: (t.airside || []).length + (t.landside || []).length,
+        });
+      }
+    } else {
+      // Single-terminal airport page (/airports/<slug>/)
+      const apPath = `/airports/${ap.slug}/`;
+      const sTitleFull = `${ap.name} (${ap.code}) Restaurants & Food Prices (2026) | MenuFinder`;
+      const sTitle = sTitleFull.length <= 68 ? sTitleFull : `${ap.shortName} Airport (${ap.code}) Food & Pint Prices (2026)`;
+      const sDesc = `${ap.name} (${ap.code}) airside & landside restaurants, cheapest pint (${ap.quickFacts?.cheapestPintNum ? `from £${ap.quickFacts.cheapestPintNum.toFixed(2)}` : 'verified'}), breakfast & meal deal prices.`;
+
+      renderAirportDiningPage({
+        pageTitle: sTitle,
+        pageDesc: sDesc.slice(0, 160),
+        h1: `${ap.name} (${ap.code}) Restaurants, Bars & Food Prices`,
+        canonicalPath: apPath,
+        breadcrumbs: [
+          { name: 'MenuFinder', href: '/' },
+          { name: 'Airports', href: '/airports/' },
+          { name: `${ap.shortName} (${ap.code})`, href: apPath },
+        ],
+        badgeLabel: `${ap.code} · Single Terminal`,
+        lead: ap.summary,
+        lastVerified: verified,
+        quickFacts: ap.quickFacts,
+        airside: ap.airside,
+        landside: ap.landside,
+        benchmarks: ap.benchmarks,
+        satelliteWarning: ap.satelliteWarning,
+        practicalNotes: ap.practicalNotes,
+        faqs: ap.faqs,
+        flagName: ap.name,
+      });
+
+      airportIndexRows.push({
+        label: ap.shortName,
+        code: ap.code,
+        href: apPath,
+        pint: ap.quickFacts?.cheapestPintNum ?? 99,
+        pintText: ap.quickFacts?.cheapestPintNum ? `£${ap.quickFacts.cheapestPintNum.toFixed(2)}` : '—',
+        breakfast: ap.quickFacts?.cheapestBreakfastNum ?? 99,
+        breakfastText: ap.quickFacts?.cheapestBreakfastNum ? `£${ap.quickFacts.cheapestBreakfastNum.toFixed(2)}` : '—',
+        hotMeal: ap.quickFacts?.cheapestHotMealNum ?? 99,
+        hotMealText: ap.quickFacts?.cheapestHotMealNum ? `£${ap.quickFacts.cheapestHotMealNum.toFixed(2)}` : '—',
+        mealDeal: ap.quickFacts?.cheapestMealDealNum ?? 99,
+        mealDealText: ap.quickFacts?.cheapestMealDealNum ? `£${ap.quickFacts.cheapestMealDealNum.toFixed(2)}` : '—',
+        outlets: (ap.airside || []).length + (ap.landside || []).length,
+      });
+    }
+  }
+
+  // Master /airports/ Hub Page
+  const multiTerminalAirports = airports.filter((a) => a.multiTerminal);
+  const singleTerminalAirports = airports.filter((a) => !a.multiTerminal);
+  const sortedByPint = [...airportIndexRows].sort((a, b) => a.pint - b.pint);
+  const cheapestApPint = sortedByPint[0];
+  const cheapestApBreakfast = [...airportIndexRows].sort((a, b) => a.breakfast - b.breakfast)[0];
+  const cheapestApDeal = [...airportIndexRows].sort((a, b) => a.mealDeal - b.mealDeal)[0];
+
+  const hubBody = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">MenuFinder</a><span>/</span><span>UK Airports</span>
+      </nav>
+      <div class="badges" style="margin-bottom:12px">
+        <span class="badge badge--tier">UK Airport Dining Directory · ${airports.length} Airports</span>
+        <time class="badge badge--verified" datetime="${esc(latestVerified)}">Prices verified ${formatMonthYear(latestVerified)}</time>
+      </div>
+      <h1 class="page-band__title">UK Airport Restaurants, Bars &amp; Pint Price Index (2026)</h1>
+      <p class="page-band__lead">Compare airside and landside restaurants, cheapest terminal pints, full English breakfasts, satellite gate warnings, and airport markups across ${airports.length} UK airports and ${airportIndexRows.length} terminal guides.</p>
+
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-card__label">Cheapest Airport Pint</div>
+          <div class="kpi-card__val">${cheapestApPint?.pintText || '—'}</div>
+          <div class="kpi-card__sub">${esc(cheapestApPint?.label || '')}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Cheapest Full Breakfast</div>
+          <div class="kpi-card__val">${cheapestApBreakfast?.breakfastText || '—'}</div>
+          <div class="kpi-card__sub">${esc(cheapestApBreakfast?.label || '')}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Cheapest Airside Meal Deal</div>
+          <div class="kpi-card__val">${cheapestApDeal?.mealDealText || '—'}</div>
+          <div class="kpi-card__sub">Boots vs. WHSmith airside</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Terminal Guides</div>
+          <div class="kpi-card__val">${airportIndexRows.length}</div>
+          <div class="kpi-card__sub">Across ${airports.length} major UK airports</div>
+        </div>
+      </div>
+
+      <div class="disclaimer-callout" role="note" aria-label="Airport pricing and dietary disclaimer">
+        <svg class="disclaimer-callout__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+        <div>
+          <span class="disclaimer-callout__label">Airport Markup &amp; Allergen Disclaimer</span>
+          <p class="disclaimer-callout__text">
+            Airport restaurants, pubs, and grab-and-go stores typically charge 15–50% more than high-street branches. Always verify live prices on terminal boards and confirm allergens directly with staff before ordering.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head" style="margin-bottom:20px">
+        <div>
+          <span class="eyebrow">Multi-Terminal Majors</span>
+          <h2 class="section__title">Heathrow, Gatwick &amp; Manchester Terminal Guides</h2>
+        </div>
+      </div>
+      <div class="cards-grid" style="margin-bottom:44px">
+        ${multiTerminalAirports
+          .map(
+            (ap) => `<article class="deal-card">
+              <div class="deal-card__head">
+                <h3 class="deal-card__title"><a href="/airports/${ap.slug}/" style="color:var(--ink-primary)">${esc(ap.name)} (${esc(ap.code)})</a></h3>
+                <span class="deal-card__price">${ap.terminals.length} Terminals</span>
+              </div>
+              <p class="deal-card__desc">${esc(ap.summary)}</p>
+              <div class="subpage-tabs" style="margin:6px 0 0">
+                ${ap.terminals
+                  .map((t) => `<a class="subpage-tab" href="/airports/${ap.slug}/${t.slug}/">${esc(t.name)} →</a>`)
+                  .join('')}
+              </div>
+            </article>`
+          )
+          .join('')}
+      </div>
+
+      <div class="section__head" style="margin-bottom:20px">
+        <div>
+          <span class="eyebrow">UK Regional &amp; Single-Terminal Airports</span>
+          <h2 class="section__title">Single-Terminal UK Airport Dining Guides</h2>
+        </div>
+      </div>
+      <div class="cards-grid" style="margin-bottom:48px">
+        ${singleTerminalAirports
+          .map(
+            (ap) => `<a class="restaurant-card" href="/airports/${ap.slug}/">
+              <div class="restaurant-card__top">
+                <span class="badge badge--tier">${esc(ap.code)} · ${esc(ap.city)}</span>
+                <span class="mono" style="font-size:12.5px;color:var(--ink-muted)">${(ap.airside || []).length + (ap.landside || []).length} outlets</span>
+              </div>
+              <h3 class="restaurant-card__title">${esc(ap.name)}</h3>
+              <p class="restaurant-card__desc">${esc(ap.summary)}</p>
+              <div class="restaurant-card__meta">
+                <span>Pint: <strong>${ap.quickFacts?.cheapestPintNum ? `from £${ap.quickFacts.cheapestPintNum.toFixed(2)}` : 'Varies'}</strong></span>
+                <span>Breakfast: <strong>${ap.quickFacts?.cheapestBreakfastNum ? `from £${ap.quickFacts.cheapestBreakfastNum.toFixed(2)}` : 'Varies'}</strong></span>
+              </div>
+              <span class="restaurant-card__cta">View ${esc(ap.shortName)} Dining Guide →</span>
+            </a>`
+          )
+          .join('')}
+      </div>
+
+      <div data-airport-index>
+        <div class="section__head" style="margin-bottom:18px">
+          <div>
+            <span class="eyebrow">UK Airport Price Index</span>
+            <h2 class="section__title">Compare UK Airport Pint, Breakfast &amp; Meal Deal Prices</h2>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+            <input type="search" data-ap-search placeholder="Filter airport or code (e.g. LHR, MAN)..." aria-label="Filter UK airports" style="padding:8px 12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-card);min-width:220px">
+            <select data-ap-sort aria-label="Sort UK airports" style="padding:8px 12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-card);font-weight:600">
+              <option value="pint">Sort: Cheapest Pint</option>
+              <option value="breakfast">Sort: Cheapest Breakfast</option>
+              <option value="hotmeal">Sort: Cheapest Hot Meal</option>
+              <option value="mealdeal">Sort: Cheapest Meal Deal</option>
+            </select>
+          </div>
+        </div>
+        <div class="data-table-wrap" style="margin-bottom:40px">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Airport / Terminal</th>
+                <th>Code</th>
+                <th>Cheapest Pint</th>
+                <th>Cheapest Breakfast</th>
+                <th>Cheapest Hot Meal</th>
+                <th>Airside Meal Deal</th>
+                <th>Outlets</th>
+              </tr>
+            </thead>
+            <tbody data-ap-tbody>
+              ${sortedByPint
+                .map(
+                  (row) => `<tr
+                    data-ap-row
+                    data-text="${esc(`${row.label} ${row.code}`)}"
+                    data-pint="${row.pint}"
+                    data-breakfast="${row.breakfast}"
+                    data-hotmeal="${row.hotMeal}"
+                    data-mealdeal="${row.mealDeal}">
+                    <td><a href="${row.href}" style="font-weight:700;color:var(--brand-emerald)">${esc(row.label)}</a></td>
+                    <td class="mono">${esc(row.code)}</td>
+                    <td class="mono"><strong>${row.pintText}</strong></td>
+                    <td class="mono">${row.breakfastText}</td>
+                    <td class="mono">${row.hotMealText}</td>
+                    <td class="mono">${row.mealDealText}</td>
+                    <td class="mono">${row.outlets}</td>
+                  </tr>`
+                )
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="editorial-box">
+        <h2>Explore More UK Travel &amp; Price Benchmarks</h2>
+        <p>Comparing airport markups against other UK travel and high-street options? Check our <a class="inline-link" href="/travel/">UK Trains &amp; Ferries onboard dining hub</a> (Eurostar, Avanti West Coast, LNER, GWR &amp; ferries), our <a class="inline-link" href="/meal-deals/">UK Supermarket Meal Deal Tracker</a>, and the full <a class="inline-link" href="/uk-menu-price-index/">UK Chain Menu Price Index</a>.</p>
+      </div>
+    </div>
+  </section>`;
+
+  writePage(
+    'airports/index.html',
+    renderLayout({
+      title: 'UK Airport Restaurants, Bars & Pint Price Index (2026) | MenuFinder',
+      description: `Compare airside & landside restaurants, cheapest pint prices, breakfasts & satellite gate warnings across ${airports.length} UK airports including Heathrow, Gatwick & Manchester.`,
+      canonicalPath: '/airports/',
+      activeNav: 'airports',
+      modifiedTime: latestVerified,
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Airports', item: `${SITE_URL}/airports/` },
+          ],
+        },
+      ],
+      bodyHtml: hubBody,
+    })
+  );
+  airportSitemapEntries.unshift({ url: '/airports/', lastmod: latestVerified });
+}
+
+// =========================================================================
 // 7. UK MENU PRICE & CALORIE INDEX (/uk-menu-price-index/)
 // =========================================================================
 {
@@ -3649,6 +4370,7 @@ const sitemapEntries = [
   { url: '/disclaimer/', lastmod: latestVerified },
   { url: '/privacy-policy/', lastmod: latestVerified },
   ...foodCuisines.map((c) => ({ url: `/cuisines/${c.slug}/`, lastmod: latestVerified })),
+  ...airportSitemapEntries,
   ...restaurants.map((r) => ({ url: `/restaurants/${r.slug}/`, lastmod: r.lastVerified || latestVerified })),
   ...subpageSitemapEntries,
   ...guides.map((g) => ({ url: `/guides/${g.slug}/`, lastmod: g.published || latestVerified })),
@@ -3662,9 +4384,18 @@ ${sitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmod>${e.l
 `;
 writePage('sitemap.xml', sitemapXml);
 
+if (airportSitemapEntries.length) {
+  const airportSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${airportSitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmod>${e.lastmod}</lastmod></url>`).join('\n')}
+</urlset>
+`;
+  writePage('airport-sitemap.xml', airportSitemapXml);
+}
+
 writePage(
   'robots.txt',
-  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`
+  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n${airportSitemapEntries.length ? `Sitemap: ${SITE_URL}/airport-sitemap.xml\n` : ''}`
 );
 
 // Cloudflare Pages _redirects (preserve SEO for legacy long slugs, aliases + old cuisine hubs)

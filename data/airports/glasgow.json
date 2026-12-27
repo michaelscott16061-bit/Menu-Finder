@@ -1,0 +1,235 @@
+{
+  "slug": "glasgow",
+  "name": "Glasgow Airport",
+  "shortName": "Glasgow",
+  "code": "GLA",
+  "city": "Glasgow",
+  "phase": 2,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "Glasgow Airport's single terminal has refreshed its airside dining with a £3.7m investment adding Sanfords American Diner, Primo Volo Italian, Bird & Signet, and Stack & Still pancakes alongside classics like Tennent's Pier Bar, Beardmore Bar & Restaurant, and Caledonia Bar & Restaurant. Despite having no Wetherspoon, Glasgow has historically offered some of the UK's most competitive airport pint prices, while landside Greggs, M&S Simply Food, and The Spinning Jenny cover pre-security budgets.",
+  "quickFacts": {
+    "cheapestPint": "£6.50–£6.75 (Tennent's Pier Bar £6.75 for Tennent's Lager; Beardmore & Caledonia ~£6.50–£7.20)",
+    "cheapestPintNum": 6.5,
+    "cheapestBreakfast": "£11.95–£14.95 (Full Scottish at Beardmore/Bird & Signet; Greggs landside rolls from ~£3.50)",
+    "cheapestBreakfastNum": 11.95,
+    "cheapestHotMeal": "£7.95 (Tortilla burrito / Burger King meal / Stack & Still pancakes)",
+    "cheapestHotMealNum": 7.95,
+    "cheapestMealDeal": "Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.99)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "No 24-hour sit-down restaurants; airside outlets operate from early morning departures (~04:00) to last flight, with landside Greggs & M&S Simply Food covering early waves"
+  },
+  "airside": [
+    {
+      "name": "Tennent's Pier Bar",
+      "category": "Bar",
+      "location": "Departure Pier (After Security)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Famous for pouring Glasgow's best-value airside Tennent's Lager (around £6.75 in 2026) alongside light sandwiches and pastries right near boarding gates."
+    },
+    {
+      "name": "Beardmore Bar & Restaurant",
+      "category": "Scottish Pub & Grill",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Stocks over 50 Scottish whiskies alongside full Scottish breakfasts, burgers, and traditional pub mains."
+    },
+    {
+      "name": "Caledonia Bar & Restaurant",
+      "category": "Bar & Restaurant",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Contemporary sit-down bar and kitchen serving cooked breakfasts, light bites, sandwiches, and cocktails."
+    },
+    {
+      "name": "Bird & Signet",
+      "category": "Scottish Bar & Kitchen",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Scottish-inspired all-day dining with cooked breakfasts, local dishes, and a full bar."
+    },
+    {
+      "name": "Sanfords American Diner",
+      "category": "American Diner",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Added in Glasgow's 2025/2026 terminal refresh; serves American-style breakfasts, smash burgers, pizzas, and shakes."
+    },
+    {
+      "name": "Primo Volo",
+      "category": "Italian",
+      "location": "Main Departure Lounge",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Italian restaurant offering pasta, pizza, breakfast dishes, and Italian wines."
+    },
+    {
+      "name": "Stack & Still",
+      "category": "Pancakes & Brunch",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Glasgow-born pancake house serving sweet and savoury pancake stacks (including vegan and gluten-free batters) and breakfast bowls."
+    },
+    {
+      "name": "Tortilla",
+      "category": "Mexican",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "tortilla",
+      "note": "Fast, filling burritos, tacos, and burrito bowls — one of the best-value hot meals after security."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Coffee & Sandwiches",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Freshly prepared sandwiches, salads, porridge, and barista coffee for quick boarding."
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Classic Whoppers, chicken burgers, fries, and children's meals."
+    },
+    {
+      "name": "Starbucks & Costa Coffee (Airside)",
+      "category": "Coffee Shop",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "High-street coffee, pastries, and toasted sandwiches before heading to your pier."
+    },
+    {
+      "name": "Boots (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Cheapest airside meal deal (£4.99–£5.99) plus travel pharmacy essentials."
+    },
+    {
+      "name": "WHSmith (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge & Bookshop",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Grab-and-go sandwiches, drinks, and books; meal deals (£6.49–£8.99) carry steeper markups than Boots."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Main Terminal, Before Security",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Best-value hot breakfast rolls, sausage rolls, bakes, and coffee before security — solid items can be carried through security."
+    },
+    {
+      "name": "M&S Simply Food",
+      "category": "Supermarket / Grab-and-Go",
+      "location": "Arrivals / Public Concourse, Before Security",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Great pre-security stop for sandwiches, salads, and fruit, or groceries on arrival."
+    },
+    {
+      "name": "The Spinning Jenny",
+      "category": "Pub",
+      "location": "Main Terminal, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Landside pub serving full Scottish breakfasts, pub classics, and pints without requiring a boarding pass."
+    },
+    {
+      "name": "Costa Coffee / Starbucks (Landside)",
+      "category": "Coffee Shop",
+      "location": "Check-in / Arrivals, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "costa-coffee",
+      "note": "Convenient coffee and pastries for early check-in or waiting for arriving flights."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£6.50–£7.40",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "Tennent's Pier Bar pours Tennent's Lager around £6.75; Beardmore, Bird & Signet, and Caledonia sit around £6.50–£7.40."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£11.95–£15.50",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Full Scottish breakfasts at Beardmore, Bird & Signet, and Caledonia run ~£12–£15.50; landside Greggs breakfast rolls remain under £4.50."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.70–£4.65",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Pret, Starbucks, and Costa charge ~15–20% above town-centre prices."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.20–£3.20",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Free water refill stations sit just after Duty Free (by Travelex) and along departure piers, plus airside retailers refill bottles on request."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots airside (£4.99–£5.99) is much cheaper than WHSmith (£6.49–£8.99); Greggs or M&S Simply Food before security saves even more."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "Free drinking-water refill stations are located just after World Duty Free (near Travelex) and along the domestic and international departure piers near toilet areas. Pre-security sinks let you empty bottles before screening, and Glasgow's airside retailers also refill reusable bottles on request.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits (Glasgow still enforces the 100ml container limit, though CT scanners allow 100ml containers to remain in your cabin bag without a plastic bag).",
+    "breakfastNotes": "Airside restaurants and cafés open from ~04:00 for the first morning departures. For budget breakfasts before security, visit Greggs or M&S Simply Food; for sit-down Scottish breakfasts airside, head to Beardmore, Bird & Signet, or Stack & Still."
+  },
+  "faqs": [
+    {
+      "question": "Is there a Wetherspoon at Glasgow Airport?",
+      "answer": "No. Glasgow Airport does not have a JD Wetherspoon. After security, Tennent's Pier Bar, Beardmore Bar & Restaurant, Caledonia, and Bird & Signet are the main pubs and bars, while The Spinning Jenny is before security."
+    },
+    {
+      "question": "Where is the cheapest place to eat at Glasgow Airport?",
+      "answer": "Before security, Greggs and M&S Simply Food offer the lowest prices and you can take solid food through security. After security, Boots meal deals (£4.99–£5.99), Tortilla, and Stack & Still offer the best value."
+    },
+    {
+      "question": "Where can I refill a water bottle at Glasgow Airport?",
+      "answer": "Bring an empty bottle through security (there are pre-security sinks to empty bottles) and refill for free at the water station just after World Duty Free near Travelex, along the departure piers, or by asking an airside café."
+    },
+    {
+      "question": "What new restaurants opened at Glasgow Airport recently?",
+      "answer": "As part of Glasgow Airport's £3.7m terminal investment, Sanfords American Diner, Primo Volo Italian, and Bird & Signet joined the main departure lounge alongside Glasgow favourite Stack & Still."
+    }
+  ]
+}

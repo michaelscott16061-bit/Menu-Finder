@@ -726,4 +726,32 @@
     });
     if (sortSel) sortSel.addEventListener('change', applyTable);
   }
+
+  // UK Airport Price Index Table (Filter + Sort on /airports/)
+  const apRoot = document.querySelector('[data-airport-index]');
+  if (apRoot) {
+    const tbody = apRoot.querySelector('[data-ap-tbody]');
+    const sortSel = apRoot.querySelector('[data-ap-sort]');
+    const searchIn = apRoot.querySelector('[data-ap-search]');
+
+    const applyAirports = () => {
+      if (!tbody) return;
+      const rows = [...tbody.querySelectorAll('[data-ap-row]')];
+      const sortKey = sortSel?.value || 'pint';
+      const q = (searchIn?.value || '').trim().toLowerCase();
+      rows.sort((a, b) => {
+        const av = parseFloat(a.dataset[sortKey] || '99');
+        const bv = parseFloat(b.dataset[sortKey] || '99');
+        return av - bv;
+      });
+      for (const row of rows) {
+        const hay = (row.dataset.text || '').toLowerCase();
+        row.style.display = !q || hay.includes(q) ? '' : 'none';
+        tbody.appendChild(row);
+      }
+    };
+
+    if (sortSel) sortSel.addEventListener('change', applyAirports);
+    if (searchIn) searchIn.addEventListener('input', applyAirports);
+  }
 })();

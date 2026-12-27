@@ -1,0 +1,199 @@
+{
+  "slug": "belfast-international",
+  "name": "Belfast International Airport",
+  "shortName": "Belfast International",
+  "code": "BFS",
+  "city": "Belfast (Aldergrove)",
+  "phase": 3,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "Belfast International Airport's £100m redevelopment has significantly upgraded its airside dining in 2025–2026, adding Flax and Soda, Pret A Manger, Soul & Grain, and The Shipyard Coffee Co. alongside stalwarts The Lagan Bar, Northern Quarter Bar and Kitchen, Starbucks, and Burger King. Airport markups are notably steep—pints of Guinness at The Lagan Bar and Northern Quarter regularly hit £8.00–£9.43—making Boots airside meal deals the standout budget play.",
+  "quickFacts": {
+    "cheapestPint": "£7.99–£8.49 at The Lagan Bar (up to £9.43 at Northern Quarter)",
+    "cheapestPintNum": 7.99,
+    "cheapestBreakfast": "£14.95–£16.79 for an Ulster Fry airside at The Lagan Bar / Northern Quarter / Flax and Soda",
+    "cheapestBreakfastNum": 14.95,
+    "cheapestHotMeal": "£7.49–£9.99 airside at Burger King / Pret A Manger",
+    "cheapestHotMealNum": 7.49,
+    "cheapestMealDeal": "Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.49)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "No 24-hour food outlets; airside bars and cafés open in line with early-morning flights (typically from 04:00–04:30)"
+  },
+  "airside": [
+    {
+      "name": "The Lagan Bar",
+      "category": "Pub",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Belfast International's iconic holiday pub, expanded and refurbished in the airport overhaul; pours Guinness and lagers (£7.99–£8.49 a pint) alongside Ulster frys and pub classics."
+    },
+    {
+      "name": "Flax and Soda",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Opened in April 2026; casual dining celebrating Northern Irish and global dishes including Belfast baps, soda bread benedicts, Knead Pizza, burgers, curries, and fish and chips."
+    },
+    {
+      "name": "Northern Quarter Bar and Kitchen",
+      "category": "Restaurant",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Contemporary bar and kitchen serving traditional breakfasts, gourmet burgers, sharing plates, and draught pints (Guinness reported up to £9.43)."
+    },
+    {
+      "name": "Bewley's Tea & Coffee",
+      "category": "Coffee",
+      "location": "Departure Lounge, inside Northern Quarter (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Ireland's heritage tea and coffee roaster serving specialty coffees, teas, and pastries within the Northern Quarter dining area."
+    },
+    {
+      "name": "The Shipyard Coffee Co.",
+      "category": "Cafe",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Belfast heritage-themed café offering barista coffee, hot light meals, and grab-and-go deals."
+    },
+    {
+      "name": "Pret A Manger",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "pret-a-manger",
+      "note": "Freshly made baguettes, salads, hot toasties, bakery treats, and organic coffee for sit-in or takeaway."
+    },
+    {
+      "name": "Soul & Grain",
+      "category": "Cafe",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Fresh, nutritious grab-and-go food made on site daily with strong plant-based options and artisan coffee."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Coffee",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "starbucks",
+      "note": "Full range of hot and iced coffees, non-dairy milk alternatives, gluten-free snacks, and toasted sandwiches."
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Self-service ordering kiosks for flame-grilled Whoppers, chicken burgers, and plant-based meals."
+    },
+    {
+      "name": "Boots",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "£",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Best-value airside meal deal (£4.99–£5.99) plus cold drinks, snacks, and travel pharmacy essentials."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Departure Lounge (After Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Books, magazines, confectionery, bottled drinks, and meal deals (£6.49–£8.49)."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Café Bar",
+      "category": "Cafe",
+      "location": "Check-in Hall & Arrivals Hall (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Operates in both the check-in and arrivals halls serving specialty coffees, homemade pastries, and made-to-order paninis."
+    },
+    {
+      "name": "WHSmith",
+      "category": "Grab & Go",
+      "location": "Main Concourse (Before Security)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Pre-security convenience store for snacks, drinks, and travel essentials."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£7.99–£9.43",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "Among the priciest regional UK airport pints: Guinness at The Lagan Bar is £7.99–£8.49 and up to £9.43 at Northern Quarter."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£14.95–£16.79",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "An Ultimate Ulster Fry airside reaches £16.79, around 60% above Belfast city-centre cafés."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.95–£4.75",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Consistent ~15–20% airport markup across Starbucks, Pret A Manger, Soul & Grain, and Bewley's."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.20–£3.29",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Cheapest inside a Boots meal deal; free airside refill fountains are located near the gates."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.49",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots (£4.99–£5.99) is significantly cheaper than WHSmith (£6.49–£8.49) after security."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "Free drinking-water bottle refill stations are available airside near the departure gates (historically reported near Gate 14 and en route to Gates 21–29; follow updated signage after the terminal extension). Landside drinking water is limited to purchase.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits.",
+    "breakfastNotes": "Belfast International has no 24-hour dining outlets. Airside venues open around 04:00–04:30 to serve the early wave of easyJet, Ryanair, and Jet2 departures. Flax and Soda serves Belfast baps and soda bread benedicts, while Pret A Manger and Soul & Grain are quickest when queues build."
+  },
+  "faqs": [
+    {
+      "question": "How much is a pint of Guinness at Belfast International Airport?",
+      "answer": "A pint of Guinness at The Lagan Bar costs around £7.99–£8.49, and has been reported up to £9.43 at Northern Quarter Bar and Kitchen—making BFS one of the most expensive UK regional airports for a pre-flight pint."
+    },
+    {
+      "question": "What new restaurants opened at Belfast International Airport in 2026?",
+      "answer": "As part of its £100m redevelopment with SSP, Belfast International added Flax and Soda (serving Belfast baps, soda bread benedicts, and Knead Pizza), Pret A Manger, Soul & Grain, and The Shipyard Coffee Co., alongside an expanded Lagan Bar."
+    },
+    {
+      "question": "Are there free water refill stations at Belfast International Airport?",
+      "answer": "Yes. Bring an empty reusable bottle through security and look for the airside water refill fountains near the departure gates (such as near Gate 14 and towards Gates 21–29)."
+    },
+    {
+      "question": "Is there anywhere open 24 hours at Belfast International Airport?",
+      "answer": "No. There are no 24-hour food or drink outlets at Belfast International Airport, so passengers arriving overnight should bring snacks until airside cafés open from around 04:00."
+    }
+  ]
+}

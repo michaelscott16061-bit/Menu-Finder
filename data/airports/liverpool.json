@@ -1,0 +1,199 @@
+{
+  "slug": "liverpool",
+  "name": "Liverpool John Lennon Airport",
+  "shortName": "Liverpool",
+  "code": "LPL",
+  "city": "Liverpool / Merseyside",
+  "phase": 2,
+  "multiTerminal": false,
+  "lastVerified": "2026-12-27",
+  "summary": "Liverpool John Lennon Airport's compact single terminal underwent a major departure lounge overhaul in 2024–2025, introducing Monty's All Day Diner, botanical-themed Sable & Co Bar & Kitchen, and local craft-beer spot Tap & Brew alongside the refurbished Kissing Gate pub. Before security, Greggs and Starbucks provide quick, affordable stops for early flights and meeters.",
+  "quickFacts": {
+    "cheapestPint": "£6.40–£6.95 (The Kissing Gate & Tap & Brew; average ~£6.84)",
+    "cheapestPintNum": 6.4,
+    "cheapestBreakfast": "£11.95–£14.95 (Cooked breakfast at The Kissing Gate / Monty's Diner; Greggs landside rolls from ~£3.50)",
+    "cheapestBreakfastNum": 11.95,
+    "cheapestHotMeal": "£7.50 (Upper Crust filled baguette / Burger King meal)",
+    "cheapestHotMealNum": 7.5,
+    "cheapestMealDeal": "Boots (£4.99–£5.99) vs WHSmith (£6.49–£8.99)",
+    "cheapestMealDealNum": 4.99,
+    "open24h": "No 24-hour dining; airside pubs & cafés open from 04:00 (check day-by-day closing times), and landside Greggs opens from 06:00"
+  },
+  "airside": [
+    {
+      "name": "The Kissing Gate",
+      "category": "Pub",
+      "location": "Departure Lounge (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Opens from 04:00 daily (closing 20:00–00:00 depending on flight schedule); newly refurbished and ranked among the UK's top-rated airport pubs for pints and pub classics."
+    },
+    {
+      "name": "Monty's All Day Diner",
+      "category": "American Diner",
+      "location": "Departure Lounge (Lower Level)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": null,
+      "note": "Opened in January 2025; 1950s-style diner serving cooked breakfasts, smash burgers, hot dogs, pancakes, and milkshakes — great for families."
+    },
+    {
+      "name": "Sable & Co Bar & Kitchen",
+      "category": "Bar & Restaurant",
+      "location": "Departure Lounge (Upper Level)",
+      "priceTier": "£££",
+      "dietary": ["V", "VE", "GF"],
+      "restaurantSlug": null,
+      "note": "Botanical-themed sit-down restaurant and cocktail bar with panoramic airfield views, cooked breakfasts, and premium mains."
+    },
+    {
+      "name": "Tap & Brew",
+      "category": "Craft Beer Bar",
+      "location": "Departure Lounge (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V"],
+      "restaurantSlug": null,
+      "note": "Opens from 04:00 daily; pours local craft beers and IPAs from Birkenhead's Glen Affric Brewery alongside coffee and bar snacks."
+    },
+    {
+      "name": "Burger King",
+      "category": "Fast Food",
+      "location": "Departure Lounge (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "burger-king",
+      "note": "Flame-grilled Whoppers, chicken sandwiches, fries, and kids' meals."
+    },
+    {
+      "name": "Upper Crust",
+      "category": "Bakery & Sandwiches",
+      "location": "Departure Lounge (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "upper-crust",
+      "note": "Freshly baked filled baguettes, bacon rolls, and hot drinks ideal for taking onto Ryanair or easyJet flights."
+    },
+    {
+      "name": "SOHO Coffee Co.",
+      "category": "Coffee Shop",
+      "location": "Departure Lounge (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "soho-coffee",
+      "note": "Barista coffee, toasted wraps, pastries, and light breakfasts."
+    },
+    {
+      "name": "Starbucks (Airside)",
+      "category": "Coffee Shop",
+      "location": "Main Departure Lounge",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Opens early for pre-06:00 departures with coffee, paninis, and pastries."
+    },
+    {
+      "name": "Boots (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Departure Lounge",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "boots-meal-deal",
+      "note": "Best-value airside meal deal (£4.99–£5.99) plus travel essentials."
+    },
+    {
+      "name": "WHSmith (Airside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Departure Lounge (Lower Level)",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Books, magazines, snacks, and drinks; meal deals (£6.49–£8.99) carry a higher airport markup than Boots."
+    }
+  ],
+  "landside": [
+    {
+      "name": "Greggs",
+      "category": "Bakery",
+      "location": "Main Concourse, Before Security",
+      "priceTier": "£",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "greggs",
+      "note": "Opens from 06:00; cheapest hot breakfast rolls, bakes, and coffee at Liverpool Airport (solid food can be carried through security)."
+    },
+    {
+      "name": "Starbucks (Landside)",
+      "category": "Coffee Shop",
+      "location": "Main Concourse, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "starbucks",
+      "note": "Opens before 06:00 for early check-in coffee, pastries, and meeting arriving passengers."
+    },
+    {
+      "name": "WHSmith (Landside)",
+      "category": "Meal Deal & Grab-and-Go",
+      "location": "Main Concourse, Before Security",
+      "priceTier": "££",
+      "dietary": ["V", "VE"],
+      "restaurantSlug": "whsmith-meal-deal",
+      "note": "Convenience snacks, cold drinks, and newspapers before security."
+    }
+  ],
+  "benchmarks": [
+    {
+      "item": "Draught Pint (Pub/Bar)",
+      "airportPrice": "£6.40–£7.40",
+      "highStreetPrice": "£3.50–£5.80",
+      "markupNote": "No Wetherspoon at LPL, though The Kissing Gate and Tap & Brew are highly rated for pint quality around £6.40–£7.20."
+    },
+    {
+      "item": "Full English Breakfast",
+      "airportPrice": "£11.95–£15.50",
+      "highStreetPrice": "£6.50–£10.50",
+      "markupNote": "Sit-down breakfasts at The Kissing Gate, Monty's Diner, and Sable & Co run ~£12–£15.50; landside Greggs rolls from ~£3.50."
+    },
+    {
+      "item": "Regular Coffee (Latte/Americano)",
+      "airportPrice": "£3.70–£4.65",
+      "highStreetPrice": "£3.40–£4.15",
+      "markupNote": "Starbucks, SOHO Coffee, and Upper Crust add ~15–20% over high-street coffee prices."
+    },
+    {
+      "item": "500ml Bottled Water",
+      "airportPrice": "£2.20–£3.20",
+      "highStreetPrice": "£0.85–£1.20",
+      "markupNote": "Bring an empty reusable bottle through security and refill for free at the lower-level departure lounge fountains."
+    },
+    {
+      "item": "Airside Meal Deal",
+      "airportPrice": "£4.99–£8.99",
+      "highStreetPrice": "£3.60–£4.25",
+      "markupNote": "Boots airside (£4.99–£5.99) beats WHSmith (£6.49–£8.99) by £1.50–£3.00 per meal deal."
+    }
+  ],
+  "satelliteWarning": null,
+  "practicalNotes": {
+    "waterRefill": "Free drinking-water fountains are marked on Liverpool Airport's terminal map on the lower level of the departure lounge after security (near the gate areas). Bring an empty reusable bottle through security to refill before boarding.",
+    "securityFoodRule": "Solid food (sandwiches, pastries, crisps, fruit) can be carried through UK airport security in hand luggage; liquids, soups, yoghurts, and dips follow terminal liquid scanner limits (check Liverpool Airport's latest liquid limit before flying and pack to 100ml if unsure).",
+    "breakfastNotes": "The Kissing Gate and Tap & Brew open from 04:00 daily, and airside Starbucks opens before 06:00. Note that landside Greggs opens at 06:00, so passengers on 06:00–06:30 departures should grab breakfast after security at The Kissing Gate, Monty's Diner, Upper Crust, or Starbucks."
+  },
+  "faqs": [
+    {
+      "question": "What restaurants are after security at Liverpool John Lennon Airport?",
+      "answer": "After security, the two-level departure lounge features The Kissing Gate pub, Monty's All Day Diner (opened 2025), Sable & Co Bar & Kitchen (upper level with runway views), Tap & Brew craft beer bar, Burger King, Upper Crust, SOHO Coffee, and Starbucks."
+    },
+    {
+      "question": "Is there a Greggs at Liverpool Airport?",
+      "answer": "Yes — Greggs is located before security on the main concourse and opens from 06:00, making it the cheapest option for hot breakfast rolls and pastries before heading through security."
+    },
+    {
+      "question": "Where is the best place for a pre-flight pint at Liverpool Airport?",
+      "answer": "The Kissing Gate (recently refurbished) and Tap & Brew (pouring local Birkenhead beers from Glen Affric Brewery) are both open from 04:00 on the lower level of the departure lounge and rank among the UK's highest-rated airport pubs."
+    },
+    {
+      "question": "Can I refill a water bottle at Liverpool John Lennon Airport?",
+      "answer": "Yes — free drinking-water fountains are located on the lower level of the departure lounge after security. Carry an empty reusable bottle through screening and fill up before boarding."
+    }
+  ]
+}
