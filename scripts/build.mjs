@@ -9,6 +9,7 @@ const GUIDES_PATH = path.resolve('data/guides.json');
 const SUBPAGES_PATH = path.resolve('data/subpages.json');
 const MEAL_DEAL_TRACKER_PATH = path.resolve('data/meal-deal-tracker.json');
 const AIRPORTS_DIR = path.resolve('data/airports');
+const VENUES_DIR = path.resolve('data/venues');
 const PUBLIC_DIR = path.resolve('public');
 const DIST_DIR = path.resolve('dist');
 
@@ -91,8 +92,17 @@ const airports = fs.existsSync(AIRPORTS_DIR)
       .map((f) => JSON.parse(fs.readFileSync(path.join(AIRPORTS_DIR, f), 'utf8')))
       .sort((a, b) => (a.phase || 9) - (b.phase || 9) || a.name.localeCompare(b.name))
   : [];
+const sportsVenues = fs.existsSync(VENUES_DIR)
+  ? fs
+      .readdirSync(VENUES_DIR)
+      .filter((f) => f.endsWith('.json'))
+      .sort()
+      .map((f) => JSON.parse(fs.readFileSync(path.join(VENUES_DIR, f), 'utf8')))
+      .sort((a, b) => a.name.localeCompare(b.name))
+  : [];
 const subpageSitemapEntries = [];
 const airportSitemapEntries = [];
+const venueSitemapEntries = [];
 
 // Group cuisines
 const cuisineMap = new Map();
@@ -131,7 +141,7 @@ const VENUE_CATEGORY_SLUGS = new Set(VENUE_CATEGORY_ORDER);
 const VENUE_LABELS = {
   attractions: 'Attractions',
   cinemas: 'Cinemas',
-  venues: 'Arenas & Stadiums',
+  venues: 'Sports & Venues',
   travel: 'Trains & Ferries',
   'holiday-parks': 'Holiday Parks',
   entertainment: 'Bowling & Entertainment',
@@ -1392,7 +1402,7 @@ for (const r of restaurants) {
     : '';
 
   const locationsHtml =
-    r.locations?.summary || r.locations?.branches?.length
+    r.cuisineSlug !== 'venues' && (r.locations?.summary || r.locations?.branches?.length)
       ? `<section class="editorial-box" id="locations">
           <h2>${esc(r.name)} UK Locations</h2>
           ${r.locations.summary ? `<p>${linkText(r.locations.summary, usedUrls, r.cuisineSlug)}</p>` : ''}
@@ -1522,7 +1532,7 @@ for (const r of restaurants) {
             ${r.sections.map((sec) => `<li><a href="#${esc(sec.id)}">${esc(sec.title)}<span>${sec.items.length}</span></a></li>`).join('')}
             <li><a href="#dietary-summary">Dietary Summary<span>4</span></a></li>
             ${allFaqs.length ? `<li><a href="#faqs">FAQs<span>${allFaqs.length}</span></a></li>` : ''}
-            ${r.locations?.summary ? `<li><a href="#locations">UK Locations<span>→</span></a></li>` : ''}
+            ${locationsHtml ? `<li><a href="#locations">UK Locations<span>→</span></a></li>` : ''}
           </ul>
         </div>
 
@@ -2633,6 +2643,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
   };
 
   for (const v of venueCategories) {
+    if (v.slug === 'venues' && sportsVenues.length > 0) continue;
     const meta = VENUE_META[v.slug];
     if (!meta) continue;
     const canonicalPath = `/${v.slug}/`;
@@ -3702,6 +3713,609 @@ if (airports.length > 0) {
 }
 
 // =========================================================================
+// 6D. UK SPORTS & MAJOR EVENTS (/venues/, 5 sub-hubs, and individual venue pages)
+// =========================================================================
+if (sportsVenues.length > 0) {
+  const SPORT_SUBHUBS = [
+    {
+      slug: 'football',
+      name: 'Football Stadiums',
+      shortName: 'Football',
+      h1: 'Premier League & UK Football Stadium Pint & Pie Price Index',
+      title: 'UK Football Stadium Pint & Pie Prices (2026/27) | MenuFinder',
+      lead: (n) =>
+        `Compare matchday draught pint, pie, burger, tea, and early-bird concourse prices across ${n} UK football stadiums — updated for the 2026/27 season.`,
+      desc: (n) =>
+        `Compare 2026/27 Premier League & UK football stadium pint, pie, burger & soft drink prices across ${n} grounds including Anfield, Emirates, Old Trafford & Tottenham Hotspur Stadium.`,
+      seasonStamp: 'Prices checked for 2026/27 season',
+      pieLabel: 'Pie / Main',
+    },
+    {
+      slug: 'horse-racing',
+      name: 'Horse Racing',
+      shortName: 'Horse Racing',
+      h1: 'UK Racecourse Pint, Guinness & Champagne Price Index',
+      title: 'UK Racecourse Pint, Guinness & Food Prices (2026) | MenuFinder',
+      lead: (n) =>
+        `Compare race-day Guinness, draught lager, Champagne, Pimm's, pie, and picnic rules across ${n} flagship UK racecourses including Cheltenham, Aintree, and Ascot.`,
+      desc: (n) =>
+        `Compare 2026 UK racecourse Guinness, pint, Champagne & food prices at Cheltenham Festival, Aintree Grand National & Royal Ascot.`,
+      seasonStamp: 'Prices checked for 2026 racing calendar',
+      pieLabel: 'Pie / Main',
+    },
+    {
+      slug: 'rugby-and-national',
+      name: 'Rugby & National Stadiums',
+      shortName: 'Rugby & National',
+      h1: 'UK Rugby & National Stadium Pint & Food Price Index',
+      title: 'Twickenham, Wembley, Principality & Murrayfield Pint & Food Prices | MenuFinder',
+      lead: (n) =>
+        `Compare matchday pint, pie, burger, wine, and soft drink prices across ${n} iconic UK national & rugby stadiums: Twickenham, Wembley, Principality Stadium, and Murrayfield.`,
+      desc: (n) =>
+        `Compare 2026 matchday pint, pie, burger & drink prices at Allianz Stadium Twickenham, Wembley Stadium, Principality Stadium & Scottish Gas Murrayfield.`,
+      seasonStamp: 'Prices checked for 2026/27 internationals',
+      pieLabel: 'Pie / Burger',
+    },
+    {
+      slug: 'cricket',
+      name: 'Cricket Grounds',
+      shortName: 'Cricket',
+      h1: 'UK Test Cricket Ground Pint, Food & BYO Alcohol Price Index',
+      title: 'UK Cricket Ground Pint, Food & BYO Alcohol Rules (2026) | MenuFinder',
+      lead: (n) =>
+        `Compare Test match & T20 Blast pint prices, pies, street food, and bring-your-own food & alcohol rules across ${n} major UK cricket grounds.`,
+      desc: (n) =>
+        `Compare 2026 pint, pie, street food & BYO food/alcohol rules at Lord's, The Kia Oval, Emirates Old Trafford, Edgbaston, Headingley & Trent Bridge.`,
+      seasonStamp: 'Prices checked for 2026 Test & T20 season',
+      pieLabel: 'Pie / Main',
+    },
+    {
+      slug: 'major-events',
+      name: 'Major Events',
+      shortName: 'Major Events',
+      h1: 'UK Major Sporting Events Food & Pint Price Index',
+      title: 'Wimbledon, Ally Pally, Crucible & Silverstone Food & Pint Prices | MenuFinder',
+      lead: (n) =>
+        `Compare event-day pint, Pimm's, strawberries & cream, pitcher, and street-food prices across ${n} iconic annual UK sporting events.`,
+      desc: (n) =>
+        `Compare 2026 food & drink prices at Wimbledon, Alexandra Palace PDC World Darts, Crucible World Snooker & Silverstone British Grand Prix.`,
+      seasonStamp: 'Prices checked for 2026/27 event calendar',
+      pieLabel: 'Signature / Main',
+    },
+  ];
+
+  const subhubMap = new Map(SPORT_SUBHUBS.map((s) => [s.slug, s]));
+  const venuesByCat = new Map(SPORT_SUBHUBS.map((s) => [s.slug, []]));
+  for (const v of sportsVenues) {
+    if (venuesByCat.has(v.category)) venuesByCat.get(v.category).push(v);
+  }
+
+  const calcStats = (list) => {
+    const withPint = list.filter((v) => typeof v.quickFacts?.pintNum === 'number' && v.quickFacts.pintNum > 0);
+    const withPie = list.filter((v) => typeof v.quickFacts?.pieOrMainNum === 'number' && v.quickFacts.pieOrMainNum > 0);
+    const cheapestPint = [...withPint].sort((a, b) => a.quickFacts.pintNum - b.quickFacts.pintNum)[0] || null;
+    const priciestPint = [...withPint].sort((a, b) => b.quickFacts.pintNum - a.quickFacts.pintNum)[0] || null;
+    const avgPint = withPint.length
+      ? +(withPint.reduce((acc, v) => acc + v.quickFacts.pintNum, 0) / withPint.length).toFixed(2)
+      : null;
+    const cheapestPie = [...withPie].sort((a, b) => a.quickFacts.pieOrMainNum - b.quickFacts.pieOrMainNum)[0] || null;
+    const avgPie = withPie.length
+      ? +(withPie.reduce((acc, v) => acc + v.quickFacts.pieOrMainNum, 0) / withPie.length).toFixed(2)
+      : null;
+    return { cheapestPint, priciestPint, avgPint, cheapestPie, avgPie };
+  };
+
+  const renderVenueIndexTable = (list, pieHeader = 'Pie / Main') => {
+    const sorted = [...list].sort((a, b) => (a.quickFacts?.pintNum ?? 99) - (b.quickFacts?.pintNum ?? 99));
+    return `<div data-venue-index>
+      <div class="section__head" style="margin-bottom:16px">
+        <div>
+          <span class="eyebrow">Sortable Price Index</span>
+          <h2 class="section__title">Compare Pint, Food &amp; Tea Prices</h2>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <input type="search" data-vn-search placeholder="Filter venue, club or city..." aria-label="Filter venues" style="padding:8px 12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-card);min-width:210px">
+          <select data-vn-sort aria-label="Sort venues" style="padding:8px 12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-card);font-weight:600">
+            <option value="pint">Sort: Cheapest Pint</option>
+            <option value="pint-desc">Sort: Most Expensive Pint</option>
+            <option value="pie">Sort: Cheapest ${esc(pieHeader)}</option>
+            <option value="tea">Sort: Cheapest Tea / Soft</option>
+          </select>
+        </div>
+      </div>
+      <div class="data-table-wrap" style="margin-bottom:40px">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Venue / Club</th>
+              <th>Pint</th>
+              <th>${esc(pieHeader)}</th>
+              <th>Tea / Soft</th>
+              <th>Early-Bird / Deal?</th>
+              <th>Verified</th>
+            </tr>
+          </thead>
+          <tbody data-vn-tbody>
+            ${sorted
+              .map((v) => {
+                const qf = v.quickFacts || {};
+                const href = `/venues/${v.category}/${v.slug}/`;
+                return `<tr
+                  data-vn-row
+                  data-text="${esc(`${v.name} ${v.clubOrEvent || ''} ${v.city || ''} ${v.leagueOrType || ''}`)}"
+                  data-pint="${qf.pintNum ?? 99}"
+                  data-pie="${qf.pieOrMainNum ?? 99}"
+                  data-tea="${qf.teaOrSoftNum ?? 99}">
+                  <td>
+                    <a href="${href}" style="font-weight:700;color:var(--brand-emerald)">${esc(v.name)}</a>
+                    <div style="font-size:12px;color:var(--ink-muted)">${esc(v.clubOrEvent || v.leagueOrType || '')}${v.city ? ` · ${esc(v.city)}` : ''}</div>
+                  </td>
+                  <td class="mono"><strong>${typeof qf.pintNum === 'number' ? `£${qf.pintNum.toFixed(2)}` : 'TBC'}</strong></td>
+                  <td class="mono">${typeof qf.pieOrMainNum === 'number' ? `£${qf.pieOrMainNum.toFixed(2)}` : 'TBC'}</td>
+                  <td class="mono">${typeof qf.teaOrSoftNum === 'number' ? `£${qf.teaOrSoftNum.toFixed(2)}` : 'TBC'}</td>
+                  <td style="font-size:13px;color:var(--ink-secondary)">${esc(qf.earlyBirdDeal || 'Standard concourse')}</td>
+                  <td class="mono" style="font-size:12.5px">${formatShortMonthYear(v.lastVerified)}</td>
+                </tr>`;
+              })
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+    </div>`;
+  };
+
+  // 1. Build each of the 5 Sub-Hubs + their Individual 6-Block Venue Pages
+  for (const sh of SPORT_SUBHUBS) {
+    const list = venuesByCat.get(sh.slug) || [];
+    if (!list.length) continue;
+    const stats = calcStats(list);
+    const subPath = `/venues/${sh.slug}/`;
+
+    const subBody = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">MenuFinder</a><span>/</span><a href="/venues/">Sports &amp; Venues</a><span>/</span><span>${esc(sh.shortName)}</span>
+        </nav>
+        <div class="badges" style="margin-bottom:12px">
+          <span class="badge badge--tier">${esc(sh.name)} · ${list.length} UK Venues</span>
+          <time class="badge badge--verified" datetime="${esc(latestVerified)}">${esc(sh.seasonStamp)}</time>
+        </div>
+        <h1 class="page-band__title">${esc(sh.h1)}</h1>
+        <p class="page-band__lead">${esc(sh.lead(list.length))}</p>
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-card__label">Cheapest Pint</div>
+            <div class="kpi-card__val">${stats.cheapestPint ? `£${stats.cheapestPint.quickFacts.pintNum.toFixed(2)}` : 'TBC'}</div>
+            <div class="kpi-card__sub">${esc(stats.cheapestPint?.name || '')}</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Most Expensive Pint</div>
+            <div class="kpi-card__val">${stats.priciestPint ? `£${stats.priciestPint.quickFacts.pintNum.toFixed(2)}` : 'TBC'}</div>
+            <div class="kpi-card__sub">${esc(stats.priciestPint?.name || '')}</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Category Average Pint</div>
+            <div class="kpi-card__val">${stats.avgPint ? `£${stats.avgPint.toFixed(2)}` : 'TBC'}</div>
+            <div class="kpi-card__sub">Across ${list.length} tracked venues</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">Cheapest ${esc(sh.pieLabel)}</div>
+            <div class="kpi-card__val">${stats.cheapestPie ? `£${stats.cheapestPie.quickFacts.pieOrMainNum.toFixed(2)}` : 'TBC'}</div>
+            <div class="kpi-card__sub">${esc(stats.cheapestPie?.name || '')}</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        ${renderVenueIndexTable(list, sh.pieLabel)}
+
+        <div class="editorial-box">
+          <h2>Explore Other UK Sports &amp; Venue Price Indexes</h2>
+          <div class="subpage-tabs" style="margin-top:12px">
+            <a class="subpage-tab" href="/venues/">All Sports &amp; Venues</a>
+            ${SPORT_SUBHUBS.filter((x) => x.slug !== sh.slug)
+              .map((x) => `<a class="subpage-tab" href="/venues/${x.slug}/">${esc(x.name)} →</a>`)
+              .join('')}
+          </div>
+        </div>
+      </div>
+    </section>`;
+
+    writePage(
+      `venues/${sh.slug}/index.html`,
+      renderLayout({
+        title: sh.title,
+        description: sh.desc(list.length),
+        canonicalPath: subPath,
+        activeNav: 'venues',
+        modifiedTime: latestVerified,
+        jsonLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Sports & Venues', item: `${SITE_URL}/venues/` },
+              { '@type': 'ListItem', position: 3, name: sh.shortName, item: `${SITE_URL}${subPath}` },
+            ],
+          },
+        ],
+        bodyHtml: subBody,
+      })
+    );
+    venueSitemapEntries.push({ url: subPath, lastmod: latestVerified });
+
+    // Individual 6-Block Venue Pages (/venues/<cat>/<slug>/)
+    for (const v of list) {
+      const vPath = `/venues/${sh.slug}/${v.slug}/`;
+      const qf = v.quickFacts || {};
+      const verified = v.lastVerified || latestVerified;
+      const pintDiff =
+        typeof qf.pintNum === 'number' && typeof stats.avgPint === 'number'
+          ? +(qf.pintNum - stats.avgPint).toFixed(2)
+          : null;
+      const diffSentence =
+        pintDiff !== null
+          ? pintDiff < 0
+            ? `At £${qf.pintNum.toFixed(2)}, a draught pint at ${v.name} is £${Math.abs(pintDiff).toFixed(2)} cheaper than the ${sh.shortName} average (£${stats.avgPint.toFixed(2)}).`
+            : pintDiff > 0
+              ? `At £${qf.pintNum.toFixed(2)}, a draught pint at ${v.name} is £${pintDiff.toFixed(2)} above the ${sh.shortName} average (£${stats.avgPint.toFixed(2)}).`
+              : `At £${qf.pintNum.toFixed(2)}, a draught pint at ${v.name} sits right on the ${sh.shortName} average (£${stats.avgPint.toFixed(2)}).`
+          : `Compare ${v.name} concourse prices against the rest of our ${sh.name} index.`;
+
+      const validNearby = (v.nearbyChains || []).filter((n) => n.slug && restaurantBySlug.has(n.slug));
+
+      const vBody = `
+      <section class="page-band">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/">MenuFinder</a><span>/</span>
+            <a href="/venues/">Sports &amp; Venues</a><span>/</span>
+            <a href="${subPath}">${esc(sh.shortName)}</a><span>/</span>
+            <span>${esc(v.name)}</span>
+          </nav>
+          <div class="badges" style="margin-bottom:12px">
+            <a class="badge badge--tier" href="${subPath}">${esc(v.leagueOrType || sh.shortName)}${v.clubOrEvent ? ` · ${esc(v.clubOrEvent)}` : ''}</a>
+            <time class="badge badge--verified" datetime="${esc(verified)}">Prices verified ${formatMonthYear(verified)}</time>
+          </div>
+          <h1 class="page-band__title">${esc(v.name)} Food &amp; Drink Prices (Pint, Pie &amp; Concourse Guide)</h1>
+          <p class="page-band__lead">${esc(v.summary)}</p>
+
+          <!-- Block 1: Quick-Fact Summary Strip -->
+          <div class="kpi-strip">
+            <div class="kpi-card">
+              <div class="kpi-card__label">Draught Pint</div>
+              <div class="kpi-card__val kpi-card__val--sm">${esc(qf.pint || 'TBC')}</div>
+              <div class="kpi-card__sub">Concourse bar baseline</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-card__label">${esc(sh.pieLabel)}</div>
+              <div class="kpi-card__val kpi-card__val--sm">${esc(qf.pieOrMain || 'TBC')}</div>
+              <div class="kpi-card__sub">Standard kiosk food</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-card__label">Tea / Coffee / Soft Drink</div>
+              <div class="kpi-card__val kpi-card__val--sm">${esc(qf.teaOrSoft || 'TBC')}</div>
+              <div class="kpi-card__sub">Hot &amp; soft drink baseline</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-card__label">Payment &amp; Rules</div>
+              <div class="kpi-card__val kpi-card__val--sm">${esc(qf.paymentAndRules || 'Card Only')}</div>
+              <div class="kpi-card__sub">${esc(qf.earlyBirdDeal || 'Check gate times')}</div>
+            </div>
+          </div>
+
+          <div class="disclaimer-callout" role="note" aria-label="Venue pricing and allergy disclaimer">
+            <svg class="disclaimer-callout__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+            <div>
+              <span class="disclaimer-callout__label">Matchday Pricing, Dietary &amp; Allergy Disclaimer</span>
+              <p class="disclaimer-callout__text">
+                ${esc(v.dataSourceNote || 'Prices are compiled from current-season concourse boards, press surveys, and fan reports for reference only.')} Kiosk availability varies by stand and event. V/VE options cannot be guaranteed allergen-free or gluten-free in busy concourse kitchens — always confirm directly with kiosk staff before ordering.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container" style="max-width:960px">
+          <!-- Block 2: Core Concourse Price Table -->
+          <section class="menu-section" id="concourse-prices" style="margin-bottom:32px">
+            <div class="menu-section__head">
+              <h2 class="menu-section__title">${esc(v.name)} Concourse Food &amp; Drink Price Table</h2>
+              <span class="menu-section__count">${(v.prices || []).length} baseline items</span>
+            </div>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Item</th><th>Price</th><th>Notes / Serving Size</th></tr>
+                </thead>
+                <tbody>
+                  ${(v.prices || [])
+                    .map(
+                      (row) => `<tr>
+                        <td><strong>${esc(row.item)}</strong></td>
+                        <td class="mono"><strong>${esc(row.price)}</strong></td>
+                        <td style="font-size:13.5px;color:var(--ink-secondary)">${esc(row.notes || '—')}</td>
+                      </tr>`
+                    )
+                    .join('')}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Block 3: Price vs. Average Comparison Callout -->
+          <div class="caveat-callout" style="background:var(--brand-emerald-soft);border-color:rgba(27,94,63,0.28);border-left-color:var(--brand-emerald);margin-bottom:32px">
+            <h2 class="caveat-callout__title" style="color:var(--brand-emerald)">How ${esc(v.name)} Compares to the ${esc(sh.shortName)} Average</h2>
+            <p class="caveat-callout__text" style="color:var(--ink-primary)">
+              ${esc(diffSentence)} See the full <a class="inline-link" href="${subPath}">${esc(sh.name)} Pint &amp; Pie Price Index</a> or compare against high-street chains in our <a class="inline-link" href="/uk-menu-price-index/">UK Menu Price Index</a>.
+            </p>
+          </div>
+
+          <!-- Block 4: Matchday / Event-Day Practical Tips -->
+          ${
+            v.practicalTips?.length
+              ? `<section class="editorial-box" id="practical-tips" style="margin-bottom:32px">
+                  <h2>Matchday &amp; Event-Day Practical Tips at ${esc(v.name)}</h2>
+                  <ul>${v.practicalTips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
+                </section>`
+              : ''
+          }
+
+          <!-- Block 5: Nearby Pre-Match / Pre-Event Chain Links -->
+          ${
+            validNearby.length
+              ? `<section class="editorial-box" id="nearby-chains" style="margin-bottom:32px">
+                  <h2>Cheaper Pre-Match &amp; Pre-Event Chains Nearby</h2>
+                  <p>Want to beat stadium concourse prices before heading in? Check verified UK high-street menus for popular chains nearby:</p>
+                  <div class="deal-grid" style="margin-top:14px;margin-bottom:0">
+                    ${validNearby
+                      .map((n) => {
+                        const r = restaurantBySlug.get(n.slug);
+                        return `<a class="deal-card" href="/restaurants/${esc(r.slug)}/">
+                          <div class="deal-card__head">
+                            <h3 class="deal-card__title">${esc(r.name)}</h3>
+                            <span class="deal-card__price">${esc(r.typicalSpend)}</span>
+                          </div>
+                          <p class="deal-card__desc">${esc(n.note)}</p>
+                        </a>`;
+                      })
+                      .join('')}
+                  </div>
+                </section>`
+              : ''
+          }
+
+          <div class="editorial-box" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;margin-bottom:32px">
+            <div>
+              <strong style="color:var(--ink-primary)">Spotted a pint or pie price change at ${esc(v.name)}?</strong>
+              <span style="color:var(--ink-secondary);font-size:14px"> Verified ${formatDate(verified)} — flag an update in 5 seconds.</span>
+            </div>
+            <a class="btn btn--outline btn--sm" href="/submit/?chain=venues&amp;name=${encodeURIComponent(v.name)}">Flag a Price Change →</a>
+          </div>
+
+          <!-- Block 6: FAQ Block -->
+          ${
+            v.faqs?.length
+              ? `<section class="menu-section" id="faqs">
+                  <div class="menu-section__head">
+                    <h2 class="menu-section__title">${esc(v.name)} Food &amp; Drink FAQs</h2>
+                    <span class="menu-section__count">${v.faqs.length} questions</span>
+                  </div>
+                  <div class="faq-list">
+                    ${v.faqs
+                      .map(
+                        (f, idx) => `<details class="faq-item"${idx === 0 ? ' open' : ''}>
+                          <summary>${esc(f.question)}</summary>
+                          <p>${esc(f.answer)}</p>
+                        </details>`
+                      )
+                      .join('')}
+                  </div>
+                </section>`
+              : ''
+          }
+        </div>
+      </section>`;
+
+      const vTitleFull = `${v.name} Pint, Pie & Food Prices (2026/27) | MenuFinder`;
+      const vTitle = vTitleFull.length <= 68 ? vTitleFull : `${v.name} Food & Pint Prices (2026/27)`;
+      const vDesc = `${v.name}${v.clubOrEvent ? ` (${v.clubOrEvent})` : ''} concourse food & drink prices. Verified ${formatShortMonthYear(verified)}: pints ${qf.pint || 'TBC'}, ${sh.pieLabel.toLowerCase()} ${qf.pieOrMain || 'TBC'}, cashless & BYO rules.`;
+
+      writePage(
+        `venues/${sh.slug}/${v.slug}/index.html`,
+        renderLayout({
+          title: vTitle,
+          description: vDesc.slice(0, 160),
+          canonicalPath: vPath,
+          activeNav: 'venues',
+          modifiedTime: verified,
+          jsonLd: [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'WebPage',
+              name: vTitle,
+              url: `${SITE_URL}${vPath}`,
+              inLanguage: 'en-GB',
+              dateModified: verified,
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+                { '@type': 'ListItem', position: 2, name: 'Sports & Venues', item: `${SITE_URL}/venues/` },
+                { '@type': 'ListItem', position: 3, name: sh.shortName, item: `${SITE_URL}${subPath}` },
+                { '@type': 'ListItem', position: 4, name: v.name, item: `${SITE_URL}${vPath}` },
+              ],
+            },
+            ...(v.faqs?.length
+              ? [
+                  {
+                    '@context': 'https://schema.org',
+                    '@type': 'FAQPage',
+                    mainEntity: v.faqs.map((f) => ({
+                      '@type': 'Question',
+                      name: f.question,
+                      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+                    })),
+                  },
+                ]
+              : []),
+          ],
+          bodyHtml: vBody,
+        })
+      );
+      venueSitemapEntries.push({ url: vPath, lastmod: verified });
+    }
+  }
+
+  // 2. Master /venues/ Hub Page (Cross-Sport Price Index + 5 Sub-Hubs + Peak Calendar + Music Arenas)
+  const overallStats = calcStats(sportsVenues);
+  const musicArenas = restaurants.filter((r) => r.cuisineSlug === 'venues');
+  const peakEventsCalendar = [
+    { window: 'Dec – Jan', event: 'PDC World Darts Championship', venue: 'Alexandra Palace', href: '/venues/major-events/alexandra-palace/' },
+    { window: 'Feb – Mar', event: 'Six Nations Rugby', venue: 'Twickenham, Principality & Murrayfield', href: '/venues/rugby-and-national/' },
+    { window: 'Mar', event: 'Cheltenham Festival', venue: 'Cheltenham Racecourse', href: '/venues/horse-racing/cheltenham/' },
+    { window: 'Apr', event: 'Grand National', venue: 'Aintree Racecourse', href: '/venues/horse-racing/aintree/' },
+    { window: 'Apr – May', event: 'World Snooker Championship', venue: 'Crucible Theatre, Sheffield', href: '/venues/major-events/crucible-theatre/' },
+    { window: 'Jun', event: 'Royal Ascot', venue: 'Ascot Racecourse', href: '/venues/horse-racing/ascot/' },
+    { window: 'Jun – Jul', event: 'Wimbledon Championships', venue: 'All England Club', href: '/venues/major-events/wimbledon/' },
+    { window: 'Jul', event: 'British Grand Prix', venue: 'Silverstone Circuit', href: '/venues/major-events/silverstone/' },
+    { window: 'May – Sep', event: 'Test Cricket & T20 Blast', venue: "Lord's, Oval, Edgbaston & more", href: '/venues/cricket/' },
+    { window: 'Aug – May', event: 'Premier League Season', venue: 'All 20 Premier League Stadiums', href: '/venues/football/' },
+  ];
+
+  const masterVenuesBody = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">MenuFinder</a><span>/</span><span>Sports &amp; Venues</span>
+      </nav>
+      <div class="badges" style="margin-bottom:12px">
+        <span class="badge badge--tier">UK Sports &amp; Events Price Index · ${sportsVenues.length + musicArenas.length} Venues</span>
+        <time class="badge badge--verified" datetime="${esc(latestVerified)}">Updated for 2026/27 season</time>
+      </div>
+      <h1 class="page-band__title">UK Sports Stadium, Racecourse &amp; Event Food &amp; Pint Prices</h1>
+      <p class="page-band__lead">Compare matchday, race-day, and event-day pint, pie, Guinness, Pimm's, and burger prices across ${sportsVenues.length} UK football stadiums, racecourses, rugby/cricket grounds, and major sporting events — plus ${musicArenas.length} UK music arenas.</p>
+
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-card__label">Cheapest Stadium Pint</div>
+          <div class="kpi-card__val">${overallStats.cheapestPint ? `£${overallStats.cheapestPint.quickFacts.pintNum.toFixed(2)}` : 'TBC'}</div>
+          <div class="kpi-card__sub">${esc(overallStats.cheapestPint?.name || '')}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Most Expensive Pint</div>
+          <div class="kpi-card__val">${overallStats.priciestPint ? `£${overallStats.priciestPint.quickFacts.pintNum.toFixed(2)}` : 'TBC'}</div>
+          <div class="kpi-card__sub">${esc(overallStats.priciestPint?.name || '')}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">UK Sports Venue Avg Pint</div>
+          <div class="kpi-card__val">${overallStats.avgPint ? `£${overallStats.avgPint.toFixed(2)}` : 'TBC'}</div>
+          <div class="kpi-card__sub">Across ${sportsVenues.length} sports venues</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Cheapest Pie / Signature</div>
+          <div class="kpi-card__val">${overallStats.cheapestPie ? `£${overallStats.cheapestPie.quickFacts.pieOrMainNum.toFixed(2)}` : 'TBC'}</div>
+          <div class="kpi-card__sub">${esc(overallStats.cheapestPie?.name || '')}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head" style="margin-bottom:20px">
+        <div>
+          <span class="eyebrow">Browse by Sport &amp; Event</span>
+          <h2 class="section__title">UK Sports &amp; Major Event Price Hubs</h2>
+        </div>
+      </div>
+      <div class="cuisine-grid" style="margin-bottom:44px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))">
+        ${SPORT_SUBHUBS.map((sh) => {
+          const list = venuesByCat.get(sh.slug) || [];
+          const st = calcStats(list);
+          return `<a class="cuisine-card" href="/venues/${sh.slug}/">
+            <div class="cuisine-card__top"><span class="cuisine-card__count">${list.length} UK venues</span></div>
+            <div>
+              <h3 class="cuisine-card__title">${esc(sh.name)}</h3>
+              <div class="cuisine-card__meta">Avg pint ${st.avgPint ? `£${st.avgPint.toFixed(2)}` : 'TBC'} · from ${st.cheapestPint ? `£${st.cheapestPint.quickFacts.pintNum.toFixed(2)}` : 'TBC'}</div>
+            </div>
+            <span class="cuisine-card__arrow">View ${esc(sh.shortName)} Index →</span>
+          </a>`;
+        }).join('')}
+      </div>
+
+      ${renderVenueIndexTable(sportsVenues, 'Pie / Main')}
+
+      <div class="editorial-box" style="margin-bottom:44px">
+        <h2>UK Peak Sporting Calendar — When Event Food Prices Spike</h2>
+        <div class="data-table-wrap" style="margin-top:14px">
+          <table class="data-table">
+            <thead>
+              <tr><th>Peak Window</th><th>Major Event / Season</th><th>Venue(s)</th><th>Price Guide</th></tr>
+            </thead>
+            <tbody>
+              ${peakEventsCalendar
+                .map(
+                  (ev) => `<tr>
+                    <td class="mono"><strong>${esc(ev.window)}</strong></td>
+                    <td><strong>${esc(ev.event)}</strong></td>
+                    <td>${esc(ev.venue)}</td>
+                    <td><a href="${ev.href}" style="font-weight:700;color:var(--brand-emerald)">View Prices →</a></td>
+                  </tr>`
+                )
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      ${
+        musicArenas.length
+          ? `<div class="section__head" style="margin-bottom:20px">
+              <div>
+                <span class="eyebrow">Concert &amp; Live Entertainment</span>
+                <h2 class="section__title">UK Music Arena Concourse Pint &amp; Food Prices</h2>
+              </div>
+            </div>
+            <div class="cards-grid">${musicArenas.map(renderRestaurantCard).join('')}</div>`
+          : ''
+      }
+    </div>
+  </section>`;
+
+  writePage(
+    'venues/index.html',
+    renderLayout({
+      title: 'UK Sports Stadium, Racecourse & Event Food & Pint Prices (2026/27) | MenuFinder',
+      description: `Compare 2026/27 pint, pie, Guinness, Pimm's & burger prices across ${sportsVenues.length} UK football stadiums, racecourses, rugby/cricket grounds, major events & ${musicArenas.length} music arenas.`,
+      canonicalPath: '/venues/',
+      activeNav: 'venues',
+      modifiedTime: latestVerified,
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Sports & Venues', item: `${SITE_URL}/venues/` },
+          ],
+        },
+      ],
+      bodyHtml: masterVenuesBody,
+    })
+  );
+  venueSitemapEntries.unshift({ url: '/venues/', lastmod: latestVerified });
+}
+
+// =========================================================================
 // 7. UK MENU PRICE & CALORIE INDEX (/uk-menu-price-index/)
 // =========================================================================
 {
@@ -4361,7 +4975,9 @@ const sitemapEntries = [
   { url: '/', lastmod: latestVerified },
   { url: '/restaurants/', lastmod: latestVerified },
   { url: '/cuisines/', lastmod: latestVerified },
-  ...venueCategories.map((v) => ({ url: `/${v.slug}/`, lastmod: latestVerified })),
+  ...venueCategories
+    .filter((v) => !(v.slug === 'venues' && venueSitemapEntries.length > 0))
+    .map((v) => ({ url: `/${v.slug}/`, lastmod: latestVerified })),
   { url: '/uk-menu-price-index/', lastmod: latestVerified },
   { url: '/guides/', lastmod: latestVerified },
   { url: '/about/', lastmod: latestVerified },
@@ -4371,6 +4987,7 @@ const sitemapEntries = [
   { url: '/privacy-policy/', lastmod: latestVerified },
   ...foodCuisines.map((c) => ({ url: `/cuisines/${c.slug}/`, lastmod: latestVerified })),
   ...airportSitemapEntries,
+  ...venueSitemapEntries,
   ...restaurants.map((r) => ({ url: `/restaurants/${r.slug}/`, lastmod: r.lastVerified || latestVerified })),
   ...subpageSitemapEntries,
   ...guides.map((g) => ({ url: `/guides/${g.slug}/`, lastmod: g.published || latestVerified })),
@@ -4393,9 +5010,18 @@ ${airportSitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmo
   writePage('airport-sitemap.xml', airportSitemapXml);
 }
 
+if (venueSitemapEntries.length) {
+  const venueSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${venueSitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmod>${e.lastmod}</lastmod></url>`).join('\n')}
+</urlset>
+`;
+  writePage('venues-sitemap.xml', venueSitemapXml);
+}
+
 writePage(
   'robots.txt',
-  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n${airportSitemapEntries.length ? `Sitemap: ${SITE_URL}/airport-sitemap.xml\n` : ''}`
+  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n${airportSitemapEntries.length ? `Sitemap: ${SITE_URL}/airport-sitemap.xml\n` : ''}${venueSitemapEntries.length ? `Sitemap: ${SITE_URL}/venues-sitemap.xml\n` : ''}`
 );
 
 // Cloudflare Pages _redirects (preserve SEO for legacy long slugs, aliases + old cuisine hubs)
@@ -4416,6 +5042,21 @@ const redirectLines = [
         `/restaurants/${alias} /restaurants/${r.slug}/ 301`,
       ])
     ),
+  '# Migrated sports stadiums (moved from /restaurants/ to /venues/<sport>/)',
+  '/restaurants/anfield /venues/football/anfield/ 301',
+  '/restaurants/anfield/ /venues/football/anfield/ 301',
+  '/restaurants/old-trafford /venues/football/old-trafford/ 301',
+  '/restaurants/old-trafford/ /venues/football/old-trafford/ 301',
+  '/restaurants/tottenham-hotspur-stadium /venues/football/tottenham-hotspur-stadium/ 301',
+  '/restaurants/tottenham-hotspur-stadium/ /venues/football/tottenham-hotspur-stadium/ 301',
+  '/restaurants/emirates-stadium /venues/football/emirates-stadium/ 301',
+  '/restaurants/emirates-stadium/ /venues/football/emirates-stadium/ 301',
+  '/restaurants/wembley-stadium /venues/rugby-and-national/wembley-stadium/ 301',
+  '/restaurants/wembley-stadium/ /venues/rugby-and-national/wembley-stadium/ 301',
+  '/restaurants/allianz-stadium-twickenham /venues/rugby-and-national/allianz-stadium-twickenham/ 301',
+  '/restaurants/allianz-stadium-twickenham/ /venues/rugby-and-national/allianz-stadium-twickenham/ 301',
+  '/restaurants/principality-stadium /venues/rugby-and-national/principality-stadium/ 301',
+  '/restaurants/principality-stadium/ /venues/rugby-and-national/principality-stadium/ 301',
   '# Legacy cuisine hub redirects',
   '/cuisines/fast-food/ /cuisines/burgers-and-fast-food/ 301',
   '/cuisines/fast-food-and-burgers/ /cuisines/burgers-and-fast-food/ 301',

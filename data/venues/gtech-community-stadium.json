@@ -1,0 +1,49 @@
+{
+  "slug": "gtech-community-stadium",
+  "name": "Gtech Community Stadium",
+  "clubOrEvent": "Brentford",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "London",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official Brentford FC 2026/27 food & drink menu and offers, plus Daily Mirror Aug 2026 survey",
+  "summary": "Gtech Community Stadium is one of the best-value Premier League grounds in London, with regular draught pints around £6.00 and pies at £5.95 — beating the capital's pricier rivals. Brentford's official 2026/27 early-bird window drops all draught beers, canned alcohol, pies, sausage rolls, and burgers to £4.50 for the first 30 minutes after turnstiles open.",
+  "quickFacts": {
+    "pint": "£6.00 (Standard) · £4.50 (Early Bird)",
+    "pintNum": 6.0,
+    "pieOrMain": "£5.95 (Pie) · £4.50 (Early Bird)",
+    "pieOrMainNum": 5.95,
+    "teaOrSoft": "£2.50+ (Tea/Coffee) · £1.75–£1.95 (Early Bird Soft Drink)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Only · Small clear water bottles allowed for fountains; no outside food",
+    "earlyBirdDeal": "£4.50 draught beers, pies, sausage rolls & burgers; £1.75–£1.95 soft drinks (first 30 mins after turnstiles open)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£6.00", "notes": "Includes London Pride Lager (new for 2026/27) & Grolsch; £4.50 during 30-min early-bird window" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "£6.00+", "notes": "Guinness, cider & Fuller's ales available; £4.50 during early-bird window" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at Four Corners Bars & Griffin Kitchen" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Canned wines & pre-mixed spirit cans (£4.50 for bottled/canned alcohol in early-bird window)" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£5.95 (Pie)", "notes": "Pies, sausage rolls & burgers drop to £4.50 during early-bird window; guest caterers include Brilliant by Dipna & Samosa Direct" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Loaded fries (new for 2026/27), samosas & confectionery stocked across stands" },
+    { "item": "Tea / Coffee", "price": "£2.50+", "notes": "Caffè Nero Aroma coffee & hot drinks; doughnut + hot or soft drink bundle £6.50 in selected areas" },
+    { "item": "Soft Drink / Bottled Water", "price": "£1.75–£1.95 (Early Bird)", "notes": "Standard matchday soft drink prices TBC; free water fountains around the ground for small clear non-glass bottles" },
+    { "item": "Venue Special / Bundle", "price": "£9.95 (Pint & Pie/Roll)", "notes": "All-matchday bundles: Pint & sausage roll or vegan pie £9.95, Burger & soft drink £9.00, Burger & Lech can £11.50, Family hotdog & soft drink £7.50, Confectionery & soft drink £3.90" }
+  ],
+  "practicalTips": [
+    "Use the BeeOrder service in the Brentford FC app (up to 9 hours before kick-off) to pre-order items from guest caterers like Brilliant by Dipna or Samosa Direct and collect them in your own stand.",
+    "Turnstiles open 90 minutes before kick-off — arrive in the first 30 minutes for £4.50 pints and mains, and note that The Dugout stays open for at least an hour post-match with discounted food and drink.",
+    "V / VE options: Vegan pies, vegan hot dogs, plant-based burgers, vegetarian samosas, and Indian dishes from Brilliant by Dipna are available across all stands (always confirm ingredients at the kiosk — no allergen/gluten-free guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "costa-coffee", "note": "Kew Bridge and Chiswick High Road both have Costa Coffee branches within a 10–15 minute walk." },
+    { "slug": "mcdonalds", "note": "Chiswick High Road / Gunnersbury area offers McDonald's roughly 15 minutes away." },
+    { "slug": "pret-a-manger", "note": "Chiswick High Road Pret is a convenient stop if travelling via Gunnersbury or Chiswick Park." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Gtech Community Stadium?", "answer": "A standard draught pint costs around £6.00 at Gtech Community Stadium in 2026/27, but drops to £4.50 during Brentford's 30-minute early-bird window (90 to 60 minutes before kick-off)." },
+    { "question": "Can you bring your own food and drink into Gtech Community Stadium?", "answer": "Outside food and alcohol are not permitted, though Brentford allows fans to bring small clear non-glass bottles to refill at the free water fountains inside the stadium. Bags must be smaller than a 10L rucksack (34cm x 24cm x 11cm) and there is no bag storage." },
+    { "question": "Is Gtech Community Stadium cashless?", "answer": "Yes. Gtech Community Stadium is 100% cashless across all food kiosks, bars, self-service screens, and programme sellers, accepting contactless cards, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Gtech Community Stadium?", "answer": "Yes. For 30 minutes after general-admission turnstiles open (90 to 60 minutes before kick-off), all draught beers, bottled/canned alcoholic drinks, pies, sausage rolls, and burgers are £4.50, and soft drinks are £1.75–£1.95. All-matchday combos such as a pint and vegan pie or sausage roll for £9.95 also run." }
+  ]
+}

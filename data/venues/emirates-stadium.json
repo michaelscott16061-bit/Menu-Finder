@@ -1,0 +1,49 @@
+{
+  "slug": "emirates-stadium",
+  "name": "Emirates Stadium",
+  "clubOrEvent": "Arsenal",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "London",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official Arsenal '1886 By Arsenal' 2026/27 offers, press-surveyed & fan-reported concourse prices",
+  "summary": "Emirates Stadium sits near the top of the Premier League price table, with a standard draught pint at £6.80–£7.00 and matchday pies starting at £6.95 (well above the ~£6.20 pint and ~£5.75 pie league averages). However, Arsenal's 'Fans First' early-bird window cuts selected draught pints to £4.50 for the first 60 minutes after turnstiles open, offering strong value for supporters who arrive early.",
+  "quickFacts": {
+    "pint": "£6.80 (Camden Hells / Asahi / Meantime)",
+    "pintNum": 6.8,
+    "pieOrMain": "£6.95 (Matchday Pie)",
+    "pieOrMainNum": 6.95,
+    "teaOrSoft": "£3.20–£3.80 (Tea/Coffee) · £3.80–£4.50 (Soft Drink)",
+    "teaOrSoftNum": 3.5,
+    "paymentAndRules": "Card Only · No outside food/drink",
+    "earlyBirdDeal": "Fans First: £4.50 selected pints & £10.50 pie/main + beer combo (first 60 mins after gates open)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£6.80–£7.00", "notes": "Camden Hells, Asahi Super Dry & Meantime Dial Lager; £4.50 during Fans First early-bird hour; 4-pint deal £26.00" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "£6.50–£6.80", "notes": "Guinness, Cornish Orchards, Magners & Camden Pale Ale / Meantime Anytime IPA (£4.50 Fans First)" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£5.00–£5.80", "notes": "Chilled alcohol-free lager available across Lower & Upper Tier bars" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "£7.50–£8.80", "notes": "Single-serve wine & pre-mixed spirit cans; 2 x 250ml PET wine cans £9.50 all matchday" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£6.95–£9.00", "notes": "Willy's Pies from £6.95 (up to £8.85 gourmet/Champion's Pie), Highbury Hot Dog £6.00–£7.00, burgers £8.00–£9.00" },
+    { "item": "Chips / Side", "price": "£4.00–£4.80", "notes": "Hot salted concourse chips; hot pretzels £4.00" },
+    { "item": "Tea / Coffee", "price": "£3.20–£3.80", "notes": "Tea, coffee, hot chocolate & Bovril at concourse kiosks and coffee carts" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.80–£4.50", "notes": "Bottled water (500ml) £2.80–£3.20; 500ml soft drinks £3.80–£4.50" },
+    { "item": "Venue Special / Bundle", "price": "£12.00 (Pie & Beer)", "notes": "GA all-matchday combos: Pie & Beer £12.00 (£10.50 Fans First), Pie & Soft Drink £10.00, Pizza/Hot Dog & Beer £14.00, Burger, Chips & Beer £17.50, Kids Combo £7.95" }
+  ],
+  "practicalTips": [
+    "Arrive when turnstiles open (typically 2 hours before kick-off) to catch the 60-minute 'Fans First' window for £4.50 pints (Asahi, Meantime, Guinness, Cornish Orchards) and £10.50 pie-and-pint combos.",
+    "Use the Boxbar self-service pouring units or the two Amazon Just Walk Out stores on Level 0 (Guinness & Asahi) to skip traditional kiosk queues at half-time.",
+    "V / VE options: Plant-based burgers, falafel wraps, vegetarian Willy's Pies, and margherita pizza are stocked across general concourses (always confirm ingredients at the kiosk — no allergen/gluten-free guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Coronet on Holloway Road is a large Wetherspoon pub roughly 10 minutes on foot from the stadium." },
+    { "slug": "greggs", "note": "Holloway Road branch near Nag's Head is ideal for budget sausage rolls and bakes before kick-off." },
+    { "slug": "nandos", "note": "Holloway Road Nando's sits about 10 minutes west of the Emirates for sit-down pre-match food." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Emirates Stadium?", "answer": "A standard draught pint such as Camden Hells, Asahi Super Dry, or Meantime Dial Lager costs £6.80–£7.00 during regular matchday service in 2026/27. Under Arsenal's 'Fans First' early-bird deal (first 60 minutes after gates open), selected draught pints drop to £4.50, and a 4-pint bundle is £26.00." },
+    { "question": "Can you bring your own food and drink into Emirates Stadium?", "answer": "No outside food or drink is permitted into Emirates Stadium, except for essential medical or dietary requirements. Bags must not exceed A4 size, and alcohol cannot be taken into the seating bowl in view of the pitch during men's fixtures." },
+    { "question": "Is Emirates Stadium cashless?", "answer": "Yes. Emirates Stadium is 100% cashless across all kiosks, Boxbar self-service units, and Just Walk Out stores, accepting contactless cards, chip-and-pin, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Emirates Stadium?", "answer": "Yes. Arsenal's 'Fans First' offer runs for 60 minutes after turnstiles open (and at selected late bars for 60 minutes post-match), with £4.50 pints of Asahi, Meantime, Guinness, and Cornish Orchards plus £10.50 GA food-and-beer combos." }
+  ]
+}

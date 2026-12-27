@@ -1,0 +1,49 @@
+{
+  "slug": "anfield",
+  "name": "Anfield",
+  "clubOrEvent": "Liverpool",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "Liverpool",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Oct–Dec 2026 Anfield concourse menu boards & press-surveyed 2026/27 Premier League pricing",
+  "summary": "Anfield offers some of the best baseline matchday value in the Premier League: a standard draught pint of Carlsberg (3.4% ABV) costs £4.90 and a classic matchday pie is £4.95, keeping a pint-and-pie combo under £10 all matchday. Upgrading to Birrificio Angelo Poretti (£7.50) or Guinness (£6.50) pushes drink costs closer to London levels, while hot drinks and Bovril sit at £3.25.",
+  "quickFacts": {
+    "pint": "£4.90 (Carlsberg 3.4%) · £6.50–£7.50 (Guinness / Poretti)",
+    "pintNum": 4.9,
+    "pieOrMain": "£4.95 (Matchday Pie)",
+    "pieOrMainNum": 4.95,
+    "teaOrSoft": "£3.25 (Tea/Coffee/Bovril) · £3.20–£4.80 (Soft Drink)",
+    "teaOrSoftNum": 3.25,
+    "paymentAndRules": "Card Only · Sealed 500ml water allowed",
+    "earlyBirdDeal": "None published (baseline £4.90 Carlsberg pint & £4.95 pie all matchday)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£4.90–£7.50", "notes": "Carlsberg Danish Pilsner (3.4% ABV) £4.90 — one of the cheapest PL pints; Birrificio Angelo Poretti (4.8% ABV) £7.50" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "£5.50–£6.50", "notes": "Draught apple or fruit cider £5.50–£6.20; Guinness (4.1% ABV) £6.50" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Carlsberg 0.0% stocked at selected concourse bars; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "£7.00–£8.00", "notes": "Single-serve house wine (11% ABV) £7.00; Arrowtown Vodka & Soda £7.90; pre-mixed spirit cans £7.50–£8.00" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£4.95–£8.00", "notes": "Matchday Pie (scouse, steak, chicken balti, or veg) £4.95; Sausage Roll or Cheese & Onion Roll £4.50; burger/hot dog £6.50–£8.00" },
+    { "item": "Chips / Side", "price": "£3.50–£4.50", "notes": "Hot salted concourse chips £3.50–£4.50; Real Crisps £2.90; Doogle's Donut £4.50; chocolate bar £3.50" },
+    { "item": "Tea / Coffee", "price": "£3.25", "notes": "Tea, coffee, hot chocolate, and Bovril all flat-priced at £3.25 across concourse kiosks" },
+    { "item": "Soft Drink / Bottled Water", "price": "£3.00–£4.80", "notes": "Bottled water £3.00; soft drinks £3.20 (kids), £4.00 (small), £4.80 (regular); Lucozade £4.20" },
+    { "item": "Venue Special / Bundle", "price": "£9.85 (Carlsberg + Pie)", "notes": "Carlsberg pint (£4.90) + Matchday Pie (£4.95) totals £9.85 without needing a timed early-bird window" }
+  ],
+  "practicalTips": [
+    "Stick to Carlsberg (£4.90) rather than Poretti (£7.50) to save £2.60 per pint — a Carlsberg and a Scouse or Steak pie comes in at £9.85.",
+    "Supporters are permitted to bring a single sealed plastic bottle of water up to 500ml through Anfield turnstiles, saving £3.00 on concourse water.",
+    "V / VE options: Vegetarian matchday pies, £4.50 cheese-and-onion rolls, chips, crisps, and Doogle's doughnuts are widely stocked, with plant-based items at selected kiosks (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "greggs", "note": "Branches on Walton Breck Road / County Road and in Liverpool city centre for budget pre-match bakes." },
+    { "slug": "jd-wetherspoon", "note": "The Richard John Blackler by Lime Street Station is a convenient pre-match stop before catching the 917 matchday bus." },
+    { "slug": "mcdonalds", "note": "Great Homer Street and Walton Road branches sit a short drive or bus hop from Anfield." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Anfield?", "answer": "A standard draught pint of Carlsberg (3.4% ABV) at Anfield costs £4.90 — one of the cheapest pints in the Premier League. Guinness is £6.50, draught cider is £5.50–£6.20, and a premium pint of Poretti (4.8% ABV) costs £7.50." },
+    { "question": "Can you bring your own food and drink into Anfield?", "answer": "Supporters may bring one sealed plastic bottle of water (up to 500ml) into Anfield, alongside essential medical or dietary items. Other outside food and drink is not permitted, and alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is Anfield cashless?", "answer": "Yes. Anfield is 100% cashless across all concourse food kiosks, bars, and retail outlets, accepting contactless cards, chip-and-pin, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Anfield?", "answer": "Liverpool does not run a timed early-bird concourse drink discount, as baseline Carlsberg pints (£4.90) and pies (£4.95) are already among the lowest-priced in the Premier League all matchday." }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "st-james-park",
+  "name": "St James' Park",
+  "clubOrEvent": "Newcastle United",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "Newcastle upon Tyne",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official NUFC 2026/27 Food & Drink Hub & press-surveyed 2026/27 prices (Daily Mirror Aug 2026 / Football Ground Guide Dec 2026)",
+  "summary": "St James' Park charges around £5.85 for a standard draught pint and £6.10 for a matchday pie in 2026/27 surveys, with hot drinks around £3.00. Crucially, Newcastle United runs one of the best early-bird deals in the Premier League: 25% off all food and drink for the first 30 minutes after turnstiles open, plus local matchday specials like Breakfast Stotties and Sunday Dinner Pork Loaded Fries.",
+  "quickFacts": {
+    "pint": "£5.85 (Press-surveyed Pint · ~£4.39 Early Bird)",
+    "pintNum": 5.85,
+    "pieOrMain": "£6.10 (Matchday Pie)",
+    "pieOrMainNum": 6.1,
+    "teaOrSoft": "£3.00 (Tea/Coffee)",
+    "teaOrSoftNum": 3,
+    "paymentAndRules": "Card Only · No outside food/drink",
+    "earlyBirdDeal": "25% off all food & drink for the first 30 minutes after turnstiles open"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.85", "notes": "Daily Mirror Aug 2026 survey figure; drops 25% (~£4.39) during the 30-minute Early Bird window; self-service pouring units in North/South Lower & Bar 1892" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider, stout, and local ales served across concourses (25% off during Early Bird); exact 2026/27 prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free beer stocked at designated concourse bars; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wine and spirit mixers stocked across bars; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£6.10 (Pie)", "notes": "Matchday pie £6.10 (Daily Mirror Aug 2026 survey); Breakfast Stotties (early kick-offs), burgers & hot dogs also stocked (prices TBC)" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Chips, Sunday Dinner Pork Loaded Fries (Sunday fixtures), and artisan doughnuts / traybakes stocked; standalone prices TBC" },
+    { "item": "Tea / Coffee", "price": "£3.00", "notes": "Football-Stadiums.co.uk guide via FGG index; Newcastle also offers a traybake + hot drink meal deal in 2026/27" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Cold soft drinks and bottled water stocked at all concourse kiosks; exact 2026/27 prices not published" },
+    { "item": "Venue Special / Bundle", "price": "25% Off Early Bird", "notes": "Official NUFC Early Bird: 25% off all food & drink purchases for the first 30 minutes after turnstiles open; plus sweet bake + hot drink combo" }
+  ],
+  "practicalTips": [
+    "Enter as soon as turnstiles open to claim Newcastle's official 25% Early Bird discount on all food and drink for the first 30 minutes.",
+    "Use the self-service drink dispensing units in the North Stand Lower (near Access 10), South Stand Lower (near Access 1), and Bar 1892 to skip bar queues.",
+    "St James' Park sits right in Newcastle city centre — bags larger than A4 are not permitted and there is no bag storage at the ground.",
+    "V / VE options: Vegetarian and halal food choices are available across concourse kiosks alongside plant-based snacks, though options vary by stand (check NUFC's Food & Drink Availability Map and verify allergens at the counter)."
+  ],
+  "nearbyChains": [
+    { "slug": "nandos", "note": "Located inside The Gate on Newgate Street, just a 3-minute walk from the Gallowgate End." },
+    { "slug": "greggs", "note": "Newcastle is Greggs' hometown — multiple branches on Grainger Street and Eldon Square sit within 5 minutes of the ground." },
+    { "slug": "jd-wetherspoon", "note": "The Mile Castle on Westgate Road and The Five Swans near Haymarket are both within an 8-minute walk." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at St James' Park?", "answer": "A standard draught pint at St James' Park was surveyed at £5.85 for the 2026/27 season, dropping by 25% (to around £4.39) during Newcastle United's official 30-minute Early Bird window after turnstiles open." },
+    { "question": "Can you bring your own food and drink into St James' Park?", "answer": "No. Newcastle United's official policy states that supporters are not permitted to bring outside food or drink into St James' Park (except for essential medical or dietary needs), and alcohol cannot be taken into the seating bowl during men's fixtures." },
+    { "question": "Is St James' Park cashless?", "answer": "Yes. Concourse catering kiosks, self-service bar units, and hospitality areas across St James' Park operate cashlessly via contactless card, Apple Pay, or Google Pay." },
+    { "question": "Are there early-bird drink deals at St James' Park?", "answer": "Yes. Newcastle United offers 25% off all food and drink purchases across concourse kiosks for the first 30 minutes after turnstiles open." }
+  ]
+}

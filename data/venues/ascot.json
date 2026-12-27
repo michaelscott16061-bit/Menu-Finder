@@ -1,0 +1,50 @@
+{
+  "slug": "ascot",
+  "name": "Ascot Racecourse",
+  "clubOrEvent": "Royal Ascot",
+  "category": "horse-racing",
+  "leagueOrType": "Flat Horse Racing",
+  "city": "Ascot, Berkshire",
+  "peakSeason": "Jun (Royal Ascot)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "2025/2026 Royal Ascot bar price reports (William Hill / Express / Mirror) & official Ascot Picnic Policy",
+  "summary": "Royal Ascot combines luxury Champagne bars (Moët 750ml around £105–£125 and magnums £210–£250) with general-admission draught pints from £7.00 (Grolsch) to £7.80 (Guinness/Peroni) and Pimm's jugs around £39.50–£41.00. Crucially, Windsor and Heath Enclosure ticket holders can bring a substantial picnic hamper plus one 750ml bottle of Champagne or sparkling wine per adult.",
+  "quickFacts": {
+    "pint": "£7.00–£7.80 (Grolsch £7.00 · Guinness/Peroni £7.80)",
+    "pintNum": 7.0,
+    "pieOrMain": "£11.00–£16.50 (Street Food Burger / Fish & Chips)",
+    "pieOrMainNum": 12.5,
+    "teaOrSoft": "£3.50–£4.50 (Lavazza Coffee / Tea)",
+    "teaOrSoftNum": 3.5,
+    "paymentAndRules": "Card Preferred · BYO picnic + 1x 750ml fizz pp in Windsor & Heath Enclosures ONLY (no beer/spirits/Pimm's)",
+    "earlyBirdDeal": "Windsor & Heath Enclosure BYO picnic + 1 bottle of sparkling wine/Champagne per adult saves £60+ on bar spend"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£7.00–£7.80", "notes": "Grolsch £7.00 (cheapest pint), Asahi £7.20, Peroni £7.80 across general enclosure bars" },
+    { "item": "Guinness / Cider / Ale (Pint)", "price": "£7.50–£7.80", "notes": "Meantime Pale Ale £7.50; Guinness and draught cider £7.80" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£5.50–£6.50", "notes": "Alcohol-free lager and zero-ABV options across grandstand and Village bars" },
+    { "item": "Pimm's / Wine / Champagne", "price": "£39.50–£41.00 (Jug) / £75–£125 (Champagne)", "notes": "Pimm's / Royal Ascot Blush jug £39.50–£41.00; cocktails £14.00; wine bottles £30–£45 (Whispering Angel £75); Moët Champagne ~£105–£125" },
+    { "item": "Street Food / Deli Main", "price": "£9.50–£16.50", "notes": "Village & Windsor Enclosure street-food burgers, pies, fish & chips, and hand-carved sandwiches" },
+    { "item": "Chips / Bakery Snack", "price": "£4.50–£6.50", "notes": "Seasoned fries, deli snacks, and Lavazza café cakes across enclosures" },
+    { "item": "Tea / Coffee", "price": "£3.50–£4.50", "notes": "Lavazza Tierra Café coffees, teas, and hot chocolate" },
+    { "item": "Soft Drink / Bottled Water", "price": "£3.00–£4.20", "notes": "Chilled soft drinks and still/sparkling water (free water points on course)" },
+    { "item": "Venue Special (Afternoon Tea)", "price": "£35.00–£60.00+", "notes": "Bandstand Tea Room curated Royal Ascot Afternoon Tea (served from 2pm; enclosure-dependent)" }
+  ],
+  "practicalTips": [
+    "In the Windsor Enclosure and Heath Enclosure only, pack a substantial picnic in a hamper or cool bag plus 1x 750ml bottle of Champagne or sparkling wine per adult (18+) — beer, cider, spirits, fortified wine, and Pimm's are strictly confiscated at the gates.",
+    "Ascot operates a picnic-blanket-only policy (no fold-away chairs or tables unless pre-approved for medical access); picnics are NOT allowed inside the Queen Anne, Village, or Royal Enclosures.",
+    "Grolsch (£7.00) and Asahi (£7.20) are 60p–80p cheaper per pint than Peroni or Guinness (£7.80) at general admission bars.",
+    "V / VE options: Village Enclosure street-food pop-ups, Windsor deli stalls, and Lavazza cafés offer vegetarian wraps, plant-based burgers, smoothies, and vegan cakes (confirm allergens directly with stall staff — no cross-contamination guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "costa-coffee", "note": "Ascot High Street branch is a 5-minute walk from the racecourse gates for morning coffee and breakfast." },
+    { "slug": "pizza-express", "note": "Nearby Sunningdale and Windsor branches offer reliable pre- or post-racing dining away from course crowds." },
+    { "slug": "jd-wetherspoon", "note": "The King and Castle in Windsor is a popular budget stop for racegoers travelling via Windsor or staying nearby." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint of beer and a jug of Pimm's at Royal Ascot?", "answer": "Draught pints at Royal Ascot range from £7.00 for Grolsch and £7.20 for Asahi to £7.50 for Meantime Pale Ale and £7.80 for Guinness, Peroni, or cider. A sharing jug of Pimm's or Royal Ascot Blush costs around £39.50–£41.00, and cocktails are £14.00." },
+    { "question": "Which enclosures allow picnics and own alcohol at Royal Ascot?", "answer": "During Royal Ascot, picnics are permitted in the Windsor Enclosure and Heath Enclosure ONLY (brought in a hamper or cool bag/box). Each adult (18+) with a substantial picnic may bring one 750ml bottle of Champagne or sparkling wine; beer, cider, spirits, and Pimm's are strictly banned." },
+    { "question": "How much is Champagne at Royal Ascot?", "answer": "House Champagne bottles typically start from £75–£85, while a 750ml bottle of Moët & Chandon sits around £105–£125 (with 1500ml magnums priced at £210–£250)." },
+    { "question": "Can you bring fold-up chairs for a picnic at Ascot?", "answer": "No. Ascot enforces a picnic-blanket-only policy across the course; fold-away chairs are only permitted with prior medical accessibility approval." }
+  ]
+}

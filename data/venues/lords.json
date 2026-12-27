@@ -1,0 +1,50 @@
+{
+  "slug": "lords",
+  "name": "Lord's Cricket Ground",
+  "clubOrEvent": "MCC / Middlesex CCC (England Test Matches, Vitality Blast & The Hundred)",
+  "category": "cricket",
+  "leagueOrType": "UK Test Cricket Ground",
+  "city": "London",
+  "peakSeason": "May–Sep (Test & T20 Blast)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official Lord's 2025/2026 matchday guides & Ground Regulations, plus 2026 fan-reported General Admission & Members' bar prices; unverified concourse item prices marked TBC",
+  "summary": "Lord's Cricket Ground is uniquely famous as the only international cricket venue in the world where adult spectators can bring their own alcohol to Test matches and ODIs (1×750ml bottle of wine/Champagne or 2×500ml cans/bottles of beer or cider per person). Inside the ground, Asahi UK became the beer partner for 2026 with General Admission draught pints starting from £6.80, alongside Goddard's pie & mash, E8 Fish, burgers, and self-checkout kiosks in the Nursery Ground Food Village.",
+  "quickFacts": {
+    "pint": "From £6.80 (GA: Peroni / London Pride; Members ~£5.50)",
+    "pintNum": 6.8,
+    "pieOrMain": "TBC (Goddard's Pie & Mash, E8 Fish & burgers in Food Village)",
+    "pieOrMainNum": null,
+    "teaOrSoft": "TBC (Filipa's Café & concourses · 25 free water fountains)",
+    "teaOrSoftNum": null,
+    "paymentAndRules": "Card Only · BYO food & alcohol (Tests/ODIs: 750ml wine or 2×500ml beer/cider; no GA BYO alcohol for T20/Hundred)",
+    "earlyBirdDeal": "Filipa's Café (Indoor Cricket Centre) Blast combos: Beer & a bite £8.00 / Beer & a toastie £11.00 (2025); MCC Members get discounted bar rates"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "From £6.80", "notes": "2026 Asahi UK range (Peroni, London Pride Lager) starts from £6.80 in General Admission; Members' bars from ~£5.50; reusable cup scheme applies" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "£6.80–£8.00", "notes": "Fuller's London Pride cask/keg ale & Guinness (fan-reported up to ~£8.00 for Guinness in GA stands)" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Low- and no-alcohol draught and bottled options stocked across concourse bars and the Majestic wine bar" },
+    { "item": "Wine (175ml) / Spirit & Mixer", "price": "TBC", "notes": "Majestic Wine Bar behind the Warner Stand serves sparkling, white, red, rosé & 0.0% wines; BYO 750ml wine/Champagne permitted on Test/ODI days" },
+    { "item": "Pie / Burger / Hot Dog", "price": "TBC", "notes": "Goddard's traditional London pie & mash, cheeseburgers, Chicken Caesar Burgers & hog roasts in the Nursery Ground Food Village" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "E8 Fish (sustainably sourced fish & chips) and loaded fries (peri chicken or pulled pork with cheese) in the Food Village" },
+    { "item": "Tea / Coffee", "price": "TBC", "notes": "Barista coffee & grab-and-go bites at Filipa's Café (Indoor Cricket Centre), HOAM café & concourse kiosks" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks at self-checkout Food Village kiosks; 25 free drinking-water fountains around the ground for refillable bottles" },
+    { "item": "Venue Special / Bundle", "price": "£8.00–£11.00 (Blast) / £110 (Afternoon Tea)", "notes": "Filipa's Blast combos £8.00 (Beer & bite) / £11.00 (Beer & toastie); Thomas Lord Restaurant Brunch & Lord's Afternoon Tea with Champagne £110 pp" }
+  ],
+  "practicalTips": [
+    "Use the iconic BYO allowance on Test, ODI, and County Championship days: each adult may bring 1×750ml bottle of wine/Champagne OR 2×500ml cans/bottles of beer/cider OR 2×330ml premixed aperitifs (no spirits or >16% ABV) — note this does NOT apply to general admission at Vitality Blast T20 or The Hundred.",
+    "Head to the Nursery Ground Food Village self-checkout kiosks to beat Lunch and Tea interval queues, and bring a refillable bottle for the 25 free water fountains.",
+    "Lord's is a cashless venue across all bars and food units; MCC Members receive discounted bar pricing inside Members' areas.",
+    "V / VE options: Plant-based mains, non-fish dishes at E8 Fish, vegetarian pies, and vegan snacks are available across the Food Village and Filipa's Café (always check unit allergen signage on the day)."
+  ],
+  "nearbyChains": [
+    { "slug": "gails-bakery", "note": "GAIL's Bakery on St John's Wood High Street (~5 mins walk) is ideal for grabbing picnic pastries, sourdough sandwiches, and coffee before entering via Grace Gate." },
+    { "slug": "pizza-express", "note": "PizzaExpress on St John's Wood High Street (~5 mins walk) offers reliable sit-down pre- or post-match dining." },
+    { "slug": "pret-a-manger", "note": "Pret A Manger on St John's Wood High Street (~6 mins walk) is a convenient stop for matchday picnic sandwiches and cold drinks." }
+  ],
+  "faqs": [
+    { "question": "Can you bring your own alcohol into Lord's Cricket Ground?", "answer": "Yes — for Test matches, ODIs, and County Championship fixtures, Lord's is the only international cricket ground in the world allowing adult spectators to bring either 1×750ml bottle of wine/Champagne, 2×500ml cans/bottles of beer or cider, or 2×330ml premixed aperitifs per person (max 16% ABV; no spirits). General admission spectators cannot bring alcohol to Vitality Blast T20 or The Hundred matches." },
+    { "question": "How much is a pint at Lord's Cricket Ground?", "answer": "For the 2026 season (following Asahi UK's partnership), Lord's confirmed General Admission draught pints start from £6.80, with premium pours such as Guinness reported around £8.00 and MCC Members' bars starting around £5.50." },
+    { "question": "Can you bring your own food and picnic into Lord's?", "answer": "Yes. Spectators are welcome to bring their own food, picnic hampers, and non-alcoholic drinks into Lord's on all matchdays, and there are 25 free water refill fountains around the ground." },
+    { "question": "Is Lord's Cricket Ground cashless?", "answer": "Yes. Bars, concourse stalls, and the Nursery Ground Food Village self-checkout kiosks operate cashless card and mobile payments." }
+  ]
+}

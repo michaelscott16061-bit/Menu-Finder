@@ -1,0 +1,50 @@
+{
+  "slug": "crucible-theatre",
+  "name": "Crucible Theatre",
+  "clubOrEvent": "World Snooker Championship",
+  "category": "major-events",
+  "leagueOrType": "World Snooker Championship",
+  "city": "Sheffield",
+  "peakSeason": "Apr–May (World Snooker Championship)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official Sheffield Theatres Crucible Kitchen 2025/26 café menu & Crucible theatre bar pricing",
+  "summary": "Sheffield's intimate 980-seat Crucible Theatre offers some of the most reasonable refreshments of any major UK sporting event during the World Snooker Championship. Crucible Kitchen serves £2.50 tea, £3.30–£3.50 coffees, and £3.50–£5.00 breakfast rolls, while the theatre bars pour draught pints around £5.80–£6.50 and let spectators pre-order mid-session interval drinks.",
+  "quickFacts": {
+    "pint": "£5.80–£6.50 (Draught Lager / Local Ale)",
+    "pintNum": 6.0,
+    "pieOrMain": "£6.50–£9.50 (Crucible Kitchen Sandwich / Hot Lunch)",
+    "pieOrMainNum": 7.5,
+    "teaOrSoft": "£2.50 (Tea) · £3.30–£3.50 (Coffee)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Preferred · No outside food/drink · No eating in auditorium during play",
+    "earlyBirdDeal": "Pre-order mid-session interval drinks at the foyer bar before play to beat the 15-minute interval rush"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.80–£6.50", "notes": "Chilled draught lager at Crucible Theatre foyer and upper bars" },
+    { "item": "Local Ale / Cider (Pint)", "price": "£5.50–£6.40", "notes": "Yorkshire/Sheffield craft ales and draught cider stocked at theatre bars" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£4.50–£5.00", "notes": "Alcohol-free bottled beer and low-alcohol options at main foyer bars" },
+    { "item": "Wine (175ml) / Spirit & Mixer", "price": "£6.80–£8.50", "notes": "House red, white, and rosé wine by the glass or single spirit & mixer (pre-orderable for intervals)" },
+    { "item": "Breakfast Roll / Hot Lunch", "price": "£3.50–£9.50", "notes": "Crucible Kitchen bacon/sausage roll £4.00 (vegan sausage £3.50, bacon & sausage £5.00); deli sandwiches & hot lunches £6.50–£9.50" },
+    { "item": "Cakes / Interval Ice Cream", "price": "£3.00–£4.00", "notes": "Brownies, scones & cakes £3.00–£3.50; locally produced Yorkshire ice cream tubs £3.50–£4.00" },
+    { "item": "Tea / Coffee", "price": "£2.50–£3.80", "notes": "Tea £2.50, Espresso £3.00, Americano/Flat White £3.30, Latte/Cappuccino £3.50, Mocha £3.80" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.50–£3.50", "notes": "Bottled water, fruit juices, and chilled soft drinks at café and bar counters" },
+    { "item": "Venue Special / Dining", "price": "£30.00 (3-Course Dining)", "notes": "Crucible Kitchen soup + sandwich upgrade (+£3.00) or pre-show 3-course dining package (£30.00 on selected evenings)" }
+  ],
+  "practicalTips": [
+    "Pre-order your mid-session interval drink at the theatre bar before entering the auditorium — the 15-minute break between frames 4 and 5 creates heavy foyer queues.",
+    "Hot food, noisy wrappers, and glassware cannot be taken into the snooker auditorium during live play; finish snacks in the foyer or during the interval.",
+    "Because the Crucible sits right on Tudor Square in central Sheffield, you can step out between afternoon and evening sessions to dozens of pubs and cafés within 2–3 minutes.",
+    "V / VE options: Crucible Kitchen stocks clearly labelled vegan sausage rolls (£3.50), vegan scones (£3.50), lemon drizzle cake (VE), and vegan/gluten-free brownies (£3.00–£3.50) — always confirm allergens with staff."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Benjamin Huntsman on Cambridge Street is a 3-minute walk from Tudor Square for budget pints and meals between snooker sessions." },
+    { "slug": "greggs", "note": "Fargate and High Street branches sit 2 minutes away for quick coffee and savoury bakes before morning sessions." },
+    { "slug": "pizza-express", "note": "St Paul's Square / Devonshire Street is a short 4-minute walk for sit-down dining between afternoon and evening play." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at the Crucible Theatre during the World Snooker Championship?", "answer": "Theatre bar draught pints at the Crucible typically cost £5.80–£6.50, with local ales and ciders from £5.50–£6.40 — significantly cheaper than London arenas and major football stadiums." },
+    { "question": "Can you bring your own food and drink into the Crucible Theatre?", "answer": "No. Sheffield Theatres terms state that only food and drink purchased on the premises may be consumed inside the Crucible, and eating or rustling wrappers inside the auditorium during live snooker play is not permitted." },
+    { "question": "How much is tea, coffee, and food at Crucible Kitchen?", "answer": "Crucible Kitchen serves tea for £2.50, Americano or flat white for £3.30, latte or cappuccino for £3.50, bacon or sausage rolls for £4.00 (vegan sausage £3.50), and cakes/brownies for £3.00–£3.50." },
+    { "question": "Can you pre-order interval drinks at the World Snooker Championship?", "answer": "Yes. Spectators can pre-order mid-session interval drinks and snacks at the Crucible bars before the session starts to avoid queuing during the short break after frame four." }
+  ]
+}

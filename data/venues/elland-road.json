@@ -1,0 +1,49 @@
+{
+  "slug": "elland-road",
+  "name": "Elland Road",
+  "clubOrEvent": "Leeds United",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "Leeds",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Club-confirmed 2026/27 pint, pie & tea prices (Football Ground Guide Dec 2026) & official Leeds United Dec 2026 matchday notices",
+  "summary": "Elland Road pairs a mid-to-upper Premier League pint price (£6.50 club-confirmed for 2026/27) with one of the best-value pies in the top flight at £4.50 and hot drinks at £3.00. Leeds United also occasionally brings back its viral 'Meal Deal 1' (a pint and a bag of crisps for £4.50, excluding Moretti and Guinness) on selected festive fixtures, and rolled out gluten-free pies, chips, and gravy stadium-wide in December 2026.",
+  "quickFacts": {
+    "pint": "£6.50 (Club-confirmed Draught Pint)",
+    "pintNum": 6.5,
+    "pieOrMain": "£4.50 (Matchday Pie)",
+    "pieOrMainNum": 4.5,
+    "teaOrSoft": "£3.00 (Tea/Coffee)",
+    "teaOrSoftNum": 3,
+    "paymentAndRules": "Card Only · No outside food/drink",
+    "earlyBirdDeal": "Selected fixtures only: 'Meal Deal 1' (£4.50 pint + crisps, excl. Moretti & Guinness)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£6.50", "notes": "Club-confirmed 2026/27 pint price (Heineken, Amstel, Birra Moretti stocked); £4.50 with crisps on selected Meal Deal 1 fixtures" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Guinness, cider, and Theakston Pale Ale stocked across concourses; individual 2026/27 prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "0.0% alcohol-free lager stocked at stadium bars; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wine and spirit cans available at concourse kiosks; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£4.50 (Pie)", "notes": "Club-confirmed 2026/27 matchday pie £4.50 (among the cheapest in the PL); burgers, hot dogs & seasonal loaded fries also sold (prices TBC)" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Chips and gravy (now including gluten-free options across all areas) and crisps stocked; standalone prices TBC" },
+    { "item": "Tea / Coffee", "price": "£3.00", "notes": "Club-confirmed 2026/27 tea/coffee price across Elland Road concourses" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Cold soft drinks and bottled water stocked at all concourse kiosks; exact 2026/27 prices not published" },
+    { "item": "Venue Special / Bundle", "price": "£4.50 (Meal Deal 1)", "notes": "Promotional/festive fixtures only: pint (excl. Moretti & Guinness) + bag of crisps for £4.50 in home areas and Billy's Bar (not on pre-order screens)" }
+  ],
+  "practicalTips": [
+    "Check Leeds United's official matchday supporter notice before kick-off to see if 'Meal Deal 1' (£4.50 pint + crisps) is running in home concourses and Billy's Bar for your fixture.",
+    "Elland Road is cashless inside the turnstiles, though external matchday programme sellers (£4) may take cash only; bags are strictly capped at A4 with no bag storage.",
+    "V / VE options: Vegetarian pies and veggie burgers are stocked across concourses, and Leeds expanded gluten-free pies, chips, and gravy to all areas in December 2026 (vegan options remain more limited; always check ingredients at the kiosk)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Located on Elland Road / Beeston near the stadium and at White Rose Shopping Centre for quick pre-match food." },
+    { "slug": "greggs", "note": "Leeds Railway Station and city-centre branches are ideal before boarding the R2 matchday shuttle bus from Sovereign Street." },
+    { "slug": "jd-wetherspoon", "note": "The Cuthbert Brodrick and The Hedley Verity in Leeds city centre are popular pre-match stops before heading to Beeston." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Elland Road?", "answer": "Leeds United confirmed a standard 2026/27 matchday pint price of £6.50 at Elland Road concourse bars. On selected festive fixtures, the club's promotional 'Meal Deal 1' offers a pint (excluding Moretti and Guinness) and a bag of crisps for £4.50." },
+    { "question": "Can you bring your own food and drink into Elland Road?", "answer": "No outside food or drink is permitted into Elland Road, except for essential medical or dietary requirements. Bags must not exceed A4 size (297mm x 210mm), and alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is Elland Road cashless?", "answer": "Yes. All food and drink outlets inside Elland Road are strictly cashless and accept card or contactless payments only (external matchday programmes at £4 are often cash-only)." },
+    { "question": "Are there early-bird drink deals at Elland Road?", "answer": "Leeds United does not run a permanent weekly early-bird discount, but periodically revives 'Meal Deal 1' (£4.50 for a pint and a bag of crisps, excluding Moretti and Guinness) on selected fixtures from concourse opening until kick-off/half-time." }
+  ]
+}

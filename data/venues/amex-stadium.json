@@ -1,0 +1,49 @@
+{
+  "slug": "amex-stadium",
+  "name": "Amex Stadium",
+  "clubOrEvent": "Brighton & Hove Albion",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "Brighton",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Press-surveyed 2026/27 prices (Daily Mirror Aug 2026 / Zable Aug 2026) & Amex Card Member concessions offer",
+  "summary": "Brighton's American Express Stadium (Amex Stadium) is widely praised for its local Piglets Pantry pies and Harvey's cask ale, with 2026/27 draught pints surveyed at £5.80–£5.90 — slightly below the Premier League average. Award-winning concourse pies average £6.10, and enrolled American Express cardholders can claim 10% back in statement credits on eligible concessions.",
+  "quickFacts": {
+    "pint": "£5.90 (Harvey's Ale / Heineken / Draught)",
+    "pintNum": 5.9,
+    "pieOrMain": "£6.10 (Piglets Pantry Pie)",
+    "pieOrMainNum": 6.1,
+    "teaOrSoft": "£2.10+ (Tea/Coffee) · Soft Drink TBC",
+    "teaOrSoftNum": 2.1,
+    "paymentAndRules": "Card Only · No outside food/drink (A4 bag limit)",
+    "earlyBirdDeal": "10% statement credit for enrolled Amex Card Members on eligible food & drink"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.80–£5.90", "notes": "Heineken & standard draught lagers surveyed at £5.80–£5.90 in Aug 2026" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "£5.90+", "notes": "Local Sussex Harvey's Best Bitter hand-pulled cask ale & Dark Star ales alongside cider and stout" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Heineken 0.0 and alcohol-free options stocked at concourse bars and The Terrace" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wines and ready-to-drink spirit cans available on concourses" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£6.10 (Pie)", "notes": "Famous Piglets Pantry pies (Steak & Harvey's Ale, Chicken Balti, rotating guest specials) plus burgers & hot dogs" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Concourse snacks, crisps & sides available; check kiosk boards on matchday" },
+    { "item": "Tea / Coffee", "price": "£2.10+", "notes": "Ground guide lists tea/coffee from £2.10 (subject to 2026/27 kiosk updates)" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Chilled soft drinks and bottled water stocked at all concourse kiosks" },
+    { "item": "Venue Special / Bundle", "price": "Rotating Guest Pie", "notes": "Fixture-specific Piglets Pantry guest pies (e.g. cottage pie, corned beef hash, sweet potato) & The Terrace Heineken Fanzone" }
+  ],
+  "practicalTips": [
+    "Stay behind for 20–30 minutes after full-time at The Terrace (Heineken Fanzone, open to home and away fans) to grab a pint and let the 30–50 minute Falmer train platform queue die down.",
+    "Remember your Premier League match ticket includes free train and bus travel within Brighton's Travel Zone from 3.5 hours before kick-off until 3.5 hours after full-time, so eating in central Brighton before taking the 9-minute train to Falmer is easy.",
+    "V / VE options: Piglets Pantry stocks vegan pies (such as sweet potato or vegan curry fillings) alongside vegetarian options across concourses (always confirm ingredients at the kiosk — no allergen/gluten-free guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Bright Helm near Brighton Station is a quick pre-train stop before using your free matchday rail travel to Falmer." },
+    { "slug": "greggs", "note": "Multiple Brighton city centre branches near the station are handy before boarding the Falmer train." },
+    { "slug": "nandos", "note": "Central Brighton branches on Duke Street and Brighton Marina are popular for pre- or post-match meals." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Amex Stadium?", "answer": "In 2026/27 press surveys (Daily Mirror / Zable), a standard draught pint at the Amex Stadium costs £5.80–£5.90, including local Harvey's cask ale and Heineken draught options." },
+    { "question": "Can you bring your own food and drink into Amex Stadium?", "answer": "Outside food, bottles, and alcohol are not permitted into the Amex Stadium except for medical or infant dietary needs. Bags over A4 size must be left at the South East entrance bag drop for £7.50." },
+    { "question": "Is Amex Stadium cashless?", "answer": "Yes. Every concourse kiosk, bar, and outlet at The Terrace is 100% cashless, accepting contactless cards, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Amex Stadium?", "answer": "Rather than a fixed early-bird pint discount, eligible American Express Card Members can enrol for 10% back in statement credits on qualifying stadium food and drink purchases, and concourse bars open two hours before kick-off." }
+  ]
+}

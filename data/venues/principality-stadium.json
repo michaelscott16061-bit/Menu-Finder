@@ -1,0 +1,50 @@
+{
+  "slug": "principality-stadium",
+  "name": "Principality Stadium",
+  "clubOrEvent": "Welsh Rugby Union (WRU)",
+  "category": "rugby-and-national",
+  "leagueOrType": "International Rugby Union & Major Events",
+  "city": "Cardiff",
+  "peakSeason": "Feb–Mar (Six Nations) & Nov (Autumn Internationals)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "2026 Aramark UK Principality Stadium concourse refresh, WRU rugby matchday deals & WalesOnline event bar price audits",
+  "summary": "Principality Stadium overhauled its catering in 2026 with Aramark UK, rolling out self-pour eBars on Levels 3, 4, and 6 and Wales' first checkout-free concourse stores. On Welsh rugby matchdays, fans can grab a locally crafted Celtic Welsh pie and pint bundle for £13.50 (standalone pints £6.80–£7.80), though major non-rugby boxing and concert nights carry peak event tariffs up to £9.50–£9.95 a pint.",
+  "quickFacts": {
+    "pint": "£6.80–£7.80 (Rugby) · up to £9.95 (Major Concerts/Boxing)",
+    "pintNum": 7.2,
+    "pieOrMain": "£5.50–£6.50 (Celtic Welsh Pie) · £13.50 (Pie & Pint)",
+    "pieOrMainNum": 6.0,
+    "teaOrSoft": "£3.20–£3.80 (Tea/Coffee) · £4.00–£4.20 (Pepsi)",
+    "teaOrSoftNum": 3.5,
+    "paymentAndRules": "Card Only · Alcohol allowed in seats (rugby) · Bars close 15 mins into 2nd half (WRU matches)",
+    "earlyBirdDeal": "Welsh rugby matchday bundle: Locally crafted Celtic Welsh Pie + Pint for £13.50"
+  },
+  "prices": [
+    { "item": "Draught Lager / Ale (Pint)", "price": "£6.80–£9.50", "notes": "Amstel or Welsh Brains SA from £6.80 on rugby matchdays; up to £9.50 on major concert/boxing nights (half pint £4.75)" },
+    { "item": "Guinness / Cider (Pint)", "price": "£6.80–£9.95", "notes": "Strongbow / Dark Fruits from £6.80; Guinness £7.20–£7.80 on rugby days (up to £9.95 at blockbuster events)" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£6.00–£9.20", "notes": "Heineken 0.0 (330ml) and Guinness 0.0 (440ml) stocked across concourse bars" },
+    { "item": "Wine / Spirit & Mixer", "price": "£8.00–£13.00", "notes": "House wine (187ml) £8.00–£11.50; Hensol Gin & Tonic, Rum & Cola, Jack Daniel's & Cola, or AU Vodka cans £8.50–£13.00" },
+    { "item": "Pie / Chicken Tenders / Burger", "price": "£5.50–£12.50", "notes": "Celtic Welsh pie £5.50–£6.50; burger/hot dog £7.50–£10.50; Salt & Chilli Chicken Tenders with Chippy Lane Curry Sauce £10.50–£12.50" },
+    { "item": "Chips / Sharing Tray", "price": "£4.00–£8.00", "notes": "Salted chips £4.00–£5.00; loaded nachos or spiced samosa chaat £6.50–£8.00; Planet Doughnut £4.00–£5.00" },
+    { "item": "Tea / Coffee / Bovril", "price": "£3.20–£3.80", "notes": "Freshly brewed tea, coffee, hot chocolate, and Bovril across concourse kiosks" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.80–£4.20", "notes": "Bottled water (500ml) £2.80–£3.20 (free water stations inside); Pepsi Max / 7UP £4.00; Pepsi Original £4.20" },
+    { "item": "Venue Special / Rugby Combo", "price": "£13.50 (Pie & Pint)", "notes": "Welsh rugby matchday deal: chunky steak, chicken, or vegan parsnip Celtic Welsh Pie + pint of Guinness, lager, or cider" }
+  ],
+  "practicalTips": [
+    "Get your final round before half-time ends: during Welsh Rugby Union matches, all food and drink outlets close 15 minutes into the second half.",
+    "Use the self-pour eBars on Levels 3, 4, and 6 or the 'Now in a Minute' checkout-free concourse stores to skip traditional bar queues.",
+    "Because Principality Stadium sits right in Cardiff city centre (5 minutes from Cardiff Central), St Mary Street and Westgate Street pubs and chains are metres from the gates.",
+    "V / VE options: The £13.50 pie-and-pint deal includes a plant-based parsnip Celtic Welsh Pie, alongside vegan burgers, samosa chaat, and chips (always confirm allergens at kiosks — no gluten-free guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Prince of Wales on St Mary Street is a 3-minute walk from the stadium and one of Cardiff's biggest pre-match rugby pubs." },
+    { "slug": "greggs", "note": "St Mary Street and Queen Street branches are 2–3 minutes away for cheap hot bakes before kick-off." },
+    { "slug": "nandos", "note": "The Brewery Quarter and St David's branches sit within 4 minutes' walk of Westgate Street." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Principality Stadium in 2026?", "answer": "On Welsh rugby matchdays, standalone pints sit around £6.80–£7.80 (with a £13.50 Celtic Welsh pie-and-pint deal). At major standalone boxing and concert events, pints can rise to £9.50 for Amstel/Strongbow/Brains SA and £9.95 for Guinness." },
+    { "question": "When do bars close during rugby matches at Principality Stadium?", "answer": "During Welsh Rugby Union fixtures, all food and drink outlets inside Principality Stadium close 15 minutes into the second half, though free drinking water stations remain available." },
+    { "question": "Can you take pints to your seat at Principality Stadium?", "answer": "Yes. At rugby union internationals, spectators are permitted to bring pints and drinks into the seating bowl (subject to stadium alcohol-free family zones)." },
+    { "question": "Can you bring your own food and drink into Principality Stadium?", "answer": "No. Outside food and drink containers are not permitted through turnstiles (except for medical or infant needs), though free drinking water stations operate throughout the concourses." }
+  ]
+}

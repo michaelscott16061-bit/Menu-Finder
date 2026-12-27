@@ -1,0 +1,50 @@
+{
+  "slug": "aintree",
+  "name": "Aintree Racecourse",
+  "clubOrEvent": "Randox Grand National Festival",
+  "category": "horse-racing",
+  "leagueOrType": "National Hunt Horse Racing",
+  "city": "Liverpool",
+  "peakSeason": "Apr (Grand National Festival)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "April 2026 Liverpool Echo Grand National bar price audit & official Jockey Club Aintree value offers",
+  "summary": "Aintree Racecourse charges flat £7.80 draught pints (Madrí Excepcional, Guinness, Aspall Cyder, and Rekorderlig) during the Randox Grand National Festival, with Prosecco at £46.00 and Bernard Remy Champagne at £89.00. Early arrivals get a standout 20% discount on all food and drink during the first hour after gates open, plus £10 off Prosecco on Ladies Day and Champagne on Grand National Day.",
+  "quickFacts": {
+    "pint": "£7.80 (Guinness / Madrí / Aspall Cyder)",
+    "pintNum": 7.8,
+    "pieOrMain": "£7.00 (Pie) · £11.00–£14.50 (Fish & Chips / Burger)",
+    "pieOrMainNum": 7.0,
+    "teaOrSoft": "£3.20–£4.20 (Tea/Coffee) · £2.80–£4.00 (Soft Drink)",
+    "teaOrSoftNum": 3.5,
+    "paymentAndRules": "Card Preferred · No outside food/drink · Picnics not permitted",
+    "earlyBirdDeal": "20% off all food & drink for the first hour after gates open + £10 off Prosecco (Ladies Day) & Champagne (National Day)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£7.80", "notes": "Madrí Excepcional draught pint £7.80 (330ml bottles/cans Pravha, Madrí, Peroni GF, Doom Bar £7.30)" },
+    { "item": "Guinness / Cider (Pint)", "price": "£7.80", "notes": "Guinness draught, Aspall Suffolk Cyder, and Rekorderlig Strawberry & Lime all £7.80 (stalls vary ±50p)" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£4.40–£6.00", "notes": "Madrí Excepcional 0.0% (538ml) £4.40; Guinness 0.0 (500ml) £6.00" },
+    { "item": "Wine / Cocktails / Bubbles", "price": "£9.50 (Wine) / £46.00 (Prosecco)", "notes": "House wine (187.5ml) £9.50; single spirits from £6.75; cocktails £13.00; Prosecco £46.00; Bernard Remy Champagne £89.00" },
+    { "item": "Pie / Fish & Chips / Burger", "price": "£6.50–£14.50", "notes": "Hot racecourse pies £6.50–£7.50; traditional fish & chips, gourmet burgers, and street food £10.50–£14.50" },
+    { "item": "Chips / Side", "price": "£4.50–£5.50", "notes": "Hot salted chips and savoury sides across grandstand and Festival Zone units" },
+    { "item": "Tea / Coffee", "price": "£3.20–£4.20", "notes": "Freshly brewed tea, barista coffee, and hot chocolate at mobile cafés and concourses" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.80–£4.00", "notes": "Chilled bottled soft drinks and water; complimentary tap water available at bars" },
+    { "item": "Venue Special / Early Bird", "price": "20% Off (1st Hour)", "notes": "20% off all food & drink for 60 mins after gates open; £10 off Prosecco (Ladies Day) & Champagne (National Day); retail meal deals" }
+  ],
+  "practicalTips": [
+    "Arrive as soon as gates open to claim the 20% first-hour discount on all food and drink — it brings a £7.80 pint down to £6.24.",
+    "Use the £10 bottle discounts on Ladies Day (Prosecco down to £36.00) and Grand National Day (Champagne down to £79.00) if celebrating with a group.",
+    "Aintree Station on Merseyrail is directly opposite the racecourse, and Aintree Retail Park sits right next door for cheaper pre-racing breakfasts.",
+    "V / VE options: Retail food courts and street-food stalls stock vegetarian pies, plant-based burgers, chips, and vegan wraps, plus Peroni Gluten Free (330ml, £7.30) at bars (always confirm allergens on site — no cross-contamination guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Ormskirk Road / Aintree Retail Park branch sits right beside the racecourse for budget pre-racing breakfasts." },
+    { "slug": "nandos", "note": "Aintree Shopping Park Nando's is minutes away on foot for a hearty meal before or after the races." },
+    { "slug": "jd-wetherspoon", "note": "Liverpool city centre Wetherspoons (such as The Fall Well near Central Station) are popular before hopping on the 15-minute Merseyrail train to Aintree." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Aintree for the Grand National in 2026?", "answer": "In 2026, draught pints of Guinness, Madrí Excepcional, Aspall Cyder, and Rekorderlig all cost £7.80 at Aintree Racecourse, while 330ml bottled/canned beers are £7.30 and Madrí 0.0% is £4.40." },
+    { "question": "Can you bring a picnic or your own drinks into Aintree Racecourse?", "answer": "No. Aintree Racecourse strictly prohibits customers from bringing outside food, picnics, or drinks into the grounds during the Grand National Festival (except pre-approved medical/dietary needs)." },
+    { "question": "Does Aintree have early-bird food and drink deals?", "answer": "Yes. Aintree offers 20% off all food and drink for the first hour after gates open each day, retail meal deals at food outlets, and £10 off Prosecco on Ladies Day and Champagne on Grand National Day." },
+    { "question": "How much is Prosecco, wine, and Champagne at the Grand National?", "answer": "A 187.5ml glass of house wine costs £9.50, cocktails are £13.00, a 750ml bottle of Canal Grando Prosecco is £46.00 (£36.00 on Ladies Day with £10 off), and Bernard Remy Brut Champagne is £89.00 (£79.00 on Grand National Day)." }
+  ]
+}

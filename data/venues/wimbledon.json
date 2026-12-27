@@ -1,0 +1,50 @@
+{
+  "slug": "wimbledon",
+  "name": "Wimbledon (All England Club)",
+  "clubOrEvent": "The Championships, Wimbledon",
+  "category": "major-events",
+  "leagueOrType": "Grand Slam Tennis",
+  "city": "London",
+  "peakSeason": "Jun–Jul (The Championships)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official 2026 AELTC Parkside Food Market menus, Wimbledon Conditions of Entry & June/July 2026 press price surveys",
+  "summary": "Wimbledon pairs famously subsidised Strawberries & Cream (£2.85 in 2026, up from £2.70 in 2025) with some of UK sport's highest bar prices — £8.95 for a draught pint of Stella Artois and ~£13.45 for a glass of Pimm's. Crucially, the All England Club also offers the most generous bring-your-own picnic and alcohol allowance of any major British sporting event.",
+  "quickFacts": {
+    "pint": "£8.95 (Stella Artois Draught)",
+    "pintNum": 8.95,
+    "pieOrMain": "£13.00–£16.50 (Food Market Main / Fish & Chips)",
+    "pieOrMainNum": 13.5,
+    "teaOrSoft": "£2.95 (Tea) · £3.50–£4.15 (Coffee)",
+    "teaOrSoftNum": 2.95,
+    "paymentAndRules": "Card Only · BYO picnic & limited alcohol allowed (1x 750ml wine/Champagne OR 2x 500ml beer cans pp)",
+    "earlyBirdDeal": "BYO picnic + 1 bottle wine/Champagne (750ml) or 2 cans beer/premix per person saves £40+ per day"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£8.95", "notes": "Stella Artois draught pint (~£8.95; 330ml can £8.20) plus £1 refundable reusable cup deposit" },
+    { "item": "Pimm's (Glass / Can)", "price": "£10.75–£13.45", "notes": "Freshly poured glass of Pimm's No. 1 ~£13.45; ready-to-drink 250ml Pimm's can £10.75" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£6.50–£7.50", "notes": "Stella Artois 0.0% available across Ground bars and Food Markets" },
+    { "item": "Champagne (Lanson)", "price": "£31.35 (20cl) / £100+ (750ml)", "notes": "Lanson Le Rosé Création Brut 20cl £31.35; full 750ml Champagne bottles from £100+" },
+    { "item": "Hot Main / Pasties / Sandwiches", "price": "£6.80–£16.50", "notes": "Cornish or onion bhaji pasty £6.80, sausage roll £5.10, sandwiches from £4.95; shawarma, burgers & fish and chips £13.00–£16.50" },
+    { "item": "Chips / Side", "price": "£5.20–£6.50", "notes": "Salted chips £5.20; truffle mayonnaise chips £6.50" },
+    { "item": "Tea / Coffee", "price": "£2.95–£4.15", "notes": "Tea £2.95, Americano £3.50, Latte / Cappuccino / Flat White £4.15" },
+    { "item": "Soft Drink / Bottled Water", "price": "£3.00–£5.00", "notes": "Evian 750ml reusable bottle with all-day refills £5.00; free water refill stations across the Grounds" },
+    { "item": "Venue Special (Strawberries & Cream)", "price": "£2.85", "notes": "Iconic portion of 10 Kentish strawberries with cream (£2.85 in 2026; Wimbledon meal deal £15.25)" }
+  ],
+  "practicalTips": [
+    "Take advantage of Wimbledon's generous BYO policy: each spectator may bring their own picnic food plus 1x 750ml bottle of wine/Champagne OR 2x 500ml cans of beer/cider OR 2x premixed aperitif cans (no spirits, fortified wine, or hard-sided cool boxes).",
+    "Bring a transparent reusable water bottle to use the free refill fountains around the Grounds and save £5.00 on an Evian refill bottle.",
+    "A £1 reusable cup deposit applies on draught drinks — return cups to any bar for a refund or drop them in charity return bins to donate £1 to the Wimbledon Foundation.",
+    "V / VE options: Strawberries can be ordered with plant-based cream, and Parkside Food Market features strong vegan dishes including miso roasted tofu poke, Keralan cauliflower pasty & chips, and vegetable burgers (confirm allergens via menu QR codes — no gluten-free guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "pret-a-manger", "note": "Wimbledon Station and High Street branches are ideal for grabbing sandwiches and salads to pack into your Grounds picnic." },
+    { "slug": "pizza-express", "note": "Wimbledon Village High Street branch is a popular post-play dinner spot 15 minutes from the Grounds." },
+    { "slug": "wagamama", "note": "Wimbledon Broadway (by the station) is great for a sit-down meal before or after a long day on Henman Hill." }
+  ],
+  "faqs": [
+    { "question": "How much are Strawberries and Cream at Wimbledon in 2026?", "answer": "A bowl of 10 Kentish strawberries and cream costs £2.85 at Wimbledon in 2026 (up from £2.70 in 2025 after staying at £2.50 for over a decade), with a plant-based cream option available." },
+    { "question": "How much is a pint of beer and Pimm's at Wimbledon?", "answer": "In 2026, a draught pint of Stella Artois costs around £8.95 (330ml can £8.20), a poured glass of Pimm's costs around £13.45 (250ml can £10.75), and a 20cl bottle of Lanson Rosé Champagne is £31.35." },
+    { "question": "Can you bring your own food and alcohol into Wimbledon?", "answer": "Yes. Spectators may bring picnic food in a soft bag (no hard-sided hampers or cool boxes) plus up to one 750ml bottle of wine or Champagne, OR two 500ml cans of beer/cider, OR two cans of premixed aperitifs per person. Spirits and fortified wines are banned." },
+    { "question": "Is Wimbledon cashless?", "answer": "Yes. Food markets, tea lawns, bars, and Wimbledon shops across the All England Club Grounds are cashless (card and contactless only)." }
+  ]
+}

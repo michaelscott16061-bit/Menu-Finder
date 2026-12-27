@@ -1,0 +1,50 @@
+{
+  "slug": "cheltenham",
+  "name": "Cheltenham Racecourse",
+  "clubOrEvent": "Cheltenham Festival",
+  "category": "horse-racing",
+  "leagueOrType": "National Hunt Horse Racing",
+  "city": "Cheltenham",
+  "peakSeason": "Mar (Cheltenham Festival)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official 2026 Jockey Club Cheltenham Festival bar price cuts (Sky Sports / William Hill) & course catering guides",
+  "summary": "Following racegoer feedback, Cheltenham Racecourse cut the price of Guinness and all draught pints by 30p from £7.80 to £7.50 for the 2025/26 season and 2026 Cheltenham Festival, while also lifting Club Enclosure drinking restrictions. Expect £10.00 house wine, £46.00 Prosecco, £85.00 house Champagne, and £6.50–£15.00 for Tom's Pies and Kerb street-food mains.",
+  "quickFacts": {
+    "pint": "£7.50 (Guinness / Pravha / Aspall Cyder)",
+    "pintNum": 7.5,
+    "pieOrMain": "£7.50 (Tom's Pie) · £12.00–£15.00 (Street Food Main)",
+    "pieOrMainNum": 7.5,
+    "teaOrSoft": "£3.00 (Soft Drink) · £2.60 (Water)",
+    "teaOrSoftNum": 3.0,
+    "paymentAndRules": "Card Preferred · 4-drink max per order · No outside food/drink in Festival enclosures",
+    "earlyBirdDeal": "30p pint price cut for 2026 Festival (£7.50 Guinness/draught, down from £7.80) + enclosure meal deals"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£7.50", "notes": "Pravha and standard draught lagers flat-priced at £7.50 (down 30p from £7.80)" },
+    { "item": "Guinness / Cider (Pint)", "price": "£7.50", "notes": "Guinness draught (including Guinness Village) and Aspall Cyder £7.50; Doom Bar can £7.80" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£4.10–£7.20", "notes": "Alcohol-free lager £4.10; Guinness 0.0 £7.20 (30p cheaper than full-strength Guinness)" },
+    { "item": "Wine / Spirits / Champagne", "price": "£10.00 (Wine) / £85.00 (Champagne)", "notes": "House wine glass £10.00; single spirits £7.00–£7.30 (+£2.90 mixer); Canal Grando Prosecco £46.00; House Champagne £85.00" },
+    { "item": "Pie / Burger / Street Food", "price": "£6.50–£15.00", "notes": "Tom's Pies from £6.50–£8.00; Kerb gourmet burgers, hog roast, scampi & fries, and fish & chips £11.00–£15.00" },
+    { "item": "Chips / Side", "price": "£4.50–£5.50", "notes": "Hot salted chips and savoury sides across Tattersalls and Best Mate food courts" },
+    { "item": "Tea / Coffee", "price": "£3.50–£4.50", "notes": "Tea, barista coffee, and hot chocolate at Hall of Fame & Tommy's Coffee Houses" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.60–£3.00", "notes": "Bottled water £2.60 (complimentary tap water at all bars), soft drinks £3.00, mixers £2.90" },
+    { "item": "Venue Special / Meal Deal", "price": "£12.00–£15.00", "notes": "Best Mate & Tattersalls concession meal deals bundling a main, snack, and drink" }
+  ],
+  "practicalTips": [
+    "Eat a hearty breakfast in Cheltenham town centre before heading to Prestbury Park — gates open at 10:30am and food queues spike right before the 1:30pm first race.",
+    "Complimentary water is available at all bars, and Cheltenham enforces a 4-alcoholic-drinks maximum per purchase (Challenge 25 in operation).",
+    "For the 2026 Festival, all remaining restrictions on taking drinks within view of the track in the Club Enclosure were removed.",
+    "V / VE options: Kerb street-food units (Best Mate), Tom's Pies, and main concourse stalls offer vegetarian pies, plant-based burgers, Greek mezze, and gluten-free options (pre-register severe dietary needs with cheltenham.reception@thejockeyclub.co.uk — no allergen guarantees at mobile stalls)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Moon Under Water and The Bank House in Cheltenham town centre are prime pre-racing breakfast and pint stops before the shuttle bus." },
+    { "slug": "greggs", "note": "Cheltenham High Street branch is great for a quick coffee and bacon roll on the walk up Evesham Road." },
+    { "slug": "nandos", "note": "The Brewery Quarter Nando's is a popular post-racing dinner spot in central Cheltenham (book ahead during Festival week)." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint of Guinness at the Cheltenham Festival in 2026?", "answer": "A pint of Guinness costs £7.50 at the 2026 Cheltenham Festival — a 30p price cut from £7.80 in 2025. Pravha lager and Aspall Cyder are also £7.50, while Guinness 0.0 is £7.20." },
+    { "question": "Can you bring a picnic or alcohol into the Cheltenham Festival?", "answer": "No. Outside food, drink, alcohol, and hip flasks are prohibited in all enclosures during the Cheltenham Festival, with bag searches at every entrance (Best Mate allows food and soft drinks on non-Festival racedays only; special dietary needs must be pre-arranged)." },
+    { "question": "How much is Prosecco and Champagne at Cheltenham Racecourse?", "answer": "At the 2026 Cheltenham Festival, a 750ml bottle of Canal Grando Prosecco costs £46.00, house Champagne is £85.00 per bottle, and a glass of house wine is £10.00." },
+    { "question": "How many drinks can you buy at once at Cheltenham?", "answer": "Cheltenham Racecourse enforces a maximum limit of four alcoholic drinks per person per purchase across all Festival bars." }
+  ]
+}

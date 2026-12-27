@@ -1,0 +1,49 @@
+{
+  "slug": "vitality-stadium",
+  "name": "Vitality Stadium",
+  "clubOrEvent": "AFC Bournemouth",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "Bournemouth",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Press-surveyed 2026/27 prices (Daily Mirror Aug 2026 / FANPARK Dec 2026) & official AFC Bournemouth matchday guide",
+  "summary": "Vitality Stadium's matchday pricing sits around the upper-middle tier of the Premier League, with pies surveyed at £6.25 (above the ~£5.75 league average) and draught pints reported between £5.60 for standard lagers and £7.00 for premium pours in 2026/27 surveys. Outer-perimeter kiosks open three hours before kick-off, and internal concourse bars now remain open for an hour after full-time.",
+  "quickFacts": {
+    "pint": "£5.60–£7.00 (Standard to Premium Draught)",
+    "pintNum": 5.6,
+    "pieOrMain": "£6.25 (Matchday Pie)",
+    "pieOrMainNum": 6.25,
+    "teaOrSoft": "£2.50+ (Tea/Coffee) · Soft Drink TBC",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Only · No outside food/drink",
+    "earlyBirdDeal": "Meal deals (pie, burger or hot dog + pint) available at perimeter & concourse kiosks"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.60–£7.00", "notes": "FANPARK/Zable report £5.60 standard pint; Aug 2026 Mirror survey recorded £7.00 for premium draught" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider, stout & local options served at concourse bars and The Great Escape Fan Zone bar" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free beer available across stadium bars" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wines and pre-mixed cans stocked at stadium bars" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£6.25 (Pie)", "notes": "Matchday pies surveyed at £6.25 in Aug 2026; burgers and hot dogs also stocked at perimeter & concourse kiosks (prices TBC)" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Chips, crisps & snacks sold at concourse kiosks" },
+    { "item": "Tea / Coffee", "price": "£2.50+", "notes": "Ground guide lists tea/coffee from £2.50 (subject to 2026/27 kiosk updates)" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Chilled bottled soft drinks and water available inside and at outer-perimeter kiosks" },
+    { "item": "Venue Special / Bundle", "price": "TBC", "notes": "Official AFC Bournemouth matchday meal deal pairs a pie, burger, or hot dog with a pint (price displayed at kiosks)" }
+  ],
+  "practicalTips": [
+    "Outer-perimeter kiosks and The Great Escape Fan Zone bar open 3 hours before kick-off, while turnstiles open 90 minutes before kick-off — ideal if you want to avoid the compact concourse queues.",
+    "For 2026/27, internal concourse bars stay open for an hour after the final whistle so supporters can let the Kings Park and Pokesdown station queues clear.",
+    "V / VE options: Vegetarian pies and plant-based food options are stocked at selected kiosks and Fan Zone stalls (always confirm ingredients at the kiosk — no allergen/gluten-free guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Bell Inn on Christchurch Road in Pokesdown/Boscombe is a short walk from the ground." },
+    { "slug": "greggs", "note": "Boscombe High Street has a Greggs roughly 15 minutes on foot from Kings Park." },
+    { "slug": "mcdonalds", "note": "Christchurch Road in Boscombe has a McDonald's on the walk from Pokesdown station." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Vitality Stadium?", "answer": "In 2026/27 surveys, a pint at Vitality Stadium ranges from £5.60 for standard draught lager (FANPARK / Zable) up to £7.00 for premium pours (Daily Mirror August 2026 survey)." },
+    { "question": "Can you bring your own food and drink into Vitality Stadium?", "answer": "No outside food or drink is allowed into Vitality Stadium except for medical or baby-feeding needs. Bags are searched and tagged at entry and should be A4 size or smaller, with no bag-drop facility on site." },
+    { "question": "Is Vitality Stadium cashless?", "answer": "Yes. Vitality Stadium is fully cashless across all concourse kiosks, perimeter bars, and Fan Zone outlets, accepting contactless cards, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Vitality Stadium?", "answer": "AFC Bournemouth advertises concourse meal deals combining a pie, burger, or hot dog with a pint, though there is no fixed early-bird pint discount published for 2026/27 — check the club's matchday guide before kick-off." }
+  ]
+}

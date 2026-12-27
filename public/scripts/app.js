@@ -754,4 +754,35 @@
     if (sortSel) sortSel.addEventListener('change', applyAirports);
     if (searchIn) searchIn.addEventListener('input', applyAirports);
   }
+
+  // UK Sports & Venues Price Index Table (Filter + Sort on /venues/ & sub-hubs)
+  const vnRoot = document.querySelector('[data-venue-index]');
+  if (vnRoot) {
+    const tbody = vnRoot.querySelector('[data-vn-tbody]');
+    const sortSel = vnRoot.querySelector('[data-vn-sort]');
+    const searchIn = vnRoot.querySelector('[data-vn-search]');
+
+    const applyVenues = () => {
+      if (!tbody) return;
+      const rows = [...tbody.querySelectorAll('[data-vn-row]')];
+      const sortKey = sortSel?.value || 'pint';
+      const q = (searchIn?.value || '').trim().toLowerCase();
+      rows.sort((a, b) => {
+        if (sortKey === 'pint-desc') {
+          return parseFloat(b.dataset.pint || '0') - parseFloat(a.dataset.pint || '0');
+        }
+        const av = parseFloat(a.dataset[sortKey] || '99');
+        const bv = parseFloat(b.dataset[sortKey] || '99');
+        return av - bv;
+      });
+      for (const row of rows) {
+        const hay = (row.dataset.text || '').toLowerCase();
+        row.style.display = !q || hay.includes(q) ? '' : 'none';
+        tbody.appendChild(row);
+      }
+    };
+
+    if (sortSel) sortSel.addEventListener('change', applyVenues);
+    if (searchIn) searchIn.addEventListener('input', applyVenues);
+  }
 })();

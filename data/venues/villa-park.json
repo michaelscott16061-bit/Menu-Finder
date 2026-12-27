@@ -1,0 +1,49 @@
+{
+  "slug": "villa-park",
+  "name": "Villa Park",
+  "clubOrEvent": "Aston Villa",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "Birmingham",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Club-confirmed 2026/27 pint, pie & tea prices (Football Ground Guide / FANPARK Dec 2026 survey)",
+  "summary": "Villa Park offers some of the most competitive pint pricing in the Premier League for 2026/27, with a club-confirmed draught pint at £5.75 — roughly 45p below the top-flight average. Matchday pies sit slightly above the league midpoint at £6.00, while hot drinks are £3.50 across general-admission concourses and the outdoor Fan Zone.",
+  "quickFacts": {
+    "pint": "£5.75 (Draught Lager)",
+    "pintNum": 5.75,
+    "pieOrMain": "£6.00 (Matchday Pie)",
+    "pieOrMainNum": 6.0,
+    "teaOrSoft": "£3.50 (Tea/Coffee) · Soft Drink TBC",
+    "teaOrSoftNum": 3.5,
+    "paymentAndRules": "Card Only · No outside food/drink",
+    "earlyBirdDeal": "Check club app & Fan Zone boards for matchday offers"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.75", "notes": "Club-confirmed 2026/27 cheapest draught pint across Villa Park concourses" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider, ale & stout poured at concourse bars and the Fan Zone; check kiosk boards on matchday" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free bottled/canned beer stocked at stadium bars" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wines and ready-to-drink spirit cans available at concourse kiosks" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£6.00 (Pie)", "notes": "Club-confirmed 2026/27 matchday pie price; burgers and hot dogs also sold on concourses (prices TBC)" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Chips, snacks & confectionery available at general-admission kiosks" },
+    { "item": "Tea / Coffee", "price": "£3.50", "notes": "Club-confirmed 2026/27 hot drink price across Villa Park kiosks" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Bottled soft drinks and still/sparkling water stocked at all kiosks" },
+    { "item": "Venue Special / Bundle", "price": "TBC", "notes": "Fan Zone street-food stalls and rotating matchday combos; check the Aston Villa app on matchday" }
+  ],
+  "practicalTips": [
+    "Home supporters can use the Aston Villa Fan Zone outside the stadium for pre-match street food, bars, and big screens before heading through the turnstiles.",
+    "With the North Stand redevelopment affecting matchday footfall around the ground, allow extra time before kick-off if grabbing food near the Holte End or Trinity Road Stand.",
+    "V / VE options: Vegetarian pies and plant-based street-food items are typically available across concourses and the Fan Zone (always confirm ingredients at the kiosk — no allergen/gluten-free guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Briar Rose and The Square Peg in Birmingham city centre are popular pre-train stops before catching the short rail hop to Witton or Aston." },
+    { "slug": "greggs", "note": "Branches along Witton Road and at Birmingham New Street offer quick budget bakes before the match." },
+    { "slug": "mcdonalds", "note": "Star City and Erdington/Aston routes have McDonald's outlets accessible for driving supporters." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Villa Park?", "answer": "Aston Villa confirmed a standard draught pint price of £5.75 at Villa Park for the 2026/27 season, making it cheaper than the Premier League average of around £6.20." },
+    { "question": "Can you bring your own food and drink into Villa Park?", "answer": "Outside food and drink are generally not permitted inside Villa Park, with exceptions made for medical or infant dietary needs. Bags must adhere to the club's small-bag policy (A4 size limit)." },
+    { "question": "Is Villa Park cashless?", "answer": "Yes. Villa Park operates as a cashless stadium across all concourse kiosks, Fan Zone bars, and hospitality areas, accepting contactless cards, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Villa Park?", "answer": "Aston Villa occasionally runs fixture-specific pre-match promotions in the Fan Zone and concourses, though there is no permanent flat-rate early-bird pint price published for 2026/27 — check the Official Aston Villa App before travelling." }
+  ]
+}

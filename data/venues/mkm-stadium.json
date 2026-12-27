@@ -1,0 +1,49 @@
+{
+  "slug": "mkm-stadium",
+  "name": "MKM Stadium",
+  "clubOrEvent": "Hull City",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "Hull",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Press-surveyed 2026/27 Premier League figures (Daily Mirror Aug 2026 / Football Ground Guide Dec 2026) & fan-reported concourse info",
+  "summary": "Following Hull City's return to the Premier League for 2026/27, concourse prices at the MKM Stadium rose from Championship levels (~£3.90 a pint) to £6.30 for a standard draught pint and £5.75 for a matchday pie in press surveys. Tea and coffee remain affordable at around £2.50, while nearby Hull city centre and Anlaby Road pubs average closer to £4.70 a pint.",
+  "quickFacts": {
+    "pint": "£6.30 (Press-surveyed Draught Pint)",
+    "pintNum": 6.3,
+    "pieOrMain": "£5.75 (Matchday Pie)",
+    "pieOrMainNum": 5.75,
+    "teaOrSoft": "£2.50 (Tea/Coffee)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Only · No outside food/drink",
+    "earlyBirdDeal": "None published for 2026/27 (check club matchday notices)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£6.30", "notes": "Daily Mirror Aug 2026 Premier League survey figure (up from ~£3.90 during Hull's 2025/26 Championship season)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider and bitter/ale stocked on concourses; exact 2026/27 club prices not published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free beer available at concourse bars; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wine and ready-to-drink spirit cans stocked; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£5.75 (Pie)", "notes": "Matchday pie £5.75 (Daily Mirror Aug 2026 survey); concourse burgers and hot dogs also sold (prices TBC)" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Chips, sausage rolls, crisps, and confectionery stocked across kiosks; exact 2026/27 prices not published" },
+    { "item": "Tea / Coffee", "price": "£2.50", "notes": "Football-Stadiums.co.uk guide baseline via Football Ground Guide Dec 2026 index" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "500ml soft drinks and bottled water stocked at all kiosks; exact 2026/27 prices not published" },
+    { "item": "Venue Special / Bundle", "price": "TBC", "notes": "No official 2026/27 early-bird or concourse meal-deal bundle published by Hull City" }
+  ],
+  "practicalTips": [
+    "Turnstiles typically open 90 minutes before kick-off; eat or grab a drink around Hull Paragon Interchange or Anlaby Road (where local pints average ~£4.70) to save compared with 2026/27 Premier League concourse prices.",
+    "The MKM Stadium enforces a strict A4 bag limit with no rucksacks and no bag drop facility at the ground.",
+    "V / VE options: Vegetarian pies, chips, and standard confectionery are stocked at concourse kiosks, though vegan choice is limited — confirm ingredients with kiosk staff as allergen-free preparation is not guaranteed."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Admiral of the Humber in Hull city centre (~20-minute walk via the matchday link route from Hull Paragon) offers budget pre-match food and pints." },
+    { "slug": "greggs", "note": "Branches at St Stephen's Shopping Centre (by Hull Paragon Interchange) and along Anlaby Road for quick sausage rolls and bakes." },
+    { "slug": "mcdonalds", "note": "St Stephen's Shopping Centre and St Andrew's Quay branches provide fast pre-match meals before walking to West Park." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at MKM Stadium?", "answer": "In the 2026/27 Premier League season, a standard draught pint at the MKM Stadium was surveyed at £6.30 (Daily Mirror August 2026 survey), rising from roughly £3.90–£4.00 during Hull City's Championship campaign." },
+    { "question": "Can you bring your own food and drink into MKM Stadium?", "answer": "No outside food or drink is permitted through the turnstiles at the MKM Stadium, except for essential medical or dietary needs. Bags must be A4 size or smaller, and alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is MKM Stadium cashless?", "answer": "Yes. The MKM Stadium is a cashless venue — all concourse food and drink kiosks (as well as Walton Street matchday car park) accept card and contactless payments only." },
+    { "question": "Are there early-bird drink deals at MKM Stadium?", "answer": "Hull City has not published a permanent early-bird concourse drink discount for the 2026/27 Premier League season; check fixture-specific matchday notices before travelling." }
+  ]
+}

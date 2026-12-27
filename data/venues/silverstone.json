@@ -1,0 +1,50 @@
+{
+  "slug": "silverstone",
+  "name": "Silverstone Circuit",
+  "clubOrEvent": "Formula 1 British Grand Prix",
+  "category": "major-events",
+  "leagueOrType": "Formula 1 British Grand Prix",
+  "city": "Silverstone, Northamptonshire",
+  "peakSeason": "Jul (British Grand Prix)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official Silverstone 2026 visitor food/drink policy, Freemans F1 2026 Digital Map & fan-reported trackside prices",
+  "summary": "Silverstone hosts over 290 trackside food and drink outlets during the Formula 1 British Grand Prix, with festival-level pricing of £7.85 for a pint of Heineken (or 4 pints for £28.00) and £11.00–£17.00 for street-food mains. Unlike most UK stadiums, Silverstone lets fans bring their own food and non-alcoholic drinks in a 20L bag — though outside alcohol and glass are strictly banned.",
+  "quickFacts": {
+    "pint": "£7.85 (Heineken / Cider) · 4 for £28.00",
+    "pintNum": 7.85,
+    "pieOrMain": "£11.00–£16.00 (Street Food Burger / Pizza / Pie)",
+    "pieOrMainNum": 12.5,
+    "teaOrSoft": "£3.50–£4.50 (Coffee / Soft Drink)",
+    "teaOrSoftNum": 3.5,
+    "paymentAndRules": "Card Only · BYO food & non-alcoholic drinks (20L bag max) · No outside alcohol or glass",
+    "earlyBirdDeal": "4 pints for £28.00 (£7.00/pint) across Freemans circuit bars all weekend"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£7.85", "notes": "Heineken draught pint across circuit bars; 4-pint bundle drops cost to £28.00 (£7.00/pint)" },
+    { "item": "Cider / Craft Beer (Pint)", "price": "£7.50–£8.20", "notes": "Draught apple/berry cider and pale ales at trackside fan-zone bars" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£5.50–£6.50", "notes": "Heineken 0.0% at circuit bars (note: spectators may also bring their own 0% cans in plastic/cans)" },
+    { "item": "Wine / Spirit & Mixer", "price": "£8.50–£11.50", "notes": "Single-serve wine, Pimm's, and pre-mixed spirit cans at Grand Prix bars" },
+    { "item": "Street Food Main (Burger / Pizza / Pie)", "price": "£11.00–£17.00", "notes": "Burgers, woodfired pizzas, pies, salt & chilli chicken, Indian and Lebanese street food across 290+ stalls" },
+    { "item": "Chips / Loaded Fries", "price": "£5.00–£8.50", "notes": "Seasoned fries from £5.00; loaded or katsu curry fries £7.50–£8.50" },
+    { "item": "Tea / Coffee", "price": "£3.50–£4.50", "notes": "Freshly ground barista coffee, tea, and iced lattes from mobile coffee vans" },
+    { "item": "Soft Drink / Bottled Water", "price": "£3.00–£4.50", "notes": "Bottled water £3.00–£3.50; soft drinks £3.50–£4.50 (free water refill points across the circuit)" },
+    { "item": "Venue Special / Multi-Buy", "price": "£28.00 (4 Pints)", "notes": "Enjoy any 4 draught pints for £28.00 across circuit bars; campsite weekend meal packages from £52–£105" }
+  ],
+  "practicalTips": [
+    "Pack your own sandwiches, snacks, and soft drinks (including 0% alcohol-free beer) in a backpack up to 20 litres — Silverstone's BYO food rule easily saves £30+ per person over a 10-hour race day.",
+    "Bring a reusable water bottle (non-glass): free drinking water refill stations are dotted around the circuit and essential during July heatwaves.",
+    "Group drinkers save 85p per pint by using the 4-pints-for-£28.00 circuit bar bundle instead of buying £7.85 singles.",
+    "V / VE options: With 290+ street-food traders, plant-based burgers, vegan woodfired pizzas, falafel wraps, and Indian/Lebanese curries are widely available across the fan zones (always verify allergens directly with traders — no cross-contamination guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Towcester / A43 services branch is a popular early-morning breakfast stop for drivers heading to circuit car parks." },
+    { "slug": "costa-coffee", "note": "Towcester and Milton Keynes Central branches are handy for morning coffee before boarding the Grand Prix shuttle bus." },
+    { "slug": "jd-wetherspoon", "note": "The Saracen's Head in Towcester (or Wetherspoon pubs in Milton Keynes/Banbury) offer affordable evening meals after track action." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint of beer at Silverstone for the British Grand Prix?", "answer": "A single draught pint of Heineken at Silverstone costs £7.85, though circuit bars run a 4-pints-for-£28.00 bundle (£7.00 per pint) across the Grand Prix weekend." },
+    { "question": "Can you bring your own food and alcohol into Silverstone?", "answer": "You can bring your own food, soft drinks, and 0% alcohol-free drinks for personal consumption inside a bag up to 20 litres. However, bringing your own alcohol and any glass containers is strictly prohibited, with bag searches at all gates." },
+    { "question": "Are there free water refill stations at Silverstone?", "answer": "Yes. Silverstone provides free drinking water refill points throughout the circuit — bring a non-glass reusable bottle to stay hydrated without paying £3.00+ for bottled water." },
+    { "question": "Is Silverstone cashless?", "answer": "Yes. All food stalls, bars, and merchandise outlets at Silverstone Circuit are cashless and accept card and contactless payments only." }
+  ]
+}

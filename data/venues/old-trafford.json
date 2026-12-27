@@ -1,0 +1,50 @@
+{
+  "slug": "old-trafford",
+  "name": "Old Trafford",
+  "clubOrEvent": "Manchester United",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "Manchester",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified Old Trafford concourse menu pricing, Manchester Evening News reporting & press-surveyed 2026/27 figures",
+  "summary": "Old Trafford sits mid-table for Premier League concourse pricing: a 500ml bottle of Carling starts at £4.95, draught Madrí Excepcional sits at £5.75–£5.80 (with some 2026/27 surveys noting pints up to £6.60), and classic matchday pies cost £4.90–£5.50. The standout value inside the ground is the all-matchday 3-Item Meal Deal (£10.70) and 6-Item Sharing Meal Deal (£20.00).",
+  "quickFacts": {
+    "pint": "£5.75–£5.80 (Madrí Draught) · £4.95 (500ml Carling)",
+    "pintNum": 5.75,
+    "pieOrMain": "£4.90 (Classic Matchday Pie)",
+    "pieOrMainNum": 4.9,
+    "teaOrSoft": "£3.00–£3.50 (Tea/Coffee) · £3.50–£4.20 (Soft Drink)",
+    "teaOrSoftNum": 3,
+    "paymentAndRules": "Card Only · No outside food/drink",
+    "earlyBirdDeal": "All-matchday 3-Item Meal Deal £10.70 & 6-Item Sharing Deal £20.00"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.75–£6.60", "notes": "500ml bottled Carling £4.95; Madrí Excepcional draught £5.75–£5.80 (Daily Mirror Aug 2026 survey reported £6.60 for premium draught)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "£5.50–£6.20", "notes": "Draught apple or dark fruit cider £5.50–£5.80; Guinness up to £6.20 across concourse bars" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£5.00", "notes": "Chilled 0.0% alcohol-free lager stocked at stadium concourse bars from around £5.00" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "£6.50–£7.50", "notes": "187ml single-serve house wine and pre-mixed spirit & mixer cans" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£4.90–£8.00", "notes": "Classic matchday pie £4.90 (up to £5.50 surveyed Aug 2026); jumbo hot dog £5.50–£6.50; beef burger £6.50–£8.00; sausage roll £4.00–£4.50" },
+    { "item": "Chips / Side", "price": "£3.50–£4.50", "notes": "Hot salted concourse chips £3.50–£4.50; grab-bag crisps £2.20–£2.80; chocolate bars £2.50–£3.20" },
+    { "item": "Tea / Coffee", "price": "£3.00–£3.50", "notes": "Tea, coffee, hot chocolate, and Bovril across kiosks (Football-Stadiums baseline £2.50)" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.50–£4.20", "notes": "500ml bottled water £2.50–£3.00; 500ml bottled soft drinks £3.50–£4.20" },
+    { "item": "Venue Special / Bundle", "price": "£10.70 (3-Item Meal Deal)", "notes": "3-Item Meal Deal £10.70 (1 hot food + 1 beer/wine/soft drink + 1 snack); 6-Item Sharing Meal Deal for two £20.00" }
+  ],
+  "practicalTips": [
+    "Order the 3-Item Meal Deal (£10.70) or split the 6-Item Sharing Meal Deal (£20.00, i.e. £10.00 per person) — both include a beer, wine, or soft drink alongside a hot main and snack.",
+    "Opting for a 500ml bottle of Carling (£4.95) saves 80p–85p compared with a draught pint of Madrí (£5.75–£5.80).",
+    "Old Trafford enforces a tight bag limit of 20cm x 15cm x 5cm (smaller than A4); larger items must go to the £5 bag drop in car park E2.",
+    "V / VE options: Vegetarian cheese-and-onion pies, chips, crisps, and sweet snacks are stocked on concourses, while vegan mains are more limited — always confirm ingredients with kiosk staff (no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "nandos", "note": "Located at The Quays / Lowry Outlet in Salford Quays, roughly a 12-minute walk across the canal." },
+    { "slug": "mcdonalds", "note": "White City Retail Park and Salford Quays / Trafford Road branches sit within a 10–15 minute walk." },
+    { "slug": "greggs", "note": "Convenient branches at Salford Quays and along Chester Road / Stretford before heading down Sir Matt Busby Way." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Old Trafford?", "answer": "A draught pint of Madrí Excepcional at Old Trafford costs £5.75–£5.80 (with some 2026/27 surveys reporting premium pints up to £6.60), while a 500ml plastic bottle of Carling is £4.95 and draught cider is £5.50–£5.80." },
+    { "question": "Can you bring your own food and drink into Old Trafford?", "answer": "No outside food or drink is permitted into Old Trafford except for essential medical or dietary requirements. Bags must not exceed 20cm x 15cm x 5cm, and alcohol cannot be consumed in view of the pitch." },
+    { "question": "Is Old Trafford cashless?", "answer": "Yes. All Old Trafford concourse kiosks and bars are cashless, accepting contactless cards, chip-and-pin, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Old Trafford?", "answer": "Manchester United does not run a timed early-bird pint discount, but offers all-matchday 3-Item (£10.70) and 6-Item (£20.00) meal deals that pair a pie or hot dog with a beer, wine, or soft drink and a snack." }
+  ]
+}

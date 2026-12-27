@@ -1,0 +1,49 @@
+{
+  "slug": "stamford-bridge",
+  "name": "Stamford Bridge",
+  "clubOrEvent": "Chelsea",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "London",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Press-surveyed 2026/27 prices (Daily Mirror Aug 2026 via Football Ground Guide) & official Chelsea FC matchday notices",
+  "summary": "Stamford Bridge is among the most expensive stadiums in the Premier League for 2026/27, with the Daily Mirror August 2026 survey recording draught pints up to £7.99 and matchday pies at £6.35 — well above the ~£6.20 pint and ~£5.75 pie league averages. Chelsea regularly runs fixture-specific early-bird drinks discounts (including 50% off drinks on selected matches) to reward fans arriving when gates open.",
+  "quickFacts": {
+    "pint": "£7.99 (Singha / Draught Lager)",
+    "pintNum": 7.99,
+    "pieOrMain": "£6.35 (Matchday Pie)",
+    "pieOrMainNum": 6.35,
+    "teaOrSoft": "£3.00+ (Tea/Coffee) · Soft Drink TBC",
+    "teaOrSoftNum": 3.0,
+    "paymentAndRules": "Card Only · No outside food/drink",
+    "earlyBirdDeal": "Fixture-specific early-bird offers (up to 50% off drinks on selected games; check Chelsea app)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£7.99", "notes": "Daily Mirror Aug 2026 survey price; Singha Beer & standard draught lagers served across concourses" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Guinness, Orchard Cider & Whitstable Ale stocked at concourse bars (check kiosk boards on matchday)" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free beer available across stadium bars" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wines and pre-mixed cans stocked at concourse bars" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£6.35 (Pie)", "notes": "Matchday pies surveyed at £6.35 in Aug 2026; burgers and hot dogs also sold across stands (prices TBC)" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Concourse snacks, crisps & sides sold at general-admission kiosks" },
+    { "item": "Tea / Coffee", "price": "£3.00+", "notes": "Ground guide lists tea/coffee from £3.00 (subject to 2026/27 kiosk updates)" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Chilled soft drinks and bottled water stocked at all concourse kiosks" },
+    { "item": "Venue Special / Bundle", "price": "Fixture-Specific", "notes": "Early-bird promotions on selected fixtures (e.g. 50% off concourse drinks during opening window); check Chelsea FC matchday guide" }
+  ],
+  "practicalTips": [
+    "Check Chelsea's official matchday article 24–48 hours before kick-off — the club frequently runs 50%-off early-bird drinks promotions for the first 30–45 minutes after gates open.",
+    "With Fulham Broadway pubs averaging nearly £7 a pint on matchdays, eating around Earl's Court or West Brompton before walking down Fulham Road can save time and money.",
+    "V / VE options: Vegetarian pies and plant-based concourse options are stocked at selected kiosks (always confirm ingredients at the kiosk — no allergen/gluten-free guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "nandos", "note": "Fulham Broadway Centre sits 3 minutes from Stamford Bridge with a busy Nando's." },
+    { "slug": "pizza-express", "note": "Fulham Road PizzaExpress is a short walk from the stadium for pre-match sit-down food." },
+    { "slug": "pret-a-manger", "note": "Fulham Broadway station has a Pret A Manger right on the walk to the turnstiles." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Stamford Bridge?", "answer": "The Daily Mirror August 2026 Premier League survey recorded a draught pint at Stamford Bridge at £7.99, making it one of the dearest standard stadium pints in the division." },
+    { "question": "Can you bring your own food and drink into Stamford Bridge?", "answer": "No outside food or drink is allowed into Stamford Bridge except for verified medical or infant dietary needs. Bags must fit within the club's strict A4 size limit." },
+    { "question": "Is Stamford Bridge cashless?", "answer": "Yes. Stamford Bridge is a cashless stadium across all concourse kiosks, bars, and retail outlets, accepting contactless cards, Apple Pay, and Google Pay." },
+    { "question": "Are there early-bird drink deals at Stamford Bridge?", "answer": "Yes, on selected fixtures Chelsea runs early-bird offers — including 50% off concourse drinks for the first 30–45 minutes after turnstiles open. Availability varies by match, so check the Chelsea FC website or app before kick-off." }
+  ]
+}

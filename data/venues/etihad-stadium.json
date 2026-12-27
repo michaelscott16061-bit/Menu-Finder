@@ -1,0 +1,50 @@
+{
+  "slug": "etihad-stadium",
+  "name": "Etihad Stadium",
+  "clubOrEvent": "Manchester City",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "Manchester",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Official Manchester City 2026/27 Catering Hub & club-confirmed Football Ground Guide Dec 2026 prices",
+  "summary": "Manchester City confirmed competitive 2026/27 baseline prices at the Etihad Stadium, including a £5.60 pint of Grolsch, £5.25 matchday pies, and a £2.00 cup of tea — joint cheapest in the Premier League. Official 2026/27 bundles include a £10.50 Pie or Hot Dog & Pint deal and a £12.40 Matchday Combo (burger, fries, and soft drink), plus 10% off all food and drink for Season Ticket Members.",
+  "quickFacts": {
+    "pint": "£5.60 (Grolsch Draught Pint)",
+    "pintNum": 5.6,
+    "pieOrMain": "£5.25 (Pie) · £6.20 (Chicken/Vegan Burger)",
+    "pieOrMainNum": 5.25,
+    "teaOrSoft": "£2.00 (Tea/Coffee)",
+    "teaOrSoftNum": 2,
+    "paymentAndRules": "Card Only · No outside food/drink",
+    "earlyBirdDeal": "10% off all food & drink for Season Ticket Members · £10.50 Pie/Hot Dog & Pint deal all matchday"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.60–£6.00", "notes": "Grolsch draught pint £5.60 (club-confirmed 2026/27); premium/Asahi pints up to ~£6.00; reusable plastic cup scheme" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC", "notes": "Draught cider, stout, and ale served across concourse and self-serve bars; exact 2026/27 prices not individually published" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Canned 0.0% beer stocked on concourse drinks menus; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wine and canned spirit mixers available at concourse bars; exact 2026/27 prices not published" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£5.25–£6.20", "notes": "Club-confirmed 2026/27 pie £5.25; Hot Honey Chicken Burger £6.20; Vegan Burger of the Match £6.20; Chicken Spice Box £10.00; Ultimate Chicken Burger £15.50" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Fries included in £12.40 Matchday Combo and £4.85 Juniors meal; standalone fries price not published" },
+    { "item": "Tea / Coffee", "price": "£2.00", "notes": "Club-confirmed 2026/27 tea price (£2.00) — joint cheapest cuppa in the Premier League" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Britvic post-mix soft drinks and refillable carton water stocked across all levels; standalone prices not published" },
+    { "item": "Venue Special / Bundle", "price": "£10.50 (Pie/Hot Dog & Pint)", "notes": "Official 2026/27 deals: Pie or Hot Dog & Pint £10.50; Matchday Combo (burger + fries + soft drink) £12.40; Juniors hot dog/chicken + fries £4.85" }
+  ],
+  "practicalTips": [
+    "Concourse kiosks at the Etihad close at the end of half-time, so use the self-serve bars (Levels 0–3) or order before kick-off to avoid missing out.",
+    "Only handheld bags up to A4 size are allowed — all backpacks and rucksacks of any size are refused (a £10 per item bag drop operates in the Grey car park).",
+    "Season Ticket Members receive an automatic 10% discount on all food and drink across the stadium.",
+    "V / VE options: Strong plant-based and halal provision, highlighted by the £6.20 Vegan Burger of the Match plus vegan/halal concourse options (always verify ingredients at the kiosk — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Ashton New Road / Sportcity branch sits directly across from the Etihad Campus for quick pre-match food." },
+    { "slug": "greggs", "note": "Branches at Manchester Piccadilly Station and along Ashton New Road en route to the stadium." },
+    { "slug": "subway", "note": "Available near Sportcity / Ancoats and at Piccadilly before hopping on the Metrolink Ashton line." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Etihad Stadium?", "answer": "Manchester City confirmed a 2026/27 draught pint of Grolsch at £5.60 (with premium lagers around £6.00), while the official Pie or Hot Dog & Pint combo is £10.50 and Season Ticket Members get 10% off." },
+    { "question": "Can you bring your own food and drink into Etihad Stadium?", "answer": "No outside food or drink is permitted into the Etihad Stadium (except for essential medical or dietary requirements). Only A4 handheld bags are allowed (no backpacks), and alcohol cannot be taken into the seating bowl." },
+    { "question": "Is Etihad Stadium cashless?", "answer": "Yes. The Etihad Stadium is 100% cashless across all kitchens, concourse bars, touchscreen order points, and self-serve beer units." },
+    { "question": "Are there early-bird drink deals at Etihad Stadium?", "answer": "Rather than a short early-bird window, Manchester City offers an all-matchday £10.50 Pie or Hot Dog & Pint deal, a £12.40 Matchday Combo, and a 10% discount on all food and drink for Season Ticket Members." }
+  ]
+}

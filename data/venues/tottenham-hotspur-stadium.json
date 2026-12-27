@@ -1,0 +1,50 @@
+{
+  "slug": "tottenham-hotspur-stadium",
+  "name": "Tottenham Hotspur Stadium",
+  "clubOrEvent": "Tottenham Hotspur",
+  "category": "football",
+  "leagueOrType": "Premier League",
+  "city": "London",
+  "peakSeason": "Aug–May (Premier League)",
+  "lastVerified": "2026-12-27",
+  "dataSourceNote": "Verified 2026 Tottenham Hotspur Stadium Market Place & concourse menu prices & Daily Mirror Aug 2026 survey",
+  "summary": "Tottenham Hotspur Stadium sets the benchmark for modern UK stadium catering, anchored by its on-site Beavertown microbrewery, the 65-metre bottom-fill Goal Line Bar, and The Market Place street-food hall. Pints start at £6.60 (Pravha) up to £7.20 for on-site Beavertown Neck Oil, pies sit at £6.00, Market Place mains with fries are £10.95–£12.95, and hot drinks or bottled water are a surprisingly reasonable £2.70.",
+  "quickFacts": {
+    "pint": "£6.60 (Pravha) · £7.20 (Beavertown Neck Oil)",
+    "pintNum": 6.6,
+    "pieOrMain": "£6.00 (Pie) · £12.95 (Market Place Burger & Fries)",
+    "pieOrMainNum": 6,
+    "teaOrSoft": "£2.70 (Tea/Coffee/Water) · £3.70 (Soft Drink)",
+    "teaOrSoftNum": 2.7,
+    "paymentAndRules": "Card Only · No outside food/drink",
+    "earlyBirdDeal": "None published (Market Place & Goal Line Bar open 2 hours pre-kick-off)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£6.60–£7.20", "notes": "Pravha £6.60; Madrí Excepcional £6.95; Staropramen £7.20; Beavertown Neck Oil Session IPA (brewed on-site) £7.20" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "£6.95–£7.20", "notes": "Guinness £6.95; Rekorderlig Cider £6.95; Beavertown microbrewery craft IPA £7.20" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "0.0% alcohol-free beer stocked across Market Place and concourse bars; exact 2026/27 price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "£7.50–£9.00", "notes": "House wine (187ml / glass) £7.50–£8.50; pre-mixed spirit & mixer / canned cocktails £7.50–£9.00" },
+    { "item": "Pie / Burger / Hot Dog", "price": "£6.00–£12.95", "notes": "Classic matchday pie £6.00; The Grill venison Game Burger £9.95 (£12.95 with fries); Crispy Katsu Tofu Burger & fries £12.95; Market Place Bagel £9.25" },
+    { "item": "Chips / Side", "price": "£1.50–£5.50", "notes": "Linesman mushy peas or curry sauce £1.50; crisps £2.50–£3.00; sausage roll/pastry £4.50–£5.50 (fries included with Market Place mains)" },
+    { "item": "Tea / Coffee", "price": "£2.70", "notes": "Tea, coffee, and hot chocolate £2.70 — notably cheaper than most London stadiums; Bovril £2.70–£3.20" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.70–£3.70", "notes": "Bottled water £2.70; 500ml / dispensed soft drinks £3.70" },
+    { "item": "Venue Special / Bundle", "price": "£11.50–£14.00 (Market Place)", "notes": "Linesman Beavertown beer-battered fish & chips £11.50; Southern Fried Chicken Goujons & fries £10.95; Smashed Olive whole pizza £13.00–£14.00" }
+  ],
+  "practicalTips": [
+    "Head to the 65-metre Goal Line Bar in the South Stand for bottom-fill pint taps that pour in seconds and keep half-time queues moving.",
+    "Hot drinks and bottled water are both £2.70 — well below Wembley and Twickenham — making non-alcoholic matchday stops surprisingly good value for London.",
+    "Only small personal bags (A4 max) or clear club bags are permitted; all 60+ food and drink outlets are strictly cashless.",
+    "V / VE options: Much stronger than typical grounds — look for The Grill's Crispy Katsu Tofu Burger & fries (£12.95, VE), Bagel Bar halloumi bagels (£9.25, V), Smashed Olive Margherita pizza (£13.00, V), and vegetarian pies (always confirm allergens at the counter)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Tottenham High Road branch sits roughly 5 minutes south of the stadium for quick budget meals." },
+    { "slug": "kfc", "note": "Located on Tottenham High Road (~5-minute walk south) for fast pre-match chicken." },
+    { "slug": "greggs", "note": "Tottenham High Road branches near White Hart Lane and Seven Sisters for low-cost sausage rolls and bakes." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Tottenham Hotspur Stadium?", "answer": "Draught pints start at £6.60 for Pravha, with Madrí Excepcional, Guinness, and Rekorderlig cider at £6.95, and Staropramen or on-site Beavertown Neck Oil Session IPA at £7.20." },
+    { "question": "Can you bring your own food and drink into Tottenham Hotspur Stadium?", "answer": "No outside food or drink is permitted into Tottenham Hotspur Stadium except for essential medical or dietary requirements. Bags must meet the strict A4/clear-bag policy, and alcohol cannot be taken into the seating bowl during football matches." },
+    { "question": "Is Tottenham Hotspur Stadium cashless?", "answer": "Yes. Tottenham Hotspur Stadium is 100% cashless across all 60+ Market Place food stalls, Beavertown Taproom bars, and concourse kiosks." },
+    { "question": "Are there early-bird drink deals at Tottenham Hotspur Stadium?", "answer": "Tottenham does not advertise a timed early-bird pint discount, though The Market Place and Goal Line Bar open two hours before kick-off and offer £2.70 hot drinks and water all matchday." }
+  ]
+}
