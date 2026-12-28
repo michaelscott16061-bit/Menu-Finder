@@ -5321,20 +5321,7 @@ if (airlines.length > 0) {
   }
 
   function renderAirlineFaqs(faqs = []) {
-    if (!faqs || !faqs.length) return '';
-    return `<section style="margin-top:32px" id="faqs">
-      <h2 style="font-size:21px;margin-bottom:14px">Frequently Asked Questions</h2>
-      <div class="faq-list">
-        ${faqs
-          .map(
-            (f) => `<details class="faq-item">
-              <summary>${esc(f.q)}</summary>
-              <div class="faq-item__body">${esc(f.a)}</div>
-            </details>`
-          )
-          .join('')}
-      </div>
-    </section>`;
+    return renderFaqSection('Frequently Asked Questions', faqs);
   }
 
   function trimMeta(str, maxLen = 158) {
@@ -5494,19 +5481,7 @@ if (airlines.length > 0) {
                 { '@type': 'ListItem', position: 3, name: al.name, item: `${SITE_URL}/airlines/${al.slug}/` },
               ],
             },
-            ...(al.faqs?.length
-              ? [
-                  {
-                    '@context': 'https://schema.org',
-                    '@type': 'FAQPage',
-                    mainEntity: al.faqs.map((f) => ({
-                      '@type': 'Question',
-                      name: f.q,
-                      acceptedAnswer: { '@type': 'Answer', text: f.a },
-                    })),
-                  },
-                ]
-              : []),
+            ...makeFaqSchema(al.faqs),
           ],
           bodyHtml: baBody,
         })
@@ -5594,19 +5569,7 @@ if (airlines.length > 0) {
                   { '@type': 'ListItem', position: 4, name: ch.shortName, item: `${SITE_URL}${chPath}` },
                 ],
               },
-              ...(ch.faqs?.length
-                ? [
-                    {
-                      '@context': 'https://schema.org',
-                      '@type': 'FAQPage',
-                      mainEntity: ch.faqs.map((f) => ({
-                        '@type': 'Question',
-                        name: f.q,
-                        acceptedAnswer: { '@type': 'Answer', text: f.a },
-                      })),
-                    },
-                  ]
-                : []),
+              ...makeFaqSchema(ch.faqs),
             ],
             bodyHtml: chBody,
           })
@@ -5730,19 +5693,7 @@ if (airlines.length > 0) {
               { '@type': 'ListItem', position: 3, name: al.name, item: `${SITE_URL}/airlines/${al.slug}/` },
             ],
           },
-          ...(al.faqs?.length
-            ? [
-                {
-                  '@context': 'https://schema.org',
-                  '@type': 'FAQPage',
-                  mainEntity: al.faqs.map((f) => ({
-                    '@type': 'Question',
-                    name: f.q,
-                    acceptedAnswer: { '@type': 'Answer', text: f.a },
-                  })),
-                },
-              ]
-            : []),
+          ...makeFaqSchema(al.faqs),
         ],
         bodyHtml: alBody,
       })
