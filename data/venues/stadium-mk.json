@@ -1,0 +1,49 @@
+{
+  "slug": "stadium-mk",
+  "name": "Stadium MK",
+  "clubOrEvent": "MK Dons",
+  "category": "football",
+  "leagueOrType": "EFL League One",
+  "city": "Milton Keynes",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Dec 2026 Football Ground Guide 2026/27 club price survey and Stadium MK matchday kiosk guides",
+  "summary": "Stadium MK delivers modern, spacious concourses and a wide retail-park dining choice right outside, though concourse beer prices are steep for League One: a club-reported pint of Stella Artois costs £7.00 in 2026/27. Pies and pasties sit at £5.50 alongside burgers, Papa Johns pizza, and the MK PoppaDons curry kiosk, while tea and coffee are a reasonable £2.50.",
+  "quickFacts": {
+    "pint": "£7.00 (Stella Artois — highest club-reported L1 pint)",
+    "pintNum": 7.0,
+    "pieOrMain": "£5.50 (Steak Pie / Pasty) · £6.75+ (MK Dons Burger)",
+    "pieOrMainNum": 5.5,
+    "teaOrSoft": "£2.50 (Tea/Coffee) · £3.00–£3.50 (Soft Drink)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Only (100% Cashless) · No outside food/drink",
+    "earlyBirdDeal": "None published (adjacent MK1 leisure park offers wider pre-match value)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£7.00", "notes": "Stella Artois £7.00 (club-reported 2026/27 figure — dearest in League One)" },
+    { "item": "Cider / Ale (Pint)", "price": "£6.50–£7.00", "notes": "Draught cider and bitter stocked at main concourse bars" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free bottled beer stocked at selected bars; exact 2026/27 price not published" },
+    { "item": "Wine / Spirit & Mixer", "price": "£6.50–£8.00", "notes": "Single-serve wine and pre-mixed cans available at concourse bars" },
+    { "item": "Pie / Pasty", "price": "£5.50–£7.00", "notes": "Steak Pie or Pasty £5.50; specialty vegan Cauliflower & Spinach Balti Pie around £7.00" },
+    { "item": "Burger / Hot Dog / Curry", "price": "£5.75–£8.50", "notes": "Hot dog from £5.75; MK Dons double burger from £6.75; Papa Johns pizza and MK PoppaDons curry kiosks also operate" },
+    { "item": "Snacks & Confectionery", "price": "£2.10–£3.50", "notes": "Crisps and chocolate bars from £2.10; Haribo sharing bags around £3.25–£3.50" },
+    { "item": "Tea / Coffee / Bovril", "price": "£2.50", "notes": "Tea, coffee, hot chocolate, and Bovril £2.50 across concourse kiosks" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.20–£3.50", "notes": "Bottled water around £2.20–£2.50; Pepsi Max, 7 Up, and Tango around £3.00–£3.50" }
+  ],
+  "practicalTips": [
+    "At £7.00 a pint inside Stadium MK, eating and drinking at the adjoining MK1 Shopping & Leisure Park (or pubs in Fenny Stratford / Bletchley) saves noticeably on matchday spend.",
+    "Stadium MK is 100% cashless across all concourse kiosks and bars, so bring a contactless card or mobile wallet.",
+    "V / VE options: Concourse kiosks typically stock a vegan Balti pie alongside vegetarian snacks, chips, and meat-free options at the neighbouring leisure park chains (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "nandos", "note": "Located directly on the Stadium MK leisure complex right outside the turnstiles." },
+    { "slug": "mcdonalds", "note": "Situated on the adjacent MK1 Shopping Park a 5-minute walk from the ground." },
+    { "slug": "jd-wetherspoon", "note": "Captain Ridley's Shooting Party on Queensway near Bletchley Station is a popular budget pre-match stop." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Stadium MK?", "answer": "MK Dons reported a pint of Stella Artois at £7.00 for the 2026/27 season — the highest club-reported pint price in EFL League One." },
+    { "question": "Is Stadium MK cashless?", "answer": "Yes. Stadium MK is a fully cashless stadium across all concourse food kiosks, bars, and retail outlets, accepting card and contactless payments only." },
+    { "question": "What food is available inside Stadium MK?", "answer": "Concourse kiosks serve £5.50 pies and pasties, hot dogs, the MK Dons double burger, and snacks, supplemented by Papa Johns pizza and the MK PoppaDons curry kiosk." },
+    { "question": "Are there restaurants right next to Stadium MK?", "answer": "Yes. Stadium MK sits inside the MK1 Leisure & Retail Park, with Nando's, McDonald's, KFC, and several other chain restaurants within a 2–5 minute walk." }
+  ]
+}

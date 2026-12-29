@@ -1,0 +1,314 @@
+{
+  "slug": "addenbrookes-hospital",
+  "legacySlug": null,
+  "name": "Addenbrooke's Hospital",
+  "cuisine": "Hospitals & Student Unions",
+  "cuisineSlug": "hospitals-and-universities",
+  "subCuisines": [
+    "NHS Hospital Food Court",
+    "24-Hour Hospital Café",
+    "Concourse Fast Food & Grab & Go"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£12",
+  "lastVerified": "2026-12-29",
+  "metaTitle": "Addenbrooke's Hospital Food Court, Cafés & Prices (2026)",
+  "metaDescription": "2026 dining guide for Addenbrooke's Hospital Cambridge: 24h Costa, M&S, Wellspring Restaurant, Burger King, Tortilla, RVS cafés & visitor meal prices.",
+  "summary": "Addenbrooke's Hospital (Cambridge University Hospitals NHS Foundation Trust, sharing its Hills Road campus with The Rosie Hospital) boasts one of the busiest hospital concourses in the East of England. Visitors, patients, and staff can choose from a 24-hour Costa Coffee, M&S Simply Food (open until 10pm weekdays), The Wellspring Restaurant, Wellspring Express, Burger King, Tortilla burritos, Market Express, and charity-run RVS Coffee Shops, with new outlets Peabody's Coffee and Potato & Co joining the refreshed concourse food court.",
+  "sections": [
+    {
+      "id": "wellspring-restaurant-and-canteen",
+      "title": "The Wellspring Restaurant & Wellspring Express",
+      "description": "Addenbrooke's main food court dining room serving hot breakfasts, daily specials, and balanced meals (Mon–Fri 7:30am–8pm, Sat–Sun 8am–6pm).",
+      "items": [
+        {
+          "name": "Hot Hospital Breakfast Plate or Roll",
+          "description": "Cooked eggs, sausages or veggie sausages, bacon, hash browns, beans, and toast served from 7:30am weekdays (8am weekends).",
+          "priceText": "£3.75–£6.25",
+          "priceMin": 3.75,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Daily Hot Main Meal & Two Sides",
+          "description": "Rotating NHS canteen mains such as roast chicken, curries, pasta bakes, or Friday fish and chips with rice, potatoes, or vegetables.",
+          "priceText": "£5.95–£8.25",
+          "priceMin": 5.95,
+          "priceMax": 8.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Hot meal"
+          ]
+        },
+        {
+          "name": "Plant-Based Hot Counter Main",
+          "description": "Daily vegan or vegetarian hot main served with seasonal vegetables or steamed rice in The Wellspring Restaurant.",
+          "priceText": "£5.25–£6.95",
+          "priceMin": 5.25,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Wellspring Express Grab-and-Go Hot Pot / Sandwich",
+          "description": "Freshly prepared soup, jacket potato, or sandwich to eat in or take away (open daily from 10am).",
+          "priceText": "£3.95–£5.75",
+          "priceMin": 3.95,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Grab & go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "addenbrookes-food-court-chains",
+      "title": "Concourse Food Court: Burger King, Tortilla & M&S",
+      "description": "Major high-street food brands inside Addenbrooke's Main Concourse and Food Court, open late on weekdays.",
+      "items": [
+        {
+          "name": "Burger King Whopper or Chicken Royale Meal",
+          "description": "Flame-grilled Whopper, Crispy Chicken, or Plant-Based Whopper served with regular fries and a drink in the Main Concourse Food Court.",
+          "priceText": "£8.49–£10.49",
+          "priceMin": 8.49,
+          "priceMax": 10.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Fast food"
+          ]
+        },
+        {
+          "name": "Tortilla Burrito, Naked Burrito Bowl or Quesadilla",
+          "description": "Freshly rolled California-style burritos, bowls, or tacos with grilled chicken, carnitas, or vegan chilli (open Mon–Fri 10:30am–9pm, Sat–Sun 11am–6pm).",
+          "priceText": "£7.95–£9.95",
+          "priceMin": 7.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Customisable"
+          ]
+        },
+        {
+          "name": "M&S Simply Food Sandwich, Wrap or Salad",
+          "description": "Chilled sandwiches, wraps, sushi, and fresh fruit from the Main Concourse M&S (open Mon–Fri 6:30am–10pm, Sat–Sun 7am–9pm).",
+          "priceText": "£3.75–£5.50",
+          "priceMin": 3.75,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Grab & go",
+            "Late evening"
+          ]
+        },
+        {
+          "name": "Market Express Meal Deal & Essentials",
+          "description": "Grab-and-go sandwich meal deals, snacks, and drinks in the Main Concourse (8am–8pm Mon–Fri) and Outpatients (8am–6pm).",
+          "priceText": "£4.75–£5.50",
+          "priceMin": 4.75,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Meal deal",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "addenbrookes-24h-costa-and-rvs",
+      "title": "24-Hour Costa Coffee, RVS Cafés & Overnight Options",
+      "description": "Round-the-clock coffee and toasties at the Main Concourse Costa, plus charity-run RVS Coffee Shops in Outpatients, Oncology, and Rosie Hospital.",
+      "items": [
+        {
+          "name": "Costa Coffee Regular Latte / Flat White (24-Hour)",
+          "description": "Barista-made coffees, teas, and iced drinks open 24 hours a day on the Addenbrooke's Main Concourse (plus weekday Costa PODs in Food Court and ATC).",
+          "priceText": "£3.65–£4.35",
+          "priceMin": 3.65,
+          "priceMax": 4.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "24-hour",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Costa Hot Toastie, Panini or Pastry (24-Hour)",
+          "description": "Warm cheese & tomato toasties, paninis, and pastries available overnight after 10pm when M&S and the food court close.",
+          "priceText": "£4.75–£5.95",
+          "priceMin": 4.75,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "24-hour",
+            "Late night"
+          ]
+        },
+        {
+          "name": "RVS Coffee Shop Tea, Filter Coffee & Cake",
+          "description": "Budget-friendly hot drinks, sandwiches, and cakes in Outpatients, Oncology, and The Rosie Hospital — all profits support the hospital.",
+          "priceText": "£2.20–£4.50",
+          "priceMin": 2.2,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value",
+            "Charity"
+          ]
+        },
+        {
+          "name": "24-Hour Vending Snacks & Cold Drinks",
+          "description": "Crisps, chocolate, cereal bars, and bottled drinks across hospital corridors and Emergency Department waiting rooms.",
+          "priceText": "£1.50–£3.20",
+          "priceMin": 1.5,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "24-hour",
+            "Late night"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "addenbrookes-concourse-upgrade",
+      "title": "Navigating Addenbrooke's Concourse & Food Court",
+      "paragraphs": [
+        "Addenbrooke's Main Concourse functions like a compact shopping mall, with M&S Simply Food, Market Express, and a 24-hour Costa Coffee right by the entrance leading into the Food Court housing The Wellspring Restaurant, Wellspring Express, Tortilla, and Burger King. Cambridge University Hospitals is also rolling out a phased concourse refresh introducing Peabody's Coffee and Potato & Co alongside digital ordering.",
+        "Note that Addenbrooke's runs 'Reusable Wednesdays' across participating outlets (including Costa Pod and Wellspring): bring your own clean cup/container or borrow a Cauli reusable container via a refundable £1 card holding fee."
+      ],
+      "bullets": [
+        "M&S Simply Food stays open until 10:00pm Monday–Friday (9:00pm weekends), one of the latest-opening NHS hospital M&S branches.",
+        "Tortilla stays open until 9:00pm Monday–Friday for hot burritos and bowls.",
+        "Charity-run RVS Coffee Shops in Outpatients, Oncology, and The Rosie Hospital offer the lowest coffee and cake prices on campus."
+      ]
+    },
+    {
+      "id": "addenbrookes-overnight-and-access",
+      "title": "Overnight Food & Visitor Access at Addenbrooke's",
+      "paragraphs": [
+        "Past 10pm, the Main Concourse Costa Coffee is the sole staffed 24-hour venue on site, serving hot drinks, pastries, and toasted sandwiches alongside 24-hour vending machines. Free NHS Wi-Fi is available throughout the concourse and food court.",
+        "All concourse restaurants and cafés are open to patients, visiting families, hospital staff, and researchers from the surrounding Cambridge Biomedical Campus."
+      ],
+      "bullets": [
+        "Costa Coffee (Main Concourse) is open 24/7.",
+        "Closed on bank holidays: M&S, Market Express, and The Wellspring Restaurant typically operate reduced or closed hours on bank holidays — check CUH signage."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What food chains are in Addenbrooke's Hospital concourse in 2026?",
+      "answer": "Addenbrooke's Main Concourse and Food Court feature a 24-hour Costa Coffee, M&S Simply Food, Burger King, Tortilla, Market Express, The Wellspring Restaurant, Wellspring Express, and charity-run RVS Coffee Shops (with Peabody's Coffee and Potato & Co joining the refreshed concourse)."
+    },
+    {
+      "question": "Is there 24-hour food at Addenbrooke's Hospital?",
+      "answer": "Yes. Costa Coffee in the Main Concourse is open 24 hours a day for hot drinks, pastries, and toasted sandwiches, supported by 24-hour vending machines. M&S Simply Food also stays open until 10pm on weekdays (9pm weekends)."
+    },
+    {
+      "question": "How much do meals cost at Addenbrooke's Wellspring Restaurant and food court?",
+      "answer": "Hot main meals with sides at The Wellspring Restaurant cost around £5.95–£8.25, cooked breakfasts £3.75–£6.25, Tortilla burritos £7.95–£9.95, Burger King meals £8.49–£10.49, and M&S or Market Express grab-and-go lunches £3.75–£5.50."
+    },
+    {
+      "question": "Can visitors and non-patients eat at Addenbrooke's Hospital?",
+      "answer": "Yes. The entire Main Concourse, Food Court, The Wellspring Restaurant, and RVS Coffee Shops are open to patients, family visitors, NHS staff, and Cambridge Biomedical Campus workers."
+    }
+  ],
+  "locations": {
+    "summary": "Addenbrooke's Hospital and The Rosie Hospital sit together on the Cambridge Biomedical Campus on Hills Road, south of Cambridge city centre.",
+    "branches": [
+      "Addenbrooke's Hospital & The Rosie — Hills Road, Cambridge, CB2 0QQ"
+    ]
+  },
+  "relatedSlugs": [
+    "guys-and-st-thomas-hospital",
+    "queen-elizabeth-hospital-birmingham",
+    "royal-infirmary-of-edinburgh",
+    "alder-hey-and-royal-liverpool",
+    "ucl-and-lse-student-union-bars"
+  ],
+  "sources": [
+    "https://www.cuh.nhs.uk/visiting-our-hospitals/shops-cafes-restaurants/",
+    "https://locations.burgerking.co.uk/cambridge/food-court-hospital-main-concourse"
+  ],
+  "stats": {
+    "totalItems": 12,
+    "totalSections": 3,
+    "minPrice": 1.5,
+    "maxPrice": 10.49,
+    "avgMainPrice": 5.52,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 10,
+    "veganCount": 4,
+    "gfCount": 4
+  }
+}

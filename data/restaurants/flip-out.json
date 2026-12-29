@@ -1,0 +1,333 @@
+{
+  "slug": "flip-out",
+  "legacySlug": null,
+  "name": "Flip Out",
+  "cuisine": "Bowling & Entertainment",
+  "cuisineSlug": "entertainment",
+  "subCuisines": [
+    "Adventure & Trampoline Park Café",
+    "Pizzas, Paninis & Kids' Lunch Boxes",
+    "Slushies, Coffee & Fryer Bites"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£13",
+  "lastVerified": "2026-12-29",
+  "metaTitle": "Flip Out UK Café Menu, Prices & BYO Policy (2026) | MenuFinder",
+  "metaDescription": "2026 Flip Out UK adventure park café menu & prices: £10.50–£11.99 pizzas, £5.50 paninis, £4.50 kids' lunch boxes, £3.50–£5 slushies & BYO food rules.",
+  "summary": "Flip Out is one of the UK's largest indoor adventure and trampoline park chains with 25+ locations nationwide (including Southampton, Manchester, Brent Cross, Canary Wharf, Ashford, Chester, York, and Glasgow). Its on-site Flip Out Café keeps prices notably family-friendly compared to cinema and bowling venues: barista lattes and flat whites are £2.90, kids' lunch boxes are £4.50, toasted paninis are £5.50, classic pizzas are £10.50 (with vegan 'sheese' available on Build Your Own £11.99), and slushies run £3.50 small to £5.00 unlimited.",
+  "sections": [
+    {
+      "id": "flip-out-pizzas",
+      "title": "Pizza Menu & Tear and Share",
+      "description": "Freshly baked sharing pizzas available with mozzarella or vegan 'sheese' (extra toppings £1.00 each).",
+      "items": [
+        {
+          "name": "Pizza Tear and Share (Garlic & Pesto or Cheesy Garlic Bread)",
+          "description": "Oven-baked sharing flatbread topped with garlic, pesto, and melted mozzarella, or classic cheesy garlic bread.",
+          "priceText": "£8.99",
+          "priceMin": 8.99,
+          "priceMax": 8.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Classic 12-Inch Pizza (Margherita, Hawaiian or Pepperoni)",
+          "description": "Tomato base with melted mozzarella — classic Margherita (V), ham & pineapple Hawaiian, or Pepperoni.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "House Special Pizza (Goats Cheese & Balsamic / Chorizo & Chilli)",
+          "description": "Mozzarella, goats cheese, red onion & balsamic glaze (V), or spicy chorizo, red chilli & garlic on marinara.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Build Your Own Pizza (Mozzarella or Vegan 'Sheese')",
+          "description": "Tomato or BBQ base with mozzarella or vegan 'sheese' plus any 2 toppings (ham, chicken, chorizo, pepperoni, goats cheese, sweetcorn, pineapple, red onion, pesto, or red pepper; extra toppings +£1).",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Vegan option",
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paninis-fryer-and-kids",
+      "title": "Paninis, Fryer Bites & Kids' Lunch Boxes",
+      "description": "Hot café bites and great-value £4.50 Kids' Lunch Boxes served until 1 hour before park closing.",
+      "items": [
+        {
+          "name": "Kids' Lunch Box (Sandwich, Crisps & Juice)",
+          "description": "Choice of sandwich (ham, cheese, jam, Marmite, or chocolate spread), packet of crisps (Pom-Bears, Quavers, or Walkers), and apple or orange juice.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Toasted Panini (£5.50) or Toastie (£4.99)",
+          "description": "Hot pressed panini or toastie with your choice of two fillings (ham, cheese, tuna, brie, bacon, cranberry, sweetcorn, tomato, pesto, or vegan 'sheese'; extra filling +£1).",
+          "priceText": "£4.99–£5.50",
+          "priceMin": 4.99,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Freshly Made 2-Filling Sandwich",
+          "description": "Cold sandwich made to order with any two deli fillings including vegan 'sheese' and pesto options.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Chicken Nuggets & Sweet Chilli Sauce / Halloumi Fries (V)",
+          "description": "Crispy chicken nuggets with sweet chilli dip (£4.50) or Halloumi Fries with fresh salsa (£4.50, V); add medium chips +£1.00 or cheesy chips +£2.00.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Chips (£3.00) or Large Cheesy Chips (£4.00)",
+          "description": "Generous sharing portion of crispy chips or melted cheesy chips with any dipping sauce.",
+          "priceText": "£3.00–£4.00",
+          "priceMin": 3,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks-slushies-and-treats",
+      "title": "Barista Coffee, Slushies & Ice Creams",
+      "description": "Decaf, oat milk, and soya milk available on all hot drinks (flavoured syrups +40p).",
+      "items": [
+        {
+          "name": "Barista Coffee (Latte, Cappuccino, Flat White, Mocha)",
+          "description": "Regular espresso-based coffees (£2.90), Americano (£2.60), Double Espresso (£2.50), or Tea (£1.80).",
+          "priceText": "£1.80–£2.90",
+          "priceMin": 1.8,
+          "priceMax": 2.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Hot Chocolate (Regular £2.90 / Deluxe £3.10)",
+          "description": "Creamy hot chocolate with optional whipped cream and marshmallows.",
+          "priceText": "£2.90–£3.10",
+          "priceMin": 2.9,
+          "priceMax": 3.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Slushie (Small £3.50 / Large £4.00 / Unlimited £5.00)",
+          "description": "Choice of fruity slushie flavours, including a £5.00 unlimited refill option for long bounce sessions.",
+          "priceText": "£3.50–£5.00",
+          "priceMin": 3.5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Soft Drinks, Muffins, Brownies & Ice Creams",
+          "description": "Cans, water, and Fruit Shoots (£1.50), Innocent Smoothies (£2.10), brownies (£1.90), Oreo muffins (£2.20), and Magnums including Vegan Magnum (£2.20–£2.30).",
+          "priceText": "£1.10–£2.30",
+          "priceMin": 1.1,
+          "priceMax": 2.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Sweet",
+            "Value"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "flip-out-byo-and-value",
+      "title": "Flip Out Café Value & BYO Food Rules",
+      "paragraphs": [
+        "Flip Out operates a strict no-outside-food-and-drink policy inside its adventure parks and café seating areas, with standard exemptions for baby food, formula, and severe medically required allergen-free meals (let reception know on arrival). Birthday cakes are permitted only as part of a pre-booked Flip Out party package.",
+        "The upside is that Flip Out's café pricing is among the keenest in UK family leisure: £2.90 for a latte or flat white (with oat and soya milk stocked), £4.50 for a complete Kids' Lunch Box, £4.50 for Chicken Nuggets or Halloumi Fries, and £5.00 for an Unlimited Slushie."
+      ],
+      "bullets": [
+        "Hot kitchen food is typically served until 1 hour prior to park closing time.",
+        "Vegan diners are well catered for with vegan 'sheese' on Build Your Own pizzas (£11.99) and paninis/toasties (£4.99–£5.50), oat/soya milk, and Vegan Magnums (£2.30).",
+        "Note that individual Flip Out parks are franchised, so exact menu items and prices can vary by £0.50–£1.50 between regional and London venues."
+      ]
+    },
+    {
+      "id": "party-and-session-tips",
+      "title": "Pre-Ordering Food & Party Packages",
+      "paragraphs": [
+        "During busy weekends and school holidays, you can pre-order pizzas, burgers, or chicken nuggets at the café counter before your children start their 60-minute bounce session so hot food is ready as soon as they come off the trampolines.",
+        "Flip Out birthday parties typically combine 1 hour of bouncing/adventure access with 30 minutes in a dedicated party room serving pizza, hot dogs, or nuggets and unlimited squash."
+      ],
+      "bullets": [
+        "Look out for midweek BOGOF / 2-for-1 jump deals and Friday After Dark sessions at your local Flip Out.",
+        "Spectating parents can use the café area without buying a jump ticket."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you bring your own food and drink to Flip Out UK?",
+      "answer": "No. Flip Out does not permit outside food or drinks inside its parks or café areas, except for baby food, formula, personal water bottles, and medically necessary allergy-specific food (birthday cakes are allowed only with booked party packages)."
+    },
+    {
+      "question": "How much are pizzas and kids' meals at Flip Out Café?",
+      "answer": "At Flip Out cafés (such as Southampton), Kids' Lunch Boxes cost £4.50, Chicken Nuggets or Halloumi Fries are £4.50, Paninis are £5.50, Classic 12-inch Pizzas are £10.50, and House Special or Build Your Own pizzas are £11.99."
+    },
+    {
+      "question": "How much are slushies and coffee at Flip Out?",
+      "answer": "Barista coffees (latte, cappuccino, flat white, mocha) cost around £2.90 and tea is £1.80. Slushies cost £3.50 (small), £4.00 (large), or £5.00 for an unlimited refill cup."
+    },
+    {
+      "question": "Does Flip Out Café have vegan options?",
+      "answer": "Yes. Flip Out offers oat and soya milk for coffees, vegan 'sheese' for Build Your Own pizzas, toasties, paninis, and sandwiches, plus Vegan Magnums (£2.30) and slushies."
+    }
+  ],
+  "locations": {
+    "summary": "Flip Out operates 25+ indoor adventure and trampoline parks across the UK, spanning England, Scotland, Wales, and Northern Ireland.",
+    "branches": [
+      "Flip Out Southampton — Unit 1A School Lane, Chandler's Ford, Eastleigh, SO53 4DG",
+      "Flip Out Brent Cross — Unit 7 Staples Corner Retail Park, London, NW2 6LW",
+      "Flip Out Canary Wharf — Cabot Square, London, E14 4QT",
+      "Flip Out Manchester — Corbett Street, Bradford, Manchester, M11 4TA",
+      "Flip Out Glasgow — 89A Southcroft Road, Rutherglen, Glasgow, G73 1UG",
+      "Flip Out Chester — Chester Gates Business Park, Chester, CH1 6LT"
+    ]
+  },
+  "relatedSlugs": [
+    "oxygen-activeplay",
+    "jump-inc",
+    "ninja-warrior-uk",
+    "gravity-active",
+    "hollywood-bowl"
+  ],
+  "sources": [
+    "https://manuals.plus/m/94bd623cc69e8e9bdeb0569c6ea21efd3fbeabebe71dd35f6688b1afc08acb67",
+    "https://york.mumbler.co.uk/partner-blogs/full-party-providers/"
+  ],
+  "stats": {
+    "totalItems": 13,
+    "totalSections": 3,
+    "minPrice": 1.1,
+    "maxPrice": 11.99,
+    "avgMainPrice": 6.13,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 13,
+    "veganCount": 6,
+    "gfCount": 3
+  }
+}

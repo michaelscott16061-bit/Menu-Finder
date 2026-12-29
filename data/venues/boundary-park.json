@@ -1,0 +1,49 @@
+{
+  "slug": "boundary-park",
+  "name": "Boundary Park",
+  "clubOrEvent": "Oldham Athletic",
+  "category": "football",
+  "leagueOrType": "EFL League Two",
+  "city": "Oldham",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Dec 2026 Football Ground Guide 2026/27 matchday price index and Boundary Park away supporter guides",
+  "summary": "Boundary Park — famously one of England's chilliest grounds — keeps matchday drinks affordable with £4.50 baseline pints and £2.50 hot drinks (tea, coffee, and Bovril) to fend off the Pennine wind. Pies sit at £5.00 alongside standard burgers, hot dogs, and snacks across a 100% cashless stadium operation.",
+  "quickFacts": {
+    "pint": "£4.50 (Draught Lager / Bitter)",
+    "pintNum": 4.5,
+    "pieOrMain": "£5.00 (Matchday Pie) · £5.00–£6.50 (Burger / Hot Dog)",
+    "pieOrMainNum": 5.0,
+    "teaOrSoft": "£2.50 (Tea/Coffee/Bovril) · £2.50–£3.20 (Soft Drink)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Only (100% Cashless: Kiosks, Turnstiles & Car Parks)",
+    "earlyBirdDeal": "None published (baseline £4.50 pint all matchday)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£4.50–£5.20", "notes": "Baseline concourse pint £4.50 across home and away bars" },
+    { "item": "Bitter / Cider (Pint)", "price": "£4.50–£5.20", "notes": "Draught bitter and cider available pre-match and at half-time" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at main bars; exact 2026/27 price not published" },
+    { "item": "Wine / Spirit & Mixer", "price": "£5.50–£6.80", "notes": "Single-serve wine and pre-mixed cans at stadium bars" },
+    { "item": "Matchday Pie", "price": "£5.00", "notes": "Classic steak, meat & potato, chicken balti, and vegetarian pies at £5.00" },
+    { "item": "Burger / Hot Dog / Sausage Roll", "price": "£4.00–£6.50", "notes": "Standard hot dogs, burgers, and sausage rolls across concourse kiosks" },
+    { "item": "Snacks & Confectionery", "price": "£1.80–£3.00", "notes": "Crisps, chocolate bars, and sweets at all kiosks" },
+    { "item": "Tea / Coffee / Bovril", "price": "£2.50", "notes": "Hot drinks £2.50 across kiosks — very popular in winter at Boundary Park" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.20–£3.20", "notes": "Bottled water and soft drinks served with caps removed" }
+  ],
+  "practicalTips": [
+    "Boundary Park is 100% cashless across concourse kiosks, turnstiles, and stadium car parks, so bring a contactless card or mobile wallet.",
+    "Wrap up warm and budget £2.50 for a half-time Bovril or tea — Boundary Park's elevated Pennine position makes it notoriously cold even in autumn and spring.",
+    "V / VE options: Vegetarian pies (such as cheese & onion), crisps, and hot drinks are stocked at concourse kiosks, while Elk Mill Retail Park and Oldham town centre offer broader vegan choices (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Located on Broadway / Elk Mill Retail Park, just a 5-minute drive or short walk from Boundary Park." },
+    { "slug": "kfc", "note": "Elk Mill Central Retail Park (Broadway) sits a short hop from the stadium." },
+    { "slug": "greggs", "note": "Elk Mill Retail Park and Royton / Oldham town centre branches for budget pre-match bakes." }
+  ],
+  "faqs": [
+    { "question": "Is Boundary Park cashless?", "answer": "Yes. Oldham Athletic operates Boundary Park as a 100% cashless stadium across all food kiosks, bars, turnstiles, and official car parks." },
+    { "question": "How much is a pint and pie at Boundary Park?", "answer": "Baseline concourse prices at Boundary Park are £4.50 for a pint, £5.00 for a matchday pie, and £2.50 for a cup of tea, coffee, or Bovril." },
+    { "question": "Is hot food available in the away end at Oldham Athletic?", "answer": "Yes. Standard hot food including pies, hot dogs, burgers, hot drinks, and snacks is sold inside the away concourse." },
+    { "question": "Can you bring your own food and drink into Boundary Park?", "answer": "Outside alcohol is strictly prohibited and cannot be consumed in view of the pitch; supporters with specific medical or dietary needs should contact the club ahead of matchday." }
+  ]
+}

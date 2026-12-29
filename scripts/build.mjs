@@ -146,9 +146,12 @@ const VENUE_CATEGORY_ORDER = [
   'attractions',
   'cinemas',
   'venues',
+  'festivals-and-markets',
+  'theatres-and-nightlife',
   'travel',
   'holiday-parks',
   'entertainment',
+  'hospitals-and-universities',
   'service-stations',
   'meal-deals',
 ];
@@ -157,9 +160,12 @@ const VENUE_LABELS = {
   attractions: 'Attractions',
   cinemas: 'Cinemas',
   venues: 'Sports & Venues',
-  travel: 'Trains & Ferries',
+  'festivals-and-markets': 'Festivals & Markets',
+  'theatres-and-nightlife': 'Theatres, Casinos & Bingo',
+  travel: 'Trains, Ferries & Cruises',
   'holiday-parks': 'Holiday Parks',
-  entertainment: 'Bowling & Entertainment',
+  entertainment: 'Social Gaming & Active Play',
+  'hospitals-and-universities': 'Hospitals & Student Unions',
   'service-stations': 'Service Stations',
   'meal-deals': 'Meal Deal Tracker',
 };
@@ -179,6 +185,9 @@ const NON_MEAL_CUISINES = new Set([
   'bubble-tea',
   'cinemas',
   'meal-deals',
+  'festivals-and-markets',
+  'theatres-and-nightlife',
+  'hospitals-and-universities',
 ]);
 const totalDishes = restaurants.reduce((acc, r) => acc + (r.stats?.totalItems || 0), 0);
 const diningMains = restaurants
@@ -2790,14 +2799,34 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
         `Compare UK arena & stadium pint, pie, burger & soft drink prices across ${v.count} major venues including The O2, Co-op Live, Wembley, Anfield, Old Trafford & Twickenham.`,
       colLabel: 'Venue',
     },
-    travel: {
-      crumb: 'Trains & Ferries',
-      h1: 'UK Train & Ferry Onboard Menus & Prices',
-      title: 'UK Train & Ferry Onboard Food & Drink Menus (2026) | MenuFinder',
+    'festivals-and-markets': {
+      crumb: 'Festivals & Markets',
+      h1: 'UK Music Festivals & Christmas Markets Food & Pint Prices',
+      title: 'UK Music Festival & Christmas Market Food & Pint Prices (2026) | MenuFinder',
       lead: (v) =>
-        `Compare onboard buffet shops, hot food, café bars, First Class dining, and ferry restaurants across ${v.count} UK rail and ferry operators (${v.totalDishes} verified items).`,
+        `Compare pint prices, bratwurst, mulled wine, street food, reusable cup/stein deposits, and BYO alcohol rules across ${v.count} iconic UK music festivals and Christmas markets (${v.totalDishes} items).`,
       desc: (v) =>
-        `Compare UK train & ferry onboard menus and prices across ${v.count} operators: Avanti West Coast, LNER, GWR, Eurostar, Caledonian Sleeper, P&O Ferries, DFDS & Stena Line.`,
+        `Compare 2026 food, pint, mulled wine & cup deposit prices across ${v.count} UK music festivals & Christmas markets including Glastonbury, Reading & Leeds, Winter Wonderland & Manchester.`,
+      colLabel: 'Festival / Market',
+    },
+    'theatres-and-nightlife': {
+      crumb: 'Theatres, Casinos & Bingo',
+      h1: 'UK Theatre Interval Drinks, Casino & Bingo Hall Menus & Prices',
+      title: 'UK Theatre Interval Drink, Casino & Bingo Menu Prices (2026) | MenuFinder',
+      lead: (v) =>
+        `Check interval Prosecco, wine, ice cream tub, late-night steak, and club bar prices across ${v.count} UK theatres, casinos, and bingo halls (${v.totalDishes} verified items).`,
+      desc: (v) =>
+        `Compare UK theatre interval drink prices, casino menus & bingo club food across ${v.count} venues including ATG Theatres, Royal Albert Hall, London Palladium, Grosvenor & Buzz Bingo.`,
+      colLabel: 'Venue / Brand',
+    },
+    travel: {
+      crumb: 'Trains, Ferries & Cruises',
+      h1: 'UK Train, Ferry & Cruise Onboard Menus & Drinks Packages',
+      title: 'UK Train, Ferry & Cruise Onboard Food & Drinks Menus (2026) | MenuFinder',
+      lead: (v) =>
+        `Compare onboard buffet shops, First Class dining, ferry restaurants, and cruise drinks packages across ${v.count} UK rail, ferry, and cruise operators (${v.totalDishes} verified items).`,
+      desc: (v) =>
+        `Compare UK train, ferry & cruise onboard menus, drinks packages & prices across ${v.count} operators: Avanti, LNER, GWR, Eurostar, P&O Cruises, Cunard, Marella & ferries.`,
       colLabel: 'Operator',
     },
     'holiday-parks': {
@@ -2811,14 +2840,24 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
       colLabel: 'Holiday Park',
     },
     entertainment: {
-      crumb: 'Bowling & Entertainment',
-      h1: 'UK Bowling, Crazy Golf & Competitive Socialising Menus',
-      title: 'UK Bowling, Crazy Golf & Bar Venue Menus (2026) | MenuFinder',
+      crumb: 'Social Gaming & Active Play',
+      h1: 'UK Bowling, Padel, Crazy Golf & Trampoline Park Menus',
+      title: 'UK Bowling, Padel, Golf & Trampoline Park Menus (2026) | MenuFinder',
       lead: (v) =>
-        `Compare sharing platters, food & drink packages, kids' deals, and cocktail/bar pricing across ${v.count} UK bowling, darts, crazy golf, and entertainment chains (${v.totalDishes} items).`,
+        `Compare sharing platters, clubhouse coffee, kids' meal deals, BYO snack rules, and bar pricing across ${v.count} UK bowling, darts, crazy golf, padel, and active play venues (${v.totalDishes} items).`,
       desc: (v) =>
-        `Compare UK bowling, crazy golf & social venue menus and bar prices across ${v.count} chains including Hollywood Bowl, Tenpin, Flight Club, Puttshack, Boom Battle Bar & Topgolf.`,
+        `Compare UK social gaming, padel & trampoline park café menus across ${v.count} brands including Hollywood Bowl, Flight Club, Topgolf, Padel Social Club, Oxygen & Flip Out.`,
       colLabel: 'Venue Brand',
+    },
+    'hospitals-and-universities': {
+      crumb: 'Hospitals & Student Unions',
+      h1: 'UK NHS Hospital Cafés & University Student Union Prices',
+      title: 'UK Hospital Food Courts & Student Union Bar Prices (2026) | MenuFinder',
+      lead: (v) =>
+        `Compare on-site chains, canteen meals, late-night options, and the UK's cheapest Student Union pints across ${v.count} major NHS hospitals and university unions (${v.totalDishes} items).`,
+      desc: (v) =>
+        `Compare UK NHS hospital café prices and cheapest university Student Union pint & meal deal prices across ${v.count} major sites including Guy's & St Thomas', Addenbrooke's, Manchester SU & UCL.`,
+      colLabel: 'Hospital / Student Union',
     },
     'service-stations': {
       crumb: 'Service Stations',
@@ -4091,9 +4130,12 @@ if (sportsVenues.length > 0) {
 
   const renderVenueIndexTable = (list, pieHeader = 'Pie / Main') => {
     const sorted = [...list].sort((a, b) => (a.quickFacts?.pintNum ?? 99) - (b.quickFacts?.pintNum ?? 99));
-    const plCount = list.filter((v) => v.leagueOrType === 'Premier League').length;
-    const champCount = list.filter((v) => v.leagueOrType === 'EFL Championship').length;
-    const showLeaguePills = plCount > 0 && champCount > 0;
+    const LEAGUE_ORDER = ['Premier League', 'EFL Championship', 'Scottish Premiership', 'EFL League One', 'EFL League Two', 'WSL'];
+    const leagueCounts = LEAGUE_ORDER.map((lg) => ({
+      name: lg,
+      count: list.filter((v) => v.leagueOrType === lg).length,
+    })).filter((x) => x.count > 0);
+    const showLeaguePills = leagueCounts.length >= 2;
     return `<div data-venue-index>
       <div class="section__head" style="margin-bottom:16px">
         <div>
@@ -4115,8 +4157,9 @@ if (sportsVenues.length > 0) {
           ? `<div class="filter-bar" style="margin-bottom:16px">
               <div class="filter-pills">
                 <button class="filter-pill is-active" type="button" data-vn-league="all">All (${list.length})</button>
-                <button class="filter-pill" type="button" data-vn-league="Premier League">Premier League (${plCount})</button>
-                <button class="filter-pill" type="button" data-vn-league="EFL Championship">EFL Championship (${champCount})</button>
+                ${leagueCounts
+                  .map((lg) => `<button class="filter-pill" type="button" data-vn-league="${esc(lg.name)}">${esc(lg.name)} (${lg.count})</button>`)
+                  .join('\n                ')}
               </div>
             </div>`
           : ''

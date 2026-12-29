@@ -1,0 +1,49 @@
+{
+  "slug": "dens-park",
+  "name": "Dens Park",
+  "clubOrEvent": "Dundee FC",
+  "category": "football",
+  "leagueOrType": "Scottish Premiership",
+  "city": "Dundee",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Dec 2026 Dens Park matchday guides & 2026/27 Scottish Premiership price index",
+  "summary": "Dens Park (Scot Foam Stadium) offers traditional, wallet-friendly Scottish football scran, with classic Scotch pies and macaroni pies from £3.00 and hot drinks (tea, coffee, and Bovril) from £2.20. As with all Scottish Premiership grounds, general concourses are alcohol-free under Scottish law — supporters looking for a pre-match pint can book the 1893 Beerhall or visit pubs along Dens Road and Clepington Road.",
+  "quickFacts": {
+    "pint": "No concourse alcohol (Scottish law) · 0.0% ~£3.50–£4.00",
+    "pintNum": null,
+    "pieOrMain": "£3.00–£3.80 (Scotch Pie / Bridie / Steak & Gravy Pie)",
+    "pieOrMainNum": 3.0,
+    "teaOrSoft": "£2.20–£2.70 (Tea/Coffee/Bovril) · £2.80–£3.40 (Soft Drink)",
+    "teaOrSoftNum": 2.2,
+    "paymentAndRules": "Card Preferred · No concourse alcohol (Scottish law)",
+    "earlyBirdDeal": "None on concourses (1893 Beerhall hospitality starts from £75–£85)"
+  },
+  "prices": [
+    { "item": "Alcoholic Drinks (Concourse)", "price": "Not sold", "notes": "No general concourse alcohol under Scottish law; licensed hospitality includes the 1893 Beerhall and Legends Lounge" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£3.50–£4.00", "notes": "0.0% beer available at selected concourse kiosks" },
+    { "item": "Scotch Pie", "price": "£3.00", "notes": "Traditional Dundee Scotch pie — one of the best-value pies in the Scottish Premiership" },
+    { "item": "Steak & Gravy Pie / Bridie", "price": "£3.50–£3.80", "notes": "Steak & gravy pies and local Tayside bridies stocked across home and away kiosks" },
+    { "item": "Macaroni Pie", "price": "£3.20–£3.50", "notes": "Classic Scottish cheesy macaroni pie — popular vegetarian hot option" },
+    { "item": "Sausage Roll / Hot Dog", "price": "£2.80–£4.50", "notes": "Sausage rolls ~£2.80–£3.00; hot dogs and burgers £4.20–£4.80" },
+    { "item": "Tea / Coffee / Bovril", "price": "£2.20–£2.70", "notes": "Piping hot Bovril, tea, coffee, and hot chocolate from £2.20" },
+    { "item": "Soft Drink / Irn-Bru / Water", "price": "£2.20–£3.40", "notes": "Bottled water ~£2.20; Irn-Bru and soft drinks £2.80–£3.40" },
+    { "item": "Crisps / Confectionery", "price": "£1.50–£2.20", "notes": "Crisps, chocolate bars, and sweet packets at all stand kiosks" }
+  ],
+  "practicalTips": [
+    "Dens Park's kiosks are compact in the older Main Stand and Bob Shankly (away) Stand, so grab your £3.00 Scotch pie and Bovril before kick-off to dodge half-time queues.",
+    "Because Dens Park is right across the street from Tannadice Park, local pubs on Clepington Road and Dens Road get busy early on matchdays — allow extra time for pre-match drinks.",
+    "V / VE options: Macaroni pies (V), crisps, and sweets are the main concourse options; vegan supporters are best served eating in Dundee city centre before walking up (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "greggs", "note": "Hilltown and Dundee city centre branches are convenient for pre-match pies, rolls, and hot drinks." },
+    { "slug": "jd-wetherspoon", "note": "The Counting House on Reform Street in Dundee city centre is a popular pre-match stop for pints and meals." },
+    { "slug": "subway", "note": "City-centre branches on Reform Street / Seagate offer quick made-to-order subs before heading up to Dens Road." }
+  ],
+  "faqs": [
+    { "question": "Can you buy alcohol inside Dens Park?", "answer": "No. General concourse alcohol sales are banned under Scottish law. Supporters can only buy alcohol inside the stadium through booked hospitality packages such as the 1893 Beerhall." },
+    { "question": "How much is a pie and Bovril at Dens Park?", "answer": "A standard Scotch pie costs around £3.00 (steak & gravy pies and bridies £3.50–£3.80), while tea, coffee, and Bovril start from £2.20." },
+    { "question": "Does Dens Park accept card at food kiosks?", "answer": "Yes. Contactless card and mobile wallet payments are accepted at concourse kiosks across the ground." },
+    { "question": "How close is Dens Park to Dundee city centre for food?", "answer": "Dens Park is roughly a 20–25 minute uphill walk (or a 10-minute bus ride) from Dundee city centre and Dundee railway station, where chains like Wetherspoon, Greggs, and McDonald's are clustered." }
+  ]
+}

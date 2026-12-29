@@ -1,0 +1,49 @@
+{
+  "slug": "magic-weekend",
+  "name": "Magic Weekend (Super League)",
+  "clubOrEvent": "Betfred Super League Showpiece (All 12 Clubs)",
+  "category": "rugby-and-national",
+  "leagueOrType": "Rugby League Showpiece (Rotating UK Stadium)",
+  "city": "Rotating UK Host (Liverpool 2026 / Newcastle 2025)",
+  "peakSeason": "May / Jul (Annual 2-Day Super League Weekend)",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Official Super League Magic WKND 2025/2026 Spectator Guides (hosted at Hill Dickinson Stadium, Liverpool in 2026 & St James' Park, Newcastle in 2025); host-stadium concourse prices vary by venue and are marked TBC",
+  "summary": "Magic Weekend brings an entire round of Betfred Super League fixtures — three back-to-back games per day across Saturday and Sunday — to a single major UK football stadium (rotating from Newcastle's St James' Park in 2025 to Everton's Hill Dickinson Stadium in Liverpool for 2026). Because it is a full-day rugby league festival, alcohol is permitted in the seating bowl and pass-outs are typically allowed between matches, with cashless host-stadium kiosks and an outdoor Fan Zone.",
+  "quickFacts": {
+    "pint": "TBC (Varies by host stadium — typically £6.00–£7.50 at Premier League host venues)",
+    "pintNum": null,
+    "pieOrMain": "TBC (Host stadium concourse pies, burgers & Fan Zone street food)",
+    "pieOrMainNum": null,
+    "teaOrSoft": "TBC (Host stadium kiosks & Fan Zone coffee/soft-drink units)",
+    "teaOrSoftNum": null,
+    "paymentAndRules": "Card Only (host stadium policy) · Alcohol allowed in seats · Pass-outs usually permitted between games",
+    "earlyBirdDeal": "No fixed concourse discount; pass-out re-entry lets fans eat & drink in the host city between the 3 daily matches"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "TBC (Host-stadium pricing)", "notes": "Poured at host-stadium concourse bars and Fan Zone; pricing matches the host Premier League stadium's tariff (check host venue guide)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "TBC (Host-stadium pricing)", "notes": "Draught cider, stout, and bitter available across concourse bars and outdoor Fan Zone bars; exact prices vary by host venue" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free beer stocked at main concourse bars; exact price depends on host stadium" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wines and spirit mixers served at concourse bars; exact prices vary by host venue" },
+    { "item": "Pie / Burger / Hot Dog", "price": "TBC", "notes": "Extensive host-stadium concourse pies, burgers, and hot dogs plus outdoor Fan Zone street-food trucks across the 2-day festival" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Chips, loaded fries, crisps, and confectionery sold across stadium kiosks and Fan Zone stalls; exact prices vary by host venue" },
+    { "item": "Tea / Coffee", "price": "TBC", "notes": "Tea, coffee, and hot chocolate available at concourse kiosks all day; exact prices vary by host venue" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks and bottled water sold at all kiosks; outside alcohol, cans, and glass are prohibited at the turnstiles" },
+    { "item": "Venue Special / Bundle", "price": "Pass-Out Re-Entry (Full-Day Ticket)", "notes": "Unlike single matches, Magic Weekend full-day tickets typically allow pass-outs so fans can step out to local pubs & restaurants between games" }
+  ],
+  "practicalTips": [
+    "Budget for a 7- to 8-hour day: with three Super League matches per day, use the Magic Weekend pass-out system between games to grab cheaper meals and pints in the host city rather than relying solely on stadium kiosks.",
+    "Because Magic Weekend is a rugby league event, you can take pints to your seat even though it is staged inside a Premier League football stadium (cashless payment applies throughout).",
+    "V / VE options: Host-stadium concourses and the Magic Weekend Fan Zone stock vegetarian pies, chips, and rotating plant-based street-food stalls (always verify ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "Major host cities (Liverpool and Newcastle) have multiple city-centre Wetherspoon pubs ideal for budget meals during pass-out breaks." },
+    { "slug": "greggs", "note": "Widely available in host city centres (especially Newcastle and Liverpool) for cheap pre-match breakfasts and snacks." },
+    { "slug": "nandos", "note": "City-centre branches in Liverpool ONE and Newcastle Eldon Square are popular post-match dinner stops after the final game." }
+  ],
+  "faqs": [
+    { "question": "Where is Magic Weekend held?", "answer": "Magic Weekend rotates among major UK stadiums — it returned to St James' Park in Newcastle for 2025 before moving to Everton's new Hill Dickinson Stadium in Liverpool for 2026." },
+    { "question": "Can you drink alcohol in your seat at Magic Weekend?", "answer": "Yes. Even when hosted at Premier League football stadiums, Magic Weekend operates under rugby league licensing rules, allowing spectators to take pints and other drinks to their seats." },
+    { "question": "Can you leave the stadium and come back during Magic Weekend?", "answer": "Yes. Magic Weekend typically operates a pass-out system so fans with day or weekend tickets can exit between the three daily fixtures to visit the Fan Zone or nearby city pubs and restaurants." },
+    { "question": "Are Magic Weekend bars and food stalls cashless?", "answer": "Yes. All modern Premier League host venues used for Magic Weekend (including Hill Dickinson Stadium and St James' Park) operate 100% cashless concourse bars and food kiosks." }
+  ]
+}

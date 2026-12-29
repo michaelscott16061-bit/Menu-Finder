@@ -1,0 +1,49 @@
+{
+  "slug": "pittodrie-stadium",
+  "name": "Pittodrie Stadium",
+  "clubOrEvent": "Aberdeen",
+  "category": "football",
+  "leagueOrType": "Scottish Premiership",
+  "city": "Aberdeen",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified 2026 Aberdeen FC official matchday kiosk price list (afc.co.uk supporter information)",
+  "summary": "Aberdeen FC publishes exact Pittodrie concourse prices, led by the iconic Pittodrie Pie (£4.00), Macaroni Pie (£4.00), Steak Pie (£4.70), Gluten-Free Steak & Gravy Pie (£4.70), and rotating Pie of the Month such as Haggis, Neeps & Tatties (£4.70). Tea, coffee, hot chocolate, and Bovril are all flat-priced at £3.15, while general concourses follow Scottish law with no standard alcohol sales (aside from occasional licensed SPFL pilot fixtures in designated zones).",
+  "quickFacts": {
+    "pint": "No concourse alcohol (Scottish law) · 0.0% ~£3.50–£4.00",
+    "pintNum": null,
+    "pieOrMain": "£4.00 (Pittodrie / Macaroni Pie) · £4.70 (Steak / GF / Haggis Pie)",
+    "pieOrMainNum": 4.0,
+    "teaOrSoft": "£3.15 (Tea/Coffee/Bovril) · £3.70–£4.65 (Irn-Bru/Pepsi)",
+    "teaOrSoftNum": 3.15,
+    "paymentAndRules": "Card / Contactless Only · No standard concourse alcohol (Scottish law)",
+    "earlyBirdDeal": "None on standard concourses (occasional SPFL pilot fixtures offer designated-zone Pie & Pint deals)"
+  },
+  "prices": [
+    { "item": "Alcoholic Drinks (Concourse)", "price": "Not sold", "notes": "No standard concourse alcohol under Scottish law; Aberdeen occasionally runs licensed wristband pilot trials in the RDS South Stand for selected fixtures" },
+    { "item": "0.0% / Low-Alcohol Beer", "price": "£3.50–£4.65", "notes": "1983 Aberdeen Lager (low/0.0% concourse edition) listed at £4.65; standard 0.0% options ~£3.50–£4.00" },
+    { "item": "Pittodrie Pie / Macaroni Pie", "price": "£4.00", "notes": "Signature Pittodrie Pie (mince/Scotch style) and cheesy Macaroni Pie both flat-priced at £4.00" },
+    { "item": "Steak Pie / Pie of the Month", "price": "£4.70", "notes": "Steak Pie £4.70, Gluten-Free Steak & Gravy Pie £4.70, and Pie of the Month (e.g. Haggis, Neeps, Tatties & Peppercorn Sauce) £4.70" },
+    { "item": "Sausage Roll / Vegan Sausage Roll", "price": "£3.50", "notes": "Classic pork Sausage Roll and Vegan Sausage Roll both priced at £3.50" },
+    { "item": "Beef Burger / Hot Dog / Veggie Hot Dog", "price": "£5.25", "notes": "Beef Burger, Hot Dog, and Veggie Hot Dog all flat-priced at £5.25" },
+    { "item": "Tea / Coffee / Hot Chocolate / Bovril", "price": "£3.15", "notes": "All four hot drinks — including Bovril for freezing North Sea winds — priced at £3.15" },
+    { "item": "Irn-Bru / Pepsi / Water / Juice", "price": "£2.55–£4.65", "notes": "Juice Carton £2.55; Bottled Water £2.75; Irn-Bru, Pepsi, Pepsi Max & Tango Zero £3.70–£4.65" },
+    { "item": "Crisps / Chocolate / Dough Ring", "price": "£1.75–£3.40", "notes": "Chocolate Bar £1.75; Crisps £1.75; Dough Ring £2.95; AFC Rock £2.95; AFC Grab Bags £3.40" }
+  ],
+  "practicalTips": [
+    "Pittodrie's exposed coastal location makes the £3.15 Bovril and £4.70 Pie of the Month (Haggis, Neeps & Tatties) two of the best winter matchday orders in Scotland.",
+    "Check Aberdeen FC's official matchday supporter guide before travelling — on select SPFL pilot fixtures, over-18s in the Richard Donald Stand South Side can collect a wristband for licensed drinks.",
+    "V / VE / GF options: Pittodrie stands out with a £4.70 Gluten-Free Steak & Gravy Pie, £4.00 Macaroni Pie (V), £3.50 Vegan Sausage Roll (VE), and £5.25 Veggie Hot Dog (V) (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "greggs", "note": "King Street branch sits just 5–7 minutes' walk from Pittodrie for budget pre-match pies and rolls." },
+    { "slug": "mcdonalds", "note": "Aberdeen Beach Boulevard retail park (10 minutes' walk) has a large McDonald's." },
+    { "slug": "jd-wetherspoon", "note": "The Justice Mill and The Archibald Simpson on Union Street are popular pre-match stops in Aberdeen city centre." }
+  ],
+  "faqs": [
+    { "question": "How much is a Pittodrie Pie and Bovril at Aberdeen?", "answer": "On Aberdeen FC's official kiosk menu, a Pittodrie Pie or Macaroni Pie costs £4.00, a Steak Pie or Pie of the Month is £4.70, and Bovril, tea, coffee, or hot chocolate are all £3.15." },
+    { "question": "Can you buy alcohol at Pittodrie Stadium?", "answer": "Under Scottish law, alcohol is not on general concourse sale at standard Scottish Premiership fixtures, though Aberdeen has hosted controlled, wristband-only SPFL pilot trials in a designated RDS concourse zone for selected games." },
+    { "question": "Does Pittodrie Stadium have gluten-free and vegan pies?", "answer": "Yes. Pittodrie stocks a Gluten-Free Steak & Gravy Pie (£4.70), a Vegan Sausage Roll (£3.50), a Macaroni Pie (£4.00), and a Veggie Hot Dog (£5.25) across concourse kiosks." },
+    { "question": "Is Pittodrie Stadium cashless?", "answer": "Yes. Concourse catering kiosks at Pittodrie are cashless and accept contactless cards, Apple Pay, and Google Pay." }
+  ]
+}

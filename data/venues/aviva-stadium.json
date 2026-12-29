@@ -1,0 +1,49 @@
+{
+  "slug": "aviva-stadium",
+  "name": "Aviva Stadium",
+  "clubOrEvent": "Ireland Rugby (IRFU) & Republic of Ireland Football (FAI)",
+  "category": "rugby-and-national",
+  "leagueOrType": "Six Nations / National Stadium",
+  "city": "Dublin",
+  "peakSeason": "Feb–Mar (Six Nations), Nov (Autumn Nations) & Year-Round Internationals",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified 2026 Aviva Stadium concourse bar & visitor guide reporting (EUR prices shown with approx. GBP equivalents at ~€1 = £0.85; unverified food/soft-drink prices marked TBC)",
+  "summary": "Dublin's Aviva Stadium operates 100% cashless concourses across all levels with a deposit-free reusable cup programme. Draught Guinness is reported at €7.50 (~£6.40) and draught lager at €7.90 (~£6.70) — cheaper than London's Allianz Stadium, Twickenham — though alcohol rules depend on the sport (prohibited in seats for football internationals, whereas rugby fixtures have separate stadium bar regulations).",
+  "quickFacts": {
+    "pint": "€7.50–€7.90 (~£6.40–£6.70 · Guinness €7.50 / Lager €7.90)",
+    "pintNum": 6.4,
+    "pieOrMain": "TBC (Concourse burgers, hot dogs & pies across all levels)",
+    "pieOrMainNum": null,
+    "teaOrSoft": "TBC (Hot drinks & soft drinks at all concourse kiosks)",
+    "teaOrSoftNum": null,
+    "paymentAndRules": "Card Only · Deposit-free reusable cups · No outside food/drink · No alcohol in seats at football",
+    "earlyBirdDeal": "None published (turnstiles and concourse bars open 2 hours before kick-off)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "€7.90 (~£6.70)", "notes": "Standard concourse draught lager priced in EUR across all levels (approx. £6.70 GBP equivalent)" },
+    { "item": "Stout / Cider / Ale (Pint)", "price": "€7.50 (~£6.40)", "notes": "Draught Guinness €7.50 (~£6.40 GBP equiv.) served in deposit-free reusable cups; cider & ale prices TBC" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Guinness 0.0 and alcohol-free lager stocked at concourse bars; exact 2026 EUR price not published" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wines and spirit mixers available at concourse and premium-level bars; exact EUR pricing TBC" },
+    { "item": "Pie / Burger / Hot Dog", "price": "TBC", "notes": "Hot food kiosks on every concourse level serve burgers, hot dogs, and savoury snacks; exact 2026 EUR prices TBC" },
+    { "item": "Chips / Side", "price": "TBC", "notes": "Chips, crisps, and confectionery stocked at concourse food counters; exact 2026 EUR prices TBC" },
+    { "item": "Tea / Coffee", "price": "TBC", "notes": "Tea, coffee, and hot chocolate available at concourse kiosks; exact 2026 EUR prices TBC" },
+    { "item": "Soft Drink / Bottled Water", "price": "TBC", "notes": "Soft drinks and bottled water sold at all concourse kiosks; outside food and drink is not permitted" },
+    { "item": "Venue Special / Bundle", "price": "No-Deposit Reusable Cups", "notes": "All public and premium bars use reusable cups with no deposit charged — return empty cups to bars or dedicated bins" }
+  ],
+  "practicalTips": [
+    "Pay with a fee-free travel card or mobile wallet: Aviva Stadium is strictly cashless and bills in euros (EUR), with Guinness at €7.50 (~£6.40) and lager at €7.90 (~£6.70).",
+    "Concourse queues peak 90 minutes before kick-off and at half-time; turnstiles open 2 hours ahead, and football matches prohibit taking alcoholic drinks to your seat.",
+    "V / VE options: Concourse kiosks and the pre-booked East Stand Bistro (Premium Level) stock vegetarian and plant-based items alongside chips and snacks (always verify ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Grafton Street and O'Connell Street branches in Dublin city centre are an easy stop before catching the DART to Lansdowne Road." },
+    { "slug": "starbucks", "note": "Ballsbridge and Grand Canal Dock branches sit within a 10–15 minute walk of Aviva Stadium." },
+    { "slug": "nandos", "note": "St Andrew's Street in central Dublin offers a sit-down pre- or post-match meal a short DART ride away." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint of Guinness at Aviva Stadium?", "answer": "A draught pint of Guinness at Aviva Stadium costs €7.50 (approximately £6.40 GBP), while draught lager is €7.90 (approximately £6.70 GBP). All prices are charged in euros." },
+    { "question": "Is Aviva Stadium cashless?", "answer": "Yes. Aviva Stadium is 100% cashless across every concourse bar, food kiosk, and retail unit, accepting contactless cards, Apple Pay, and Google Pay." },
+    { "question": "Do you pay a reusable cup deposit at Aviva Stadium?", "answer": "No. Aviva Stadium operates a reusable cup system across public and premium bars without charging a cup deposit — supporters are simply asked to return cups to the bar or dedicated collection bins." },
+    { "question": "Can you take alcohol to your seat at Aviva Stadium?", "answer": "For international football matches, alcohol cannot be taken into the seating bowl. Rules for international rugby fixtures can differ by event, so check matchday steward guidance on arrival." }
+  ]
+}

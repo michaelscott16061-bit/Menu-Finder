@@ -1,0 +1,49 @@
+{
+  "slug": "celtic-park",
+  "name": "Celtic Park",
+  "clubOrEvent": "Celtic",
+  "category": "football",
+  "leagueOrType": "Scottish Premiership",
+  "city": "Glasgow",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Oct–Dec 2026 Celtic Park concourse guides, Sodexo catering updates & 2026/27 Scottish Premiership price index",
+  "summary": "Celtic Park concourse kiosks are run by Sodexo and focus on classic Scottish matchday staples: Scotch pies, macaroni pies, Bovril, and the new 2026/27 exclusive Celtic Pie (steak and sausage) from around £3.50. Under Scottish law, no alcohol is sold on general concourses, so supporters looking for a pre-match pint head to the Sports Bar (ticket holders) or nearby London Road and Gallowgate pubs.",
+  "quickFacts": {
+    "pint": "No concourse alcohol (Scottish law) · 0.0% ~£3.50–£4.00",
+    "pintNum": null,
+    "pieOrMain": "£3.50–£4.20 (Scotch Pie / Celtic Steak & Sausage Pie)",
+    "pieOrMainNum": 3.5,
+    "teaOrSoft": "£2.20–£3.00 (Tea/Coffee/Bovril) · £3.00–£3.80 (Soft Drink)",
+    "teaOrSoftNum": 2.2,
+    "paymentAndRules": "Card / Contactless Only · No concourse alcohol (Scottish law)",
+    "earlyBirdDeal": "None on concourses (Sports Bar runs pre-match lunch/flatbread combos from £6.50–£8.95 for ticket holders)"
+  },
+  "prices": [
+    { "item": "Alcoholic Drinks (Concourse)", "price": "Not sold", "notes": "Alcohol is banned on general concourses and in stands under Scottish law; available only in hospitality suites and the pre-match Sports Bar" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£3.50–£4.00", "notes": "0.0% lager stocked at selected concourse kiosks and hospitality lounges" },
+    { "item": "Scotch Pie / Macaroni Pie", "price": "£3.50", "notes": "Classic Scottish mutton/mince Scotch pie and cheesy macaroni pie across Sodexo concourse kiosks" },
+    { "item": "Celtic Pie (Steak & Sausage)", "price": "£4.00–£4.20", "notes": "New 2026/27 signature steak-and-sausage pie developed exclusively for Celtic Park" },
+    { "item": "Sausage Roll / Hot Dog / Burger", "price": "£3.20–£5.80", "notes": "Sausage rolls and vegan rolls ~£3.20–£3.80; concourse hot dogs and burgers £5.00–£5.80" },
+    { "item": "Crisps / Confectionery", "price": "£1.60–£2.50", "notes": "Pipers crisps, chocolate bars, and grab-bag sweets across all stand kiosks" },
+    { "item": "Tea / Coffee / Bovril", "price": "£2.20–£3.00", "notes": "Hot Bovril, tea, coffee, and hot chocolate — essential on winter afternoons in the East End" },
+    { "item": "Soft Drink / Irn-Bru / Water", "price": "£2.50–£3.80", "notes": "Bottled water ~£2.50; Irn-Bru, Pepsi, and soft drinks £3.00–£3.80" },
+    { "item": "Sports Bar Combo (Pre-Match)", "price": "£6.50–£8.95", "notes": "Ticket-holder Sports Bar offers a panini/toastie + drink + crisps lunch combo (£6.50) or flatbread pizza + soft drink (£8.95)" }
+  ],
+  "practicalTips": [
+    "Buy pies and Bovril before kick-off — half-time queues at Celtic Park kiosks regularly stretch to 15–20 minutes on sell-out matchdays.",
+    "Away supporters in the South East Corner should avoid home pubs on Gallowgate/London Road and use Parkhead Forge (5–10 minutes' walk) or Glasgow city centre instead.",
+    "V / VE options: Macaroni pies (V), vegan rolls, chips/crisps, and selected plant-based options (including the Jock Stein Stand vegan outlet when open) are available on matchdays (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "greggs", "note": "Parkhead Forge branch (5–10 mins' walk) is ideal for budget pre-match bakes and hot drinks." },
+    { "slug": "mcdonalds", "note": "Conveniently located at Parkhead Forge Retail Park just off London Road." },
+    { "slug": "subway", "note": "Quick pre-match subs inside Parkhead Forge Shopping Centre on the walk to Paradise." }
+  ],
+  "faqs": [
+    { "question": "Can you buy alcohol inside Celtic Park?", "answer": "No. Under Scottish law, alcohol is not sold on general concourses or permitted in view of the pitch. Supporters with a valid match ticket can buy drinks pre- and post-match in the Sports Bar or booked hospitality suites." },
+    { "question": "How much is a pie and Bovril at Celtic Park?", "answer": "A standard Scotch pie or macaroni pie costs around £3.50, while the new 2026/27 Celtic Pie (steak and sausage) sits around £4.00–£4.20. Hot drinks including tea, coffee, and Bovril are typically £2.20–£3.00." },
+    { "question": "Is Celtic Park cashless?", "answer": "Yes. All concourse food and drink kiosks at Celtic Park are contactless and card-only (including Apple Pay and Google Pay); cash is not accepted." },
+    { "question": "Can you bring your own food and drink into Celtic Park?", "answer": "Outside food and drinks are generally not permitted past turnstile searches, except for essential medical, baby, or dietary items." }
+  ]
+}

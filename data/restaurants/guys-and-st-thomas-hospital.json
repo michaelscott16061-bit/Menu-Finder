@@ -1,0 +1,347 @@
+{
+  "slug": "guys-and-st-thomas-hospital",
+  "legacySlug": null,
+  "name": "Guy's and St Thomas' Hospital",
+  "cuisine": "Hospitals & Student Unions",
+  "cuisineSlug": "hospitals-and-universities",
+  "subCuisines": [
+    "NHS Hospital Dining",
+    "Hospital Cafés & Canteens",
+    "24-Hour Grab & Go"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£5–£12",
+  "lastVerified": "2026-12-29",
+  "metaTitle": "Guy's & St Thomas' Hospital Food, Cafés & Prices (2026)",
+  "metaDescription": "2026 food & drink guide for Guy's and St Thomas' Hospitals London: Shepherd Hall canteen, 24h Costa, M&S Simply Food, Toms cafés & late-night options.",
+  "summary": "Guy's and St Thomas' NHS Foundation Trust operates two major central London hospital campuses — St Thomas' Hospital (sharing its Westminster Bridge site with Evelina London Children's Hospital) and Guy's Hospital beside London Bridge. Visitors, patients, and staff have access to Trust-run dining at Toms@Shepherd Hall Restaurant and Toms@Riverside Café alongside high-street chains including a 24-hour Costa Coffee, M&S Simply Food, M&S Café, WHSmith, and AMT Coffee, with hot canteen mains typically priced £5.50–£8.50 and grab-and-go meal deals from £4.50.",
+  "sections": [
+    {
+      "id": "shepherd-hall-canteen-hot-meals",
+      "title": "Toms@Shepherd Hall Restaurant & Hot Canteen Meals",
+      "description": "Main Trust-operated dining hall on the Ground Floor of South Wing at St Thomas' Hospital, serving hot breakfasts, lunches, and dinners to visitors and staff.",
+      "items": [
+        {
+          "name": "Cooked NHS Hospital Breakfast (5–7 Items)",
+          "description": "Build-your-own hot breakfast with eggs, sausages or veggie sausages, bacon, hash browns, baked beans, and toast.",
+          "priceText": "£4.50–£6.50",
+          "priceMin": 4.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Daily Hot Main Meal & Two Sides",
+          "description": "Rotating NHS canteen specials such as roast chicken, beef stew, fish and chips on Fridays, or halal curry served with rice, mash, or seasonal vegetables.",
+          "priceText": "£6.20–£8.50",
+          "priceMin": 6.2,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular",
+            "Hot meal"
+          ]
+        },
+        {
+          "name": "Plant-Based / Vegetarian Hot Counter Main",
+          "description": "Daily meat-free hot dish such as vegetable tagine, lentil dahl, or roasted vegetable pasta bake with steamed greens or rice.",
+          "priceText": "£5.50–£7.20",
+          "priceMin": 5.5,
+          "priceMax": 7.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Jacket Potato with Hot or Cold Filling",
+          "description": "Oven-baked jacket potato topped with baked beans, grated cheddar, tuna mayonnaise, or vegan chilli.",
+          "priceText": "£4.50–£5.95",
+          "priceMin": 4.5,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Soup of the Day with Bread Roll",
+          "description": "Freshly prepared daily hospital soup (often tomato & basil or lentil) served with a crusty white or wholemeal roll.",
+          "priceText": "£3.20–£3.95",
+          "priceMin": 3.2,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Light bite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ms-simply-food-and-cafe",
+      "title": "M&S Simply Food, M&S Café & WHSmith (Main Entrance)",
+      "description": "Located inside St Thomas' main entrance and Guy's Hospital (M&S Food To Go), ideal for quick cold lunches, salads, fruit, and take-back-to-ward snacks.",
+      "items": [
+        {
+          "name": "M&S Food On The Move Sandwich or Wrap",
+          "description": "Chilled sandwiches, wraps, and Plant Kitchen vegan options from the M&S Simply Food chiller at St Thomas' or M&S Food To Go at Guy's.",
+          "priceText": "£3.75–£5.25",
+          "priceMin": 3.75,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Grab & go",
+            "Popular"
+          ]
+        },
+        {
+          "name": "M&S Deli Salad Bowl / Sushi Box",
+          "description": "Fresh protein salads, grain bowls, or chilled sushi trays for visitors wanting a lighter hospital lunch.",
+          "priceText": "£4.50–£6.50",
+          "priceMin": 4.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Healthy"
+          ]
+        },
+        {
+          "name": "M&S Café Toastie & Hot Drink",
+          "description": "Toasted bloomer cheese & ham or mushroom melt served hot in the St Thomas' M&S Café alongside barista coffee or tea.",
+          "priceText": "£7.50–£9.50",
+          "priceMin": 7.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Hot snack"
+          ]
+        },
+        {
+          "name": "WHSmith Sandwich Meal Deal",
+          "description": "Main sandwich, wrap, or pasta pot with a snack and cold drink from WHSmith (Main Entrance at St Thomas' and Guy's).",
+          "priceText": "£4.99–£5.49",
+          "priceMin": 4.99,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Meal deal",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "costa-toms-and-24h-night-options",
+      "title": "24-Hour Costa Coffee, Toms@Riverside & AMT Coffee",
+      "description": "All-day coffee bars and overnight options, anchored by the 24-hour Costa Coffee at St Thomas' main entrance and Toms/AMT outlets at Guy's.",
+      "items": [
+        {
+          "name": "Costa Coffee Regular Latte / Cappuccino / Flat White",
+          "description": "Barista-made espresso drinks with dairy or oat/soya milk alternatives, served 24/7 at St Thomas' main entrance.",
+          "priceText": "£3.65–£4.35",
+          "priceMin": 3.65,
+          "priceMax": 4.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "24-hour",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Costa Cheese & Tomato Toastie or Panini",
+          "description": "Hot toasted sandwich or panini heated to order — one of the few hot food options available overnight at St Thomas'.",
+          "priceText": "£4.95–£5.95",
+          "priceMin": 4.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "24-hour",
+            "Late night"
+          ]
+        },
+        {
+          "name": "Toms@Riverside Café Pastry & Coffee Combo",
+          "description": "Freshly baked croissant, pain au chocolat, or muffin with tea or filter coffee overlooking the Thames in North Wing.",
+          "priceText": "£4.25–£5.75",
+          "priceMin": 4.25,
+          "priceMax": 5.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Views"
+          ]
+        },
+        {
+          "name": "AMT Coffee Barista Drink & Snack (Guy's Hospital)",
+          "description": "Fairtrade espresso, iced latte, or hot chocolate paired with a flapjack or cake slice at Guy's Hospital.",
+          "priceText": "£4.50–£6.50",
+          "priceMin": 4.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Grab & go"
+          ]
+        },
+        {
+          "name": "24-Hour Hospital Vending Snacks & Cold Drinks",
+          "description": "Crisps, cereal bars, bottled water, soft drinks, and chilled sandwiches available overnight near A&E and Central Hall.",
+          "priceText": "£1.50–£3.80",
+          "priceMin": 1.5,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "24-hour",
+            "Late night"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "st-thomas-vs-guys-dining",
+      "title": "Navigating Food at St Thomas' vs Guy's Hospital",
+      "paragraphs": [
+        "St Thomas' Hospital (which shares its Westminster Bridge site with Evelina London Children's Hospital) has the larger on-site food footprint: Toms@Shepherd Hall Restaurant on the ground floor of South Wing is the go-to spot for full hot meals, while Toms@Riverside Café in North Wing offers one of the best-value riverside coffee views in London looking straight across to the Houses of Parliament.",
+        "Guy's Hospital on Great Maze Pond has a tighter in-house selection (M&S Food To Go, Toms Café, AMT Coffee, and WHSmith), though it sits two minutes from Borough Market, London Bridge Station, and several Pret A Manger and Leon branches right outside the hospital gates."
+      ],
+      "bullets": [
+        "Toms@Shepherd Hall (St Thomas' South Wing) is best for affordable hot lunches, jacket potatoes, and cooked breakfasts.",
+        "Costa Coffee at St Thomas' Main Entrance is open 24 hours a day, 7 days a week.",
+        "Visitors are welcome to buy food from the hospital shops or canteen and eat with inpatients where ward guidance allows.",
+        "Pret A Manger, Boots, and Leon are also within a 2–4 minute walk of both Westminster Bridge and London Bridge entrances."
+      ]
+    },
+    {
+      "id": "dietary-and-late-night",
+      "title": "Halal, Vegan & Overnight Food Tips",
+      "paragraphs": [
+        "Both sites cater well for diverse London visitors, with halal hot options regularly rotated in Shepherd Hall and clearly labelled vegetarian, vegan, and gluten-free chilled choices in M&S Simply Food. Inpatient wards also provide dedicated halal, kosher, and allergen-free patient menus on request.",
+        "If you are waiting in St Thomas' A&E or visiting late at night after M&S Simply Food and Shepherd Hall close, head straight to the 24-hour Costa Coffee by the main entrance for hot toasties and barista drinks, or use the vending machines near Central Hall."
+      ],
+      "bullets": [
+        "NHS staff with Trust ID receive subsidised rates at Toms-branded Trust restaurants, while visitors pay standard retail prices.",
+        "Card and contactless payment is accepted across all cafés, shops, and vending machines."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What shops and cafés are inside Guy's and St Thomas' Hospital in 2026?",
+      "answer": "St Thomas' Hospital (and Evelina London) has Toms@Shepherd Hall Restaurant, Toms@Riverside Café, M&S Simply Food, M&S Café, a 24-hour Costa Coffee, and WHSmith. Guy's Hospital has M&S Food To Go, Toms Café, AMT Coffee, and WHSmith, with Pret A Manger and London Bridge cafés directly outside."
+    },
+    {
+      "question": "Is there anywhere open 24 hours for food at St Thomas' Hospital?",
+      "answer": "Yes. The Costa Coffee at St Thomas' Main Entrance is open 24 hours a day, serving hot drinks, toasted sandwiches, paninis, and pastries overnight alongside 24-hour vending machines near Central Hall and A&E."
+    },
+    {
+      "question": "How much does a hot meal cost in the Shepherd Hall canteen?",
+      "answer": "Visitor prices at Toms@Shepherd Hall Restaurant typically range from £4.50–£6.50 for cooked breakfasts or jacket potatoes to £6.20–£8.50 for hot main meals with two sides. Soup and a roll starts around £3.20–£3.95."
+    },
+    {
+      "question": "Can visitors and non-patients eat in the hospital restaurant?",
+      "answer": "Yes. Toms@Shepherd Hall Restaurant, Toms@Riverside Café, and all main-entrance retail outlets are open to patients, visitors, NHS staff, and the general public."
+    }
+  ],
+  "locations": {
+    "summary": "Guy's and St Thomas' NHS Foundation Trust operates two main central London hospital campuses (plus Evelina London Children's Hospital on the St Thomas' site).",
+    "branches": [
+      "St Thomas' Hospital & Evelina London — Westminster Bridge Road, London, SE1 7EH",
+      "Guy's Hospital — Great Maze Pond, London, SE1 9RT"
+    ]
+  },
+  "relatedSlugs": [
+    "queen-elizabeth-hospital-birmingham",
+    "addenbrookes-hospital",
+    "royal-infirmary-of-edinburgh",
+    "alder-hey-and-royal-liverpool",
+    "ucl-and-lse-student-union-bars"
+  ],
+  "sources": [
+    "https://www.guysandstthomas.nhs.uk/st-thomas-hospital",
+    "https://guysandstthomasspecialistcare.co.uk/patients-and-visitors/"
+  ],
+  "stats": {
+    "totalItems": 14,
+    "totalSections": 3,
+    "minPrice": 1.5,
+    "maxPrice": 9.5,
+    "avgMainPrice": 5.31,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 13,
+    "veganCount": 5,
+    "gfCount": 4
+  }
+}

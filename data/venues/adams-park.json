@@ -1,0 +1,49 @@
+{
+  "slug": "adams-park",
+  "name": "Adams Park",
+  "clubOrEvent": "Wycombe Wanderers",
+  "category": "football",
+  "leagueOrType": "EFL League One",
+  "city": "High Wycombe",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Dec 2025–Dec 2026 Wycombe Wanderers away guides and 2026/27 EFL matchday price index",
+  "summary": "Adams Park is well regarded for its welcoming pre-match Fan Villages in the car park, featuring local street-food vans like Grill House, Best Burgers, Fish My Chips, and Chicken Joes alongside a dedicated Away Marquee. Inside the 100% cashless stadium, pints average £5.50, pies start from £3.30, and tea is £2.00 — though visiting fans should note alcohol is NOT sold inside the away stand itself.",
+  "quickFacts": {
+    "pint": "£5.50 (Chairboys Village / Home Bars / Away Marquee)",
+    "pintNum": 5.5,
+    "pieOrMain": "£3.30 (Kiosk Pie) · £6.00–£9.00 (Fan Village Street Food)",
+    "pieOrMainNum": 3.3,
+    "teaOrSoft": "£2.00 (Tea/Coffee) · £2.50–£3.20 (Soft Drink)",
+    "teaOrSoftNum": 2.0,
+    "paymentAndRules": "Card Only (100% Cashless) · No alcohol sold inside Away Stand",
+    "earlyBirdDeal": "Chairboys Village & Away Marquee open from 12pm for 3pm kick-offs"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.50–£6.00", "notes": "Baseline pint £5.50 in Chairboys Village, Scores Bar, Vere Suite, and Away Marquee" },
+    { "item": "Ale / Cider (Pint)", "price": "£5.20–£5.80", "notes": "Local ales and draught cider served in stadium bars and pre-match marquees" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options available in Scores Bar and Village bars; exact price not published" },
+    { "item": "Wine / Spirit & Mixer", "price": "£6.00–£7.50", "notes": "Served in Scores Bar, Vere Suite, and Fan Village bars" },
+    { "item": "Kiosk Pie / Pastry", "price": "£3.30–£4.80", "notes": "Standard concourse pies from £3.30 at inside kiosks (low-level accessible counters available)" },
+    { "item": "Fan Village Street Food", "price": "£6.00–£9.50", "notes": "Car park vendors: Grill House (Away Village), Best Burgers, Fish My Chips, and Chicken Joes (Chairboys Village)" },
+    { "item": "Snacks & Confectionery", "price": "£1.80–£3.00", "notes": "Crisps, chocolate bars, and sweets at concourse kiosks" },
+    { "item": "Tea / Coffee / Bovril", "price": "£2.00–£2.50", "notes": "Tea and coffee from £2.00 at stadium kiosks" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.20–£3.20", "notes": "Bottled water and soft drinks at inside kiosks and Fan Village stalls" }
+  ],
+  "practicalTips": [
+    "Away supporters in the WhiffAway Stand cannot buy alcohol inside the stand's two kiosks — have your pre-match pint in the dedicated Away Marquee in the car park (opens 12pm) or the welcoming Scores Bar / Vere Suite.",
+    "Adams Park is 100% cashless across all kiosks, Fan Village stalls, and ticket offices, so bring a contactless card or phone.",
+    "V / VE options: Chips from Fish My Chips, vegetarian pies, and meat-free street food options are available in the Fan Villages and kiosks (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Falcon on High Street in High Wycombe town centre is the main pre-match stop before boarding the matchday Carousel bus to Adams Park." },
+    { "slug": "greggs", "note": "Eden Shopping Centre and High Street in High Wycombe offer budget pre-match bakes." },
+    { "slug": "mcdonalds", "note": "Located on the A40 / High Wycombe town centre a short drive from Hillbottom Road." }
+  ],
+  "faqs": [
+    { "question": "Can away fans buy alcohol at Adams Park?", "answer": "Alcohol is not sold at the two kiosks inside the WhiffAway Away Stand, but visiting fans have exclusive access to the Away Marquee in the car park (from 12pm) and are also welcomed in the Scores Bar and Vere Suite before kick-off." },
+    { "question": "How much is a pint and pie at Wycombe Wanderers?", "answer": "A standard pint at Adams Park averages £5.50, concourse pies start from £3.30, and tea or coffee is around £2.00, while car-park street-food vendors offer burgers, fish & chips, and grilled wraps." },
+    { "question": "Is Adams Park cashless?", "answer": "Yes. Wycombe Wanderers operates Adams Park as a 100% cashless stadium across all bars, kiosks, and external Fan Village outlets." },
+    { "question": "What food vendors are in the Adams Park Fan Villages?", "answer": "Four local street-food vendors operate in the car park from 12pm on matchdays: Grill House in the Away Village, plus Best Burgers, Fish My Chips, and Chicken Joes in the Chairboys Village." }
+  ]
+}

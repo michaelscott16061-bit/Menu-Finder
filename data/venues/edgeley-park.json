@@ -1,0 +1,49 @@
+{
+  "slug": "edgeley-park",
+  "name": "Edgeley Park",
+  "clubOrEvent": "Stockport County",
+  "category": "football",
+  "leagueOrType": "EFL League Two",
+  "city": "Stockport",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Aug–Dec 2026 Stockport County Away Fan Info Pack, away kiosk menus, and 2026/27 matchday price index",
+  "summary": "Edgeley Park pairs traditional northern matchday value with one of the EFL's liveliest fan zones, the County Courtyard outside the Cheadle End. Concourse pies start at £4.60 (with mushy peas and gravy), meal-and-beer bundles are £8.50, and baseline pints sit around £4.00–£5.50 inside a 100% cashless stadium.",
+  "quickFacts": {
+    "pint": "£4.00–£5.50 (Concourse Draught) · Craft Beer in County Courtyard",
+    "pintNum": 4.0,
+    "pieOrMain": "£4.60–£5.50 (Pie, Peas & Gravy) · £8.50 (Meal + Beer Bundle)",
+    "pieOrMainNum": 4.6,
+    "teaOrSoft": "£2.00–£2.50 (Tea/Coffee) · £2.50–£3.20 (Soft Drink)",
+    "teaOrSoftNum": 2.0,
+    "paymentAndRules": "Card Only (100% Cashless since 2025/26) · No alcohol in view of pitch",
+    "earlyBirdDeal": "Kiosk meal deals: Meal + Hot Drink £6.50, + Soft Drink £7.00, + Beer £8.50"
+  },
+  "prices": [
+    { "item": "Draught Lager / Bitter (Pint)", "price": "£4.00–£5.50", "notes": "Baseline concourse pint from £4.00; craft beer shipping-container bars in County Courtyard" },
+    { "item": "Cider / Craft Beer (Pint)", "price": "£4.80–£6.00", "notes": "Draught cider and rotating local craft brews outside the Cheadle End" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at main bars; exact 2026/27 price not published" },
+    { "item": "Wine / Spirit & Mixer", "price": "£5.50–£7.00", "notes": "Single-serve wine and pre-mixed cans at stadium bars" },
+    { "item": "Matchday Pie (with Peas & Gravy)", "price": "£4.60–£5.50", "notes": "Single pie £4.60 at away kiosks (up to £5.50 with mushy peas & gravy)" },
+    { "item": "Burgers / Hot Dogs / Street Food", "price": "£5.00–£8.50", "notes": "Concourse burgers and hot dogs; County Courtyard serves loaded nachos, bratwurst, and viral seasonal specials" },
+    { "item": "Tea / Coffee / Bovril", "price": "£2.00–£2.50", "notes": "Hot drinks from £2.00 across concourse kiosks" },
+    { "item": "Soft Drink / Snacks", "price": "£1.80–£3.20", "notes": "Bottled water, soft drinks, crisps, and confectionery" },
+    { "item": "Concourse Meal Deals", "price": "£6.50 / £7.00 / £8.50", "notes": "Pie/main + Hot Drink £6.50; + Soft Drink £7.00; + Beer £8.50" }
+  ],
+  "practicalTips": [
+    "Order a concourse meal deal (£6.50 with a hot drink, £7.00 with a soft drink, or £8.50 with a beer) rather than buying a single pie and drink separately.",
+    "Home fans should arrive early for the County Courtyard fan zone outside the Cheadle End, which hosts rotating street-food stalls, craft beer bars, and seasonal specials like Christmas Dinner in a Cup.",
+    "V / VE options: Vegetarian pies, mushy peas, loaded nachos (without meat), and chips are typically available across kiosks and County Courtyard stalls (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "greggs", "note": "Castle Street in Edgeley is a 5-minute walk from the ground and packed with budget bakeries and takeaways." },
+    { "slug": "jd-wetherspoon", "note": "The Calverts Court on Petersgate in Stockport town centre sits a 12-minute walk from Edgeley Park." },
+    { "slug": "mcdonalds", "note": "Located in Stockport town centre / Merseyway, a short stroll from Stockport railway station." }
+  ],
+  "faqs": [
+    { "question": "Is Edgeley Park cashless?", "answer": "Yes. Edgeley Park transitioned to a 100% cashless venue from the start of the 2025/26 season, accepting card and contactless payments across all kiosks, bars, and County Courtyard stalls." },
+    { "question": "How much is a pie and pint at Stockport County?", "answer": "Single pies start at £4.60 (up to £5.50 with sides) and baseline pints start from £4.00, while concourse meal deals offer a pie/main plus a beer for £8.50." },
+    { "question": "What is the County Courtyard at Edgeley Park?", "answer": "The County Courtyard is Stockport County's covered outdoor fan zone behind the Cheadle End, featuring shipping-container craft beer bars, street food (bratwurst, loaded nachos, seasonal specials), and live screens." },
+    { "question": "Are there cheap places to eat near Edgeley Park?", "answer": "Yes. Castle Street in Edgeley is just five minutes from the turnstiles with Greggs, local chippies, and pubs, while Stockport town centre is a 10–15 minute walk away." }
+  ]
+}

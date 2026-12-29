@@ -1,0 +1,48 @@
+{
+  "slug": "mlb-london-series",
+  "name": "MLB London Series",
+  "clubOrEvent": "MLB World Tour: London Series (London Stadium, Stratford)",
+  "category": "major-events",
+  "leagueOrType": "Major League Baseball (MLB)",
+  "city": "London",
+  "peakSeason": "Jun (MLB London Series Weekend)",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified 2026 London Stadium Delaware North concourse baselines plus MLB London Series bespoke ballpark menu reporting (two-foot hot dogs, American ballpark specials & outer-island food stands); event-specific MLB surcharge items marked TBC",
+  "summary": "When Major League Baseball transforms London Stadium into a ballpark in June, Delaware North revamps the 100% cashless concourses with Americana ballpark specials — famously including giant two-foot-long hot dogs, loaded nachos, donut burgers, and US-inspired snacks alongside Heineken, Amstel, Brixton craft beer, and Inch's cider. Unlike football matches at London Stadium, fans can carry pints directly to their seats and enjoy outer-island street-food stands before and after the game.",
+  "quickFacts": {
+    "pint": "£6.50+ (London Stadium standard baseline · MLB event tariffs TBC)",
+    "pintNum": 6.5,
+    "pieOrMain": "£5.50+ (Standard baseline) · Bespoke MLB ballpark mains TBC",
+    "pieOrMainNum": 5.5,
+    "teaOrSoft": "£2.95+ (Tea / Coffee baseline · Soft drinks TBC)",
+    "teaOrSoftNum": 2.95,
+    "paymentAndRules": "Card Only (100% Cashless) · Alcohol ALLOWED in seats for baseball · No outside food/drink (medical exceptions)",
+    "earlyBirdDeal": "Eat at Westfield Stratford City (10 mins' walk from stadium bridges) before gates open 2–3 hours prior to first pitch"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£6.50+", "notes": "Heineken and Amstel poured across concourse bars and automated EBar stations (London Stadium standard baseline £6.50+; MLB weekend tariffs TBC)" },
+    { "item": "Craft Beer / Cider (Pint)", "price": "£6.50+", "notes": "Local Brixton Brewery craft beers plus Strongbow and Inch's Cider stocked across concourse bars" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Heineken 0.0% and non-alcoholic options stocked across stadium bars" },
+    { "item": "Wine / Spirit & Mixer", "price": "TBC", "notes": "Single-serve wines and pre-mixed canned cocktails served across concourses and outer-island bars" },
+    { "item": "MLB Ballpark Specials (2-Foot Hot Dog / Burgers)", "price": "TBC", "notes": "MLB London Series revamps London Stadium menus with American ballpark specials such as giant two-foot-long hot dogs, burgers, chicken tenders & loaded nachos" },
+    { "item": "British Stadium Classics (Pies / Sausage Rolls)", "price": "£5.50+", "notes": "Classic British pies (standard baseline £5.50), pasties, and sausage rolls remain available alongside American fare" },
+    { "item": "Outer Island Street Food (Loaded Chips / Kebabs)", "price": "TBC", "notes": "Perimeter food stands on the stadium island (beyond security) serve loaded chips and street food before and after the game" },
+    { "item": "Tea / Coffee / Soft Drinks", "price": "£2.95+ (Hot Drinks)", "notes": "Tea/coffee baseline £2.95; bottled soft drinks and water sold at all concourse kiosks" }
+  ],
+  "practicalTips": [
+    "Take advantage of Stratford's unbeatable pre-game dining: Westfield Stratford City sits directly between Stratford station and Queen Elizabeth Olympic Park, offering far cheaper meals than inside the stadium before gates open.",
+    "Use London Stadium's automated EBar stations (pouring pints in under 10 seconds) between innings, and remember you are allowed to take beer and ballpark food directly to your seat for MLB games.",
+    "V / VE options: Concourse kiosks and outer-island street-food stands stock vegetarian pies, nachos, wraps, chips, and plant-based ballpark specials, with huge vegan choice minutes away in Westfield Stratford City (always confirm allergens at kiosks — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "five-guys", "note": "Westfield Stratford City branch sits right on the walk from Stratford station for American burgers and shakes." },
+    { "slug": "nandos", "note": "Westfield Stratford City branch offers sit-down pre-game meals 10 minutes from the stadium bridges." },
+    { "slug": "greggs", "note": "Stratford Centre and Westfield Stratford City branches offer budget bakes and coffee before heading into Olympic Park." }
+  ],
+  "faqs": [
+    { "question": "Can you drink beer in your seat at the MLB London Series?", "answer": "Yes. Unlike football matches at London Stadium, Major League Baseball games allow fans to carry pints, snacks, and ballpark food directly to their seats throughout all nine innings." },
+    { "question": "What special food is served at the MLB London Series?", "answer": "Delaware North revamps London Stadium's standard concourse menu for MLB weekends with American ballpark specials — previously including giant two-foot-long hot dogs, donut burgers, loaded nachos, and chicken tenders alongside British pies." },
+    { "question": "Can you bring your own food and drink into London Stadium for MLB?", "answer": "No. Outside food and drinks are generally prohibited past London Stadium security checkpoints, except for essential medical, dietary, or baby-feeding needs." },
+    { "question": "Is London Stadium cashless for the MLB London Series?", "answer": "Yes. London Stadium is 100% cashless across all concourse kiosks, automated EBar taps, and outer-island perimeter stalls." }
+  ]
+}

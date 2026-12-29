@@ -1,0 +1,49 @@
+{
+  "slug": "select-car-leasing-stadium",
+  "name": "Select Car Leasing Stadium",
+  "clubOrEvent": "Reading",
+  "category": "football",
+  "leagueOrType": "EFL League One",
+  "city": "Reading",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Nov–Dec 2026 Reading FC matchday guides, Scran & Pints visit & 2026/27 League One price index",
+  "summary": "Select Car Leasing Stadium (formerly the Madejski Stadium) pairs South-East concourse pricing — £6.20 pints, £4.50–£5.00 Pukka pies, and £2.30–£3.00 hot drinks — with a lively outdoor Fan Zone outside the East Stand where home and away supporters are encouraged to mix. Because the ground sits by M4 Junction 11 with almost no pubs in walking distance, most fans eat in Reading town centre before catching the matchday shuttle bus.",
+  "quickFacts": {
+    "pint": "£6.20 (Draught Lager / Cider)",
+    "pintNum": 6.2,
+    "pieOrMain": "£4.50–£5.00 (Pukka Pie)",
+    "pieOrMainNum": 4.5,
+    "teaOrSoft": "£2.30–£3.00 (Tea/Coffee) · £3.00–£3.80 (Soft Drink)",
+    "teaOrSoftNum": 2.3,
+    "paymentAndRules": "Card / Contactless Only · No alcohol in view of pitch",
+    "earlyBirdDeal": "East Stand outdoor Fan Zone opens pre-match with food trucks, drinks & live music (home & away welcome)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£6.20", "notes": "Standard draught lager pint across concourse bars and East Stand Fan Zone" },
+    { "item": "Cider / Ale (Pint)", "price": "£6.00–£6.40", "notes": "Draught cider and bitter poured pre-match and at half-time" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£4.00–£4.50", "notes": "0.0% beer stocked at main concourse bars" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "£6.50–£7.50", "notes": "Single-serve wine and pre-mixed cans across concourses" },
+    { "item": "Pukka Pie", "price": "£4.50–£5.00", "notes": "Packaged Pukka pies (steak, chicken balti £5.00, cheese & onion) across all stands" },
+    { "item": "Burger / Hot Dog / Sausage Roll", "price": "£3.80–£6.80", "notes": "Sausage rolls ~£3.80; concourse burgers and hot dogs £5.80–£6.80" },
+    { "item": "Chips / Loaded Fries", "price": "£3.80–£6.00", "notes": "Concourse chips ~£3.80; Fan Zone street-food vendors offer broader hot options pre-match" },
+    { "item": "Tea / Coffee / Bovril", "price": "£2.30–£3.00", "notes": "Tea from £2.30, coffee and hot chocolate up to £3.00" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.50–£3.80", "notes": "Bottled water ~£2.50; fizzy soft drinks £3.00–£3.80" }
+  ],
+  "practicalTips": [
+    "There are virtually no pubs within walking distance of M4 Junction 11 (only the Holiday Inn across the road) — eat and drink in Reading town centre before boarding the F1 stadium shuttle bus.",
+    "The Fan Zone outside the East Stand welcomes both home and away fans with live music (partnered with local venue Purple Turtle) and extra food vendors before kick-off.",
+    "V / VE options: Cheese & onion Pukka pies (V), chips, crisps, and rotating East Stand Fan Zone street-food stalls cater for meat-free fans (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Hope Tap on Friar Street near Reading Station is a favourite pre-match stop before the F1 shuttle bus." },
+    { "slug": "greggs", "note": "Reading Station Approach and Broad Street branches are ideal for budget pre-match food before heading out to the ground." },
+    { "slug": "mcdonalds", "note": "Friar Street (town centre) and Reading Gate Retail Park (near M4 J11) are the closest branches." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint and a pie at Select Car Leasing Stadium?", "answer": "In 2026/27, a draught pint on Reading's concourses is around £6.20, a Pukka pie costs £4.50–£5.00 (chicken balti £5.00), and tea or coffee starts from £2.30." },
+    { "question": "Can away fans use the Fan Zone at Reading FC?", "answer": "Yes. The outdoor Fan Zone outside the East Stand welcomes both home and away supporters for pre-match food, drinks, and live music." },
+    { "question": "Is Select Car Leasing Stadium cashless?", "answer": "Yes. Concourse kiosks and bars at Reading operate cashless contactless card and mobile wallet payments only." },
+    { "question": "Are there pubs within walking distance of Select Car Leasing Stadium?", "answer": "Very few — aside from the Holiday Inn hotel bar opposite the stadium, supporters are best off visiting pubs and restaurants near Reading Station and taking the F1 shuttle bus." }
+  ]
+}

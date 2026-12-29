@@ -1,0 +1,49 @@
+{
+  "slug": "ibrox-stadium",
+  "name": "Ibrox Stadium",
+  "clubOrEvent": "Rangers",
+  "category": "football",
+  "leagueOrType": "Scottish Premiership",
+  "city": "Glasgow",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Oct–Dec 2026 Ibrox Levy UK catering reports & 2026/27 Scottish Premiership matchday price index",
+  "summary": "Ibrox Stadium's concourse catering is operated by Levy UK & Ireland, featuring 16 self-ordering digital kiosks in the Copland Road Stand to speed up queues for Scotch pies, steak & gravy pies, black pudding sausage rolls (£3.00), and hot Bovril (£2.50). As at all Scottish Premiership grounds, alcohol is not sold on general concourses under Scottish law.",
+  "quickFacts": {
+    "pint": "No concourse alcohol (Scottish law) · 0.0% ~£3.50–£4.00",
+    "pintNum": null,
+    "pieOrMain": "£3.50–£4.20 (Scotch Pie / Steak & Gravy Pie)",
+    "pieOrMainNum": 3.5,
+    "teaOrSoft": "£2.50 (Tea/Coffee/Bovril) · £3.00–£3.80 (Soft Drink)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card / Contactless Only · No concourse alcohol (Scottish law)",
+    "earlyBirdDeal": "None on general concourses (hospitality lounges & Edmiston House open pre-match)"
+  },
+  "prices": [
+    { "item": "Alcoholic Drinks (Concourse)", "price": "Not sold", "notes": "Alcohol is prohibited on general concourses and in the stands under Scottish law; served only in hospitality suites and Edmiston House pre-match" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£3.50–£4.00", "notes": "0.0% beer available at selected concourse kiosks alongside soft drinks" },
+    { "item": "Scotch Pie / Macaroni Pie", "price": "£3.50", "notes": "Traditional Scottish Scotch pie and macaroni pie stocked across all four stand concourses" },
+    { "item": "Steak & Gravy Pie", "price": "£4.00–£4.20", "notes": "Hearty steak and gravy pie — a matchday staple alongside the classic Scotch pie" },
+    { "item": "Black Pudding Sausage Roll", "price": "£3.00", "notes": "Fan-favourite £3.00 Scottish twist on the standard sausage roll, widely praised on concourse polls" },
+    { "item": "Signature Burger / Hot Dog", "price": "£5.00–£5.90", "notes": "Concourse hot dogs ~£5.00 and Signature Burger £5.90 via counter or Copland self-order screens" },
+    { "item": "Tea / Coffee / Bovril", "price": "£2.50", "notes": "Hot Bovril, tea, and coffee flat-priced around £2.50 across kiosks" },
+    { "item": "Soft Drink / Irn-Bru / Water", "price": "£2.50–£3.80", "notes": "Bottled water ~£2.50; Irn-Bru and chilled fizzy drinks £3.00–£3.80" },
+    { "item": "Crisps / Sweets / Chocolate", "price": "£1.75–£2.50", "notes": "Grab-bag crisps and confectionery stocked at all concourse units" }
+  ],
+  "practicalTips": [
+    "Use the 16 self-ordering digital kiosks in the Copland Road Stand to cut wait times before kick-off and at half-time.",
+    "Because concourses are alcohol-free, many fans stop in Glasgow city centre or Finnieston before taking the Glasgow Subway to Ibrox Station (5 minutes' walk).",
+    "V / VE options: Macaroni pies (V), crisps, confectionery, and selected vegetarian pastries are stocked at concourse kiosks, though hot vegan mains can be limited (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "greggs", "note": "Paisley Road West branch is a short walk from Ibrox Subway and turnstiles for cheap pre-match pastries." },
+    { "slug": "mcdonalds", "note": "Helen Street / Govan drive-thru sits roughly 10 minutes' walk from the stadium." },
+    { "slug": "jd-wetherspoon", "note": "City-centre branches near St Enoch and Buchanan Street Subway stations are popular pre-match stops for pints." }
+  ],
+  "faqs": [
+    { "question": "Is alcohol sold on the concourses at Ibrox?", "answer": "No. Scottish law prohibits alcohol sales on general concourses and in the stands at Scottish Premiership fixtures. Alcohol is only available in hospitality suites or pre-match at Edmiston House." },
+    { "question": "How much is a pie and Bovril at Ibrox Stadium?", "answer": "A standard Scotch or macaroni pie is around £3.50 (steak & gravy £4.00–£4.20), a black pudding sausage roll is £3.00, and a hot Bovril or tea costs around £2.50." },
+    { "question": "Does Ibrox Stadium accept cash at food kiosks?", "answer": "No. Ibrox operates cashless concourse kiosks and self-ordering screens, accepting contactless debit/credit cards, Apple Pay, and Google Pay." },
+    { "question": "Where is best to eat near Ibrox before kick-off?", "answer": "Paisley Road West has traditional chip shops, bakeries, and Greggs within a 5–10 minute walk, while Glasgow city centre is just a short ride away on the Subway." }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "slug": "po-cruises",
+  "legacySlug": null,
+  "name": "P&O Cruises",
+  "cuisine": "Trains & Ferries",
+  "cuisineSlug": "travel",
+  "subCuisines": [
+    "UK Cruise Drinks Packages",
+    "Onboard Bars & Pubs (GBP)",
+    "Speciality Dining (Sindhu & Epicurean)"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£35–£70",
+  "lastVerified": "2026-12-29",
+  "metaTitle": "P&O Cruises Drinks Package, Bar & Dining Prices (2026)",
+  "metaDescription": "2026 P&O Cruises Southampton prices: Classic (£55) & Deluxe (£65) drinks packages, £6.50 pints, £8.90 cocktails, Sindhu (£25) & Epicurean (£42) dining.",
+  "summary": "Sailing year-round from Southampton aboard ships including Iona, Arvia, Britannia, Ventura, Azura, Aurora, and Arcadia, P&O Cruises prices every bar and restaurant in British Pounds (£) with no automatic onboard gratuities. In 2026, standalone drinks packages cost £16/day (Refresh), £29/day (Alcohol-Free), £55/day Classic (£50 on 15+ nights), and £65/day Deluxe (£60 on 15+ nights), with 10% off when pre-booked via My P&O Cruises. Pay-as-you-go bar prices start at £6.50 a pint, £6.90 for wine, and £8.90 for cocktails; speciality dining cover charges are £25pp at Sindhu and £42pp at The Epicurean.",
+  "sections": [
+    {
+      "id": "drinks-packages-per-day",
+      "title": "Onboard Drinks Packages (Per Person, Per Day)",
+      "description": "Every adult in the same cabin must buy the same alcoholic package; pre-booking via My P&O Cruises up to 3 days before departure saves 10% off onboard rates.",
+      "items": [
+        {
+          "name": "The Refresh Drinks Package (Soft Drinks)",
+          "description": "Unlimited dispensed draught Pepsi, lemonade, mixers, juices, and squash across all bars and dining rooms.",
+          "priceText": "£16.00/day",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "The Alcohol-Free Drinks Package",
+          "description": "Includes Refresh soft drinks plus Costa/speciality coffees, teas, mocktails, bottled water, and 0% beers and spirits.",
+          "priceText": "£29.00/day",
+          "priceMin": 29,
+          "priceMax": 29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Classic Drinks Package (5–14 Nights / 15+ Nights)",
+          "description": "Selected draught beers & ciders, 25ml house spirits, 175ml house wines, Prosecco, classic cocktails, soft drinks, and speciality coffees (£55/day on 5–14 nights; £50/day on 15+ nights; break-even ~6–7 drinks/day).",
+          "priceText": "£50.00–£55.00/day",
+          "priceMin": 50,
+          "priceMax": 55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Deluxe Drinks Package (5–14 Nights / 15+ Nights)",
+          "description": "Expanded range adding premium spirits, craft beers, larger wine list, extended cocktails, and Costa coffees (£65/day on 5–14 nights; £60/day on 15+ nights; Deluxe All-Inclusive bundle from £62/day from Dec 2026).",
+          "priceText": "£60.00–£65.00/day",
+          "priceMin": 60,
+          "priceMax": 65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "18+",
+            "Premium"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pay-as-you-go-bar-prices",
+      "title": "Pay-As-You-Go Bar Prices (GBP, No Service Charge)",
+      "description": "Verified 2026 onboard bar prices across deck bars, Brodie's Pub, Anderson's Bar, and The Crow's Nest (no 15%–18% bar gratuity added).",
+      "items": [
+        {
+          "name": "Draught Pint (Lager, Bitter or Cider)",
+          "description": "Cold pints including Stella Artois, Peroni, Guinness, and ship-exclusive ales in Brodie's Pub and deck bars.",
+          "priceText": "£6.50–£7.20",
+          "priceMin": 6.5,
+          "priceMax": 7.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Glass of Wine (175ml) or Prosecco",
+          "description": "House and sommelier-selected white, red, rosé, and sparkling wines by the 175ml glass.",
+          "priceText": "£6.90–£10.90",
+          "priceMin": 6.9,
+          "priceMax": 10.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Single Spirit (25ml) & Mixer",
+          "description": "Standard and premium spirits (£4.90–£5.40 per 25ml measure plus mixer; Salcombe Gin and Marabelle Gin available).",
+          "priceText": "£4.90–£7.50",
+          "priceMin": 4.9,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "Classic & Signature Cocktails",
+          "description": "Standard cocktails £8.90–£9.90 (Mojito, Piña Colada, Aperol Spritz) and signature cocktails up to £11.50 in Anderson's or The 710 Club.",
+          "priceText": "£8.90–£11.50",
+          "priceMin": 8.9,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Regular Soft Drink or Speciality Coffee",
+          "description": "Dispensed soft drinks from £3.10 and Costa / barista coffees across cafés and lounges.",
+          "priceText": "£3.10–£4.20",
+          "priceMin": 3.1,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "speciality-dining-cover-charges",
+      "title": "Speciality Dining Cover Charges & À La Carte",
+      "description": "Main dining rooms, Horizon buffet, and The Quays are included in your fare; these speciality restaurants carry an extra cover charge or à la carte pricing.",
+      "items": [
+        {
+          "name": "Sindhu (Contemporary Indian Fine Dining — All Ships)",
+          "description": "Three-course modern British-Indian menu featuring spiced lamb, tandoori seafood, and rich curries.",
+          "priceText": "£25.00pp",
+          "priceMin": 25,
+          "priceMax": 25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular",
+            "Speciality"
+          ]
+        },
+        {
+          "name": "The Epicurean (Fine Dining — Iona, Arvia, Britannia, Azura, Ventura)",
+          "description": "White-tablecloth British fine dining with theatrical tableside service, Dover sole, dry-aged beef, and gourmet desserts.",
+          "priceText": "£42.00pp",
+          "priceMin": 42,
+          "priceMax": 42,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Fine Dining",
+            "Premium"
+          ]
+        },
+        {
+          "name": "The Glass House (Olly Smith Wine Bar & Tapas — À La Carte)",
+          "description": "Small plates, charcuterie, and gourmet steaks priced individually (£5–£18) paired with curated wine flights (3 x 100ml).",
+          "priceText": "£12.00–£28.00",
+          "priceMin": 12,
+          "priceMax": 28,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Speciality"
+          ]
+        },
+        {
+          "name": "The Keel & Cow (Gastropub & Prime Steaks — Iona & Arvia)",
+          "description": "Dry-aged steaks, Prime Minister burger, and gastropub classics priced à la carte (most mains £14–£26).",
+          "priceText": "£14.00–£26.00",
+          "priceMin": 14,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Grill",
+            "Speciality"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "po-drinks-package-break-even",
+      "title": "P&O Cruises Drinks Package Break-Even Maths (2026)",
+      "paragraphs": [
+        "At £55 per person per day for the Classic Drinks Package (5–14 nights; ~£49.50/day if pre-booked with the 10% My P&O Cruises discount), you need roughly 6 to 7 alcoholic drinks plus a couple of coffees or soft drinks every single day — including port days — to break even against £6.50 pints and £8.90 cocktails.",
+        "Because every adult in the same cabin must buy the same alcoholic package, couples where one partner drinks lightly almost always save money by paying as you go. Remember that P&O Cruises charges in GBP with zero onboard service charges, and each adult may bring 1 litre of wine or Champagne on embarkation (a £20 corkage fee applies only if drunk in a restaurant or bar)."
+      ],
+      "bullets": [
+        "Pre-book drinks packages via My P&O Cruises at least 3 days before sailing for 10% off.",
+        "Classic Package break-even: ~7 pints or ~6 cocktails per adult per day (every day of the cruise).",
+        "No automatic 15%–18% bar gratuities are added on P&O Cruises — menu prices are what you pay."
+      ]
+    },
+    {
+      "id": "complimentary-vs-speciality-dining",
+      "title": "Included vs Speciality Dining on P&O Ships",
+      "paragraphs": [
+        "You never have to spend extra on food aboard P&O Cruises: Main Dining Rooms, the Horizon buffet, poolside grills, and (on Iona and Arvia) The Quays street-food piazza and Olive Grove (most dishes) are included in your fare.",
+        "For special occasions, Sindhu (£25pp) offers the best value speciality dinner fleet-wide, while The Epicurean (£42pp) delivers full fine dining. Pre-book popular speciality slots in My P&O Cruises before embarkation."
+      ],
+      "bullets": [
+        "Sindhu (£25pp) and The Epicurean (£42pp) have standardised fleet-wide cover charges in 2026.",
+        "The Glass House and The Keel & Cow are priced à la carte rather than a flat cover charge.",
+        "Peninsular Club loyalty tiers receive 7.5%–10% off onboard spend."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much are the P&O Cruises drinks packages in 2026?",
+      "answer": "In 2026, P&O Cruises standalone drinks packages cost £16/day (Refresh), £29/day (Alcohol-Free), £55/day Classic (£50 on 15+ nights), and £65/day Deluxe (£60 on 15+ nights). Pre-booking online via My P&O Cruises saves 10%."
+    },
+    {
+      "question": "How much is a pint or cocktail on P&O Cruises in 2026?",
+      "answer": "Pay-as-you-go bar prices start at £6.50 for a draught pint, £6.90–£10.90 for a 175ml glass of wine, £4.90–£5.40 for a single spirit, £8.90–£9.90 for classic cocktails (£11.50 for signature cocktails), and £3.10 for soft drinks — with no extra service charge."
+    },
+    {
+      "question": "How much do Sindhu and The Epicurean cost on P&O Cruises?",
+      "answer": "Across the P&O Cruises fleet in 2026, Sindhu carries a £25 per person cover charge and The Epicurean carries a £42 per person cover charge."
+    },
+    {
+      "question": "Can you bring your own wine onto a P&O Cruise?",
+      "answer": "Yes. Each adult (18+) can bring up to 1 litre of wine or Champagne onboard at embarkation to enjoy in their cabin for free; a £20 corkage fee applies if consumed in a bar or restaurant."
+    }
+  ],
+  "locations": {
+    "summary": "Primary UK departure port at Southampton (Ocean, Mayflower, Horizon, and QEII Cruise Terminals) across seven ships.",
+    "branches": [
+      "Southampton Cruise Terminals (P&O Cruises Homeport) — Dock Gate 4 & 10, Southampton, SO14 3QN",
+      "Fleet: Iona, Arvia, Britannia, Ventura, Azura, Aurora & Arcadia"
+    ]
+  },
+  "relatedSlugs": [
+    "cunard",
+    "marella-cruises",
+    "brittany-ferries",
+    "dfds",
+    "stena-line"
+  ],
+  "sources": [
+    "https://www.pocruises.com/onboard-activities/bars-and-lounges/drinks-packages/deluxe-drinks-package",
+    "https://www.pocruises.com/blog/whats-new-at-epicurean-sindhu",
+    "https://mycruiseadvisor.co.uk/articles/po-cruise-drinks-menu-2026",
+    "https://www.thewalkingcruiser.com/post/po-cruises-deluxe-all-inclusive-price-increase"
+  ],
+  "stats": {
+    "totalItems": 13,
+    "totalSections": 3,
+    "minPrice": 3.1,
+    "maxPrice": 65,
+    "avgMainPrice": 23.29,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 9,
+    "veganCount": 8,
+    "gfCount": 7
+  }
+}

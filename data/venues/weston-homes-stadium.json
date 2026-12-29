@@ -1,0 +1,49 @@
+{
+  "slug": "weston-homes-stadium",
+  "name": "Weston Homes Stadium (London Road)",
+  "clubOrEvent": "Peterborough United",
+  "category": "football",
+  "leagueOrType": "EFL League One",
+  "city": "Peterborough",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Sep–Dec 2026 Peterborough United official Posh Fan Guide & 2026/27 away supporter kiosk menus",
+  "summary": "Weston Homes Stadium (London Road) keeps hot food pricing straightforward with a flat £5.00 tariff across all pies, sausage rolls, and the signature Posh Dog. Draught pints start at £6.30 for Carling or Thatchers Gold and rise to £6.80 for Madrí, Guinness, or Alpacalypse IPA, while 500ml soft drinks and water are £2.90.",
+  "quickFacts": {
+    "pint": "£6.30 (Carling / Thatchers) · £6.60–£6.80 (Posh Pint / Madrí / Guinness)",
+    "pintNum": 6.3,
+    "pieOrMain": "£5.00 (Steak & Ale / Balti / Vegan Pie / Posh Dog)",
+    "pieOrMainNum": 5.0,
+    "teaOrSoft": "£3.00 (Tea/Coffee/Bovril) · £2.90 (500ml Soft Drink/Water)",
+    "teaOrSoftNum": 3.0,
+    "paymentAndRules": "Card / Contactless Preferred · Alcohol not sold at all kiosks",
+    "earlyBirdDeal": "None published (Posh Brewery & visiting fan zone open pre-match)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£6.30–£6.80", "notes": "Carling £6.30; Posh Pint £6.60; Madrí £6.80" },
+    { "item": "IPA / Stout / Cider (Pint)", "price": "£6.30–£6.80", "notes": "Thatchers Gold £6.30; Rekorderlig £6.70; Alpacalypse IPA £6.80; Guinness £6.80" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Selected alcohol-free bottles stocked at stadium bars; exact 2026/27 price not published" },
+    { "item": "Wine (Single Serve)", "price": "£6.50", "notes": "Single-serve wine available at licensed concourse bars" },
+    { "item": "Pie / Posh Dog / Sausage Roll", "price": "£5.00", "notes": "Flat £5.00 across Steak & Ale Pie, Chicken Balti Pie, Vegan Pie, Posh Dog, and Sausage Roll" },
+    { "item": "Snacks & Confectionery", "price": "£2.00–£3.20", "notes": "Chocolate Bar Duo £2.00; Crisps £2.50; Sharing Sweet Bags (Skittles, M&M's, Starmix) £3.20" },
+    { "item": "Tea / Coffee / Hot Chocolate", "price": "£3.00", "notes": "Tea, coffee, hot chocolate, and Bovril all £3.00" },
+    { "item": "Soft Drink / Bottled Water (500ml)", "price": "£2.90", "notes": "Pepsi Max, 7 Up, Tango, Robinsons, and Bottled Water all flat-priced at £2.90" },
+    { "item": "Pint + Pie Combo (Combined)", "price": "£11.30–£11.80", "notes": "Carling or Thatchers (£6.30) + any £5.00 pie totals £11.30; £11.80 with Madrí or Guinness" }
+  ],
+  "practicalTips": [
+    "Every hot food item on the standard concourse menu is £5.00 — including the Vegan Pie, Chicken Balti Pie, Steak & Ale Pie, and Posh Dog.",
+    "Alcohol is not served at every kiosk inside Weston Homes Stadium, so check signage or use the dedicated Posh Brewery / visiting-supporter fan zone before kick-off.",
+    "V / VE options: A £5.00 Vegan Pie is part of the core concourse menu alongside crisps and 500ml soft drinks (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "jd-wetherspoon", "note": "The Drapers Arms on Cowgate and The College Arms in Peterborough city centre are a 15-minute walk across Town Bridge." },
+    { "slug": "greggs", "note": "Queensgate Shopping Centre and Bridge Street branches sit right on the walk from Peterborough Station." },
+    { "slug": "kfc", "note": "Located on London Road / Bourges Boulevard for a quick pre- or post-match meal." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Peterborough United's Weston Homes Stadium?", "answer": "In 2026/27, Carling and Thatchers Gold cost £6.30 a pint, the club's Posh Pint is £6.60, Rekorderlig is £6.70, and Madrí, Guinness, and Alpacalypse IPA are £6.80." },
+    { "question": "How much is a pie at London Road?", "answer": "All standard concourse pies — Steak & Ale, Chicken Balti, and Vegan Pie — are flat-priced at £5.00, the same as the Posh Dog and Sausage Roll." },
+    { "question": "How much are soft drinks and tea at Weston Homes Stadium?", "answer": "Hot drinks (tea, coffee, hot chocolate, and Bovril) are £3.00 each, while all 500ml cold drinks (Pepsi Max, 7 Up, Tango, Robinsons, and bottled water) are £2.90." },
+    { "question": "Are away fans allowed in a fan zone at Peterborough United?", "answer": "Yes. Peterborough operates a dedicated visiting-supporter fan zone at London Road, and several city-centre pubs along Bridge Street and Cowgate welcome away supporters before kick-off." }
+  ]
+}

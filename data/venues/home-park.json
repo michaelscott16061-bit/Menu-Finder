@@ -1,0 +1,49 @@
+{
+  "slug": "home-park",
+  "name": "Home Park",
+  "clubOrEvent": "Plymouth Argyle",
+  "category": "football",
+  "leagueOrType": "EFL League One",
+  "city": "Plymouth",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Nov–Dec 2026 Plymouth Argyle Fans' Guide and 2026/27 Football Ground Guide club price survey",
+  "summary": "Home Park celebrates West Country matchday catering with Proper Cornish pasties (£5.50), Devon Dogs, and keenly priced draught pints at £5.25 — among the best beer value in League One. The 100% cashless stadium opens kiosks two hours before kick-off, backed up by meal deals, the Biffa Fan Zone, and free post-match entry to the Thatchers Sports Bar.",
+  "quickFacts": {
+    "pint": "£5.25 (Draught Lager / Thatchers Cider)",
+    "pintNum": 5.25,
+    "pieOrMain": "£5.50 (Proper Cornish Pasty) · £5.50–£7.00 (Devon Dog / Burger)",
+    "pieOrMainNum": 5.5,
+    "teaOrSoft": "£3.00 (Tea/Coffee) · £2.80–£3.50 (Soft Drink)",
+    "teaOrSoftNum": 3.0,
+    "paymentAndRules": "Card Only (100% Cashless) · Kiosks open 2 hours pre-KO",
+    "earlyBirdDeal": "Concourse Meal Deals combining pasty/main, snack & drink; PADSA quiet cafe £1 tea/biscuits"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.25–£5.60", "notes": "Club-reported 2026/27 standard pint £5.25 (e.g. Carlsberg / San Miguel)" },
+    { "item": "Cider / Pale Ale (Pint)", "price": "£5.25–£5.60", "notes": "Thatchers Gold cider and regional pale ales on draught" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at main concourse bars; exact 2026/27 price not published" },
+    { "item": "Wine / Spirit & Mixer", "price": "£6.00–£7.50", "notes": "Single-serve wine and vodka/spirit mixers available at licensed kiosks" },
+    { "item": "Proper Cornish Pasty", "price": "£5.50", "notes": "Traditional Steak, Cheese & Onion, and Gluten-Free pasties (£5.50 in 2026/27)" },
+    { "item": "Devon Dog / Burger / Sausage Roll", "price": "£4.50–£7.00", "notes": "Sausage rolls and vegan rolls from ~£4.50; classic Devon Dog and beef burgers £5.50–£7.00" },
+    { "item": "Chips / Snacks", "price": "£2.00–£4.50", "notes": "Chips, cheesy chips, chips & gravy, crisps, and Haribo Tangfastics" },
+    { "item": "Tea / Coffee / Bovril", "price": "£3.00", "notes": "Tea, coffee, hot chocolate, and Bovril £3.00 in 2026/27" },
+    { "item": "Meal Deal Bundle", "price": "£8.50–£10.00", "notes": "Concourse meal deals combine a hot main, snack, and hot, soft, or alcoholic drink" }
+  ],
+  "practicalTips": [
+    "At £5.25 a pint, Home Park is noticeably cheaper than many League One grounds — and home supporters get free entry to the Thatchers Sports Bar after the final whistle.",
+    "Home Park publishes a dedicated Gluten-Free concourse list on matchdays, including gluten-free pasties, chips, cheesy chips, chips and gravy, and selected crisps.",
+    "V / VE options: Cheese & onion pasties, Proper Cornish vegan rolls, chips, and crisps are regularly stocked across kiosks (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "greggs", "note": "Mutley Plain and Plymouth city centre branches sit along the main bus routes to Central Park." },
+    { "slug": "jd-wetherspoon", "note": "The Britannia Inn on Wolseley Road (Milehouse) is a 10-minute walk from Home Park and very popular on matchdays." },
+    { "slug": "mcdonalds", "note": "Plymouth city centre and Tavistock Road branches are a short drive or bus ride away." }
+  ],
+  "faqs": [
+    { "question": "How much is a pasty and pint at Home Park?", "answer": "In 2026/27, a standard draught pint at Plymouth Argyle's Home Park costs £5.25 and a Proper Cornish pasty costs £5.50, making a pint-and-pasty combo £10.75 before meal deals." },
+    { "question": "Is Home Park cashless?", "answer": "Yes. Home Park is a 100% cashless stadium and all concourse kiosks and bars accept card and contactless payments only." },
+    { "question": "Does Home Park have gluten-free food options?", "answer": "Yes. Plymouth Argyle's 2026/27 matchday guide confirms gluten-free pasties, chips, cheesy chips, chips and gravy, soft drinks, and selected crisps are available on matchdays." },
+    { "question": "When do kiosks open at Home Park?", "answer": "Concourse kiosks at Home Park open two hours before kick-off, giving supporters plenty of time to use the Biffa Fan Zone or grab a meal deal." }
+  ]
+}

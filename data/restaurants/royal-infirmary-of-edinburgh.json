@@ -1,0 +1,330 @@
+{
+  "slug": "royal-infirmary-of-edinburgh",
+  "legacySlug": null,
+  "name": "Royal Infirmary of Edinburgh",
+  "cuisine": "Hospitals & Student Unions",
+  "cuisineSlug": "hospitals-and-universities",
+  "subCuisines": [
+    "NHS Scotland Hospital Dining",
+    "Hospital Cafés & Canteen",
+    "Concourse Grab & Go"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£4–£10",
+  "lastVerified": "2026-12-29",
+  "metaTitle": "Royal Infirmary of Edinburgh Cafés, Food & Prices (2026)",
+  "metaDescription": "2026 food guide for Royal Infirmary of Edinburgh (Little France): The Place To Eat canteen, M&S Simply Food, Costa, Aroma café & WHSmith prices.",
+  "summary": "The Royal Infirmary of Edinburgh (RIE) at Little France — sharing the campus with the Royal Hospital for Children & Young People — offers affordable NHS Lothian dining alongside major concourse chains. Visitors and staff can eat hot meals at The Place To Eat canteen (serving breakfast, lunch, and supper daily), pick up barista coffee at Aroma Coffee Shop or Costa Coffee, or grab chilled meals from M&S Simply Food (open until 9pm weekdays) and WHSmith.",
+  "sections": [
+    {
+      "id": "the-place-to-eat-canteen",
+      "title": "The Place To Eat (RIE Main Canteen)",
+      "description": "NHS Lothian's main dining room at Little France, open daily for Breakfast (7:00am–10:45am), Lunch (11:45am–2:00pm), and Supper (4:00pm–7:30pm).",
+      "items": [
+        {
+          "name": "Scottish Cooked Breakfast Roll or Plate",
+          "description": "Morning roll with Lorne sausage, link sausage, bacon, tattie scone, or fried egg — or a full cooked NHS canteen breakfast plate.",
+          "priceText": "£2.60–£5.50",
+          "priceMin": 2.6,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Daily Hot Main Meal & Two Sides",
+          "description": "Value NHS Scotland hot lunch or supper such as mince and tatties, chicken curry, macaroni cheese, or Friday battered haddock & chips.",
+          "priceText": "£4.95–£7.25",
+          "priceMin": 4.95,
+          "priceMax": 7.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Hot meal",
+            "Value"
+          ]
+        },
+        {
+          "name": "Vegetarian / Vegan Hot Special",
+          "description": "Daily meat-free hot dish such as vegetable lentil curry, chickpea tagine, or vegan chilli served with rice or boiled potatoes.",
+          "priceText": "£4.50–£6.25",
+          "priceMin": 4.5,
+          "priceMax": 6.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Plant-based",
+            "Value"
+          ]
+        },
+        {
+          "name": "Homemade Scottish Soup & Crusty Roll",
+          "description": "Freshly made daily soup (such as Scotch broth, lentil, or tomato) served with a bread roll and butter.",
+          "priceText": "£2.50–£3.20",
+          "priceMin": 2.5,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Light bite",
+            "Value"
+          ]
+        },
+        {
+          "name": "Baked Potato with Choice of Filling",
+          "description": "Hot jacket potato topped with cheddar cheese, baked beans, coleslaw, or tuna mayonnaise.",
+          "priceText": "£3.95–£5.20",
+          "priceMin": 3.95,
+          "priceMax": 5.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rie-concourse-shops-and-grab-and-go",
+      "title": "Concourse Retail: M&S Simply Food & WHSmith",
+      "description": "Located along the RIE main mall concourse — M&S Simply Food opens 6am–9pm Mon–Fri (7am–8:30pm weekends) and WHSmith opens until 9pm weekdays.",
+      "items": [
+        {
+          "name": "M&S Simply Food Sandwich, Wrap or Roll",
+          "description": "Freshly stocked M&S sandwiches, wraps, and Plant Kitchen vegan options for quick ward-side meals.",
+          "priceText": "£3.60–£5.25",
+          "priceMin": 3.6,
+          "priceMax": 5.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Grab & go",
+            "Popular"
+          ]
+        },
+        {
+          "name": "M&S Ready Meal or Deli Salad Pot",
+          "description": "Chilled salads, sushi boxes, fruit pots, or ready meals to take home after outpatient appointments.",
+          "priceText": "£4.25–£6.50",
+          "priceMin": 4.25,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Healthy"
+          ]
+        },
+        {
+          "name": "WHSmith Sandwich Meal Deal",
+          "description": "Sandwich, wrap, or pasta pot with snack and cold drink from WHSmith on the RIE main concourse.",
+          "priceText": "£4.99–£5.49",
+          "priceMin": 4.99,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Meal deal",
+            "Value"
+          ]
+        },
+        {
+          "name": "M&S Bakery Pastry or Fruit Multipack",
+          "description": "In-store bakery croissants, cinnamon buns, or snack packs ideal for long clinic waits.",
+          "priceText": "£1.75–£3.25",
+          "priceMin": 1.75,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Snack"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rie-cafes-and-overnight",
+      "title": "Costa Coffee, Aroma Coffee Shop & Late-Night Vending",
+      "description": "Barista coffee shops in the concourse and canteen area, plus 24-hour vending machines across the hospital.",
+      "items": [
+        {
+          "name": "Costa Coffee Regular Latte / Flat White / Tea",
+          "description": "Barista espresso drinks, teas, and iced coffees served in the RIE concourse with dairy or plant milk.",
+          "priceText": "£3.55–£4.25",
+          "priceMin": 3.55,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Coffee",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Costa Hot Toastie, Panini or Bacon Roll",
+          "description": "Toasted sandwiches and warm breakfast rolls available throughout the day on the main concourse.",
+          "priceText": "£4.75–£5.95",
+          "priceMin": 4.75,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Hot snack"
+          ]
+        },
+        {
+          "name": "Aroma Coffee Shop Coffee & Home Baking",
+          "description": "NHS-run Aroma Coffee Shop (open daily until 3pm) serving budget-friendly coffees, scones, traybakes, and filled rolls.",
+          "priceText": "£2.40–£4.50",
+          "priceMin": 2.4,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value",
+            "Coffee"
+          ]
+        },
+        {
+          "name": "24-Hour Hospital Vending Snacks & Drinks",
+          "description": "Cold drinks, crisps, cereal bars, and hot beverage machines located near A&E and the main concourse for overnight visitors.",
+          "priceText": "£1.50–£3.20",
+          "priceMin": 1.5,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "24-hour",
+            "Late night"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "rie-little-france-dining",
+      "title": "Eating at the Royal Infirmary of Edinburgh (Little France)",
+      "paragraphs": [
+        "Because the Royal Infirmary of Edinburgh sits on the Little France campus southeast of the city centre with few high-street restaurants immediately outside, the hospital's internal dining options do the heavy lifting. The Place To Eat canteen is the best-value choice on site, offering hot Scottish breakfasts, homemade soups, and generous lunch and supper mains at NHS Lothian prices.",
+        "If you arrive between main canteen service windows (10:45am–11:45am or 2:00pm–4:00pm), the concourse M&S Simply Food, WHSmith, Costa Coffee, and Aroma Coffee Shop stay open continuously. Families visiting the adjoining Royal Hospital for Children & Young People can also use the Level 3 Family Sitting Room for free hot-drink and formula preparation."
+      ],
+      "bullets": [
+        "The Place To Eat serves Breakfast (7:00–10:45), Lunch (11:45–14:00), and Supper (16:00–19:30) seven days a week.",
+        "M&S Simply Food stays open until 9:00pm Monday–Friday and 8:30pm on weekends — ideal for evening ward visits.",
+        "Aroma Coffee Shop offers noticeably cheaper hot drinks and scones than high-street coffee chains."
+      ]
+    },
+    {
+      "id": "rie-late-night-and-dietary",
+      "title": "Late-Night & Dietary Access at RIE",
+      "paragraphs": [
+        "After M&S Simply Food and WHSmith close at 9pm (8pm–8:30pm at weekends), food on the Little France site is limited to 24-hour vending machines near Emergency and main corridors, so late-night visitors should pick up food before 8:30pm if possible.",
+        "Vegetarian, vegan, and gluten-free items are stocked daily in both The Place To Eat and M&S Simply Food, and NHS Lothian catering adheres to Scottish Healthy Living Award (HLA) standards."
+      ],
+      "bullets": [
+        "All dining rooms and concourse shops are open to visitors, patients, and the public.",
+        "Contactless card payment is accepted across all outlets and vending machines."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What shops and cafés are at the Royal Infirmary of Edinburgh?",
+      "answer": "The RIE Little France concourse has M&S Simply Food, WHSmith, Costa Coffee, Aroma Coffee Shop, and the main NHS Lothian canteen (The Place To Eat) with an attached coffee bar."
+    },
+    {
+      "question": "What are the opening times and prices for the RIE canteen?",
+      "answer": "The Place To Eat canteen serves Breakfast (7:00am–10:45am), Lunch (11:45am–2:00pm), and Supper (4:00pm–7:30pm) daily. Homemade soup and a roll costs around £2.50–£3.20, breakfast rolls £2.60–£5.50, and hot main meals £4.95–£7.25."
+    },
+    {
+      "question": "Are there late-night food options at the Royal Infirmary of Edinburgh?",
+      "answer": "M&S Simply Food and WHSmith stay open until 9:00pm on weekdays (8:00pm–8:30pm weekends). Overnight after 9:00pm, only 24-hour snack and drink vending machines are available on site."
+    },
+    {
+      "question": "Can visitors eat in the Royal Infirmary of Edinburgh dining room?",
+      "answer": "Yes. The Place To Eat canteen, Aroma Coffee Shop, and all concourse retail outlets welcome patients, family visitors, and NHS staff alike."
+    }
+  ],
+  "locations": {
+    "summary": "Located on the Edinburgh BioQuarter campus at Little France, adjacent to the Royal Hospital for Children & Young People.",
+    "branches": [
+      "Royal Infirmary of Edinburgh — 51 Little France Crescent, Old Dalkeith Road, Edinburgh, EH16 4SA"
+    ]
+  },
+  "relatedSlugs": [
+    "edinburgh-teviot-row-house",
+    "guys-and-st-thomas-hospital",
+    "queen-elizabeth-hospital-birmingham",
+    "alder-hey-and-royal-liverpool",
+    "addenbrookes-hospital"
+  ],
+  "sources": [
+    "https://services.nhslothian.scot/neonatalunit/simpsons/food-outlets/",
+    "https://echcharity.org/coming-to-hospital/while-youre-here/hospital-facilities/"
+  ],
+  "stats": {
+    "totalItems": 13,
+    "totalSections": 3,
+    "minPrice": 1.5,
+    "maxPrice": 7.25,
+    "avgMainPrice": 4.27,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 5,
+    "gfCount": 4
+  }
+}

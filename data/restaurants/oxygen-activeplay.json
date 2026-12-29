@@ -1,0 +1,310 @@
+{
+  "slug": "oxygen-activeplay",
+  "legacySlug": null,
+  "name": "Oxygen Activeplay",
+  "cuisine": "Bowling & Entertainment",
+  "cuisineSlug": "entertainment",
+  "subCuisines": [
+    "Trampoline Park Café",
+    "Family Pizzas & Kids' Meal Deals",
+    "Coffee, Slushies & Party Food"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£7–£14",
+  "lastVerified": "2026-12-29",
+  "metaTitle": "Oxygen Activeplay Café Menu, Prices & BYO Policy (2026)",
+  "metaDescription": "2026 Oxygen Activeplay UK trampoline park café menu & prices: barista coffee, sharing pizzas, kids' meal deals, party food & own-food BYO policy.",
+  "summary": "Oxygen Activeplay operates 14 indoor trampoline and activity parks across the UK (including Acton, The O2 London, Croydon, Crawley, MediaCity Manchester, Derby, York, and partner parks RedKangaroo Nottingham and Boost Leicester). Every venue features an overlooking spectator café with free Wi-Fi serving barista coffee (£2.95–£3.85), stonebaked sharing pizzas (£9.95–£12.50), chicken tenders, chips, slushies, and bundle deals such as After-School Fun & Feast and Online Meal Deals. Outside food is not permitted except baby food and allergy-specific items.",
+  "sections": [
+    {
+      "id": "pizzas-and-hot-food",
+      "title": "Sharing Pizzas, Chicken Tenders & Hot Bites",
+      "description": "Cooked to order in the overlooking spectator café; pre-booking Online Meal Deals or After-School Fun & Feast bundles saves money versus walk-up prices.",
+      "items": [
+        {
+          "name": "12-Inch Sharing Pizza (Margherita / Pepperoni / BBQ Chicken)",
+          "description": "Freshly baked family sharing pizza — Margherita (V, £9.95), Pepperoni (£11.50), or BBQ Chicken / Veggie Supreme (£11.95–£12.50; vegan cheese available at most parks).",
+          "priceText": "£9.95–£12.50",
+          "priceMin": 9.95,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Tenders & Fries",
+          "description": "Golden buttermilk-style chicken tenders served with skin-on fries and choice of BBQ or sweet chilli dip.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Toasted Panini or Melt (Ham & Cheese / Mozzarella Pesto)",
+          "description": "Hot pressed paninis served with tortilla chips or side salad.",
+          "priceText": "£5.95–£6.50",
+          "priceMin": 5.95,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Skin-On Fries / Cheesy Chips / Garlic Bread",
+          "description": "Crisp fries (£3.25), loaded cheesy chips (£4.25, V), or cheesy garlic bread (£4.95, V).",
+          "priceText": "£3.25–£4.95",
+          "priceMin": 3.25,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-meals-and-bundles",
+      "title": "Kids' Meal Deals & Activity Bundles",
+      "description": "Family-friendly kids' meals and combined jump-and-eat promos like After-School Fun & Feast and Afternoon Pass (Play.Eat.Drink).",
+      "items": [
+        {
+          "name": "Kids' Hot Meal (Pizza Slice, Tenders or Hot Dog + Fries & Squash)",
+          "description": "Junior portion of cheese pizza, chicken tenders, or hot dog with fries or potato waffles and a drink.",
+          "priceText": "£5.95–£6.50",
+          "priceMin": 5.95,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Kids' Cold Lunch Box",
+          "description": "Ham or cheese sandwich, packet of crisps, fruit snack or jelly pot, and Fruit Shoot or juice carton.",
+          "priceText": "£4.95–£5.50",
+          "priceMin": 4.95,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "Toddler Pancakes & Fruit Pot (Toddler Sessions)",
+          "description": "Warm mini pancakes with syrup and fresh fruit, popular during Toddler Play sessions and Toddler Parties.",
+          "priceText": "£3.95–£4.50",
+          "priceMin": 3.95,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids"
+          ]
+        },
+        {
+          "name": "Online Meal Deal / After-School Fun & Feast Add-On",
+          "description": "Pre-booked online food & drink add-on bundled with 60-minute Open Play (typically saves £2–£4 compared to ordering at the counter).",
+          "priceText": "£5.00–£7.50",
+          "priceMin": 5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Value",
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-slushies-and-treats",
+      "title": "Barista Coffee, Slushies & Sweet Treats",
+      "description": "Hot drinks for spectating parents plus post-bounce slushies, ice creams, and bakery snacks.",
+      "items": [
+        {
+          "name": "Barista Coffee (Latte, Cappuccino, Flat White, Americano)",
+          "description": "Freshly brewed espresso drinks with dairy or oat/soya milk, plus English Breakfast and herbal teas (£2.40).",
+          "priceText": "£2.40–£3.85",
+          "priceMin": 2.4,
+          "priceMax": 3.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Chocolate (Regular / Deluxe with Cream & Marshmallows)",
+          "description": "Rich cocoa served plain or topped with whipped cream and marshmallows.",
+          "priceText": "£3.25–£3.95",
+          "priceMin": 3.25,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Sweet"
+          ]
+        },
+        {
+          "name": "Frozen Slushie (Regular / Refillable Cup)",
+          "description": "Icy blue raspberry or strawberry slushie — the top post-jump treat for kids.",
+          "priceText": "£3.25–£4.95",
+          "priceMin": 3.25,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Muffins, Brownies, Ice Creams & Soft Drinks",
+          "description": "Bakery muffins and chocolate brownies (£2.50–£3.25), impulse ice creams (£1.75–£2.75), bottled water, and Fruit Shoots (£1.75–£2.50).",
+          "priceText": "£1.75–£3.25",
+          "priceMin": 1.75,
+          "priceMax": 3.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sweet"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "oxygen-byo-policy-and-savings",
+      "title": "Oxygen Activeplay BYO Snack Policy & Best-Value Bundles",
+      "paragraphs": [
+        "Like most UK indoor trampoline parks, Oxygen Activeplay does not allow outside food or hot drinks to be consumed in the café or viewing areas. Exceptions are made for baby food, formula, bottled water for jumpers, and clearly communicated severe medical or allergy-specific dietary items.",
+        "To keep family costs down, pre-book an Online Meal Deal, After-School Fun & Feast ticket, or the Afternoon Pass (Play.Eat.Drink) when booking your jump session online — these bundle hot food and a drink at a noticeable discount compared to walk-up café pricing. Blue Light and NHS cardholders can also claim in-park discounts on 60-minute Open Play tickets Sunday to Friday."
+      ],
+      "bullets": [
+        "No outside food or takeaway drinks permitted in the café (baby food and allergy essentials exempted).",
+        "Free Wi-Fi and elevated café seating let parents watch children aged 4–12 bounce while grabbing a coffee.",
+        "Birthday party packages (Toddler, Classic, Jump-Up, BIG-TIME) include 45 minutes in a VIP party zone with pizza/tenders/pancakes and unlimited squash."
+      ]
+    },
+    {
+      "id": "party-food-overview",
+      "title": "Birthday Party Food at Oxygen, RedKangaroo & Boost",
+      "paragraphs": [
+        "Oxygen Activeplay's party packages cover 60 minutes of Open Play, grip socks, a dedicated host, unlimited squash, and food tailored by tier: Toddler Parties serve warm pancakes, Classic Parties serve pizza or chicken tenders with fries/waffles, and Jump-Up / BIG-TIME tiers add slushies, ice cream, and fruit sharing platters.",
+        "If you prefer to cater more flexibly or bring a birthday cake, Oxygen also offers a Host Ya' Own Party option — confirm cake rules with your local park when booking."
+      ],
+      "bullets": [
+        "Oxygen Activeplay operates 14 UK parks including Acton, The O2, Croydon, Crawley, MediaCity Manchester, Derby, Reading, Romford, Rayleigh, Coventry, Wilmslow, York, RedKangaroo Nottingham, and Boost Leicester."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you bring your own food and snacks into Oxygen Activeplay?",
+      "answer": "No — outside food and drinks are not permitted inside Oxygen Activeplay cafés or seating areas, with standard exceptions for baby food, milk/formula, personal water bottles, and severe medical/allergy dietary needs."
+    },
+    {
+      "question": "What food is on the Oxygen Activeplay café menu?",
+      "answer": "Oxygen Activeplay cafés serve 12-inch sharing pizzas (£9.95–£12.50), chicken tenders and fries (£7.50), paninis (£5.95–£6.50), kids' hot meals and cold lunch boxes (£4.95–£6.50), barista coffees (£2.40–£3.85), slushies, and cakes."
+    },
+    {
+      "question": "Does Oxygen Activeplay offer meal deals or after-school bundles?",
+      "answer": "Yes. Oxygen offers Online Meal Deals, After-School Fun & Feast tickets, and Afternoon Pass (Play.Eat.Drink) bundles that combine jumping with hot food and a drink for less than buying separately."
+    },
+    {
+      "question": "Do parents need to pay to sit in the Oxygen Activeplay café?",
+      "answer": "No. Accompanying adults supervising children aged 4–12 can relax in the café and viewing areas for free (children under 4 require a paying jumping adult on the court)."
+    }
+  ],
+  "locations": {
+    "summary": "Oxygen Activeplay operates 14 indoor trampoline and activity parks across England, including London, Manchester, the Midlands, and Yorkshire.",
+    "branches": [
+      "Oxygen Acton — 15 Vision Industrial Park, Kendal Avenue, London, W3 0AF",
+      "Oxygen The O2 — Peninsula Square, Greenwich, London, SE10 0DX",
+      "Oxygen MediaCity — Quayside MediaCityUK, Salford, Manchester, M50 3AH",
+      "Oxygen Croydon — Colonnades Leisure Park, Purley Way, Croydon, CR0 4RQ",
+      "Oxygen Crawley — Unit 2, County Oak Way, Crawley, RH11 7ST",
+      "RedKangaroo Nottingham (Oxygen) — 2 Dabell Avenue, Blenheim Industrial Estate, Nottingham, NG6 8WA"
+    ]
+  },
+  "relatedSlugs": [
+    "flip-out",
+    "jump-inc",
+    "ninja-warrior-uk",
+    "gravity-active",
+    "hollywood-bowl"
+  ],
+  "sources": [
+    "https://oxygenactiveplay.co.uk/faqs/",
+    "https://oxygenactiveplay.co.uk/birthday-parties/",
+    "https://oxygenactiveplay.co.uk/activity-parks/nottingham/"
+  ],
+  "stats": {
+    "totalItems": 12,
+    "totalSections": 3,
+    "minPrice": 1.75,
+    "maxPrice": 12.5,
+    "avgMainPrice": 5.56,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 11,
+    "veganCount": 2,
+    "gfCount": 3
+  }
+}

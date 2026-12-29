@@ -1,0 +1,316 @@
+{
+  "slug": "trnsmt-festival",
+  "legacySlug": null,
+  "name": "TRNSMT",
+  "cuisine": "Festivals & Christmas Markets",
+  "cuisineSlug": "festivals-and-markets",
+  "subCuisines": [
+    "Glasgow Music Festival",
+    "Glasgow Green Bars",
+    "Scottish Street Food"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£25–£48",
+  "lastVerified": "2026-12-29",
+  "metaTitle": "TRNSMT Festival Food & Bar Prices (2026) | MenuFinder UK",
+  "metaDescription": "2026 TRNSMT Glasgow Green bar & food prices: £7 Budweiser, £7.50 San Miguel & Kopparberg, £9–£16 street food mains, under-£10 deals & BYO rules.",
+  "summary": "TRNSMT returns to Glasgow Green each summer as Scotland's biggest three-day non-camping music festival, featuring over 40 street food stalls and multiple arena bars. Verified June 2026 bar prices set a pint of Budweiser at £7.00, San Miguel and Kopparberg cider at £7.50, Camden Pale Ale (330ml) at £6.50, Carlsberg 0.0% at £5.50 (330ml), and bottled water from £2.50. Street food mains range from £9.00 to £16.00 across Scottish, Greek, Mexican, pan-Asian, halal, and vegan vendors — plus a dedicated £10-or-less budget section in the TRNSMT app.",
+  "sections": [
+    {
+      "id": "main-bars-beer-and-cider",
+      "title": "Main Bars — Beer & Cider",
+      "description": "Verified June 2026 TRNSMT Glasgow Green main bar prices.",
+      "items": [
+        {
+          "name": "Budweiser Lager (Pint)",
+          "description": "Standard draught lager pint across Glasgow Green bars.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "San Miguel Lager (Pint)",
+          "description": "Chilled Spanish draught lager poured at main festival bars.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Camden Pale Ale (330ml)",
+          "description": "Hoppy craft pale ale serve from main bars.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kopparberg Crisp Apple Cider (Pint)",
+          "description": "Draught apple cider served cold.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kopparberg Strawberry & Lime (Pint)",
+          "description": "Fruity Swedish draught cider served chilled.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Carlsberg 0.0% Alcohol-Free (330ml / Pint)",
+          "description": "Non-alcoholic lager available in 330ml (£5.50) or pint (£7.50).",
+          "priceText": "£5.50–£7.50",
+          "priceMin": 5.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "spirits-wine-and-softs",
+      "title": "Spirits, Wine & Soft Drinks",
+      "description": "Arena spirit & mixers, wines, and non-alcoholic drinks across Glasgow Green.",
+      "items": [
+        {
+          "name": "Spirit & Mixer (Single / Double)",
+          "description": "Vodka, gin, spiced rum, or Scotch whisky with mixer (£8.50 single / £12.00 double).",
+          "priceText": "£8.50–£12.00",
+          "priceMin": 8.5,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wine (175ml Glass)",
+          "description": "Chilled white, rosé, or red wine served at main and VIP bars.",
+          "priceText": "£8.50–£9.50",
+          "priceMin": 8.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soft Drinks & Bottled Water",
+          "description": "Bottled still water from £2.50; fizzy soft drinks £3.00–£3.50 (free water refill taps on site).",
+          "priceText": "£2.50–£3.50",
+          "priceMin": 2.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "glasgow-green-street-food",
+      "title": "Glasgow Green Street Food (40+ Stalls)",
+      "description": "Confirmed 2026 street food mains ranging £9–£16, including a dedicated £10-or-less budget section.",
+      "items": [
+        {
+          "name": "Scottish Beef Smash Burger",
+          "description": "Scottish beef patty in a brioche bun with cheddar, onions, and burger sauce.",
+          "priceText": "£11.00–£14.00",
+          "priceMin": 11,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Fish & Chips",
+          "description": "Crispy battered haddock with thick-cut chips and tartare sauce.",
+          "priceText": "£12.00–£15.00",
+          "priceMin": 12,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Greek Chicken or Halloumi Gyros",
+          "description": "Chargrilled flatbread wrap stuffed with tzatziki, salad, fries, and chicken or halloumi.",
+          "priceText": "£11.00–£13.50",
+          "priceMin": 11,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Pan-Asian Noodles or Vegan Rice Bowl",
+          "description": "Hot wok-fried noodles or spiced curry over rice with plant-based protein options.",
+          "priceText": "£10.00–£13.00",
+          "priceMin": 10,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        },
+        {
+          "name": "Under-£10 Budget Meal Pick",
+          "description": "Selected TRNSMT food vendors offer mains or loaded fries for £9.00–£10.00 via the app's £10-or-less guide.",
+          "priceText": "£9.00–£10.00",
+          "priceMin": 9,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Value"
+          ]
+        },
+        {
+          "name": "Churros, Cookies & London Bus Fudge",
+          "description": "Warm cinnamon churros, loaded cookies, or artisan fudge from Glasgow Green's double-decker bus.",
+          "priceText": "£6.00–£8.50",
+          "priceMin": 6,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Dessert"
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a pint and food at TRNSMT 2026?",
+      "answer": "At TRNSMT 2026 on Glasgow Green, Budweiser was £7.00 a pint, San Miguel and Kopparberg cider were £7.50 a pint, and Camden Pale Ale (330ml) was £6.50. Street food mains across 40+ stalls ranged from £9.00 to £16.00, with a dedicated £10-or-less section."
+    },
+    {
+      "question": "Does TRNSMT charge a reusable cup deposit?",
+      "answer": "TRNSMT bars serve drinks in recyclable paper/plastic cups without a mandatory refundable stein deposit, with recycling points positioned across Glasgow Green."
+    },
+    {
+      "question": "Can you bring your own food or alcohol into TRNSMT?",
+      "answer": "No. TRNSMT is a non-camping city festival and strictly prohibits bringing outside alcohol, soft drinks, or food into Glasgow Green. You may bring an empty plastic refillable water bottle (up to 500ml, no metal or glass) to use at the free water refill stations."
+    },
+    {
+      "question": "Is TRNSMT cashless?",
+      "answer": "Yes. All bars, food stalls, and merchandise stands at TRNSMT operate cashlessly, accepting contactless debit/credit cards, Apple Pay, and Google Pay."
+    }
+  ],
+  "relatedSlugs": [
+    "parklife-festival",
+    "reading-and-leeds-festivals",
+    "download-festival",
+    "edinburgh-christmas-market",
+    "creamfields"
+  ],
+  "sources": [
+    "https://www.dailyrecord.co.uk/lifestyle/trnsmt-2026-bar-prices-festival-37321248",
+    "https://www.glasgowlive.co.uk/whats-on/food-drink-news/trnsmt-2026-food-prices-vendors-34091756",
+    "https://www.glasgowtimes.co.uk/news/scottish-news/26184544.trnsmt-2026-food-drink-prices-confirmed-ahead-festival/"
+  ],
+  "stats": {
+    "totalItems": 15,
+    "totalSections": 3,
+    "minPrice": 2.5,
+    "maxPrice": 15,
+    "avgMainPrice": 10.67,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 13,
+    "veganCount": 9,
+    "gfCount": 6
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "slug": "british-garden-centres",
+  "legacySlug": null,
+  "name": "British Garden Centres",
+  "cuisine": "Retail & In-Store Cafés",
+  "cuisineSlug": "retail-and-in-store-cafes",
+  "subCuisines": [
+    "Garden Centre Restaurant",
+    "Carvery & British Classics",
+    "Afternoon Tea & Bakery"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£10–£19",
+  "lastVerified": "2026-12-29",
+  "metaTitle": "British Garden Centres Café Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "2026 British Garden Centres Gardener's Retreat menu & UK prices: breakfasts, daily carvery roasts, afternoon tea, Stokes coffee & Family Card deals.",
+  "summary": "British Garden Centres is the UK's largest family-owned garden centre group with 78 sites nationwide, anchored by its Gardener's Retreat restaurants. The 2026 Gardener's Retreat menu serves cooked-to-order breakfasts until 11am, hot mains and seven-day carvery roasts at larger sites (such as Brigg, Paddock Wood, and Alton) from 11:30am, daily chef specials, homemade scones, and pre-booked weekday Afternoon Tea from 2pm. Drinks feature Lincolnshire roaster Stokes Tea & Coffee, Tea From The Manor loose-leaf teas, and Fentimans botanicals, with exclusive café offers for free Family Card members.",
+  "sections": [
+    {
+      "id": "gardeners-retreat-breakfast",
+      "title": "Gardener's Retreat Breakfasts (Until 11am)",
+      "description": "Cooked to order daily until 11am across Gardener's Retreat restaurants, with build-your-own breakfast items and lighter morning bakes.",
+      "items": [
+        {
+          "name": "Traditional Gardener's Full English Breakfast",
+          "description": "Pork sausage, rashers of bacon, free-range egg, hash browns, black pudding, mushrooms, grilled tomato, baked beans, and toast.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Small / Lighter Breakfast or Vegetarian Breakfast (V)",
+          "description": "1 sausage (or vegetarian sausage), bacon or extra hash brown, free-range egg, baked beans, tomato, and toast.",
+          "priceText": "£8.50–£9.95",
+          "priceMin": 8.5,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Value"
+          ]
+        },
+        {
+          "name": "Breakfast Bap (Bacon, Sausage or Egg)",
+          "description": "Freshly baked floured bap filled with your choice of grilled bacon, pork or vegetarian sausage, or fried egg.",
+          "priceText": "£5.25–£6.50",
+          "priceMin": 5.25,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast"
+          ]
+        },
+        {
+          "name": "Eggs on Toast or Teacake & Preserve (V)",
+          "description": "Scrambled or poached free-range eggs on thick-cut toast (£6.50) or toasted fruit teacake with butter and jam (£3.50).",
+          "priceText": "£3.50–£6.50",
+          "priceMin": 3.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Breakfast",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carvery-and-hot-mains",
+      "title": "Carvery, Roasts & Daily Hot Mains",
+      "description": "Hot lunches are served from 11:30am. Carvery is available 7 days a week at selected flagship Gardener's Retreat sites.",
+      "items": [
+        {
+          "name": "Gardener's Retreat Traditional Carvery (Standard / Small)",
+          "description": "Choice of freshly carved roast meats with homemade Yorkshire pudding, stuffing, roast potatoes, mash, and seasonal vegetables (available at participating sites).",
+          "priceText": "£11.95–£14.95",
+          "priceMin": 11.95,
+          "priceMax": 14.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular",
+            "Roast"
+          ]
+        },
+        {
+          "name": "Beer-Battered Fish & Chips",
+          "description": "Crisp battered cod or haddock fillet served with chunky chips, garden or mushy peas, and tartare sauce.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chef's Daily Special (Pie, Quiche or Curry)",
+          "description": "Rotating home-cooked specials including steak & ale pie with mash, homemade quiche with new potatoes and salad, or mild chicken/vegetable curry.",
+          "priceText": "£11.50–£13.95",
+          "priceMin": 11.5,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Roast or Vegetable Tart (VG)",
+          "description": "Vegan nut roast or roasted vegetable tart served with roast potatoes, seasonal vegetables, and rich vegetable gravy.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "Plant-based"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sandwiches-jackets-and-kids",
+      "title": "Sandwiches, Jackets & Kids' Meals",
+      "description": "Freshly prepared light lunches and affordable children's meals served daily.",
+      "items": [
+        {
+          "name": "Jacket Potato with Filling & Salad (GF)",
+          "description": "Fluffy oven-baked potato with Cheddar cheese (V), baked beans (VG), tuna mayo, or coronation chicken and dressed salad.",
+          "priceText": "£7.95–£9.50",
+          "priceMin": 7.95,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Gluten-free"
+          ]
+        },
+        {
+          "name": "Freshly Made Sandwiches, Paninis & Soup Combo",
+          "description": "Choice of farmhouse sandwiches or toasted paninis served with crisps and coleslaw, or pair with homemade soup of the day.",
+          "priceText": "£6.95–£9.95",
+          "priceMin": 6.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Children's Hot Meal or Pick 'n' Mix Lunch Box",
+          "description": "Kids' fish fingers, chicken nuggets, or sausage with chips and beans/peas, or a 5-item children's cold lunch box.",
+          "priceText": "£5.50–£6.50",
+          "priceMin": 5.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afternoon-tea-cakes-and-drinks",
+      "title": "Afternoon Tea, Cakes & Stokes Coffee",
+      "description": "Afternoon Tea is served weekdays from 2pm (pre-booking required). All hot drinks use Stokes Tea & Coffee of Lincoln and Tea From The Manor.",
+      "items": [
+        {
+          "name": "Gardener's Retreat Afternoon Tea (Per Person)",
+          "description": "Pre-booked weekday treat from 2pm with finger sandwiches, freshly baked scones with clotted cream and jam, miniature cakes, and Tea From The Manor or Stokes coffee.",
+          "priceText": "£16.95–£19.95",
+          "priceMin": 16.95,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Afternoon Tea"
+          ]
+        },
+        {
+          "name": "Cream Tea (Scone, Jam, Clotted Cream & Hot Drink)",
+          "description": "Freshly baked fruit or plain scone served with clotted cream, preserve, and a pot of tea or regular Stokes coffee.",
+          "priceText": "£6.95–£7.95",
+          "priceMin": 6.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Stokes of Lincoln Barista Coffee & Specialty Tea",
+          "description": "Latte, Cappuccino, Flat White, Americano, Mocha, or Tea From The Manor loose-leaf pot (oat/soya milk available).",
+          "priceText": "£2.95–£3.95",
+          "priceMin": 2.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fentimans Botanically Brewed Soft Drinks",
+          "description": "Selection of Fentimans Ginger Beer, Rose Lemonade, Victorian Lemonade, or Dandelion & Burdock.",
+          "priceText": "£3.25–£3.75",
+          "priceMin": 3.25,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "family-card-and-carvery",
+      "title": "Family Card Perks & Seven-Day Carvery Sites",
+      "paragraphs": [
+        "The British Garden Centres Family Card is completely free to join in-store or online and unlocks exclusive Gardener's Retreat restaurant vouchers, hot drink stamps, birthday treats, and seasonal meal offers (such as senior/midweek carvery specials and cake-and-coffee bundles).",
+        "Not every centre has a carvery deck, so check your local site before travelling: flagship centres including Brigg, Paddock Wood, and Alton serve a traditional carvery seven days a week with homemade Yorkshire puddings, while smaller sites run daily chef specials and roasts on Sundays."
+      ],
+      "bullets": [
+        "Free Family Card membership gives access to monthly café discounts and seasonal promotional menus.",
+        "Restaurants close 30 minutes before the main garden centre closing time (typically 4:30pm–5pm Mon–Sat, 4pm Sun).",
+        "Many Gardener's Retreat restaurants welcome well-behaved dogs on leads in designated dog-friendly dining zones."
+      ]
+    },
+    {
+      "id": "stokes-coffee-and-booking",
+      "title": "Stokes Coffee Partnership & Afternoon Tea Booking",
+      "paragraphs": [
+        "Across its 78 UK centres, British Garden Centres partners with family-run Lincolnshire roaster Stokes Tea & Coffee (established over 120 years ago), Tea From The Manor full-leaf teas, and Fentimans botanically brewed soft drinks.",
+        "Standard Afternoon Tea and seasonal specials (such as Festive Afternoon Tea and Afternoon Tea with Santa) run weekdays from 2pm and require advance booking online or by phone with your local Gardener's Retreat restaurant."
+      ],
+      "bullets": [
+        "Breakfast is served until 11am; hot lunch service starts at 11:30am.",
+        "British Garden Centres gift cards can be spent directly in Gardener's Retreat restaurants."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does British Garden Centres serve a carvery every day?",
+      "answer": "Selected larger Gardener's Retreat restaurants (such as Brigg, Paddock Wood, and Alton) serve a traditional carvery 7 days a week from 11:30am. Smaller branches offer daily hot specials and Sunday roasts instead."
+    },
+    {
+      "question": "How does the British Garden Centres Family Card work in the café?",
+      "answer": "The Family Card is free to join and provides rotating restaurant vouchers, hot drink rewards, and member-only meal and cake deals across Gardener's Retreat restaurants."
+    },
+    {
+      "question": "Do you need to book Afternoon Tea at Gardener's Retreat?",
+      "answer": "Yes. Afternoon Tea is served from 2pm on weekdays and must be booked in advance online or by telephoning your local British Garden Centres restaurant."
+    },
+    {
+      "question": "Are British Garden Centres restaurants dog-friendly?",
+      "answer": "Most British Garden Centres welcome dogs on leads inside the garden centre and offer designated dog-friendly seating areas in or adjacent to the Gardener's Retreat restaurant."
+    }
+  ],
+  "locations": {
+    "summary": "British Garden Centres operates 78 garden centres across the UK, making it Britain's largest family-owned garden centre group.",
+    "branches": [
+      "Brigg Garden Centre — Bigby High Road, Brigg, Lincolnshire, DN20 9HE",
+      "Paddock Wood Garden Centre — Maidstone Road, Paddock Wood, Tonbridge, TN12 6PY",
+      "Alton Garden Centre — Arterial Road (A127), Wickford, Essex, SS12 9JG",
+      "Chilton Garden Centre — Newbury Road, Chilton, Didcot, OX11 0QN",
+      "Tring Garden Centre — Bulbourne Road, Tring, Hertfordshire, HP23 5HF",
+      "Harrow Garden Centre — Headstone Lane, Harrow, HA2 6NB"
+    ]
+  },
+  "relatedSlugs": [
+    "notcutts-garden-centres",
+    "blue-diamond-garden-centres",
+    "dobbies-garden-centres",
+    "bents-garden-and-home",
+    "barton-grange"
+  ],
+  "sources": [
+    "https://www.britishgardencentres.com/departments/the-gardeners-retreat-restaurant/",
+    "https://www.britishgardencentres.com/wp-content/uploads/2026/10/21-x-21cm-GR-Menu-Online-October-2026.pdf",
+    "https://www.britishgardencentres.com/centres/paddock-wood-garden-centre/"
+  ],
+  "stats": {
+    "totalItems": 15,
+    "totalSections": 4,
+    "minPrice": 2.95,
+    "maxPrice": 19.95,
+    "avgMainPrice": 9.65,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 4,
+    "gfCount": 3
+  }
+}

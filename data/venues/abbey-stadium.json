@@ -1,0 +1,49 @@
+{
+  "slug": "abbey-stadium",
+  "name": "Abbey Stadium",
+  "clubOrEvent": "Cambridge United",
+  "category": "football",
+  "leagueOrType": "EFL League One",
+  "city": "Cambridge",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Dec 2026 Cambridge United official matchday food & drink menu and 2026/27 EFL price index",
+  "summary": "The Cledara Abbey Stadium offers a well-structured matchday menu across all Fan Zones, featuring local BrewBoard draught beers alongside Madrí and Cold River Cider at a flat £6.75 per pint. Classic pies and sausage rolls sit at £5.25, while burgers, hot dogs, and rotating Street Eat specials can be upgraded to a fries-and-drink bundle for £11.00.",
+  "quickFacts": {
+    "pint": "£6.75 (BrewBoard Abbey Gold / Madrí / Cold River Cider)",
+    "pintNum": 6.75,
+    "pieOrMain": "£5.25 (Pie / Sausage Roll) · £6.50–£8.50 (Burger / Street Eat)",
+    "pieOrMainNum": 5.25,
+    "teaOrSoft": "£2.80 (Tea/Coffee/Bovril) · £3.10 (500ml Soft Drink)",
+    "teaOrSoftNum": 2.8,
+    "paymentAndRules": "Card / Contactless Only · No outside alcohol; no alcohol in view of pitch",
+    "earlyBirdDeal": "Fan Zone meal combos: Burger, Hot Dog, or Street Eat + Fries & Drink for £11.00"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£6.75", "notes": "BrewBoard Abbey Gold or Madrí (£3.50 half pint) across Fan Zone bars" },
+    { "item": "Pale Ale / Cider (Pint)", "price": "£6.75", "notes": "Local BrewBoard Cambstar Pale Ale or Cold River Cider (£3.50 half pint)" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Selected alcohol-free options stocked at Fan Zone bars; exact 2026/27 price not published" },
+    { "item": "Wine (187ml)", "price": "£6.75", "notes": "Single-serve 187ml bottle at concourse and Fan Zone bars" },
+    { "item": "Pie / Sausage Roll / Bacon Roll", "price": "£5.25–£6.25", "notes": "Matchday Pie £5.25; Sausage Roll £5.25; Bacon Roll £6.25" },
+    { "item": "Burger / Hot Dog / Street Eat", "price": "£6.50–£8.50", "notes": "Burger or Hot Dog £6.50 (plant-based available); Cheeseburger £6.75; rotating Street Eat £8.50" },
+    { "item": "Chips / Snacks", "price": "£1.80–£4.50", "notes": "Chips £4.00; Cheesy Chips £4.50; Crisps £1.80; Chocolate Bars £1.80" },
+    { "item": "Tea / Coffee / Bovril", "price": "£2.80", "notes": "Tea, coffee, and Bovril all flat-priced at £2.80 across stadium kiosks" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.50–£3.10", "notes": "500ml Water £2.50; 500ml Coca-Cola, Coca-Cola Zero, or Fanta £3.10" }
+  ],
+  "practicalTips": [
+    "At £11.00 for a rotating Street Eat (£8.50 solo), fries (£4.00), and a soft drink (£3.10), the Fan Zone meal bundle saves £4.60 compared to buying items individually.",
+    "Pints at £6.75 are on the pricier side for League One; consider pre-match drinks along Newmarket Road or in central Cambridge before walking or busing to the Abbey.",
+    "V / VE options: Plant-based burgers and plant-based hot dogs are explicitly listed across all Fan Zone menus alongside chips and crisps (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Located on Newmarket Road just a 5-minute walk from the Abbey Stadium — the closest quick-service stop." },
+    { "slug": "greggs", "note": "Branches on Barnwell Road and in the Beehive Centre / Cambridge city centre for budget pre-match bakes." },
+    { "slug": "costa-coffee", "note": "Cambridge Retail Park on Newmarket Road sits a short walk west of the ground." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at the Abbey Stadium?", "answer": "All draught pints at Cambridge United's Abbey Stadium are flat-priced at £6.75 in 2026/27, covering local BrewBoard Abbey Gold lager, BrewBoard Cambstar pale ale, Madrí, and Cold River Cider, with half pints at £3.50." },
+    { "question": "What food is served in the Abbey Stadium Fan Zones?", "answer": "All Fan Zones serve the same core hot menu: matchday pies and sausage rolls (£5.25), burgers (£6.50), cheeseburgers (£6.75), hot dogs (£6.50), chips (£4.00), and a rotating £8.50 Street Eat dish." },
+    { "question": "Is the Abbey Stadium cashless?", "answer": "Yes. Concourse kiosks and Fan Zone bars operate card and contactless payments (including Apple Pay and Google Pay) to speed up matchday queues." },
+    { "question": "Are there vegan or vegetarian options at Cambridge United?", "answer": "Yes. Cambridge United stocks plant-based burgers and plant-based hot dogs across all Fan Zone food units, plus chips and snacks. Always check allergen details at the counter before ordering." }
+  ]
+}

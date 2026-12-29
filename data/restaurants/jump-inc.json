@@ -1,0 +1,310 @@
+{
+  "slug": "jump-inc",
+  "legacySlug": null,
+  "name": "Jump Inc",
+  "cuisine": "Bowling & Entertainment",
+  "cuisineSlug": "entertainment",
+  "subCuisines": [
+    "Inflatable & Trampoline Park Café",
+    "Pizzas, Burgers & Kids' Meals",
+    "Coffee, Slushies & Party Catering"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£7–£14",
+  "lastVerified": "2026-12-29",
+  "metaTitle": "Jump Inc (AirHop) Café Menu, Prices & BYO Policy (2026)",
+  "metaDescription": "2026 Jump Inc by AirHop UK inflatable & trampoline park café menu & prices: pizzas, burgers, coffee, kids' meals, party packages & own-food rules.",
+  "summary": "Jump Inc (now part of the AirHop Adventure & Trampoline Parks group across Yorkshire, Lincolnshire, and the North, including Leeds, Sheffield Meadowhall, Lincoln, Rotherham, and Beverley) pairs huge inflatable zones, trampolines, and interactive Airena pitches with a casual spectator café. The café serves stonebaked sharing pizzas (£9.95–£12.50), burgers and loaded fries (£7.95–£9.50), barista coffee (£2.85–£3.75), kids' meal boxes (£5.50–£6.50), slushies, and hosted birthday party packages from £16.95 off-peak (£10.95 toddler parties). Outside food is not permitted except baby food and allergy essentials.",
+  "sections": [
+    {
+      "id": "pizzas-burgers-and-loaded-fries",
+      "title": "Sharing Pizzas, Burgers & Hot Café Mains",
+      "description": "Freshly cooked hot food served in the Jump Inc / AirHop viewing café throughout open jump and family sessions.",
+      "items": [
+        {
+          "name": "12-Inch Stonebaked Pizza (Margherita / Pepperoni / BBQ Chicken)",
+          "description": "Crisp oven-baked pizza to share after your jump session — Margherita (V, £9.95), Pepperoni (£11.50), or BBQ Chicken / Veggie (£12.50).",
+          "priceText": "£9.95–£12.50",
+          "priceMin": 9.95,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Classic Beef or Crispy Chicken Burger & Fries",
+          "description": "Grilled beef patty or crispy chicken fillet in a brioche bun with lettuce, cheese, and skin-on fries (plant-based burger option available).",
+          "priceText": "£8.50–£9.50",
+          "priceMin": 8.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Goujons, Hot Dog or Toasted Panini",
+          "description": "Crispy chicken goujons with fries (£7.50), jumbo hot dog (£5.50), or toasted cheese & ham / mozzarella pesto panini (£5.95, V).",
+          "priceText": "£5.50–£7.50",
+          "priceMin": 5.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Skin-On Fries / Cheesy Chips / Garlic Bread",
+          "description": "Seasoned fries (£3.25), loaded cheesy chips (£4.25, V), or cheesy garlic bread (£4.75, V).",
+          "priceText": "£3.25–£4.75",
+          "priceMin": 3.25,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sharing",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids-meals-and-party-packages",
+      "title": "Kids' Meals & AirHop / Jump Inc Party Packages",
+      "description": "Affordable children's meals plus all-inclusive private-room birthday parties.",
+      "items": [
+        {
+          "name": "Kids' Hot Meal (Pizza, Nuggets or Hot Dog + Fries & Drink)",
+          "description": "Junior portion of cheese pizza, chicken nuggets, or hot dog served with fries and squash or Fruit Shoot.",
+          "priceText": "£5.95–£6.50",
+          "priceMin": 5.95,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Popular",
+            "Value"
+          ]
+        },
+        {
+          "name": "Kids' Cold Lunch Box",
+          "description": "Ham or cheese sandwich, crisps, sweet treat or fruit snack, and juice carton.",
+          "priceText": "£4.95–£5.50",
+          "priceMin": 4.95,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        },
+        {
+          "name": "1-Hour Bounce Party Package (Off-Peak £16.95 / Peak £20.95)",
+          "description": "Includes 1-hour jump session, private party room, party host, sharing pizzas or hot food platters, and unlimited squash (2-hour Bounce Party £20.95 off-peak / £26.95 peak).",
+          "priceText": "£16.95–£26.95",
+          "priceMin": 16.95,
+          "priceMax": 26.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Toddler Party Package (Ages 1–6)",
+          "description": "Dedicated toddler session with private celebration space and child-friendly party food and squash.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Kids",
+            "Value"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-slushies-and-snacks",
+      "title": "Barista Coffee, Slushies & Sweet Snacks",
+      "description": "All-day café refreshments for spectating parents and recharging jumpers.",
+      "items": [
+        {
+          "name": "Barista Coffee (Latte, Cappuccino, Flat White, Americano)",
+          "description": "Freshly brewed espresso drinks with oat/soya alternatives (£2.85–£3.75) and traditional tea (£2.30).",
+          "priceText": "£2.30–£3.75",
+          "priceMin": 2.3,
+          "priceMax": 3.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Chocolate (Regular / Deluxe)",
+          "description": "Warm hot chocolate with optional whipped cream and marshmallows.",
+          "priceText": "£3.10–£3.80",
+          "priceMin": 3.1,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Frozen Slushie (Regular / Refillable)",
+          "description": "Chilled fruit slushies in blue raspberry, strawberry, and seasonal flavours.",
+          "priceText": "£3.25–£4.75",
+          "priceMin": 3.25,
+          "priceMax": 4.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Kids",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Muffins, Brownies, Ice Creams & Soft Drinks",
+          "description": "Bakery muffins and brownies (£2.25–£3.00), crisps (£1.40), impulse ice creams, Fruit Shoots, and bottled water (£1.65–£2.50).",
+          "priceText": "£1.40–£3.00",
+          "priceMin": 1.4,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Sweet"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "jump-inc-airhop-rebrand-and-byo",
+      "title": "Jump Inc by AirHop & Own-Food Policy",
+      "paragraphs": [
+        "Jump Inc parks in Leeds, Sheffield (Meadowhall), and Lincoln now operate under the AirHop Adventure & Trampoline Parks umbrella (Jump Inc by AirHop), retaining their signature mix of giant inflatables, interconnected trampolines, obstacle lanes, and overlooking spectator cafés.",
+        "Outside food and drink are not permitted inside Jump Inc / AirHop cafés, with exceptions for baby food, formula, personal water bottles, and medically necessary allergy-specific meals. Birthday cakes may only be brought in as part of a booked party package."
+      ],
+      "bullets": [
+        "No outside food or takeaway drinks in the café (baby food, water bottles, and allergy-specific items exempted).",
+        "Spectating parents can use the café seating and arcade lounge without purchasing a jump ticket.",
+        "After-school Unlimited Jump deals and Toddler Takeover sessions (ages 1–6) offer strong midweek value."
+      ]
+    },
+    {
+      "id": "party-and-sen-sessions",
+      "title": "Birthday Parties & SEN-Friendly Visits",
+      "paragraphs": [
+        "Jump Inc by AirHop offers one of the most competitively priced birthday party lineups in the North, starting at £10.95 per child for Toddler Parties and £16.95 off-peak (£20.95 peak) for 1-hour Bounce Parties with private room hire and party food included.",
+        "Weekly SEN sessions run with reduced capacity, lowered lighting, and no loud music, making both the arena and café much calmer for neurodivergent visitors."
+      ],
+      "bullets": [
+        "Pre-book online for the lowest session prices and guaranteed weekend slots.",
+        "Free on-site parking is available across the Leeds, Sheffield, and Lincoln parks."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you bring your own food and snacks to Jump Inc / AirHop?",
+      "answer": "No — outside food and drinks are not allowed inside Jump Inc by AirHop parks or cafés, except for baby food, formula, personal water bottles, and medically required allergy foods (birthday cakes are allowed only with booked parties)."
+    },
+    {
+      "question": "What happened to Jump Inc trampoline parks?",
+      "answer": "Jump Inc joined the AirHop Adventure & Trampoline Parks group, so sites such as Leeds, Sheffield (Meadowhall), and Lincoln now trade as AirHop (formerly Jump Inc) with the same inflatable zones, trampolines, and on-site cafés."
+    },
+    {
+      "question": "How much are pizzas, burgers, and kids' meals at Jump Inc Café?",
+      "answer": "Expect £9.95–£12.50 for 12-inch sharing pizzas, £8.50–£9.50 for burgers with fries, £4.95–£6.50 for kids' lunch boxes and hot meals, and £2.30–£3.75 for teas and barista coffees."
+    },
+    {
+      "question": "How much are birthday parties at Jump Inc by AirHop?",
+      "answer": "Toddler Party packages start from £10.95 per child, 1-hour Bounce Parties cost £16.95 off-peak (£20.95 peak), and 2-hour Bounce Parties cost £20.95 off-peak (£26.95 peak), including a private party room and food."
+    }
+  ],
+  "locations": {
+    "summary": "Jump Inc (now AirHop Adventure & Trampoline Parks) operates major indoor inflatable and trampoline parks across Yorkshire and Lincolnshire.",
+    "branches": [
+      "AirHop Leeds (formerly Jump Inc) — 1 Benyon Park Way, Holbeck, Leeds, LS12 6DP",
+      "AirHop Sheffield (formerly Jump Inc) — Units 3–4, Meadowhall, Vulcan Road, Sheffield, S9 1EW",
+      "AirHop Lincoln (formerly Jump Inc) — Unit 1, Dixon Close, Sunningdale Trading Estate, Lincoln, LN6 7UB"
+    ]
+  },
+  "relatedSlugs": [
+    "oxygen-activeplay",
+    "flip-out",
+    "ninja-warrior-uk",
+    "gravity-active",
+    "hollywood-bowl"
+  ],
+  "sources": [
+    "https://www.airhop.co.uk/faqs/",
+    "https://www.dayoutwiththekids.co.uk/attractions/jump-inc-by-airhop-adventure-trampoline-park-leeds-80f62edb",
+    "https://www.visitlincoln.com/listing/airhop-adventure-and-trampoline-park-lincoln/95777101/"
+  ],
+  "stats": {
+    "totalItems": 12,
+    "totalSections": 3,
+    "minPrice": 1.4,
+    "maxPrice": 26.95,
+    "avgMainPrice": 6.34,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 2,
+    "gfCount": 3
+  }
+}

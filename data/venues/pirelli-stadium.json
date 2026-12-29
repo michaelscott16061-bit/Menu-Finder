@@ -1,0 +1,49 @@
+{
+  "slug": "pirelli-stadium",
+  "name": "Pirelli Stadium",
+  "clubOrEvent": "Burton Albion",
+  "category": "football",
+  "leagueOrType": "EFL League One",
+  "city": "Burton upon Trent",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified Jan–Dec 2026 Football Ground Guide 2026/27 club price survey and Burton Albion matchday away guides",
+  "summary": "The Pirelli Stadium in England's brewing capital boasts the lowest single club-reported pint price in League One at £5.20 in 2026/27. Matchday pies sit at £5.00 and hot drinks at £2.50, while the concourses are famously known for serving traditional Burton Albion faggots, chips & peas (or mash) alongside freshly cooked burgers, jacket potatoes, and award-winning local pies.",
+  "quickFacts": {
+    "pint": "£5.20 (Draught Lager / Ale — lowest single L1 club pint)",
+    "pintNum": 5.2,
+    "pieOrMain": "£5.00 (Pie) · ~£5.50–£6.50 (Famous Faggots, Chips & Peas)",
+    "pieOrMainNum": 5.0,
+    "teaOrSoft": "£2.50 (Tea/Coffee) · £2.50–£3.20 (Soft Drink)",
+    "teaOrSoftNum": 2.5,
+    "paymentAndRules": "Card Only (100% Cashless incl. £5 Car Park) · Bars open 1:30pm",
+    "earlyBirdDeal": "None published (baseline £5.20 pint all matchday; bars show live Sky Sports)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.20", "notes": "Club-reported 2026/27 pint price (£5.20) — lowest single price in League One" },
+    { "item": "Local Ale / Cider (Pint)", "price": "£5.20–£5.60", "notes": "Burton brewing heritage reflected across concourse bars (open from 1:30pm on weekends)" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "TBC", "notes": "Alcohol-free options stocked at stadium bars; exact 2026/27 price not published" },
+    { "item": "Wine / Spirit & Mixer", "price": "£5.50–£7.00", "notes": "Single-serve wine and pre-mixed cans available at concourse bars" },
+    { "item": "Famous Burton Faggots, Chips & Peas", "price": "£5.50–£6.50", "notes": "Cult EFL matchday favourite cooked fresh on site (faggots with chips or mash, gravy, and peas)" },
+    { "item": "Matchday Pie", "price": "£5.00", "notes": "Club-reported 2026/27 pie price (£5.00), including classic steak and local pastry fillings" },
+    { "item": "Burger / Hot Dog / Jacket Potato", "price": "£4.50–£6.50", "notes": "Freshly cooked burgers, hot dogs, and jacket potatoes across home and away concourses" },
+    { "item": "Tea / Coffee / Bovril", "price": "£2.50", "notes": "Club-reported 2026/27 hot drink price (£2.50) across kiosks" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.20–£3.20", "notes": "Bottled water and soft drinks plus confectionery at all kiosks" }
+  ],
+  "practicalTips": [
+    "All hot food at the Pirelli Stadium — including the famous Burton Albion faggots, chips & peas — is cooked fresh to order, so queue early (bars open at 1:30pm) to avoid half-time bottlenecks.",
+    "The entire Pirelli Stadium operation is 100% cashless, including the £5 on-site car park, ticket office, and concourse kiosks.",
+    "V / VE options: Jacket potatoes, chips, vegetarian pies, and snacks are stocked across concourses (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "mcdonalds", "note": "Located directly on Derby Road (A5121) next to The Beech Hotel, a 5-minute walk from the Pirelli Stadium." },
+    { "slug": "costa-coffee", "note": "Derby Road branch near The Beech Hotel sits roughly 5–10 minutes on foot from Princess Way." },
+    { "slug": "subway", "note": "Situated right beside Costa on Derby Road for a quick pre-match sandwich." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint at Burton Albion's Pirelli Stadium?", "answer": "Burton Albion reported a £5.20 pint for the 2026/27 season — the lowest single club-reported pint price in EFL League One." },
+    { "question": "Does the Pirelli Stadium still serve faggots and peas?", "answer": "Yes. Burton Albion's concourse kiosks are famous across the EFL for serving freshly cooked faggots with chips or mash, gravy, and peas alongside £5.00 pies, burgers, and jacket potatoes." },
+    { "question": "Is the Pirelli Stadium cashless?", "answer": "Yes. The Pirelli Stadium is 100% cashless across all concourse kiosks, bars, ticket sales, and the £5 matchday car park, accepting card, Apple Pay, and Google Pay only." },
+    { "question": "When do the concourse bars open at the Pirelli Stadium?", "answer": "Concourse bars open from 1:30pm on Saturday 3pm matchdays (90 minutes before kick-off) and show live Sky Sports football." }
+  ]
+}

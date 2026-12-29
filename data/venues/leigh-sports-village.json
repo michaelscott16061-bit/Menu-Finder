@@ -1,0 +1,49 @@
+{
+  "slug": "leigh-sports-village",
+  "name": "Leigh Sports Village",
+  "clubOrEvent": "Manchester United Women",
+  "category": "football",
+  "leagueOrType": "WSL",
+  "city": "Leigh",
+  "peakSeason": "Aug–May",
+  "lastVerified": "2026-12-29",
+  "dataSourceNote": "Verified 2026 Leigh Sports Village matchday concourse pricing & Manchester United Women WSL supporter guides",
+  "summary": "Leigh Sports Village provides a modern, family-friendly WSL matchday experience with sensible northern concourse prices: draught pints sit around £5.40–£5.80, classic Lancashire pies cost around £4.50, and hot drinks are £2.50–£3.00. The Loom Retail Park sits right beside the stadium complex, giving supporters effortless pre-match access to chain restaurants and cafes.",
+  "quickFacts": {
+    "pint": "£5.40–£5.80 (Draught Lager / Cider)",
+    "pintNum": 5.4,
+    "pieOrMain": "£4.50 (Matchday Pie) · £5.80–£6.50 (Burger / Hot Dog)",
+    "pieOrMainNum": 4.5,
+    "teaOrSoft": "£2.60 (Tea/Coffee) · £2.80–£3.50 (Soft Drink)",
+    "teaOrSoftNum": 2.6,
+    "paymentAndRules": "Card / Contactless Only · Check matchday signage for WSL bowl-drinking rules",
+    "earlyBirdDeal": "None published on stadium concourses (nearby Leigh Miners clubhouse occasionally runs £7 pie & pint event deals)"
+  },
+  "prices": [
+    { "item": "Draught Lager (Pint)", "price": "£5.40–£5.80", "notes": "Standard draught lagers poured in reusable/plastic stadium cups across all stand concourses" },
+    { "item": "Cider / Bitter / Ale (Pint)", "price": "£5.40–£5.80", "notes": "Draught apple/fruit cider and bitter on concourse bars" },
+    { "item": "0.0% / Alcohol-Free Beer", "price": "£3.80–£4.20", "notes": "0.0% lager stocked at main concourse bars" },
+    { "item": "Wine (187ml) / Spirit & Mixer", "price": "£6.00–£7.00", "notes": "Single-serve wine and pre-mixed spirit cans available at licensed kiosks" },
+    { "item": "Matchday Pie", "price": "£4.50", "notes": "Steak, meat & potato, chicken balti, and cheese & onion pies across all kiosks" },
+    { "item": "Burger / Hot Dog", "price": "£5.80–£6.50", "notes": "Beef burgers, cheeseburgers, and hot dogs served pre-match and at half-time" },
+    { "item": "Chips / Crisps / Snacks", "price": "£1.80–£3.50", "notes": "Concourse chips ~£3.50; crisps and chocolate bars £1.80–£2.40" },
+    { "item": "Tea / Coffee / Hot Chocolate", "price": "£2.60–£3.00", "notes": "Tea, coffee, hot chocolate, and Bovril at every refreshment hatch" },
+    { "item": "Soft Drink / Bottled Water", "price": "£2.40–£3.50", "notes": "Bottled water ~£2.40; fizzy soft drinks £2.80–£3.50" }
+  ],
+  "practicalTips": [
+    "WSL fixtures are not subject to the men's top-five-tier statutory pitch-view alcohol ban, though club matchday rules vary — check steward signage before carrying drinks into seating.",
+    "The Loom Retail Park sits directly adjacent to Leigh Sports Village, making it easy to grab a sit-down meal before kick-off and avoid half-time kiosk queues.",
+    "V / VE options: Cheese & onion pies (V), chips, crisps, and selected vegetarian snacks are stocked on concourses, with broader vegan menus at The Loom Retail Park right outside (always confirm ingredients at the counter — no allergen guarantees)."
+  ],
+  "nearbyChains": [
+    { "slug": "nandos", "note": "Located at The Loom Retail Park right next to the stadium — ideal for pre- or post-match family dining." },
+    { "slug": "mcdonalds", "note": "Adjacent to the Leigh Sports Village complex on Sale Way / Parsonage Retail Park." },
+    { "slug": "greggs", "note": "Parsonage Retail Park and Leigh town centre branches are a short walk away for budget bakes." }
+  ],
+  "faqs": [
+    { "question": "How much is a pint and a pie at Leigh Sports Village?", "answer": "On Manchester United Women WSL matchdays, a draught pint typically costs £5.40–£5.80 and a classic matchday pie is around £4.50, keeping a pint-and-pie combo around £10." },
+    { "question": "Can you drink alcohol in the stands at Leigh Sports Village for WSL games?", "answer": "Unlike men's Premier League and EFL matches, WSL games are not automatically covered by the 1985 alcohol-in-view-of-the-pitch ban, but clubs set fixture-specific rules — check matchday signage and steward guidance on arrival." },
+    { "question": "Is Leigh Sports Village cashless?", "answer": "Yes. Concourse food and drink kiosks inside Leigh Sports Village are cashless, accepting contactless cards, Apple Pay, and Google Pay." },
+    { "question": "Where can you eat right next to Leigh Sports Village?", "answer": "The Loom Retail Park sits immediately beside the stadium with Nando's, McDonald's, and cinema-adjacent eateries, plus Morrisons and Greggs nearby." }
+  ]
+}

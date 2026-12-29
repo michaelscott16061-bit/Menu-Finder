@@ -1,0 +1,329 @@
+{
+  "slug": "cunard",
+  "legacySlug": null,
+  "name": "Cunard",
+  "cuisine": "Trains & Ferries",
+  "cuisineSlug": "travel",
+  "subCuisines": [
+    "Ocean Liner Drinks Collections",
+    "Golden Lion Pub & Afternoon Tea",
+    "Steakhouse at The Verandah"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£40–£85",
+  "lastVerified": "2026-12-29",
+  "metaTitle": "Cunard Drinks Package, Bar & Dining Prices (2026)",
+  "metaDescription": "2026 Cunard Southampton cruise prices: Beverage Collection packages, Golden Lion pub, Queens Room Afternoon Tea & Steakhouse at The Verandah cover fees.",
+  "summary": "Sailing from Southampton on Queen Mary 2, Queen Victoria, Queen Elizabeth, and Queen Anne, Cunard bills onboard extras in US Dollars ($) with an 18% Service Charge (increased from 15% in June 2026) added to pay-as-you-go drinks and speciality dining. In 2026, pre-booked 'A World of Drinks' packages cost US$18/day (~£14) Alcohol-Free, US$76.50/day (~£60) Beverage Collection (7–14 nights; US$94.50 on 1–6 nights), and US$90/day (~£71) Premium Beverage Collection. Golden Lion pub lunch and white-gloved Queens Room Afternoon Tea are included, while Steakhouse at The Verandah costs US$25–$45pp (~£20–£36).",
+  "sections": [
+    {
+      "id": "world-of-drinks-packages",
+      "title": "A World of Drinks Packages (Per Person, Per Night)",
+      "description": "Onboard currency is USD (GBP equivalents shown at ~£0.79/USD). Pre-booking in My Cunard saves 10% over onboard rates and includes the 18% service charge; 15 alcoholic drinks/day cap.",
+      "items": [
+        {
+          "name": "Alcohol-Free Collection (Pre-Booked US$18 / Onboard US$20)",
+          "description": "Unlimited fountain soft drinks, selected juices, and non-alcoholic refreshments for voyages of all lengths.",
+          "priceText": "£14.20–£15.80/day",
+          "priceMin": 14.2,
+          "priceMax": 15.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Premium Alcohol-Free Collection (US$31.50–$45 Pre-Booked)",
+          "description": "Includes speciality illy coffees, teas, mocktails, bottled waters, and 0% wines/spirits (US$40.50/day on 7–14 nights; US$45 on 1–6 nights).",
+          "priceText": "£25.00–£35.50/day",
+          "priceMin": 25,
+          "priceMax": 35.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beverage Collection — Beers, Wines & Spirits (US$49.50–$94.50 Pre-Booked)",
+          "description": "Covers beers, wines, spirits, and cocktails up to US$13.50 per serve plus 15% off wine bottles up to $150 (US$76.50/day pre-booked on 7–14 nights; US$94.50 on 1–6 nights).",
+          "priceText": "£39.00–£74.50/day",
+          "priceMin": 39,
+          "priceMax": 74.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Premium Beverage Collection (US$63–$108 Pre-Booked)",
+          "description": "Covers fine wines, Champagne by the glass, and craft cocktails up to US$20 per serve plus 25% off bottled wines (US$90/day pre-booked on 7–14 nights; US$108 on 1–6 nights).",
+          "priceText": "£50.00–£85.00/day",
+          "priceMin": 50,
+          "priceMax": 85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "18+",
+            "Premium"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pay-as-you-go-bars-and-golden-lion",
+      "title": "Bar Drink Prices (Golden Lion, Commodore Club & Champagne Bar)",
+      "description": "Indicative 2026 bar menu prices converted to GBP (billed in USD onboard; an 18% Service Charge is added to all pay-as-you-go bar orders).",
+      "items": [
+        {
+          "name": "Draught Pint, Bottled Beer or Cider (US$6.50–$7.00)",
+          "description": "Cunard craft beers, British ales, lagers, and ciders served in the Golden Lion Pub and deck bars.",
+          "priceText": "£5.15–£5.55",
+          "priceMin": 5.15,
+          "priceMax": 5.55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Wine by the Glass 175ml or Prosecco (US$9.50–$15.50)",
+          "description": "Prosecco from US$9.50 (~£7.50) and curated white, red, and rosé wines from US$9.50–$15.50.",
+          "priceText": "£7.50–£12.25",
+          "priceMin": 7.5,
+          "priceMax": 12.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "18+"
+          ]
+        },
+        {
+          "name": "50ml Spirit Measure or Commodore Club Cocktail (US$10.50–$17.50)",
+          "description": "Generous 50ml pours of gin, vodka, rum, or whisky (US$10.50–$12+) and signature cocktails (US$12–$17.50).",
+          "priceText": "£8.30–£13.80",
+          "priceMin": 8.3,
+          "priceMax": 13.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "18+",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Champagne by the Glass (US$18.00–$23.00)",
+          "description": "Served chilled in the Veuve Clicquot Champagne Bar and Queens Room.",
+          "priceText": "£14.20–£18.20",
+          "priceMin": 14.2,
+          "priceMax": 18.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": [
+            "18+",
+            "Premium"
+          ]
+        },
+        {
+          "name": "Fountain Soda, Bottled Soft Drink or Café Carinthia Coffee (US$3.50–$5.50)",
+          "description": "Soft drinks from US$3.50, San Pellegrino US$4.00, and speciality coffees at Café Carinthia from US$3.50.",
+          "priceText": "£2.75–£4.35",
+          "priceMin": 2.75,
+          "priceMax": 4.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "dining-and-speciality-cover-charges",
+      "title": "Golden Lion Pub, Afternoon Tea & Speciality Dining",
+      "description": "Britannia Main Dining Room, Lido/Kings Court buffet, Golden Lion pub classics, and daily Afternoon Tea are included; speciality venues carry a USD cover charge.",
+      "items": [
+        {
+          "name": "The Golden Lion Pub Lunch & Queens Room Afternoon Tea",
+          "description": "Traditional fish & chips, pub pies, and curries at the Golden Lion plus daily white-gloved Afternoon Tea with finger sandwiches and scones (included in fare; optional Champagne upgrade extra).",
+          "priceText": "£0.00 (Included)",
+          "priceMin": 0,
+          "priceMax": 0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Included",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Steakhouse at The Verandah — Sea Day Lunch (US$25)",
+          "description": "Three-course lunch featuring prime aged steaks, seafood starters, and classic desserts.",
+          "priceText": "£19.75pp",
+          "priceMin": 19.75,
+          "priceMax": 19.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Speciality",
+            "Grill"
+          ]
+        },
+        {
+          "name": "Steakhouse at The Verandah — Dinner (US$39–$45 Pre-Booked / $50 Onboard)",
+          "description": "Cunard's signature steak and seafood restaurant serving USDA Prime beef, Scottish steaks, lobster, and fine sides.",
+          "priceText": "£31.00–£39.50pp",
+          "priceMin": 31,
+          "priceMax": 39.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Fine Dining",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lido / Kings Court Evening Alternative Dining (US$20–$25)",
+          "description": "Themed evening table-service restaurants (La Piazza Italian, Bamboo Pan-Asian, Karibe, or Smokehouse) converted from part of the buffet.",
+          "priceText": "£15.80–£19.75pp",
+          "priceMin": 15.8,
+          "priceMax": 19.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Speciality"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "cunard-usd-billing-and-service-charge",
+      "title": "USD Onboard Pricing & The 18% Service Charge",
+      "paragraphs": [
+        "Although Cunard is a historic British cruise line sailing from Southampton, all onboard bars, drinks packages, and speciality restaurants are priced in US Dollars ($). From 1 June 2026, Cunard renamed its Bar Service Charge to 'Service Charge' and raised it from 15% to 18% on all pay-as-you-go food, drinks, spa, and room service purchases.",
+        "If you purchase one of the 'A World of Drinks' packages in advance via My Cunard, the 18% service charge is included in the daily rate and you save 10% compared to buying onboard. For voyages of 7–14 nights, the standard Beverage Collection costs US$76.50/day (~£60) pre-booked, covering drinks up to US$13.50 (pay only the difference on pricier pours)."
+      ],
+      "bullets": [
+        "Onboard prices are billed in USD — pay with a fee-free UK travel card to avoid foreign exchange markups.",
+        "From June 2026, an 18% Service Charge applies to pay-as-you-go bar and speciality dining bills.",
+        "Spirits on Cunard are poured in generous 50ml double measures rather than UK 25ml singles."
+      ]
+    },
+    {
+      "id": "included-cunard-traditions",
+      "title": "What's Included: Golden Lion Pub & White-Gloved Afternoon Tea",
+      "paragraphs": [
+        "Two of Cunard's most beloved dining experiences are completely complimentary: daily white-gloved Afternoon Tea in the Queens Room (with finger sandwiches, warm scones, pastries, and Twinings tea) and British pub lunches in The Golden Lion (fish and chips, ploughman's, pies, and curries — only drinks cost extra).",
+        "On the newest flagship Queen Anne, guests can also pay a supplement for additional speciality restaurants including Sir Samuel's (steak & seafood), Aji Wa (Japanese), Aranya (Indian), and Tramonto (Mediterranean)."
+      ],
+      "bullets": [
+        "Golden Lion pub food is included in your cruise fare; draught pints start at US$6.50 (~£5.15) + 18%.",
+        "Steakhouse at The Verandah lunch (US$25 / ~£20) is a great way to try the venue for less than dinner (US$39–$50)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is the Cunard drinks package in 2026?",
+      "answer": "Cunard's Beverage Collection (drinks up to US$13.50) costs US$94.50/day pre-booked on 1–6 night voyages, US$76.50/day (~£60) on 7–14 nights, and US$63/day on 15–74 nights. The Premium Beverage Collection (up to US$20) costs US$90/day (~£71) pre-booked on 7–14 night voyages."
+    },
+    {
+      "question": "Is Afternoon Tea and the Golden Lion pub free on Cunard?",
+      "answer": "Yes. Daily white-gloved Afternoon Tea in the Queens Room and classic British pub meals in The Golden Lion are included in your Cunard fare (only alcoholic drinks and Champagne upgrades cost extra)."
+    },
+    {
+      "question": "How much does Steakhouse at The Verandah cost on Cunard?",
+      "answer": "Steakhouse at The Verandah charges around US$25 (~£20) per person for sea-day lunch and US$39–$45 (~£31–£36) per person for dinner when pre-booked (up to US$50 onboard), plus the 18% service charge."
+    },
+    {
+      "question": "What currency does Cunard use onboard when sailing from Southampton?",
+      "answer": "All Cunard ships use US Dollars ($) as their onboard currency, even on round-trip sailings from Southampton."
+    }
+  ],
+  "locations": {
+    "summary": "Primary UK departure port at Southampton (Mayflower & Ocean Cruise Terminals) aboard Cunard's four Queens.",
+    "branches": [
+      "Southampton Cruise Terminals (Cunard Homeport) — Dock Gate 4 & 10, Southampton, SO14 3QN",
+      "Fleet: Queen Mary 2, Queen Anne, Queen Victoria & Queen Elizabeth"
+    ]
+  },
+  "relatedSlugs": [
+    "po-cruises",
+    "marella-cruises",
+    "brittany-ferries",
+    "dfds",
+    "stena-line"
+  ],
+  "sources": [
+    "https://www.cunard.com/en-gb/activity-types/bars-and-lounges/a-world-of-drinks",
+    "https://www.cruisemummy.co.uk/cunard-drinks-package-guide/",
+    "https://www.thewalkingcruiser.com/queen-elizabeth-cruise-ship-guide",
+    "https://www.iglucruise.com/blog/the-ultimate-cunard-2024-guide"
+  ],
+  "stats": {
+    "totalItems": 13,
+    "totalSections": 3,
+    "minPrice": 0,
+    "maxPrice": 85,
+    "avgMainPrice": 22.18,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 10,
+    "veganCount": 8,
+    "gfCount": 8
+  }
+}
