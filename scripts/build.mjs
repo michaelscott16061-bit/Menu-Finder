@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import { validateAll } from './validate-restaurant.mjs';
 
 const SITE_URL = 'https://menufinder.co.uk';
+const CURRENT_YEAR = Number(process.env.SITE_YEAR) || new Date().getUTCFullYear();
 const DATA_DIR = path.resolve('data/restaurants');
 const GUIDES_PATH = path.resolve('data/guides.json');
 const SUBPAGES_PATH = path.resolve('data/subpages.json');
@@ -781,7 +782,7 @@ function makeFaqSchema(faqs = []) {
   <section class="hero">
     <div class="container hero__grid">
       <div>
-        <span class="eyebrow">UK Restaurant Menu Directory · Updated Dec 2026</span>
+        <span class="eyebrow">UK Restaurant Menu Directory · Updated ${formatShortMonthYear(latestVerified)}</span>
         <h1 class="hero__title">Compare UK menus, <span>prices &amp; calories</span> before you order.</h1>
         <p class="hero__lead">
           Browse verified GBP menu prices, dish calorie counts, and vegan or gluten-free options across ${restaurants.length} popular UK restaurant chains — with a built-in Meal &amp; Calorie Builder on every menu.
@@ -823,7 +824,7 @@ function makeFaqSchema(faqs = []) {
         </div>
         <div class="hero__snapshot">
           <div>
-            <div class="hero__snapshot-title">2026 UK Chain Menu Price Index</div>
+            <div class="hero__snapshot-title">${CURRENT_YEAR} UK Chain Menu Price Index</div>
             <div class="hero__snapshot-sub">Best value avg main: <strong>${esc(cheapestChain.name)} (£${cheapestChain.stats.avgMainPrice.toFixed(2)})</strong></div>
           </div>
           <a class="btn btn--dark btn--sm" href="/uk-menu-price-index/">View Index →</a>
@@ -1074,7 +1075,7 @@ function makeFaqSchema(faqs = []) {
   writePage(
     'index.html',
     renderLayout({
-      title: 'MenuFinder UK — Restaurant Menus, Verified GBP Prices & Calories (2026)',
+      title: `MenuFinder UK — Restaurant Menus, Verified GBP Prices & Calories (${CURRENT_YEAR})`,
       description: `Compare UK restaurant menus, GBP prices, calorie counts, and vegan or gluten-free options across ${restaurants.length} popular chains and ${totalDishes.toLocaleString()} dishes.`,
       canonicalPath: '/',
       activeNav: '',
@@ -1743,8 +1744,8 @@ for (const r of restaurants) {
   }`;
 
   const uniformTitle = (() => {
-    const full = `${r.name} Menu, Prices & Calories (2026) | MenuFinder`;
-    return full.length <= 68 ? full : `${r.name} Menu, Prices & Calories (2026)`;
+    const full = `${r.name} Menu, Prices & Calories (${CURRENT_YEAR}) | MenuFinder`;
+    return full.length <= 68 ? full : `${r.name} Menu, Prices & Calories (${CURRENT_YEAR})`;
   })();
 
   const DIET_SCHEMA_MAP = {
@@ -2111,8 +2112,8 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     </div>`;
 
     const bfTitle = (() => {
-      const full = `${r.name} Breakfast Menu, Hours & Prices (2026) | MenuFinder`;
-      return full.length <= 68 ? full : `${r.name} Breakfast Menu, Hours & Prices (2026)`;
+      const full = `${r.name} Breakfast Menu, Hours & Prices (${CURRENT_YEAR}) | MenuFinder`;
+      return full.length <= 68 ? full : `${r.name} Breakfast Menu, Hours & Prices (${CURRENT_YEAR})`;
     })();
     const bfDesc = (() => {
       const full = `${r.name} UK breakfast menu, serving hours (${bf.servingHours}) & prices. Verified ${fullMonth}: cheapest hot item ${bf.cheapestHotItem}, bundles ${bf.bundlePrice}.`;
@@ -2328,8 +2329,8 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     </div>`;
 
     const dlTitle = (() => {
-      const full = `${r.name} Deals, Saver Menu & App Offers (2026) | MenuFinder`;
-      return full.length <= 68 ? full : `${r.name} Deals, Saver Menu & Offers (2026)`;
+      const full = `${r.name} Deals, Saver Menu & App Offers (${CURRENT_YEAR}) | MenuFinder`;
+      return full.length <= 68 ? full : `${r.name} Deals, Saver Menu & Offers (${CURRENT_YEAR})`;
     })();
     const dlDesc = (() => {
       const full = `${r.name} UK deals, saver menu (from ${dl.floorPrice}), app offers & ${dl.loyaltyScheme}. Verified ${fullMonth}: ${dl.recurringDeals}.`;
@@ -2551,10 +2552,10 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     </div>`;
 
     const vgTitle = (() => {
-      const full = `${r.name} Vegetarian & Vegan Menu, Prices & Calories (2026) | MenuFinder`;
+      const full = `${r.name} Vegetarian & Vegan Menu, Prices & Calories (${CURRENT_YEAR}) | MenuFinder`;
       if (full.length <= 68) return full;
-      const med = `${r.name} Vegetarian & Vegan Menu & Prices (2026) | MenuFinder`;
-      return med.length <= 68 ? med : `${r.name} Vegetarian & Vegan Menu & Prices (2026)`;
+      const med = `${r.name} Vegetarian & Vegan Menu & Prices (${CURRENT_YEAR}) | MenuFinder`;
+      return med.length <= 68 ? med : `${r.name} Vegetarian & Vegan Menu & Prices (${CURRENT_YEAR})`;
     })();
     const vgDesc = (() => {
       const full = `${r.name} UK vegetarian & vegan menu (${allVegItems.length} meat-free items, ${vgCount} vegan) with prices & calories. Verified ${fullMonth}: ${cheapestVeganLabel} + fryer notes.`;
@@ -2781,7 +2782,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     writePage(
       `cuisines/${c.slug}/index.html`,
       renderLayout({
-        title: `${c.name} Restaurant Menus & Prices UK (2026) | MenuFinder`,
+        title: `${c.name} Restaurant Menus & Prices UK (${CURRENT_YEAR}) | MenuFinder`,
         description: `Compare ${c.count} UK ${c.name.toLowerCase()} chain menus, GBP prices, calories, and dietary options on MenuFinder.`,
         canonicalPath: `/cuisines/${c.slug}/`,
         activeNav: 'cuisines',
@@ -2811,7 +2812,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     attractions: {
       crumb: 'Attractions',
       h1: 'UK Attractions Dining Menus & Prices',
-      title: 'UK Attractions Dining Menus & Prices (2026) | MenuFinder',
+      title: `UK Attractions Dining Menus & Prices (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
         `Plan your family day out with verified food outlets, kids' meal prices, and picnic policies across ${v.count} major UK attractions covering ${v.totalDishes} dishes and snack items.`,
       desc: (v) =>
@@ -2821,7 +2822,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     cinemas: {
       crumb: 'Cinemas',
       h1: 'UK Cinema Concessions Menus & Prices',
-      title: 'UK Cinema Concessions Menus & Prices (2026) | MenuFinder',
+      title: `UK Cinema Concessions Menus & Prices (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
         `Compare popcorn, nachos, hot food, combos, and drink prices across ${v.count} major UK cinema chains covering ${v.totalDishes} verified concession items before you visit.`,
       desc: (v) =>
@@ -2831,7 +2832,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     venues: {
       crumb: 'Arenas & Stadiums',
       h1: 'UK Music Arena & Sports Stadium Food & Pint Prices',
-      title: 'UK Arena & Stadium Pint, Food & Drink Prices (2026) | MenuFinder',
+      title: `UK Arena & Stadium Pint, Food & Drink Prices (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
         `Baseline concourse pint, soft drink, pie, burger, chips, and wine prices across ${v.count} major UK music arenas and sports stadiums (${v.totalDishes} verified items).`,
       desc: (v) =>
@@ -2841,17 +2842,17 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     'festivals-and-markets': {
       crumb: 'Festivals & Markets',
       h1: 'UK Music Festivals & Christmas Markets Food & Pint Prices',
-      title: 'UK Music Festival & Christmas Market Food & Pint Prices (2026) | MenuFinder',
+      title: `UK Music Festival & Christmas Market Food & Pint Prices (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
         `Compare pint prices, bratwurst, mulled wine, street food, reusable cup/stein deposits, and BYO alcohol rules across ${v.count} iconic UK music festivals and Christmas markets (${v.totalDishes} items).`,
       desc: (v) =>
-        `Compare 2026 food, pint, mulled wine & cup deposit prices across ${v.count} UK music festivals & Christmas markets including Glastonbury, Reading & Leeds, Winter Wonderland & Manchester.`,
+        `Compare ${CURRENT_YEAR} food, pint, mulled wine & cup deposit prices across ${v.count} UK music festivals & Christmas markets including Glastonbury, Reading & Leeds, Winter Wonderland & Manchester.`,
       colLabel: 'Festival / Market',
     },
     'theatres-and-nightlife': {
       crumb: 'Theatres, Casinos & Bingo',
       h1: 'UK Theatre Interval Drinks, Casino & Bingo Hall Menus & Prices',
-      title: 'UK Theatre Interval Drink, Casino & Bingo Menu Prices (2026) | MenuFinder',
+      title: `UK Theatre Interval Drink, Casino & Bingo Menu Prices (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
         `Check interval Prosecco, wine, ice cream tub, late-night steak, and club bar prices across ${v.count} UK theatres, casinos, and bingo halls (${v.totalDishes} verified items).`,
       desc: (v) =>
@@ -2861,7 +2862,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     travel: {
       crumb: 'Trains, Ferries & Cruises',
       h1: 'UK Train, Ferry & Cruise Onboard Menus & Drinks Packages',
-      title: 'UK Train, Ferry & Cruise Onboard Food & Drinks Menus (2026) | MenuFinder',
+      title: `UK Train, Ferry & Cruise Onboard Food & Drinks Menus (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
         `Compare onboard buffet shops, First Class dining, ferry restaurants, and cruise drinks packages across ${v.count} UK rail, ferry, and cruise operators (${v.totalDishes} verified items).`,
       desc: (v) =>
@@ -2871,7 +2872,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     'holiday-parks': {
       crumb: 'Holiday Parks',
       h1: 'UK Holiday Park Dining Menus, Prices & Meal Plans',
-      title: 'UK Holiday Park Dining Menus & Prices (2026) | MenuFinder',
+      title: `UK Holiday Park Dining Menus & Prices (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
         `Budget your family break with verified on-site restaurant menus, takeaway costs, kids' deals, and dining passes across ${v.count} major UK holiday park brands (${v.totalDishes} items).`,
       desc: (v) =>
@@ -2881,7 +2882,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     entertainment: {
       crumb: 'Social Gaming & Active Play',
       h1: 'UK Bowling, Padel, Crazy Golf & Trampoline Park Menus',
-      title: 'UK Bowling, Padel, Golf & Trampoline Park Menus (2026) | MenuFinder',
+      title: `UK Bowling, Padel, Golf & Trampoline Park Menus (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
         `Compare sharing platters, clubhouse coffee, kids' meal deals, BYO snack rules, and bar pricing across ${v.count} UK bowling, darts, crazy golf, padel, and active play venues (${v.totalDishes} items).`,
       desc: (v) =>
@@ -2891,7 +2892,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     'hospitals-and-universities': {
       crumb: 'Hospitals & Student Unions',
       h1: 'UK NHS Hospital Cafés & University Student Union Prices',
-      title: 'UK Hospital Food Courts & Student Union Bar Prices (2026) | MenuFinder',
+      title: `UK Hospital Food Courts & Student Union Bar Prices (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
         `Compare on-site chains, canteen meals, late-night options, and the UK's cheapest Student Union pints across ${v.count} major NHS hospitals and university unions (${v.totalDishes} items).`,
       desc: (v) =>
@@ -2901,7 +2902,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     'service-stations': {
       crumb: 'Service Stations',
       h1: 'UK Motorway Service Station Menus & Prices',
-      title: 'UK Motorway Service Station Menus & Prices (2026) | MenuFinder',
+      title: `UK Motorway Service Station Menus & Prices (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
         `Compare motorway markup vs. high-street prices for Greggs, KFC, Costa, Burger King, and farm-shop kitchens across ${v.count} UK motorway service operators (${v.totalDishes} verified items).`,
       desc: (v) =>
@@ -2910,12 +2911,12 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     },
     'meal-deals': {
       crumb: 'Meal Deal Tracker',
-      h1: 'UK Supermarket Meal Deal Tracker (2026)',
-      title: 'UK Supermarket Meal Deal Tracker & Prices (2026) | MenuFinder',
+      h1: `UK Supermarket Meal Deal Tracker (${CURRENT_YEAR})`,
+      title: `UK Supermarket Meal Deal Tracker & Prices (${CURRENT_YEAR}) | MenuFinder`,
       lead: (v) =>
-        `Live 2026 price tracker comparing Standard vs. Premium meal deals, Clubcard/More Card/Member discounts, Costa Express inclusion, and maximum savings across ${v.count} UK supermarkets & high-street chains.`,
+        `Live ${CURRENT_YEAR} price tracker comparing Standard vs. Premium meal deals, Clubcard/More Card/Member discounts, Costa Express inclusion, and maximum savings across ${v.count} UK supermarkets & high-street chains.`,
       desc: (v) =>
-        `Live 2026 UK Supermarket Meal Deal Tracker: compare prices, loyalty card discounts, premium tiers & max savings across Tesco, Sainsbury's, Morrisons, Asda, Co-op, Boots, Waitrose & WHSmith.`,
+        `Live ${CURRENT_YEAR} UK Supermarket Meal Deal Tracker: compare prices, loyalty card discounts, premium tiers & max savings across Tesco, Sainsbury's, Morrisons, Asda, Co-op, Boots, Waitrose & WHSmith.`,
       colLabel: 'Supermarket / Chain',
     },
   };
@@ -3050,7 +3051,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
           <div class="section__head" style="margin-bottom:16px">
             <div>
               <span class="eyebrow">Live Comparison Matrix</span>
-              <h2 class="section__title">2026 UK Meal Deal Price Table</h2>
+              <h2 class="section__title">${CURRENT_YEAR} UK Meal Deal Price Table</h2>
             </div>
             <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
               <label style="font-size:13px;font-weight:600;color:var(--ink-secondary)">
@@ -3085,7 +3086,7 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
                   <th>Premium / Tiers</th>
                   <th>Hot Coffee?</th>
                   <th>Max Saving</th>
-                  <th>2025–2026 Status</th>
+                  <th>2025–${CURRENT_YEAR} Status</th>
                 </tr>
               </thead>
               <tbody data-md-tbody>
@@ -3118,12 +3119,12 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
           </div>
 
           <div class="editorial-box" id="price-history" style="margin-bottom:40px">
-            <h2>2022–2026 UK Meal Deal Price History &amp; Inflation Tracker</h2>
+            <h2>2022–${CURRENT_YEAR} UK Meal Deal Price History &amp; Inflation Tracker</h2>
             <p>How UK supermarket meal deal prices have shifted since the end of the £3.00 era — including Morrisons' surprise September 2026 More Card cut and Waitrose's June 2026 10% rise:</p>
             <div class="data-table-wrap" style="margin-top:16px">
               <table class="data-table">
                 <thead>
-                  <tr><th>Chain</th><th>2022–2026 Price Timeline</th><th>Best-Value Max Combo</th></tr>
+                  <tr><th>Chain</th><th>2022–${CURRENT_YEAR} Price Timeline</th><th>Best-Value Max Combo</th></tr>
                 </thead>
                 <tbody>
                   ${chains
@@ -3616,7 +3617,7 @@ if (airports.length > 0) {
         </nav>`;
 
       // Parent overview page (/airports/<slug>/)
-      const parentTitle = `${ap.name} (${ap.code}) Restaurants, Bars & Food Prices (2026) | MenuFinder`;
+      const parentTitle = `${ap.name} (${ap.code}) Restaurants, Bars & Food Prices (${CURRENT_YEAR}) | MenuFinder`;
       const parentDesc = `Compare ${ap.shortName} (${ap.code}) airside & landside restaurants, pint prices, breakfast costs & meal deals across ${ap.terminals.map((t) => t.name).join(', ')}.`;
       const parentBody = `
       <section class="page-band">
@@ -3730,7 +3731,7 @@ if (airports.length > 0) {
       writePage(
         `airports/${ap.slug}/index.html`,
         renderLayout({
-          title: parentTitle.length <= 68 ? parentTitle : `${ap.shortName} (${ap.code}) Restaurants & Food Prices (2026)`,
+          title: parentTitle.length <= 68 ? parentTitle : `${ap.shortName} (${ap.code}) Restaurants & Food Prices (${CURRENT_YEAR})`,
           description: parentDesc.slice(0, 160),
           canonicalPath: parentPath,
           activeNav: 'airports',
@@ -3756,8 +3757,8 @@ if (airports.length > 0) {
       for (const t of ap.terminals) {
         const termPath = `/airports/${ap.slug}/${t.slug}/`;
         const fullName = t.fullName || `${ap.shortName} ${t.name}`;
-        const tTitleFull = `${fullName} Restaurants, Pubs & Food Prices (2026) | MenuFinder`;
-        const tTitle = tTitleFull.length <= 68 ? tTitleFull : `${fullName} Restaurants & Food Prices (2026)`;
+        const tTitleFull = `${fullName} Restaurants, Pubs & Food Prices (${CURRENT_YEAR}) | MenuFinder`;
+        const tTitle = tTitleFull.length <= 68 ? tTitleFull : `${fullName} Restaurants & Food Prices (${CURRENT_YEAR})`;
         const tDesc = `${fullName} (${ap.code}) airside & landside restaurants, cheapest pint (${t.quickFacts?.cheapestPintNum ? `from £${t.quickFacts.cheapestPintNum.toFixed(2)}` : 'verified'}), breakfast & meal deal prices.`;
 
         renderAirportDiningPage({
@@ -3803,8 +3804,8 @@ if (airports.length > 0) {
     } else {
       // Single-terminal airport page (/airports/<slug>/)
       const apPath = `/airports/${ap.slug}/`;
-      const sTitleFull = `${ap.name} (${ap.code}) Restaurants & Food Prices (2026) | MenuFinder`;
-      const sTitle = sTitleFull.length <= 68 ? sTitleFull : `${ap.shortName} Airport (${ap.code}) Food & Pint Prices (2026)`;
+      const sTitleFull = `${ap.name} (${ap.code}) Restaurants & Food Prices (${CURRENT_YEAR}) | MenuFinder`;
+      const sTitle = sTitleFull.length <= 68 ? sTitleFull : `${ap.shortName} Airport (${ap.code}) Food & Pint Prices (${CURRENT_YEAR})`;
       const sDesc = `${ap.name} (${ap.code}) airside & landside restaurants, cheapest pint (${ap.quickFacts?.cheapestPintNum ? `from £${ap.quickFacts.cheapestPintNum.toFixed(2)}` : 'verified'}), breakfast & meal deal prices.`;
 
       renderAirportDiningPage({
@@ -3865,7 +3866,7 @@ if (airports.length > 0) {
         <span class="badge badge--tier">UK Airport Dining Directory · ${airports.length} Airports</span>
         <time class="badge badge--verified" datetime="${esc(latestVerified)}">Prices verified ${formatMonthYear(latestVerified)}</time>
       </div>
-      <h1 class="page-band__title">UK Airport Restaurants, Bars &amp; Pint Price Index (2026)</h1>
+      <h1 class="page-band__title">UK Airport Restaurants, Bars &amp; Pint Price Index (${CURRENT_YEAR})</h1>
       <p class="page-band__lead">Compare airside and landside restaurants, cheapest terminal pints, full English breakfasts, satellite gate warnings, and airport markups across ${airports.length} UK airports and ${airportIndexRows.length} terminal guides.</p>
 
       <div class="kpi-strip">
@@ -4052,7 +4053,7 @@ if (airports.length > 0) {
   writePage(
     'airports/index.html',
     renderLayout({
-      title: 'UK Airport Restaurants, Bars & Pint Price Index (2026) | MenuFinder',
+      title: `UK Airport Restaurants, Bars & Pint Price Index (${CURRENT_YEAR}) | MenuFinder`,
       description: `Compare airside & landside restaurants, cheapest pint prices, breakfasts & satellite gate warnings across ${airports.length} UK airports including Heathrow, Gatwick & Manchester.`,
       canonicalPath: '/airports/',
       activeNav: 'airports',
@@ -4097,12 +4098,12 @@ if (sportsVenues.length > 0) {
       name: 'Horse Racing',
       shortName: 'Horse Racing',
       h1: 'UK Racecourse Pint, Guinness & Champagne Price Index',
-      title: 'UK Racecourse Pint, Guinness & Food Prices (2026) | MenuFinder',
+      title: `UK Racecourse Pint, Guinness & Food Prices (${CURRENT_YEAR}) | MenuFinder`,
       lead: (n) =>
         `Compare race-day Guinness, draught lager, Champagne, Pimm's, pie, and picnic rules across ${n} flagship UK racecourses including Cheltenham, Aintree, and Ascot.`,
       desc: (n) =>
-        `Compare 2026 UK racecourse Guinness, pint, Champagne & food prices at Cheltenham Festival, Aintree Grand National & Royal Ascot.`,
-      seasonStamp: 'Prices checked for 2026 racing calendar',
+        `Compare ${CURRENT_YEAR} UK racecourse Guinness, pint, Champagne & food prices at Cheltenham Festival, Aintree Grand National & Royal Ascot.`,
+      seasonStamp: `Prices checked for ${CURRENT_YEAR} racing calendar`,
       pieLabel: 'Pie / Main',
     },
     {
@@ -4114,7 +4115,7 @@ if (sportsVenues.length > 0) {
       lead: (n) =>
         `Compare matchday pint, pie, burger, wine, and soft drink prices across ${n} iconic UK national & rugby stadiums: Twickenham, Wembley, Principality Stadium, and Murrayfield.`,
       desc: (n) =>
-        `Compare 2026 matchday pint, pie, burger & drink prices at Allianz Stadium Twickenham, Wembley Stadium, Principality Stadium & Scottish Gas Murrayfield.`,
+        `Compare ${CURRENT_YEAR} matchday pint, pie, burger & drink prices at Allianz Stadium Twickenham, Wembley Stadium, Principality Stadium & Scottish Gas Murrayfield.`,
       seasonStamp: 'Prices checked for 2026/27 internationals',
       pieLabel: 'Pie / Burger',
     },
@@ -4123,12 +4124,12 @@ if (sportsVenues.length > 0) {
       name: 'Cricket Grounds',
       shortName: 'Cricket',
       h1: 'UK Test Cricket Ground Pint, Food & BYO Alcohol Price Index',
-      title: 'UK Cricket Ground Pint, Food & BYO Alcohol Rules (2026) | MenuFinder',
+      title: `UK Cricket Ground Pint, Food & BYO Alcohol Rules (${CURRENT_YEAR}) | MenuFinder`,
       lead: (n) =>
         `Compare Test match & T20 Blast pint prices, pies, street food, and bring-your-own food & alcohol rules across ${n} major UK cricket grounds.`,
       desc: (n) =>
-        `Compare 2026 pint, pie, street food & BYO food/alcohol rules at Lord's, The Kia Oval, Emirates Old Trafford, Edgbaston, Headingley & Trent Bridge.`,
-      seasonStamp: 'Prices checked for 2026 Test & T20 season',
+        `Compare ${CURRENT_YEAR} pint, pie, street food & BYO food/alcohol rules at Lord's, The Kia Oval, Emirates Old Trafford, Edgbaston, Headingley & Trent Bridge.`,
+      seasonStamp: `Prices checked for ${CURRENT_YEAR} Test & T20 season`,
       pieLabel: 'Pie / Main',
     },
     {
@@ -4140,7 +4141,7 @@ if (sportsVenues.length > 0) {
       lead: (n) =>
         `Compare event-day pint, Pimm's, strawberries & cream, pitcher, and street-food prices across ${n} iconic annual UK sporting events.`,
       desc: (n) =>
-        `Compare 2026 food & drink prices at Wimbledon, Alexandra Palace PDC World Darts, Crucible World Snooker & Silverstone British Grand Prix.`,
+        `Compare ${CURRENT_YEAR} food & drink prices at Wimbledon, Alexandra Palace PDC World Darts, Crucible World Snooker & Silverstone British Grand Prix.`,
       seasonStamp: 'Prices checked for 2026/27 event calendar',
       pieLabel: 'Signature / Main',
     },
@@ -5010,8 +5011,8 @@ if (trainStations.length > 0) {
       </div>
     </section>`;
 
-    const stTitleFull = `${st.name} Restaurants, Coffee & Food Prices (2026) | MenuFinder`;
-    const stTitle = stTitleFull.length <= 68 ? stTitleFull : `${st.shortName || st.name} Food, Pubs & Prices (2026)`;
+    const stTitleFull = `${st.name} Restaurants, Coffee & Food Prices (${CURRENT_YEAR}) | MenuFinder`;
+    const stTitle = stTitleFull.length <= 68 ? stTitleFull : `${st.shortName || st.name} Food, Pubs & Prices (${CURRENT_YEAR})`;
     const stDesc = `${st.name} dining guide (${allOutlets.length} outlets): cheapest coffee, Greggs/Pret/M&S station markups, pubs inside the station & onboard train menus. Verified ${formatShortMonthYear(verified)}.`;
 
     writePage(
@@ -5097,7 +5098,7 @@ if (trainStations.length > 0) {
         <span class="badge badge--tier">UK Railway Station Dining · ${trainStations.length} Major Stations</span>
         <time class="badge badge--verified" datetime="${esc(latestVerified)}">Prices verified ${formatMonthYear(latestVerified)}</time>
       </div>
-      <h1 class="page-band__title">UK Train Station Restaurants, Pubs &amp; Food Price Index (2026)</h1>
+      <h1 class="page-band__title">UK Train Station Restaurants, Pubs &amp; Food Price Index (${CURRENT_YEAR})</h1>
       <p class="page-band__lead">Compare concourse coffee shops, Greggs &amp; Upper Crust station markups, supermarket meal deals, and platform pubs across ${trainStations.length} major UK railway stations — plus direct links to onboard rail menus.</p>
 
       <div class="kpi-strip">
@@ -5265,7 +5266,7 @@ if (trainStations.length > 0) {
   writePage(
     'train-stations/index.html',
     renderLayout({
-      title: 'UK Train Station Restaurants, Pubs & Food Prices (2026) | MenuFinder',
+      title: `UK Train Station Restaurants, Pubs & Food Prices (${CURRENT_YEAR}) | MenuFinder`,
       description: `Compare food options, coffee & Greggs station markups, supermarket meal deals & platform pubs across ${trainStations.length} major UK train stations including St Pancras, Euston & Manchester Piccadilly.`,
       canonicalPath: '/train-stations/',
       activeNav: 'train-stations',
@@ -5446,7 +5447,7 @@ if (airlines.length > 0) {
             <span class="tag-pill" style="${cateringBadgeStyle(al.cateringType)};font-weight:700">${esc(al.cateringType)}</span>
             <span class="verified-badge">Prices verified ${esc(verifiedMonth)}</span>
           </div>
-          <h1 class="page-band__title">${esc(al.name)} In-Flight Menu &amp; Prices (2026)</h1>
+          <h1 class="page-band__title">${esc(al.name)} In-Flight Menu &amp; Prices (${CURRENT_YEAR})</h1>
           <p class="page-band__lead">${esc(al.summary)}</p>
 
           <div class="subpage-tabs" role="navigation" aria-label="British Airways menu sections" style="margin:18px 0 22px">
@@ -5475,7 +5476,7 @@ if (airlines.length > 0) {
           </div>
 
           <div style="margin-bottom:28px">
-            <h2 style="font-size:21px;margin-bottom:12px">British Airways Catering at a Glance (2026)</h2>
+            <h2 style="font-size:21px;margin-bottom:12px">British Airways Catering at a Glance (${CURRENT_YEAR})</h2>
             <div class="data-table-wrap">
               <table class="data-table">
                 <thead>
@@ -5549,8 +5550,8 @@ if (airlines.length > 0) {
       writePage(
         `airlines/${al.slug}/index.html`,
         renderLayout({
-          title: `${al.name} In-Flight Menu & High Life Café Prices (2026) | MenuFinder`,
-          description: trimMeta(`${al.name} UK in-flight menu guide for 2026: compare Short-Haul High Life Café GBP & Avios prices, Long-Haul cabin meals, route exceptions & special meals.`),
+          title: `${al.name} In-Flight Menu & High Life Café Prices (${CURRENT_YEAR}) | MenuFinder`,
+          description: trimMeta(`${al.name} UK in-flight menu guide for ${CURRENT_YEAR}: compare Short-Haul High Life Café GBP & Avios prices, Long-Haul cabin meals, route exceptions & special meals.`),
           canonicalPath: `/airlines/${al.slug}/`,
           activeNav: 'airlines',
           modifiedTime: al.lastVerified || latestVerified,
@@ -5558,7 +5559,7 @@ if (airlines.length > 0) {
             {
               '@context': 'https://schema.org',
               '@type': 'WebPage',
-              name: `${al.name} In-Flight Menu & Prices (2026)`,
+              name: `${al.name} In-Flight Menu & Prices (${CURRENT_YEAR})`,
               url: `${SITE_URL}/airlines/${al.slug}/`,
               dateModified: al.lastVerified || latestVerified,
             },
@@ -5591,7 +5592,7 @@ if (airlines.length > 0) {
               <span class="tag-pill" style="${cateringBadgeStyle(ch.cateringType)};font-weight:700">${esc(ch.cateringType)}</span>
               <span class="verified-badge">Prices verified ${esc(verifiedMonth)}</span>
             </div>
-            <h1 class="page-band__title">${esc(ch.name)} Menu &amp; Prices (2026)</h1>
+            <h1 class="page-band__title">${esc(ch.name)} Menu &amp; Prices (${CURRENT_YEAR})</h1>
             <p class="page-band__lead">${esc(ch.summary)}</p>
 
             <div class="subpage-tabs" role="navigation" aria-label="British Airways menu sections" style="margin:18px 0 22px">
@@ -5636,8 +5637,8 @@ if (airlines.length > 0) {
         writePage(
           `airlines/${al.slug}/${ch.slug}/index.html`,
           renderLayout({
-            title: `${ch.name} Menu & Prices (2026) | MenuFinder`,
-            description: trimMeta(`${ch.name} 2026 menu guide: ${ch.cardSummary}`),
+            title: `${ch.name} Menu & Prices (${CURRENT_YEAR}) | MenuFinder`,
+            description: trimMeta(`${ch.name} ${CURRENT_YEAR} menu guide: ${ch.cardSummary}`),
             canonicalPath: chPath,
             activeNav: 'airlines',
             modifiedTime: al.lastVerified || latestVerified,
@@ -5645,7 +5646,7 @@ if (airlines.length > 0) {
               {
                 '@context': 'https://schema.org',
                 '@type': 'WebPage',
-                name: `${ch.name} Menu & Prices (2026)`,
+                name: `${ch.name} Menu & Prices (${CURRENT_YEAR})`,
                 url: `${SITE_URL}${chPath}`,
                 dateModified: al.lastVerified || latestVerified,
               },
@@ -5699,7 +5700,7 @@ if (airlines.length > 0) {
           ${al.currency ? `<span class="tag-pill">Currency: ${esc(al.currency)}</span>` : ''}
           <span class="verified-badge">Prices verified ${esc(verifiedMonth)}</span>
         </div>
-        <h1 class="page-band__title">${esc(al.name)} In-Flight Menu &amp; Prices (2026)</h1>
+        <h1 class="page-band__title">${esc(al.name)} In-Flight Menu &amp; Prices (${CURRENT_YEAR})</h1>
         <p class="page-band__lead">${esc(al.summary)}</p>
 
         <div class="kpi-strip" style="margin:20px 0 24px">
@@ -5761,8 +5762,8 @@ if (airlines.length > 0) {
     writePage(
       `airlines/${al.slug}/index.html`,
       renderLayout({
-        title: `${al.name} In-Flight Menu & Prices (2026) | MenuFinder`,
-        description: trimMeta(`${al.name} 2026 in-flight menu & prices (${al.cateringType}): ${al.mealDealText ? `meal deal ${al.mealDealText}, ` : ''}${al.summary}`),
+        title: `${al.name} In-Flight Menu & Prices (${CURRENT_YEAR}) | MenuFinder`,
+        description: trimMeta(`${al.name} ${CURRENT_YEAR} in-flight menu & prices (${al.cateringType}): ${al.mealDealText ? `meal deal ${al.mealDealText}, ` : ''}${al.summary}`),
         canonicalPath: `/airlines/${al.slug}/`,
         activeNav: 'airlines',
         modifiedTime: al.lastVerified || latestVerified,
@@ -5770,7 +5771,7 @@ if (airlines.length > 0) {
           {
             '@context': 'https://schema.org',
             '@type': 'WebPage',
-            name: `${al.name} In-Flight Menu & Prices (2026)`,
+            name: `${al.name} In-Flight Menu & Prices (${CURRENT_YEAR})`,
             url: `${SITE_URL}/airlines/${al.slug}/`,
             dateModified: al.lastVerified || latestVerified,
           },
@@ -5806,7 +5807,7 @@ if (airlines.length > 0) {
         <span class="eyebrow" style="margin-bottom:0">In-Flight Dining &amp; Buy-on-Board Price Index</span>
         <span class="verified-badge">Prices verified ${esc(formatMonthYear(latestVerified))}</span>
       </div>
-      <h1 class="page-band__title">UK Airlines In-Flight Menus &amp; Prices (2026)</h1>
+      <h1 class="page-band__title">UK Airlines In-Flight Menus &amp; Prices (${CURRENT_YEAR})</h1>
       <p class="page-band__lead">Compare buy-on-board cafés, meal deal prices, coffee &amp; bar lists, and complimentary long-haul cabin dining across ${airlines.length} airlines flying from UK airports.</p>
 
       <div class="kpi-strip">
@@ -5948,7 +5949,7 @@ if (airlines.length > 0) {
           a: 'Long-haul full-service carriers — including British Airways (long-haul), Virgin Atlantic, Emirates, Qatar Airways, Etihad, Singapore Airlines, Delta, United, American, and JetBlue — still include complimentary meals and drinks in Economy (note Saudia is strictly alcohol-free). On short-haul European flights from the UK, Aegean Airlines and Turkish Airlines still serve full complimentary meals.',
         },
         {
-          q: 'Can I pay with cash on UK flights in 2026?',
+          q: `Can I pay with cash on UK flights in ${CURRENT_YEAR}?`,
           a: 'No — almost all UK-departing airlines (including British Airways, easyJet, Ryanair, Jet2, TUI, Wizz Air, and Aer Lingus) operate cashless cabins accepting contactless card and chip & PIN. Note that some long-haul aircraft (such as TUI flights over 7 hours) require a physical card rather than Apple Pay or Google Pay.',
         },
         {
@@ -5969,7 +5970,7 @@ if (airlines.length > 0) {
       a: 'Long-haul full-service carriers — including British Airways (long-haul), Virgin Atlantic, Emirates, Qatar Airways, Etihad, Singapore Airlines, Delta, United, American, and JetBlue — still include complimentary meals and drinks in Economy (note Saudia is strictly alcohol-free). On short-haul European flights from the UK, Aegean Airlines and Turkish Airlines still serve full complimentary meals.',
     },
     {
-      q: 'Can I pay with cash on UK flights in 2026?',
+      q: `Can I pay with cash on UK flights in ${CURRENT_YEAR}?`,
       a: 'No — almost all UK-departing airlines (including British Airways, easyJet, Ryanair, Jet2, TUI, Wizz Air, and Aer Lingus) operate cashless cabins accepting contactless card and chip & PIN. Note that some long-haul aircraft (such as TUI flights over 7 hours) require a physical card rather than Apple Pay or Google Pay.',
     },
     {
@@ -5981,8 +5982,8 @@ if (airlines.length > 0) {
   writePage(
     'airlines/index.html',
     renderLayout({
-      title: 'UK Airlines In-Flight Menus, Buy-on-Board Prices & Cabin Guides (2026) | MenuFinder',
-      description: `Compare 2026 in-flight menus, buy-on-board meal deals, coffee & bar prices, and complimentary cabin dining across ${airlines.length} UK-departing airlines.`,
+      title: `UK Airlines In-Flight Menus, Buy-on-Board Prices & Cabin Guides (${CURRENT_YEAR}) | MenuFinder`,
+      description: `Compare ${CURRENT_YEAR} in-flight menus, buy-on-board meal deals, coffee & bar prices, and complimentary cabin dining across ${airlines.length} UK-departing airlines.`,
       canonicalPath: '/airlines/',
       activeNav: 'airlines',
       modifiedTime: latestVerified,
@@ -5990,7 +5991,7 @@ if (airlines.length > 0) {
         {
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: 'UK Airlines In-Flight Menus & Prices (2026)',
+          name: 'UK Airlines In-Flight Menus & Prices (${CURRENT_YEAR})',
           url: `${SITE_URL}/airlines/`,
           dateModified: latestVerified,
         },
@@ -6021,7 +6022,7 @@ if (airlines.length > 0) {
   <section class="page-band">
     <div class="container">
       <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>UK Menu Price Index</span></nav>
-      <span class="eyebrow">2026 Live Dataset</span>
+      <span class="eyebrow">${CURRENT_YEAR} Live Dataset</span>
       <h1 class="page-band__title">UK Chain Menu Price &amp; Calorie Index</h1>
       <p class="page-band__lead">Every average below is computed directly from ${totalDishes.toLocaleString()} verified dishes across ${restaurants.length} UK restaurant chains.</p>
 
@@ -6044,7 +6045,7 @@ if (airlines.length > 0) {
         <div class="kpi-card">
           <div class="kpi-card__label">Total Dishes Tracked</div>
           <div class="kpi-card__val">${totalDishes.toLocaleString()}</div>
-          <div class="kpi-card__sub">Updated Dec 2026</div>
+          <div class="kpi-card__sub">Updated ${formatShortMonthYear(latestVerified)}</div>
         </div>
       </div>
     </div>
@@ -6176,7 +6177,7 @@ if (airlines.length > 0) {
           a: `Each chain's average main price is computed directly from its core main-course dishes across our live dataset of ${totalDishes.toLocaleString()} verified items (${restaurants.length} UK chains), excluding sharing platters, multi-box packs, and standalone drinks to prevent skewed averages.`,
         },
         {
-          q: 'What is the average main course price at a UK restaurant chain in 2026?',
+          q: `What is the average main course price at a UK restaurant chain in ${CURRENT_YEAR}?`,
           a: `Across all ${restaurants.length} UK chains tracked on MenuFinder, the overall average main price is £${ukAvgMain.toFixed(2)}, ranging from budget grab-and-go and supermarket cafés under £5 up to premium steakhouses above £25.`,
         },
         {
@@ -6193,7 +6194,7 @@ if (airlines.length > 0) {
       a: `Each chain's average main price is computed directly from its core main-course dishes across our live dataset of ${totalDishes.toLocaleString()} verified items (${restaurants.length} UK chains), excluding sharing platters, multi-box packs, and standalone drinks to prevent skewed averages.`,
     },
     {
-      q: 'What is the average main course price at a UK restaurant chain in 2026?',
+      q: `What is the average main course price at a UK restaurant chain in ${CURRENT_YEAR}?`,
       a: `Across all ${restaurants.length} UK chains tracked on MenuFinder, the overall average main price is £${ukAvgMain.toFixed(2)}, ranging from budget grab-and-go and supermarket cafés under £5 up to premium steakhouses above £25.`,
     },
     {
@@ -6205,7 +6206,7 @@ if (airlines.length > 0) {
   writePage(
     'uk-menu-price-index/index.html',
     renderLayout({
-      title: 'UK Chain Menu Price & Calorie Index (2026) | MenuFinder',
+      title: `UK Chain Menu Price & Calorie Index (${CURRENT_YEAR}) | MenuFinder`,
       description: `Compare average main prices, calorie counts, and vegan/gluten-free menu depth across ${restaurants.length} UK restaurant chains.`,
       canonicalPath: '/uk-menu-price-index/',
       activeNav: 'index',
@@ -6436,7 +6437,7 @@ if (airlines.length > 0) {
       : g.slug === 'best-value-uk-restaurant-chains'
         ? [
             {
-              q: 'Which UK restaurant chain offers the cheapest main meals in 2026?',
+              q: `Which UK restaurant chain offers the cheapest main meals in ${CURRENT_YEAR}?`,
               a: `Based on our live ${restaurants.length}-chain dataset, budget cafés, bakery chains, supermarket cafés, and pubs like JD Wetherspoon consistently sit at the bottom of the price index, with core mains well below the £${ukAvgMain.toFixed(2)} UK average.`,
             },
             {

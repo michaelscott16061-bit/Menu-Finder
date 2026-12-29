@@ -1,0 +1,40 @@
+name: Weekly UK Menu News & Refresh Rota Digest
+
+on:
+  schedule:
+    # Twice weekly: Monday & Thursday at 08:00 UTC (zero AI usage)
+    - cron: '0 8 * * 1,4'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate RSS news digest & tiered refresh rota
+        run: |
+          node scripts/watch-uk-food-news.mjs > digest.md
+          echo "" >> digest.md
+          echo "---" >> digest.md
+          echo "" >> digest.md
+          node scripts/check-rota.mjs >> digest.md
+
+      - name: Open GitHub Issue with weekly digest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATE_STR=$(date -u +%Y-%m-%d)
+          gh issue create \
+            --title "MenuFinder UK News & Refresh Rota — ${DATE_STR}" \
+            --body-file digest.md

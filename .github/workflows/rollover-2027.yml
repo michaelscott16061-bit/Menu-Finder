@@ -1,0 +1,49 @@
+name: New Year 2027 Site Rollover (1 Jan)
+
+on:
+  schedule:
+    # Runs at 00:10 UTC on 1 January every year
+    - cron: '10 0 1 1 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rollover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run safe 2026 -> 2027 JSON display title rollover
+        run: node scripts/rollover-2027.mjs
+
+      - name: Validate & test build with new year
+        run: |
+          npm run validate
+          npm run build
+
+      - name: Commit & push rollover changes (triggers auto-deploy)
+        run: |
+          git config user.name "menufinder-bot"
+          git config user.email "bot@menufinder.co.uk"
+          if ! git diff --quiet; then
+            git add data/
+            git commit -m "New Year 2027 display title & meta rollover"
+            git push
+          else
+            echo "No JSON changes to commit — triggering direct deploy for dynamic CURRENT_YEAR."
+          fi
+
+      - name: Deploy dist/ to Cloudflare Pages (ensures dynamic CURRENT_YEAR flips live)
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=menufinder --branch=main
