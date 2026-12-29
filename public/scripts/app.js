@@ -869,4 +869,31 @@
     if (sortSel) sortSel.addEventListener('change', applyAirlines);
     if (searchIn) searchIn.addEventListener('input', applyAirlines);
   }
+
+  // MenuFinder News Hub (Category filter + search on /news/)
+  const newsRoot = document.querySelector('[data-news-index]');
+  if (newsRoot) {
+    const cards = [...newsRoot.querySelectorAll('[data-news-card]')];
+    const catBtns = [...newsRoot.querySelectorAll('[data-news-cat]')];
+    const searchIn = newsRoot.querySelector('[data-news-search]');
+    let activeCat = 'all';
+
+    const applyNews = () => {
+      const q = (searchIn?.value || '').trim().toLowerCase();
+      for (const card of cards) {
+        const matchCat = activeCat === 'all' || card.dataset.cat === activeCat;
+        const matchQ = !q || (card.dataset.text || '').includes(q);
+        card.style.display = matchCat && matchQ ? '' : 'none';
+      }
+    };
+
+    catBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.newsCat || 'all';
+        catBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        applyNews();
+      });
+    });
+    if (searchIn) searchIn.addEventListener('input', applyNews);
+  }
 })();

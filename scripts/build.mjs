@@ -12,6 +12,7 @@ const AIRPORTS_DIR = path.resolve('data/airports');
 const VENUES_DIR = path.resolve('data/venues');
 const TRAIN_STATIONS_DIR = path.resolve('data/train-stations');
 const AIRLINES_PATH = path.resolve('data/airlines.json');
+const NEWS_PATH = path.resolve('data/news.json');
 const PUBLIC_DIR = path.resolve('public');
 const DIST_DIR = path.resolve('dist');
 
@@ -113,11 +114,15 @@ const trainStations = fs.existsSync(TRAIN_STATIONS_DIR)
 const airlines = fs.existsSync(AIRLINES_PATH)
   ? JSON.parse(fs.readFileSync(AIRLINES_PATH, 'utf8'))
   : [];
+const newsArticles = fs.existsSync(NEWS_PATH)
+  ? JSON.parse(fs.readFileSync(NEWS_PATH, 'utf8')).sort((a, b) => (b.published || '').localeCompare(a.published || ''))
+  : [];
 const subpageSitemapEntries = [];
 const airportSitemapEntries = [];
 const venueSitemapEntries = [];
 const stationSitemapEntries = [];
 const airlineSitemapEntries = [];
+const newsSitemapEntries = [];
 
 // Group cuisines
 const cuisineMap = new Map();
@@ -546,6 +551,7 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
           </div>
         </div>
         <a class="site-nav__link${activeNav === 'index' ? ' is-active' : ''}" href="/uk-menu-price-index/">Price Index</a>
+        <a class="site-nav__link${activeNav === 'news' ? ' is-active' : ''}" href="/news/">News</a>
         <a class="site-nav__link${activeNav === 'guides' ? ' is-active' : ''}" href="/guides/">Guides</a>
       </nav>
       <div class="header-actions">
@@ -560,6 +566,7 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
         <a class="${activeNav === 'restaurants' ? 'is-active' : ''}" href="/restaurants/">All Menus</a>
         <a class="${activeNav === 'cuisines' ? 'is-active' : ''}" href="/cuisines/">Cuisines</a>
         <a class="${activeNav === 'index' ? 'is-active' : ''}" href="/uk-menu-price-index/">Price Index</a>
+        <a class="${activeNav === 'news' ? 'is-active' : ''}" href="/news/">Menu News</a>
         <a class="${activeNav === 'guides' ? 'is-active' : ''}" href="/guides/">Guides</a>
         <div class="mobile-drawer__group">Venues &amp; Travel</div>
         ${venueDropdownItems
@@ -607,6 +614,7 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
           <ul>
             ${venueDropdownItems.map((v) => `<li><a href="${v.href}">${esc(v.label)} (${v.count})</a></li>`).join('')}
             <li><a href="/uk-menu-price-index/">UK Menu Price Index</a></li>
+            <li><a href="/news/">UK Menu News &amp; Launches</a></li>
             ${guides.map((g) => `<li><a href="/guides/${g.slug}/">${esc(g.title.split(':')[0])}</a></li>`).join('')}
           </ul>
         </div>
@@ -984,6 +992,37 @@ function makeFaqSchema(faqs = []) {
       </div>
     </div>
   </section>
+
+  ${
+    newsArticles.length
+      ? `<section class="section">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow">UK Menu News &amp; Launches</span>
+          <h2 class="section__title">Latest new menus, deals &amp; price changes</h2>
+        </div>
+        <a class="btn btn--outline btn--sm" href="/news/">All News →</a>
+      </div>
+      <div class="cards-grid">
+        ${newsArticles
+          .slice(0, 3)
+          .map(
+            (n) => `<a class="guide-card" href="/news/${n.slug}/">
+            <div>
+              <div class="guide-card__meta">${esc(n.category)} · ${formatDate(n.published)} · ${esc(n.status || n.readTime)}</div>
+              <h3 class="guide-card__title" style="margin-top:10px">${esc(n.shortTitle || n.title)}</h3>
+              <p class="guide-card__excerpt" style="margin-top:8px">${esc(n.excerpt)}</p>
+            </div>
+            <span class="restaurant-card__cta">Read Story →</span>
+          </a>`
+          )
+          .join('')}
+      </div>
+    </div>
+  </section>`
+      : ''
+  }
 
   <section class="section section--subtle">
     <div class="container">
@@ -6507,6 +6546,270 @@ if (airlines.length > 0) {
 }
 
 // =========================================================================
+// 8B. UK MENU NEWS & LAUNCHES (/news/ and /news/<slug>/)
+// =========================================================================
+if (newsArticles.length > 0) {
+  const newsCategories = [...new Map(newsArticles.map((n) => [n.categorySlug, n.category])).entries()];
+
+  const newsHubFaqs = [
+    {
+      q: 'What does MenuFinder News cover?',
+      a: 'MenuFinder News tracks upcoming UK restaurant menu launches, seasonal drops (like Veganuary, winter coffee ranges, and limited-time comebacks), January sales, and major price or subscription changes across UK chains.',
+    },
+    {
+      q: 'When are the main MenuFinder restaurant menu pages updated after a news announcement?',
+      a: 'We publish upcoming menu announcements and confirmed launch dates here in MenuFinder News first, then update each chain\'s evergreen menu, breakfast, vegan, and deals pages as soon as the new items and GBP prices go live in UK branches.',
+    },
+    {
+      q: 'How can I tip off MenuFinder about a new UK menu launch or price change?',
+      a: 'Spotted a new menu board, seasonal launch, or price change? Use our Request / Update a Menu page to flag it in 5 seconds.',
+    },
+  ];
+
+  const newsHubBody = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><span>News</span></nav>
+      <span class="eyebrow">UK Food &amp; Drink Newsroom</span>
+      <h1 class="page-band__title">UK Restaurant Menu News, Launches &amp; Deals</h1>
+      <p class="page-band__lead">Upcoming UK chain menu drops, seasonal launches, January sales, and subscription price changes — linked straight to our verified evergreen menu pages.</p>
+    </div>
+  </section>
+
+  <section class="section" data-news-index>
+    <div class="container">
+      <div class="filter-bar" style="margin-bottom:24px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between">
+        <div class="filter-pills">
+          <button type="button" class="filter-pill is-active" data-news-cat="all">All Stories (${newsArticles.length})</button>
+          ${newsCategories
+            .map(([slug, label]) => {
+              const cnt = newsArticles.filter((n) => n.categorySlug === slug).length;
+              return `<button type="button" class="filter-pill" data-news-cat="${esc(slug)}">${esc(label)} (${cnt})</button>`;
+            })
+            .join('\n          ')}
+        </div>
+        <input type="search" data-news-search placeholder="Search news or chain…" aria-label="Search menu news" style="padding:8px 12px;border:1px solid var(--border);border-radius:8px;font-size:14px;min-width:210px">
+      </div>
+
+      <div class="cards-grid" data-news-grid>
+        ${newsArticles
+          .map(
+            (n) => `<a class="guide-card" href="/news/${n.slug}/" data-news-card data-cat="${esc(n.categorySlug)}" data-text="${esc(`${n.title} ${n.category} ${n.excerpt}`).toLowerCase()}">
+            <div>
+              <div class="guide-card__meta">${esc(n.category)} · ${formatDate(n.published)} · ${esc(n.status || n.readTime)}</div>
+              <h2 class="guide-card__title" style="margin-top:10px">${esc(n.title)}</h2>
+              <p class="guide-card__excerpt" style="margin-top:8px">${esc(n.excerpt)}</p>
+            </div>
+            <span class="restaurant-card__cta">Read Full Story →</span>
+          </a>`
+          )
+          .join('')}
+      </div>
+
+      ${renderFaqSection('UK Restaurant Menu News FAQs', newsHubFaqs)}
+    </div>
+  </section>`;
+
+  writePage(
+    'news/index.html',
+    renderLayout({
+      title: 'UK Restaurant Menu News, New Launches & Deals (2027) | MenuFinder',
+      description: 'Latest UK restaurant chain menu launches, seasonal drops, January 2027 deals, Veganuary menus & price changes on MenuFinder News.',
+      canonicalPath: '/news/',
+      activeNav: 'news',
+      modifiedTime: newsArticles[0]?.updated || latestVerified,
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'CollectionPage',
+          name: 'MenuFinder UK Menu News',
+          url: `${SITE_URL}/news/`,
+        },
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'News', item: `${SITE_URL}/news/` },
+          ],
+        },
+        ...makeFaqSchema(newsHubFaqs),
+      ],
+      bodyHtml: newsHubBody,
+    })
+  );
+  newsSitemapEntries.push({ url: '/news/', lastmod: newsArticles[0]?.updated || latestVerified });
+
+  for (const n of newsArticles) {
+    const nPath = `/news/${n.slug}/`;
+    const newsUsedUrls = new Set([nPath]);
+    const otherNews = newsArticles.filter((x) => x.slug !== n.slug).slice(0, 3);
+
+    const tableHtml = n.table
+      ? `<div style="margin:24px 0 28px">
+          <h2 style="font-size:21px;margin-bottom:12px">${esc(n.table.title)}</h2>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>${(n.table.headers || []).map((h) => `<th>${esc(h)}</th>`).join('')}</tr>
+              </thead>
+              <tbody>
+                ${(n.table.rows || [])
+                  .map(
+                    (row) => `<tr>${row
+                      .map((cell, ci) =>
+                        ci === 0
+                          ? `<td><strong>${esc(cell)}</strong></td>`
+                          : ci === 1
+                            ? `<td class="mono"><strong>${esc(cell)}</strong></td>`
+                            : `<td style="font-size:13.5px;color:var(--ink-secondary)">${esc(cell)}</td>`
+                      )
+                      .join('')}</tr>`
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>`
+      : '';
+
+    const relatedLinksHtml = n.relatedLinks?.length
+      ? `<div class="editorial-box" style="margin-top:28px">
+          <h2>Compare Current Menus &amp; Prices</h2>
+          <p style="margin-bottom:14px">Check the live evergreen menus, calories, and deals referenced in this story (updated as soon as new launches go live in UK branches):</p>
+          <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))">
+            ${n.relatedLinks
+              .map(
+                (rl) => `<a class="cuisine-card" href="${rl.href}">
+                <div>
+                  <h3 class="cuisine-card__title" style="font-size:16px">${esc(rl.label)}</h3>
+                  <div class="cuisine-card__meta">${esc(rl.desc || '')}</div>
+                </div>
+                <span class="cuisine-card__arrow">View Menu →</span>
+              </a>`
+              )
+              .join('')}
+          </div>
+        </div>`
+      : '';
+
+    const nBody = `
+    <section class="page-band">
+      <div class="container">
+        <nav class="breadcrumb"><a href="/">MenuFinder</a><span>/</span><a href="/news/">News</a><span>/</span><span>${esc(n.category)}</span></nav>
+        <div class="badges" style="margin-bottom:12px">
+          <span class="badge badge--cuisine">${esc(n.category)}</span>
+          ${n.status ? `<span class="badge badge--tier">${esc(n.status)}</span>` : ''}
+          <time class="badge badge--verified" datetime="${esc(n.published)}">Published ${formatDate(n.published)}</time>
+        </div>
+        <h1 class="page-band__title">${esc(n.title)}</h1>
+        <p class="page-band__lead">${linkText(n.excerpt, newsUsedUrls)}</p>
+
+        ${
+          n.keyFacts?.length
+            ? `<div class="kpi-strip" style="margin-top:20px">
+                ${n.keyFacts
+                  .map(
+                    (kf) => `<div class="kpi-card">
+                    <div class="kpi-card__label">${esc(kf.label)}</div>
+                    <div class="kpi-card__val" style="font-size:18px;line-height:1.3">${esc(kf.value)}</div>
+                  </div>`
+                  )
+                  .join('')}
+              </div>`
+            : ''
+        }
+      </div>
+    </section>
+
+    <div class="container prose-layout">
+      <article class="prose">
+        <div class="disclaimer-callout" role="note" aria-label="Menu news, pricing and allergy disclaimer" style="margin-top:0">
+          <div class="disclaimer-callout__label">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            Launch Dates, Prices &amp; Allergy Note
+          </div>
+          <p><strong><em>Launch dates, regional participation, promotional terms, and branch prices can change at short notice. Always confirm final GBP prices, calories, and allergen matrices directly in the chain's app or restaurant before ordering.</em></strong></p>
+        </div>
+
+        ${
+          n.summaryBullets?.length
+            ? `<div class="callout">
+                <div class="callout__title">Key Takeaways</div>
+                <ul style="margin:0">${n.summaryBullets.map((b) => `<li>${linkText(b, newsUsedUrls)}</li>`).join('')}</ul>
+              </div>`
+            : ''
+        }
+
+        ${tableHtml}
+
+        ${(n.sections || [])
+          .map(
+            (sec, i) => `<h2 id="sec-${i}">${esc(sec.heading)}</h2>
+            ${(sec.paragraphs || []).map((p) => `<p>${linkText(p, newsUsedUrls)}</p>`).join('')}`
+          )
+          .join('')}
+
+        ${relatedLinksHtml}
+        ${renderFaqSection(`${n.shortTitle || n.title} — FAQs`, n.faqs)}
+      </article>
+
+      <aside class="sidebar">
+        <div class="sidebar-card">
+          <div class="sidebar-card__title">More UK Menu News</div>
+          <ul class="toc-list">
+            ${otherNews.map((o) => `<li><a href="/news/${o.slug}/">${esc(o.shortTitle || o.title)}</a></li>`).join('')}
+            <li><a href="/news/" style="font-weight:700">View All Menu News →</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-card sidebar-card--dark">
+          <div class="sidebar-card__title">Spotted a New Menu?</div>
+          <p style="font-size:14px;color:var(--ink-on-dark-muted);margin:0 0 14px">Seen a new launch or price change in a UK branch? Flag it in 5 seconds.</p>
+          <a class="btn btn--sage btn--sm" href="/submit/" style="width:100%">Submit a Tip →</a>
+        </div>
+      </aside>
+    </div>`;
+
+    writePage(
+      `news/${n.slug}/index.html`,
+      renderLayout({
+        title: `${n.metaTitle || n.title} | MenuFinder UK`,
+        description: n.metaDescription || n.excerpt,
+        canonicalPath: nPath,
+        activeNav: 'news',
+        modifiedTime: n.updated || n.published,
+        jsonLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'NewsArticle',
+            headline: n.title,
+            description: n.metaDescription || n.excerpt,
+            datePublished: `${n.published}T09:00:00Z`,
+            dateModified: `${n.updated || n.published}T09:00:00Z`,
+            image: [`${SITE_URL}/images/hero-table.jpg`],
+            author: { '@type': 'Organization', name: 'MenuFinder UK', url: SITE_URL },
+            publisher: { '@type': 'Organization', name: 'MenuFinder UK', url: SITE_URL },
+            mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE_URL}${nPath}` },
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'News', item: `${SITE_URL}/news/` },
+              { '@type': 'ListItem', position: 3, name: n.shortTitle || n.title, item: `${SITE_URL}${nPath}` },
+            ],
+          },
+          ...makeFaqSchema(n.faqs),
+        ],
+        bodyHtml: nBody,
+      })
+    );
+    newsSitemapEntries.push({ url: nPath, lastmod: n.updated || n.published });
+  }
+}
+
+// =========================================================================
 // 9. UTILITY PAGES (/about/, /submit/, /disclaimer/, /privacy-policy/, 404)
 // =========================================================================
 writePage(
@@ -6777,6 +7080,7 @@ const sitemapEntries = [
   ...restaurants.map((r) => ({ url: `/restaurants/${r.slug}/`, lastmod: r.lastVerified || latestVerified })),
   ...subpageSitemapEntries,
   ...guides.map((g) => ({ url: `/guides/${g.slug}/`, lastmod: g.published || latestVerified })),
+  ...newsSitemapEntries,
 ];
 const urls = sitemapEntries.map((e) => e.url);
 
@@ -6823,9 +7127,18 @@ ${airlineSitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmo
   writePage('airlines-sitemap.xml', airlineSitemapXml);
 }
 
+if (newsSitemapEntries.length) {
+  const newsSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${newsSitemapEntries.map((e) => `  <url><loc>${SITE_URL}${e.url}</loc><lastmod>${e.lastmod}</lastmod></url>`).join('\n')}
+</urlset>
+`;
+  writePage('news-sitemap.xml', newsSitemapXml);
+}
+
 writePage(
   'robots.txt',
-  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n${airportSitemapEntries.length ? `Sitemap: ${SITE_URL}/airport-sitemap.xml\n` : ''}${venueSitemapEntries.length ? `Sitemap: ${SITE_URL}/venues-sitemap.xml\n` : ''}${stationSitemapEntries.length ? `Sitemap: ${SITE_URL}/train-stations-sitemap.xml\n` : ''}${airlineSitemapEntries.length ? `Sitemap: ${SITE_URL}/airlines-sitemap.xml\n` : ''}`
+  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n${airportSitemapEntries.length ? `Sitemap: ${SITE_URL}/airport-sitemap.xml\n` : ''}${venueSitemapEntries.length ? `Sitemap: ${SITE_URL}/venues-sitemap.xml\n` : ''}${stationSitemapEntries.length ? `Sitemap: ${SITE_URL}/train-stations-sitemap.xml\n` : ''}${airlineSitemapEntries.length ? `Sitemap: ${SITE_URL}/airlines-sitemap.xml\n` : ''}${newsSitemapEntries.length ? `Sitemap: ${SITE_URL}/news-sitemap.xml\n` : ''}`
 );
 
 // Cloudflare Pages _redirects (preserve SEO for legacy long slugs, aliases + old cuisine hubs)
