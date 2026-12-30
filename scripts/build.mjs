@@ -8,6 +8,7 @@ const CURRENT_YEAR = Number(process.env.SITE_YEAR) || new Date().getUTCFullYear(
 const DATA_DIR = path.resolve('data/restaurants');
 const GUIDES_PATH = path.resolve('data/guides.json');
 const SUBPAGES_PATH = path.resolve('data/subpages.json');
+const CENTER_PARCS_VENUES_PATH = path.resolve('data/center-parcs-venues.json');
 const MEAL_DEAL_TRACKER_PATH = path.resolve('data/meal-deal-tracker.json');
 const AIRPORTS_DIR = path.resolve('data/airports');
 const VENUES_DIR = path.resolve('data/venues');
@@ -85,6 +86,9 @@ const restaurants = fs
 const restaurantBySlug = new Map(restaurants.map((r) => [r.slug, r]));
 const rawGuides = JSON.parse(fs.readFileSync(GUIDES_PATH, 'utf8'));
 const subpagesData = fs.existsSync(SUBPAGES_PATH) ? JSON.parse(fs.readFileSync(SUBPAGES_PATH, 'utf8')) : {};
+const centerParcsVenues = fs.existsSync(CENTER_PARCS_VENUES_PATH)
+  ? JSON.parse(fs.readFileSync(CENTER_PARCS_VENUES_PATH, 'utf8'))
+  : [];
 const mealDealTracker = fs.existsSync(MEAL_DEAL_TRACKER_PATH)
   ? JSON.parse(fs.readFileSync(MEAL_DEAL_TRACKER_PATH, 'utf8'))
   : null;
@@ -1271,6 +1275,98 @@ function renderSubpageSidebarCard(r, sub, activeTab) {
   </div>`;
 }
 
+function renderCenterParcsVenueTabs(activeSlug) {
+  if (!centerParcsVenues.length) return '';
+  const tabs = [
+    { key: 'overview', label: 'All Restaurants', href: '/restaurants/center-parcs/' },
+    ...centerParcsVenues.map((v) => ({
+      key: v.slug,
+      label: v.shortName || v.name,
+      href: `/restaurants/center-parcs/${v.slug}/`,
+    })),
+  ];
+  return `<nav class="subpage-tabs" aria-label="Center Parcs UK restaurants">
+    ${tabs
+      .map(
+        (t) =>
+          `<a class="subpage-tab${t.key === activeSlug ? ' is-active' : ''}" href="${t.href}"${t.key === activeSlug ? ' aria-current="page"' : ''}>${esc(t.label)}</a>`
+      )
+      .join('')}
+  </nav>`;
+}
+
+function renderCenterParcsVenueSidebar(activeSlug) {
+  if (!centerParcsVenues.length) return '';
+  const items = [
+    ...(activeSlug !== 'overview'
+      ? [{ label: 'Center Parcs Overview', href: '/restaurants/center-parcs/', tag: 'All 9' }]
+      : []),
+    ...centerParcsVenues
+      .filter((v) => v.slug !== activeSlug)
+      .map((v) => ({
+        label: v.name,
+        href: `/restaurants/center-parcs/${v.slug}/`,
+        tag: v.typicalSpend,
+      })),
+  ];
+  return `<div class="sidebar-card">
+    <div class="sidebar-card__title">Center Parcs Restaurants</div>
+    <ul class="toc-list">
+      ${items.map((it) => `<li><a href="${it.href}">${esc(it.label)}<span>${esc(it.tag)}</span></a></li>`).join('')}
+    </ul>
+  </div>`;
+}
+
+function renderCenterParcsHubDirectory() {
+  if (!centerParcsVenues.length) return '';
+  return `<section class="editorial-box" id="center-parcs-restaurants" style="margin-bottom:28px">
+    <h2>Browse All ${centerParcsVenues.length} Center Parcs UK Restaurants</h2>
+    <p>Each on-village Center Parcs restaurant now has its own dedicated menu, prices, village availability, and booking tips page:</p>
+    <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin:16px 0 22px">
+      ${centerParcsVenues
+        .map((v) => {
+          const itemCount = v.sections.reduce((acc, s) => acc + s.items.length, 0);
+          return `<a class="cuisine-card" href="/restaurants/center-parcs/${esc(v.slug)}/" style="text-decoration:none">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
+              <span class="badge badge--tier" style="font-size:11px">${esc(v.priceTier)}</span>
+              <span style="font-size:12px;color:var(--ink-secondary);font-weight:600">${esc(v.typicalSpend)}</span>
+            </div>
+            <h3 style="margin:0 0 6px;font-size:16px;color:var(--ink-primary)">${esc(v.name)}</h3>
+            <p style="margin:0 0 10px;font-size:13px;color:var(--ink-secondary);line-height:1.45">${esc(v.cuisineTag)} · ${itemCount} dishes</p>
+            <span style="font-size:13px;font-weight:600;color:var(--accent-primary)">View full menu &amp; prices →</span>
+          </a>`;
+        })
+        .join('')}
+    </div>
+    <div style="overflow-x:auto">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Restaurant</th>
+            <th>Style</th>
+            <th>Typical Spend</th>
+            <th>Villages</th>
+            <th>Full Menu</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${centerParcsVenues
+            .map(
+              (v) => `<tr>
+                <td><strong><a href="/restaurants/center-parcs/${esc(v.slug)}/">${esc(v.name)}</a></strong></td>
+                <td>${esc(v.cuisineTag)}</td>
+                <td>${esc(v.typicalSpend)}</td>
+                <td>${esc(v.villages.startsWith('All 5') ? 'All 5 UK villages' : v.villages.split('(')[0].trim())}</td>
+                <td><a href="/restaurants/center-parcs/${esc(v.slug)}/">Menu →</a></td>
+              </tr>`
+            )
+            .join('')}
+        </tbody>
+      </table>
+    </div>
+  </section>`;
+}
+
 function buildMenuSectionSchema(sections) {
   return sections.map((sec) => ({
     '@type': 'MenuSection',
@@ -1615,7 +1711,7 @@ for (const r of restaurants) {
       </div>
       <h1 class="page-band__title">${esc(r.name)} Menu, Prices &amp; Calories</h1>
       <p class="page-band__lead">${linkedSummaryHtml}</p>
-      ${renderSubpageTabs(r, sub, 'full')}
+      ${r.slug === 'center-parcs' ? renderCenterParcsVenueTabs('overview') : renderSubpageTabs(r, sub, 'full')}
 
       <div class="kpi-strip">
         <div class="kpi-card">
@@ -1673,6 +1769,7 @@ for (const r of restaurants) {
 
     <div class="container menu-layout">
       <div>
+        ${r.slug === 'center-parcs' ? renderCenterParcsHubDirectory() : ''}
         ${quickPicksHtml}
         ${sectionsHtml}
         <div class="editorial-box" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px">
@@ -1706,7 +1803,7 @@ for (const r of restaurants) {
           <button class="btn btn--sage btn--sm" type="button" data-meal-clear style="display:none;width:100%">Clear Meal</button>
         </div>
 
-        ${renderSubpageSidebarCard(r, sub, 'full')}
+        ${r.slug === 'center-parcs' ? renderCenterParcsVenueSidebar('overview') : renderSubpageSidebarCard(r, sub, 'full')}
 
         <div class="sidebar-card">
           <div class="sidebar-card__title">Jump to Section</div>
@@ -2629,6 +2726,249 @@ for (const [slug, sub] of Object.entries(subpagesData)) {
     );
     subpageSitemapEntries.push({ url: canonicalPath, lastmod });
   }
+}
+
+// =========================================================================
+// 5B. CENTER PARCS ON-VILLAGE RESTAURANT SUB-PAGES
+//     (/restaurants/center-parcs/<venue-slug>/)
+// =========================================================================
+for (const v of centerParcsVenues) {
+  const canonicalPath = `/restaurants/center-parcs/${v.slug}/`;
+  const lastmod = v.lastVerified || '2026-12-30';
+  const totalItems = v.sections.reduce((acc, sec) => acc + sec.items.length, 0);
+  const allItems = v.sections.flatMap((sec) => sec.items);
+  const vgCount = allItems.filter((it) => (it.dietary || []).includes('VG')).length;
+  const gfCount = allItems.filter((it) => (it.dietary || []).includes('GF')).length;
+
+  const pageTitle = `${v.name} Center Parcs Menu & Prices UK (${CURRENT_YEAR}) | MenuFinder`;
+  const pageDesc = `Full ${v.name} at Center Parcs UK menu & ${CURRENT_YEAR} prices (${v.typicalSpend} typical spend). ${totalItems} dishes, village availability, opening hours, and booking tips.`;
+
+  let itemIdx = 0;
+  const sectionsHtml = v.sections
+    .map(
+      (sec) => `
+      <section class="menu-section" id="${esc(sec.id)}">
+        <div class="menu-section__head">
+          <h2>${esc(sec.title)}</h2>
+          <span class="menu-section__count">${sec.items.length} ${sec.items.length === 1 ? 'item' : 'items'}</span>
+        </div>
+        ${sec.description ? `<p class="menu-section__desc">${esc(sec.description)}</p>` : ''}
+        <div class="dish-list">
+          ${sec.items.map((it) => renderDishRow(it, `cp-${v.slug}-${++itemIdx}`)).join('')}
+        </div>
+      </section>`
+    )
+    .join('');
+
+  const highStreetCallout = v.highStreetSlug
+    ? `<div class="editorial-box" style="margin-top:20px;border-left:4px solid var(--accent-primary)">
+        <h2>Comparing Center Parcs vs. High-Street ${esc(v.highStreetName)}?</h2>
+        <p>Center Parcs branches operate under bespoke holiday-village pricing and usually exclude national vouchers, Tastecard, and Kids Eat Free promotions. Compare standard UK branch prices and calorie counts on our <a href="/restaurants/${esc(v.highStreetSlug)}/"><strong>${esc(v.highStreetName)} Full Menu &amp; Prices →</strong></a></p>
+      </div>`
+    : '';
+
+  const tipsHtml = v.tips?.length
+    ? `<section class="editorial-box" id="village-tips">
+        <h2>Village Availability, Booking &amp; Saving Tips</h2>
+        <p><strong>Villages:</strong> ${esc(v.villages)}<br><strong>Opening Hours:</strong> ${esc(v.openingHours)}<br><strong>Family Facilities:</strong> ${esc(v.familyFeatures)}</p>
+        <ul>${v.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
+        <p style="margin-top:12px">Planning your full Center Parcs break? Compare all 9 on-village venues on our <a href="/restaurants/center-parcs/">Center Parcs Dining Hub</a> or browse other UK resorts in <a href="/holiday-parks/">Holiday Parks</a>.</p>
+      </section>`
+    : '';
+
+  const faqsHtml = v.faqs?.length
+    ? `<section class="editorial-box" id="faqs">
+        <h2>${esc(v.name)} Center Parcs FAQs</h2>
+        <div class="faq-list">
+          ${v.faqs
+            .map(
+              (f) => `<details class="faq-item">
+                <summary>${esc(f.question)}</summary>
+                <p>${esc(f.answer)}</p>
+              </details>`
+            )
+            .join('')}
+        </div>
+      </section>`
+    : '';
+
+  const bodyHtml = `
+  <section class="page-band">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">MenuFinder</a><span>/</span>
+        <a href="/holiday-parks/">Holiday Parks</a><span>/</span>
+        <a href="/restaurants/center-parcs/">Center Parcs</a><span>/</span>
+        <span>${esc(v.name)}</span>
+      </nav>
+      <div class="badges" style="margin-bottom:12px">
+        <a class="badge badge--tier" href="/restaurants/center-parcs/">Center Parcs UK · ${esc(v.priceTier)}</a>
+        <span class="badge">${esc(v.cuisineTag)}</span>
+        <time class="badge badge--verified" datetime="${esc(lastmod)}">Prices verified ${formatMonthYear(lastmod)}</time>
+      </div>
+      <h1 class="page-band__title">${esc(v.name)} at Center Parcs — Menu &amp; Prices (${CURRENT_YEAR})</h1>
+      <p class="page-band__lead">${esc(v.summary)}</p>
+      ${renderCenterParcsVenueTabs(v.slug)}
+
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-card__label">Dishes Listed</div>
+          <div class="kpi-card__val">${totalItems}</div>
+          <div class="kpi-card__sub">Across ${v.sections.length} menu sections</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Typical Adult Spend</div>
+          <div class="kpi-card__val">${esc(v.typicalSpend)}</div>
+          <div class="kpi-card__sub">Price tier ${esc(v.priceTier)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">Dietary Options</div>
+          <div class="kpi-card__val">${vgCount} VG · ${gfCount} GF</div>
+          <div class="kpi-card__sub">Check village allergen portal</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-card__label">UK Villages</div>
+          <div class="kpi-card__val">${v.villages.startsWith('All 5') ? 'All 5 Villages' : 'Selected Villages'}</div>
+          <div class="kpi-card__sub">${esc(v.bookingTip.slice(0, 62))}${v.bookingTip.length > 62 ? '…' : ''}</div>
+        </div>
+      </div>
+
+      <div class="disclaimer-callout" role="note" aria-label="Dietary and allergy disclaimer">
+        <svg class="disclaimer-callout__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+        <div>
+          <span class="disclaimer-callout__label">Dietary, Allergy &amp; Price Disclaimer</span>
+          <p class="disclaimer-callout__text">
+            <strong><em>Menu items, GBP prices, and dietary tags (V, VG, GF) for ${esc(v.name)} at Center Parcs are compiled for reference only and may vary slightly between Sherwood, Elveden, Longleat, Whinfell, and Woburn Forest. Commercial kitchens carry a risk of cross-contamination — if you have severe allergies, intolerances, or coeliac disease, please verify all ingredients directly via the official Center Parcs allergen portal and restaurant staff before ordering.</em></strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div data-menu-page>
+    <div class="menu-toolbar">
+      <div class="container menu-toolbar__inner">
+        <div class="menu-search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" data-dish-search placeholder="Search ${esc(v.name)} dishes..." aria-label="Search dishes on this menu">
+        </div>
+        <div class="filter-pills">
+          <button class="filter-pill is-active" type="button" data-dish-filter="all">All</button>
+          <button class="filter-pill" type="button" data-dish-filter="V">Vegetarian</button>
+          <button class="filter-pill" type="button" data-dish-filter="VG">Vegan</button>
+          <button class="filter-pill" type="button" data-dish-filter="GF">Gluten-Free</button>
+          <button class="filter-pill" type="button" data-dish-filter="under12">≤ £12</button>
+        </div>
+        <div class="filter-count" data-dish-count>Showing ${totalItems} of ${totalItems} dishes</div>
+      </div>
+    </div>
+
+    <div class="container menu-layout">
+      <div>
+        ${sectionsHtml}
+        <div class="editorial-box" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px">
+          <div>
+            <strong style="color:var(--ink-primary)">Spotted a price change at ${esc(v.name)}?</strong>
+            <span style="color:var(--ink-secondary);font-size:14px"> Verified ${formatDate(lastmod)} — flag an update in 5 seconds.</span>
+          </div>
+          <a class="btn btn--outline btn--sm" href="/submit/?chain=${encodeURIComponent(`center-parcs-${v.slug}`)}&amp;name=${encodeURIComponent(`${v.name} (Center Parcs)`)}">Flag a Price Change →</a>
+        </div>
+        ${highStreetCallout}
+        ${tipsHtml}
+        ${faqsHtml}
+      </div>
+
+      <aside class="sidebar" aria-label="Menu tools and Center Parcs navigation">
+        <div class="sidebar-card sidebar-card--dark">
+          <div class="sidebar-card__title">Meal &amp; Spend Calculator</div>
+          <p class="meal-builder__empty" data-meal-empty>Tap <strong>+ Meal</strong> on any dish to estimate your family's ${esc(v.shortName || v.name)} bill.</p>
+          <div class="meal-builder__items" data-meal-items></div>
+          <div class="meal-builder__totals" data-meal-totals style="display:none">
+            <div>
+              <div class="meal-builder__total-label">Est. Total</div>
+              <div class="meal-builder__total-val" data-meal-cost>£0.00</div>
+            </div>
+            <div>
+              <div class="meal-builder__total-label">Calories</div>
+              <div class="meal-builder__total-val" data-meal-kcal>0 kcal</div>
+            </div>
+          </div>
+          <button class="btn btn--sage btn--sm" type="button" data-meal-clear style="display:none;width:100%">Clear Meal</button>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card__title">Jump to Section</div>
+          <ul class="toc-list">
+            ${v.sections.map((sec) => `<li><a href="#${esc(sec.id)}">${esc(sec.title)}<span>${sec.items.length}</span></a></li>`).join('')}
+            <li><a href="#village-tips">Booking &amp; Village Tips<span>→</span></a></li>
+            ${v.faqs?.length ? `<li><a href="#faqs">FAQs<span>${v.faqs.length}</span></a></li>` : ''}
+          </ul>
+        </div>
+
+        ${renderCenterParcsVenueSidebar(v.slug)}
+
+        <div class="sidebar-card">
+          <div class="sidebar-card__title">Spotted a Price Change?</div>
+          <p style="font-size:13.5px;color:var(--ink-secondary);margin:0 0 12px">Help keep Center Parcs ${esc(v.shortName || v.name)} prices accurate — flag it in 5 seconds.</p>
+          <a class="btn btn--outline btn--sm" href="/submit/?chain=${encodeURIComponent(`center-parcs-${v.slug}`)}&amp;name=${encodeURIComponent(`${v.name} (Center Parcs)`)}" style="width:100%">Flag an Update →</a>
+        </div>
+      </aside>
+    </div>
+  </div>`;
+
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: 'Holiday Parks', item: `${SITE_URL}/holiday-parks/` },
+        { '@type': 'ListItem', position: 3, name: 'Center Parcs', item: `${SITE_URL}/restaurants/center-parcs/` },
+        { '@type': 'ListItem', position: 4, name: v.name, item: `${SITE_URL}${canonicalPath}` },
+      ],
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Restaurant',
+      name: `${v.name} — Center Parcs UK`,
+      servesCuisine: v.cuisineTag,
+      priceRange: v.priceTier,
+      url: `${SITE_URL}${canonicalPath}`,
+      hasMenu: {
+        '@type': 'Menu',
+        name: `${v.name} Center Parcs UK Menu`,
+        url: `${SITE_URL}${canonicalPath}`,
+        hasMenuSection: buildMenuSectionSchema(v.sections),
+      },
+    },
+    ...(v.faqs?.length
+      ? [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: v.faqs.map((f) => ({
+              '@type': 'Question',
+              name: f.question,
+              acceptedAnswer: { '@type': 'Answer', text: f.answer },
+            })),
+          },
+        ]
+      : []),
+  ];
+
+  writePage(
+    `restaurants/center-parcs/${v.slug}/index.html`,
+    renderLayout({
+      title: pageTitle,
+      description: pageDesc,
+      canonicalPath,
+      activeNav: 'venues',
+      jsonLd,
+      bodyHtml,
+      modifiedTime: lastmod,
+    })
+  );
+  subpageSitemapEntries.push({ url: canonicalPath, lastmod });
 }
 
 // =========================================================================
