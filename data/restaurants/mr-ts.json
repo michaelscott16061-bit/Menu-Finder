@@ -1,0 +1,339 @@
+{
+  "slug": "mr-ts",
+  "legacySlug": null,
+  "name": "Mr T's",
+  "cuisine": "Burgers & Fast Food",
+  "cuisineSlug": "burgers-and-fast-food",
+  "subCuisines": [
+    "Smashed Burgers",
+    "Halal Fast Food",
+    "Chicken Parmos",
+    "Milkshakes"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£20",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Mr T's Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Mr T's UK menu with 17 Halal burgers, parmos, pizzas & shakes from £7.15 to £20.80, including Simply Smashed, Gypsy King Burger & Hot Shot Parmo.",
+  "summary": "Mr T's is a hugely popular UK Halal burger, chicken parmo, and dessert chain born on Bradford's Great Horton Road, with busy branches in Leeds, Ilford, and beyond. Famous for late-night openings and bold comfort food, the menu spans double and triple Angus smashed burgers (£11.05–£14.30), crispy Zinger chicken burgers (£10.40), Teesside-style Chicken Parmos (£13.00–£18.99), Munchboxes (£20.80), and thick signature shakes (£8.45).",
+  "sections": [
+    {
+      "id": "smashed-angus-burgers",
+      "title": "Smashed Angus Burgers",
+      "description": "100% Halal smashed Angus beef patties seared on the flat top and served in soft potato buns.",
+      "items": [
+        {
+          "name": "Simply Smashed Burger",
+          "description": "Two smashed Angus beef patties with American cheese, lettuce, caramelised onions, gherkins, and house sauce in a potato bun.",
+          "priceText": "£11.05",
+          "priceMin": 11.05,
+          "priceMax": 11.05,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Gypsy King Burger",
+          "description": "Two smashed Angus beef patties topped with American cheese, caramelised onions, and signature Gypsy King sauce.",
+          "priceText": "£11.70",
+          "priceMin": 11.7,
+          "priceMax": 11.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bronze Bomber Burger",
+          "description": "Two smashed Angus beef patties stacked with cheesy stir-fry doner, caramelised onions, American cheese, and lettuce.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Combo Stack Burger",
+          "description": "Smashed Angus beef patty combined with a spicy Zinger chicken fillet, American cheese, lettuce, and house sauce.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Big T Triple Burger",
+          "description": "Three smashed Angus beef patties with American cheese, caramelised onions, lettuce, tomato, and house sauce.",
+          "priceText": "£14.30",
+          "priceMin": 14.3,
+          "priceMax": 14.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "chicken-and-veggie-burgers",
+      "title": "Chicken & Veggie Burgers",
+      "description": "Crispy southern-fried Zinger fillets, flame-grilled peri chicken, and a vegetarian option.",
+      "items": [
+        {
+          "name": "Zinger Burger",
+          "description": "Crispy spicy Zinger chicken fillet with American cheese, lettuce, red onions, and mayo in a brioche bun.",
+          "priceText": "£10.40",
+          "priceMin": 10.4,
+          "priceMax": 10.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Drip Burger",
+          "description": "Crispy Zinger chicken fillet dipped in Mr T’s spicy homemade glaze with lettuce, mayo, and American cheese.",
+          "priceText": "£10.40",
+          "priceMin": 10.4,
+          "priceMax": 10.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Dynamite Burger",
+          "description": "Crispy Zinger chicken fillet smothered in creamy spicy dynamite sauce and crisp lettuce.",
+          "priceText": "£10.40–£12.49",
+          "priceMin": 10.4,
+          "priceMax": 12.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Peri Chicken Grilled Burger",
+          "description": "Flame-grilled peri-peri chicken breast with lettuce, red onion, American cheese, and mayo in a floured bun.",
+          "priceText": "£10.40",
+          "priceMin": 10.4,
+          "priceMax": 10.4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Veggie Burger",
+          "description": "Crispy vegetarian patty topped with American cheese, lettuce, and mayo in a brioche bun.",
+          "priceText": "£7.15",
+          "priceMin": 7.15,
+          "priceMax": 7.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "chicken-parmos-and-boxes",
+      "title": "Chicken Parmos & Sharing Boxes",
+      "description": "Breaded chicken escalopes smothered in béchamel parmesan sauce and cheddar, plus loaded munchboxes.",
+      "items": [
+        {
+          "name": "Plain Chicken Parmo",
+          "description": "Crispy breaded chicken breast topped with rich parmesan béchamel sauce and melted cheddar cheese.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Shot Chicken Parmo",
+          "description": "Mr T’s bestselling parmo loaded with parmesan sauce, onions, peppers, jalapeños, red chilli flakes, and cheddar.",
+          "priceText": "£15.60–£18.99",
+          "priceMin": 15.6,
+          "priceMax": 18.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "T's Special Chicken Parmo",
+          "description": "Breaded chicken parmo topped with parmesan sauce, spiced lamb keema, peppers, onions, sweetcorn, and cheddar.",
+          "priceText": "£15.60",
+          "priceMin": 15.6,
+          "priceMax": 15.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bad Boy Munchbox",
+          "description": "Sharing box packed with a mix of Mr T’s burgers, chicken strips, doner, loaded fries, and dips.",
+          "priceText": "£20.80",
+          "priceMin": 20.8,
+          "priceMax": 20.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pizzas-sides-and-shakes",
+      "title": "Pizzas, Loaded Fries & Milkshakes",
+      "description": "Desi-fusion pizzas, loaded chicken fries, and indulgent thick shakes.",
+      "items": [
+        {
+          "name": "T's Special Pizza",
+          "description": "House bestseller loaded with spiced chicken, keema, peppers, onions, and melted mozzarella.",
+          "priceText": "£16.25",
+          "priceMin": 16.25,
+          "priceMax": 16.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "T's Chick'n Fries",
+          "description": "Crispy fries topped with chopped crispy chicken pieces and signature sauces.",
+          "priceText": "£7.80",
+          "priceMin": 7.8,
+          "priceMax": 7.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mr T's Special Milkshake",
+          "description": "Thick blended milkshake loaded with fresh strawberries, Ferrero Rocher, and whipped cream.",
+          "priceText": "£8.45",
+          "priceMin": 8.45,
+          "priceMax": 8.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Is Mr T's 100% Halal?",
+      "answer": "Yes. All beef burgers, chicken fillets, parmos, doner meat, and pizza toppings served across Mr T's UK branches are 100% Halal."
+    },
+    {
+      "question": "What is Mr T's most famous dish?",
+      "answer": "Mr T's is best known for its Gypsy King Smashed Angus Burger (£11.70), Hot Shot Chicken Parmo (£15.60–£18.99), Bad Boy Munchbox (£20.80), and Mr T's Special Milkshake (£8.45)."
+    },
+    {
+      "question": "Where are Mr T's branches located?",
+      "answer": "Mr T's flagship branch is at 356 Great Horton Road in Bradford (open until 4:00 AM–4:30 AM), alongside busy locations on Burley Road in Leeds and Exchange Mall in Ilford, East London."
+    },
+    {
+      "question": "Does Mr T's offer vegetarian options?",
+      "answer": "Yes. Vegetarians can order the Veggie Burger (£7.15), Veggie Parmo (£13.00), Classic Margherita Pizza (£12.35), and any of the signature milkshakes."
+    }
+  ],
+  "locations": {
+    "summary": "Originating in Bradford, Mr T's operates dine-in and takeaway restaurants including its flagship at 356 Great Horton Road, Bradford BD7 1QJ (open daily 11am–4am/4:30am), 90 Burley Road, Leeds LS3 1JU, and Ground Floor Unit SU1, Exchange Mall, High Road, Ilford IG1 1RS.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "archies",
+    "five-guys",
+    "burger-and-beyond",
+    "sides"
+  ],
+  "sources": [
+    "https://www.mr-ts.co.uk/",
+    "https://www.ubereats.com/gb/store/mr-ts-great-horton-road/6WoUbFW1Rc2uJbzrHyHlMA"
+  ],
+  "stats": {
+    "totalItems": 17,
+    "totalSections": 4,
+    "minPrice": 7.15,
+    "maxPrice": 20.8,
+    "avgMainPrice": 12.47,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": false,
+    "hasGlutenFree": false,
+    "vegetarianCount": 2,
+    "veganCount": 0,
+    "gfCount": 0
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "slug": "kebabish",
+  "legacySlug": null,
+  "name": "Kebabish",
+  "cuisine": "Kebabs & Middle Eastern",
+  "cuisineSlug": "kebabs-and-middle-eastern",
+  "subCuisines": [
+    "Charcoal Grill",
+    "Pakistani & Indian",
+    "Halal Kebabs",
+    "Curries"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£8–£16",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Kebabish Original Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Kebabish Original UK menu with 18 Halal kebabs, curries, biryanis & sharing boxes from £3.50 to £28.99, including Lamb Doner (£6.00) & Karahis (£10.00).",
+  "summary": "Kebabish (widely known as Kebabish Original / KO) is one of the UK’s longest-established Halal charcoal grill and Pakistani curry chains, with flagship dine-in restaurants like Blackburn’s Whalley New Road alongside popular takeaway branches nationwide. Offering generous portions at budget-friendly prices, the menu spans £5.99 Kebab Rolls and £6.00 Lamb Doner to £10.00 Chicken and Lamb Karahis, £6.99–£8.50 Biryanis, and £28.99 Special Menus for 4.",
+  "sections": [
+    {
+      "id": "charcoal-kebabs-and-wraps",
+      "title": "Charcoal Kebabs & Wraps",
+      "description": "Flame-grilled seekh kebabs, doner, and shawarma served in freshly baked tandoori naan.",
+      "items": [
+        {
+          "name": "Kebab Roll in Naan",
+          "description": "Charcoal-grilled spiced seekh kebab wrapped in freshly baked naan with salad and mint sauce.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb Doner Kebab",
+          "description": "Seasoned spit-roasted Halal lamb doner sliced fresh with crisp salad and chilli or garlic sauce.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Shawarma in Naan",
+          "description": "Marinated roasted chicken shawarma tucked into hot naan with salad and house sauces.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Doner Meat & Chips",
+          "description": "Generous tray of seasoned lamb doner meat over golden fried chips.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sizzling Mixed Grill Platter",
+          "description": "Charcoal-grilled lamb chops, seekh kebabs, chicken tikka, and wings served sizzling with onions.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Sharer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curries-and-house-specials",
+      "title": "Traditional Curries & House Specials",
+      "description": "Authentic Pakistani karahis, slow-cooked classics, and British curry house favourites.",
+      "items": [
+        {
+          "name": "Chicken Curry",
+          "description": "Traditional home-style Pakistani chicken curry cooked with tomatoes, ginger, and aromatic spices.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Karahi",
+          "description": "Wok-cooked chicken simmered with fresh tomatoes, green chillies, garlic, and crushed coriander.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb Karahi",
+          "description": "Tender boneless lamb cooked in a traditional iron karahi with ginger, tomatoes, and spices.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Chicken Tikka Masala",
+          "description": "Charcoal-grilled chicken tikka simmered in a rich, creamy spiced tomato masala sauce.",
+          "priceText": "£10.99",
+          "priceMin": 10.99,
+          "priceMax": 10.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Shahi Haleem",
+          "description": "Slow-simmered traditional Pakistani stew of tender meat, lentils, and wheat garnished with ginger and lemon.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "House Special"
+          ]
+        },
+        {
+          "name": "Paya",
+          "description": "Rich slow-cooked traditional lamb trotter curry infused with whole spices.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "House Special"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biryanis-and-rice",
+      "title": "Biryanis & Rice",
+      "description": "Fragrant basmati rice layered with spiced meat and served with raita or curry sauce.",
+      "items": [
+        {
+          "name": "Pulao Rice",
+          "description": "Aromatic basmati rice lightly spiced with cumin, cardamom, and bay leaf.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Biryani",
+          "description": "Fragrant layered basmati rice cooked with spiced chicken pieces.",
+          "priceText": "£6.99",
+          "priceMin": 6.99,
+          "priceMax": 6.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb Biryani",
+          "description": "Spiced tender lamb layered with aromatic basmati rice and saffron notes.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Tikka Biryani",
+          "description": "Charcoal-grilled chicken tikka pieces folded through spiced biryani rice.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "meal-deals-and-sharing-boxes",
+      "title": "Meal Deals & Sharing Boxes",
+      "description": "Value solo burger combos, grill boxes, and family sharing feasts.",
+      "items": [
+        {
+          "name": "Chicken Fillet Burger Meal",
+          "description": "Crispy Halal chicken fillet burger served with regular fries and a chilled drink.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Best Value"
+          ]
+        },
+        {
+          "name": "Kebabish Grill Box",
+          "description": "Selection of charcoal-grilled tikka, seekh kebab, doner, chips, salad, and dips.",
+          "priceText": "£11.79–£12.99",
+          "priceMin": 11.79,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kebabish Special Menu for 4",
+          "description": "Family sharing feast with mixed grill starters, curries, rice, naans, and soft drinks for four.",
+          "priceText": "£28.99",
+          "priceMin": 28.99,
+          "priceMax": 28.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharer for 4"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Is Kebabish Original 100% Halal?",
+      "answer": "Yes. Kebabish Original restaurants and takeaways across the UK serve 100% Halal meat and operate an alcohol-free dining policy at flagship sites such as Blackburn."
+    },
+    {
+      "question": "How much do kebabs and curries cost at Kebabish?",
+      "answer": "Kebab Rolls start from £5.99 and Lamb Doner from £6.00, while Chicken and Lamb Karahis are around £10.00, Biryanis £6.99–£8.50, and Munchy/Grill Boxes £11.79–£12.99."
+    },
+    {
+      "question": "Where are Kebabish restaurants located in the UK?",
+      "answer": "Kebabish Original (KO) operates dine-in restaurants and takeaway branches across Lancashire, Yorkshire, the Midlands, and London—including the acclaimed two-storey restaurant at 83 Whalley New Road, Blackburn BB1 6JY."
+    },
+    {
+      "question": "Does Kebabish have sharing boxes for families?",
+      "answer": "Yes. Most branches offer Grill Boxes and Munchy Boxes (£11.79–£12.99) as well as the Kebabish Special Menu for 4 at £28.99."
+    }
+  ],
+  "locations": {
+    "summary": "Kebabish Original (KO) operates dine-in restaurants and takeaway branches across the UK, headlined by its popular two-storey Blackburn flagship at 83 Whalley New Road, Blackburn BB1 6JY (open daily from 11:30am/12pm until 10:30pm–midnight), alongside sites across Bradford, Yorkshire, and Greater London.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "german-doner-kebab",
+    "akbars",
+    "mylahore",
+    "shawarma-bar"
+  ],
+  "sources": [
+    "https://www.ko2go.co.uk/",
+    "https://menuspot.uk/menu/kebabish-original/"
+  ],
+  "stats": {
+    "totalItems": 18,
+    "totalSections": 4,
+    "minPrice": 3.5,
+    "maxPrice": 28.99,
+    "avgMainPrice": 10.01,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 1,
+    "veganCount": 1,
+    "gfCount": 10
+  }
+}

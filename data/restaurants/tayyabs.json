@@ -1,0 +1,359 @@
+{
+  "slug": "tayyabs",
+  "legacySlug": null,
+  "name": "Tayyabs",
+  "cuisine": "Indian & South Asian",
+  "cuisineSlug": "indian-and-south-asian",
+  "subCuisines": [
+    "Punjabi Grill",
+    "Pakistani Curries",
+    "Halal & BYOB"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£20–£30",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Tayyabs UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Tayyabs Whitechapel menu with 16 dishes, verified GBP prices (£1.00–£22.50), famous Sizzling Lamb Chops (£15.50), Dry Meat, Karahi curries, 100% halal & BYOB.",
+  "summary": "Tayyabs is Whitechapel's legendary family-run Punjabi restaurant on Fieldgate Street, serving East London since 1972 across four connected dining rooms seating over 500 guests. 100% halal and famous for its zero-corkage BYOB policy, the menu centres on sizzling chargrilled Lamb Chops (£15.50 for 4 pieces), Seekh Kebabs (£6.00), rich Karahi curries (£14.00–£18.80), Dry Meat, Tarka Daal, and fresh tandoor naans (£2.50–£4.00).",
+  "stats": {
+    "totalItems": 16,
+    "totalSections": 4,
+    "minPrice": 1,
+    "maxPrice": 22.5,
+    "avgMainPrice": 11.2,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 6,
+    "veganCount": 3,
+    "gfCount": 14
+  },
+  "sections": [
+    {
+      "id": "sizzling-tandoor-grills",
+      "title": "Sizzling Tandoor Grills",
+      "description": "Marinated overnight in traditional Punjabi spices and charred over blazing coals. Served sizzling on cast-iron platters (100% halal).",
+      "items": [
+        {
+          "name": "Sizzling Lamb Chops (4 Pieces)",
+          "description": "Tayyabs' world-famous marinated halal lamb chops charred smoky on the grill and served sizzling on a cast-iron skillet.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Seekh Kebab (2 Pieces)",
+          "description": "Hand-minced halal lamb skewers seasoned with ginger, garlic, green chilli, and fresh coriander.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Tandoori Chicken Tikka",
+          "description": "Boneless halal chicken pieces marinated in yoghurt, Kashmiri chilli, and roasted spices, cooked in the clay oven.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tayyabs Mixed Grill",
+          "description": "Sharing platter of sizzling lamb chops, seekh kebabs, chicken tikka, and lamb tikka.",
+          "priceText": "£22.50",
+          "priceMin": 22.5,
+          "priceMax": 22.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "karahi-and-dry-meat",
+      "title": "Karahi Curries & Chef's Specials",
+      "description": "Authentic Punjabi curries cooked to order in traditional iron woks with fresh tomatoes, ginger, and whole spices.",
+      "items": [
+        {
+          "name": "Dry Meat (Special Dry Lamb)",
+          "description": "Slow-cooked halal lamb reduced in a thick, deeply spiced tomato, ginger, and garlic masala.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Karahi Gosht (Lamb)",
+          "description": "Tender halal lamb simmered in a fiery Punjabi karahi gravy with fresh green chillies and coriander.",
+          "priceText": "£16.80",
+          "priceMin": 16.8,
+          "priceMax": 16.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Karahi Chicken",
+          "description": "Boneless halal chicken cooked in a fragrant tomato, garlic, and crushed coriander karahi sauce.",
+          "priceText": "£15.60",
+          "priceMin": 15.6,
+          "priceMax": 15.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Karahi Fish (Cod)",
+          "description": "Flaky cod fillets simmered in a spiced Punjabi tomato and fenugreek karahi masala.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Karahi King Prawn",
+          "description": "Juicy king prawns tossed in a rich spiced Punjabi karahi sauce with peppers and ginger.",
+          "priceText": "£18.80",
+          "priceMin": 18.8,
+          "priceMax": 18.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "vegetarian-curries-and-sides",
+      "title": "Vegetarian Curries & Daal",
+      "description": "Rich Punjabi vegetable dishes and slow-simmered lentils designed to accompany grills and naan.",
+      "items": [
+        {
+          "name": "Tarka Daal",
+          "description": "Creamy yellow lentils tempered with sizzling garlic, cumin seeds, and dried red chillies.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Dhal Baingun (Aubergine & Lentils)",
+          "description": "Smoky spiced aubergine slow-cooked with chana lentils and Punjabi aromatics.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Saag Paneer",
+          "description": "Fresh spinach slow-cooked with garlic, ginger, and cubes of soft Indian paneer cheese.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "breads-snacks-and-drinks",
+      "title": "Tandoor Breads, Poppadoms & Lassi",
+      "description": "Freshly baked clay-oven naans, crisp poppadoms, and traditional mango lassi.",
+      "items": [
+        {
+          "name": "Poppadoms (Each)",
+          "description": "Crisp roasted poppadoms served with complimentary fresh salad and three house chutneys.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Plain / Garlic Naan",
+          "description": "Hand-stretched tandoor flatbread baked fresh to order (£2.50 plain, £3.20 garlic).",
+          "priceText": "£2.50–£3.20",
+          "priceMin": 2.5,
+          "priceMax": 3.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Keema Naan",
+          "description": "Warm tandoor naan stuffed with spiced minced halal lamb and herbs.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mango Lassi",
+          "description": "Chilled sweet yoghurt smoothie blended with Alphonso mango pulp.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "BYOB Policy, Queues & Reservations at Tayyabs",
+      "body": "Tayyabs does not sell alcohol and operates London's most famous Bring Your Own Bottle (BYOB) policy with zero corkage fee — diners pick up beer or wine from nearby Whitechapel off-licences and staff provide glasses and openers. Bookings are strongly recommended for evenings and weekends (walk-in queues regularly reach 30–45 minutes on Friday and Saturday nights)."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Tayyabs cost per person?",
+      "answer": "Expect to spend around £20–£30 per person for a generous Punjabi feast including sizzling lamb chops (£15.50), a shared karahi curry (£15.60–£18.80), tarka daal (£9.50), and fresh naan (£2.50–£4.00), with zero corkage if you bring your own drinks."
+    },
+    {
+      "question": "Is Tayyabs 100% halal?",
+      "answer": "Yes. All meat served at Tayyabs is 100% halal-certified, and the restaurant does not serve alcohol on the premises (though guests may bring their own bottles)."
+    },
+    {
+      "question": "Does Tayyabs charge corkage for BYOB?",
+      "answer": "No. Tayyabs is famous for its free BYOB policy with no corkage charge, making it one of the best-value group dining spots in London."
+    },
+    {
+      "question": "Where is Tayyabs located and what are its opening hours?",
+      "answer": "Tayyabs is located at 83–89 Fieldgate Street, Whitechapel, London, E1 1JU (a 6-minute walk from Whitechapel Station on the Elizabeth, District, Hammersmith & City, and Overground lines). It opens daily from 12:00 PM to 11:30 PM."
+    }
+  ],
+  "locations": {
+    "summary": "Tayyabs operates exclusively from its iconic multi-building flagship in Whitechapel, East London, open seven days a week from 12:00 PM to 11:30 PM.",
+    "branches": [
+      "83–89 Fieldgate Street, Whitechapel, London, E1 1JU — Original family-run Punjabi restaurant founded in 1972."
+    ]
+  },
+  "relatedSlugs": [
+    "dishoom",
+    "akbars",
+    "mylahore",
+    "mowgli-street-food"
+  ],
+  "sources": [
+    "https://tayyabs.co.uk/",
+    "https://journeys.breadfast.com/blog/5-best-halal-restaurants-in-london-where-to-eat",
+    "https://www.desifoodfix.com/reviews/tayyabs-whitechapel-london-review"
+  ]
+}

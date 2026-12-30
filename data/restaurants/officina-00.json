@@ -1,0 +1,299 @@
+{
+  "slug": "officina-00",
+  "legacySlug": null,
+  "name": "Officina 00",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Handmade Pasta",
+    "Neapolitan Italian",
+    "Pasta Workshop"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£25–£40",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Officina 00 UK Menu, Prices & Closure Status (2026) | MenuFinder",
+  "metaDescription": "Archive of the Officina 00 London menu (all 3 sites permanently closed June 2025) with 14 dishes, historical GBP prices (£5.50–£21.00), Fried Cacio e Pepe Raviolo & pasta.",
+  "summary": "Officina 00 was a critically acclaimed London artisanal pasta workshop and Italian restaurant founded in Old Street in 2019 by Naples-born chefs Elia Sebregondi and Enzo Mirto, later expanding to Fitzrovia and Covent Garden. Note: all three Officina 00 London restaurants permanently closed in June 2025. This archive preserves its final 2025 UK menu and GBP pricing, including the signature Fried Cacio e Pepe Raviolo (£7.50), Curly Pappardelle with beef short rib ragù (£19.50), and Nonna's pizza in rutiello.",
+  "stats": {
+    "totalItems": 14,
+    "totalSections": 4,
+    "minPrice": 5.5,
+    "maxPrice": 21,
+    "avgMainPrice": 13.07,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 9,
+    "veganCount": 1,
+    "gfCount": 3
+  },
+  "sections": [
+    {
+      "id": "snacks-and-starters",
+      "title": "Snacks & Starters",
+      "description": "Neapolitan street-food bites and seasonal antipasti designed to share before pasta.",
+      "items": [
+        {
+          "name": "Fried Cacio e Pepe Raviolo",
+          "description": "Signature crisp deep-fried pasta pillow stuffed with Pecorino Romano and cracked black pepper.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Panko Lasagna Bites",
+          "description": "Golden panko-crusted squares of slow-cooked ragù and béchamel lasagne.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Layered Aubergine Parmigiana",
+          "description": "Baked aubergine layered with San Marzano tomato sauce, basil oil, and warm Parmigiano fonduta.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Buffalo Burrata & Tomato Tartare",
+          "description": "Creamy Campanian buffalo burrata paired with tomato tartare, anchovy mayo, and fresh pea shoots.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "House Focaccia & Olive Oil",
+          "description": "Warm freshly baked rosemary focaccia served with cold-pressed Italian extra-virgin olive oil.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fresh-handmade-pasta",
+      "title": "Fresh Handmade Pasta",
+      "description": "Rolled daily on traditional wooden spianatoia boards using double-zero Italian flour (gluten-free fresh pasta available).",
+      "items": [
+        {
+          "name": "Curly Pappardelle with Beef Short Rib Ragù",
+          "description": "Hand-cut curly pappardelle in a rich slow-braised beef short rib ragù with mini meatballs and whipped ricotta.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Occhi with Lamb Genovese",
+          "description": "Filled pasta parcels with slow-cooked onion and lamb Genovese ragù, sour parsley pesto, and aged provolone.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Raviolo Bergese",
+          "description": "Large handmade raviolo filled with runny egg yolk, wild mushrooms, and aged Pecorino Romano.",
+          "priceText": "£17.50",
+          "priceMin": 17.5,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Caserecce with Pistachio Pesto",
+          "description": "Twisted Sicilian caserecce tossed with toasted pistachio pesto, fresh mint, and fermented yuzukoshu chilli paste.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ink Tagliatelle with Baby Octopus",
+          "description": "Squid-ink tagliatelle with tender baby octopus, sweet yellow peppers, and Taggiasca olives.",
+          "priceText": "£21.00",
+          "priceMin": 21,
+          "priceMax": 21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "nonnas-rutiello-pizza",
+      "title": "Nonna's Pizza in Rutiello (Covent Garden)",
+      "description": "Homestyle Neapolitan pan pizzas baked with British Wildfarmed flour and served at the table.",
+      "items": [
+        {
+          "name": "Margherita in Rutiello",
+          "description": "Fluffy crisp pan-baked pizza topped with crushed San Marzano tomatoes, fior di latte, and sweet basil.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pazzarella Seasonal Pan Pizza",
+          "description": "Rotating Neapolitan nonna-style pan pizza with seasonal Italian charcuterie or roasted vegetables.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Dolci",
+      "description": "Modern riffs on classic Italian puddings.",
+      "items": [
+        {
+          "name": "Crunchy Tiramisù Corretto",
+          "description": "House tiramisù elevated with candied orange zest, Cointreau liqueur, and crisp chocolate feuilletine.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lemon Delizia",
+          "description": "Amalfi-inspired limoncello custard sponge finished with toasted pistachio crumble.",
+          "priceText": "£8.00",
+          "priceMin": 8,
+          "priceMax": 8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Permanent Closure Notice (June 2025)",
+      "body": "All three Officina 00 restaurants in London — Old Street (opened 2019), Fitzrovia, and Covent Garden (opened March 2025) — permanently closed in June 2025. Diners looking for comparable fresh handmade pasta in central London can try Lina Stores, Bancone, Padella, or Ave Mario."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Officina 00 still open in London in 2026?",
+      "answer": "No. Officina 00 permanently closed all three of its London restaurants (Old Street, Fitzrovia, and Covent Garden) in June 2025. This page is maintained as a historical menu and price archive."
+    },
+    {
+      "question": "What was Officina 00 famous for?",
+      "answer": "Officina 00 was known for its open pasta-making workshop, Fried Cacio e Pepe Raviolo (£7.50), Curly Pappardelle with beef short rib ragù (£19.50), pasta-making masterclasses, and its Covent Garden pan-baked Nonna's pizza in rutiello."
+    },
+    {
+      "question": "How much did pasta cost at Officina 00?",
+      "answer": "Before closing in June 2025, handmade pasta mains at Officina 00 ranged from £16.00 to £21.00, with snacks and starters from £5.50 to £11.50 and desserts around £8.00–£8.50."
+    },
+    {
+      "question": "Where were Officina 00's London branches located?",
+      "answer": "Officina 00 operated at 156 Old Street (EC1V 9BW), 67 Whitfield Street in Fitzrovia (W1T 4DE), and 8–10 Dryden Street in Covent Garden (WC2E 9NA)."
+    }
+  ],
+  "locations": {
+    "summary": "All three Officina 00 London locations permanently closed in June 2025. Former addresses are listed below for reference.",
+    "branches": [
+      "156 Old Street, Clerkenwell, London, EC1V 9BW — Original 2019 flagship & pasta workshop (Permanently Closed June 2025).",
+      "67 Whitfield Street, Fitzrovia, London, W1T 4DE — Former Fitzrovia branch (Permanently Closed June 2025).",
+      "8–10 Dryden Street, Covent Garden, London, WC2E 9NA — Former Covent Garden site (Permanently Closed June 2025)."
+    ]
+  },
+  "relatedSlugs": [
+    "lina-stores",
+    "pasta-evangelists",
+    "ave-mario",
+    "ask-italian"
+  ],
+  "sources": [
+    "https://www.thecaterer.com/news/all-three-officina-00-restaurants-permanently-closed",
+    "https://www.hot-dinners.com/2024102413665/Gastroblog/Latest-news/officina-00-covent-garden-pasta-italian-restaurant",
+    "https://www.capitalalist.com/oficina-00-restaurant-london-review-handmade-pasta-and-authentic-italian-flavors/"
+  ]
+}

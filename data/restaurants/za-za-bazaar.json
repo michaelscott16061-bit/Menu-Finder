@@ -1,0 +1,286 @@
+{
+  "slug": "za-za-bazaar",
+  "legacySlug": null,
+  "name": "Za Za Bazaar",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "World Buffet",
+    "All-You-Can-Eat Banquet",
+    "Live Cooking & Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£19–£30",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Za Za Bazaar Bristol Menu & Buffet Prices (2026) | MenuFinder",
+  "metaDescription": "Za Za Bazaar Bristol menu & prices (2026): fixed-price world buffet from £18.99 lunch & £24.99 dinner/Sunday, 20% student discounts, kids half price, live cooking stations & bar deals.",
+  "summary": "Za Za Bazaar World Banquet & Bar at Bristol Harbourside is one of the UK's largest all-you-can-eat global buffet restaurants, featuring over 200–300 dishes across Indian, Far Eastern, Tex-Mex, Caribbean, and European live-cooking stations. Fixed-price entry ranges from £18.99 for lunch to £24.99 for dinner and Sundays, with 20% student discounts Sun–Thu.",
+  "stats": {
+    "totalItems": 16,
+    "totalSections": 4,
+    "minPrice": 9.5,
+    "maxPrice": 32,
+    "avgMainPrice": 20.52,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 12,
+    "veganCount": 7,
+    "gfCount": 7
+  },
+  "sections": [
+    {
+      "id": "world-buffet-entry-prices",
+      "title": "World Banquet Buffet Entry Prices",
+      "description": "Fixed-price entry per person granting unlimited access to all global food stations, live cooking counters, and desserts. Reflects 2026 Bristol Harbourside pricing (children 0–4 eat free; ages 5–11 half price).",
+      "items": [
+        {
+          "name": "Lunch Buffet (Mon–Sat)",
+          "description": "Unlimited access to Za Za Bazaar's global banquet stations and desserts. Served until 4:45pm (last seating 3pm).",
+          "priceText": "£18.99",
+          "priceMin": 18.99,
+          "priceMax": 18.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "VG", "GF"],
+          "tags": ["popular", "lunch"]
+        },
+        {
+          "name": "Dinner Buffet (Mon–Sat)",
+          "description": "Full evening world banquet including live teppanyaki, tandoori grill, carved roasts, sushi, curries, and dessert bar. Served 5pm–11pm (last seating 9pm).",
+          "priceText": "£24.99",
+          "priceMin": 24.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "VG", "GF"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Sunday All-Day Buffet",
+          "description": "All-day Sunday global banquet featuring full international stations plus traditional Sunday roast and desserts.",
+          "priceText": "£24.99",
+          "priceMin": 24.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "VG", "GF"],
+          "tags": []
+        },
+        {
+          "name": "Student Lunch Buffet (Sun–Thu, 20% Off)",
+          "description": "Discounted lunch buffet entry with a physical, valid NUS card or University ID (not valid Fri–Sat or Bank Holidays).",
+          "priceText": "£15.19",
+          "priceMin": 15.19,
+          "priceMax": 15.19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "VG", "GF"],
+          "tags": ["student"]
+        },
+        {
+          "name": "Student Dinner / Sunday Buffet (Sun–Thu, 20% Off)",
+          "description": "Discounted evening or Sunday buffet entry with a physical, valid NUS card or University ID (25% off for student groups of 15+: £18.74).",
+          "priceText": "£19.99",
+          "priceMin": 19.99,
+          "priceMax": 19.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "VG", "GF"],
+          "tags": ["student"]
+        },
+        {
+          "name": "Child Buffet (Ages 5–11, Half Price)",
+          "description": "Half-price buffet entry for children aged 5–11 (lunch £9.50 / dinner & Sunday £12.50). Children aged 0–4 dine free (max 2 children per full-paying adult).",
+          "priceText": "£9.50–£12.50",
+          "priceMin": 9.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": ["kids"]
+        }
+      ]
+    },
+    {
+      "id": "indian-and-far-east-stations",
+      "title": "Indian & Far East Buffet Highlights",
+      "description": "Signature dishes served fresh at the Indian Tandoor and Far East live-cooking stations—all included within your fixed buffet entry price.",
+      "items": [
+        {
+          "name": "Tandoori Chicken Tikka & Seekh Kebabs",
+          "description": "Chargrilled spiced chicken tikka and lamb seekh kebabs cooked fresh in the clay tandoor, served alongside naan, Punjabi samosas, and onion bhajis.",
+          "priceText": "Included (£18.99–£24.99)",
+          "priceMin": 18.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["GF"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Punjabi Samosas, Onion Bhajis & Aloo Tikki Chaat",
+          "description": "Vegetarian Indian street-food starters served with tamarind, mint yoghurt, and spiced chutneys.",
+          "priceText": "Included (£18.99–£24.99)",
+          "priceMin": 18.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        },
+        {
+          "name": "Crispy Peking-Style Duck Pancakes",
+          "description": "Za Za Bazaar's homemade shredded duck served with warm pancakes, hoisin sauce, cucumber, and spring onion.",
+          "priceText": "Included (£18.99–£24.99)",
+          "priceMin": 18.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Live Teppanyaki & Dim Sum Counter",
+          "description": "Freshly seared noodles, seafood, and meats cooked to order on the teppanyaki hotplate alongside steamed pork sui mai and chicken dumplings.",
+          "priceText": "Included (£18.99–£24.99)",
+          "priceMin": 18.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["live-cooking"]
+        }
+      ]
+    },
+    {
+      "id": "tex-mex-european-and-desserts",
+      "title": "Tex-Mex, European & Dessert Stations",
+      "description": "Global comfort food from the Americas, Caribbean, and Europe plus Za Za Bazaar's self-serve dessert bar—all included in the buffet price.",
+      "items": [
+        {
+          "name": "Tex-Mex Fajitas, Nachos & BBQ Grill",
+          "description": "Build-your-own sizzling fajitas, loaded nachos, smoky ribs, and Caribbean jerk specialities.",
+          "priceText": "Included (£18.99–£24.99)",
+          "priceMin": 18.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Stone-Baked Pizza & Italian Pasta Station",
+          "description": "Freshly baked Margherita and pepperoni pizzas alongside classic pasta sauces and garlic bread.",
+          "priceText": "Included (£18.99–£24.99)",
+          "priceMin": 18.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        },
+        {
+          "name": "Chocolate Fountain, Gelato & Dessert Bar",
+          "description": "Flowing chocolate fountain with marshmallows and fruit, mini cakes, pastries, and soft-serve ice cream.",
+          "priceText": "Included (£18.99–£24.99)",
+          "priceMin": 18.99,
+          "priceMax": 24.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": ["popular"]
+        }
+      ]
+    },
+    {
+      "id": "bar-and-drinks-packages",
+      "title": "Bar & Group Drinks Packages",
+      "description": "Drinks are priced separately from the food buffet, with cocktails, draught beers (Asahi, Peroni, Thatchers Gold, Bristol Beer Factory), and pre-booked group packages.",
+      "items": [
+        {
+          "name": "Group Drinks Bundle – 2 Selected Drinks",
+          "description": "Pre-booked group offer (10+ adults) for any 2 selected cocktails, mocktails, draught pints, house wines, or spirits and mixers.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "VG"],
+          "tags": ["group-deal"]
+        },
+        {
+          "name": "Group Drinks Bundle – 4 Selected Drinks",
+          "description": "Pre-booked group offer (10+ adults) covering 4 selected cocktails (Sex on the Beach, Pina Colada, Tequila Sunrise), beers, wines, or mocktails.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": ["group-deal"]
+        },
+        {
+          "name": "Platinum Drinks Package",
+          "description": "Premium festive and party drinks package per person including draught lagers, ciders, wines, soft drinks, and juices.",
+          "priceText": "£32.00",
+          "priceMin": 32,
+          "priceMax": 32,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "VG", "GF"],
+          "tags": ["party"]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "student-and-family-discounts",
+      "title": "Student Discounts & Family Pricing Policy",
+      "paragraphs": [
+        "Za Za Bazaar is one of Bristol's most popular venues for university societies, birthdays, and family gatherings thanks to its clear fixed-price structure:"
+      ],
+      "bullets": [
+        "Students (Sun–Thu): 20% off buffet entry (£15.19 lunch / £19.99 dinner) with a physical valid NUS or University ID card. Student groups of 15+ receive 25% off (£14.24 lunch / £18.74 dinner). Note: UNiDAYS and Student Beans are not accepted.",
+        "Children: Ages 0–4 eat free and ages 5–11 eat half price (fair usage limit of 2 children per full-paying adult).",
+        "Dining Windows: Lunch runs until 4:45pm (last seating 3:00pm); Dinner runs 5:00pm–11:00pm (last seating 9:00pm)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is Za Za Bazaar in Bristol in 2026?",
+      "answer": "Buffet entry at Za Za Bazaar Bristol is £18.99 for Mon–Sat Lunch and £24.99 for Mon–Sat Dinner and all-day Sunday (including festive pricing). Drinks are charged separately."
+    },
+    {
+      "question": "Do children eat free at Za Za Bazaar?",
+      "answer": "Yes, children aged 0 to 4 eat free, and children aged 5 to 11 eat for half the adult buffet price, up to a fair usage limit of 2 children per full-paying adult."
+    },
+    {
+      "question": "Does Za Za Bazaar offer student discount?",
+      "answer": "Yes. Students receive 20% off Sunday to Thursday (£15.19 lunch / £19.99 dinner) and student groups of 15+ receive 25% off. You must present a physical valid NUS card or University ID—UNiDAYS and Student Beans are not accepted."
+    },
+    {
+      "question": "Where is Za Za Bazaar located?",
+      "answer": "Za Za Bazaar is located on Bristol's waterfront at 1 Canon's Road, Harbourside, Bristol BS1 5UH, directly above Bar ZaZa and a short walk from Bristol city centre."
+    }
+  ],
+  "locations": {
+    "summary": "Za Za Bazaar operates its flagship 1,000-seat World Banquet & Bar venue on Bristol Harbourside.",
+    "branches": [
+      "Za Za Bazaar Bristol Harbourside: 1 Canon's Rd, Harbourside, Bristol BS1 5UH"
+    ]
+  },
+  "relatedSlugs": [
+    "tgi-fridays",
+    "harvester",
+    "bills"
+  ],
+  "sources": [
+    "https://www.zazabazaar.com/prices",
+    "https://www.zazabazaar.com/the-food",
+    "https://www.zazabazaar.com/the-bar"
+  ]
+}

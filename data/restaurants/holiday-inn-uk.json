@@ -1,0 +1,333 @@
+{
+  "slug": "holiday-inn-uk",
+  "legacySlug": null,
+  "name": "Holiday Inn UK",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Hotel Open Lobby Dining",
+    "British Classics",
+    "All-Day Dining & Breakfast"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£16–£33",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Holiday Inn UK Open Lobby Menu & Prices (2026) | MenuFinder",
+  "metaDescription": "Holiday Inn UK Open Lobby restaurant menu & prices (2026): 20 all-day dishes from £5.00–£27.00 (avg main £17.17), breakfast buffet (£14.95–£16.95), fish & chips, burgers, pizza & 3 courses for £33.",
+  "summary": "Holiday Inn UK (IHG) operates Open Lobby All-Day Dining restaurants across over 100 UK hotels, serving British comfort classics, stone-baked pizzas, burgers, curries, sandwiches, and full buffet breakfasts to both hotel guests and walk-in diners. Prices range from £5.00 to £27.00 (avg main £17.17), with a 3-course dinner deal for £33.00.",
+  "stats": {
+    "totalItems": 20,
+    "totalSections": 4,
+    "minPrice": 5,
+    "maxPrice": 27,
+    "avgMainPrice": 17.17,
+    "avgCalories": 958,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 10,
+    "veganCount": 4,
+    "gfCount": 2
+  },
+  "sections": [
+    {
+      "id": "breakfast-and-starters",
+      "title": "Breakfast Buffet & Starters",
+      "description": "Morning hot and continental breakfast buffets plus Open Lobby starters and sharing plates (any 3 starters for £18.00).",
+      "items": [
+        {
+          "name": "Holiday Inn Buffet Breakfast",
+          "description": "Full hot English breakfast (bacon, sausages, eggs, hash browns, beans, mushrooms) alongside continental pastries, cereals, fruit, tea, and coffee.",
+          "priceText": "£14.95–£16.95",
+          "priceMin": 14.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": ["popular", "breakfast"]
+        },
+        {
+          "name": "Soup of the Day",
+          "description": "Freshly prepared soup served with a warm bread roll (gluten-free roll available on request).",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "GF"],
+          "tags": []
+        },
+        {
+          "name": "Crispy Salt & Pepper Squid",
+          "description": "Lightly dusted crispy squid served with a sweet chilli dipping sauce.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "BBQ Chicken Wings",
+          "description": "Four chicken wings glazed in smoky BBQ sauce served on a bed of fresh salad leaves.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegan Sriracha Hot Wings",
+          "description": "Four plant-based crispy wings tossed in hot Sriracha sauce on a bed of salad leaves.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V", "DF"],
+          "tags": ["vegan", "spicy"]
+        },
+        {
+          "name": "Loaded Nachos",
+          "description": "Tortilla chips topped with melted mozzarella, jalapeños, guacamole, sour cream, and tomato salsa.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "GF"],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "house-favourites-and-grill",
+      "title": "House Favourites & Grill",
+      "description": "Hearty British pub and hotel classics served all day in the Open Lobby restaurant or via room service.",
+      "items": [
+        {
+          "name": "Traditional Fish & Chips",
+          "description": "Beer-battered fish fillet served with chunky chips, garden peas, and creamy tartare sauce.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "958 kcal",
+          "calories": 958,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Grilled 8oz Ribeye Steak",
+          "description": "Chargrilled 8oz ribeye steak with peppercorn or Béarnaise sauce, chunky chips, mushrooms, and grilled tomato.",
+          "priceText": "£27.00",
+          "priceMin": 27,
+          "priceMax": 27,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Butterfly Grilled Chicken",
+          "description": "Chargrilled chicken breast served with buttery mashed potato, steamed seasonal vegetables, and gravy.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Tikka Curry",
+          "description": "Aromatic spiced chicken tikka curry served with steamed rice and warm naan bread.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Sweet Potato, Chickpea & Spinach Curry",
+          "description": "Plant-based spiced vegetable curry served with steamed rice and naan bread.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Traditional Beef Lasagne",
+          "description": "Rich layered beef ragù and béchamel lasagne served with dressed mixed salad and garlic bread.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "burgers-pizzas-and-sandwiches",
+      "title": "Burgers, Pizzas & Sandwiches",
+      "description": "Burgers served in a vegan brioche bun with skin-on fries and coleslaw, stone-baked pizzas, and classic club sandwiches.",
+      "items": [
+        {
+          "name": "The Beef Encounter Burger",
+          "description": "Beef burger topped with crispy bacon, melted cheese, onion rings, lettuce, tomato, and burger relish, served with skin-on fries and coleslaw.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "The Rooster Chicken Burger",
+          "description": "Buttermilk fried chicken burger topped with BBQ pulled pork, melted cheese, lettuce, tomato, and relish, with fries and coleslaw.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The VFC (Vegan Fried Chick'n) Burger",
+          "description": "Crispy plant-based fried chick'n fillet in a vegan brioche bun with guacamole, crispy fried onions, relish, fries, and coleslaw.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V", "DF"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Margherita Pizza",
+          "description": "Stone-baked pizza topped with rich tomato sauce, mozzarella cheese, and oregano.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        },
+        {
+          "name": "The Club Sandwich",
+          "description": "Triple-decker toasted sandwich stacked with grilled chicken, crispy bacon, egg, tomato, and crisp lettuce, served with fries (available until 6pm).",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-desserts",
+      "title": "Sides & Desserts",
+      "description": "Classic sides and indulgent hotel desserts to round off your Open Lobby meal.",
+      "items": [
+        {
+          "name": "Fries or Chunky Chips",
+          "description": "Generous side portion of crispy skin-on fries or chunky chips.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Warm rich sticky toffee sponge served with creamy vanilla ice cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Biscoff Cheesecake",
+          "description": "Caramelised Lotus Biscoff biscuit cheesecake finished with Biscoff drizzle and vanilla ice cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "dining-deals-and-kids-eat-free",
+      "title": "Kids Stay & Eat Free, 3-Course Deals & Room Service",
+      "paragraphs": [
+        "Holiday Inn UK's Open Lobby dining concept is designed for both overnight guests and non-resident walk-ins, offering consistent value deals across most UK properties:"
+      ],
+      "bullets": [
+        "Kids Stay & Eat Free: Up to two children aged 12 and under eat free from the kids' menu per adult ordering a main course in the hotel restaurant (for staying families).",
+        "3 Courses for £33.00: Selected marked starters, mains, and desserts can be combined into a fixed-price 3-course dinner.",
+        "Starter Sharing Offer: Order any 3 starters for £18.00.",
+        "Room Service & To Go Café: Collect from the To Go Café with no fee, or order to your room (11am–11pm) for a typical £5.00 tray charge; snacks are available 24/7."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is breakfast at Holiday Inn UK?",
+      "answer": "Pre-booked Holiday Inn UK buffet breakfast typically costs £14.95–£16.95 per adult (walk-in rates can be slightly higher at central London or airport hotels). At Holiday Inn Express hotels, an Express Start breakfast is included in the room rate."
+    },
+    {
+      "question": "Do kids eat free at Holiday Inn UK?",
+      "answer": "Yes. Under IHG's Kids Stay & Eat Free programme, children aged 12 and under staying at the hotel eat free from the children's menu when dining with a paying adult ordering from the main menu."
+    },
+    {
+      "question": "Can non-guests eat at a Holiday Inn Open Lobby restaurant?",
+      "answer": "Yes, Holiday Inn UK Open Lobby restaurants and bars welcome walk-in diners as well as overnight hotel guests for breakfast, lunch, coffee, and dinner."
+    },
+    {
+      "question": "What are the main course prices at Holiday Inn UK?",
+      "answer": "All-Day Dining mains at Holiday Inn UK typically range from £13.00 for a Margherita Pizza and £15.00 for curries and lasagne up to £16.50 for burgers, £18.50 for Traditional Fish & Chips, and £27.00 for an 8oz Ribeye Steak."
+    }
+  ],
+  "locations": {
+    "summary": "Holiday Inn operates over 100 full-service hotels with Open Lobby restaurants across the UK, covering London, Heathrow, Gatwick, Birmingham, Manchester, Edinburgh, Bristol, Leeds, Bournemouth, and major motorway junctions.",
+    "branches": [
+      "Holiday Inn London – Kensington High St: Wrights Ln, London W8 5SP",
+      "Holiday Inn Birmingham City Centre: Smallbrook Queensway, Birmingham B5 4EW",
+      "Holiday Inn Manchester – City Centre: 25 Aytoun St, Manchester M1 3DT",
+      "Holiday Inn Bournemouth: Bath Rd, Bournemouth BH1 2EW"
+    ]
+  },
+  "relatedSlugs": [
+    "beefeater",
+    "brewers-fayre",
+    "table-table"
+  ],
+  "sources": [
+    "https://hibournemouth.co.uk/wp-content/uploads/sites/79/2026/05/HI-Bournemouth-All-Day-Dining-Menu.pdf",
+    "https://hibirmingham.co.uk/food-drink/"
+  ]
+}

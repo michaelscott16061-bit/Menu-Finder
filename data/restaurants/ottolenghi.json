@@ -1,0 +1,371 @@
+{
+  "slug": "ottolenghi",
+  "legacySlug": null,
+  "name": "Ottolenghi",
+  "cuisine": "Bakeries, Pastries & Doughnuts",
+  "cuisineSlug": "bakeries-pastries-and-doughnuts",
+  "subCuisines": [
+    "Artisan Deli & Bakery",
+    "Middle Eastern & Mediterranean",
+    "Brunch & Cakes"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£15–£30",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Ottolenghi UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Ottolenghi London deli & bakery menu with 18 items, verified GBP prices (£3.90–£18.50), Shakshuka, Halva Danish, meringue cakes, salads & 5 London branches.",
+  "summary": "Ottolenghi is chef Yotam Ottolenghi's celebrated London bakery, deli, and neighbourhood restaurant group, operating five London delis in Notting Hill, Islington, Spitalfields, Chelsea, and Marylebone (plus fine-dining siblings NOPI and ROVI). Famous for towering window displays of meringues, pastries (£4.60–£5.20), vibrant seasonal vegetable salads (£14.50–£18.50), and sit-down breakfasts like Shakshuka (£15.50–£16.50) and Scrambled Rose Harissa Tofu (£15.00).",
+  "stats": {
+    "totalItems": 18,
+    "totalSections": 4,
+    "minPrice": 3.9,
+    "maxPrice": 18.5,
+    "avgMainPrice": 9.18,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 16,
+    "veganCount": 4,
+    "gfCount": 6
+  },
+  "sections": [
+    {
+      "id": "bakery-counter-and-pastries",
+      "title": "From the Bakery Counter",
+      "description": "Freshly laminated viennoiserie, brioche pretzels, and signature Ottolenghi bakes served from 8:00 AM daily.",
+      "items": [
+        {
+          "name": "Butter Croissant / Pain au Chocolat",
+          "description": "Flaky all-butter French-style croissant (£4.70) or dark chocolate pain au chocolat (£5.00).",
+          "priceText": "£4.70–£5.00",
+          "priceMin": 4.7,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halva & Chocolate Danish",
+          "description": "Signature Ottolenghi laminated pastry filled with sesame halva and rich dark chocolate.",
+          "priceText": "£5.20",
+          "priceMin": 5.2,
+          "priceMax": 5.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Almond Croissant",
+          "description": "Twice-baked butter croissant filled with toasted almond frangipane and flaked almonds.",
+          "priceText": "£5.20",
+          "priceMin": 5.2,
+          "priceMax": 5.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cinnamon Brioche Pretzel",
+          "description": "Soft, spiced knotted brioche glazed with cinnamon sugar.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sourdough Toast with House Jam",
+          "description": "Two thick slices of artisan sourdough served with cultured butter and seasonal plum & blackberry or Morello cherry jam.",
+          "priceText": "£4.20–£4.50",
+          "priceMin": 4.2,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast-and-brunch",
+      "title": "Breakfast & Brunch Kitchen",
+      "description": "Middle Eastern-inflected morning plates served at Ottolenghi Islington, Spitalfields, and Chelsea.",
+      "items": [
+        {
+          "name": "Shakshuka",
+          "description": "Braised free-range eggs baked in spiced tomato and pepper sauce with smoked labneh and grilled focaccia.",
+          "priceText": "£15.50–£16.50",
+          "priceMin": 15.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ottolenghi Granola",
+          "description": "House-toasted spiced oat and nut granola served with thick Greek yoghurt and seasonal fruit compote.",
+          "priceText": "£12.60",
+          "priceMin": 12.6,
+          "priceMax": 12.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Blueberry Porridge",
+          "description": "Creamy plant-based oat porridge topped with roasted blueberries, coconut crunch, sumac, and maple syrup.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Scrambled Rose Harissa Tofu",
+          "description": "Spiced rose harissa scrambled tofu with roasted cherry tomatoes, sweet potato crisps, and grilled sourdough.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Scrambled Eggs with London Cured Salmon",
+          "description": "Free-range scrambled eggs paired with London-cured smoked salmon, crème fraîche, and grilled focaccia.",
+          "priceText": "£15.00–£15.50",
+          "priceMin": 15,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Middle Eastern Breakfast",
+          "description": "Whipped feta, fried egg, finely chopped herb salad, olives, and warm pita bread.",
+          "priceText": "£12.90",
+          "priceMin": 12.9,
+          "priceMax": 12.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "deli-salads-and-cakes",
+      "title": "Deli Salads & Patisserie Cakes",
+      "description": "Daily-changing seasonal salad bowls from the famous deli counter and signature cakes.",
+      "items": [
+        {
+          "name": "Selection of Three Deli Salads",
+          "description": "Generous plate of three daily-changing Ottolenghi seasonal vegetable, grain, and herb salads.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot Main with Two Deli Salads",
+          "description": "Daily hot deli main (such as pan-fried seabass, roast chicken, or aubergine) paired with two seasonal salads.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Ottolenghi Giant Meringue",
+          "description": "Iconic cloud-like crisp-and-chewy meringue swirled with pistachio, rosewater, or seasonal berries.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Pineapple & Passionfruit Cheesecake",
+          "description": "Baked patisserie cheesecake topped with tangy tropical passionfruit and roasted pineapple.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "coffee-and-coolers",
+      "title": "Coffee, Matcha & House Coolers",
+      "description": "Specialty coffee, signature spiced lattes, and cold-pressed juices.",
+      "items": [
+        {
+          "name": "Cappuccino / Flat White / Latte",
+          "description": "Specialty espresso with steamed milk (oat or soy milk +40p, large +50p).",
+          "priceText": "£3.90–£4.20",
+          "priceMin": 3.9,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Signature Tonka Bean & Mahleb Latte",
+          "description": "House-spiced latte infused with aromatic tonka bean and Middle Eastern mahleb syrup.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Daily Dose Cold-Pressed Juice (300ml)",
+          "description": "Cold-pressed fruit and vegetable blends including Golden Roots, Glorious Green, and Big Pomm Energy.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Deli Counter vs Sit-Down Dining at Ottolenghi",
+      "body": "Every Ottolenghi London branch operates a walk-in deli and pastry counter from 8:00 AM for takeaway coffee, viennoiserie, cakes, and boxed salads. Islington, Spitalfields, and Chelsea also offer sit-down breakfast, lunch, and evening dining (reservations recommended for dinner at Islington and Spitalfields)."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does breakfast or lunch cost at Ottolenghi London?",
+      "answer": "Counter pastries and coffees run £8.50–£10.00 together, while a sit-down breakfast (such as Shakshuka at £15.50–£16.50 plus coffee) or a deli lunch of three salads (£14.50) or hot main with salads (£18.50) typically comes to £18–£30 per person."
+    },
+    {
+      "question": "Where are Ottolenghi's London delis located?",
+      "answer": "Ottolenghi has five London delis: Notting Hill (63 Ledbury Road), Islington (287 Upper Street), Spitalfields (50 Artillery Lane), Chelsea (261 Pavilion Road), and Marylebone (63–65 Marylebone Lane), alongside restaurants NOPI in Soho and ROVI in Fitzrovia."
+    },
+    {
+      "question": "Does Ottolenghi have vegan and gluten-free options?",
+      "answer": "Yes. Ottolenghi is renowned for plant-forward cooking, with clearly marked vegan breakfast dishes (Blueberry Porridge, Scrambled Rose Harissa Tofu), numerous naturally vegan and gluten-free deli salads, and gluten-free bakes such as giant meringues."
+    },
+    {
+      "question": "Can you book a table at Ottolenghi?",
+      "answer": "Reservations are available at Ottolenghi Spitalfields, Islington, and Chelsea (especially recommended for weekend brunch and dinner), while Notting Hill and Marylebone focus primarily on walk-in counter service and takeaway."
+    }
+  ],
+  "locations": {
+    "summary": "Ottolenghi operates five London delis and cafés across Notting Hill, Islington, Spitalfields, Chelsea, and Marylebone, opening at 8:00 AM Monday–Saturday (8:00–9:00 AM Sundays).",
+    "branches": [
+      "63 Ledbury Road, Notting Hill, London, W11 2AD — Original Ottolenghi deli opened in 2002.",
+      "287 Upper Street, Islington, London, N1 2TZ — Flagship deli and neighbourhood restaurant.",
+      "50 Artillery Lane, Spitalfields, London, E1 7LJ — All-day restaurant and deli just off Spitalfields Market.",
+      "261 Pavilion Road, Chelsea, London, SW1X 0BP — Boutique bakery, deli, and dining room.",
+      "63–65 Marylebone Lane, Marylebone, London, W1U 2RA — Deli counter and pantry shop."
+    ]
+  },
+  "relatedSlugs": [
+    "gails-bakery",
+    "bread-ahead",
+    "ole-and-steen",
+    "paul-uk"
+  ],
+  "sources": [
+    "https://ottolenghi.co.uk/pages/restaurants/spitalfields",
+    "https://ottolenghi.co.uk/pages/restaurants/chelsea",
+    "https://ottolenghi.co.uk/pages/restaurants/islington"
+  ]
+}

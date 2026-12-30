@@ -1,0 +1,333 @@
+{
+  "slug": "7bone-burger-co",
+  "legacySlug": null,
+  "name": "7Bone Burger Co",
+  "cuisine": "Burgers & Fast Food",
+  "cuisineSlug": "burgers-and-fast-food",
+  "subCuisines": [
+    "American Diner",
+    "Dry-Aged Smash Burgers",
+    "Buttermilk Fried Chicken"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£25",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "7Bone Burger Co Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "7Bone Burger Co UK menu & prices (2026): 20 American diner dishes from £4.95–£12.75 (avg main £12.01), Prince Charles, PBBJ, loaded fries, vegan burgers & thick shakes.",
+  "summary": "7Bone Burger Co is a cult UK American-style comfort food chain across southern England and the Midlands, famous for its dry-aged beef smash burgers, Dirty Spread, buttermilk fried chicken, loaded fries, and full plant-based burger range. Prices range from £4.95 to £12.75 (avg main £12.01).",
+  "stats": {
+    "totalItems": 20,
+    "totalSections": 4,
+    "minPrice": 4.95,
+    "maxPrice": 12.75,
+    "avgMainPrice": 12.01,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 9,
+    "veganCount": 4,
+    "gfCount": 0
+  },
+  "sections": [
+    {
+      "id": "dry-aged-beef-burgers",
+      "title": "Dry-Aged Beef Burgers",
+      "description": "Signature dry-aged beef burgers served in toasted buns, with optional gluten-free bun upgrade (+£0.75) or extra smashed patties (+£4.25).",
+      "items": [
+        {
+          "name": "Prince Charles",
+          "description": "7Bone's iconic bestseller: dry-aged beef patty, smoky bacon, melted American cheese, shredded iceberg, pickles, and signature Dirty Spread.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Ronald's Revenge",
+          "description": "Dry-aged beef, melted cheese, minced white onions, ketchup, American mustard, and pickles.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "PBBJ",
+          "description": "Dry-aged beef loaded with double crispy bacon, miso peanut butter, sweet chilli jam, and crispy onions.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Shuffle (Oklahoma Smash)",
+          "description": "Two onion-smashed beef patties with melted American cheese and tangy American mustard.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Triple B",
+          "description": "Dry-aged beef topped with blue cheese, bacon, sweet onion jam, blue cheese and truffle sauce, and shredded iceberg.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Classic Cheese",
+          "description": "Straight-up dry-aged beef patty with melted American cheese in a toasted burger bun.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "buttermilk-fried-chicken-and-plant-based",
+      "title": "Buttermilk Fried Chicken & Plant-Based Burgers",
+      "description": "Crunchy buttermilk fried chicken sandwiches and 7Bone's extensive vegan burger lineup mirroring its meat classics.",
+      "items": [
+        {
+          "name": "One Big Chicken",
+          "description": "Buttermilk fried chicken loaded with two crispy hash browns, cheese, chipotle ketchup, HP sauce, mayo, and shredded iceberg.",
+          "priceText": "£12.75",
+          "priceMin": 12.75,
+          "priceMax": 12.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Chicken Chicken Sandwich",
+          "description": "Crispy buttermilk fried chicken topped with garlic butter mayo, crushed coq skins, and shredded iceberg.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Dirty Linda",
+          "description": "Chicken-fried halloumi burger with melted cheese, crunchy slaw, and tamarind BBQ sauce.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        },
+        {
+          "name": "Plant-Based Prince Charles",
+          "description": "Vegan version of 7Bone's flagship burger with plant-based patty, facon, vegan cheese, shredded iceberg, pickles, and Dirty Spread.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V", "DF"],
+          "tags": ["vegan", "popular"]
+        },
+        {
+          "name": "Plant-Based PBBJ",
+          "description": "Plant-based patty topped with miso peanut butter, crispy onions, facon, and sweet chilli jam.",
+          "priceText": "£12.45",
+          "priceMin": 12.45,
+          "priceMax": 12.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V", "DF"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Plant-Based Chicken Chicken Sandwich",
+          "description": "Crispy fried plant-based CHKN fillet with vegan garlic butter mayo, crispy onions, and shredded lettuce.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V", "DF"],
+          "tags": ["vegan"]
+        }
+      ]
+    },
+    {
+      "id": "fries-tots-and-sides",
+      "title": "Loaded Fries, Tots & Sides",
+      "description": "Generous American-diner sides built for sharing, from paprika-seasoned fries and Portswood Poutine to chicken-fried halloumi and buttermilk tenders.",
+      "items": [
+        {
+          "name": "Seasoned Fries",
+          "description": "Crispy French fries dusted with 7Bone's signature paprika salt.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V", "DF"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Dirty Fries",
+          "description": "Seasoned fries loaded with Dirty Spread, shredded iceberg lettuce, and crispy bacon lardons.",
+          "priceText": "£7.45",
+          "priceMin": 7.45,
+          "priceMax": 7.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Portswood Poutine",
+          "description": "Seasoned fries smothered in rich braised beef gravy and squeaky cheese curds.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Chilli Cheese Fries",
+          "description": "Fries topped with all-steak chilli, cheese whizz, American mustard, and sliced jalapeños.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Fried Halloumi Fries",
+          "description": "Crispy buttermilk-battered halloumi fries served with smoky chipotle ketchup.",
+          "priceText": "£8.25",
+          "priceMin": 8.25,
+          "priceMax": 8.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        },
+        {
+          "name": "Truffle Mac & Cheese",
+          "description": "Creamy mac and cheese finished with aromatic truffle oil (add bacon for +£1.00).",
+          "priceText": "£6.85",
+          "priceMin": 6.85,
+          "priceMax": 6.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "shakes-and-sundaes",
+      "title": "Thick Shakes & Sundaes",
+      "description": "Indulgent diner milkshakes (with optional +25g protein boost for £1.25) and soft-serve sundaes.",
+      "items": [
+        {
+          "name": "Biscoff Thick Shake",
+          "description": "Creamy soft-serve milkshake blended with caramelised Lotus Biscoff biscuit and sauce.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Chocolate Fudge Brownie Sundae",
+          "description": "Soft-serve whippy ice cream layered with warm fudge brownie pieces and rich chocolate sauce.",
+          "priceText": "£4.95",
+          "priceMin": 4.95,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "vegan-and-juniors-menu",
+      "title": "Plant-Based Menu & Junior Meals",
+      "paragraphs": [
+        "7Bone stands out among UK burger chains by offering an almost 1-for-1 plant-based version of its core menu—including vegan Prince Charles, PBBJ, Ronald's Revenge, plant-based CHKN tenders (£6.95–£7.50), and vegan Chilli Cheese Fries (£8.75)."
+      ],
+      "bullets": [
+        "Juniors Menu (£6.95): Hamburger, cheeseburger, chicken burger, mini mac 'n' cheese, or vegan CHKN tenders served with fries or tater tots.",
+        "Gluten-Free Bun Upgrade: Available on burgers for +£0.75 (ask staff regarding fryer cross-contact for sides).",
+        "Click & Collect and Deliveroo: Available across all 10 UK sites."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much are burgers at 7Bone Burger Co?",
+      "answer": "Dry-aged beef burgers, buttermilk fried chicken sandwiches, and plant-based burgers at 7Bone range from £9.95 (Classic Cheese) to £12.75 (One Big Chicken and Donnie J Trump). Fries and loaded sides are priced separately from £4.95 to £8.75."
+    },
+    {
+      "question": "Does 7Bone have good vegan options?",
+      "answer": "Yes—7Bone has one of the largest vegan burger menus of any UK casual burger chain, offering plant-based versions of its Prince Charles, PBBJ, Ronald's Revenge, and Chicken Chicken burgers (£11.95–£12.75) alongside vegan Dirty Fries, Chilli Cheese Tots, and plant-based tenders."
+    },
+    {
+      "question": "Where are 7Bone Burger Co locations in the UK?",
+      "answer": "7Bone operates 10 UK locations: Southampton (Bedford Place), Bournemouth (Gervis Place), Portsmouth (Guildhall Walk), Brighton (Duke Street), Oxford (New Inn Hall Street), Reading (Milford Road), Newbury, Camberley, Coventry, and Northampton."
+    },
+    {
+      "question": "Do you need to book a table at 7Bone?",
+      "answer": "7Bone primarily operates on a relaxed walk-in basis across its diners, with Click & Collect and Deliveroo delivery available daily."
+    }
+  ],
+  "locations": {
+    "summary": "7Bone Burger Co operates 10 American-style burger diners across Southern England and the Midlands, including Southampton, Bournemouth, Brighton, Portsmouth, Oxford, Reading, Newbury, Camberley, Coventry, and Northampton.",
+    "branches": [
+      "7Bone Southampton: 29 Bedford Pl, Southampton SO15 2DG",
+      "7Bone Bournemouth: 9 Gervis Pl, Bournemouth BH1 2AN",
+      "7Bone Brighton: 33 Duke St, Brighton BN1 1AG",
+      "7Bone Portsmouth: 16 Guildhall Walk, Portsmouth PO1 2DD",
+      "7Bone Oxford: 35 New Inn Hall St, Oxford OX1 2DH"
+    ]
+  },
+  "relatedSlugs": [
+    "honest-burger",
+    "patty-and-bun",
+    "meatliquor"
+  ],
+  "sources": [
+    "https://7bone.co.uk/locations",
+    "https://menuspot.uk/menu/7bone/"
+  ]
+}

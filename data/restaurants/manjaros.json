@@ -1,0 +1,340 @@
+{
+  "slug": "manjaros",
+  "legacySlug": null,
+  "name": "Manjaros",
+  "cuisine": "Fried & Peri-Peri Chicken",
+  "cuisineSlug": "fried-and-peri-peri-chicken",
+  "subCuisines": [
+    "Afro-Caribbean Grill",
+    "Teesside Parmos",
+    "Halal Fusion"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£14–£26",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Manjaros Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Manjaros UK menu & prices (2026): 20 Afro-Caribbean & Parmo dishes from £1.00–£21.95 (avg main £15.51), Chicken Parmo, Waka Waka Chicken, Rasta Pasta, burgers & halal info.",
+  "summary": "Manjaros is a popular UK Afro-Caribbean fusion restaurant chain founded in Middlesbrough, famous for its signature Chicken Parmos, Waka Waka flame-grilled chicken, Rasta Pasta, and fiery Manjaros Sauce. Menu prices range from £1.00 for sauces to £21.95 for large parmos (avg main £15.51).",
+  "stats": {
+    "totalItems": 20,
+    "totalSections": 4,
+    "minPrice": 1,
+    "maxPrice": 21.95,
+    "avgMainPrice": 15.51,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": false,
+    "hasGlutenFree": false,
+    "vegetarianCount": 6,
+    "veganCount": 0,
+    "gfCount": 0
+  },
+  "sections": [
+    {
+      "id": "starters-and-wings",
+      "title": "Starters & Wings",
+      "description": "Bold Afro-Caribbean starters, chargrilled wings, and loaded fries designed for sharing or kicking off your meal.",
+      "items": [
+        {
+          "name": "Peppered Chicken Wings",
+          "description": "Crispy spiced chicken wings coated in Manjaros' signature peppered seasoning.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Chargrilled Chicken Wings",
+          "description": "Flame-grilled chicken wings basted in Afro-Caribbean spices.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": []
+        },
+        {
+          "name": "Manjaros Chicken Loaded Fries",
+          "description": "Seasoned fries topped with spiced chicken pieces, melted cheese, and signature Manjaros sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Sticks",
+          "description": "Golden fried halloumi cheese sticks served with dipping sauce.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        },
+        {
+          "name": "Flambé Lamb Chops",
+          "description": "Chargrilled halal lamb chops marinated in herbs and Afro-Caribbean spices, finished flambé-style.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": ["popular"]
+        }
+      ]
+    },
+    {
+      "id": "signature-parmos",
+      "title": "Signature Parmos",
+      "description": "Manjaros' legendary Teesside-meets-Caribbean Chicken Parmesans: breaded chicken escalope topped with creamy béchamel, melted cheddar, and signature sauces, served with chips and salad.",
+      "items": [
+        {
+          "name": "Original Chicken Parmo",
+          "description": "Classic crispy breaded chicken breast topped with rich béchamel sauce and melted cheese, served with chips and salad.",
+          "priceText": "£15.95–£20.95",
+          "priceMin": 15.95,
+          "priceMax": 20.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Hot Shot Chicken Parmo",
+          "description": "Manjaros' bestseller: crispy chicken parmo topped with spicy pepperoni, jalapeños, red onions, peppers, and chilli flakes.",
+          "priceText": "£16.95–£21.95",
+          "priceMin": 16.95,
+          "priceMax": 21.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": ["popular", "spicy"]
+        },
+        {
+          "name": "The Hong Kong Fuey Parmo",
+          "description": "Chicken parmo topped with sweet chilli chicken strips, peppers, and spring onions over béchamel and cheese.",
+          "priceText": "£16.95–£21.95",
+          "priceMin": 16.95,
+          "priceMax": 21.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": []
+        },
+        {
+          "name": "Tandoori Chicken Parmo",
+          "description": "Béchamel and melted cheese parmo loaded with spiced tandoori chicken pieces and red onions.",
+          "priceText": "£16.95–£21.95",
+          "priceMin": 16.95,
+          "priceMax": 21.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": ["spicy"]
+        }
+      ]
+    },
+    {
+      "id": "flame-grilled-mains-and-rasta-pasta",
+      "title": "Flame-Grilled Mains, Burgers & Rasta Pasta",
+      "description": "Afro-Caribbean grilled chicken, sizzling skewers, smash burgers, and Manjaros' famous Rasta Pasta and Rice.",
+      "items": [
+        {
+          "name": "Waka Waka Chicken",
+          "description": "Flame-grilled chicken breast marinated in Manjaros' signature spicy Afro-Caribbean sauce, served with chips or rice.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Creamy Caribbean Chicken Skewers",
+          "description": "Chargrilled chicken skewers served in a rich, mildly spiced creamy Caribbean sauce.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": []
+        },
+        {
+          "name": "Sizzling Chicken Fajitas",
+          "description": "Spiced strips of chicken served on a sizzling skillet with peppers, onions, warm tortillas, and dips.",
+          "priceText": "£17.95",
+          "priceMin": 17.95,
+          "priceMax": 17.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": []
+        },
+        {
+          "name": "Chicken Rasta Pasta",
+          "description": "Penne pasta tossed in a vibrant creamy Afro-Caribbean spiced sauce with grilled chicken, mixed peppers, and herbs.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Vegetarian Rasta Pasta",
+          "description": "Penne pasta cooked in Manjaros' creamy Caribbean spiced sauce with seasonal vegetables and peppers.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        },
+        {
+          "name": "Chicken Rasta Rice",
+          "description": "Fragrant spiced Caribbean rice pan-cooked with tender chicken strips and sweet peppers.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": []
+        },
+        {
+          "name": "'Our Guys' Smash Burger",
+          "description": "Double smashed beef patties layered with melted cheese, house relish, and salad in a toasted bun with fries.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["Halal"],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-desserts-and-drinks",
+      "title": "Sides, Sauces & Desserts",
+      "description": "Classic sides, iconic Manjaros dipping sauces, and indulgent desserts.",
+      "items": [
+        {
+          "name": "House Chips",
+          "description": "Generous portion of golden seasoned house chips.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        },
+        {
+          "name": "Manjaros Sauce",
+          "description": "Manjaros' famous tangy, spicy Afro-Caribbean house dipping sauce.",
+          "priceText": "£1.00",
+          "priceMin": 1,
+          "priceMax": 1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Sticky Toffee Pudding",
+          "description": "Warm date sponge drenched in rich toffee sauce, served with vanilla ice cream or custard.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        },
+        {
+          "name": "Manjaros Punch (Mocktail)",
+          "description": "Tropical Caribbean fruit punch mocktail blended fresh to order.",
+          "priceText": "£5.95",
+          "priceMin": 5.95,
+          "priceMax": 5.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "parmos-and-afro-caribbean-fusion",
+      "title": "What Makes Manjaros Famous?",
+      "paragraphs": [
+        "Born on Linthorpe Road in Middlesbrough, Manjaros blends Teesside's beloved Chicken Parmo with fiery African and Caribbean spices. Large Parmos (£20.95–£21.95) are famously huge and frequently shared between two diners."
+      ],
+      "bullets": [
+        "Halal Dining: All meat served across Manjaros UK restaurants is Halal, making it a favourite for family celebrations and group dining.",
+        "Lunchtime Wraps (Mon–Sat until 4pm): Crispy Chicken, Chicken Cajun, and Spicy Nacho Bean wraps are available at £9.95.",
+        "Kids Menu: Dedicated children's dishes including Kids Chicken Parmo (£7.95), Kid Smash Burger (£6.95), and Margherita Pizza (£6.95)."
+      ]
+    },
+    {
+      "id": "ordering-and-takeaway",
+      "title": "Dine-In, Express & Delivery",
+      "paragraphs": [
+        "Alongside full-service sit-down restaurants in Middlesbrough, Newcastle, Leeds, Darlington, Sunderland, and London Brick Lane, Manjaros operates Express takeaway branches and delivers via Uber Eats, Deliveroo, and Just Eat."
+      ],
+      "bullets": []
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a Chicken Parmo at Manjaros?",
+      "answer": "An Original Chicken Parmo costs £15.95 for a Regular or £20.95 for a Large. Speciality topped parmos including the Hot Shot, Hong Kong Fuey, Pepperoni, and Tandoori Chicken cost £16.95 (Regular) or £21.95 (Large)."
+    },
+    {
+      "question": "Is Manjaros Halal?",
+      "answer": "Yes, Manjaros serves Halal chicken, beef, and lamb across its UK restaurants. Note that some branches hold a full alcohol licence for draught beer and cocktails, while others focus on mocktails and soft drinks."
+    },
+    {
+      "question": "Does Manjaros have vegetarian or vegan options?",
+      "answer": "Manjaros has several vegetarian choices including Vegetarian Rasta Pasta (£11.95), Vegetarian Rasta Rice (£11.95), Halloumi Sticks (£6.95), and Margherita Pizza (£10.95). Dedicated vegan options are limited, so vegan diners should confirm ingredients with their branch."
+    },
+    {
+      "question": "Where are Manjaros restaurants located in the UK?",
+      "answer": "Manjaros has branches across the North East, Yorkshire, and London, including Middlesbrough (Linthorpe Road), Newcastle (Cross Street), Leeds (Burley Road), Darlington (Grange Road), Sunderland, Billingham, Ingleby Barwick, and London (Brick Lane)."
+    }
+  ],
+  "locations": {
+    "summary": "Manjaros operates restaurants and Express takeaways across North East England, Yorkshire, and London, anchored by its flagship Middlesbrough site.",
+    "branches": [
+      "Manjaros Middlesbrough (Original Flagship): 186-188 Linthorpe Rd, Middlesbrough TS1 3RF",
+      "Manjaros Newcastle: 10 Cross St, Newcastle upon Tyne NE1 4XE",
+      "Manjaros Leeds: 2 Burley Rd, Leeds LS3 1JR",
+      "Manjaros Darlington: Imperial Centre, Grange Rd, Darlington DL1 5NQ"
+    ]
+  },
+  "relatedSlugs": [
+    "nandos",
+    "pepes-piri-piri",
+    "roosters-piri-piri"
+  ],
+  "sources": [
+    "https://manjaros.co.uk/",
+    "https://themanjarosmenu.co.uk/"
+  ]
+}

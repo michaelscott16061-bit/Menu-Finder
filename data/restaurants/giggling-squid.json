@@ -1,0 +1,339 @@
+{
+  "slug": "giggling-squid",
+  "legacySlug": null,
+  "name": "Giggling Squid",
+  "cuisine": "Asian Street Food & Thai",
+  "cuisineSlug": "asian-street-food-and-thai",
+  "subCuisines": [
+    "Thai Tapas",
+    "Thai Curries & Noodles",
+    "Southeast Asian"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£16–£32",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Giggling Squid Menu, Prices & Calories UK (2026) | MenuFinder",
+  "metaDescription": "Giggling Squid UK menu & prices (2026): 20 Thai dishes from £3.95–£22.95 (avg main £16.37), Pad Thai, Sticky Chicken, Thai Tapas lunch sets, official calories & vegan options.",
+  "summary": "Giggling Squid is a vibrant UK Thai restaurant group with over 50 locations nationwide, celebrated for its botanical interiors, lunchtime Thai Tapas sets, and generous evening curries, noodles, and stir-fries. Menu prices range from £3.95 to £22.95 (avg main £16.37), with full UK calorie listings and dedicated vegan options.",
+  "stats": {
+    "totalItems": 20,
+    "totalSections": 4,
+    "minPrice": 3.95,
+    "maxPrice": 22.95,
+    "avgMainPrice": 16.37,
+    "avgCalories": 587,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 6,
+    "veganCount": 6,
+    "gfCount": 0
+  },
+  "sections": [
+    {
+      "id": "thai-tapas-lunch-sets",
+      "title": "Thai Tapas Lunch Sets",
+      "description": "Served daily from 12pm to 4pm, Giggling Squid's signature tapas lunch sets pair three Thai dishes with jasmine rice or noodles on one tray.",
+      "items": [
+        {
+          "name": "Forager Set",
+          "description": "Plant-based tapas set with Vegetable Green Curry, Crispy Fried Mushroom Salad with Cashews, Veg Spring Roll, and Jasmine Rice.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "736 kcal",
+          "calories": 736,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan", "lunch"]
+        },
+        {
+          "name": "Amber Honey Set",
+          "description": "Crispy Honey Duck, Chicken Cashew Stir Fry, Veg Spring Roll, and Jasmine Rice.",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "835 kcal",
+          "calories": 835,
+          "dietary": [],
+          "tags": ["popular", "lunch"]
+        },
+        {
+          "name": "Scrummy Set",
+          "description": "Caramelised Pork Belly, Spring Roll, Chicken Thai Red Curry, and Jasmine Rice.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "936 kcal",
+          "calories": 936,
+          "dietary": [],
+          "tags": ["lunch"]
+        },
+        {
+          "name": "Melt in Mouth Set",
+          "description": "Prawn Paneang Curry, Chicken Satay, Jicama Salad, and Jasmine Rice.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "792 kcal",
+          "calories": 792,
+          "dietary": [],
+          "tags": ["lunch"]
+        }
+      ]
+    },
+    {
+      "id": "nibbles-starters-and-sharers",
+      "title": "Nibbles, Starters & Sharing Platters",
+      "description": "Thai street food starters, skewers, and sharing platters designed for the centre of the table.",
+      "items": [
+        {
+          "name": "Prawn Crackers",
+          "description": "Crisp prawn crackers served with homemade sweet chilli dipping sauce.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "203 kcal",
+          "calories": 203,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chilli Chickpeas",
+          "description": "Crispy fried chickpeas dusted with aromatic Thai chilli seasoning.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "436 kcal",
+          "calories": 436,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Salt & Pepper Squid",
+          "description": "Giggling Squid's most famous starter: tender juicy squid in a light, crunchy golden salt and pepper coating.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "390 kcal",
+          "calories": 390,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Moo Ping",
+          "description": "Smoked, juicy chargrilled pork skewers served with a spicy tamarind dipping sauce.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "402 kcal",
+          "calories": 402,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Chicken Satay",
+          "description": "Marinated grilled chicken skewers served with pickled vegetables and rich peanut satay sauce.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "423 kcal",
+          "calories": 423,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Veg Spring Rolls",
+          "description": "Crispy vegetable spring rolls served with homemade sweet chilli sauce.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "285 kcal",
+          "calories": 285,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Street Food Sharer",
+          "description": "Sharing platter for two featuring Moo Ping Pork Skewers, Salt & Pepper Squid, Spring Rolls, and Thai Crispy Chicken Wings.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "434 kcal",
+          "calories": 434,
+          "dietary": [],
+          "tags": ["sharing"]
+        },
+        {
+          "name": "Bangkok Bites",
+          "description": "Sharing platter with Yummy Duck Spring Rolls, Golden Money Bags, Crispy Slow-Cooked Beef, and Spicy Popcorn Chicken.",
+          "priceText": "£22.95",
+          "priceMin": 22.95,
+          "priceMax": 22.95,
+          "caloriesText": "379 kcal",
+          "calories": 379,
+          "dietary": [],
+          "tags": ["sharing"]
+        }
+      ]
+    },
+    {
+      "id": "noodles-and-stir-fries",
+      "title": "Noodles & Stir Fries",
+      "description": "Wok-fried Thai noodle classics and bold sharing stir-fries made fresh to order.",
+      "items": [
+        {
+          "name": "Chicken Pad Thai",
+          "description": "Classic wok-fried rice noodles with tender chicken, egg, bean sprouts, tamarind sauce, and crushed peanuts.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "1076 kcal",
+          "calories": 1076,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Vegan Pad Thai",
+          "description": "Plant-based rice noodles stir-fried with vegetables, sweet-tangy tamarind sauce, soya, and crushed peanuts.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "970 kcal",
+          "calories": 970,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Chicken Drunken Noodles (Pad Kee Mao)",
+          "description": "Flat rice noodles wok-tossed with chicken, coconut tips, fiery chilli, and green peppercorns.",
+          "priceText": "£14.95",
+          "priceMin": 14.95,
+          "priceMax": 14.95,
+          "caloriesText": "948 kcal",
+          "calories": 948,
+          "dietary": [],
+          "tags": ["spicy"]
+        },
+        {
+          "name": "Sticky Chicken",
+          "description": "Bite-sized crispy chicken tossed in a sweet, glossy sticky glaze—one of Giggling Squid's top-selling dishes.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "567 kcal",
+          "calories": 567,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Yellow Noodle Tamarind Duck",
+          "description": "Crispy duck leg served on a bed of turmeric yellow noodles drizzled with tamarind ginger sauce.",
+          "priceText": "£18.95",
+          "priceMin": 18.95,
+          "priceMax": 18.95,
+          "caloriesText": "520 kcal",
+          "calories": 520,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pak Choi & Tenderstems",
+          "description": "Fresh pak choi and Tenderstem broccoli stir-fried with sliced red chilli, crushed garlic, and house stir-fry sauce.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "228 kcal",
+          "calories": 228,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        }
+      ]
+    },
+    {
+      "id": "classic-thai-curries",
+      "title": "Classic Thai Curries",
+      "description": "Aromatic slow-simmered coconut curries served with a choice of chicken, beef, lamb, prawns, or vegetables.",
+      "items": [
+        {
+          "name": "Thai Green Curry",
+          "description": "Fragrant green chilli and coconut milk curry with aubergine, bamboo shoots, sweet basil, and choice of chicken or vegetables.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Massaman Curry",
+          "description": "Rich, gently spiced Southern Thai coconut curry with tender meat, potatoes, onions, and roasted peanuts.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "lunch-tapas-and-kids-dining",
+      "title": "Thai Tapas Lunch Sets & Family Dining",
+      "paragraphs": [
+        "Giggling Squid's lunchtime Thai Tapas Sets (12pm–4pm) are among the best-value casual dining deals on the UK high street, combining three dishes and jasmine rice or noodles for £13.95–£17.95."
+      ],
+      "bullets": [
+        "Build-Your-Own Kids Tapas Set: Mild Thai choices including Spring Rolls, Sticky Chicken, Mild Chicken or Veg Massaman Curry, and Jasmine Rice.",
+        "Takeaway Bundles: Deliveroo and Click & Collect bundles such as Squid Saver for 1 (£24.95) and Giggling Favourites for 2 (£49.95)."
+      ]
+    },
+    {
+      "id": "allergens-and-dietary-info",
+      "title": "Vegan & Allergen Guidance",
+      "paragraphs": [
+        "Giggling Squid's digital menu includes interactive allergen filters and full UK calorie counts. Vegan diners have strong options across every section, including the Forager Lunch Set, Vegan Pad Thai, Tamarind Mushrooms & Greens, and Vegetable Thai Green Curry."
+      ],
+      "bullets": []
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much are Giggling Squid's Thai Tapas lunch sets?",
+      "answer": "Giggling Squid's Thai Tapas Lunch Sets are served from 12pm to 4pm and range from £13.95 (Scrummy Set) to £17.95 (Sea Breeze Set and Big Wallet Set), each including three Thai dishes plus jasmine rice or noodles."
+    },
+    {
+      "question": "Does Giggling Squid have vegan options?",
+      "answer": "Yes. Giggling Squid offers a wide selection of vegan dishes including the Forager Lunch Set (£14.95), Vegan Pad Thai (£14.95), Veg Spring Rolls (£7.95), Chilli Chickpeas (£3.95), and Vegetable Thai Green Curry."
+    },
+    {
+      "question": "What is the most popular dish at Giggling Squid?",
+      "answer": "Salt & Pepper Squid (£9.95), Sticky Chicken (£16.95), Chicken Pad Thai (£14.95), and Moo Ping pork skewers (£7.95) are consistently the restaurant's top-selling dishes across UK branches."
+    },
+    {
+      "question": "How many Giggling Squid restaurants are in the UK?",
+      "answer": "Giggling Squid operates over 50 restaurants across England and Wales, including London (Wimbledon, Kingston, Chiswick), Brighton, Bath, Cambridge, Oxford, Cardiff, Leeds, Norwich, Guildford, and Bristol."
+    }
+  ],
+  "locations": {
+    "summary": "Giggling Squid operates over 50 Thai restaurants across England and Wales, covering major cities and market towns from Brighton and Bath to Cambridge, Leeds, Cardiff, and London.",
+    "branches": [
+      "Giggling Squid Brighton (Original): 11 Market St, Brighton BN1 1HH",
+      "Giggling Squid Cambridge: 53-54 Wheeler St, Cambridge CB2 3QB",
+      "Giggling Squid Bath: 15-16 Saw Close, Bath BA1 1EY",
+      "Giggling Squid Cardiff St David's: 15-17 The Hayes, St David's, Cardiff CF10 1GA"
+    ]
+  },
+  "relatedSlugs": [
+    "rosas-thai",
+    "zaap-thai",
+    "banana-tree"
+  ],
+  "sources": [
+    "https://www.gigglingsquid.com/menu/",
+    "https://www.gigglingsquid.com/menu/cambridge"
+  ]
+}

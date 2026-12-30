@@ -1,0 +1,348 @@
+{
+  "slug": "amazonico",
+  "legacySlug": null,
+  "name": "Amazónico London",
+  "cuisine": "Steakhouses & American BBQ",
+  "cuisineSlug": "steakhouses-and-american-bbq",
+  "subCuisines": [
+    "Latin American Grill",
+    "Mayfair Steakhouse",
+    "Sushi & Nikkei"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£85–£140",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Amazónico London Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Amazónico London (Berkeley Square, Mayfair) menu with 16 dishes, verified GBP prices (£10.00–£110.00), Argentinian & Wagyu steaks, ceviche, sushi & lunch deals.",
+  "summary": "Amazónico London is the glamorous rainforest-themed Latin American restaurant, open-fire grill, and jazz lounge at 10 Berkeley Square in Mayfair. Blending Brazilian rodizio, Peruvian Nikkei sushi, and Mediterranean flair, the 2026 menu showcases charcoal-grilled steaks like Argentinian Ojo de Bife (£38.00), Entraña skirt steak (£46.00), and Westholme Wagyu Rib Eye (£86.00), alongside Tequeños (£16.00), Arroz Chaufa (£26.00), and weekday set lunches from £49.00.",
+  "stats": {
+    "totalItems": 16,
+    "totalSections": 4,
+    "minPrice": 10,
+    "maxPrice": 110,
+    "avgMainPrice": 35.13,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 7,
+    "veganCount": 3,
+    "gfCount": 12
+  },
+  "sections": [
+    {
+      "id": "salads-bites-and-raw",
+      "title": "Salads, Bites & Raw Bar",
+      "description": "Amazonian small plates, tropical salads, and Peruvian-Japanese raw dishes.",
+      "items": [
+        {
+          "name": "Ensalada Amazónica",
+          "description": "Fresh mango, ripe avocado, confit tomato, and zesty kalamansi citrus dressing.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Cremoso (Smoked Burrata)",
+          "description": "Smoked Pugliese burrata with pickled beetroots and yuzu-miso cream.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tequeños",
+          "description": "Crisp Venezuelan fried cheese pastry sticks served with avocado-coriander dip.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hamachi Tiradito",
+          "description": "Thinly sliced yellowtail sashimi dressed with passionfruit leche de tigre and chilli.",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charcoal-grilled-meats",
+      "title": "Carnes a la Parrilla (Charcoal Grill)",
+      "description": "Prime South American and Wagyu cuts seared over open wood and charcoal fire.",
+      "items": [
+        {
+          "name": "Ojo de Bife (Argentinian Rib Eye 250g)",
+          "description": "Grass-fed Argentinian beef rib eye grilled over charcoal and served with chimichurri.",
+          "priceText": "£38.00",
+          "priceMin": 38,
+          "priceMax": 38,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Entraña (Marinated Skirt Steak 250g)",
+          "description": "Prime Argentinian skirt steak chargrilled medium-rare for intense smoky flavour.",
+          "priceText": "£46.00",
+          "priceMin": 46,
+          "priceMax": 46,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Wagyu Ojo de Bife (300g)",
+          "description": "Heavily marbled Westholme Wagyu rib eye grilled over open embers.",
+          "priceText": "£86.00",
+          "priceMin": 86,
+          "priceMax": 86,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Picantón Caipira (250g)",
+          "description": "Spatchcocked baby chicken marinated in Latin herbs and chargrilled.",
+          "priceText": "£30.00",
+          "priceMin": 30,
+          "priceMax": 30,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "seafood-and-wok",
+      "title": "Seafood & Amazonian Wok",
+      "description": "Line-caught fish, grilled shellfish, and Peruvian-Chinese wok classics.",
+      "items": [
+        {
+          "name": "Arroz Chaufa",
+          "description": "Peruvian wok-fried red, black, and white whole-grain rice with grilled duck breast and crispy fried egg.",
+          "priceText": "£26.00",
+          "priceMin": 26,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Seco de Hongos",
+          "description": "Seasonal wild mushrooms braised in aromatic vegetable jus with egg yolk.",
+          "priceText": "£23.00",
+          "priceMin": 23,
+          "priceMax": 23,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Merluza (Chilean Sea Bass)",
+          "description": "Roasted Chilean sea bass glazed with kalamansi, tamarillo, and sweet pepper sauce.",
+          "priceText": "£44.00",
+          "priceMin": 44,
+          "priceMax": 44,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Rodaballo (Line-Caught Turbot 500g)",
+          "description": "Whole line-caught turbot tronçon chargrilled over embers for sharing.",
+          "priceText": "£110.00",
+          "priceMin": 110,
+          "priceMax": 110,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-desserts",
+      "title": "Sides, Desserts & Set Menus",
+      "description": "Chargrilled sides, theatrical Mayfair desserts, and weekday lunch offers.",
+      "items": [
+        {
+          "name": "Brócoli y Zanahoria",
+          "description": "Chargrilled tenderstem broccoli and baby carrots with spicy panela truffle dressing.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Ensalada Mixta",
+          "description": "Crisp mixed green leaves with cherry tomatoes and fresh orange segments.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate Fondant with Avocado Ice Cream",
+          "description": "Molten South American dark chocolate fondant served in a heated stone with creamy avocado ice cream.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Weekday Set Lunch (3 Dishes + Champagne)",
+          "description": "Monday to Friday 12:00 PM–3:00 PM three-dish set menu including a complimentary glass of Veuve Clicquot.",
+          "priceText": "£49.00",
+          "priceMin": 49,
+          "priceMax": 49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Dress Code, Live Jazz & Weekend Asado at Amazónico",
+      "body": "Amazónico London enforces a smart-elegant dress code (no sportswear or flip-flops) and features live jazz, bossa nova, and DJ sets every night until 1:00 AM–3:00 AM. For daytime dining, the Saturday–Sunday Weekend Asado menu (12:00 PM–4:00 PM) and the £49.00 Monday–Friday set lunch offer the most accessible ways to experience Berkeley Square's rainforest dining room."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does dinner at Amazónico London cost per person?",
+      "answer": "An à la carte dinner at Amazónico London typically costs £85–£140+ per person including starters (£16–£24), charcoal-grilled steaks or seafood (£30–£86), sides (£10–£11), cocktails, and service charge. Weekday set lunches start at £49 per person."
+    },
+    {
+      "question": "What is the dress code at Amazónico London?",
+      "answer": "Amazónico operates a smart-elegant dress code. Tailored casual wear and evening attire are welcomed, while gym wear, flip-flops, and beachwear are not permitted."
+    },
+    {
+      "question": "Does Amazónico London serve sushi as well as steaks?",
+      "answer": "Yes. Amazónico features a dedicated Peruvian-Japanese sushi counter ('Japazónico') serving tiraditos, ceviches, nigiri, and maki rolls alongside its charcoal steakhouse grill."
+    },
+    {
+      "question": "Where is Amazónico London located and what are its hours?",
+      "answer": "Amazónico is located at 10 Berkeley Square, Mayfair, London, W1J 6BR (nearest Tube: Green Park or Bond Street). It opens daily from 12:00 PM until 1:00 AM (Mon–Tue), 3:00 AM (Wed–Sat), and midnight (Sun)."
+    }
+  ],
+  "locations": {
+    "summary": "Amazónico operates its sole UK flagship on Berkeley Square in Mayfair, London (part of the international Grupo Paraguas hospitality brand with venues in Madrid, Dubai, and Monte Carlo).",
+    "branches": [
+      "10 Berkeley Square, Mayfair, London, W1J 6BR — Flagship rainforest dining room, sushi bar, cocktail lounge, and late-night club."
+    ]
+  },
+  "relatedSlugs": [
+    "gaucho",
+    "hawksmoor",
+    "smith-and-wollensky",
+    "blacklock"
+  ],
+  "sources": [
+    "https://www.amazonicorestaurant.com/london/",
+    "https://www.amazonicorestaurant.com/london/menus/",
+    "https://guide.michelin.com/tr/en/greater-london/london/restaurant/amazonico"
+  ]
+}

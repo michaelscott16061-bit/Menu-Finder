@@ -1,0 +1,321 @@
+{
+  "slug": "angry-crab-shack",
+  "legacySlug": null,
+  "name": "Angry Crab Shack",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Cajun Seafood Boil",
+    "American Casual Dining",
+    "Shellfish & Grills"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£30–£55",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Angry Crab Shack UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Angry Crab Shack London menu with 16 dishes, verified GBP prices (£4.50–£200.00), Snow Crab boils, King Crab, Mix Bags, Cajun fries & Soho/Borough Yards info.",
+  "summary": "Angry Crab Shack is the Arizona-born Asian-Cajun seafood boil chain trading in London across Leicester Square/Soho (Rupert Street) and Borough Yards near Borough Market. Diners don bibs and gloves to dig into table-dumped bags of snow crab (£43.00), king crab (£75.00), whole lobster (£60.00), head-on shrimp (£24.00), and sharing Mix Bags (£30.00–£200.00) tossed in signature garlic butter, Cajun, or Trifecta sauces at six spice levels.",
+  "stats": {
+    "totalItems": 16,
+    "totalSections": 4,
+    "minPrice": 4.5,
+    "maxPrice": 200,
+    "avgMainPrice": 46.5,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 2,
+    "veganCount": 2,
+    "gfCount": 8
+  },
+  "sections": [
+    {
+      "id": "seafood-boil-bags",
+      "title": "Build-Your-Own Seafood Boil",
+      "description": "Priced per 1/2 kg (weighed before cooking) or whole shellfish, tossed in your choice of Cajun, Garlic, Lemon Pepper, or Trifecta sauce and spice level.",
+      "items": [
+        {
+          "name": "1/2 KG Snow Crab Clusters",
+          "description": "Sweet snow crab leg clusters steamed and tossed in your choice of signature Asian-Cajun boil sauce.",
+          "priceText": "£43.00",
+          "priceMin": 43,
+          "priceMax": 43,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "1/2 KG King Crab Cluster",
+          "description": "Meaty Alaskan king crab legs cooked in your chosen house boil sauce and spice level.",
+          "priceText": "£75.00",
+          "priceMin": 75,
+          "priceMax": 75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "1 Whole Lobster",
+          "description": "Fresh whole lobster (approx. 750g) boiled to order and drenched in your chosen sauce.",
+          "priceText": "£60.00",
+          "priceMin": 60,
+          "priceMax": 60,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "1 Brown Crab",
+          "description": "Fresh whole live-delivered UK brown crab steamed in your choice of signature boil sauce.",
+          "priceText": "£33.01",
+          "priceMin": 33.01,
+          "priceMax": 33.01,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "1/2 KG Head-On Shrimp",
+          "description": "Shell-on jumbo prawns boiled and coated in rich Cajun-garlic sauce.",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "1/2 KG Naked Shrimp",
+          "description": "Peeled shrimp tossed in your chosen boil sauce for easy, shell-free eating.",
+          "priceText": "£26.00",
+          "priceMin": 26,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "1/2 KG Blue Mussels",
+          "description": "Steamed blue mussels bathed in aromatic Asian-Cajun boil sauce.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "1/2 KG Scallops",
+          "description": "Plump scallops cooked in your choice of garlic butter, Cajun, or Trifecta sauce.",
+          "priceText": "£29.00",
+          "priceMin": 29,
+          "priceMax": 29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "mix-bags-and-combos",
+      "title": "Mix Bags & Group Combos",
+      "description": "Pre-built seafood boil bundles with corn on the cob, baby potatoes, and soppin' bread.",
+      "items": [
+        {
+          "name": "Solo Wave",
+          "description": "Individual boil combo with 250g green mussels, 250g naked shrimp, edamame or corn, and French fries.",
+          "priceText": "£30.00",
+          "priceMin": 30,
+          "priceMax": 30,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Double Catch",
+          "description": "Sharing bag for two with 1 whole brown crab, 500g blue mussels, 250g naked shrimp, 2 corn cobs, 4 potatoes, and soppin' bread.",
+          "priceText": "£65.00",
+          "priceMin": 65,
+          "priceMax": 65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Shrimp & Crab Combo",
+          "description": "1kg snow crab clusters, 250g head-on shrimp, 500g naked shrimp, 2 corn cobs, 4 potatoes, and soppin' bread.",
+          "priceText": "£110.00",
+          "priceMin": 110,
+          "priceMax": 110,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Special Family Feast",
+          "description": "Group boil for 3–4 people: 1 whole lobster, 1 whole brown crab, 750g head-on shrimp, 750g snow crab legs, 4 XL tiger prawns, 4 corn cobs, 8 potatoes, and 2 breads.",
+          "priceText": "£200.00",
+          "priceMin": 200,
+          "priceMax": 200,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appetizers-and-fried-bites",
+      "title": "Appetizers & Fried Bites",
+      "description": "Crispy Cajun starters and non-seafood options.",
+      "items": [
+        {
+          "name": "Calamari",
+          "description": "Lightly battered crispy squid rings served with cocktail sauce and fresh lemon.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Chicken Tenders",
+          "description": "Crispy golden buttermilk chicken strips ideal for sharing or land-lovers.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-add-ons",
+      "title": "Sides & Add-Ons",
+      "description": "Seasoned fries and fresh accompaniments for your boil.",
+      "items": [
+        {
+          "name": "Cajun or Lemon Pepper Fries",
+          "description": "Crisp skin-on fries dusted with house Cajun or zesty lemon pepper seasoning.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sweet Potato Fries",
+          "description": "Crispy sweet potato fries served hot as a side or starter.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "How the Seafood Boil Works at Angry Crab Shack London",
+      "body": "Ordering follows four steps: pick your seafood by the half-kilo or choose a Mix Bag, select your signature sauce (such as Trifecta, a blend of Cajun, garlic, and lemon pepper), choose your spice level from No Spice to Scorching, and add boil extras like corn on the cob, baby potatoes, or soppin' bread. Tables are lined with butcher paper and every diner gets a bib and gloves."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does Angry Crab Shack London cost per person?",
+      "answer": "Expect to spend around £30–£55 per person depending on your shellfish choice. Individual Solo Wave combos start at £30.00, half-kilo shrimp or mussel boils run £18.00–£26.00, and snow crab or lobster feasts push bills toward £50–£65 per head."
+    },
+    {
+      "question": "Where are Angry Crab Shack's UK locations?",
+      "answer": "Angry Crab Shack operates two London restaurants: Leicester Square / Soho at 19a Rupert Street (W1D 7PA) and Borough Yards at Arch 230, Bank End (SE1 9AD), right beside Borough Market."
+    },
+    {
+      "question": "Does Angry Crab Shack serve non-seafood options?",
+      "answer": "Yes. Alongside its shellfish boils, the London menu includes chicken wings (£6.00), chicken tenders (£8.50), mozzarella sticks (£10.00), Cajun fries (£4.50), sweet potato fries (£6.00), and house salad (£5.00)."
+    },
+    {
+      "question": "Are Angry Crab Shack seafood boils gluten-free?",
+      "answer": "Most plain shellfish boils (snow crab, king crab, lobster, shrimp, mussels, scallops) are naturally gluten-free when ordered without bread or breaded sides, though guests with severe allergies should confirm sauce ingredients with staff as fryers and kitchen surfaces handle gluten."
+    }
+  ],
+  "locations": {
+    "summary": "Angry Crab Shack operates two central London restaurants in Soho/Leicester Square and Borough Yards, both open daily from 12:00 PM (until 9:00 PM Mon–Thu, 9:30 PM Fri–Sat, and 8:00 PM Sun), with dine-in, takeaway, and delivery via Deliveroo and Uber Eats.",
+    "branches": [
+      "19a Rupert Street, Soho / Leicester Square, London, W1D 7PA — Original UK flagship in the West End.",
+      "Arch 230, Borough Yards, Bank End, London, SE1 9AD — Railway-arch dining room steps from Borough Market."
+    ]
+  },
+  "relatedSlugs": [
+    "big-easy",
+    "red-dog-saloon",
+    "tgi-fridays",
+    "hard-rock-cafe"
+  ],
+  "sources": [
+    "https://angrycrabshack.co.uk/",
+    "https://angrycrabshack.co.uk/find-locations/",
+    "https://deliveroo.co.uk/menu/london/leicester-square/angry-crab-shack"
+  ]
+}

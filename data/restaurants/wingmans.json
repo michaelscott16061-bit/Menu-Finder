@@ -1,0 +1,381 @@
+{
+  "slug": "wingmans",
+  "legacySlug": null,
+  "name": "Wingmans",
+  "cuisine": "Fried & Peri-Peri Chicken",
+  "cuisineSlug": "fried-and-peri-peri-chicken",
+  "subCuisines": [
+    "Chicken Wings",
+    "Fried Chicken",
+    "American Comfort Food"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£28",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Wingmans Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Explore the latest Wingmans London menu with 19 dishes from £1.50 to £34.95, including award-winning Buffalo and Shanghai Oriental wings, burgers & sides.",
+  "summary": "Wingmans is London's multi-award-winning gourmet chicken wing restaurant on Old Compton Street in Soho, famed for crispy double-cooked Halal chicken wings, loaded buttermilk burgers, and indulgent American-style sides. Signature 8-piece wing portions cost £10.65–£12.00 across bold flavours like Shanghai Oriental, Buffalo, Jamaican'Me Crazy, and K-Town Peanut Butter Crunch, alongside Truffle Mac & Cheese with slow-cooked beef (£12.00–£14.00) and sharing feasts up to £34.95.",
+  "sections": [
+    {
+      "id": "signature-wings-and-specials",
+      "title": "Signature Wings & Specials",
+      "description": "Award-winning crispy chicken wings tossed in house-made glazes and rubs, plus a crispy cauliflower vegetarian alternative.",
+      "items": [
+        {
+          "name": "Wingmans Buffalo Wings (8 pcs)",
+          "description": "Crispy chicken wings tossed in tangy house Buffalo sauce, served with blue cheese dip and celery.",
+          "priceText": "£10.65–£11.50",
+          "priceMin": 10.65,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Shanghai Oriental Wings (8 pcs)",
+          "description": "Award-winning wings glazed in a sweet and sticky soy, sesame, and ginger Oriental sauce.",
+          "priceText": "£11.00–£12.00",
+          "priceMin": 11,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Award Winner"
+          ]
+        },
+        {
+          "name": "Jamaican'Me Crazy Wings (8 pcs)",
+          "description": "Extra-hot carnival-inspired scotch bonnet and jerk-spiced crispy chicken wings.",
+          "priceText": "£11.00–£12.00",
+          "priceMin": 11,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Extra Hot"
+          ]
+        },
+        {
+          "name": "K-Town Peanut Butter Crunch Wings (8 pcs)",
+          "description": "Wings drenched in gochujang peanut butter drizzle with chilli lime mayo, crushed peanuts, and seaweed chilli shake.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Special"
+          ]
+        },
+        {
+          "name": "Truffalo Wings (8 pcs)",
+          "description": "Crispy wings coated in Wingmans signature truffle-infused Buffalo glaze and parmesan.",
+          "priceText": "£12.00",
+          "priceMin": 12,
+          "priceMax": 12,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Shanghai Cauliflower Wings",
+          "description": "Crispy fried cauliflower florets tossed in Wingmans signature Shanghai Oriental sauce.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chicken-burgers-and-strips",
+      "title": "Chicken Burgers & Boneless Strips",
+      "description": "Crispy fried Halal chicken breast burgers in brioche buns and jumbo boneless tenders tossed in house sauces.",
+      "items": [
+        {
+          "name": "Classic OG Chicken Burger",
+          "description": "Crispy fried chicken thigh with American cheese, shredded lettuce, MSG pickles, and house ranch.",
+          "priceText": "£9.95–£11.00",
+          "priceMin": 9.95,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Buffalo OG Chicken Burger",
+          "description": "Crispy chicken burger dipped in spicy Buffalo glaze with blue cheese dressing and crunchy slaw.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Buffalo Ranch Boneless Strips",
+          "description": "Jumbo crispy boneless chicken strips coated in Buffalo sauce and creamy house ranch.",
+          "priceText": "£10.00–£11.25",
+          "priceMin": 10,
+          "priceMax": 11.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Boneless"
+          ]
+        },
+        {
+          "name": "Hot Honey BBQ Sizzle Strips",
+          "description": "Crispy boneless chicken strips glazed in smoky BBQ sauce and sweet-heat hot honey.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Boneless"
+          ]
+        },
+        {
+          "name": "Miso Naughty Chicken Bites",
+          "description": "XL portion of golden boneless chicken bites drizzled with spiced maple and miso butter, togarashi, and lime.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-sharers",
+      "title": "Loaded Sides & Sharers",
+      "description": "American comfort sides, loaded tots, and dipping pots built to pair with wings.",
+      "items": [
+        {
+          "name": "Truffle Mac & Cheese w/ Slow Cooked Beef",
+          "description": "12-hour slow-cooked Halal beef topped with homemade truffle mac and cheese and toasted garlic breadcrumbs.",
+          "priceText": "£12.00–£14.00",
+          "priceMin": 12,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Halloumi Nugz",
+          "description": "Crispy fried halloumi bites drizzled with hot honey, roasted garlic mayo, and pickled chilli.",
+          "priceText": "£8.75",
+          "priceMin": 8.75,
+          "priceMax": 8.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Loaded Salt N'Peppa Tots",
+          "description": "Crispy potato tots tossed in salt and pepper seasoning with chilli, spring onion, and sauce drizzle.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tajin Garlic Butter Corn Cob",
+          "description": "Mini corn on the cobs brushed in garlic butter with zesty Tajin seasoning and fresh lime.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "House Dipping Sauces (2oz)",
+          "description": "Choice of House Ranch, Blue Cheese, Buffalo, Hot Honey, BBQ, or Shanghai dipping pot.",
+          "priceText": "£1.50–£1.75",
+          "priceMin": 1.5,
+          "priceMax": 1.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "bundles-and-desserts",
+      "title": "Meal Deals & Desserts",
+      "description": "Value wing combos for one or two plus warm baked cookie dough desserts.",
+      "items": [
+        {
+          "name": "Wings N' Strips Meal",
+          "description": "One portion of signature wings, jumbo boneless strips, seasoned fries, and a dipping sauce.",
+          "priceText": "£19.95",
+          "priceMin": 19.95,
+          "priceMax": 19.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Meal Deal"
+          ]
+        },
+        {
+          "name": "Wingmans Feast for 2",
+          "description": "Two portions of signature wings, one portion of jumbo boneless strips, two fries, and two dipping sauces.",
+          "priceText": "£34.95",
+          "priceMin": 34.95,
+          "priceMax": 34.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharer for 2"
+          ]
+        },
+        {
+          "name": "Royal Cookie Crumble",
+          "description": "Freshly baked white and milk chocolate cookie dough topped with crispy Nutella rice, salted caramel ice cream, and Biscoff crumb.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Dessert"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Is Wingmans Soho Halal?",
+      "answer": "Yes, Wingmans uses Halal-certified chicken and beef across its core wing, strip, burger, and Truffle Mac & Cheese dishes. However, the Soho restaurant also serves alcohol and selected pork items (such as pork belly bites), so diners seeking a strictly alcohol- and pork-free environment should check before ordering."
+    },
+    {
+      "question": "How much do wings cost at Wingmans London?",
+      "answer": "Signature 8-piece chicken wing portions at Wingmans Soho typically cost between £10.65 and £12.00 depending on the glaze, while the Wings N’ Strips Meal is £19.95 and the Feast for 2 is £34.95."
+    },
+    {
+      "question": "Where is Wingmans located in London?",
+      "answer": "Wingmans flagship dine-in restaurant is located at 29-31 Old Compton Street, Soho, London W1D 5JS, a short walk from Leicester Square and Tottenham Court Road stations. Its original Kilburn High Road branch closed in 2026."
+    },
+    {
+      "question": "Does Wingmans have vegetarian options?",
+      "answer": "Yes. Vegetarians can order the Shanghai Cauliflower Wings (£11.00), Halloumi Nugz (£8.75), Tajin Garlic Butter Corn Cob (£6.50), Loaded Tots (£6.95), and Royal Cookie Crumble (£7.50)."
+    }
+  ],
+  "locations": {
+    "summary": "Wingmans operates its flagship dine-in restaurant and cocktail bar in Central London at 29-31 Old Compton Street, Soho, London W1D 5JS (open Mon–Thu 12pm–11pm, Fri–Sat 12pm–midnight, Sun 12pm–10:30pm), with click-and-collect and London delivery via Deliveroo and Uber Eats. Its original Kilburn site closed in 2026.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "wingstop",
+    "popeyes",
+    "slim-chickens",
+    "mother-clucker"
+  ],
+  "sources": [
+    "https://shop.wingmans.co.uk/",
+    "https://www.thefork.co.uk/restaurant/wingmans-soho-r817145/menu"
+  ],
+  "stats": {
+    "totalItems": 19,
+    "totalSections": 4,
+    "minPrice": 1.5,
+    "maxPrice": 34.95,
+    "avgMainPrice": 11.86,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": false,
+    "hasGlutenFree": true,
+    "vegetarianCount": 6,
+    "veganCount": 0,
+    "gfCount": 3
+  }
+}

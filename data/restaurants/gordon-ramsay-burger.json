@@ -1,0 +1,292 @@
+{
+  "slug": "gordon-ramsay-burger",
+  "legacySlug": null,
+  "name": "Gordon Ramsay Burger",
+  "cuisine": "Burgers & Fast Food",
+  "cuisineSlug": "burgers-and-fast-food",
+  "subCuisines": [
+    "Luxury Burgers",
+    "Gourmet Shakes",
+    "American Grill"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£40–£75",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Gordon Ramsay Burger UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the Gordon Ramsay Burger Harrods London menu with 14 items, verified GBP prices (£8.50–£85.00), the £85 1849 Wagyu Burger, Hell's Kitchen Burger & Truffle Fries.",
+  "summary": "Gordon Ramsay Burger brought the celebrity chef's Las Vegas luxury burger concept to Harrods in Knightsbridge, London from December 2020 until its scheduled closure in January 2026 (with Harrods Burgers now operating on-site and Gordon Ramsay Street Burger serving London's casual burger crowd). Famous for its headline-grabbing £80–£85 Wagyu 1849 Burger and £55.00 Lobster Roll, the menu pairs prime UK-aged beef patties (£24.00–£28.00) with Truffle Parmesan Fries (£13.50) and indulgent dessert shakes (£13.50).",
+  "stats": {
+    "totalItems": 14,
+    "totalSections": 4,
+    "minPrice": 8.5,
+    "maxPrice": 85,
+    "avgMainPrice": 24.14,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 7,
+    "veganCount": 2,
+    "gfCount": 2
+  },
+  "sections": [
+    {
+      "id": "snacks-and-starters",
+      "title": "Snacks & Starters",
+      "description": "Elevated American diner starters and sharing bites.",
+      "items": [
+        {
+          "name": "Hellfire Chicken Wings",
+          "description": "Crispy chicken wings glazed in Gordon Ramsay's fiery Hellfire chilli sauce with cooling ranch dip.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Truffle Mac & Cheese",
+          "description": "Rich aged cheddar and gruyère macaroni topped with black truffle crumb.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Street Corn Dip",
+          "description": "Charred sweetcorn dip with lime, chilli, coriander, and crisp tortilla chips.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Chicken Strips",
+          "description": "Buttermilk-brined chicken tenders served with house honey mustard.",
+          "priceText": "£13.00",
+          "priceMin": 13,
+          "priceMax": 13,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "signature-burgers-and-rolls",
+      "title": "Signature Burgers & Lobster Roll",
+      "description": "Chargrilled UK-aged beef patties and luxury Harrods specials served in toasted brioche buns (fries sold separately).",
+      "items": [
+        {
+          "name": "The 1849 Wagyu Burger",
+          "description": "Luxury flagship burger featuring a prime beef patty, seared Wagyu sirloin, truffle Pecorino cheese, cep mayonnaise, and shaved black truffle.",
+          "priceText": "£80.00–£85.00",
+          "priceMin": 80,
+          "priceMax": 85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Hell's Kitchen Burger",
+          "description": "Prime beef patty topped with Asadero cheese, roasted jalapeño peppers, avocado, and roasted tomato.",
+          "priceText": "£26.00",
+          "priceMin": 26,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Farm Burger",
+          "description": "Chargrilled UK beef patty with Barber's Vintage Cheddar, smoked Yorkshire bacon, and a fried duck egg.",
+          "priceText": "£26.50",
+          "priceMin": 26.5,
+          "priceMax": 26.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Blue Cheese Burger",
+          "description": "Prime beef patty topped with Cashel Blue cheese, balsamic-glazed onions, and peppery watercress.",
+          "priceText": "£26.50",
+          "priceMin": 26.5,
+          "priceMax": 26.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "CF Burger (Cauliflower Fritter)",
+          "description": "Crisp spiced cauliflower fritter with mature cheddar, wasabi mayonnaise, and pickled slaw.",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lobster Roll",
+          "description": "Poached lobster tail tossed with celery, chive, and chipotle mayo in a buttered brioche roll.",
+          "priceText": "£55.00",
+          "priceMin": 55,
+          "priceMax": 55,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fries-and-onion-rings",
+      "title": "Fries & Sides",
+      "description": "Triple-cooked fries and crunchy sides ordered à la carte.",
+      "items": [
+        {
+          "name": "Truffle Parmesan Fries",
+          "description": "Crisp skin-on fries tossed with black truffle oil, aged Parmesan, and truffle aioli.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "House Seasoned Fries",
+          "description": "Classic golden fries dusted with sea salt and served with curry ketchup.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "dessert-shakes-and-drinks",
+      "title": "Dessert Shakes & Drinks",
+      "description": "Signature pudding milkshakes and Knightsbridge cocktails.",
+      "items": [
+        {
+          "name": "Crème Brûlée Pudding & Oreo Shake",
+          "description": "Thick vanilla custard milkshake blended with caramelised crème brûlée and crushed Oreos.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "House Cocktails (Aperol Spritz / Cupid's Blush)",
+          "description": "Signature Knightsbridge cocktails (£17.50) or alcohol-free mocktail versions (£13.00).",
+          "priceText": "£13.00–£17.50",
+          "priceMin": 13,
+          "priceMax": 17.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Harrods Closure & Gordon Ramsay Street Burger Alternatives",
+      "body": "Gordon Ramsay Burger's Knightsbridge concession inside Harrods closed in January 2026 (with Harrods now operating its own Harrods Burgers counter). Diners looking for Gordon Ramsay's burgers in London at a lower price point can visit Gordon Ramsay Street Burger locations across the capital, where burgers with seasoned fries are significantly more affordable."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much was Gordon Ramsay's most expensive burger at Harrods?",
+      "answer": "The flagship 1849 Wagyu Burger — named after the year Harrods was founded — launched at £80.00 and reached £85.00 in 2025, excluding fries (which cost £8.50–£13.50 extra)."
+    },
+    {
+      "question": "Is Gordon Ramsay Burger at Harrods still open in 2026?",
+      "answer": "No. The Harrods concession closed in January 2026 and has been replaced by Harrods Burgers. Gordon Ramsay Burger continues to operate in the US (including Las Vegas and Chicago), while Gordon Ramsay Street Burger operates in London."
+    },
+    {
+      "question": "Do burgers at Gordon Ramsay Burger come with fries?",
+      "answer": "No. At Gordon Ramsay Burger Harrods, fries were sold separately — £8.50 for classic seasoned fries and £13.50 for Truffle Parmesan Fries."
+    },
+    {
+      "question": "Were vegetarian options available on the Gordon Ramsay Burger menu?",
+      "answer": "Yes. Vegetarian items included the CF Burger (crispy cauliflower fritter, £24.00), Truffle Mac & Cheese (£13.50), Street Corn Dip (£10.50), fries, and dessert shakes."
+    }
+  ],
+  "locations": {
+    "summary": "Gordon Ramsay Burger's sole UK location operated inside Harrods in Knightsbridge, London (December 2020 – January 2026). For Gordon Ramsay's casual UK burger restaurants, see Gordon Ramsay Street Burger in London.",
+    "branches": [
+      "Harrods, 87–135 Brompton Road, Knightsbridge, London, SW1X 7XL — Former UK flagship inside Harrods (Closed January 2026)."
+    ]
+  },
+  "relatedSlugs": [
+    "harrods-food-halls",
+    "bleecker",
+    "burger-and-beyond",
+    "five-guys"
+  ],
+  "sources": [
+    "https://www.gordonramsayrestaurants.com/assets/1-Menus/Harrods/Gordon-Ramsay-Burger-v06.21.pdf",
+    "https://spectator.com/article/has-gordon-ramsay-lost-his-midas-touch/",
+    "https://www.express.co.uk/life-style/food/2081724/Gordon-Ramsay-restaurant-harrods-burger-price-review"
+  ]
+}

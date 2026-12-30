@@ -1,0 +1,352 @@
+{
+  "slug": "chipotle",
+  "legacySlug": null,
+  "name": "Chipotle UK",
+  "cuisine": "Mexican & Tex-Mex",
+  "cuisineSlug": "mexican-and-tex-mex",
+  "subCuisines": [
+    "Californian Mexican",
+    "Burritos & Bowls",
+    "Fast-Casual Tex-Mex"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£13–£20",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Chipotle UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Chipotle UK menu & prices (2026): 21 dishes from £2.60–£19.40 (avg main £14.18), burritos, bowls, High Protein Menu, Queso Blanco, UK calories, 8 vegan & 15 GF options.",
+  "summary": "Chipotle Mexican Grill UK operates 22 fast-casual restaurants across Greater London, Watford, and Guildford, serving customisable burritos, burrito bowls, tacos, quesadillas, salads, and the 2026 High Protein Menu. Delivery and menu prices range from £2.60 to £19.40 (avg main £14.18), with 8 vegan and 15 gluten-free options.",
+  "stats": {
+    "totalItems": 21,
+    "totalSections": 4,
+    "minPrice": 2.6,
+    "maxPrice": 19.4,
+    "avgMainPrice": 14.18,
+    "avgCalories": 501,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 10,
+    "veganCount": 8,
+    "gfCount": 15
+  },
+  "sections": [
+    {
+      "id": "burritos-bowls-and-tacos",
+      "title": "Burritos, Bowls & Tacos",
+      "description": "Customisable Mexican mains built to order with coriander-lime white or brown rice, black or pinto beans, responsibly raised proteins, fresh salsas, cheese, sour cream, or hand-mashed guacamole. Prices reflect 2026 UK delivery and London listings.",
+      "items": [
+        {
+          "name": "Chicken Burrito",
+          "description": "Warm flour tortilla filled with chipotle adobo-marinated grilled chicken, coriander-lime white rice, black beans, fresh tomato salsa, and Monterey Jack cheese.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "871 kcal",
+          "calories": 871,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Chicken Burrito Bowl",
+          "description": "Chipotle adobo grilled chicken served in a bowl without the flour tortilla, layered with coriander-lime white rice, black beans, fresh tomato salsa, and Monterey Jack cheese.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "574 kcal",
+          "calories": 574,
+          "dietary": ["GF"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Steak Burrito Bowl",
+          "description": "Responsibly raised UK beef marinated in chipotle adobo and grilled to order, served over white rice, black beans, fresh tomato salsa, and Monterey Jack cheese.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "554 kcal",
+          "calories": 554,
+          "dietary": ["GF"],
+          "tags": []
+        },
+        {
+          "name": "Barbacoa Beef Burrito",
+          "description": "Slow-cooked, hand-shredded beef braised with chipotle chillies, cumin, and oregano, wrapped in a warm flour tortilla with rice, beans, salsa, and cheese.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "840 kcal",
+          "calories": 840,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Carnitas Pork Tacos (3)",
+          "description": "Three soft flour or crispy corn tacos filled with slow-braised pulled pork, fresh tomato salsa, Monterey Jack cheese, and romaine lettuce.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "680 kcal",
+          "calories": 680,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Go-To Vegan Sofritas Burrito",
+          "description": "Warm flour tortilla packed with organic braised tofu sofritas in roasted chillies and spices, black beans, fajita vegetables, and fresh salsa.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "417 kcal",
+          "calories": 417,
+          "dietary": ["VG", "V", "DF"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Go-To Chicken Al Pastor Bowl",
+          "description": "Grilled chicken glazed with morita peppers, achiote, and pineapple over coriander-lime rice, black beans, and fresh tomato salsa. Halal-suitable chicken available at select UK restaurants.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "596 kcal",
+          "calories": 596,
+          "dietary": ["GF", "Halal"],
+          "tags": ["limited-time"]
+        }
+      ]
+    },
+    {
+      "id": "lifestyle-and-high-protein-bowls",
+      "title": "Lifestyle & High Protein Bowls",
+      "description": "Pre-configured bowls and high-protein options tailored for vegan, keto, and fitness-focused diners, including the 2026 Chipotle UK High Protein Menu.",
+      "items": [
+        {
+          "name": "Veggie Full Bowl",
+          "description": "Coriander-lime white rice, black beans, fajita vegetables, fresh tomato salsa, roasted chilli-corn salsa, and hand-mashed guacamole.",
+          "priceText": "£13.50",
+          "priceMin": 13.5,
+          "priceMax": 13.5,
+          "caloriesText": "544 kcal",
+          "calories": 544,
+          "dietary": ["VG", "V", "GF", "DF"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Wholesome Bowl with Chicken",
+          "description": "Supergreens lettuce blend topped with grilled adobo chicken, fajita vegetables, fresh tomato salsa, and hand-mashed guacamole.",
+          "priceText": "£17.40",
+          "priceMin": 17.4,
+          "priceMax": 17.4,
+          "caloriesText": "460 kcal",
+          "calories": 460,
+          "dietary": ["GF"],
+          "tags": ["high-protein"]
+        },
+        {
+          "name": "Grain Free (Keto) Bowl",
+          "description": "Low-carb salad base with grilled protein, red-chilli salsa, sour cream, Monterey Jack cheese, and guacamole with no rice or beans.",
+          "priceText": "£18.40",
+          "priceMin": 18.4,
+          "priceMax": 18.4,
+          "caloriesText": "473 kcal",
+          "calories": 473,
+          "dietary": ["GF"],
+          "tags": []
+        },
+        {
+          "name": "Double High Protein Bowl",
+          "description": "2026 High Protein Menu flagship bowl featuring a double portion of grilled adobo chicken (81g protein, 11g fibre) with rice, black beans, fajita veg, and fresh tomato salsa.",
+          "priceText": "£19.40",
+          "priceMin": 19.4,
+          "priceMax": 19.4,
+          "caloriesText": "760 kcal",
+          "calories": 760,
+          "dietary": ["GF"],
+          "tags": ["high-protein", "popular"]
+        },
+        {
+          "name": "High Protein Cup – Adobo Chicken",
+          "description": "Standalone 110g snack cup of freshly grilled chipotle adobo chicken delivering 32g of protein.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": ["GF", "DF"],
+          "tags": ["high-protein"]
+        }
+      ]
+    },
+    {
+      "id": "sides-dips-and-kids",
+      "title": "Sides, Dips & Kids Menu",
+      "description": "Freshly fried corn tortilla chips seasoned with lime and kosher salt, paired with hand-mashed guacamole, salsas, or Chipotle UK's 2026 Queso Blanco dip, plus kids' meals.",
+      "items": [
+        {
+          "name": "Regular Tortilla Chips",
+          "description": "Freshly fried crispy corn tortilla chips tossed with real lime juice and salt.",
+          "priceText": "£2.60",
+          "priceMin": 2.6,
+          "priceMax": 2.6,
+          "caloriesText": "417 kcal",
+          "calories": 417,
+          "dietary": ["VG", "V", "GF", "DF"],
+          "tags": []
+        },
+        {
+          "name": "Chips & Fresh Tomato Salsa",
+          "description": "Regular bag of seasoned corn tortilla chips served with a side of freshly diced tomato pico de gallo.",
+          "priceText": "£4.70",
+          "priceMin": 4.7,
+          "priceMax": 4.7,
+          "caloriesText": "432 kcal",
+          "calories": 432,
+          "dietary": ["VG", "V", "GF", "DF"],
+          "tags": []
+        },
+        {
+          "name": "Chips & Guacamole",
+          "description": "Crispy lime-salted corn tortilla chips paired with a side of freshly hand-mashed Hass avocado guacamole.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "562 kcal",
+          "calories": 562,
+          "dietary": ["VG", "V", "GF", "DF"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Queso Blanco (Side)",
+          "description": "Warm white cheese dip launched in the UK in October 2026, made with aged white cheddar, tomatoes, and Mexican peppers with no artificial colours or preservatives.",
+          "priceText": "£3.90",
+          "priceMin": 3.9,
+          "priceMax": 3.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "GF"],
+          "tags": ["new"]
+        },
+        {
+          "name": "Chips & Queso Blanco",
+          "description": "Freshly fried corn tortilla chips served with a warm side of Chipotle's aged white cheddar Queso Blanco.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V", "GF"],
+          "tags": ["new"]
+        },
+        {
+          "name": "Kid's Build Your Own Tacos",
+          "description": "Choice of protein, two toppings, and soft flour or crispy corn tortillas, served with kid's tortilla chips and organic juice or water.",
+          "priceText": "£8.85",
+          "priceMin": 8.85,
+          "priceMax": 8.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["kids"]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Drinks",
+      "description": "Chilled soft drinks, organic sparkling fruit drinks, and Mexican bottled beer.",
+      "items": [
+        {
+          "name": "Diet Coke / Coke Zero (330ml Can)",
+          "description": "Chilled 330ml sugar-free soft drink can.",
+          "priceText": "£3.10",
+          "priceMin": 3.1,
+          "priceMax": 3.1,
+          "caloriesText": "1 kcal",
+          "calories": 1,
+          "dietary": ["VG", "V", "GF", "DF"],
+          "tags": []
+        },
+        {
+          "name": "Lemonaid Organic (330ml Bottle)",
+          "description": "Fairtrade organic sparkling lime, blood orange, or passion fruit drink.",
+          "priceText": "£4.60",
+          "priceMin": 4.6,
+          "priceMax": 4.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V", "GF", "DF"],
+          "tags": []
+        },
+        {
+          "name": "Corona Extra (330ml Bottle)",
+          "description": "Crisp Mexican pale lager (4.5% ABV, 18+ only).",
+          "priceText": "£6.30",
+          "priceMin": 6.3,
+          "priceMax": 6.3,
+          "caloriesText": "148 kcal",
+          "calories": 148,
+          "dietary": ["VG", "V"],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "2026-uk-menu-updates",
+      "title": "What's New on the Chipotle UK Menu in 2026",
+      "paragraphs": [
+        "Chipotle accelerated its UK menu innovation throughout 2026 while expanding to 22 British sites, including Westfield Stratford City (April 2026) and Holborn (September 2026)."
+      ],
+      "bullets": [
+        "Queso Blanco (October 2026): First UK launch of Chipotle's warm aged white cheddar dip with Mexican peppers (£3.90 side / £6.50 with chips).",
+        "High Protein Menu (January 2026): Dedicated builds offering 15g to 81g of protein, including standalone Adobo Chicken High Protein Cups and the Double High Protein Bowl.",
+        "Rotating Limited-Time Proteins: Chicken Al Pastor, Chipotle Honey Chicken, and Pollo Asado appeared across UK branches during 2026."
+      ]
+    },
+    {
+      "id": "dietary-and-delivery-guide",
+      "title": "Dietary Guide & Delivery Pricing",
+      "paragraphs": [
+        "Chipotle UK publishes full laboratory-tested nutrition tables per ingredient so diners can tailor meals to vegan, gluten-free, or calorie-counted goals. Ordering a Burrito Bowl instead of a Burrito saves 297 kcal by skipping the large flour tortilla.",
+        "Delivery is available via Uber Eats, Deliveroo, and Just Eat across Greater London, Watford, and Guildford, where standard mains typically list at £13.50–£13.95 compared with slightly lower in-store counter pricing."
+      ],
+      "bullets": []
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a burrito or bowl at Chipotle UK in 2026?",
+      "answer": "On London delivery apps in 2026, standard Chipotle burritos, burrito bowls, quesadillas, salads, and 3-taco orders cost £13.50 (up to £13.95 at some central sites). Limited-time Go-To bowls cost £14.50, and the Double High Protein Bowl is £19.40."
+    },
+    {
+      "question": "Does Chipotle UK have vegan and gluten-free options?",
+      "answer": "Yes. Sofritas (braised organic tofu), white and brown rice, black and pinto beans, fajita vegetables, all four salsas, guacamole, and corn tortilla chips are vegan. Burrito bowls, salads, and corn tortilla chips are suitable for gluten-free diets, though flour tortillas contain wheat."
+    },
+    {
+      "question": "Is Chipotle UK halal?",
+      "answer": "Chipotle UK is not fully halal across its entire menu, as pork carnitas and non-halal proteins are served. However, select UK restaurants offer halal-suitable chicken for certain dishes—always confirm with your local branch before ordering."
+    },
+    {
+      "question": "Where are Chipotle restaurants located in the UK?",
+      "answer": "Chipotle operates 22 UK restaurants as of late 2026, concentrated in Greater London (including Charing Cross Road, Baker Street, St Martin's Lane, Islington, London Wall, Holborn, and Westfield Stratford City) alongside branches in Watford and Guildford."
+    }
+  ],
+  "locations": {
+    "summary": "Chipotle UK operates 22 restaurants across Greater London and the South East, including central London flagship sites, Westfield Stratford City, Holborn, Watford, and Guildford.",
+    "branches": [
+      "London Charing Cross Road (First UK Store): 114-116 Charing Cross Rd, London WC2H 0JR",
+      "London Baker Street: 101-103 Baker St, London W1U 6HQ",
+      "London Westfield Stratford City: Food Court, Montfichet Rd, London E20 1EJ",
+      "Watford: 105 High St, Watford WD17 2DQ"
+    ]
+  },
+  "relatedSlugs": [
+    "tortilla",
+    "barburrito",
+    "wahaca"
+  ],
+  "sources": [
+    "https://www.chipotle.co.uk/",
+    "https://ukmenufinder.com/chipotle-menu/"
+  ]
+}

@@ -11,7 +11,7 @@
   ],
   "priceTier": "££",
   "typicalSpend": "£10–£22",
-  "lastVerified": "2026-12-14",
+  "lastVerified": "2026-12-30",
   "metaTitle": "Domino's Pizza Menu, Prices & Calories UK (2026) | MenuFinder",
   "metaDescription": "Explore the 2026 Domino's Pizza UK menu with 46 items, verified GBP size & Price Slice deal prices, calories, sides, Chick 'n' Dip, vegan & Coeliac UK gluten-free pizzas.",
   "summary": "Domino's Pizza is the UK's largest pizza delivery and collection chain with over 1,300 stores nationwide. While full list prices for Medium and Large speciality pizzas sit at £21.99–£25.99, most UK customers order via Domino's Price Slice deals (£10 Small, £12 Medium, £14 Large), Two for Tuesday, collection offers, or bundled meal deals alongside signature Garlic & Herb dips and warm Domino's Cookies.",
@@ -457,6 +457,77 @@
           "tags": [
             "Combo"
           ]
+        },
+        {
+          "name": "Chick 'n' Dip — 3 Tenders & 1 Dip",
+          "description": "Three succulent baked chicken breast tenders served with your choice of 40g global dip.",
+          "priceText": "£5.99",
+          "priceMin": 5.99,
+          "priceMax": 5.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Chick 'n' Dip"
+          ]
+        },
+        {
+          "name": "Chick 'n' Dip — 8 Boneless Bites Combo & Dip",
+          "description": "Eight golden baked chicken breast boneless bites with fries, potato wedges, or garlic pizza bread plus a 40g dip.",
+          "priceText": "£10.50–£11.99",
+          "priceMin": 10.5,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Chick 'n' Dip",
+            "Combo"
+          ]
+        },
+        {
+          "name": "Chick 'n' Dip — 8 Wings Combo & Dip",
+          "description": "Eight seasoned baked chicken wings with fries, potato wedges, or garlic pizza bread plus a 40g dip.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Chick 'n' Dip",
+            "Combo"
+          ]
+        },
+        {
+          "name": "Chick 'n' Dip — 12 Boneless Bites or 12 Wings & 2 Dips",
+          "description": "Sharing box of 12 chicken breast boneless bites or 12 seasoned wings with two 40g global dips.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Chick 'n' Dip",
+            "Sharing"
+          ]
+        },
+        {
+          "name": "Chick 'n' Dip 40g Global Dips (Hot Honey, Katsu Curry, Garlic Aioli, Mexicana Mayo, Ghost Chilli)",
+          "description": "Domino's nationwide Chick 'n' Dip 40g sauces including Hot Honey, Katsu Curry, Mexicana Mayo, Buffalo Hot, Garlic Aioli, and Ghost Chilli.",
+          "priceText": "£1.49",
+          "priceMin": 1.49,
+          "priceMax": 1.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Chick 'n' Dip",
+            "Dip"
+          ]
         }
       ]
     },
@@ -763,6 +834,10 @@
     {
       "question": "What vegan options does Domino's UK serve?",
       "answer": "Domino's UK offers Plant-Based Margheri-tastic and Plant-Based Vegi Supreme pizzas with vegan cheese alternative, plus Potato Wedges, Domino's Fries, and a dedicated Plant-Based Garlic & Herb Dip. Note that Domino's advises its plant-based range is not suitable for severe milk allergies due to shared kitchen equipment."
+    },
+    {
+      "question": "What is on Domino's Chick 'n' Dip UK menu and how much does it cost?",
+      "answer": "Domino's Chick 'n' Dip menu is available nationwide across UK stores and via delivery apps, featuring baked chicken tenders (3 for £5.99 or 5 for £7.99 with dip), 8 Boneless Bites or 8 Wings (£8.99 with dip), £11.99 Combos (chicken + fries/wedges/garlic pizza bread + dip), and £1.49 40g global dips including Hot Honey, Katsu Curry, Garlic Aioli, Mexicana Mayo, Buffalo Hot, and Ghost Chilli."
     }
   ],
   "locations": {
@@ -788,7 +863,7 @@
     "https://menuguideuk.co.uk/dominos-menu-prices-uk/"
   ],
   "stats": {
-    "totalItems": 46,
+    "totalItems": 51,
     "totalSections": 7,
     "minPrice": 0.89,
     "maxPrice": 26,
@@ -797,7 +872,7 @@
     "hasVegetarian": true,
     "hasVegan": true,
     "hasGlutenFree": true,
-    "vegetarianCount": 23,
+    "vegetarianCount": 24,
     "veganCount": 7,
     "gfCount": 9
   }

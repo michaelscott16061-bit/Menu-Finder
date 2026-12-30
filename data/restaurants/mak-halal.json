@@ -1,0 +1,339 @@
+{
+  "slug": "mak-halal",
+  "legacySlug": null,
+  "name": "Mak Halal",
+  "cuisine": "Burgers & Fast Food",
+  "cuisineSlug": "burgers-and-fast-food",
+  "subCuisines": [
+    "Halal Fast Food",
+    "Burgers",
+    "Piri Piri Chicken"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£8–£14",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Mak Halal Menu & Prices UK (2026) | Burgers, Piri Flamak & Wraps | MenuFinder",
+  "metaDescription": "Explore the 2026 Mak Halal UK menu with 16 100% Halal items, GBP prices from £6.15 to £11.29, Double M.A.K burgers, Piri Flamak chicken, loaded wraps, pizzas, and late-night Midlands & UK locations.",
+  "summary": "M.A.K Halal is a popular UK 100% Halal fast-casual chain launched in Birmingham in 2016 and now trading across Birmingham, Manchester, Cardiff, Nottingham, Wolverhampton, Walsall, West Bromwich, and Stoke-on-Trent. The menu combines flame-grilled and smashed beef burgers (from £6.15), Piri Flamak grilled chicken, loaded sandwiches and wraps (£9.65–£11.29), stonebaked pizzas (£10.49), and late-night takeaway service.",
+  "sections": [
+    {
+      "id": "gourmand-burgers",
+      "title": "Gourmand & Signature Burgers",
+      "description": "100% Halal prime beef, crispy chicken, fish, and vegetarian burgers available solo or upgraded to a meal with fries and a drink.",
+      "items": [
+        {
+          "name": "Double M.A.K Burger",
+          "description": "Two flame-grilled 100% Halal beef patties stacked with melted cheese, crisp lettuce, and signature M.A.K burger sauce.",
+          "priceText": "£6.15",
+          "priceMin": 6.15,
+          "priceMax": 6.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Big Star Burger",
+          "description": "Stacked flame-grilled Halal beef burger with cheese, fresh salad, pickles, and tangy house sauce.",
+          "priceText": "£7.29",
+          "priceMin": 7.29,
+          "priceMax": 7.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "The Fish Burger",
+          "description": "Crispy golden breaded fish fillet topped with cheese and creamy tartare sauce in a soft bun.",
+          "priceText": "£6.49",
+          "priceMin": 6.49,
+          "priceMax": 6.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Veggie Burger",
+          "description": "Crispy vegetable patty served with melted cheese, shredded lettuce, tomato, and house mayo.",
+          "priceText": "£6.15",
+          "priceMin": 6.15,
+          "priceMax": 6.15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piri-flamak",
+      "title": "Piri Flamak Grilled Chicken",
+      "description": "Smoky flame-grilled Halal chicken marinated in your choice of Piri Piri spice level.",
+      "items": [
+        {
+          "name": "Flame Chicken",
+          "description": "Tender flame-grilled Halal chicken fillets basted in signature smoky Piri Flamak marinade.",
+          "priceText": "£7.69",
+          "priceMin": 7.69,
+          "priceMax": 7.69,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Piri Flamak Burger",
+          "description": "Flame-grilled Piri Piri chicken fillet burger with crisp lettuce, cheese, and spicy mayo in a toasted bun.",
+          "priceText": "£7.49",
+          "priceMin": 7.49,
+          "priceMax": 7.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Peri Rice Box",
+          "description": "Flame-grilled Piri Piri chicken strips served over seasoned spicy rice with house sauce.",
+          "priceText": "£9.49",
+          "priceMin": 9.49,
+          "priceMax": 9.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Piri Piri Sandwich / Wrap",
+          "description": "Toasted baguette sandwich or tortilla wrap loaded with flame-grilled Piri Piri chicken, salad, and sauce.",
+          "priceText": "£11.29",
+          "priceMin": 11.29,
+          "priceMax": 11.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sandwiches-and-wraps",
+      "title": "M.A.K Sandwiches & Wraps",
+      "description": "Hearty grilled panini sandwiches and wraps served freshly pressed.",
+      "items": [
+        {
+          "name": "Philly Cheese Sandwich / Wrap",
+          "description": "Seasoned Halal beef steak strips with melted cheese, sautéed onions, and peppers in a toasted sub or wrap.",
+          "priceText": "£11.29",
+          "priceMin": 11.29,
+          "priceMax": 11.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Classic Chicken Sandwich / Wrap",
+          "description": "Seasoned Halal chicken breast pieces with melted cheese, salad, and signature sauce.",
+          "priceText": "£11.29",
+          "priceMin": 11.29,
+          "priceMax": 11.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Doner Kebab Sandwich / Wrap",
+          "description": "Spiced Halal doner meat layered with crisp salad, cheese, and garlic or chilli sauce.",
+          "priceText": "£11.29",
+          "priceMin": 11.29,
+          "priceMax": 11.29,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "The Oriental Sandwich / Wrap",
+          "description": "Sweet-and-spicy glazed Halal chicken strips with salad and sauce in a warm wrap or toasted sandwich.",
+          "priceText": "£9.65",
+          "priceMin": 9.65,
+          "priceMax": 9.65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "title": "Stonebaked Halal Pizzas",
+      "description": "Freshly baked Halal pizzas topped with mozzarella and signature sauces.",
+      "items": [
+        {
+          "name": "Chicken Sizzler Pizza",
+          "description": "Spiced Halal chicken, jalapenos, red onions, and peppers on tomato sauce and mozzarella.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Classic Chicken Pizza",
+          "description": "Tender marinated Halal chicken breast, sweetcorn, and mushrooms on a mozzarella pizza base.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caribbean Pizza",
+          "description": "Sweet and savoury Halal chicken and pineapple pizza with melted mozzarella cheese.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Vegetarian Pizza",
+          "description": "Mixed bell peppers, red onions, mushrooms, and sweetcorn over rich tomato sauce and mozzarella.",
+          "priceText": "£10.49",
+          "priceMin": 10.49,
+          "priceMax": 10.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Vegetarian"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "100% Halal Menu & Late-Night Trading",
+      "body": "Every meat and poultry item on the M.A.K Halal menu is 100% Halal certified, making it a staple across the West Midlands, Manchester, Nottingham, and Cardiff. Many high-street branches trade past midnight — with Cheetham Hill (Manchester), Nottingham, and Hall Green (Birmingham) staying open until 2:45 AM–4:00 AM daily."
+    },
+    {
+      "title": "Meal Deals, Feast Boxes & Milkshakes",
+      "body": "Ordering burgers or sandwiches as part of M.A.K Deals or Feast Boxes offers better value than buying mains and sides separately. Popular add-ons include Peri Fries, Mozzarella Sticks, Loaded Doner Boxes, Lotus Biscoff milkshakes, and Milk Cake desserts, all widely available on Just Eat, Uber Eats, and Deliveroo."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is everything at Mak Halal 100% Halal?",
+      "answer": "Yes — all beef burgers, Piri Flamak grilled chicken, doner meat, and pizza toppings served across Mak Halal UK branches are 100% Halal."
+    },
+    {
+      "question": "How much is a burger at Mak Halal in 2026?",
+      "answer": "Signature Gourmand burgers start at £6.15 for a Double M.A.K or Veggie Burger, £6.49 for The Fish Burger, £7.29 for the Big Star, and £7.49 for the Piri Flamak Burger (delivery platform prices may vary slightly by branch)."
+    },
+    {
+      "question": "What are Mak Halal's opening hours?",
+      "answer": "Most Mak Halal restaurants open from 12:00 PM or 1:00 PM until late at night — typically 11:00 PM to 1:00 AM, with flagship branches in Manchester (Cheetham Hill), Nottingham, and Birmingham (Hall Green) serving until 2:45 AM–4:00 AM."
+    },
+    {
+      "question": "Does Mak Halal have vegetarian options?",
+      "answer": "Yes — vegetarian diners can order the Veggie Burger (£6.15), Vegetarian Pizza (£10.49), Mozzarella Sticks, onion rings, peri fries, milkshakes, and desserts."
+    }
+  ],
+  "locations": {
+    "summary": "Mak Halal operates over a dozen branches across the West Midlands, East Midlands, North West England, and South Wales — including multiple Birmingham sites (Small Heath, Ladypool Road, Hall Green, Alum Rock), Manchester, Nottingham, Cardiff, West Bromwich, Walsall, Wolverhampton, and Stoke-on-Trent.",
+    "branches": [
+      "Birmingham Hall Green, 1072 Stratford Road, Birmingham, B28 8AD — Late-night flagship open daily until 2:45 AM.",
+      "Birmingham Small Heath, 10 Muntz Street, Birmingham, B10 9SN — Popular East Birmingham dine-in and takeaway branch.",
+      "Manchester Cheetham Hill, 461D Cheetham Hill Road, Manchester, M8 9PA — Late-night venue open until 4:00 AM.",
+      "Cardiff Albany Road, 31 Albany Road, Cardiff, CF24 3LJ — Welsh flagship open daily 12:00 PM to 1:00 AM.",
+      "Nottingham Alfreton Road, 59–61 Alfreton Road, Nottingham, NG7 3JL — Late-night East Midlands branch open until 3:45 AM."
+    ]
+  },
+  "relatedSlugs": [
+    "dixy-chicken",
+    "pepes-piri-piri",
+    "chicken-cottage",
+    "german-doner-kebab"
+  ],
+  "sources": [
+    "https://www.just-eat.co.uk/takeaway/brands/mak-halal",
+    "https://menuspot.uk/menu/mak-halal/"
+  ],
+  "stats": {
+    "totalItems": 16,
+    "totalSections": 4,
+    "minPrice": 6.15,
+    "maxPrice": 11.29,
+    "avgMainPrice": 9.22,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": false,
+    "hasGlutenFree": false,
+    "vegetarianCount": 2,
+    "veganCount": 0,
+    "gfCount": 0
+  }
+}

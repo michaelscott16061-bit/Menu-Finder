@@ -1,0 +1,350 @@
+{
+  "slug": "go-falafel",
+  "legacySlug": null,
+  "name": "Go Falafel",
+  "cuisine": "Kebabs & Middle Eastern",
+  "cuisineSlug": "kebabs-and-middle-eastern",
+  "subCuisines": [
+    "Vegan Middle Eastern",
+    "Falafel Wraps & Salads",
+    "Fresh Juice Bar"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£6–£12",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Go Falafel UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Go Falafel Manchester menu with 14 items, verified GBP prices (£2.50–£10.50), 100% vegan & halal falafel wraps, salad boxes, hummus & fresh juices.",
+  "summary": "Go Falafel is Manchester's cult family-run 100% vegan and halal-certified Middle Eastern takeaway, trading across three city sites in Piccadilly/Northern Quarter (Newton Street), Deansgate, and Rusholme (Wilmslow Road). Famous for making bright-green herby falafel fresh throughout the day, Go Falafel serves stuffed wraps (£6.00–£7.50), colourful salad boxes (£7.50–£9.50), creamy hummus, and 20+ freshly blended fruit and vegetable juices (£4.00–£5.00).",
+  "stats": {
+    "totalItems": 14,
+    "totalSections": 4,
+    "minPrice": 2.5,
+    "maxPrice": 10.5,
+    "avgMainPrice": 5.89,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 14,
+    "veganCount": 14,
+    "gfCount": 10
+  },
+  "sections": [
+    {
+      "id": "falafel-wraps",
+      "title": "Fresh Falafel Wraps",
+      "description": "Warm Lebanese-style flatbreads stuffed to order with freshly fried green falafel, creamy hummus, tabbouleh, pickles, and tahini or chilli sauce.",
+      "items": [
+        {
+          "name": "Regular Falafel Wrap",
+          "description": "Three freshly fried herb chickpea falafels wrapped in warm flatbread with hummus, salad, pickles, and tahini.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Falafel Wrap",
+          "description": "Generous five-falafel wrap packed with hummus, tabbouleh, red cabbage, pickled turnips, chilli sauce, and tahini.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Falafel & Avocado Wrap",
+          "description": "Fresh green falafel wrap upgraded with sliced ripe avocado, hummus, crisp salad, and lemon tahini.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Wrap & Fresh Juice Meal Deal",
+          "description": "Any regular or large freshly made falafel wrap paired with a freshly pressed fruit or vegetable juice.",
+          "priceText": "£9.50–£10.50",
+          "priceMin": 9.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salad-boxes-and-bowls",
+      "title": "Falafel Salad Boxes",
+      "description": "Naturally gluten-free, colourful Middle Eastern bowls packed with warm falafel, dips, and seasonal salads.",
+      "items": [
+        {
+          "name": "Regular Falafel Salad Box",
+          "description": "Four crisp falafels over mixed leaves, tabbouleh, chickpeas, hummus, pickled turnips, olives, and tahini dressing.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Large Falafel Salad Box",
+          "description": "Six freshly cooked falafels with double hummus, baba ghanoush, vibrant salads, and tahini.",
+          "priceText": "£9.00",
+          "priceMin": 9,
+          "priceMax": 9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Avocado & Falafel Super Salad Box",
+          "description": "Protein-rich salad box combining crisp falafel, creamy avocado, hummus, roasted peppers, and lemon dressing.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-dips",
+      "title": "Sides, Dips & Extra Falafel",
+      "description": "House-made Middle Eastern dips and freshly fried falafel portions.",
+      "items": [
+        {
+          "name": "Portion of Fresh Falafel (4 Pieces)",
+          "description": "Four crisp, bright-green herb and chickpea falafel balls served with tahini dip.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Creamy House Hummus Pot",
+          "description": "Silky chickpea and sesame tahini dip drizzled with olive oil and paprika.",
+          "priceText": "£3.00",
+          "priceMin": 3,
+          "priceMax": 3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Baba Ghanoush Pot",
+          "description": "Smoky roasted aubergine dip blended with garlic, lemon juice, and tahini.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Stuffed Vine Leaves (4 Pieces)",
+          "description": "Delicate vine leaves rolled with herbed rice, tomato, and zesty lemon.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "fresh-juices-and-smoothies",
+      "title": "Freshly Pressed Juices & Smoothies",
+      "description": "Over 20 made-to-order raw fruit and vegetable blends pressed fresh behind the counter.",
+      "items": [
+        {
+          "name": "Freshly Squeezed Orange / Carrot & Ginger Juice",
+          "description": "100% raw freshly pressed juice made to order with no added sugar.",
+          "priceText": "£4.00",
+          "priceMin": 4,
+          "priceMax": 4,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Green Detox Juice (Apple, Spinach, Cucumber & Mint)",
+          "description": "Refreshing pressed green vegetable and apple blend.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mango & Passionfruit / Berry Smoothie",
+          "description": "Thick plant-based fruit smoothie blended fresh to order.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF",
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Manchester's Favourite 100% Vegan & Halal Grab-and-Go Lunch",
+      "body": "Go Falafel is strictly takeaway-focused with fast counter service, making it one of Manchester's highest-rated budget lunches for students, office workers, and plant-based diners alike. Because every single item on the menu is 100% plant-based and alcohol-free, it is naturally both vegan and halal-certified."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much is a falafel wrap at Go Falafel Manchester?",
+      "answer": "Regular falafel wraps start at around £6.00, large wraps are £7.50, and salad boxes run £7.50–£9.50. Meal deals pairing a wrap with a freshly pressed juice are typically £9.50–£10.50."
+    },
+    {
+      "question": "Is Go Falafel 100% vegan and halal?",
+      "answer": "Yes. Everything on the Go Falafel menu — including all falafel, hummus, tahini, flatbreads, salads, and juices — is 100% vegan and halal-certified."
+    },
+    {
+      "question": "Where are Go Falafel's Manchester branches located?",
+      "answer": "Go Falafel has three Manchester branches: Piccadilly / Northern Quarter (3 Newton Street, M1 1HW), Deansgate (99 Deansgate, M3 2BW), and Rusholme on the Curry Mile (Unit 10, Mayfair Court, 6 Wilmslow Road, M14 5TP)."
+    },
+    {
+      "question": "Does Go Falafel offer gluten-free options?",
+      "answer": "Yes. The chickpea falafel balls, hummus, baba ghanoush, salad boxes, and fresh juices are naturally gluten-free (order a salad box instead of a flatbread wrap and inform staff of coeliac requirements)."
+    }
+  ],
+  "locations": {
+    "summary": "Go Falafel operates three Manchester takeaway counters across Piccadilly/Northern Quarter, Deansgate, and Rusholme, open seven days a week.",
+    "branches": [
+      "3 Newton Street, Piccadilly / Northern Quarter, Manchester, M1 1HW — Open Mon–Sat 10:00 AM–10:00 PM, Sun 11:00 AM–10:00 PM.",
+      "99 Deansgate, Manchester, M3 2BW — City-centre grab-and-go branch open Mon–Sat 11:00 AM–8:00 PM, Sun 12:00 PM–7:00 PM.",
+      "Unit 10, Mayfair Court, 6 Wilmslow Road, Rusholme, Manchester, M14 5TP — Open daily 11:00 AM–9:00 PM."
+    ]
+  },
+  "relatedSlugs": [
+    "comptoir-libanais",
+    "bundobust",
+    "oowee-vegan",
+    "yalla-yalla"
+  ],
+  "sources": [
+    "https://gofalafel.co.uk/",
+    "https://blog.wego.com/things-to-do-in-manchester/",
+    "https://thatsup.co.uk/manchester/explore/restaurant/falafel"
+  ]
+}

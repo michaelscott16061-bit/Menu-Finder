@@ -1,0 +1,350 @@
+{
+  "slug": "babs-glasgow",
+  "legacySlug": null,
+  "name": "Babs",
+  "cuisine": "Kebabs & Middle Eastern",
+  "cuisineSlug": "kebabs-and-middle-eastern",
+  "subCuisines": [
+    "Gourmet Kebabs",
+    "Greek & Turkish",
+    "Levantine",
+    "Mezze"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£26",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Babs Glasgow Menu & Prices West Nile St (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Babs Glasgow menu on West Nile Street with 18 gourmet kebabs, souvlaki, mezze & baklava from £3.50 to £21.00, including Gyros (£11.50) & Lamb Iskender (£20.00).",
+  "summary": "Babs ('Babs) is Glasgow city centre's modern gourmet kebab house on West Nile Street, created by the team behind award-winning Bread Meats Bread. Blending Greek, Turkish, and Levantine street food traditions with ethical Scottish produce, Babs serves spit-roasted Chicken Gyros and Lamb Shawarma wraps (£11.50 solo or £14.50 with chips), charcoal-grilled Shish and Souvlaki boxes (£17.00–£21.00), mezze dips (£6.00), and homemade pistachio baklava (£7.50).",
+  "sections": [
+    {
+      "id": "gourmet-kebab-wraps",
+      "title": "Gourmet Kebab Wraps",
+      "description": "Spit-roasted meats, fried halloumi, and house-made falafel wrapped in warm Greek pita or flatbread (available solo or with skin-on chips).",
+      "items": [
+        {
+          "name": "Chicken Gyros Wrap (Solo / With Chips)",
+          "description": "Spit-roasted free-range chicken in warm Greek pita with plum tomatoes, red onions, and tzatziki.",
+          "priceText": "£11.50–£14.50",
+          "priceMin": 11.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb Shawarma Wrap (Solo / With Chips)",
+          "description": "In-house marinated Lebanese-style spit-roasted lamb shawarma in hot flatbread with pickles, sumac tahini, garlic mayo, and chilli sauce.",
+          "priceText": "£11.50–£14.50",
+          "priceMin": 11.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Halloumi Wrap (Solo / With Chips)",
+          "description": "Lebanese-style fried halloumi in flatbread with shredded lettuce, ajvar, pickled cabbage, and harissa mayo.",
+          "priceText": "£11.50–£15.00",
+          "priceMin": 11.5,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Falafel Wrap (Solo / With Chips)",
+          "description": "House-made crisp falafels wrapped with pickled cabbage, gherkins, lettuce, and garlic mayo.",
+          "priceText": "£11.50–£14.00",
+          "priceMin": 11.5,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Soutzoukakia Wrap",
+          "description": "Charcoal-grilled Balkan-style spiced beef sausages in Greek pita with tyrokafteri, pickled red onions, and tzatziki.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Special"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charcoal-grill-and-josper-boxes",
+      "title": "Charcoal Grill & Josper Oven",
+      "description": "Skewers and Iskender plates cooked over live charcoal and served with rice, fries, or toasted pita.",
+      "items": [
+        {
+          "name": "Chicken Souvlaki Box (With Fries)",
+          "description": "Chargrilled lightly marinated free-range chicken served over Greek pita with tomatoes, onions, tzatziki, and skinny fries.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chicken Shish Box (With Rice)",
+          "description": "Free-range buttermilk chicken skewers over stock-infused rice with grilled peppers, charred tomatoes, Turkish chilli, and garlic tomato sauce.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lamb Iskender",
+          "description": "Charcoal-grilled chunks of lamb leg fillet over toasted pita dipped in smooth tomato garlic sauce with chilli butter and Greek yoghurt.",
+          "priceText": "£20.00",
+          "priceMin": 20,
+          "priceMax": 20,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Lamb Shish Box (With Rice)",
+          "description": "Marinated sustainable charcoal-grilled lamb skewers on basmati rice with grilled courgettes, pickled red cabbage, and fresh tzatziki.",
+          "priceText": "£21.00",
+          "priceMin": 21,
+          "priceMax": 21,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mezze-loaded-fries-and-burgers",
+      "title": "Mezze, Loaded Fries & Burgers",
+      "description": "Eastern Mediterranean small plates, loaded shawarma fries, and charcoal-grilled burgers.",
+      "items": [
+        {
+          "name": "House Mezze Dips (Tzatziki / Hummus / Babaganoush)",
+          "description": "Choice of freshly made Tzatziki, Sundried Tomato Hummus, Ajvar, Tyrokafteri, or smoky Babaganoush.",
+          "priceText": "£6.00",
+          "priceMin": 6,
+          "priceMax": 6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Halloumi Fries",
+          "description": "Crispy halloumi sticks dusted in flour and za’atar, served with spiced yoghurt dip.",
+          "priceText": "£6.90",
+          "priceMin": 6.9,
+          "priceMax": 6.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb Shawarma or Chicken Gyros Fries",
+          "description": "Skin-on house fries loaded with thinly sliced lamb shawarma or chicken gyros and house sauces.",
+          "priceText": "£5.90",
+          "priceMin": 5.9,
+          "priceMax": 5.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Kolokytho Fritters",
+          "description": "Crispy courgette and crumbled feta fritters with spring onions, dill, and spiced garlic yoghurt.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mount Olympus Burger (With Fries)",
+          "description": "Double-stacked charcoal-grilled dry-aged beef burger with tyrokafteri cheese, fried halloumi sticks, pickles, and tzatziki.",
+          "priceText": "£17.90",
+          "priceMin": 17.9,
+          "priceMax": 17.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Babs Plant Burger (With Chips)",
+          "description": "Charcoal-grilled plant burger with smoked vegan cheese, vegan harissa mayo, pickled cabbage, and fries.",
+          "priceText": "£14.90",
+          "priceMin": 14.9,
+          "priceMax": 14.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-coffee",
+      "title": "Desserts & Traditional Coffee",
+      "description": "Sticky baklava, theatrical affogato, and cezve-brewed Turkish or Greek coffee.",
+      "items": [
+        {
+          "name": "Candy Floss Affogato",
+          "description": "Scottish-Italian vanilla ice cream and candy floss drowned in hot espresso.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Artisan Pistachio Baklavas",
+          "description": "Sticky syrupy homemade pistachio baklava pastries served with a scoop of ice cream.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Turkish or Greek Coffee",
+          "description": "Finely ground Arabica brewed in a traditional cezve/briki and served with Turkish or Greek delight.",
+          "priceText": "£3.50",
+          "priceMin": 3.5,
+          "priceMax": 3.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Where is Babs located in Glasgow?",
+      "answer": "Babs is located in Glasgow city centre at 49 West Nile Street, Glasgow G1 2PT, a short walk from Glasgow Queen Street and Central stations."
+    },
+    {
+      "question": "Who owns Babs Glasgow?",
+      "answer": "Babs was founded and is operated by the Glasgow hospitality team behind the award-winning burger restaurant group Bread Meats Bread."
+    },
+    {
+      "question": "Does Babs Glasgow have vegetarian and vegan options?",
+      "answer": "Yes. Babs offers vegetarian and plant-based mains including the Babs Plant Burger (£14.90), Falafel Wrap (£11.50–£14.00), Halloumi Wrap (£11.50–£15.00), Med Veg Gyros (£11.50), and mezze dips (£6.00)."
+    },
+    {
+      "question": "What are Babs Glasgow’s opening hours?",
+      "answer": "Babs on West Nile Street is open daily from 11:30 AM to 10:00 PM for lunch, pre-theatre set mezze, dinner, collection, and Uber Eats delivery."
+    }
+  ],
+  "locations": {
+    "summary": "Babs operates its flagship restaurant in Glasgow city centre at 49 West Nile Street, Glasgow G1 2PT, open Monday to Sunday 11:30 AM–10:00 PM for dine-in, pre-theatre dining, collection, and delivery.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "german-doner-kebab",
+    "the-athenian",
+    "comptoir-libanais",
+    "shawarma-bar"
+  ],
+  "sources": [
+    "https://babs.co.uk/",
+    "https://babs.co.uk/wp-content/uploads/2026/10/BABS-FOOD-MENU-SEP26.pdf"
+  ],
+  "stats": {
+    "totalItems": 18,
+    "totalSections": 4,
+    "minPrice": 3.5,
+    "maxPrice": 21,
+    "avgMainPrice": 12.12,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 9,
+    "veganCount": 2,
+    "gfCount": 4
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "slug": "the-alchemist",
+  "legacySlug": null,
+  "name": "The Alchemist",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Cocktail Bar",
+    "All-Day Dining",
+    "Pan-Asian Fusion"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£25–£45",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "The Alchemist Menu & Prices UK (2026) | Cocktails & Food | MenuFinder",
+  "metaDescription": "Explore the 2026 The Alchemist UK menu with 16 theatrical cocktails and all-day dishes, GBP prices from £7.50 to £19.50, vegan katsu curry, burgers, and molecular drinks.",
+  "summary": "The Alchemist is a British theatrical cocktail bar and all-day dining group founded in Manchester's Spinningfields, renowned for its dark, copper-accented interiors and molecular mixology featuring dry ice, smoke, and colour-changing serves. Alongside signature cocktails (£12.00–£17.50), the kitchen serves globally inspired small plates, katsu curries, buttermilk chicken in a basket, smashed burgers, and plant-based mains.",
+  "sections": [
+    {
+      "id": "theatrical-cocktails",
+      "title": "Theatrical Cocktails",
+      "description": "Signature molecular serves crafted with dry ice, smoke, foams, and interactive colour-changing pours. London venues sit at the upper end of the price range.",
+      "items": [
+        {
+          "name": "The Colour Changing One",
+          "description": "Ketel One Vodka, apple, citrus, and soda served with interactive beakers that shift the cocktail from deep purple to bright pink.",
+          "priceText": "£12.50–£14.50",
+          "priceMin": 12.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Lightbulb Moment",
+          "description": "Tanqueray Gin, Pimm's, ginger beer, raspberry, and lemon served smoking inside an iconic lightbulb glass.",
+          "priceText": "£12.50–£14.50",
+          "priceMin": 12.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature",
+            "Smoking"
+          ]
+        },
+        {
+          "name": "Bubblebath",
+          "description": "Tanqueray Gin, Aperol, Chambord, apple, and citrus topped with a fragrant berry bubble foam and dry ice.",
+          "priceText": "£12.75–£14.75",
+          "priceMin": 12.75,
+          "priceMax": 14.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature",
+            "Smoking"
+          ]
+        },
+        {
+          "name": "The Legal One",
+          "description": "A tropical take on a G&T with Tanqueray Gin, pineapple, coconut, tropical vermouth, and tonic water served smoking in a glass bong.",
+          "priceText": "£13.50–£15.50",
+          "priceMin": 13.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Theatrical"
+          ]
+        },
+        {
+          "name": "Smokey Old Fashioned",
+          "description": "Woodford Reserve Bourbon, maple syrup, and bitters served under a theatrical smoke-filled glass cloche.",
+          "priceText": "£13.50–£16.00",
+          "priceMin": 13.5,
+          "priceMax": 16.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Classic",
+            "Smoking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-plates-and-nibbles",
+      "title": "Small Plates & Nibbles",
+      "description": "Globally inspired bar bites and starters ideal for sharing alongside cocktails.",
+      "items": [
+        {
+          "name": "Salt & Pepper Squid",
+          "description": "Crispy seasoned squid strips tossed with chilli and spring onion, served with garlic mayo.",
+          "priceText": "£9.25–£10.25",
+          "priceMin": 9.25,
+          "priceMax": 10.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Crispy Corn Ribs",
+          "description": "Curled sweetcorn ribs dusted with smoky seasoning and served with a plant-based dipping sauce.",
+          "priceText": "£7.50–£8.50",
+          "priceMin": 7.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Korean Chicken Wings",
+          "description": "Sticky glazed crispy chicken wings finished with toasted sesame seeds and spring onion.",
+          "priceText": "£9.50–£10.50",
+          "priceMin": 9.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "the-main-event",
+      "title": "The Main Event",
+      "description": "Hearty all-day mains spanning Pan-Asian katsu curries, comfort-food baskets, and seafood.",
+      "items": [
+        {
+          "name": "Chicken Katsu Curry",
+          "description": "Crispy panko-crumbed chicken breast served with house aromatic katsu curry sauce and steamed jasmine rice.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Crispy Smoked Tofu Katsu Curry",
+          "description": "Panko-crumbed smoked tofu served with plant-based house katsu curry sauce and steamed jasmine rice.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Chicken in a Basket",
+          "description": "Crispy buttermilk fried chicken tenders served with seasoned fries, crunchy slaw, and maple BBQ sauce.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Plant-Based Chicken in a Basket",
+          "description": "Crispy plant-based goujons served with seasoned fries, slaw, and smoky maple BBQ sauce.",
+          "priceText": "£17.25",
+          "priceMin": 17.25,
+          "priceMax": 17.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Tempura Fish & Chips",
+          "description": "Crisp tempura-battered hake fillet served with furikake-seasoned fries and house tartare sauce.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "handhelds-and-burgers",
+      "title": "Handhelds & Burgers",
+      "description": "Smashed beef burgers, plant-based burgers, and loaded flatbread wraps.",
+      "items": [
+        {
+          "name": "Double Smashed Cheeseburger",
+          "description": "Two smashed beef patties layered with melted American cheese, pickles, and signature burger sauce.",
+          "priceText": "£16.75",
+          "priceMin": 16.75,
+          "priceMax": 16.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Plant Burger",
+          "description": "Plant-based burger patty topped with melted smoked Applewood vegan cheese and crisp pickles.",
+          "priceText": "£14.75",
+          "priceMin": 14.75,
+          "priceMax": 14.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Fried Chicken Flatbread",
+          "description": "Warm folded flatbread stuffed with crispy fried chicken, maple BBQ sauce, and crunchy slaw.",
+          "priceText": "£14.25",
+          "priceMin": 14.25,
+          "priceMax": 14.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Molecular Mixology & Cocktail Experiences",
+      "body": "The Alchemist's drinks list is colour-coded by intensity and marked with an eye icon for smoking serves. Alongside individual cocktails (£12.00–£17.50, with London venues priced slightly above regional cities), venues offer sharing cocktails, alcohol-free theatrical mocktails, weekend Cosmic Brunch packages, and pre-booked Cocktail Masterclasses."
+    },
+    {
+      "title": "Plant-Based & All-Day Dining",
+      "body": "Most signature dishes have direct plant-based equivalents at the same price point — including Crispy Smoked Tofu Katsu Curry (£17.25), Plant-Based Chicken in a Basket (£17.25), and the Plant Burger (£14.75). Note that a discretionary service charge (typically 12.5% in London and 10% regionally) is added to dine-in bills."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much are cocktails at The Alchemist in the UK?",
+      "answer": "Signature theatrical cocktails at The Alchemist typically cost between £12.00 and £17.50 in 2026, with iconic serves like The Colour Changing One and Lightbulb Moment priced around £12.50 regionally and £14.50 in Central London."
+    },
+    {
+      "question": "Does The Alchemist serve food as well as cocktails?",
+      "answer": "Yes — The Alchemist offers an all-day dining menu spanning brunch, small plates, burgers, flatbreads, and Pan-Asian mains such as Chicken Katsu Curry (£17.25), Chicken in a Basket (£17.25), and Tempura Fish & Chips (£19.50)."
+    },
+    {
+      "question": "What vegan options are available at The Alchemist?",
+      "answer": "The Alchemist has an extensive plant-based menu, including Crispy Smoked Tofu Katsu Curry (£17.25), Plant-Based Chicken in a Basket (£17.25), the Plant Burger (£14.75), Crispy Corn Ribs (£7.50–£8.50), and numerous vegan cocktails."
+    },
+    {
+      "question": "Are under-18s allowed in The Alchemist?",
+      "answer": "Under-18s are generally welcome when accompanied by an adult for dining during daytime and early evening hours (exact cut-off times vary by venue licence, typically between 5:00 PM and 9:00 PM, or up to 11:00 PM at select venues such as Edinburgh St James Quarter)."
+    }
+  ],
+  "locations": {
+    "summary": "The Alchemist operates over 20 cocktail bar and restaurant venues across major UK cities including London (Monument, Victoria, Shoreditch, Canary Wharf, Covent Garden), Manchester (Spinningfields, New York Street, MediaCityUK), Liverpool, Birmingham, Leeds, Edinburgh, Cardiff, Bristol, and Newcastle.",
+    "branches": [
+      "Spinningfields, 3 Hardman Street, Manchester, M3 3HF — Original flagship Manchester venue with year-round outdoor terrace.",
+      "Monument, 16–18 Eastcheap, London, EC3M 1PP — City of London bar featuring the UK's first Campari Negroni Bar.",
+      "George Street, 51 George Street, Edinburgh, EH2 2HT — New Town cocktail bar and all-day restaurant.",
+      "Brunswick Street, 5 Brunswick Street, Liverpool, L2 0PQ — Grade II listed financial district venue.",
+      "Victoria, 52 Grosvenor Gardens, London, SW1W 0AU — Central London venue for brunch, dinner, and late-night cocktails."
+    ]
+  },
+  "relatedSlugs": [
+    "all-bar-one",
+    "slug-and-lettuce",
+    "revolution",
+    "the-botanist"
+  ],
+  "sources": [
+    "https://thealchemistbars.com/food/",
+    "https://thealchemistbars.com/drinks/",
+    "https://thealchemistbars.com/pdfs/alchemist-drinks-cocktail-menu-1.pdf",
+    "https://thealchemistbars.com/pdfs/alchemist-food-menus-london.pdf"
+  ],
+  "stats": {
+    "totalItems": 16,
+    "totalSections": 4,
+    "minPrice": 7.5,
+    "maxPrice": 19.5,
+    "avgMainPrice": 16.78,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 9,
+    "veganCount": 8,
+    "gfCount": 5
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "slug": "roka",
+  "legacySlug": null,
+  "name": "ROKA",
+  "cuisine": "Japanese, Sushi & Ramen",
+  "cuisineSlug": "japanese-sushi-and-ramen",
+  "subCuisines": [
+    "Contemporary Robatayaki",
+    "Sushi & Sashimi",
+    "Japanese Fine Dining"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£60–£95",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "ROKA UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 ROKA London menu with 18 dishes, verified GBP prices (£5.00–£74.50) & official calories, Black Cod Yuzu Miso (£39.50), Robata, Teishoku (£39.50) & 4 London sites.",
+  "summary": "ROKA is Rainer Becker's acclaimed contemporary Japanese robatayaki restaurant group, operating four London locations on Charlotte Street (Fitzrovia), Mayfair, Aldwych, and Canary Wharf (plus the downstairs Shochu Lounge). Centred around an open charcoal robata grill and sushi counter, the 2026 menu publishes full calorie counts and features Yellowtail Sashimi with yuzu-truffle (£20.50), Black Cod in yuzu miso (£39.50), Lamb Cutlets with Korean spices (£21.50), Teishoku set menus from £39.50, and Weekend Brunch from £59.50.",
+  "stats": {
+    "totalItems": 18,
+    "totalSections": 4,
+    "minPrice": 5,
+    "maxPrice": 74.5,
+    "avgMainPrice": 20.32,
+    "avgCalories": 481,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 5,
+    "veganCount": 3,
+    "gfCount": 8
+  },
+  "sections": [
+    {
+      "id": "snacks-dumplings-and-tempura",
+      "title": "Snacks, Dumplings & Tempura",
+      "description": "Opening bites, handmade gyoza, and crisp Japanese tempura from the main kitchen.",
+      "items": [
+        {
+          "name": "Steamed Edamame with Sea Salt",
+          "description": "Steamed young soybeans tossed with flaky Japanese sea salt.",
+          "priceText": "£7.00",
+          "priceMin": 7,
+          "priceMax": 7,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "White Miso Soup (Shiro Miso)",
+          "description": "Delicate white miso broth garnished with finely sliced spring onion.",
+          "priceText": "£5.80",
+          "priceMin": 5.8,
+          "priceMax": 5.8,
+          "caloriesText": "60 kcal",
+          "calories": 60,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Beef, Ginger & Sesame Dumplings (Gyoza)",
+          "description": "Pan-seared beef and ginger gyoza finished with a dark sweet soy dressing.",
+          "priceText": "£17.00",
+          "priceMin": 17,
+          "priceMax": 17,
+          "caloriesText": "600 kcal",
+          "calories": 600,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Black Tiger Prawn Tempura",
+          "description": "Crisp kuruma-ebi tiger prawn tempura glazed in spicy yuzu dressing.",
+          "priceText": "£18.50",
+          "priceMin": 18.5,
+          "priceMax": 18.5,
+          "caloriesText": "1130 kcal",
+          "calories": 1130,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Rock Shrimp Tempura",
+          "description": "Crisp rock shrimp bites dusted with wasabi pea seasoning and chilli mayonnaise.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "860 kcal",
+          "calories": 860,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sushi-sashimi-and-maki",
+      "title": "ROKA Signatures, Sashimi & Maki",
+      "description": "Precision-cut sashimi, nigiri selections, and signature maki from the sushi bar.",
+      "items": [
+        {
+          "name": "Yellowtail Sashimi with Yuzu-Truffle Dressing",
+          "description": "ROKA signature kampachi yellowtail sashimi dressed with bright yuzu and aromatic truffle.",
+          "priceText": "£20.50",
+          "priceMin": 20.5,
+          "priceMax": 20.5,
+          "caloriesText": "210 kcal",
+          "calories": 210,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "6 Nigiri Selection",
+          "description": "Chef's curated selection of six seasonal hand-pressed nigiri.",
+          "priceText": "£23.50",
+          "priceMin": 23.5,
+          "priceMax": 23.5,
+          "caloriesText": "270 kcal",
+          "calories": 270,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Crispy Prawn & Avocado Maki",
+          "description": "Ebi furai crispy prawn and creamy avocado maki drizzled with dark sweet soy.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "240 kcal",
+          "calories": 240,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Avocado, Cucumber & Wasabi Pea Maki",
+          "description": "Crisp vegetarian maki roll with avocado, cucumber, and crunchy wasabi peas.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "180 kcal",
+          "calories": 180,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "robata-grill",
+      "title": "From the Robata Charcoal Grill",
+      "description": "Signature fish, prime meats, and skewers cooked live over glowing Japanese charcoal.",
+      "items": [
+        {
+          "name": "Black Cod Marinated in Yuzu Miso",
+          "description": "ROKA's iconic gindara saikyo-yaki black cod marinated in sweet yuzu miso and caramelised over the robata.",
+          "priceText": "£39.50",
+          "priceMin": 39.5,
+          "priceMax": 39.5,
+          "caloriesText": "590 kcal",
+          "calories": 590,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb Cutlets with Korean Spices (2 Pieces)",
+          "description": "Chargrilled lamb cutlets coated in smoky Korean chilli paste and sesame cucumber.",
+          "priceText": "£21.50",
+          "priceMin": 21.5,
+          "priceMax": 21.5,
+          "caloriesText": "370 kcal",
+          "calories": 370,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salmon Fillet Teriyaki with Sansho Salt",
+          "description": "Robata-grilled salmon glazed in glossy teriyaki and finished with aromatic sansho pepper salt.",
+          "priceText": "£25.50",
+          "priceMin": 25.5,
+          "priceMax": 25.5,
+          "caloriesText": "610 kcal",
+          "calories": 610,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Cedar Roast Baby Chicken with Chilli & Lemon",
+          "description": "Whole baby chicken roasted on cedar wood with zesty lemon miso and chilli.",
+          "priceText": "£25.50",
+          "priceMin": 25.5,
+          "priceMax": 25.5,
+          "caloriesText": "800 kcal",
+          "calories": 800,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Australian Wagyu Sirloin with Burned Leeks",
+          "description": "Chargrilled Australian Wagyu sirloin served with charred leeks and chilli garlic butter.",
+          "priceText": "£34.50",
+          "priceMin": 34.5,
+          "priceMax": 34.5,
+          "caloriesText": "930 kcal",
+          "calories": 930,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "rice-desserts-and-set-menus",
+      "title": "Rice Hot Pots, Desserts & Set Menus",
+      "description": "Truffle mushroom rice hot pots, sharing dessert platters, Teishoku sets, and Weekend Brunch.",
+      "items": [
+        {
+          "name": "Japanese Mushroom & Shaved Truffle Rice Hot Pot",
+          "description": "Fragrant kamameshi clay-pot rice with Japanese wild mushrooms, mountain vegetables, and shaved truffle.",
+          "priceText": "£19.50",
+          "priceMin": 19.5,
+          "priceMax": 19.5,
+          "caloriesText": "375 kcal",
+          "calories": 375,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Steamed Japanese Rice (Gohan)",
+          "description": "Fluffy steamed short-grain Japanese rice.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "310 kcal",
+          "calories": 310,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "ROKA Dessert Platter (Per Person, Min 2)",
+          "description": "Theatrical ice-filled platter of seasonal sorbets, exotic fruits, and signature Japanese-inspired pastries.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "400 kcal",
+          "calories": 400,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Teishoku Set Menu / Weekend Brunch",
+          "description": "Sharing set menus across all London sites: Classic Teishoku (£39.50), Premium Teishoku (£49.50), or Weekend Brunch (£59.50–£74.50 pp).",
+          "priceText": "£39.50–£74.50",
+          "priceMin": 39.5,
+          "priceMax": 74.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Teishoku Sets & Weekend Brunch at ROKA London",
+      "body": "ROKA's sharing Teishoku menus (£39.50 Classic / £49.50 Premium) are among the best-value luxury Japanese meals in London, bringing five starters to the table followed by your choice of robata main. On Saturdays and Sundays, ROKA Charlotte Street, Aldwych, and Canary Wharf also host the renowned Weekend Brunch (£59.50 standard / £74.50 premium, with a £22.50 free-flowing wine supplement)."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does dinner at ROKA London cost per person?",
+      "answer": "An à la carte dinner at ROKA typically costs £60–£95 per person including sharing starters, maki, a robata main (£21.50–£39.50), and drinks. Fixed-price Teishoku set menus offer great value at £39.50 (Classic) or £49.50 (Premium) per person."
+    },
+    {
+      "question": "Does ROKA publish calorie information on its UK menu?",
+      "answer": "Yes. ROKA publishes full calorie counts across its London menus — from 60 kcal for White Miso Soup and 210 kcal for Yellowtail Sashimi up to 590 kcal for Black Cod Yuzu Miso and 1,130 kcal for Tiger Prawn Tempura."
+    },
+    {
+      "question": "Where are ROKA's London restaurants located?",
+      "answer": "ROKA has four London restaurants: Charlotte Street in Fitzrovia (37 Charlotte Street, W1T 1RR), Mayfair (30 North Audley Street, W1K 6ZF), Aldwych (71 Aldwych, WC2B 4HN), and Canary Wharf (4 Park Pavilion, 40 Canada Square, E14 5FW)."
+    },
+    {
+      "question": "What are the best gluten-free and vegan dishes at ROKA?",
+      "answer": "ROKA clearly labels gluten-free and vegan dishes, including Black Cod in Yuzu Miso (GF), Yellowtail Sashimi with Yuzu-Truffle (GF), Cedar Roast Baby Chicken (GF), Steamed or Spicy Edamame (VG, GF), and the Japanese Mushroom & Shaved Truffle Rice Hot Pot (VG, GF)."
+    }
+  ],
+  "locations": {
+    "summary": "ROKA operates four flagship London restaurants across Fitzrovia, Mayfair, Aldwych, and Canary Wharf, open daily for lunch and dinner (plus weekend brunch).",
+    "branches": [
+      "37 Charlotte Street, Fitzrovia, London, W1T 1RR — Original 2004 flagship with downstairs Shochu Lounge.",
+      "30 North Audley Street, Mayfair, London, W1K 6ZF — Stylish Mayfair dining room near Oxford Street.",
+      "71 Aldwych, Holborn / Covent Garden, London, WC2B 4HN — Theatreland robata restaurant with weekend family brunch.",
+      "4 Park Pavilion, 40 Canada Square, Canary Wharf, London, E14 5FW — Modern riverside terrace overlooking Canada Square."
+    ]
+  },
+  "relatedSlugs": [
+    "nobu-london",
+    "shoryu-ramen",
+    "ippudo",
+    "eat-tokyo"
+  ],
+  "sources": [
+    "https://www.rokarestaurant.com/en/roka-charlotte-street-london/menu",
+    "https://www.rokarestaurant.com/en/roka-charlotte-street-london/whats-on/weekend-brunch",
+    "https://allsetlondon.com/cuisine/japanese"
+  ]
+}

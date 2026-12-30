@@ -1,0 +1,287 @@
+{
+  "slug": "the-crusty-cob",
+  "legacySlug": null,
+  "name": "The Crusty Cob",
+  "cuisine": "Bakeries, Pastries & Doughnuts",
+  "cuisineSlug": "bakeries-pastries-and-doughnuts",
+  "subCuisines": [
+    "Traditional Bakery",
+    "Devon Pasties",
+    "Artisan Bread",
+    "Sandwiches"
+  ],
+  "priceTier": "£",
+  "typicalSpend": "£4–£9",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "The Crusty Cob Menu, Prices & Store Update (2026) | MenuFinder",
+  "metaDescription": "View The Crusty Cob Devon bakery menu archive with 14 classic breads, pasties, filled baguettes & cream tea scones (£2.10–£4.95) plus latest UK store status.",
+  "summary": "The Crusty Cob was a beloved family-run Devon and Somerset bakery chain founded in Ottery St Mary in 1969, famed for additive-free crusty loaves, hand-crimped West Country pasties, freshly filled baguettes, and traditional Devon cream tea cakes (£2.10–£4.95). Note: After 55 years of trading, The Crusty Cob closed its nine retail shops across Devon and Somerset in March 2025 while seeking new owners to restart the retail business.",
+  "sections": [
+    {
+      "id": "pasties-and-hot-savouries",
+      "title": "Traditional Pasties & Savouries",
+      "description": "Handmade West Country pasties, sausage rolls, and hot breakfast baps baked from scratch.",
+      "items": [
+        {
+          "name": "Traditional Steak Pasty",
+          "description": "Hand-crimped West Country pastry filled with diced beef skirt, potato, swede, onion, and black pepper.",
+          "priceText": "£4.50–£4.95",
+          "priceMin": 4.5,
+          "priceMax": 4.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cheese & Onion Pasty",
+          "description": "Flaky golden pastry filled with mature West Country cheddar, potato, and sweet onion.",
+          "priceText": "£4.20",
+          "priceMin": 4.2,
+          "priceMax": 4.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Pork Sausage Roll",
+          "description": "Seasoned local pork sausage meat wrapped in crisp golden puff pastry.",
+          "priceText": "£2.40–£2.75",
+          "priceMin": 2.4,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Steak & Ale Pie",
+          "description": "Shortcrust pie packed with slow-braised beef in rich Devon ale gravy.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Bacon & Egg Breakfast Roll",
+          "description": "Freshly baked crusty morning bap filled with hot back bacon and free-range egg.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "additive-free-breads",
+      "title": "Additive-Free Breads & Rolls",
+      "description": "Traditional loaves baked without soya, added sugar, or artificial improvers.",
+      "items": [
+        {
+          "name": "Crusty White Cob Loaf",
+          "description": "Signature round crusty white loaf with a crisp crust and soft, open crumb.",
+          "priceText": "£2.60",
+          "priceMin": 2.6,
+          "priceMax": 2.6,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Wholemeal Farmhouse Loaf",
+          "description": "Wholesome stoneground wholemeal tin loaf baked fresh daily.",
+          "priceText": "£2.75",
+          "priceMin": 2.75,
+          "priceMax": 2.75,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Seeded Granary Loaf",
+          "description": "Malted brown loaf generously coated in mixed toasted seeds.",
+          "priceText": "£2.95",
+          "priceMin": 2.95,
+          "priceMax": 2.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Fresh Crusty Bread Rolls (Pack of 4)",
+          "description": "Four hand-finished crusty white or wholemeal bakery rolls.",
+          "priceText": "£2.20",
+          "priceMin": 2.2,
+          "priceMax": 2.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "filled-sandwiches-and-baguettes",
+      "title": "Filled Sandwiches & Baguettes",
+      "description": "Made-to-order lunchtime baguettes and soft rolls on freshly baked bread.",
+      "items": [
+        {
+          "name": "Mature Cheddar & Chutney Baguette",
+          "description": "Crisp bakery baguette filled with West Country cheddar, tangy chutney, and salad.",
+          "priceText": "£4.25",
+          "priceMin": 4.25,
+          "priceMax": 4.25,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Roast Ham & Salad Roll",
+          "description": "Sliced roast ham with crisp lettuce, tomato, and cucumber in a fresh roll.",
+          "priceText": "£3.95",
+          "priceMin": 3.95,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Coronation Chicken Sandwich",
+          "description": "Creamy mildly spiced coronation chicken on sliced farmhouse bread.",
+          "priceText": "£4.10",
+          "priceMin": 4.1,
+          "priceMax": 4.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "devon-cakes-and-bakes",
+      "title": "Devon Cakes & Sweet Bakes",
+      "description": "Traditional West Country scones, doughnuts, and bakery sponge slices.",
+      "items": [
+        {
+          "name": "Devonshire Split / Cream Tea Scone",
+          "description": "Freshly baked sweet scone or traditional Devon split served with clotted cream and strawberry jam.",
+          "priceText": "£2.20–£3.95",
+          "priceMin": 2.2,
+          "priceMax": 3.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Devon Classic"
+          ]
+        },
+        {
+          "name": "Jam Doughnut / Victoria Sponge Slice",
+          "description": "Classic sugared raspberry jam doughnut or fresh buttercream Victoria sponge slice.",
+          "priceText": "£2.10–£2.80",
+          "priceMin": 2.1,
+          "priceMax": 2.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Is The Crusty Cob still open in 2026?",
+      "answer": "The family-run Devon & Somerset bakery chain closed all nine of its retail shops in March 2025 after 55 years due to rising operating costs, with restructuring advisers seeking new owners to restart the retail brand. (Unrelated independent shops with similar names, such as The Crusty Cob Shop in Doncaster and Nottingham, operate separately.)"
+    },
+    {
+      "question": "Where were The Crusty Cob’s Devon and Somerset bakeries located?",
+      "answer": "Its nine shops were in Exmouth (The Strand, Rolle Street, and Littleham Road), Ottery St Mary (Broad Street), Honiton (High Street), Budleigh Salterton (The Lawn), Exeter (Cowick Street), Tiverton (Fore Street), and Burnham-on-Sea (High Street), supported by its bakery near Exeter Airport."
+    },
+    {
+      "question": "What was The Crusty Cob famous for?",
+      "answer": "Founded in 1969, The Crusty Cob was famous across East Devon for baking additive-free breads without soya or sugar, alongside handmade steak pasties, sausage rolls, celebration cakes, and Devon cream teas."
+    },
+    {
+      "question": "How much did pasties and loaves cost at The Crusty Cob?",
+      "answer": "Prior to its 2025 retail closure, crusty loaves were priced around £2.60–£2.95, sausage rolls £2.40–£2.75, filled rolls and baguettes £3.95–£4.25, and traditional steak pasties £4.50–£4.95."
+    }
+  ],
+  "locations": {
+    "summary": "Headquartered at Skyways Business Park near Exeter Airport, The Crusty Cob operated nine shops across Devon and Somerset (Exmouth, Ottery St Mary, Honiton, Budleigh Salterton, Exeter, Tiverton, and Burnham-on-Sea) until closing its retail stores in March 2025.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "warrens-bakery",
+    "cornish-bakery",
+    "west-cornwall-pasty-co",
+    "cooplands"
+  ],
+  "sources": [
+    "https://bakeryinfo.co.uk/finance/the-crusty-cob-seeks-new-owners-to-restart-retail-bakery-business/703554.article",
+    "https://www.somersetlive.co.uk/news/somerset-news/long-established-bakery-chain-closes-9994640"
+  ],
+  "stats": {
+    "totalItems": 14,
+    "totalSections": 4,
+    "minPrice": 2.1,
+    "maxPrice": 4.95,
+    "avgMainPrice": 3.45,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 8,
+    "veganCount": 4,
+    "gfCount": 0
+  }
+}

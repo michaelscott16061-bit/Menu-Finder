@@ -1,0 +1,343 @@
+{
+  "slug": "tattu",
+  "legacySlug": null,
+  "name": "Tattu",
+  "cuisine": "Chinese & Dim Sum",
+  "cuisineSlug": "chinese-and-dim-sum",
+  "subCuisines": [
+    "Contemporary Chinese",
+    "Modern Pan-Asian",
+    "Dim Sum & Cocktails"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£45–£95",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Tattu Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Tattu UK menu & prices (2026): 20 contemporary Chinese dishes from £12.00–£65.00 (avg main £36.38), dim sum, Caramel Soy Beef Fillet, Shanghai Black Cod, Taste of Tattu set menus & cocktails.",
+  "summary": "Tattu is a contemporary Chinese restaurant and cocktail bar group with six UK locations across Manchester, Leeds, Birmingham, Edinburgh, London Soho, and Canary Wharf. Known for its blossom-canopy interiors and sharing-plate ethos, à la carte dishes range from £12.00 to £65.00 (avg main £36.38), alongside £29.50–£39.50 set menus.",
+  "stats": {
+    "totalItems": 20,
+    "totalSections": 4,
+    "minPrice": 12,
+    "maxPrice": 65,
+    "avgMainPrice": 36.38,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": false,
+    "vegetarianCount": 9,
+    "veganCount": 6,
+    "gfCount": 0
+  },
+  "sections": [
+    {
+      "id": "dim-sum-and-small-plates",
+      "title": "Dim Sum & Small Plates",
+      "description": "Artisanal steamed and fried dim sum plus signature sharing starters. Prices reflect 2026 UK regional and London à la carte menus.",
+      "items": [
+        {
+          "name": "Royal Koi Fish Gau",
+          "description": "Handcrafted steamed dim sum filled with black cod, king prawn, and sweet plum sauce.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Wagyu Beef Dumplings",
+          "description": "Steamed wagyu beef dumplings served with sriracha, kimchi, and spring onions.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Truffle Shiitake Bao Bun",
+          "description": "Fluffy steamed bao bun filled with shiitake mushrooms, black truffle, kimchi, and crispy seaweed.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Wild Mushroom & Black Truffle Spring Rolls",
+          "description": "Golden crispy spring rolls filled with wild mushrooms and black truffle, served with sweet and sour soy.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Lobster & Scallop Toast",
+          "description": "Indulgent sesame-crusted lobster and scallop toast finished with coconut, lime, and chilli foam.",
+          "priceText": "£26.00",
+          "priceMin": 26,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Pan Seared Iberico Pork Bao",
+          "description": "Pan-seared bao buns filled with rich black pepper Iberico pork.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wok-meat-and-seafood-mains",
+      "title": "Wok, Meat & Seafood Mains",
+      "description": "Signature large plates designed for sharing across the table, from wok-fired classics to aged British beef fillet and Shanghai black cod.",
+      "items": [
+        {
+          "name": "Wok Fired Angry Bird",
+          "description": "Crispy chicken tossed in the wok with roasted chilli peppers, cashews, and sesame honey soy sauce.",
+          "priceText": "£26.00–£29.50",
+          "priceMin": 26,
+          "priceMax": 29.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Caramel Soy Aged Beef Fillet",
+          "description": "UK premium aged beef fillet seared and glazed in caramel soy with shiitake mushrooms, ginger, and asparagus.",
+          "priceText": "£38.00–£42.00",
+          "priceMin": 38,
+          "priceMax": 42,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Shanghai Black Cod",
+          "description": "Tender roasted black cod glazed with hoisin, fresh ginger, and zesty lime.",
+          "priceText": "£42.00–£48.00",
+          "priceMin": 42,
+          "priceMax": 48,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": ["popular"]
+        },
+        {
+          "name": "White Miso Salmon",
+          "description": "Glazed salmon fillet served with pickled ginger and a crisp cucumber salad.",
+          "priceText": "£36.00",
+          "priceMin": 36,
+          "priceMax": 36,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Drunken Lobster",
+          "description": "Succulent lobster wok-tossed with Shaoxing rice wine and savoury XO sauce.",
+          "priceText": "£45.00",
+          "priceMin": 45,
+          "priceMax": 45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Salt Grilled Japanese Black Wagyu (120g)",
+          "description": "Premium Japanese Black Wagyu cooked on a Himalayan salt block with enoki mushrooms and shallot soy.",
+          "priceText": "£65.00",
+          "priceMin": 65,
+          "priceMax": 65,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kung Po Tofu",
+          "description": "Crispy tofu wok-tossed in tangy Kung Po sauce with pineapple, green beans, and lotus root.",
+          "priceText": "£21.00–£24.00",
+          "priceMin": 21,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Wok Fired Mock Chicken",
+          "description": "Plant-based crispy mock chicken tossed with roasted chilli peppers, cashews, and sesame soy.",
+          "priceText": "£23.00–£26.00",
+          "priceMin": 23,
+          "priceMax": 26,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        }
+      ]
+    },
+    {
+      "id": "sides-noodles-and-rice",
+      "title": "Sides, Noodles & Rice",
+      "description": "Accompaniments and wok-fried noodles and rice designed to pair with main sharing plates.",
+      "items": [
+        {
+          "name": "Tenderstem Broccoli",
+          "description": "Chargrilled Tenderstem broccoli dressed with black sesame and truffle oil.",
+          "priceText": "£12.00–£15.00",
+          "priceMin": 12,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Chinese Green Beans",
+          "description": "Wok-blistered Chinese green beans with sweet soy and roasted garlic.",
+          "priceText": "£12.00–£15.00",
+          "priceMin": 12,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["VG", "V"],
+          "tags": ["vegan"]
+        },
+        {
+          "name": "Spicy Egg Noodles",
+          "description": "Wok-tossed egg noodles with pak choi, lily bulb, chilli, and spring onion.",
+          "priceText": "£14.00–£15.00",
+          "priceMin": 14,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        },
+        {
+          "name": "Shredded Duck Fried Rice",
+          "description": "Fragrant jasmine fried rice with crispy shredded duck, carrot, courgette, and spring onion.",
+          "priceText": "£16.00–£18.00",
+          "priceMin": 16,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-set-menus",
+      "title": "Desserts & Set Menus",
+      "description": "Theatrical signature desserts and Tattu's popular multi-course lunch and evening set menus.",
+      "items": [
+        {
+          "name": "Cherry Blossom Dessert",
+          "description": "Tattu's iconic theatrical dessert featuring chocolate tree, cherry mousse, sorbet, and pink candyfloss served with dry ice.",
+          "priceText": "£15.00–£16.50",
+          "priceMin": 15,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": ["popular"]
+        },
+        {
+          "name": "Asian Pear Sticky Toffee Pudding",
+          "description": "Warm spiced sticky toffee pudding with cinnamon, vanilla ice cream, and poached Asian pear.",
+          "priceText": "£13.50–£15.00",
+          "priceMin": 13.5,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": ["V"],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "id": "set-menus-and-cocktails",
+      "title": "Taste of Tattu Set Menus & Signature Cocktails",
+      "paragraphs": [
+        "Alongside its à la carte sharing menu, Tattu offers set menus that provide accessible value for lunch and midweek evening dining:"
+      ],
+      "bullets": [
+        "All Day / Lunch Set Menu: 2 courses for £29.50 or 3 courses for £34.50 (served Sun–Fri 12:00–4:45pm, Sat 12:00–3:45pm) with complimentary steamed jasmine rice.",
+        "Taste of Tattu Evening Set Menu: £39.50 per person (Sun–Wed from 5pm) featuring starter, main, and jasmine rice.",
+        "Signature Cocktails: Theatrical serves such as the Cherry Blossom Negroni (£18.50), Skull Candy (£18.50), and sharing Celestial Dragon (£50.00 for two)."
+      ]
+    },
+    {
+      "id": "service-charge-and-regional-pricing",
+      "title": "London vs. Regional Pricing & Service Charge",
+      "paragraphs": [
+        "Tattu's London venues (Soho rooftop at The Outernet and Canary Wharf on Water Street) carry a modest London price premium of roughly £3–£6 per main compared with Manchester, Leeds, Birmingham, and Edinburgh. A discretionary service charge of 12.5% (regional) to 14.5% (London) is added to bills."
+      ],
+      "bullets": []
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does a meal at Tattu cost per person?",
+      "answer": "À la carte dining at Tattu typically costs £50–£95 per person including sharing plates, sides, and cocktails. For better value, the Lunch Set Menu is £29.50 for 2 courses or £34.50 for 3 courses, and the Sunday–Wednesday Taste of Tattu evening set menu is £39.50 per person."
+    },
+    {
+      "question": "Does Tattu have vegan and vegetarian options?",
+      "answer": "Yes. Tattu offers dedicated vegetarian and vegan dishes across every course, including Truffle Shiitake Bao Buns, Wild Mushroom & Black Truffle Spring Rolls, Kung Po Tofu, Wok Fired Mock Chicken, and plant-based tasting menus."
+    },
+    {
+      "question": "Where are Tattu restaurants located in the UK?",
+      "answer": "Tattu operates six UK restaurants: Manchester (Spinningfields), Leeds (East Parade), Birmingham (Barwick Street), Edinburgh (West Register Street), London Soho (The Now Building Rooftop at Outernet), and London Canary Wharf (5 Water Street)."
+    },
+    {
+      "question": "Does Tattu have a dress code?",
+      "answer": "Yes, Tattu operates a smart-casual dress code across its UK venues. Guests are encouraged to dress stylishly; sportswear, tracksuits, and overly casual beachwear are not permitted."
+    }
+  ],
+  "locations": {
+    "summary": "Tattu operates six contemporary Chinese restaurants across the UK in Manchester, Leeds, Birmingham, Edinburgh, London Soho, and London Canary Wharf.",
+    "branches": [
+      "Tattu Manchester: 3 Hardman Square, Gartside St, Spinningfields, Manchester M3 3EB",
+      "Tattu London Soho: The Now Building Rooftop, Outernet, Denmark St, London WC2H 0LA",
+      "Tattu London Canary Wharf: 5 Water St, Canary Wharf, London E14 5GX",
+      "Tattu Edinburgh: 18 West Register St, Edinburgh EH2 2AA",
+      "Tattu Birmingham: 18 Barwick St, Birmingham B3 2NT",
+      "Tattu Leeds: 29 East Parade, Leeds LS1 5PS"
+    ]
+  },
+  "relatedSlugs": [
+    "hakkasan",
+    "din-tai-fung",
+    "ping-pong"
+  ],
+  "sources": [
+    "https://tattu.co.uk/",
+    "https://tattu.co.uk/wp-content/uploads/2026/10/ALC_MCR_ONLINE.pdf",
+    "https://tattu.co.uk/wp-content/uploads/2026/07/ALC_CANARY-WHARF_ONLINE.pdf"
+  ]
+}

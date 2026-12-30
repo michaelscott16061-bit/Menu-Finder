@@ -1,0 +1,333 @@
+{
+  "slug": "sambuca",
+  "legacySlug": null,
+  "name": "Sambuca",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Italian",
+    "Pizza & Pasta",
+    "Sunday Carvery",
+    "Family Dining"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£24",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Sambuca Menu & Prices North East UK (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Sambuca Italian restaurant menu with 18 dishes from £7.95 to £27.80, including £10.90 3-Course Lunch Specials, Pizzas, Pastas & Sunday Carvery.",
+  "summary": "Sambuca is a beloved North East England Italian restaurant chain established in 2001, operating 16 lively restaurants across Newcastle, Gateshead, North Tyneside, County Durham, South Tyneside, Northumberland, and Teesside. Famous for unbeatable value 3-course lunchtime specials (£10.90–£10.95) and Sunday roasts (£12.95–£15.95), the à la carte menu covers stone-baked pizzas (£7.95–£19.35), hearty pastas (£13.30–£15.70), Chicken Parmos, and steaks up to £27.80.",
+  "sections": [
+    {
+      "id": "lunch-and-sunday-specials",
+      "title": "Value Lunch & Sunday Specials",
+      "description": "Sambuca’s signature multi-course set deals available across participating North East restaurants.",
+      "items": [
+        {
+          "name": "3-Course Daily Lunch Special",
+          "description": "Starter (garlic bread, soup, or potato skins), any classic pizza or pasta main, plus ice cream or coffee (days/hours vary by branch).",
+          "priceText": "£10.90–£10.95",
+          "priceMin": 10.9,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Best Value",
+            "Popular"
+          ]
+        },
+        {
+          "name": "2-Course Sunday Roast Special",
+          "description": "Soup or potato skins followed by roast beef, chicken, or lamb with all the Sunday trimmings (selected branches).",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday"
+          ]
+        },
+        {
+          "name": "4-Meat Sunday Carvery",
+          "description": "Slow-cooked beef, turkey breast, roast pork, and gammon carvery with seasonal veg and Yorkshire pudding (The Windmill).",
+          "priceText": "£15.95",
+          "priceMin": 15.95,
+          "priceMax": 15.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sunday"
+          ]
+        },
+        {
+          "name": "2-Course Kids Menu",
+          "description": "Child’s portion of pasta, pizza, or chicken nuggets and chips, followed by vanilla ice cream.",
+          "priceText": "£7.95",
+          "priceMin": 7.95,
+          "priceMax": 7.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Kids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pizzas-and-garlic-bread",
+      "title": "Pizzas & Garlic Bread",
+      "description": "Freshly baked Italian-style pizzas and cheesy garlic flatbreads.",
+      "items": [
+        {
+          "name": "Garlic Bread with Cheese",
+          "description": "Crisp pizza base brushed with garlic butter and baked with melted mozzarella.",
+          "priceText": "£8.45",
+          "priceMin": 8.45,
+          "priceMax": 8.45,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Margherita Pizza",
+          "description": "Classic tomato sauce and melted mozzarella cheese (prices vary between dine-in and delivery branches).",
+          "priceText": "£7.95–£12.05",
+          "priceMin": 7.95,
+          "priceMax": 12.05,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Boschetto Pizza",
+          "description": "Tomato and mozzarella pizza topped with savoury ham and mushrooms.",
+          "priceText": "£13.30",
+          "priceMin": 13.3,
+          "priceMax": 13.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Lucifers Pizza",
+          "description": "Fiery tomato and mozzarella pizza loaded with spicy pepperoni and chillies.",
+          "priceText": "£13.30",
+          "priceMin": 13.3,
+          "priceMax": 13.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Marinara Seafood Pizza",
+          "description": "Stone-baked pizza topped with mixed seafood, garlic, and tomato sauce.",
+          "priceText": "£14.50",
+          "priceMin": 14.5,
+          "priceMax": 14.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Philly Cheesesteak Pizza",
+          "description": "Loaded pizza topped with strips of steak, peppers, onions, and melted cheese.",
+          "priceText": "£19.35",
+          "priceMin": 19.35,
+          "priceMax": 19.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Special"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classic-and-house-pastas",
+      "title": "Classic & House Pastas",
+      "description": "Generous bowls of traditional and creamy Italian pasta favourites.",
+      "items": [
+        {
+          "name": "Spaghetti Bolognese",
+          "description": "Slow-simmered beef mince, tomato, Italian herbs, and red wine ragù.",
+          "priceText": "£13.30",
+          "priceMin": 13.3,
+          "priceMax": 13.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Spaghetti Carbonara",
+          "description": "Crispy bacon, rich cream, egg, and grated Parmesan sauce.",
+          "priceText": "£13.30",
+          "priceMin": 13.3,
+          "priceMax": 13.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beef Lasagne",
+          "description": "Baked layers of pasta with bolognese ragù, creamy béchamel, and melted mozzarella.",
+          "priceText": "£13.30",
+          "priceMin": 13.3,
+          "priceMax": 13.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Penne Arrabiata",
+          "description": "Onions, garlic, fresh chilli, tomato, and a touch of cream.",
+          "priceText": "£13.30",
+          "priceMin": 13.3,
+          "priceMax": 13.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Pasta Sambuca",
+          "description": "House vegetarian pasta with onions, mushrooms, peppers, and rich tomato sauce.",
+          "priceText": "£13.30",
+          "priceMin": 13.3,
+          "priceMax": 13.3,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Cajun Philly Steak Pasta",
+          "description": "Strips of fillet steak, onions, and peppers in a Cajun-spiced creamy cheese sauce.",
+          "priceText": "£15.70",
+          "priceMin": 15.7,
+          "priceMax": 15.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grills-and-north-east-favourites",
+      "title": "Grills & North East Favourites",
+      "description": "Hearty breaded chicken mains, Teesside-style parmos, and chargrilled steaks.",
+      "items": [
+        {
+          "name": "Parmo Bolognese",
+          "description": "Crispy breaded chicken escalope topped with béchamel, cheese, and rich bolognese sauce.",
+          "priceText": "£19.35",
+          "priceMin": 19.35,
+          "priceMax": 19.35,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "North East Classic"
+          ]
+        },
+        {
+          "name": "Steak Au Poivre",
+          "description": "Chargrilled British steak served with a creamy cracked black peppercorn sauce.",
+          "priceText": "£27.80",
+          "priceMin": 27.8,
+          "priceMax": 27.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "How much is the Sambuca 3-course lunch special?",
+      "answer": "Sambuca’s famous 3-course lunch special (starter, pizza or pasta main, and ice cream or coffee) costs £10.90–£10.95 at participating branches such as Durham and Metrocentre."
+    },
+    {
+      "question": "How many Sambuca restaurants are there?",
+      "answer": "Sambuca operates 16 restaurants across North East England, including Newcastle Quayside, Gateshead Metrocentre and Trinity Square, Durham, Whitley Bay, North Shields, Boldon, South Shields, Hartlepool, and Middlesbrough."
+    },
+    {
+      "question": "Does Sambuca serve Sunday lunch?",
+      "answer": "Yes. Many Sambuca venues serve a 2-course Sunday Roast Special (£12.95) or a 4-meat Sunday Carvery (£15.95 at Sambuca at The Windmill) alongside the Italian menu."
+    },
+    {
+      "question": "Are vegetarian and gluten-free options available at Sambuca?",
+      "answer": "Yes. Sambuca offers vegetarian pizzas and pastas (such as Margherita, Pasta Sambuca, and Arrabiata) and provides gluten-free pasta and grill options—just notify your server when ordering."
+    }
+  ],
+  "locations": {
+    "summary": "Sambuca operates 16 Italian restaurants across North East England, including Sambuca Quayside (57–60 Sandhill, Newcastle upon Tyne), Sambuca Metrocentre (Swalwell, Gateshead), Sambuca Trinity Square (Gateshead), Cassia Sambuca (North Shields), Sambuca Durham, Sambuca Boldon (Boldon Leisure Park, NE35 9PB), Sambuca South Shields, Sambuca Hartlepool, and Sambuca Middlesbrough. Most branches open daily from 12:00 PM.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "ask-italian",
+    "zizzi",
+    "bella-italia",
+    "prezzo"
+  ],
+  "sources": [
+    "https://sambucarestaurants.co.uk/",
+    "https://sambucarestaurants.co.uk/restaurants/"
+  ],
+  "stats": {
+    "totalItems": 18,
+    "totalSections": 4,
+    "minPrice": 7.95,
+    "maxPrice": 27.8,
+    "avgMainPrice": 14.22,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": false,
+    "hasGlutenFree": true,
+    "vegetarianCount": 4,
+    "veganCount": 0,
+    "gfCount": 1
+  }
+}

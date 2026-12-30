@@ -1,0 +1,294 @@
+{
+  "slug": "tiny-rebel",
+  "legacySlug": null,
+  "name": "Tiny Rebel",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Craft Beer Brewery Bar",
+    "Smash Burgers & Wings",
+    "Loaded Fries"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£28",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Tiny Rebel UK Menu, Prices & Calories (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Tiny Rebel Cardiff & Newport Brewery Bar menu with 14 dishes, verified GBP prices (£3.00–£16.50), smash burgers, wings, loaded fries & Clwb Tropica craft beer.",
+  "summary": "Tiny Rebel is Wales's flagship independent craft brewery and kitchen, operating its bustling Westgate Street bar in central Cardiff (opposite Principality Stadium) and its sprawling Brewery Bar in Rogerstone, Newport. Built to pair with core pours like Clwb Tropica and Cwtch, the 2026 food menu serves juicy smash burgers (£10.00–£16.50), buttermilk chicken wings, tacos, loaded fries (£5.00–£6.50), and plant-based bar snacks.",
+  "stats": {
+    "totalItems": 14,
+    "totalSections": 4,
+    "minPrice": 3,
+    "maxPrice": 16.5,
+    "avgMainPrice": 7.43,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 7,
+    "veganCount": 5,
+    "gfCount": 3
+  },
+  "sections": [
+    {
+      "id": "smash-burgers",
+      "title": "Smash Burgers",
+      "description": "Double-seared Welsh beef smash burgers and plant-based alternatives served in toasted brioche buns.",
+      "items": [
+        {
+          "name": "Jalapeño Jam Smash",
+          "description": "Smashed beef patty with melted American cheese, sweet-fiery jalapeño jam, crispy bacon, and house burger sauce (includes 50p charity donation to Gig Buddies).",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "The Rebel Burger",
+          "description": "Signature ground beef burger with melted cheddar, crisp lettuce, pickles, and Rebel burger sauce.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Dirty South Burger",
+          "description": "Juicy beef patty stacked with smoky BBQ glaze, crispy bacon, melted cheese, and crunchy onions.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "The Hot Fuzz Burger",
+          "description": "Spicy beef burger loaded with jalapeños, fiery chilli sauce, and melted cheese.",
+          "priceText": "£10.00",
+          "priceMin": 10,
+          "priceMax": 10,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegan Rebel Burger",
+          "description": "Plant-based patty topped with vegan cheese, pickles, lettuce, and dairy-free burger sauce in a vegan bun.",
+          "priceText": "£11.00",
+          "priceMin": 11,
+          "priceMax": 11,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "loaded-fries",
+      "title": "Fries & Loaded Fries",
+      "description": "Skin-on seasoned fries topped with craft-bar sauces, jerk chicken, bacon, or vegan toppings.",
+      "items": [
+        {
+          "name": "Loaded Jerk Chicken Fries",
+          "description": "Crisp Rebel fries piled with spiced jerk chicken, tangy slaw, and smoky mayo.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bacon Cheese Fries",
+          "description": "Seasoned skin-on fries smothered in melted cheese sauce and crisp streaky bacon bits.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Vegan Teddy Bear Fries",
+          "description": "Loaded plant-based fries topped with vegan cheese sauce, spring onions, and house spice.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Rebel Fries (Small / Regular)",
+          "description": "Golden house-seasoned skin-on fries (£3.00 small / £5.00 regular).",
+          "priceText": "£3.00–£5.00",
+          "priceMin": 3,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "wings-and-bar-sides",
+      "title": "Wings & Bar Sides",
+      "description": "Beer-friendly sharing bites, crispy wings, and veggie starters.",
+      "items": [
+        {
+          "name": "Hoisin Chicken Strips",
+          "description": "Crispy buttermilk chicken strips tossed in sticky sweet hoisin glaze and sesame.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salt & Chilli Padrón Peppers",
+          "description": "Blistered green Padrón peppers tossed in sea salt and crushed red chilli.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Mac 'n' Cheese Bites",
+          "description": "Crisp breaded macaroni and cheese bites served piping hot with dipping sauce.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Jalapeño & Cream Cheese Bites",
+          "description": "Crunchy golden poppers stuffed with spicy jalapeños and tangy cream cheese.",
+          "priceText": "£5.00",
+          "priceMin": 5,
+          "priceMax": 5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "craft-beer-on-tap",
+      "title": "Tiny Rebel Craft Beer & Sides",
+      "description": "Freshly poured Newport-brewed IPAs, pale ales, and bar snacks.",
+      "items": [
+        {
+          "name": "Smoked Paprika Corn",
+          "description": "Charred sweetcorn bites dusted with smoky Spanish paprika butter.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Dog-Friendly Craft Beer Bars in Cardiff & Newport",
+      "body": "Both Tiny Rebel Cardiff (25 Westgate Street, right opposite Principality Stadium) and the Tiny Rebel Brewery Bar in Rogerstone, Newport are dog-friendly and pour over 20 taps of fresh Tiny Rebel brews including Clwb Tropica, Cwtch Welsh Red Ale, and rotating small-batch specials. Matchdays in Cardiff get extremely busy, so book a table ahead when rugby or concerts are on."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does food cost at Tiny Rebel Cardiff and Newport?",
+      "answer": "Burgers cost £10.00–£16.50, loaded fries are £5.00–£6.50, and bar sides (wings, strips, mac 'n' cheese bites, Padrón peppers) are £4.50–£5.00. Expect to spend £15–£28 per person including a pint or two of craft beer."
+    },
+    {
+      "question": "Where are Tiny Rebel's bars located?",
+      "answer": "Tiny Rebel operates two South Wales venues: Tiny Rebel Cardiff at 25 Westgate Street (CF10 1DD) in Cardiff city centre, and Tiny Rebel Brewery Bar at Wern Industrial Estate, Rogerstone, Newport (NP10 9FQ)."
+    },
+    {
+      "question": "Does Tiny Rebel have vegan food and beer options?",
+      "answer": "Yes. Tiny Rebel offers vegan burgers (£11.00), Vegan Teddy Bear Fries (£6.50), Salt & Chilli Padrón Peppers (£5.00), Smoked Paprika Corn (£4.50), and a wide range of unfined vegan craft beers."
+    },
+    {
+      "question": "Is Tiny Rebel dog-friendly?",
+      "answer": "Yes. Both Tiny Rebel Cardiff and the Newport Brewery Bar welcome dogs and provide water bowls and treats."
+    }
+  ],
+  "locations": {
+    "summary": "Tiny Rebel operates two flagship craft beer bars and kitchens in South Wales — central Cardiff (open daily 12:00 PM–1:00 AM / 2:00 AM Thu–Sat) and its Brewery Bar in Newport.",
+    "branches": [
+      "25 Westgate Street, Cardiff, CF10 1DD — City-centre craft beer bar, kitchen, and games rooms opposite Principality Stadium.",
+      "Unit 1, Wern Industrial Estate, Rogerstone, Newport, NP10 9FQ — Brewery taproom, kitchen, beer garden, and tour hub."
+    ]
+  },
+  "relatedSlugs": [
+    "brewdog",
+    "honest-burger",
+    "banyan",
+    "the-botanist"
+  ],
+  "sources": [
+    "https://static.designmynight.com/uploads/2026/10/Tiny-Rebel-Main-Menu.pdf",
+    "https://www.firsttable.co.uk/cardiff/tiny-rebel/menu",
+    "https://menuspot.uk/menu/tiny-rebel-cardiff/"
+  ]
+}

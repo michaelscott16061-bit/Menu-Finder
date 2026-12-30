@@ -2654,5 +2654,60 @@
         }
       ]
     }
+  },
+  "ikea-uk-restaurant": {
+    "tier": 2,
+    "breakfast": {
+      "servingHours": "9:00am / 9:30am – 11:00am daily (starts when the Swedish Restaurant opens; varies by store)",
+      "cutOffTime": "11:00am",
+      "cheapestHotItem": "Toast with Butter (£0.75) / Children's Breakfast (£1.50)",
+      "bundlePrice": "Small 6-Piece Cooked Breakfast £2.75 · Regular 9-Piece £3.75",
+      "intro": "IKEA UK serves one of Britain's cheapest hot cooked breakfasts inside its upstairs Swedish Restaurants every morning until 11:00am. A 6-piece Small Cooked Breakfast costs just £2.75 (£2.50 vegetarian) and a 9-piece Regular Cooked Breakfast is £3.75 — undercutting supermarket cafés like Morrisons and Asda while IKEA Family members also get free filter coffee or tea Monday to Friday.",
+      "deals": [
+        {
+          "title": "Small 6-Piece Cooked Breakfast (Meat or Vegetarian)",
+          "price": "£2.75 (£2.50 Veggie)",
+          "details": "Includes bacon (or veggie sausage), sausage, hash brown, omelette, baked beans, and grilled tomato — served until 11:00am."
+        },
+        {
+          "title": "Regular 9-Piece Cooked Breakfast",
+          "price": "£3.75 (£3.60 Veggie)",
+          "details": "Double up with 2 sausages, 2 rashers of bacon, 2 hash browns, omelette, baked beans, and tomato."
+        },
+        {
+          "title": "Children's Cooked Breakfast",
+          "price": "£1.50",
+          "details": "Child-sized hot cooked breakfast plate served daily until 11:00am."
+        },
+        {
+          "title": "IKEA Family Free Hot Drink & Seasonal 2-for-£3 Breakfasts",
+          "price": "Free tea/coffee Mon–Fri",
+          "details": "Free IKEA Family members receive complimentary filter coffee or tea Monday to Friday at most full-size stores, plus periodic promotional 2-for-£3 small breakfast offers."
+        }
+      ],
+      "tips": [
+        "Arrive before 10:45am — IKEA UK stops serving hot breakfast strictly at 11:00am when the kitchen switches to Swedish Meatballs and main courses.",
+        "Breakfast is served at full-size IKEA UK stores with a Swedish Restaurant, and is NOT available at smaller city/plan-and-order formats (such as Oxford Street, Hammersmith, Brighton, Harlow, Norwich, Chester, or Aberdeen).",
+        "Scan your free digital IKEA Family card at the till Monday–Friday for a complimentary tea or filter coffee alongside your £2.75 breakfast."
+      ],
+      "faqs": [
+        {
+          "question": "What time does IKEA UK serve breakfast until?",
+          "answer": "IKEA UK Swedish Restaurants serve breakfast from opening (typically 9:00am or 9:30am depending on store) until 11:00am daily."
+        },
+        {
+          "question": "How much is a cooked breakfast at IKEA UK?",
+          "answer": "A 6-piece Small Cooked Breakfast costs £2.75 (£2.50 for the vegetarian version), a 9-piece Regular Cooked Breakfast is £3.75 (£3.60 vegetarian), and a Children's Breakfast is £1.50."
+        },
+        {
+          "question": "Do IKEA Family members get free coffee with breakfast?",
+          "answer": "Yes — IKEA Family members (free to join online or in the app) get a complimentary filter coffee or regular tea Monday to Friday in most full-size UK stores."
+        },
+        {
+          "question": "Does IKEA UK have a vegetarian or vegan breakfast?",
+          "answer": "Yes — IKEA serves both a Small Vegetarian Breakfast (£2.50) and Regular Vegetarian Breakfast (£3.60) using meat-free sausages, plus plant-based spreads and oat milk for hot drinks."
+        }
+      ]
+    }
   }
 }
