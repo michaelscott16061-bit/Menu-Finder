@@ -1,0 +1,287 @@
+{
+  "slug": "kongs-nq",
+  "legacySlug": null,
+  "name": "Kongs NQ",
+  "cuisine": "Burgers & Fast Food",
+  "cuisineSlug": "burgers-and-fast-food",
+  "subCuisines": [
+    "Fried Chicken",
+    "Burgers",
+    "Northern Quarter Bar"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£15–£25",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Kongs NQ Menu & Prices UK (2026) | Manchester | MenuFinder",
+  "metaDescription": "Explore the 2026 Kongs NQ (Kong's Chicken Shop) menu on Oldham Street, Manchester with 13 double-dredged fried chicken sandwiches, beef burgers, wings, and loaded fries from £4.50 to £14.00.",
+  "summary": "Kong's NQ (also known as Kong's Chicken Shop) is an acclaimed independent fried chicken restaurant and bar at 101–103 Oldham Street in Manchester's Northern Quarter. Founded by Tom and winner of Best Food at the Manchester Bar Awards, Kong's is famous for brining chicken thighs for hours before double-dredging them in a secret spice blend — topping its signature sando with a crisp shard of chicken skin crackling — alongside 6oz cheeseburgers, wings, strips, and loaded fries.",
+  "sections": [
+    {
+      "id": "chicken-sandwiches",
+      "title": "Fried Chicken Sandwiches",
+      "description": "Long-brined, double-dredged crispy chicken thigh sandwiches with vegetarian and vegan swaps available on most options.",
+      "items": [
+        {
+          "name": "Kong's Signature Sandwich",
+          "description": "Crispy double-dredged fried chicken thigh topped with a shard of chicken skin crackling, sriracha slaw, house burger sauce, crisp lettuce, and pickles.",
+          "priceText": "£10.00",
+          "priceMin": 10.0,
+          "priceMax": 10.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Garlic & Parmesan Sandwich",
+          "description": "Fried chicken thigh drenched in roasted garlic butter, basil mayo, shaved Parmesan, tomato, and lettuce.",
+          "priceText": "£12.00",
+          "priceMin": 12.0,
+          "priceMax": 12.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Buffalo & Blue Cheese Sandwich",
+          "description": "Crispy fried chicken thigh tossed in fiery Buffalo sauce with creamy blue cheese sauce, sriracha slaw, lettuce, and pickles.",
+          "priceText": "£13.00",
+          "priceMin": 13.0,
+          "priceMax": 13.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Vegan Signature Chick'n Sandwich",
+          "description": "Plant-based crispy fried chick'n fillet with vegan sriracha slaw, house burger sauce, lettuce, and pickles.",
+          "priceText": "£10.00",
+          "priceMin": 10.0,
+          "priceMax": 10.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beef-burgers",
+      "title": "Beef Burgers",
+      "description": "Juicy 6oz beef patties stacked with melted cheese and punchy house sauces (vegetarian and vegan patty options available).",
+      "items": [
+        {
+          "name": "Classic Cheeseburger",
+          "description": "6oz seared beef patty layered with melted cheese, house burger sauce, crisp lettuce, and pickles.",
+          "priceText": "£13.00",
+          "priceMin": 13.0,
+          "priceMax": 13.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Classic"
+          ]
+        },
+        {
+          "name": "Chipotle Cheeseburger",
+          "description": "6oz beef patty topped with melted cheese, chilli jam, roasted pineapple salsa, crunchy nachos, lettuce, and smoky chipotle mayo.",
+          "priceText": "£14.00",
+          "priceMin": 14.0,
+          "priceMax": 14.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Vegan Classic Cheeseburger",
+          "description": "Plant-based burger patty topped with vegan cheese, burger sauce, crisp lettuce, and pickles.",
+          "priceText": "£13.00",
+          "priceMin": 13.0,
+          "priceMax": 13.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wings-and-strips",
+      "title": "Wings & Chicken Strips",
+      "description": "Crispy wings and buttermilk tenders tossed in house glazes with homemade ranch or blue cheese dips.",
+      "items": [
+        {
+          "name": "Plain Crispy Wings",
+          "description": "Double-dredged golden chicken wings seasoned in Kong's house spice mix.",
+          "priceText": "£8.50",
+          "priceMin": 8.5,
+          "priceMax": 8.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        },
+        {
+          "name": "Kong's BBQ Wings",
+          "description": "Crispy wings glazed in sticky smoky house BBQ sauce.",
+          "priceText": "£9.00",
+          "priceMin": 9.0,
+          "priceMax": 9.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Hot & Spicy Wings",
+          "description": "Fiery Buffalo-style glazed wings served with cool house dip.",
+          "priceText": "£9.00",
+          "priceMin": 9.0,
+          "priceMax": 9.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Kong's BBQ Chicken Strips",
+          "description": "Tender hand-breaded crispy chicken strips glazed in smoky BBQ sauce.",
+          "priceText": "£9.00",
+          "priceMin": 9.0,
+          "priceMax": 9.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-loaded-fries",
+      "title": "Fries & Sides",
+      "description": "Seasoned skin-on fries and indulgent loaded fries built for sharing.",
+      "items": [
+        {
+          "name": "Slow-Cooked Beef Loaded Fries",
+          "description": "Generous bowl of seasoned fries smothered in melted stringy cheese, slow-cooked beef, chopped pickles, and diced onions.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Seasoned Skin-On Fries",
+          "description": "Crisp skin-on fries dusted with Kong's house seasoning.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Northern Quarter Fried Chicken Craft",
+      "body": "After building a cult following through residencies at Dog Bowl, Foundation, and Northern Monk, Kong's opened its flagship bricks-and-mortar shop on Oldham Street (in the former CBRB space). Every chicken sandwich uses brined thigh meat, double-dredged for crunch, and pairs with Kong's house lager, cocktails, and homemade ranch dressing."
+    },
+    {
+      "title": "Weekly Deals & Plant-Based Swaps",
+      "body": "Kong's NQ regularly runs crowd-pleasing promotions including Wing Wednesday, Taco Tuesday, Happy Hour drinks, and dine-in bill discounts via EatClub. Nearly all flagship sandwiches and burgers are available with vegetarian (VO) or vegan (VGO) swaps, making it easy for mixed groups."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where is Kongs NQ located in Manchester?",
+      "answer": "Kong's NQ (Kong's Chicken Shop) is at 101–103 Oldham Street, Northern Quarter, Manchester, M4 1LW — a short walk from Piccadilly Gardens and Shudehill."
+    },
+    {
+      "question": "How much are burgers and chicken sandwiches at Kongs NQ?",
+      "answer": "Kong's Signature Sandwich starts at £10.00, speciality chicken sandwiches like Garlic & Parmesan and Buffalo + Blue Cheese are £12.00–£13.00, and 6oz beef burgers are £13.00–£14.00 in 2026."
+    },
+    {
+      "question": "Does Kongs NQ have vegan options?",
+      "answer": "Yes — most sandwiches, burgers, and wings on the Kong's NQ menu carry vegetarian (VO) and vegan (VGO) options, including vegan chick'n sandwiches, plant-based cheeseburgers, and seasoned skin-on fries."
+    },
+    {
+      "question": "What are Kongs NQ's opening hours?",
+      "answer": "Kong's NQ typically opens Monday 5:00pm–9:00pm, Tuesday–Thursday 12:00pm–10:00pm, Friday–Saturday 12:00pm–12:00am, and Sunday 12:00pm–9:00pm."
+    }
+  ],
+  "locations": {
+    "summary": "Kong's NQ operates from its flagship Northern Quarter chicken shop and bar on Oldham Street in central Manchester.",
+    "branches": [
+      "101–103 Oldham Street, Northern Quarter, Manchester, M4 1LW — Flagship fried chicken shop, burger kitchen, and bar."
+    ]
+  },
+  "relatedSlugs": [
+    "honest-burger",
+    "black-bear-burger",
+    "7bone-burger-co",
+    "bleecker"
+  ],
+  "sources": [
+    "https://eatclub.co.uk/venue/kongs-chicken-shop",
+    "https://www.creativetourist.com/venue/kong-s-nq/",
+    "https://www.thefork.co.uk/restaurant/kong-s-chicken-shop-r867614/menu"
+  ],
+  "stats": {
+    "totalItems": 13,
+    "totalSections": 4,
+    "minPrice": 4.5,
+    "maxPrice": 14.0,
+    "avgMainPrice": 12.14,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 3,
+    "veganCount": 3,
+    "gfCount": 1
+  }
+}

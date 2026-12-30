@@ -1,0 +1,319 @@
+{
+  "slug": "myshish",
+  "legacySlug": null,
+  "name": "MyShish",
+  "cuisine": "Kebabs & Middle Eastern",
+  "cuisineSlug": "kebabs-and-middle-eastern",
+  "subCuisines": [
+    "Halal Charcoal Grill",
+    "Turkish & Mediterranean",
+    "Steakhouse",
+    "Burgers"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£20–£38",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "MyShish Menu & Prices UK (2026 Reference) | MenuFinder",
+  "metaDescription": "View the 2026 reference MyShish UK menu with 15 Halal charcoal grills, steaks & burger bundles from £5.49 to £49.00, plus closure status for Walthamstow & Romford.",
+  "summary": "MyShish was an upscale 100% Halal Mediterranean charcoal grill and steakhouse brand in East London and Essex, best known for its Upper Walthamstow flagship (20 Woodford New Road, E17 3PR) and a Romford branch (1 Chase Cross Road, RM5 3PJ). Please note that the Walthamstow venue permanently closed in November 2026 (reopening as Raha Shisha Bar & Lounge). Below is the verified reference menu featuring charcoal-grilled Chicken Shish (£16.00), Lamb Chops (£22.00), Prime Ribeye Steak (£30.00), and Duo Sharing Platters (£49.00).",
+  "sections": [
+    {
+      "id": "starters-and-sides",
+      "title": "Starters & Sides",
+      "description": "Shareable Halal starters, tacos, prawns, and crisp fries.",
+      "items": [
+        {
+          "name": "Sweet Potato Fries",
+          "description": "Crisp golden sweet potato fries served seasoned.",
+          "priceText": "£5.49",
+          "priceMin": 5.49,
+          "priceMax": 5.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Shredded Beef Tacos",
+          "description": "Slow-cooked Halal shredded beef served in soft tacos with house garnish.",
+          "priceText": "£11.49",
+          "priceMin": 11.49,
+          "priceMax": 11.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Dynamite Prawns",
+          "description": "Crispy king prawns coated in creamy spiced dynamite glaze.",
+          "priceText": "£11.49",
+          "priceMin": 11.49,
+          "priceMax": 11.49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charcoal-grills-and-kebabs",
+      "title": "Charcoal Grills & Kebabs",
+      "description": "Open-charcoal Turkish and Mediterranean grills served with rice and side salad.",
+      "items": [
+        {
+          "name": "Adana Kebab with Rice & Salad",
+          "description": "Two skewers of lightly spiced hand-minced Halal lamb grilled over open charcoal with rice and salad.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "MyShish Chicken Wings with Rice & Salad (8 pcs)",
+          "description": "Eight charcoal-grilled chicken wings glazed in hot sauce, served with rice and salad.",
+          "priceText": "£14.00",
+          "priceMin": 14,
+          "priceMax": 14,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Chicken Shish with Rice & Salad",
+          "description": "Marinated chunks of chicken breast skewered and grilled over charcoal with rice and side salad.",
+          "priceText": "£16.00",
+          "priceMin": 16,
+          "priceMax": 16,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lamb Ribs with Rice & Salad (8 pcs)",
+          "description": "Eight seasoned lamb spare ribs flame-grilled over charcoal, served with rice and salad.",
+          "priceText": "£18.00",
+          "priceMin": 18,
+          "priceMax": 18,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Lamb Chops with Rice & Salad (4 pcs)",
+          "description": "Four tender Halal lamb cutlets seasoned and chargrilled, served with rice and salad.",
+          "priceText": "£22.00",
+          "priceMin": 22,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Slow-Roasted Lamb Shank",
+          "description": "Tender slow-braised lamb shank served over creamy mashed potato with rich tomato sauce.",
+          "priceText": "£24.00",
+          "priceMin": 24,
+          "priceMax": 24,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "House Special"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steaks-and-sharing-platters",
+      "title": "Steaks & Sharing Platters",
+      "description": "Prime Halal steaks finished with bone marrow butter and charcoal sharing platters.",
+      "items": [
+        {
+          "name": "Sirloin Steak & Chips",
+          "description": "Grilled Halal sirloin steak paired with hand-cut chips and house special sauce.",
+          "priceText": "£19.00",
+          "priceMin": 19,
+          "priceMax": 19,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Prime Ribeye Steak",
+          "description": "Chargrilled prime ribeye served with fries, bone marrow and tarragon butter, and choice of sauce.",
+          "priceText": "£30.00",
+          "priceMin": 30,
+          "priceMax": 30,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Duo Platter for 2",
+          "description": "Chargrilled sharing feast with 8 chicken wings, 4 lamb chops, 4 lamb ribs, 1 chicken shish skewer, rice, and salad.",
+          "priceText": "£49.00",
+          "priceMin": 49,
+          "priceMax": 49,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "Halal"
+          ],
+          "tags": [
+            "Sharer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burger-bundles",
+      "title": "Delivery Meal Bundles",
+      "description": "Takeaway burger and fries meal deals for solo diners, pairs, and groups.",
+      "items": [
+        {
+          "name": "Bundle for 1",
+          "description": "Choice of Halal burger served with fries and a soft drink.",
+          "priceText": "£15.00",
+          "priceMin": 15,
+          "priceMax": 15,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Hungry Bundle for 1",
+          "description": "Burger with a choice of side, fries, and a soft drink.",
+          "priceText": "£19.99",
+          "priceMin": 19.99,
+          "priceMax": 19.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Bundle for 2",
+          "description": "Two burgers, two portions of fries, and two soft drinks.",
+          "priceText": "£29.99",
+          "priceMin": 29.99,
+          "priceMax": 29.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Sharer"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Is MyShish in Walthamstow still open?",
+      "answer": "No. MyShish's flagship restaurant at 20 Woodford New Road, Walthamstow (E17 3PR) permanently closed in November 2026 and the site became Raha Shisha Bar & Lounge. Check live listings for MyShish Romford (1 Chase Cross Road, RM5 3PJ) before travelling."
+    },
+    {
+      "question": "Was MyShish 100% Halal?",
+      "answer": "Yes. MyShish operated as a fully Halal Mediterranean grill and steakhouse serving Halal-certified beef, lamb, and poultry."
+    },
+    {
+      "question": "How much did charcoal grills and steaks cost at MyShish?",
+      "answer": "Reference 2025/2026 menu prices placed Adana Kebab and Wings at £14.00, Chicken Shish at £16.00, Lamb Chops at £22.00, Prime Ribeye Steak at £30.00, and the Duo Platter for 2 at £49.00."
+    },
+    {
+      "question": "Did MyShish offer delivery meal deals?",
+      "answer": "Yes. On Just Eat and Uber Eats, MyShish offered burger bundles starting at £15.00 for one, £29.99 for two, and £55.99 for four."
+    }
+  ],
+  "locations": {
+    "summary": "MyShish's original Upper Walthamstow restaurant at 20 Woodford New Road, London E17 3PR permanently closed in November 2026 (now Raha Shisha Bar & Lounge). A second branch traded at 1 Chase Cross Road, Collier Row, Romford RM5 3PJ—check live status before visiting.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "kebabish",
+    "german-doner-kebab",
+    "shawarma-bar",
+    "mylahore"
+  ],
+  "sources": [
+    "https://www.ubereats.com/gb/store/myshish/EL2KZPLsRweBuoyZODWUjA",
+    "https://camra.org.uk/pubs/myshish-walthamstow-155367"
+  ],
+  "stats": {
+    "totalItems": 15,
+    "totalSections": 4,
+    "minPrice": 5.49,
+    "maxPrice": 49,
+    "avgMainPrice": 19.11,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 1,
+    "veganCount": 1,
+    "gfCount": 10
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "slug": "3-blind-mice-edinburgh",
+  "legacySlug": null,
+  "name": "3 Blind Mice Edinburgh",
+  "cuisine": "Pubs, Bars & Casual Dining",
+  "cuisineSlug": "pubs-bars-and-casual-dining",
+  "subCuisines": [
+    "Romana Pizzeria",
+    "Cocktail & Whisky Bar",
+    "Small Plates"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£20–£35",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "3 Blind Mice Edinburgh Menu & Reference Prices (Closed) | MenuFinder",
+  "metaDescription": "Archive of 3 Blind Mice & The Burrow on Blackfriars Street, Edinburgh (now permanently closed), featuring 16 reference Romana pizzas, small plates, desserts, and cocktails from £5.00 to £16.50.",
+  "summary": "Note: 3 Blind Mice Edinburgh (and its downstairs whisky and cocktail bar, The Burrow) at 19 Blackfriars Street has permanently closed. Situated just off the Royal Mile in Edinburgh's Old Town, this stylish independent pizzeria and bar was celebrated for crisp homemade Romana-style pizzas, creative small plates, gluten-free bases, and house-gin cocktails. Reference menu items and prices from its final menu are preserved below.",
+  "sections": [
+    {
+      "id": "small-plates",
+      "title": "Small Plates (Reference)",
+      "description": "Creative Italian-Scottish sharing plates previously served alongside house focaccia and dips.",
+      "items": [
+        {
+          "name": "House-Made Focaccia",
+          "description": "Warm freshly baked rosemary and garlic focaccia served with extra virgin olive oil and balsamic.",
+          "priceText": "£5.00",
+          "priceMin": 5.0,
+          "priceMax": 5.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Spiced Prawns",
+          "description": "Stone-flashed sriracha spiced prawns paired with creamy avocado, red onion, and fresh lime.",
+          "priceText": "£9.00",
+          "priceMin": 9.0,
+          "priceMax": 9.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Cured Scottish Salmon",
+          "description": "3 Blind Mice gin-cured Scottish salmon finished with beetroot, lemon, and whipped mascarpone.",
+          "priceText": "£10.00",
+          "priceMin": 10.0,
+          "priceMax": 10.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Signature",
+            "Local"
+          ]
+        },
+        {
+          "name": "Caponata",
+          "description": "Sweet-and-sour Sicilian aubergine, onion, olive tapenade, tomato, pine nuts, and sheep's ricotta.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Spiced Cauliflower",
+          "description": "Lightly crisped cauliflower with beetroot, broccoli, curry spices, sage, and thyme.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romana-pizzas",
+      "title": "Artisan Romana Pizzas (Reference)",
+      "description": "Thin, crisp homemade Romana-style pizzas (gluten-free bases and vegan mozzarella were available on request).",
+      "items": [
+        {
+          "name": "Margherita",
+          "description": "House tomato sugo, fior di latte mozzarella, fresh basil, and extra virgin olive oil.",
+          "priceText": "£14.00",
+          "priceMin": 14.0,
+          "priceMax": 14.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Classic"
+          ]
+        },
+        {
+          "name": "Pepperoni & Naga Chilli Honey",
+          "description": "Tomato sugo, mozzarella, crisp pepperoni, red onion, and fiery sweet naga chilli honey.",
+          "priceText": "£16.00",
+          "priceMin": 16.0,
+          "priceMax": 16.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Bestseller",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Aubergine & Sheep's Ricotta",
+          "description": "Tomato sugo, roasted aubergine, creamy sheep's ricotta, mozzarella, basil, and cherry tomatoes.",
+          "priceText": "£16.00",
+          "priceMin": 16.0,
+          "priceMax": 16.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Mushroom & Porchetta",
+          "description": "Rich porcini cream base topped with mozzarella, roasted mushrooms, Italian porchetta pork, and fresh parsley.",
+          "priceText": "£15.00",
+          "priceMin": 15.0,
+          "priceMax": 15.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "'Nduja & Gorgonzola",
+          "description": "Tomato sugo, mozzarella, spicy Calabrian 'nduja, Kalamata olives, and tangy Gorgonzola.",
+          "priceText": "£16.00",
+          "priceMin": 16.0,
+          "priceMax": 16.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Sriracha Chicken",
+          "description": "Tomato sugo, mozzarella, spicy sriracha-glazed chicken, and sweet red pepper.",
+          "priceText": "£15.50",
+          "priceMin": 15.5,
+          "priceMax": 15.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Scottish Smoked Salmon Pizza",
+          "description": "White base with mozzarella, Scottish smoked salmon, cherry tomatoes, mascarpone, fresh dill, and lemon zest.",
+          "priceText": "£16.50",
+          "priceMin": 16.5,
+          "priceMax": 16.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Local"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts-and-cocktails",
+      "title": "Desserts & Burrow Bar Cocktails (Reference)",
+      "description": "Italian-Scottish desserts and bespoke cocktails crafted with 3 Blind Mice house gin and Scotch whisky.",
+      "items": [
+        {
+          "name": "Seadas",
+          "description": "Traditional Sardinian crisp semolina pastry filled with pecorino, lemon, orange zest, and drizzled with honey.",
+          "priceText": "£5.50",
+          "priceMin": 5.5,
+          "priceMax": 5.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Vegan Rum & Raisin Brownie",
+          "description": "Rich gluten-free vegan chocolate brownie finished with Uhuru rum and raisin caramel.",
+          "priceText": "£6.00",
+          "priceMin": 6.0,
+          "priceMax": 6.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Kalamata Negroni",
+          "description": "3 Blind Mice house gin stirred with Campari, sweet vermouth, and savoury Kalamata olive distillate.",
+          "priceText": "£10.00",
+          "priceMin": 10.0,
+          "priceMax": 10.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Meridian",
+          "description": "Ferg & Harris 12-year Speyside Scotch stirred with Punt e Mes, hazelnut, maple, and Fernet.",
+          "priceText": "£11.00",
+          "priceMin": 11.0,
+          "priceMax": 11.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Whisky"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Closure Notice & Old Town History",
+      "body": "3 Blind Mice Pizza and its intimate basement cocktail and whisky bar, The Burrow, operated at 19 Blackfriars Street just off Edinburgh's Royal Mile before permanently closing. Known for exposed-brick interiors, dog-friendly hospitality, and an original Banksy piece downstairs, it stood out for pairing Italian Romana pizzas with Scottish spirits and house-distilled gin."
+    },
+    {
+      "title": "Reference Pricing & Service Details",
+      "body": "Before closing, 3 Blind Mice operated cashlessly with a 10% discretionary service charge. Its Romana pizzas sat cleanly between £14.00 and £16.50, small plates between £4.00 and £15.00, and signature cocktails between £9.50 and £11.00 — all preserved here as a reference guide."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is 3 Blind Mice Edinburgh still open?",
+      "answer": "No — 3 Blind Mice Pizza and its downstairs cocktail bar The Burrow on Blackfriars Street in Edinburgh are permanently closed. The menu prices here are kept as a historical reference."
+    },
+    {
+      "question": "Where was 3 Blind Mice located in Edinburgh?",
+      "answer": "3 Blind Mice was located at 19 Blackfriars Street, Edinburgh, EH1 1NB, just off the Royal Mile in the Old Town."
+    },
+    {
+      "question": "How much were pizzas and cocktails at 3 Blind Mice Edinburgh?",
+      "answer": "Artisan Romana pizzas were priced from £14.00 (Margherita) to £16.50 (Scottish Smoked Salmon), small plates ranged from £5.00 to £10.00, and bespoke cocktails cost £9.50 to £11.00."
+    },
+    {
+      "question": "What similar pizza and cocktail venues are open in Edinburgh?",
+      "answer": "Diners in Edinburgh looking for artisan Italian dining or cocktails can explore nearby options such as Little Capo on Howe Street, Franco Manca, or The Alchemist on George Street."
+    }
+  ],
+  "locations": {
+    "summary": "3 Blind Mice operated a single Old Town Edinburgh restaurant and downstairs cocktail bar (The Burrow), both of which are now permanently closed.",
+    "branches": [
+      "19 Blackfriars Street, Old Town, Edinburgh, EH1 1NB — Permanently closed Romana pizzeria and basement whisky/cocktail bar."
+    ]
+  },
+  "relatedSlugs": [
+    "franco-manca",
+    "rudys-pizza",
+    "the-alchemist",
+    "pizza-pilgrims"
+  ],
+  "sources": [
+    "https://www.3blindmicepizza.com/menu",
+    "https://static1.squarespace.com/static/64dccab7c40fa77d8b3a2d0c/t/66c3031ad3aa403c4953adfb/1724056347191/3BM+Menu+July24.pdf",
+    "https://edinburgh.org/point-of-interest/3-blind-mice/",
+    "https://www.squaremeal.co.uk/restaurants/3-blind-mice-pizza_27211"
+  ],
+  "stats": {
+    "totalItems": 16,
+    "totalSections": 3,
+    "minPrice": 5.0,
+    "maxPrice": 16.5,
+    "avgMainPrice": 15.57,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 9,
+    "veganCount": 5,
+    "gfCount": 6
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "slug": "little-capo",
+  "legacySlug": null,
+  "name": "Little Capo",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Contemporary Italian",
+    "Fresh Pasta",
+    "Aperitivo Bar"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£35–£60",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Little Capo Menu & Prices UK (2026) | Edinburgh New Town | MenuFinder",
+  "metaDescription": "Explore the 2026 Michelin Guide Little Capo menu on Howe Street, Edinburgh with 15 contemporary Italian antipasti, handmade pasta, saffron risotto, and sides from £2.50 to £22.00.",
+  "summary": "Little Capo is an intimate, Michelin Guide-listed 'Italian-ish' restaurant and aperitivo dining counter at 18 Howe Street in Edinburgh's New Town (above its downstairs sibling Capetto). Opened in October 2024, it has quickly become one of Edinburgh's toughest reservations thanks to its lively counter-dining buzz, daily house-baked focaccia, handmade pastas, saffron risotto, and seasonal small plates.",
+  "sections": [
+    {
+      "id": "snacks-and-antipasti",
+      "title": "Snacks & Antipasti",
+      "description": "Seasonal aperitivo plates, daily baked focaccia, and Italian cheeses ideal for sharing at the counter.",
+      "items": [
+        {
+          "name": "House-Baked Focaccia",
+          "description": "Warm daily baked rosemary and sea salt focaccia priced per person.",
+          "priceText": "£2.50",
+          "priceMin": 2.5,
+          "priceMax": 2.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Perello Olives",
+          "description": "Briny Spanish Gordal olives served chilled for aperitivo snacking.",
+          "priceText": "£4.50",
+          "priceMin": 4.5,
+          "priceMax": 4.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "24-Month Parmigiano Reggiano & Grissini",
+          "description": "Aged Parmigiano Reggiano served with crisp grissini, oregano, and De Fermo extra virgin olive oil.",
+          "priceText": "£10.00",
+          "priceMin": 10.0,
+          "priceMax": 10.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Burrata with Fennel, Citrus & Apple",
+          "description": "Creamy Pugliese burrata paired with shaved fennel, bright citrus, crisp apple, and fresh basil.",
+          "priceText": "£14.00",
+          "priceMin": 14.0,
+          "priceMax": 14.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Zucchine Fritte with Lemon Aioli",
+          "description": "Feather-light crisp courgette fritters served with zesty lemon herb aioli.",
+          "priceText": "£9.00",
+          "priceMin": 9.0,
+          "priceMax": 9.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Sea Trout Crostini",
+          "description": "Cured Scottish sea trout over toasted crostini with beetroot chutney and coastal samphire (two pieces).",
+          "priceText": "£9.00",
+          "priceMin": 9.0,
+          "priceMax": 9.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Local"
+          ]
+        },
+        {
+          "name": "Calamari al Vino Rosso",
+          "description": "Tender calamari braised in red wine with olives, chilli, and tomato, served with charred focaccia.",
+          "priceText": "£10.00",
+          "priceMin": 10.0,
+          "priceMax": 10.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "pasta-risotto-and-mains",
+      "title": "Pasta, Risotto & Mains",
+      "description": "Handmade fresh pastas, creamy risottos, and seasonal Italian-inspired mains.",
+      "items": [
+        {
+          "name": "Risotto alla Milanese",
+          "description": "Silky Carnaroli risotto infused with fragrant saffron and aged Parmigiano Reggiano.",
+          "priceText": "£18.00",
+          "priceMin": 18.0,
+          "priceMax": 18.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Signature",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Bucatini with Mussels, Clams & Bottarga",
+          "description": "Thick hollow pasta tossed with Scottish mussels, clams, shallots, chilli, and cured bottarga.",
+          "priceText": "£20.50",
+          "priceMin": 20.5,
+          "priceMax": 20.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mafaldine alla Norma",
+          "description": "Ribbon-edged mafaldine pasta in rich tomato sauce with roasted aubergine and grated ricotta salata.",
+          "priceText": "£17.00",
+          "priceMin": 17.0,
+          "priceMax": 17.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Gnocchetti Sardi with Sausage & 'Nduja",
+          "description": "Handmade Sardinian gnocchetti tossed with pork sausage, spicy 'nduja, rocket pesto, pine nuts, and Parmigiano Reggiano.",
+          "priceText": "£18.00",
+          "priceMin": 18.0,
+          "priceMax": 18.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Spicy"
+          ]
+        },
+        {
+          "name": "Vellutata di Ceci",
+          "description": "Velvety chickpea purée topped with grilled asparagus, sweet peppers, and toasted pistachios.",
+          "priceText": "£16.00",
+          "priceMin": 16.0,
+          "priceMax": 16.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "8oz Flat Iron Steak",
+          "description": "Chargrilled flat iron steak sliced over peppery rocket with vibrant salsa verde and shaved Parmesan.",
+          "priceText": "£22.00",
+          "priceMin": 22.0,
+          "priceMax": 22.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Seasonal Sides",
+      "description": "Vibrant vegetable plates and crispy rosemary potatoes to share alongside pasta and mains.",
+      "items": [
+        {
+          "name": "Charred Hispi Cabbage",
+          "description": "Caramelised hispi cabbage finished with bright orange, anchovy dressing, and crisp pangrattato.",
+          "priceText": "£8.00",
+          "priceMin": 8.0,
+          "priceMax": 8.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Potatoes with Rosemary Salt",
+          "description": "Golden crunchy crushed potatoes tossed in fragrant rosemary sea salt.",
+          "priceText": "£8.00",
+          "priceMin": 8.0,
+          "priceMax": 8.0,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Michelin Guide Recognition & Booking Tips",
+      "body": "Featured in the 2026 MICHELIN Guide United Kingdom, Little Capo blends convivial bar-counter seating with seasonal Scottish-Italian cooking. Reservations open 30 days in advance at 9:00am and book out quickly for Friday and Saturday nights; limited walk-in seats are kept at the counter, and tables are reserved for dining rather than drinks only."
+    },
+    {
+      "title": "Changing Seasonal Menu & Capetto",
+      "body": "The compact 'Italian-ish' menu evolves regularly with the seasons — rotating favourites include wild mushroom risotto with hazelnuts, pappardelle with venison haunch, and generous house tiramisu. Note that Little Capo is not dog-friendly, and reservations accommodate solo diners up to groups of eight."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where is Little Capo located in Edinburgh?",
+      "answer": "Little Capo is located at 18 Howe Street in Edinburgh's New Town (EH3 6TG), a short walk from Stockbridge and Princes Street."
+    },
+    {
+      "question": "How far in advance do I need to book Little Capo?",
+      "answer": "Booking slots open 30 days ahead at 9:00am and fill rapidly, especially for weekend evenings. A small number of walk-in seats are held daily at the dining counter."
+    },
+    {
+      "question": "How much does dinner cost at Little Capo?",
+      "answer": "Starters and antipasti range from £4.50 to £14.00, handmade pastas and risottos are £16.00–£20.50, and mains such as flat iron steak are £22.00, making typical dinner spend £35–£60 per person with drinks."
+    },
+    {
+      "question": "Is Little Capo dog-friendly or available for drinks only?",
+      "answer": "No — Little Capo notes that it is not dog-friendly and does not take reservations for drinks-only visits; all bookings are for dining."
+    }
+  ],
+  "locations": {
+    "summary": "Little Capo operates from its intimate New Town restaurant and aperitivo dining counter on Howe Street in Edinburgh.",
+    "branches": [
+      "18 Howe Street, New Town, Edinburgh, EH3 6TG — Michelin Guide-listed contemporary Italian restaurant open daily from 12pm until late."
+    ]
+  },
+  "relatedSlugs": [
+    "rudys-pizza",
+    "franco-manca",
+    "zizzi",
+    "ask-italian"
+  ],
+  "sources": [
+    "https://www.littlecapo.com/",
+    "https://guide.michelin.com/gb/en/city-of-edinburgh/edinburgh/restaurant/little-capo",
+    "https://happymenu.co.uk/little-capo-menu/",
+    "https://aubinandwills.com/blogs/the-almanac/friends-of-aubin-little-capo"
+  ],
+  "stats": {
+    "totalItems": 15,
+    "totalSections": 3,
+    "minPrice": 2.5,
+    "maxPrice": 22.0,
+    "avgMainPrice": 18.58,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 9,
+    "veganCount": 4,
+    "gfCount": 6
+  }
+}

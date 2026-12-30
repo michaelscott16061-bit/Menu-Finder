@@ -1,0 +1,334 @@
+{
+  "slug": "chens-cottage",
+  "legacySlug": null,
+  "name": "Chen's Cottage",
+  "cuisine": "Chinese & Dim Sum",
+  "cuisineSlug": "chinese-and-dim-sum",
+  "subCuisines": [
+    "Cantonese",
+    "British Chinese Takeaway",
+    "Thai",
+    "Noodles & Rice"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£20",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Chen's Cottage Banbury Menu & Prices UK (2026) | MenuFinder",
+  "metaDescription": "Explore the 2026 Chen's Cottage Banbury menu with 16 Cantonese & Thai favourites from £3.80 to £29.50, including Crispy Aromatic Duck, Salt & Pepper Chips & House Special Udon.",
+  "summary": "Chen's Cottage is a long-standing Chinese restaurant and takeaway on Banbury’s High Street in Oxfordshire, offering both dine-in service and evening collection or delivery. Holding a 5/5 Food Hygiene rating, the extensive menu covers British-Cantonese takeaway classics—such as Crispy Aromatic Duck, Sweet & Sour Chicken Hong Kong Style, Shredded Chilli Crispy Beef, and House Special Udon—alongside Thai red and green curries and set meals for two.",
+  "sections": [
+    {
+      "id": "appetisers-and-sharing-starters",
+      "title": "Appetisers & Sharing Starters",
+      "description": "Crispy Chinese starters, salt and pepper dishes, and aromatic duck with pancakes.",
+      "items": [
+        {
+          "name": "Vegetable Spring Rolls (8 pcs)",
+          "description": "Eight crisp mini vegetable spring rolls served with sweet chilli or plum dipping sauce.",
+          "priceText": "£4.80",
+          "priceMin": 4.8,
+          "priceMax": 4.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Sesame Prawns on Toast",
+          "description": "Golden fried minced prawn toast coated in toasted sesame seeds.",
+          "priceText": "£6.50",
+          "priceMin": 6.5,
+          "priceMax": 6.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salt & Pepper Spare Ribs",
+          "description": "Crispy pork spare ribs wok-tossed with garlic, fresh red chillies, spring onion, and five-spice salt.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Crispy Aromatic Duck (Quarter / Half)",
+          "description": "Shredded five-spice roast duck served with steamed pancakes, spring onions, cucumber, and hoi sin sauce.",
+          "priceText": "£12.50–£22.00",
+          "priceMin": 12.5,
+          "priceMax": 22,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Signature",
+            "Sharer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantonese-and-thai-mains",
+      "title": "Cantonese & Thai Mains",
+      "description": "Wok-fried beef, chicken, and roast duck mains plus fragrant Thai curries.",
+      "items": [
+        {
+          "name": "Sweet & Sour Chicken (Hong Kong Style)",
+          "description": "Battered chicken pieces tossed in tangy Hong Kong-style sweet and sour sauce with peppers, onion, and pineapple.",
+          "priceText": "£8.90",
+          "priceMin": 8.9,
+          "priceMax": 8.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Beef with Green Peppers & Black Bean Sauce",
+          "description": "Tender sliced beef stir-fried with green peppers, onions, and savoury fermented black bean sauce.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Shredded Chilli Crispy Beef",
+          "description": "Lightly battered crispy shredded beef glazed in a sweet and spicy chilli sauce.",
+          "priceText": "£9.80",
+          "priceMin": 9.8,
+          "priceMax": 9.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Roast Duck with Plum Sauce",
+          "description": "Sliced Cantonese roast duck served over greens with a rich, fruity plum glaze.",
+          "priceText": "£10.80",
+          "priceMin": 10.8,
+          "priceMax": 10.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Thai Red or Green Chicken Curry",
+          "description": "Spicy coconut milk curry simmered with chicken, bamboo shoots, peppers, and Thai herbs.",
+          "priceText": "£9.90",
+          "priceMin": 9.9,
+          "priceMax": 9.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": [
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noodles-udon-and-rice",
+      "title": "Noodles, Udon & Fried Rice",
+      "description": "Wok-fried rice dishes, vermicelli noodles, and signature wet or dry udon bowls.",
+      "items": [
+        {
+          "name": "Egg Fried Rice",
+          "description": "Fluffy jasmine rice wok-fried with egg and spring onion.",
+          "priceText": "£3.80",
+          "priceMin": 3.8,
+          "priceMax": 3.8,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Special Fried Rice",
+          "description": "Classic fried rice tossed with roast pork, chicken, prawns, peas, and egg.",
+          "priceText": "£7.90",
+          "priceMin": 7.9,
+          "priceMax": 7.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Singapore Rice Noodles (Vermicelli)",
+          "description": "Thin rice vermicelli stir-fried with curry spices, roast pork, prawns, peppers, and beansprouts.",
+          "priceText": "£8.90",
+          "priceMin": 8.9,
+          "priceMax": 8.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Chen's Cottage House Special Udon",
+          "description": "Thick Japanese-style udon noodles cooked wet or dry with mixed meats, king prawns, and seasonal vegetables.",
+          "priceText": "£9.50",
+          "priceMin": 9.5,
+          "priceMax": 9.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "DF"
+          ],
+          "tags": [
+            "House Special"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides-and-set-meals",
+      "title": "Vegetarian, Sides & Set Menus",
+      "description": "Salt and pepper sides, bean curd dishes, and value sharing set menus.",
+      "items": [
+        {
+          "name": "Salt & Pepper Chips",
+          "description": "Crispy takeaway chips tossed in chilli, garlic, onions, and Chinese five-spice seasoning.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Salt & Pepper Bean Curd",
+          "description": "Golden fried tofu cubes wok-tossed with sliced chillies, garlic, and spring onions.",
+          "priceText": "£7.50",
+          "priceMin": 7.5,
+          "priceMax": 7.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "VG",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Meal for Two (Set Menu)",
+          "description": "Sharing banquet featuring starters, Hong Kong-style Sweet & Sour Pork, Chicken & Mushrooms, and fried rice.",
+          "priceText": "£29.50",
+          "priceMin": 29.5,
+          "priceMax": 29.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Sharer"
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialSections": [],
+  "faqs": [
+    {
+      "question": "Where is Chen's Cottage located and what are its opening hours?",
+      "answer": "Chen's Cottage is at 45 High Street, Banbury, Oxfordshire OX16 5LA. It is typically open Monday to Thursday and Sunday from 4:30pm to 11:00pm, and Friday to Saturday from 4:30pm to midnight."
+    },
+    {
+      "question": "Can you dine in at Chen's Cottage or is it takeaway only?",
+      "answer": "Chen's Cottage offers both sit-down dining in its cosy High Street dining room and takeaway collection or local delivery."
+    },
+    {
+      "question": "How much does a meal at Chen's Cottage Banbury cost?",
+      "answer": "Most diners spend £12–£20 per person. Starters sit around £4.80–£7.50, main courses and udon dishes around £8.90–£10.80, and sharing set meals for two start near £29.50."
+    },
+    {
+      "question": "Does Chen's Cottage serve vegetarian and vegan dishes?",
+      "answer": "Yes. The menu has a dedicated Vegetable Dishes section including Salt & Pepper Bean Curd, Szechuan Green Beans, Mixed Vegetables in Black Bean Sauce, and Vegetable Spring Rolls."
+    }
+  ],
+  "locations": {
+    "summary": "Chen's Cottage operates a single Oxfordshire venue at 45 High Street, Banbury OX16 5LA (tel: 01295 264675), offering evening dine-in, collection, and local delivery seven days a week.",
+    "branches": []
+  },
+  "relatedSlugs": [
+    "chopstix",
+    "royal-china",
+    "din-tai-fung",
+    "ping-pong"
+  ],
+  "sources": [
+    "https://businessesmap.com/gb/banbury/restaurants/chens-cottage/menu",
+    "https://chens-cottage.uk-restaurants.com/"
+  ],
+  "stats": {
+    "totalItems": 16,
+    "totalSections": 4,
+    "minPrice": 3.8,
+    "maxPrice": 29.5,
+    "avgMainPrice": 9.19,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 4,
+    "veganCount": 3,
+    "gfCount": 2
+  }
+}

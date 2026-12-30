@@ -1,0 +1,379 @@
+{
+  "slug": "la-vie-cafe-manchester",
+  "legacySlug": null,
+  "name": "La Vie Café Manchester",
+  "cuisine": "Coffee Shops & Cafés",
+  "cuisineSlug": "coffee-shops-and-cafes",
+  "subCuisines": [
+    "All-Day Brunch",
+    "Dessert Parlour",
+    "Halal Café"
+  ],
+  "priceTier": "££",
+  "typicalSpend": "£12–£22",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "La Vie Café Manchester Menu & Prices (2026) | Deansgate | MenuFinder",
+  "metaDescription": "View the 2026 La Vie Café Manchester menu and GBP prices (£2.85–£13.99) at 48 Deansgate — Pistachio French Toast, Halal Full English, loaded waffles, pancakes, and coffee.",
+  "summary": "Located at 48 Deansgate in Manchester city centre and open daily from 7:00 AM until 11:00 PM, La Vie Café is a stylish all-day brunch café and late-night dessert parlour. Famed for its Halal-friendly cooked breakfasts (using turkey bacon and chicken sausages), vegan Full English, Pistachio French Toast (£12.99), American-style loaded waffles, and speciality coffees, it bridges morning brunch and evening sweet treats.",
+  "sections": [
+    {
+      "id": "all-day-breakfast",
+      "title": "All-Day Breakfast & Brunch",
+      "description": "Halal-friendly cooked breakfasts, sourdough toasts, shakshuka, and plant-based brunch plates.",
+      "items": [
+        {
+          "name": "La Vie Halal Breakfast",
+          "description": "Two rashers of halal turkey bacon, two halal chicken sausages, two eggs cooked to order, tomatoes, mushrooms, baked beans, two hash browns, and two slices of toast.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Vegan Full English Breakfast",
+          "description": "Plant-based sausages, grilled tomatoes, sautéed mushrooms, baked beans, crispy hash browns, avocado, and toasted sourdough.",
+          "priceText": "£12.50",
+          "priceMin": 12.5,
+          "priceMax": 12.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Avocado & Smoked Salmon Toast",
+          "description": "Smashed avocado and oak-smoked salmon topped with poached or scrambled eggs on sourdough toast.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Shakshuka",
+          "description": "Baked eggs in a spiced tomato, pepper, and herb skillet served warm with bread.",
+          "priceText": "£11.50",
+          "priceMin": 11.5,
+          "priceMax": 11.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Avocado on Toast",
+          "description": "Freshly smashed avocado seasoned with chilli flakes and lemon on two slices of toasted sourdough.",
+          "priceText": "£10.50",
+          "priceMin": 10.5,
+          "priceMax": 10.5,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "french-toast-and-pancakes",
+      "title": "French Toast & Pancakes",
+      "description": "Thick brioche French toast and fluffy three-stack American pancakes topped with sauces and fruit.",
+      "items": [
+        {
+          "name": "La Vie Classic French Toast",
+          "description": "Two slices of brioche cooked in house butter sauce and topped with fresh strawberries and raspberries.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Pistachio French Toast",
+          "description": "Brioche French toast smothered in creamy pistachio sauce, crushed pistachio nuts, and a scoop of vanilla ice cream.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Signature",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Kinder Bueno French Toast",
+          "description": "Brioche French toast topped with Kinder Bueno sauce, crushed chocolate pieces, strawberries, and vanilla ice cream.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "La Vie Classic Pancakes",
+          "description": "Three fluffy American-style pancakes served with fresh berries and maple syrup.",
+          "priceText": "£11.99",
+          "priceMin": 11.99,
+          "priceMax": 11.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Turkey Bacon Stack Pancakes",
+          "description": "Three fluffy pancakes layered with four crispy rashers of halal turkey bacon and maple syrup.",
+          "priceText": "£12.99",
+          "priceMin": 12.99,
+          "priceMax": 12.99,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "Halal"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "waffles-and-desserts",
+      "title": "Loaded Waffles",
+      "description": "Crisp American-style waffles served warm with chocolate spreads, nuts, and vanilla ice cream.",
+      "items": [
+        {
+          "name": "Nutella Delight Waffle",
+          "description": "Warm waffle drizzled with Nutella spread, sliced strawberries, and vanilla ice cream.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Kinder Bueno Waffle",
+          "description": "American-style waffle topped with Kinder Bueno sauce, chocolate pieces, and vanilla ice cream.",
+          "priceText": "£10.10",
+          "priceMin": 10.1,
+          "priceMax": 10.1,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Lotus Biscoff Waffle",
+          "description": "Crisp golden waffle infused with caramelised Lotus Biscoff spread, biscuit crumb, and ice cream.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": []
+        },
+        {
+          "name": "La Vie Pistachio Waffle",
+          "description": "Signature waffle topped with pistachio cream, fresh strawberries, crushed pistachios, and vanilla ice cream.",
+          "priceText": "£11.20",
+          "priceMin": 11.2,
+          "priceMax": 11.2,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "Halal"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-and-tea",
+      "title": "Speciality Coffee & Tea",
+      "description": "Espresso drinks (with plant-milk options), hot chocolate, and loose-leaf teas.",
+      "items": [
+        {
+          "name": "Espresso (Single)",
+          "description": "Rich freshly extracted single shot of espresso.",
+          "priceText": "£2.85",
+          "priceMin": 2.85,
+          "priceMax": 2.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Flat White",
+          "description": "Double espresso topped with velvety micro-foamed milk.",
+          "priceText": "£3.70",
+          "priceMin": 3.7,
+          "priceMax": 3.7,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Caffè Latte",
+          "description": "Smooth espresso blended with steamed milk; dairy-free oat and soya milk available.",
+          "priceText": "£3.85",
+          "priceMin": 3.85,
+          "priceMax": 3.85,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "description": "Rich espresso combined with steamed milk and melted chocolate.",
+          "priceText": "£4.90",
+          "priceMin": 4.9,
+          "priceMax": 4.9,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V",
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Halal Brunch & Late-Night Desserts on Deansgate",
+      "body": "Open from 7:00 AM right through to 11:00 PM every day of the week, La Vie Café is one of Manchester city centre's most versatile spots for both early-morning Halal cooked breakfasts and late-night waffles, cakes, and mocktails. Every cooked meat breakfast uses halal turkey bacon and halal chicken sausages."
+    },
+    {
+      "title": "Vegan & Plant-Based Choices",
+      "body": "La Vie Café is also popular with vegan diners in Manchester, offering a Vegan Full English Breakfast (£12.50), Avocado on Toast (£10.50), vegan Lotus cheesecake, dairy-free ice creams, plant-based milks for hot coffees, and alcohol-free refreshers."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is La Vie Café Manchester Halal?",
+      "answer": "Yes — La Vie Café on Deansgate serves a Halal-friendly menu featuring halal turkey bacon, halal chicken sausages, and alcohol-free desserts including Halal tiramisu."
+    },
+    {
+      "question": "Where is La Vie Café located in Manchester?",
+      "answer": "La Vie Café is located at 48 Deansgate, Manchester M3 2FE, right next to Barton Arcade and a short walk from St Ann's Square and Manchester Victoria."
+    },
+    {
+      "question": "How much is brunch at La Vie Café Manchester?",
+      "answer": "Cooked breakfasts and sourdough brunch plates cost between £10.50 and £12.50, while brioche French toast and pancake stacks range from £11.99 to £13.99 and coffees start from £2.85."
+    },
+    {
+      "question": "What are La Vie Café Manchester's opening hours?",
+      "answer": "La Vie Café opens daily from 07:00 to 23:00 (09:00–23:00 on select Sundays), making it a go-to for both early breakfast and late-evening dessert cravings."
+    }
+  ],
+  "locations": {
+    "summary": "La Vie Café operates its flagship Manchester city centre café and dessert parlour on Deansgate.",
+    "branches": [
+      "Deansgate, 48 Deansgate, Manchester, M3 2FE — Open daily 07:00–23:00 for dine-in, takeaway, and delivery via Uber Eats and Just Eat."
+    ]
+  },
+  "relatedSlugs": [
+    "creams-cafe",
+    "heavenly-desserts",
+    "kaspas-desserts",
+    "the-breakfast-club"
+  ],
+  "sources": [
+    "https://www.ubereats.com/gb/store/la-vie-cafe/-zfujH6oS12Zv-0p7H_dPQ",
+    "https://www.just-eat.co.uk/restaurants-la-vie-cafe-manchester/menu",
+    "https://www.happycow.net/reviews/la-vie-cafe-manchester-291954"
+  ],
+  "stats": {
+    "totalItems": 18,
+    "totalSections": 4,
+    "minPrice": 2.85,
+    "maxPrice": 12.99,
+    "avgMainPrice": 11.79,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 15,
+    "veganCount": 3,
+    "gfCount": 4
+  }
+}

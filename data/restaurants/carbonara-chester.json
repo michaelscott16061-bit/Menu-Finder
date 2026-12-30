@@ -1,0 +1,336 @@
+{
+  "slug": "carbonara-chester",
+  "legacySlug": null,
+  "name": "Carbonara Chester",
+  "cuisine": "Pizza & Italian",
+  "cuisineSlug": "pizza-and-italian",
+  "subCuisines": [
+    "Roman Italian",
+    "Fresh Pasta",
+    "Italian Grill & Seafood"
+  ],
+  "priceTier": "£££",
+  "typicalSpend": "£30–£55",
+  "lastVerified": "2026-12-30",
+  "metaTitle": "Carbonara Chester Menu & Prices UK (2026) | Bridge Street Row | MenuFinder",
+  "metaDescription": "Explore the 2026 Carbonara Chester menu on Bridge Street Row East with 16 authentic Roman antipasti, traditional carbonara, steaks, seafood, and dolci from £6.95 to £40.95.",
+  "summary": "Carbonara (SPQR Ristorante Romano) is an authentic Roman-Italian restaurant set inside The Rectory — a historic 1659 building at 49 Bridge Street Row East on Chester's famous Rows. Specialising in the classic cooking of Rome and Lazio, it serves traditional guanciale carbonara (with zero cream), amatriciana, Roman supplì, Saltimbocca alla Romana, chargrilled steaks, seafood platters, and a popular Sunday-to-Friday set lunch menu.",
+  "sections": [
+    {
+      "id": "antipasti",
+      "title": "Antipasti",
+      "description": "Traditional Roman starters, crispy supplì, cured meat boards, and coastal antipasti.",
+      "items": [
+        {
+          "name": "Supplì",
+          "description": "Traditional Roman breadcrumbed and fried risotto rice balls cooked in tomato sauce with a molten mozzarella centre.",
+          "priceText": "£13.95",
+          "priceMin": 13.95,
+          "priceMax": 13.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Signature",
+            "Popular"
+          ]
+        },
+        {
+          "name": "Bruschetta Classica",
+          "description": "Vine tomatoes and fresh basil on toasted garlic bread finished with extra virgin olive oil.",
+          "priceText": "£11.95",
+          "priceMin": 11.95,
+          "priceMax": 11.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan"
+          ]
+        },
+        {
+          "name": "Calamari Fritti",
+          "description": "Lightly battered, deep-fried baby squid served with dressed salad, mayonnaise, and fresh lemon.",
+          "priceText": "£12.95",
+          "priceMin": 12.95,
+          "priceMax": 12.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Classic"
+          ]
+        },
+        {
+          "name": "Capesante al Guanciale",
+          "description": "Seared scallops pan-fried in rich guanciale fat, served with sweet peas and lemon citronette.",
+          "priceText": "£16.95",
+          "priceMin": 16.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Signature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-pasta",
+      "title": "Roman Pasta",
+      "description": "Available in starter or main portions, with gluten-free pasta available on request.",
+      "items": [
+        {
+          "name": "Carbonara",
+          "description": "Authentic Roman carbonara made with free-range egg yolk, crisp guanciale, aged Pecorino Romano, and cracked black pepper.",
+          "priceText": "£14.95–£20.95",
+          "priceMin": 14.95,
+          "priceMax": 20.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature",
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Amatriciana",
+          "description": "Classic Lazio pasta from Amatrice with rich tomatoes, olive oil, Pecorino Romano, onion, and guanciale.",
+          "priceText": "£13.95–£18.95",
+          "priceMin": 13.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Classic"
+          ]
+        },
+        {
+          "name": "Ragù di Manzo",
+          "description": "Slow-cooked ribeye, fillet, and veal ragù simmered in rich tomato sauce with shallots and Pecorino Romano.",
+          "priceText": "£15.95–£23.95",
+          "priceMin": 15.95,
+          "priceMax": 23.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Carbonara Vegetariana",
+          "description": "Vegetarian Roman carbonara made with sautéed courgettes, egg yolk, Pecorino Romano, and black pepper.",
+          "priceText": "£13.95–£18.95",
+          "priceMin": 13.95,
+          "priceMax": 18.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Arrabbiata",
+          "description": "Classic spicy Roman tomato sauce infused with chilli, garlic, fresh parsley, and olive oil.",
+          "priceText": "£12.95–£16.95",
+          "priceMin": 12.95,
+          "priceMax": 16.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "Vegan",
+            "Spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carne-and-pesce",
+      "title": "Carne & Pesce",
+      "description": "Roman grill mains and fresh fish dishes served with spicy broccoli, dressed salad, and roasted baby potatoes or skin-on fries.",
+      "items": [
+        {
+          "name": "Saltimbocca alla Romana",
+          "description": "Veal escalopes wrapped in sage and Parma ham, finished in an Italian brandy sauce with potatoes or fries.",
+          "priceText": "£32.95",
+          "priceMin": 32.95,
+          "priceMax": 32.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [],
+          "tags": [
+            "Signature"
+          ]
+        },
+        {
+          "name": "Porchetta e Patate",
+          "description": "Slow-roasted sliced Roman pork belly and loin served with roasted baby potatoes or skin-on fries.",
+          "priceText": "£26.95",
+          "priceMin": 26.95,
+          "priceMax": 26.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF",
+            "DF"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Branzino al Limone",
+          "description": "Grilled sea bass fillets finished in a white wine, lemon, garlic, and parsley sauce with roasted potatoes or fries.",
+          "priceText": "£29.95",
+          "priceMin": 29.95,
+          "priceMax": 29.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "name": "Filetto di Manzo",
+          "description": "8oz chargrilled fillet steak served with spicy broccoli, dressed salad, and roasted baby potatoes or fries.",
+          "priceText": "£40.95",
+          "priceMin": 40.95,
+          "priceMax": 40.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "GF"
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "contorni-and-dolci",
+      "title": "Contorni & Dolci",
+      "description": "Traditional Roman vegetable sides and indulgent homemade Italian desserts.",
+      "items": [
+        {
+          "name": "Zucchine Fritte",
+          "description": "Crispy golden battered courgette fries.",
+          "priceText": "£6.95",
+          "priceMin": 6.95,
+          "priceMax": 6.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        },
+        {
+          "name": "Tiramisù",
+          "description": "Classic Italian tiramisù layered with espresso-soaked sponge, mascarpone, Kahlúa, and Vecchia Romagna.",
+          "priceText": "£10.95",
+          "priceMin": 10.95,
+          "priceMax": 10.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "Bestseller"
+          ]
+        },
+        {
+          "name": "Torta della Nonna",
+          "description": "Traditional Italian vanilla and lemon custard tart served with whipped cream and marinated strawberries.",
+          "priceText": "£9.95",
+          "priceMin": 9.95,
+          "priceMax": 9.95,
+          "caloriesText": "",
+          "calories": null,
+          "dietary": [
+            "V"
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "editorialSections": [
+    {
+      "title": "Roman Tradition on Chester's 1659 Rows",
+      "body": "Housed in the wood-panelled Grade II-listed Rectory building dating back to 1659 on Bridge Street Row East, Carbonara stays fiercely true to Lazio cuisine — using authentic cured guanciale and Pecorino Romano rather than cream or bacon in its namesake pasta."
+    },
+    {
+      "title": "Set Lunch Value & Gluten-Free Options",
+      "body": "While evening à la carte dining sits in the upscale bracket (main pastas £16.95–£23.95 and steaks up to £40.95), Carbonara offers a popular set lunch menu Sunday to Friday (12:00pm–3:00pm) at £22.95 for two courses or £26.95 for three courses. Gluten-free pasta is available across the pasta section."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where is Carbonara Chester located?",
+      "answer": "Carbonara is located at 49 Bridge Street Row East, Chester, CH1 1NW, inside the historic 1659 Rectory building on Chester's Rows."
+    },
+    {
+      "question": "How much is the lunch menu at Carbonara Chester?",
+      "answer": "Carbonara's set lunch menu runs Sunday to Friday from 12:00pm to 3:00pm at £22.95 for two courses or £26.95 for three courses in 2026."
+    },
+    {
+      "question": "Does Carbonara Chester offer gluten-free or vegetarian pasta?",
+      "answer": "Yes — gluten-free pasta is available across the pasta menu, and vegetarian and vegan options include Carbonara Vegetariana (£13.95/£18.95), Arrabbiata (£12.95/£16.95), Pasta alla Norma, and Bruschetta Classica."
+    },
+    {
+      "question": "What are Carbonara Chester's opening hours?",
+      "answer": "Carbonara Chester opens daily from 12:00pm to 10:00pm (Sunday to Thursday) and 12:00pm to 11:00pm on Fridays and Saturdays."
+    }
+  ],
+  "locations": {
+    "summary": "Carbonara operates from its single historic Roman-Italian restaurant on Bridge Street Row East in central Chester.",
+    "branches": [
+      "49 Bridge Street Row East, Chester, CH1 1NW — Wood-panelled 1659 dining room serving Roman pasta, grill, seafood, and Italian wines."
+    ]
+  },
+  "relatedSlugs": [
+    "ask-italian",
+    "zizzi",
+    "prezzo",
+    "bella-italia"
+  ],
+  "sources": [
+    "https://carbonarachester.com/menus",
+    "https://carbonarachester.com/menus/lunch",
+    "https://carbonarachester.com/",
+    "https://www.squaremeal.co.uk/restaurants/carbonara_27277"
+  ],
+  "stats": {
+    "totalItems": 16,
+    "totalSections": 4,
+    "minPrice": 6.95,
+    "maxPrice": 40.95,
+    "avgMainPrice": 25.67,
+    "avgCalories": null,
+    "hasVegetarian": true,
+    "hasVegan": true,
+    "hasGlutenFree": true,
+    "vegetarianCount": 7,
+    "veganCount": 2,
+    "gfCount": 4
+  }
+}
