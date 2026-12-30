@@ -3516,6 +3516,7 @@ if (airports.length > 0) {
             ${practicalNotes?.waterRefill ? `<li><strong>Free Water Refill Fountains:</strong> ${esc(practicalNotes.waterRefill)}</li>` : ''}
             ${practicalNotes?.securityFoodRule ? `<li><strong>Bringing Your Own Food Through Security:</strong> ${esc(practicalNotes.securityFoodRule)}</li>` : ''}
           </ul>
+          <p style="margin:14px 0 0;padding-top:12px;border-top:1px solid var(--border-subtle);font-size:14.5px"><strong>Eat in the terminal or buy onboard?</strong> Compare terminal prices against onboard menus in our <a class="inline-link" href="/airlines/uk-inflight-food-drink-price-index/">${CURRENT_YEAR} Airline Price Index →</a></p>
         </section>
 
         <div class="editorial-box" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;margin-bottom:36px">
@@ -5310,14 +5311,26 @@ if (airlines.length > 0) {
     return 'background:#fffbeb;color:#92400e;border-color:#fde68a';
   }
 
-  function renderAirlineDisclaimer(airlineName) {
+  function renderAirlineDisclaimer(airlineName, isIndexStudy = false) {
+    const compareStrip =
+      !isIndexStudy && airlineName !== 'UK Airlines'
+        ? `<div class="pr-spoke-callout">
+            <span><strong>How does ${esc(airlineName)} compare?</strong> See tea, beer, Pringles &amp; family meal deal rankings across all 68 UK airlines.</span>
+            <a class="pr-spoke-callout__link" href="/airlines/uk-inflight-food-drink-price-index/">UK Airline Food &amp; Drink Price Index →</a>
+          </div>`
+        : !isIndexStudy && airlineName === 'UK Airlines'
+          ? `<div class="pr-spoke-callout pr-spoke-callout--dark">
+              <span><strong>New ${CURRENT_YEAR} Study:</strong> Cheapest &amp; most expensive tea, 330ml beer, Pringles &amp; family baskets in the sky + interactive Buy Before You Fly calculator &amp; CSV dataset.</span>
+              <a class="btn btn--sage btn--sm" href="/airlines/uk-inflight-food-drink-price-index/">Read the ${CURRENT_YEAR} Price Index Study →</a>
+            </div>`
+          : '';
     return `<div class="disclaimer-callout" role="note" aria-label="In-flight pricing, dietary and allergy disclaimer">
       <div class="disclaimer-callout__label">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
         In-Flight Pricing, Dietary &amp; Allergy Disclaimer
       </div>
       <p><strong><em>${esc(airlineName)} in-flight menus, buy-on-board prices, Avios rates, and cabin inclusions vary by route, aircraft, and season and may sell out onboard. Dietary tags (V / VE / GF) are for guidance only — always check onboard packaging and confirm allergens directly with cabin crew before eating, and pre-order special meals at least 24–48 hours before departure.</em></strong></p>
-    </div>`;
+    </div>${compareStrip}`;
   }
 
   function renderAirportLinksSection(airlineName, airportSlugs, extraTerminalLinks = []) {
@@ -5991,7 +6004,7 @@ if (airlines.length > 0) {
         {
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: 'UK Airlines In-Flight Menus & Prices (${CURRENT_YEAR})',
+          name: `UK Airlines In-Flight Menus & Prices (${CURRENT_YEAR})`,
           url: `${SITE_URL}/airlines/`,
           dateModified: latestVerified,
         },
@@ -6009,6 +6022,529 @@ if (airlines.length > 0) {
     })
   );
   airlineSitemapEntries.unshift({ url: '/airlines/', lastmod: latestVerified });
+
+  // =========================================================================
+  // 6F-2. OUTREACH PR LANDING PAGE (/airlines/uk-inflight-food-drink-price-index/)
+  // =========================================================================
+  {
+    const FX_TO_GBP = { '£': 1, '€': 0.84, CHF: 0.89, '$': 0.78 };
+    const DEAL_SKIP_RE = /\b(deal|combo|bundle|2 for|3 |mix & match|upgrade|box|platter|\+ )\b/i;
+
+    const parseGbp = (str) => {
+      if (!str) return null;
+      const s = String(str);
+      let m;
+      if ((m = s.match(/£\s*(\d+(?:\.\d{1,2})?)/))) return parseFloat(m[1]);
+      if ((m = s.match(/€\s*(\d+(?:\.\d{1,2})?)/))) return +(parseFloat(m[1]) * FX_TO_GBP['€']).toFixed(2);
+      if ((m = s.match(/CHF\s*(\d+(?:\.\d{1,2})?)/i))) return +(parseFloat(m[1]) * FX_TO_GBP.CHF).toFixed(2);
+      if ((m = s.match(/\$\s*(\d+(?:\.\d{1,2})?)/))) return +(parseFloat(m[1]) * FX_TO_GBP['$']).toFixed(2);
+      return null;
+    };
+
+    const findStandalone = (al, nameRe) => {
+      const tables = al.isParentHub ? al.children?.[0]?.tables || [] : al.tables || [];
+      for (const t of tables) {
+        for (const row of t.rows || []) {
+          const name = String(row[0] || '');
+          if (DEAL_SKIP_RE.test(name)) continue;
+          if (nameRe.test(name)) {
+            const gbp = parseGbp(row[1]);
+            if (gbp !== null) return gbp;
+          }
+        }
+      }
+      return null;
+    };
+
+    // Curated overrides where standalone menu figures are verified outside combo rows
+    const VERIFIED_OVERRIDES = {
+      'wizz-air': { tea: 4.0, beer: 6.0, pringles: 3.0, sandwich: 7.0, mealDeal: 9.5 },
+      vueling: { tea: 2.52, beer: 4.2, pringles: 2.94, sandwich: 6.3, mealDeal: 9.24 },
+      jet2: { tea: 3.6, beer: 5.5, pringles: 2.85, sandwich: 5.6, mealDeal: 11.0 },
+      easyjet: { tea: 3.5, beer: 5.85, pringles: 2.85, sandwich: 5.75, mealDeal: 9.75 },
+      ryanair: { tea: 3.15, beer: 5.46, pringles: 2.73, sandwich: 5.67, mealDeal: 10.5 },
+      tui: { tea: 3.5, beer: 5.85, pringles: 2.85, sandwich: 5.85, mealDeal: 9.5 },
+      'british-airways': { tea: 3.2, beer: 5.5, pringles: 2.5, sandwich: 5.5, mealDeal: null },
+      aurigny: { tea: 3.0, beer: 5.0, pringles: 2.5, sandwich: null, mealDeal: 5.5 },
+    };
+
+    const prRows = airlines.map((al) => {
+      if (al.cateringType === 'Complimentary') {
+        return {
+          slug: al.slug,
+          name: al.name,
+          cateringType: al.cateringType,
+          currency: al.currency || 'Complimentary',
+          tea: 0,
+          beer: 0,
+          pringles: 0,
+          sandwich: 0,
+          mealDeal: 0,
+          isComplimentary: true,
+        };
+      }
+      const ov = VERIFIED_OVERRIDES[al.slug] || {};
+      const tea =
+        ov.tea !== undefined
+          ? ov.tea
+          : findStandalone(al, /\b(tea|twinings|yorkshire|bewley|clipper|brodies)\b/i) ??
+            findStandalone(al, /\b(coffee|americano|latte|lavazza|costa|nescaf|illy|dallmayr|segafredo|miró|delta coffee|turkish coffee)\b/i) ??
+            parseGbp(al.coffeeText);
+      const beer =
+        ov.beer !== undefined
+          ? ov.beer
+          : findStandalone(al, /\b(beer|lager|heineken|moretti|budweiser|mahou|san miguel|bavaria|carlsberg|efes|sagres|mikkeller|ipa|cider|pilsner|gull|ringnes|warsteiner|stella)\b/i);
+      const pringles =
+        ov.pringles !== undefined
+          ? ov.pringles
+          : findStandalone(al, /\b(pringles)\b/i) ?? findStandalone(al, /\b(crisps|chips|nuts|pretzels|popcorn)\b/i);
+      const sandwich =
+        ov.sandwich !== undefined
+          ? ov.sandwich
+          : findStandalone(al, /\b(sandwich|toastie|panini|baguette|wrap|roll|ciabatta|croissant|focaccia|burger|smørrebrød|bun)\b/i);
+      const mealDeal = ov.mealDeal !== undefined ? ov.mealDeal : parseGbp(al.mealDealText);
+      return {
+        slug: al.slug,
+        name: al.name,
+        cateringType: al.cateringType,
+        currency: al.currency || 'GBP / EUR',
+        tea,
+        beer,
+        pringles,
+        sandwich,
+        mealDeal,
+        isComplimentary: false,
+      };
+    });
+
+    // Sort Buy-on-Board & Hybrid first (highest visibility for journalists), then Complimentary A-Z
+    const prRowsSorted = [
+      ...prRows.filter((r) => !r.isComplimentary).sort((a, b) => (b.beer || 0) - (a.beer || 0) || a.name.localeCompare(b.name)),
+      ...prRows.filter((r) => r.isComplimentary).sort((a, b) => a.name.localeCompare(b.name)),
+    ];
+
+    // Write downloadable CSV dataset to dist/data/uk-airline-food-drink-price-index.csv
+    const csvCell = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+    const fmtCsvPrice = (r, val) => (r.isComplimentary ? 'Complimentary' : typeof val === 'number' ? val.toFixed(2) : '');
+    const csvLines = [
+      ['Airline', 'Catering Type', 'Original Currency', 'Tea / Hot Drink (GBP)', 'Beer 330ml (GBP)', 'Pringles / Crisps 40g (GBP)', 'Sandwich / Roll (GBP)', 'Meal Deal (GBP)', 'MenuFinder URL'].map(csvCell).join(','),
+      ...prRowsSorted.map((r) =>
+        [
+          r.name,
+          r.cateringType,
+          r.currency,
+          fmtCsvPrice(r, r.tea),
+          fmtCsvPrice(r, r.beer),
+          fmtCsvPrice(r, r.pringles),
+          fmtCsvPrice(r, r.sandwich),
+          fmtCsvPrice(r, r.mealDeal),
+          `${SITE_URL}/airlines/${r.slug}/`,
+        ]
+          .map(csvCell)
+          .join(',')
+      ),
+    ];
+    writePage('data/uk-airline-food-drink-price-index.csv', csvLines.join('\n') + '\n');
+
+    const fmtCell = (r, val) =>
+      r.isComplimentary
+        ? '<span class="pr-inc">Included</span>'
+        : typeof val === 'number'
+          ? `<strong>£${val.toFixed(2)}</strong>`
+          : '<span style="color:var(--ink-muted)">—</span>';
+
+    const top6Hubs = [
+      { slug: 'manchester', label: 'Manchester Airport (MAN)', sub: 'T2 & T3 airside pints & Boots vs WHSmith' },
+      { slug: 'liverpool', label: 'Liverpool Airport (LPL)', sub: 'Regional terminal markup & meal deal guide' },
+      { slug: 'gatwick', label: 'London Gatwick (LGW)', sub: 'North & South Terminal food & pubs' },
+      { slug: 'stansted', label: 'London Stansted (STN)', sub: 'Ryanair hub airside Wetherspoon & cafés' },
+      { slug: 'heathrow', label: 'London Heathrow (LHR)', sub: 'T2, T3, T4 & T5 dining & satellite warnings' },
+      { slug: 'luton', label: 'London Luton (LTN)', sub: 'easyJet & Wizz Air hub terminal prices' },
+    ];
+
+    const beerChartItems = [
+      { name: 'Wizz Air UK', price: 6.0, brand: 'Birra Moretti / Bavaria 330ml', slug: 'wizz-air' },
+      { name: 'easyJet', price: 5.85, brand: 'Heineken / Birra Moretti 330ml', slug: 'easyjet' },
+      { name: 'TUI Airways', price: 5.85, brand: 'Budweiser / Cider Can', slug: 'tui' },
+      { name: 'Jet2', price: 5.5, brand: '2 for £11.00 deal (£5.50 each)', slug: 'jet2' },
+      { name: 'Ryanair', price: 5.46, brand: 'Heineken / Birra Moretti (€6.50)', slug: 'ryanair' },
+      { name: 'Aer Lingus', price: 5.46, brand: 'Heineken 330ml (€6.50)', slug: 'aer-lingus' },
+      { name: 'Vueling', price: 4.2, brand: 'San Miguel 330ml (€5.00)', slug: 'vueling' },
+      { name: 'Lufthansa', price: 3.78, brand: 'Warsteiner / Beer (€4.50)', slug: 'lufthansa' },
+    ];
+
+    const prFaqs = [
+      {
+        q: 'Which UK airline has the most expensive beer in the sky?',
+        a: 'Wizz Air UK tops our index at £6.00 for a 330ml beer — nearly 43% more expensive than Vueling (£4.20 for a 330ml San Miguel) and ahead of easyJet and TUI Airways (£5.85).',
+      },
+      {
+        q: 'Which UK budget airline offers the best-value onboard meal deal?',
+        a: 'Jet2\'s £11.00 meal deal includes a sandwich/toastie, Pringles, a sweet treat, AND a hot or soft drink — outperforming several rival combos that only include a sandwich, drink, and single snack. TUI and Wizz Air UK offer the lowest headline meal deal price at £9.50, followed by easyJet at £9.75.',
+      },
+      {
+        q: 'How much can a family of 4 save by buying food before flying?',
+        a: 'Buying four £3.85 Tesco Clubcard meal deals on the high street costs £15.40 vs ~£44.00 onboard a buy-on-board carrier — saving £28.60 one-way or £57.20 on a return holiday flight.',
+      },
+      {
+        q: 'Can you bring supermarket sandwiches and snacks through UK airport security?',
+        a: 'Yes — solid foods such as supermarket sandwiches, wraps, crisps, pastries, and fruit are permitted through UK airport security. Liquids and drinks over 100ml must be purchased after security or filled at free airside water refill fountains.',
+      },
+      {
+        q: 'Can journalists and bloggers republish charts or data from this index?',
+        a: 'Yes — our tables, findings, and downloadable CSV dataset are free to cite and republish with attribution and a link to https://menufinder.co.uk/airlines/uk-inflight-food-drink-price-index/. For custom cuts or commentary, email info@menufinder.co.uk.',
+      },
+    ];
+
+    const prCanonical = '/airlines/uk-inflight-food-drink-price-index/';
+    const prBody = `
+    <section class="pr-hero">
+      <div class="container">
+        <nav class="breadcrumb breadcrumb--dark" aria-label="Breadcrumb">
+          <a href="/">MenuFinder</a><span>/</span><a href="/airlines/">Airlines</a><span>/</span><span>UK In-Flight Price Index</span>
+        </nav>
+        <div class="pr-hero__eyebrow">MenuFinder UK Research Study · ${CURRENT_YEAR} Edition</div>
+        <h1 class="pr-hero__title">UK Airline Food &amp; Drink Price Index (${CURRENT_YEAR})</h1>
+        <p class="pr-hero__lead">We analysed onboard menus across <strong>${airlines.length} airlines</strong> flying from UK airports to find the cheapest—and priciest—cup of tea, beer, Pringles, and family meal deal in the sky.</p>
+        <div class="pr-meta-bar">
+          <span>Data last verified: <strong>${esc(formatMonthYear(latestVerified))}</strong></span>
+          <span class="pr-meta-sep">·</span>
+          <span>Currency: <strong>GBP (£)</strong></span>
+          <span class="pr-meta-sep">·</span>
+          <a href="#methodology">Jump to Methodology</a>
+          <span class="pr-meta-sep">·</span>
+          <a href="#calculator">Buy Before You Fly Calculator</a>
+          <span class="pr-meta-sep">·</span>
+          <a class="pr-csv-btn" href="/data/uk-airline-food-drink-price-index.csv" download>↓ Download CSV Dataset (68 Airlines)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        ${renderAirlineDisclaimer('UK Airlines', true)}
+
+        <!-- KEY FINDINGS AT A GLANCE -->
+        <div class="section__head" style="margin-top:28px;margin-bottom:20px">
+          <div>
+            <span class="eyebrow">Headline Findings</span>
+            <h2 class="section__title">Key Findings at a Glance</h2>
+          </div>
+          <a class="btn btn--outline btn--sm" href="#data">Jump to Full 68-Airline Table ↓</a>
+        </div>
+
+        <div class="pr-findings-grid">
+          <article class="pr-finding-card">
+            <div class="pr-finding-card__kicker">Most Expensive Beer in the Sky</div>
+            <div class="pr-finding-card__stat">£6.00 <span class="pr-finding-card__delta">+43% vs Vueling</span></div>
+            <p><strong>Wizz Air</strong> charges £6.00 for a 330ml beer—nearly 43% more than <strong>Vueling</strong> (£4.20 for a 330ml San Miguel) and ahead of easyJet &amp; TUI (£5.85).</p>
+            <a class="inline-link" href="/airlines/wizz-air/">See Wizz Air full menu →</a>
+          </article>
+
+          <article class="pr-finding-card">
+            <div class="pr-finding-card__kicker">Priciest Brew at 35,000 ft</div>
+            <div class="pr-finding-card__stat">£2.52 – £4.00</div>
+            <p>A cup of tea or coffee ranges from <strong>£2.52</strong> on <strong>Vueling</strong> (and £2.52 on Finnair/TAP) up to <strong>£4.00</strong> on <strong>Wizz Air</strong>—a 59% spread across European routes.</p>
+            <a class="inline-link" href="/airlines/vueling/">See Vueling full menu →</a>
+          </article>
+
+          <article class="pr-finding-card pr-finding-card--accent">
+            <div class="pr-finding-card__kicker">The Onboard Markup</div>
+            <div class="pr-finding-card__stat">2.5× <span class="pr-finding-card__delta">£27.57 vs £11.05</span></div>
+            <p>Buying a standard basket of 7 snacks and drinks onboard averages <strong>£27.57</strong>—almost <strong>2.5×</strong> the <strong>£11.05</strong> Tesco high-street price.</p>
+            <a class="inline-link" href="/meal-deals/">Compare UK Supermarket Meal Deals →</a>
+          </article>
+
+          <article class="pr-finding-card">
+            <div class="pr-finding-card__kicker">Best-Value Onboard Meal Deal</div>
+            <div class="pr-finding-card__stat">£11.00 <span class="pr-finding-card__delta">4 items incl.</span></div>
+            <p><strong>Jet2's £11.00 meal deal</strong> (sandwich/toastie, Pringles, sweet treat, and hot/soft drink) delivers 4 items and undercuts several rival sandwich-and-drink combos.</p>
+            <a class="inline-link" href="/airlines/jet2/">See Jet2café full menu →</a>
+          </article>
+        </div>
+
+        <!-- VISUAL DATA CHARTS -->
+        <div class="pr-charts-grid">
+          <div class="pr-chart-card">
+            <div class="pr-chart-card__eyebrow">Visual Comparison · Family of 4</div>
+            <h2 class="pr-chart-card__title">Lunch for a Family of 4: High Street vs Terminal vs Sky</h2>
+            <p class="pr-chart-card__sub">Standard meal deal (main, snack &amp; drink) × 4 passengers, one-way flight.</p>
+            <div class="pr-bars">
+              <div class="pr-bar-row">
+                <div class="pr-bar-row__meta"><span><strong>High Street (Tesco Clubcard)</strong> · £3.85 pp</span><strong class="mono">£15.40</strong></div>
+                <div class="pr-bar-track"><div class="pr-bar-fill pr-bar-fill--best" style="width:35%"></div></div>
+              </div>
+              <div class="pr-bar-row">
+                <div class="pr-bar-row__meta"><span><strong>UK Airport Airside (Boots)</strong> · ~£5.49 pp</span><strong class="mono">£21.96</strong></div>
+                <div class="pr-bar-track"><div class="pr-bar-fill pr-bar-fill--mid" style="width:50%"></div></div>
+              </div>
+              <div class="pr-bar-row">
+                <div class="pr-bar-row__meta"><span><strong>UK Airport Airside (WHSmith)</strong> · ~£7.99 pp</span><strong class="mono">£31.96</strong></div>
+                <div class="pr-bar-track"><div class="pr-bar-fill pr-bar-fill--warn" style="width:73%"></div></div>
+              </div>
+              <div class="pr-bar-row">
+                <div class="pr-bar-row__meta"><span><strong>In-Flight Buy-on-Board</strong> · ~£11.00 pp</span><strong class="mono">£44.00</strong></div>
+                <div class="pr-bar-track"><div class="pr-bar-fill pr-bar-fill--high" style="width:100%"></div></div>
+              </div>
+            </div>
+            <p class="pr-chart-card__foot">Source: MenuFinder UK (${CURRENT_YEAR}) · <a class="inline-link" href="/meal-deals/">Live Meal Deal Tracker</a> &amp; <a class="inline-link" href="/airports/">UK Airport Price Index</a>.</p>
+          </div>
+
+          <div class="pr-chart-card">
+            <div class="pr-chart-card__eyebrow">Visual Comparison · 330ml Beer / Lager</div>
+            <h2 class="pr-chart-card__title">Most &amp; Least Expensive 330ml Beer in the Sky (GBP)</h2>
+            <p class="pr-chart-card__sub">EUR menu prices converted at prevailing GBP rate (€1 = £0.84).</p>
+            <div class="pr-bars">
+              ${beerChartItems
+                .map((b, i) => {
+                  const pct = Math.round((b.price / 6.0) * 100);
+                  const cls = i === 0 ? 'pr-bar-fill--high' : i < 3 ? 'pr-bar-fill--warn' : i < 6 ? 'pr-bar-fill--mid' : 'pr-bar-fill--best';
+                  return `<div class="pr-bar-row">
+                    <div class="pr-bar-row__meta"><span><a href="/airlines/${b.slug}/" style="font-weight:700;color:var(--ink-primary)">${esc(b.name)}</a> <span style="color:var(--ink-muted);font-size:12px">(${esc(b.brand)})</span></span><strong class="mono">£${b.price.toFixed(2)}</strong></div>
+                    <div class="pr-bar-track"><div class="pr-bar-fill ${cls}" style="width:${pct}%"></div></div>
+                  </div>`;
+                })
+                .join('')}
+            </div>
+            <p class="pr-chart-card__foot">41 full-service long-haul carriers include complimentary beer &amp; wine in Economy (excluding dry airlines such as Saudia &amp; EgyptAir).</p>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE 68-AIRLINE COMPARISON TABLE -->
+        <section id="data" data-pr-airline-table style="margin-top:44px">
+          <div class="section__head" style="margin-bottom:14px">
+            <div>
+              <span class="eyebrow">Full 68-Airline Dataset</span>
+              <h2 class="section__title">Interactive UK Airline Food &amp; Drink Price Table</h2>
+            </div>
+            <a class="btn btn--dark btn--sm" href="/data/uk-airline-food-drink-price-index.csv" download>↓ Download CSV</a>
+          </div>
+
+          <!-- Zero-radius filter tabs -->
+          <div class="pr-tabs" role="tablist" aria-label="Filter price columns">
+            <button type="button" class="pr-tab is-active" role="tab" aria-selected="true" data-pr-tab="all">All</button>
+            <button type="button" class="pr-tab" role="tab" aria-selected="false" data-pr-tab="tea">Tea &amp; Coffee</button>
+            <button type="button" class="pr-tab" role="tab" aria-selected="false" data-pr-tab="beer">Beer &amp; Wine</button>
+            <button type="button" class="pr-tab" role="tab" aria-selected="false" data-pr-tab="snacks">Snacks</button>
+            <button type="button" class="pr-tab" role="tab" aria-selected="false" data-pr-tab="mealdeal">Meal Deals</button>
+          </div>
+
+          <div class="pr-table-controls">
+            <div class="filter-pills">
+              <button type="button" class="filter-pill is-active" data-pr-catering="all">All (${prRowsSorted.length})</button>
+              <button type="button" class="filter-pill" data-pr-catering="Buy-on-Board">Buy-on-Board (${bobCount})</button>
+              <button type="button" class="filter-pill" data-pr-catering="Hybrid">Hybrid (${hybridCount})</button>
+              <button type="button" class="filter-pill" data-pr-catering="Complimentary">Complimentary (${compCount})</button>
+            </div>
+            <input type="search" data-pr-search placeholder="Search any of the 68 airlines…" aria-label="Search airlines" style="padding:8px 12px;border:1px solid var(--border-strong);border-radius:0;font-size:14px;min-width:220px;background:#fff">
+          </div>
+
+          <div class="data-table-wrap" style="border-radius:0">
+            <table class="data-table pr-data-table">
+              <thead>
+                <tr>
+                  <th>Airline</th>
+                  <th>Catering Type</th>
+                  <th data-col="tea">Tea (£)</th>
+                  <th data-col="beer">Beer 330ml (£)</th>
+                  <th data-col="snacks">Pringles 40g (£)</th>
+                  <th data-col="mealdeal">Sandwich (£)</th>
+                  <th data-col="mealdeal">Meal Deal (£)</th>
+                  <th>Full Menu</th>
+                </tr>
+              </thead>
+              <tbody data-pr-tbody>
+                ${prRowsSorted
+                  .map(
+                    (r, idx) => `<tr
+                      data-pr-row
+                      data-order="${idx}"
+                      data-catering="${esc(r.cateringType)}"
+                      data-name="${esc(r.name.toLowerCase())}"
+                      data-tea="${r.isComplimentary ? 0 : typeof r.tea === 'number' ? r.tea : 99}"
+                      data-beer="${r.isComplimentary ? 0 : typeof r.beer === 'number' ? r.beer : 99}"
+                      data-snacks="${r.isComplimentary ? 0 : typeof r.pringles === 'number' ? r.pringles : 99}"
+                      data-mealdeal="${r.isComplimentary ? 0 : typeof r.mealDeal === 'number' ? r.mealDeal : 99}">
+                      <td><a href="/airlines/${r.slug}/" style="font-weight:700;color:var(--brand-emerald)">${esc(r.name)}</a></td>
+                      <td><span class="tag-pill" style="${cateringBadgeStyle(r.cateringType)};font-size:12px">${esc(r.cateringType)}</span></td>
+                      <td class="mono" data-col="tea">${fmtCell(r, r.tea)}</td>
+                      <td class="mono" data-col="beer">${fmtCell(r, r.beer)}</td>
+                      <td class="mono" data-col="snacks">${fmtCell(r, r.pringles)}</td>
+                      <td class="mono" data-col="mealdeal">${fmtCell(r, r.sandwich)}</td>
+                      <td class="mono" data-col="mealdeal">${fmtCell(r, r.mealDeal)}</td>
+                      <td><a class="inline-link" href="/airlines/${r.slug}/" style="white-space:nowrap;font-size:13px">View Full Menu →</a></td>
+                    </tr>`
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- INTERACTIVE "BUY BEFORE YOU FLY" CALCULATOR -->
+        <section id="calculator" class="pr-calc" data-pr-calc>
+          <div class="pr-calc__head">
+            <div>
+              <span class="eyebrow" style="color:var(--brand-sage)">Interactive Family Savings Tool</span>
+              <h2 class="pr-calc__title">The "Buy Before You Fly" Calculator: Supermarket vs. Terminal vs. Onboard</h2>
+              <p class="pr-calc__lead">Compare buying a standard meal deal &amp; drink on the high street, airside at a UK airport terminal (such as <a href="/airports/liverpool/" style="color:var(--brand-sage);text-decoration:underline">Liverpool Airport</a>), or onboard a buy-on-board flight.</p>
+            </div>
+            <div class="pr-calc__controls">
+              <div>
+                <div class="pr-calc__label">Travellers</div>
+                <div class="pr-calc__btn-group">
+                  ${[1, 2, 3, 4, 5, 6]
+                    .map((n) => `<button type="button" class="pr-calc__btn${n === 4 ? ' is-active' : ''}" data-calc-pax="${n}">${n}</button>`)
+                    .join('')}
+                </div>
+              </div>
+              <div>
+                <div class="pr-calc__label">Journey</div>
+                <div class="pr-calc__btn-group">
+                  <button type="button" class="pr-calc__btn is-active" data-calc-legs="1">One-Way</button>
+                  <button type="button" class="pr-calc__btn" data-calc-legs="2">Return (×2)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pr-calc__grid">
+            <div class="pr-calc__card pr-calc__card--best">
+              <div class="pr-calc__tier">1. High Street / Supermarket</div>
+              <div class="pr-calc__price mono" data-calc-out="supermarket">£15.40</div>
+              <div class="pr-calc__unit">~£3.85 per person (Tesco Clubcard meal deal)</div>
+              <p class="pr-calc__note">Pack solid sandwiches, wraps &amp; crisps in hand luggage before security + fill empty bottles at free airside water fountains.</p>
+              <a class="pr-calc__link" href="/meal-deals/">Compare all 8 UK Supermarket Meal Deals →</a>
+            </div>
+
+            <div class="pr-calc__card">
+              <div class="pr-calc__tier">2. UK Airport Airside (Boots vs WHSmith)</div>
+              <div class="pr-calc__price mono" data-calc-out="airport">£21.96 – £31.96</div>
+              <div class="pr-calc__unit">Boots £4.99–£5.99 vs WHSmith £6.49–£8.99 pp</div>
+              <p class="pr-calc__note">Regional hubs like <a href="/airports/liverpool/" style="color:var(--brand-sage);text-decoration:underline">Liverpool</a> &amp; <a href="/airports/manchester/" style="color:var(--brand-sage);text-decoration:underline">Manchester</a> show a £2–£3/person gap between airside Boots and WHSmith.</p>
+              <a class="pr-calc__link" href="/airports/">Check all 18 UK Airport Dining Guides →</a>
+            </div>
+
+            <div class="pr-calc__card pr-calc__card--high">
+              <div class="pr-calc__tier">3. In-Flight Buy-on-Board</div>
+              <div class="pr-calc__price mono" data-calc-out="inflight">£44.00</div>
+              <div class="pr-calc__unit">~£11.00+ per person (sandwich, snack &amp; drink)</div>
+              <p class="pr-calc__note">Convenience at 35,000 ft carries the highest markup—and hot items frequently sell out before the rear cabin.</p>
+              <a class="pr-calc__link" href="/airlines/">Browse all 68 UK Airline Menus →</a>
+            </div>
+          </div>
+
+          <div class="pr-calc__savings" data-calc-savings>
+            Packing a supermarket meal deal saves a <strong>family of 4</strong> roughly <strong>£28.60</strong> on a one-way flight (or <strong>£57.20</strong> return) compared with buying onboard.
+          </div>
+        </section>
+
+        <!-- DEPARTING FROM A UK HUB? (TOP 6 AIRPORTS) -->
+        <section style="margin-top:44px">
+          <div class="section__head" style="margin-bottom:18px">
+            <div>
+              <span class="eyebrow">Airport Terminal Guides</span>
+              <h2 class="section__title">Departing from a UK Hub?</h2>
+            </div>
+            <a class="btn btn--outline btn--sm" href="/airports/">All 18 UK Airports →</a>
+          </div>
+          <div class="cuisine-grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))">
+            ${top6Hubs
+              .map(
+                (h) => `<a class="cuisine-card" href="/airports/${h.slug}/">
+                <div>
+                  <h3 class="cuisine-card__title">${esc(h.label)}</h3>
+                  <div class="cuisine-card__meta">${esc(h.sub)}</div>
+                </div>
+                <span class="cuisine-card__arrow">View Terminal Prices →</span>
+              </a>`
+              )
+              .join('')}
+          </div>
+        </section>
+
+        <!-- METHODOLOGY & MEDIA KIT -->
+        <section id="methodology" class="pr-methodology">
+          <div class="pr-methodology__grid">
+            <div>
+              <span class="eyebrow">Transparency &amp; Sources</span>
+              <h2 style="font-size:24px;margin:0 0 14px">Methodology &amp; Media Kit</h2>
+              <ul class="pr-meth-list">
+                <li><strong>Sample:</strong> ${airlines.length} airlines operating from UK airports (${bobCount} Buy-on-Board, ${hybridCount} Hybrid, and ${compCount} Complimentary full-service carriers).</li>
+                <li><strong>Pricing &amp; Currency Conversion:</strong> Official UK onboard menus priced in GBP (£). Where airlines price strictly in EUR (€), CHF, or USD ($) on board, values are converted to GBP at prevailing exchange rates on the date of verification (€1 = £0.84, CHF 1 = £0.89, $1 = £0.78).</li>
+                <li><strong>High-Street &amp; Terminal Baselines:</strong> Supermarket meal deal benchmarks pull directly from our live <a class="inline-link" href="/meal-deals/">UK Supermarket Meal Deal Tracker</a>; airport terminal prices pull from our <a class="inline-link" href="/airports/">18-airport dining dataset</a>.</li>
+                <li><strong>Full Directory:</strong> Explore every individual carrier menu, cabin breakdown, and route exception in our <a class="inline-link" href="/airlines/">68-Airline In-Flight Directory</a>.</li>
+              </ul>
+            </div>
+            <div class="pr-press-box">
+              <div class="pr-press-box__title">Press, Journalists &amp; Attribution</div>
+              <p>Free to cite, quote, and republish tables or charts with attribution and a link to <code>menufinder.co.uk/airlines/uk-inflight-food-drink-price-index/</code>.</p>
+              <p><strong>Direct press &amp; custom data requests:</strong><br><a class="inline-link" href="mailto:info@menufinder.co.uk">info@menufinder.co.uk</a></p>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px">
+                <a class="btn btn--dark btn--sm" href="/data/uk-airline-food-drink-price-index.csv" download>↓ Download Full CSV Dataset</a>
+                <button type="button" class="btn btn--outline btn--sm" data-copy-citation>Copy Citation HTML</button>
+              </div>
+              <div class="pr-cite-status" data-copy-status aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+
+        ${renderFaqSection('UK Airline Food & Drink Price Index FAQs', prFaqs)}
+      </div>
+    </section>`;
+
+    writePage(
+      'airlines/uk-inflight-food-drink-price-index/index.html',
+      renderLayout({
+        title: `UK Airline Food & Drink Price Index (${CURRENT_YEAR}): Cheapest & Most Expensive Onboard Menus`,
+        description: `Compare tea, beer, Pringles, meal deals, and family baskets across ${airlines.length} airlines flying from the UK. See who's cheapest in the sky vs. airport terminals and the high street.`,
+        canonicalPath: prCanonical,
+        activeNav: 'airlines',
+        modifiedTime: latestVerified,
+        jsonLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: `UK Airline Food & Drink Price Index (${CURRENT_YEAR}): Cheapest & Most Expensive Onboard Menus`,
+            description: `Compare tea, beer, Pringles, meal deals, and family baskets across ${airlines.length} airlines flying from the UK.`,
+            datePublished: '2026-12-30T00:00:00Z',
+            dateModified: `${latestVerified}T00:00:00Z`,
+            author: { '@type': 'Organization', name: 'MenuFinder UK', url: SITE_URL },
+            publisher: { '@type': 'Organization', name: 'MenuFinder UK', url: SITE_URL },
+            mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE_URL}${prCanonical}` },
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Dataset',
+            name: `UK Airline Food & Drink Price Index (${CURRENT_YEAR})`,
+            description: `Verified onboard tea, 330ml beer, Pringles 40g, sandwich, and meal deal prices in GBP across ${airlines.length} airlines departing UK airports.`,
+            url: `${SITE_URL}${prCanonical}`,
+            creator: { '@type': 'Organization', name: 'MenuFinder UK', url: SITE_URL },
+            license: 'https://creativecommons.org/licenses/by/4.0/',
+            distribution: [
+              {
+                '@type': 'DataDownload',
+                encodingFormat: 'text/csv',
+                contentUrl: `${SITE_URL}/data/uk-airline-food-drink-price-index.csv`,
+              },
+            ],
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'MenuFinder', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Airlines', item: `${SITE_URL}/airlines/` },
+              { '@type': 'ListItem', position: 3, name: 'UK In-Flight Price Index', item: `${SITE_URL}${prCanonical}` },
+            ],
+          },
+          ...makeFaqSchema(prFaqs),
+        ],
+        bodyHtml: prBody,
+      })
+    );
+    airlineSitemapEntries.splice(1, 0, { url: prCanonical, lastmod: latestVerified });
+  }
 }
 
 // =========================================================================

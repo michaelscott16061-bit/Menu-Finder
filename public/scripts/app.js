@@ -896,4 +896,134 @@
     });
     if (searchIn) searchIn.addEventListener('input', applyNews);
   }
+
+  // PR Study: UK Airline Food & Drink Price Index (Zero-Radius Tabs + Catering Filter + Search)
+  const prTableRoot = document.querySelector('[data-pr-airline-table]');
+  if (prTableRoot) {
+    const tbody = prTableRoot.querySelector('[data-pr-tbody]');
+    const tabBtns = [...prTableRoot.querySelectorAll('[data-pr-tab]')];
+    const catBtns = [...prTableRoot.querySelectorAll('[data-pr-catering]')];
+    const searchIn = prTableRoot.querySelector('[data-pr-search]');
+    const colCells = [...prTableRoot.querySelectorAll('[data-col]')];
+    let activeTab = 'all';
+    let activeCatering = 'all';
+
+    const applyPrTable = () => {
+      if (!tbody) return;
+      const rows = [...tbody.querySelectorAll('[data-pr-row]')];
+      const q = (searchIn?.value || '').trim().toLowerCase();
+
+      // Highlight focused column(s) for active zero-radius tab
+      colCells.forEach((el) => {
+        const col = el.dataset.col;
+        el.classList.toggle('is-col-focus', activeTab !== 'all' && col === activeTab);
+        el.classList.toggle('is-col-dim', activeTab !== 'all' && col !== activeTab);
+      });
+
+      rows.sort((a, b) => {
+        if (activeTab === 'all') {
+          return parseInt(a.dataset.order || '999', 10) - parseInt(b.dataset.order || '999', 10);
+        }
+        const av = parseFloat(a.dataset[activeTab] || '99');
+        const bv = parseFloat(b.dataset[activeTab] || '99');
+        // Sort paid airlines highest-to-lowest when viewing a price tab, with complimentary/missing at bottom
+        const aPaid = av > 0 && av < 90;
+        const bPaid = bv > 0 && bv < 90;
+        if (aPaid && bPaid) return bv - av;
+        if (aPaid !== bPaid) return aPaid ? -1 : 1;
+        return av - bv || (a.dataset.name || '').localeCompare(b.dataset.name || '');
+      });
+
+      for (const row of rows) {
+        const matchC = activeCatering === 'all' || row.dataset.catering === activeCatering;
+        const matchQ = !q || (row.dataset.name || '').includes(q);
+        row.style.display = matchC && matchQ ? '' : 'none';
+        tbody.appendChild(row);
+      }
+    };
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeTab = btn.dataset.prTab || 'all';
+        tabBtns.forEach((b) => {
+          const isAct = b === btn;
+          b.classList.toggle('is-active', isAct);
+          b.setAttribute('aria-selected', isAct ? 'true' : 'false');
+        });
+        applyPrTable();
+      });
+    });
+
+    catBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCatering = btn.dataset.prCatering || 'all';
+        catBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        applyPrTable();
+      });
+    });
+
+    if (searchIn) searchIn.addEventListener('input', applyPrTable);
+  }
+
+  // PR Study: "Buy Before You Fly" Interactive Family Calculator
+  const calcRoot = document.querySelector('[data-pr-calc]');
+  if (calcRoot) {
+    const paxBtns = [...calcRoot.querySelectorAll('[data-calc-pax]')];
+    const legBtns = [...calcRoot.querySelectorAll('[data-calc-legs]')];
+    const outSuper = calcRoot.querySelector('[data-calc-out="supermarket"]');
+    const outAir = calcRoot.querySelector('[data-calc-out="airport"]');
+    const outFly = calcRoot.querySelector('[data-calc-out="inflight"]');
+    const outSav = calcRoot.querySelector('[data-calc-savings]');
+    let pax = 4;
+    let legs = 1;
+
+    const updateCalc = () => {
+      const mult = pax * legs;
+      const superCost = 3.85 * mult;
+      const bootsCost = 5.49 * mult;
+      const whsCost = 7.99 * mult;
+      const flyCost = 11.0 * mult;
+      const save = flyCost - superCost;
+      const saveReturn = (11.0 - 3.85) * pax * 2;
+      if (outSuper) outSuper.textContent = `£${superCost.toFixed(2)}`;
+      if (outAir) outAir.textContent = `£${bootsCost.toFixed(2)} – £${whsCost.toFixed(2)}`;
+      if (outFly) outFly.textContent = `£${flyCost.toFixed(2)}`;
+      if (outSav) {
+        const who = pax === 1 ? '1 traveller' : pax === 4 ? 'a family of 4' : `${pax} travellers`;
+        const trip = legs === 1 ? 'one-way flight' : 'return trip';
+        outSav.innerHTML = `Packing a supermarket meal deal saves <strong>${who}</strong> roughly <strong>£${save.toFixed(2)}</strong> on a ${trip}${legs === 1 ? ` (or <strong>£${saveReturn.toFixed(2)}</strong> return)` : ''} compared with buying onboard.`;
+      }
+    };
+
+    paxBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        pax = parseInt(btn.dataset.calcPax || '4', 10);
+        paxBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        updateCalc();
+      });
+    });
+
+    legBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        legs = parseInt(btn.dataset.calcLegs || '1', 10);
+        legBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        updateCalc();
+      });
+    });
+  }
+
+  // PR Study: Copy Press Citation HTML
+  const copyCiteBtn = document.querySelector('[data-copy-citation]');
+  if (copyCiteBtn) {
+    const statusEl = document.querySelector('[data-copy-status]');
+    copyCiteBtn.addEventListener('click', async () => {
+      const html = 'Source: <a href="https://menufinder.co.uk/airlines/uk-inflight-food-drink-price-index/">MenuFinder UK Airline Food &amp; Drink Price Index</a>';
+      try {
+        await navigator.clipboard.writeText(html);
+        if (statusEl) statusEl.textContent = '✓ Citation HTML copied to clipboard!';
+      } catch {
+        if (statusEl) statusEl.textContent = html;
+      }
+    });
+  }
 })();
