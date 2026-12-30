@@ -506,6 +506,8 @@ function renderLayout({ title, description, canonicalPath, activeNav = '', jsonL
     gtag('js', new Date());
     gtag('config', 'G-ZG1LEXDW5V');
   </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2267768574403999" crossorigin="anonymous"></script>
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${esc(canonical)}">
