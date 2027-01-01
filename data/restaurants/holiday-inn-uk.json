@@ -12,8 +12,8 @@
   "priceTier": "££",
   "typicalSpend": "£16–£33",
   "lastVerified": "2026-12-30",
-  "metaTitle": "Holiday Inn UK Open Lobby Menu & Prices (2026) | MenuFinder",
-  "metaDescription": "Holiday Inn UK Open Lobby restaurant menu & prices (2026): 20 all-day dishes from £5.00–£27.00 (avg main £17.17), breakfast buffet (£14.95–£16.95), fish & chips, burgers, pizza & 3 courses for £33.",
+  "metaTitle": "Holiday Inn UK Open Lobby Menu & Prices (2027) | MenuFinder",
+  "metaDescription": "Holiday Inn UK Open Lobby restaurant menu & prices (2027): 20 all-day dishes from £5.00–£27.00 (avg main £17.17), breakfast buffet (£14.95–£16.95), fish & chips, burgers, pizza & 3 courses for £33.",
   "summary": "Holiday Inn UK (IHG) operates Open Lobby All-Day Dining restaurants across over 100 UK hotels, serving British comfort classics, stone-baked pizzas, burgers, curries, sandwiches, and full buffet breakfasts to both hotel guests and walk-in diners. Prices range from £5.00 to £27.00 (avg main £17.17), with a 3-course dinner deal for £33.00.",
   "stats": {
     "totalItems": 20,
@@ -43,8 +43,13 @@
           "priceMax": 16.95,
           "caloriesText": "",
           "calories": null,
-          "dietary": ["V"],
-          "tags": ["popular", "breakfast"]
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "popular",
+            "breakfast"
+          ]
         },
         {
           "name": "Soup of the Day",
@@ -54,7 +59,10 @@
           "priceMax": 6.5,
           "caloriesText": "",
           "calories": null,
-          "dietary": ["V", "GF"],
+          "dietary": [
+            "V",
+            "GF"
+          ],
           "tags": []
         },
         {
@@ -87,8 +95,15 @@
           "priceMax": 9.5,
           "caloriesText": "",
           "calories": null,
-          "dietary": ["VG", "V", "DF"],
-          "tags": ["vegan", "spicy"]
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "vegan",
+            "spicy"
+          ]
         },
         {
           "name": "Loaded Nachos",
@@ -98,7 +113,10 @@
           "priceMax": 7.5,
           "caloriesText": "",
           "calories": null,
-          "dietary": ["V", "GF"],
+          "dietary": [
+            "V",
+            "GF"
+          ],
           "tags": []
         }
       ]
@@ -117,7 +135,9 @@
           "caloriesText": "958 kcal",
           "calories": 958,
           "dietary": [],
-          "tags": ["popular"]
+          "tags": [
+            "popular"
+          ]
         },
         {
           "name": "Grilled 8oz Ribeye Steak",
@@ -150,7 +170,9 @@
           "caloriesText": "",
           "calories": null,
           "dietary": [],
-          "tags": ["popular"]
+          "tags": [
+            "popular"
+          ]
         },
         {
           "name": "Sweet Potato, Chickpea & Spinach Curry",
@@ -160,8 +182,13 @@
           "priceMax": 15,
           "caloriesText": "",
           "calories": null,
-          "dietary": ["VG", "V"],
-          "tags": ["vegan"]
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "vegan"
+          ]
         },
         {
           "name": "Traditional Beef Lasagne",
@@ -190,7 +217,9 @@
           "caloriesText": "",
           "calories": null,
           "dietary": [],
-          "tags": ["popular"]
+          "tags": [
+            "popular"
+          ]
         },
         {
           "name": "The Rooster Chicken Burger",
@@ -211,8 +240,14 @@
           "priceMax": 15,
           "caloriesText": "",
           "calories": null,
-          "dietary": ["VG", "V", "DF"],
-          "tags": ["vegan"]
+          "dietary": [
+            "VG",
+            "V",
+            "DF"
+          ],
+          "tags": [
+            "vegan"
+          ]
         },
         {
           "name": "Margherita Pizza",
@@ -222,7 +257,9 @@
           "priceMax": 13,
           "caloriesText": "",
           "calories": null,
-          "dietary": ["V"],
+          "dietary": [
+            "V"
+          ],
           "tags": []
         },
         {
@@ -234,7 +271,9 @@
           "caloriesText": "",
           "calories": null,
           "dietary": [],
-          "tags": ["popular"]
+          "tags": [
+            "popular"
+          ]
         }
       ]
     },
@@ -251,8 +290,13 @@
           "priceMax": 5,
           "caloriesText": "",
           "calories": null,
-          "dietary": ["VG", "V"],
-          "tags": ["vegan"]
+          "dietary": [
+            "VG",
+            "V"
+          ],
+          "tags": [
+            "vegan"
+          ]
         },
         {
           "name": "Sticky Toffee Pudding",
@@ -262,8 +306,12 @@
           "priceMax": 7.5,
           "caloriesText": "",
           "calories": null,
-          "dietary": ["V"],
-          "tags": ["popular"]
+          "dietary": [
+            "V"
+          ],
+          "tags": [
+            "popular"
+          ]
         },
         {
           "name": "Biscoff Cheesecake",
@@ -273,7 +321,9 @@
           "priceMax": 7.5,
           "caloriesText": "",
           "calories": null,
-          "dietary": ["V"],
+          "dietary": [
+            "V"
+          ],
           "tags": []
         }
       ]
